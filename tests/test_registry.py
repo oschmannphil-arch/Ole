@@ -253,3 +253,28 @@ def test_otc_shell_with_same_name_is_not_taken_as_listing(tmp_path):
            "data": [[9, "Plaidco Inc", "PLDC", "OTC"]]}), "tickers": ["PLDC"]}}
     store = build(tmp_path, [row("Plaidco", "IPO geplant")], lst)
     assert store.assessments[0]["ereignis"] == "IPO geplant"
+
+
+def test_fetch_listings_parses_responses_and_survives_partial_failure(monkeypatch):
+    class Resp:
+        def __init__(self, payload):
+            self.payload = payload
+
+        def json(self):
+            return self.payload
+
+    calls = []
+
+    def fake_get(url, **kw):
+        calls.append((url, kw.get("headers")))
+        if "sec.gov" in url:
+            return Resp(json.loads((FIX / "sec_tickers.json").read_text()))
+        if "2026-11" in url:
+            raise OSError("429")
+        return Resp(json.loads((FIX / "nasdaq_ipo.json").read_text()))
+
+    monkeypatch.setattr(listing, "_get", fake_get)
+    out = listing.fetch_listings(CFG, NOW)
+    assert out["sec"]["ok"] and "QNTM" in out["sec"]["tickers"]
+    assert out["nasdaq"]["ok"] and len(out["nasdaq"]["zeilen"]) == 4 and "2026-11" in out["nasdaq"]["fehler"]
+    assert any(h and h.get("Referer") for u, h in calls if "nasdaq" in u)

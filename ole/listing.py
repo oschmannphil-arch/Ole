@@ -14,6 +14,8 @@ from .entities import canonical_key
 from .sources import DEFAULT_SEC_UA, Item, SourceResult, _get, keyword_match, make_id
 
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers_exchange.json"
+# Die öffentliche Nasdaq-Schnittstelle antwortet nur auf browserähnliche Anfragen.
+NASDAQ_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 NASDAQ_IPO = "https://api.nasdaq.com/api/ipo/calendar?date={month}"
 
 
@@ -97,10 +99,12 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
         months = {(now + timedelta(days=d)).strftime("%Y-%m") for d in (-31, 0, 31)}
         for month in sorted(months):
             try:
-                resp = _get(NASDAQ_IPO.format(month=month), accept="application/json, text/plain, */*")
+                resp = _get(NASDAQ_IPO.format(month=month), user_agent=NASDAQ_UA, accept="application/json, text/plain, */*",
+                            headers={"Referer": "https://www.nasdaq.com/", "Origin": "https://www.nasdaq.com"})
                 rows += parse_nasdaq_calendar(resp.json())
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{month}: {str(exc)[:80]}")
+        rows = list({(r["key"], r["status"], r["datum"]): r for r in rows}.values())
         out["nasdaq"] = {"ok": bool(rows) or not errors, "fehler": "; ".join(errors)[:200], "zeilen": rows}
     return out
 

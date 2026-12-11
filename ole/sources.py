@@ -61,8 +61,8 @@ def strip_html(text: str) -> str:
     return re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", text)).strip()
 
 
-def _get(url: str, user_agent: str = BROWSER_UA, accept: str = "*/*") -> requests.Response:
-    resp = requests.get(url, headers={"User-Agent": user_agent, "Accept": accept}, timeout=TIMEOUT)
+def _get(url: str, user_agent: str = BROWSER_UA, accept: str = "*/*", headers: dict | None = None) -> requests.Response:
+    resp = requests.get(url, headers={"User-Agent": user_agent, "Accept": accept, **(headers or {})}, timeout=TIMEOUT)
     resp.raise_for_status()
     return resp
 
