@@ -59,8 +59,10 @@ class QuotaBook:
         until = self.data["gesperrt"].get(name)
         return bool(until) and datetime.fromisoformat(until) > datetime.now(timezone.utc)
 
-    def block(self, name: str, limit: int | None = None) -> None:
-        self.data["gesperrt"][name] = next_reset(datetime.now(timezone.utc)).isoformat(timespec="minutes")
+    def block(self, name: str, limit: int | None = None, hours: float | None = None) -> None:
+        now = datetime.now(timezone.utc)
+        until = now + timedelta(hours=hours) if hours else next_reset(now)
+        self.data["gesperrt"][name] = until.isoformat(timespec="minutes")
         if limit is not None:
             self.data["limits"][name] = limit
 

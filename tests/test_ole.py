@@ -436,3 +436,26 @@ def test_failed_slot_is_caught_up_next_hour(tmp_path):
     main.run(CFG, st, an, results=_results(3), sleep=lambda s: None, research=research,
              now=_dt(2026, 12, 11, 13, 17, tzinfo=_tz.utc))  # außerhalb des Fensters: wird nachgeholt
     assert an.calls == 2 and len(research_calls) == 2
+
+
+def test_search_quota_pauses_search_but_analysis_continues():
+    body = {"error": {"code": 429, "message": "You exceeded your current quota, please check your plan and billing details.",
+                      "status": "RESOURCE_EXHAUSTED", "details": [{"@type": "type.googleapis.com/google.rpc.Help", "links": []}]}}
+    calls = []
+
+    def gen(model, contents, config):
+        calls.append("suche" if config.tools else "analyse")
+        if config.tools:
+            raise gerrors.ClientError(429, body)
+        return SimpleNamespace(text=json.dumps({"analysen": [{"id": "1", "urteil": "neutral", "fazit": "f", "kursanalyse": "",
+            "mustervergleich": "", "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [],
+            "risiken": [], "beobachten": []}]}))
+
+    an = analyze.GeminiAnalyzer("k", ["m"], CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
+                                quota=qmod.QuotaBook({}), sleep=lambda s: None)
+    out = an.analyze_companies([{"firma": {"firma": "A"}}])
+    assert calls == ["suche", "analyse"] and out[0]["fazit"] == "f"
+    assert an.quota.blocked(qmod.SUCHE) and not an.quota.blocked("m") and "Google-Suche" in out[0]["websuche_fehler"]
+    assert "You exceeded your current quota" in an.details[0] and "links" not in an.details[0]
+    an.analyze_companies([{"firma": {"firma": "A"}}])  # nächster Aufruf: Suche wird gar nicht erst versucht
+    assert calls == ["suche", "analyse", "analyse"]
