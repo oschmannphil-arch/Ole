@@ -378,6 +378,23 @@ class QuotaExhausted(Exception):
     """Gratis-Kontingent für heute aufgebraucht."""
 
 
+def error_summary(exc) -> str:
+    """Kurzfassung einer Gemini-Fehlermeldung: Text, betroffene Kontingente, Wartezeit (ohne Hilfe-Links)."""
+    body = getattr(exc, "details", None)
+    err = body.get("error", body) if isinstance(body, dict) else None
+    if not isinstance(err, dict):
+        return str(exc)[:600]
+    quotas, retry = [], ""
+    for d in err.get("details") or []:
+        for v in d.get("violations") or []:
+            quotas.append(f"{v.get('quotaId') or v.get('quotaMetric')}={v.get('quotaValue', '?')}")
+        retry = d.get("retryDelay", retry)
+    text = f"{getattr(exc, 'code', '')} {str(err.get('message', ''))[:160].strip()}"
+    if quotas:
+        text += f" | Kontingent: {', '.join(quotas)}"
+    return text + (f" | warten: {retry}" if retry else "")
+
+
 class SearchUnavailable(Exception):
     """Kontingent der Google-Suche aufgebraucht (das Modell selbst geht noch)."""
 
@@ -517,15 +534,20 @@ class GeminiAnalyzer:
                         self.sleep(self.retry_wait * attempt)
                         continue
                     self.fehler.append(f"{model}: überlastet")
-                    self.details.append(f"{model}: {str(exc)[:300]}")
+                    self.details.append(f"{model}: {error_summary(exc)}")
                 except errors.ClientError as exc:
                     last = exc
                     message = str(exc)
                     if exc.code == 429:
-                        self.details.append(f"{model}: {message[:400]}")
+                        self.details.append(f"{model}{' (Google-Suche)' if search else ''}: {error_summary(exc)}")
                         info = parse_quota_error(message)
-                        if search and info["search"]:
-                            self.quota.block(SUCHE, info["limit"])
+                        if search:
+                            # Die Suche hat oft ein eigenes, kleineres Kontingent. Dann die Suche pausieren
+                            # (nicht das Modell): die Analyse läuft ohne sie weiter, mit den News-Schlagzeilen.
+                            daily = info["per_day"] or info["limit"] == 0 or info["search"]
+                            self.quota.block(SUCHE, info["limit"], hours=None if daily else 1)
+                            self.fehler.append("Google-Suche: Kontingent aufgebraucht" if daily
+                                               else "Google-Suche: Minutenlimit, Pause 1 Std.")
                             raise SearchUnavailable(message) from exc
                         if not info["per_day"] and info["limit"] != 0 and attempt == 1:
                             self.sleep(min(info["retry_seconds"] or 60, 65) + 1)  # Minutenlimit
