@@ -47,7 +47,7 @@ def test_usaspending_keeps_only_new_large_awards_and_queries_each_group():
     it = res.items[0]
     assert it.source == "usaspending" and "Atomic Startup Inc" in it.title and "45 Mio. $" in it.title
     assert it.url.endswith("/award/CONT_AWD_89243_8900")
-    assert len(bodies) == 3 and all(b["filters"]["keywords"] == ["HALEU"] for b in bodies)  # Auftrag, Förderung, Kredit
+    assert len(bodies) == 2 and all(b["filters"]["keywords"] == ["HALEU"] for b in bodies)  # Auftrag, Förderung
 
 
 def test_usaspending_error_is_reported_not_raised():
@@ -121,6 +121,8 @@ def test_parse_submissions_and_form4():
     assert d == {"insider": "Jane Doe", "rolle": "CEO", "kauf_stueck": 10000, "kauf_usd": 125000, "verkauf_stueck": 0, "verkauf_usd": 0}
     title, signal = events.form4_title(d)
     assert signal == "kauf" and title == "Insider-Kauf: Jane Doe (CEO), 10.000 Aktien für 125.000 $"
+    small = dict(d, kauf_stueck=43, kauf_usd=3016)
+    assert events.form4_title(small) == ("Insider-Kauf: Jane Doe (CEO), 43 Aktien für 3.016 $", "")  # Sparplan, kein Signal
 
 
 def _store(tmp_path, firms, assessments=None):

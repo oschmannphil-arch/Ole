@@ -46,6 +46,7 @@ ITEMS_8K = {
     "5.03": "Satzungsänderung", "5.07": "Hauptversammlung", "7.01": "Mitteilung an Investoren", "8.01": "sonstiges Ereignis",
 }
 TX_CODES = {"P": "Kauf am Markt", "S": "Verkauf am Markt"}
+SIGNAL_USD = 100_000  # kleinere Käufe (z. B. Mitarbeiter-Sparpläne) sind kein Signal
 
 
 def _ua() -> str:
@@ -138,9 +139,11 @@ def _stk(n: int) -> str:
 def form4_title(d: dict) -> tuple[str, str]:
     who = d["insider"] + (f" ({d['rolle']})" if d.get("rolle") else "")
     if d["kauf_stueck"] and d["kauf_stueck"] >= d["verkauf_stueck"]:
-        return f"Insider-Kauf: {who}, {_stk(d['kauf_stueck'])} Aktien für {_usd(d['kauf_usd'])}", "kauf"
+        return (f"Insider-Kauf: {who}, {_stk(d['kauf_stueck'])} Aktien für {_usd(d['kauf_usd'])}",
+                "kauf" if d["kauf_usd"] >= SIGNAL_USD else "")
     if d["verkauf_stueck"]:
-        return f"Insider-Verkauf: {who}, {_stk(d['verkauf_stueck'])} Aktien für {_usd(d['verkauf_usd'])}", "verkauf"
+        return (f"Insider-Verkauf: {who}, {_stk(d['verkauf_stueck'])} Aktien für {_usd(d['verkauf_usd'])}",
+                "verkauf" if d["verkauf_usd"] >= SIGNAL_USD else "")
     return f"Insider-Meldung: {who} (keine Käufe/Verkäufe am Markt)", ""
 
 
@@ -204,6 +207,8 @@ def update(store, cfg: dict, listings: dict, now: datetime, fetch_json=None, fet
                 entry = dict(entry, fehler=str(exc)[:120])
         # Insider-Meldungen im Detail auswerten (wenige pro Lauf, der Rest folgt)
         for e in entry.get("ereignisse") or []:
+            if e["form"] == "4" and "insider" in (e.get("details") or {}):
+                e["titel"], e["signal"] = form4_title(e["details"])  # Regeln können sich ändern: immer neu ableiten
             if e["form"] == "4" and "details" not in e and form4_left > 0:
                 form4_left -= 1
                 try:
