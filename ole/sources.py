@@ -1,0 +1,234 @@
+"""Quellen abrufen: SEC EDGAR, whitehouse.gov, Truth Social, Google News.
+
+Jede Quelle liefert eine Liste von Items. Fehler werden nicht geworfen,
+sondern als Status zurückgegeben, damit eine kaputte Quelle den Lauf nicht stoppt.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import html
+import os
+import re
+from dataclasses import asdict, dataclass, field
+from urllib.parse import quote_plus
+
+import feedparser
+import requests
+
+TIMEOUT = 30
+BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
+# Die SEC verlangt einen User-Agent mit Kontaktangabe. Im Repo als Variable SEC_USER_AGENT setzen.
+DEFAULT_SEC_UA = "ole-monitor admin@example.com"
+
+# Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
+SOURCE_PRIORITY = ["edgar_ipo", "whitehouse", "truth_social", "google_news", "edgar_form_d"]
+
+
+@dataclass
+class Item:
+    id: str
+    source: str
+    title: str
+    text: str
+    url: str
+    published: str = ""
+
+    def to_dict(self) -> dict:
+        return asdict(self)
+
+
+@dataclass
+class SourceResult:
+    name: str
+    ok: bool
+    count: int = 0
+    error: str = ""
+    items: list[Item] = field(default_factory=list)
+
+
+def make_id(source: str, key: str) -> str:
+    return hashlib.sha1(f"{source}|{key}".encode()).hexdigest()[:16]
+
+
+def strip_html(text: str) -> str:
+    text = re.sub(r"<br\s*/?>|</p>", "\n", text or "", flags=re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    return re.sub(r"[ \t]+", " ", re.sub(r"\n\s*\n+", "\n", text)).strip()
+
+
+def _get(url: str, user_agent: str = BROWSER_UA, accept: str = "*/*") -> requests.Response:
+    resp = requests.get(url, headers={"User-Agent": user_agent, "Accept": accept}, timeout=TIMEOUT)
+    resp.raise_for_status()
+    return resp
+
+
+def _entry_date(entry) -> str:
+    for key in ("published", "updated", "created"):
+        if entry.get(key):
+            return entry[key]
+    return ""
+
+
+def parse_feed(xml: bytes | str, source: str, max_text: int = 2000) -> list[Item]:
+    feed = feedparser.parse(xml)
+    if feed.bozo and not feed.entries:
+        raise ValueError(f"Kein gültiger Feed: {feed.bozo_exception}")
+    items = []
+    for e in feed.entries:
+        key = e.get("id") or e.get("link") or e.get("title", "")
+        title = strip_html(e.get("title", ""))
+        text = strip_html(e.get("summary", "") or e.get("description", ""))
+        items.append(
+            Item(
+                id=make_id(source, key),
+                source=source,
+                title=title,
+                text=text[:max_text],
+                url=e.get("link", ""),
+                published=_entry_date(e),
+            )
+        )
+    return items
+
+
+# ---------- whitehouse.gov ----------
+
+def fetch_whitehouse(urls: list[str]) -> SourceResult:
+    return _fetch_feeds("whitehouse", urls)
+
+
+# ---------- Google News (Ersatz für X) ----------
+
+def google_news_url(query: str) -> str:
+    return f"https://news.google.com/rss/search?q={quote_plus(query + ' when:2d')}&hl=en-US&gl=US&ceid=US:en"
+
+
+def fetch_google_news(queries: list[str]) -> SourceResult:
+    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries])
+    # Dieselbe Meldung taucht oft unter mehreren Suchen auf: nach Titel entdoppeln.
+    seen, unique = set(), []
+    for item in result.items:
+        key = item.title.lower()
+        if key not in seen:
+            seen.add(key)
+            unique.append(item)
+    result.items, result.count = unique, len(unique)
+    return result
+
+
+def _fetch_feeds(name: str, urls: list[str]) -> SourceResult:
+    items, errors = [], []
+    for url in urls:
+        try:
+            items.extend(parse_feed(_get(url).content, name))
+        except Exception as exc:  # noqa: BLE001 – jede Quelle darf scheitern
+            errors.append(f"{url}: {exc}")
+    ok = bool(items) or not errors
+    return SourceResult(name, ok, len(items), "; ".join(errors)[:500], items)
+
+
+# ---------- Truth Social ----------
+
+def parse_truth_api(statuses: list[dict]) -> list[Item]:
+    items = []
+    for s in statuses:
+        if s.get("reblog"):
+            continue
+        text = strip_html(s.get("content", ""))
+        if not text:
+            continue
+        items.append(
+            Item(
+                id=make_id("truth_social", str(s.get("id"))),
+                source="truth_social",
+                title=text[:120],
+                text=text[:2000],
+                url=s.get("url", ""),
+                published=s.get("created_at", ""),
+            )
+        )
+    return items
+
+
+def fetch_truth_social(rss_urls: list[str], account_id: str) -> SourceResult:
+    result = _fetch_feeds("truth_social", rss_urls)
+    if result.items:
+        return result
+    # Zweiter Weg: öffentliche Schnittstelle von Truth Social.
+    api = f"https://truthsocial.com/api/v1/accounts/{account_id}/statuses?exclude_replies=true&limit=40"
+    try:
+        items = parse_truth_api(_get(api, accept="application/json").json())
+        return SourceResult("truth_social", True, len(items), "", items)
+    except Exception as exc:  # noqa: BLE001
+        error = "; ".join(filter(None, [result.error, f"API: {exc}"]))
+        return SourceResult("truth_social", False, 0, error[:500], [])
+
+
+# ---------- SEC EDGAR ----------
+
+EDGAR_TITLE = re.compile(r"^(?P<form>\S+) - (?P<name>.+?) \((?P<cik>\d+)\) \((?P<role>[^)]+)\)$")
+
+
+def edgar_url(form: str) -> str:
+    return (
+        "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent"
+        f"&type={quote_plus(form)}&company=&dateb=&owner=include&start=0&count=100&output=atom"
+    )
+
+
+def keyword_match(name: str, keywords: list[str]) -> bool:
+    low = name.lower()
+    return any(re.search(rf"\b{re.escape(k.lower())}", low) for k in keywords)
+
+
+def parse_edgar(xml: bytes | str, form: str, form_d_keywords: list[str]) -> list[Item]:
+    items = []
+    for item in parse_feed(xml, "edgar"):
+        m = EDGAR_TITLE.match(item.title)
+        if not m or m["form"] != form or m["role"] != "Filer":
+            continue  # z. B. S-1/A (Änderungen) oder Einträge des Filing-Agenten
+        name = m["name"].strip()
+        if form == "D" and not keyword_match(name, form_d_keywords):
+            continue
+        label = {
+            "S-1": "IPO-Antrag (S-1)",
+            "F-1": "IPO-Antrag ausländischer Firma (F-1)",
+            "D": "Finanzierungsrunde gemeldet (Form D)",
+        }.get(form, form)
+        item.source = "edgar_form_d" if form == "D" else "edgar_ipo"
+        item.title = f"{label}: {name}"
+        item.text = f"SEC-Formular {form} eingereicht von {name} (CIK {m['cik']}). {item.text}"
+        items.append(item)
+    return items
+
+
+def fetch_edgar(forms: list[str], form_d_keywords: list[str]) -> SourceResult:
+    ua = os.environ.get("SEC_USER_AGENT") or DEFAULT_SEC_UA
+    items, errors = [], []
+    for form in forms:
+        try:
+            xml = _get(edgar_url(form), user_agent=ua, accept="application/atom+xml").content
+            items.extend(parse_edgar(xml, form, form_d_keywords))
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{form}: {exc}")
+    ok = bool(items) or not errors
+    return SourceResult("edgar", ok, len(items), "; ".join(errors)[:500], items)
+
+
+# ---------- alle zusammen ----------
+
+def fetch_all(cfg: dict) -> list[SourceResult]:
+    src = cfg["sources"]
+    return [
+        fetch_edgar(src["edgar"]["forms"], src["edgar"].get("form_d_keywords", [])),
+        fetch_whitehouse(src["whitehouse"]),
+        fetch_truth_social(src["truth_social"].get("rss", []), src["truth_social"]["account_id"]),
+        fetch_google_news(src["google_news"]["queries"]),
+    ]
+
+
+def prioritize(items: list[Item]) -> list[Item]:
+    rank = {name: i for i, name in enumerate(SOURCE_PRIORITY)}
+    return sorted(items, key=lambda it: rank.get(it.source, len(rank)))

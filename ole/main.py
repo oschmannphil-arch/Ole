@@ -1,0 +1,112 @@
+"""Ein Lauf: Quellen abrufen → neue Meldungen → Gemini-Bewertung → speichern.
+
+Aufruf:  python -m ole.main            (braucht GEMINI_API_KEY)
+         python -m ole.main --dry-run  (nur Quellen abrufen, ohne Gemini)
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import sys
+import time
+from pathlib import Path
+
+import yaml
+
+from .analyze import GeminiAnalyzer, QuotaExhausted
+from .sources import fetch_all, prioritize
+from .store import Store, now_iso
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def load_config(path: str | Path = ROOT / "config.yaml") -> dict:
+    with open(path, encoding="utf-8") as fh:
+        return yaml.safe_load(fh)
+
+
+def chunks(items: list, size: int):
+    for i in range(0, len(items), size):
+        yield items[i : i + size]
+
+
+def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) -> dict:
+    started = now_iso()
+    results = results if results is not None else fetch_all(cfg)
+    new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
+    # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
+    new_items = list({it.id: it for it in new_items}.values())
+
+    gcfg = cfg["gemini"]
+    processed, added, calls, note = 0, 0, 0, ""
+    if analyzer is None:
+        note = "Probelauf ohne Gemini"
+    else:
+        for batch in chunks(new_items, gcfg["batch_size"]):
+            if calls >= gcfg["max_calls_per_run"]:
+                note = "Anfragen-Limit pro Lauf erreicht – Rest folgt im nächsten Lauf"
+                break
+            if calls:
+                sleep(gcfg["pause_seconds"])
+            calls += 1
+            try:
+                rows = analyzer.analyze(batch)
+            except QuotaExhausted:
+                note = "Gemini-Tageskontingent aufgebraucht – Rest folgt später"
+                break
+            except Exception as exc:  # noqa: BLE001 – Batch bleibt unmarkiert und wird erneut versucht
+                note = f"Gemini-Fehler: {exc}"[:300]
+                break
+            store.add_assessments(rows)
+            store.mark_seen(it.id for it in batch)
+            processed += len(batch)
+            added += len(rows)
+
+    status = {
+        "letzter_lauf": started,
+        "ende": now_iso(),
+        "modell": getattr(analyzer, "model", None),
+        "neue_meldungen": len(new_items),
+        "verarbeitet": processed,
+        "offen": len(new_items) - processed,
+        "neue_bewertungen": added,
+        "gemini_anfragen": calls,
+        "hinweis": note,
+        "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
+    }
+    if analyzer is not None:
+        store.save(status)
+    return status
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description="Ole – IPO- und Zukunftsfirmen-Monitor")
+    parser.add_argument("--dry-run", action="store_true", help="nur Quellen abrufen, nichts speichern")
+    parser.add_argument("--data-dir", default=str(ROOT / "data"))
+    args = parser.parse_args(argv)
+
+    cfg = load_config()
+    store = Store(args.data_dir)
+    analyzer = None
+    if not args.dry_run:
+        key = os.environ.get("GEMINI_API_KEY")
+        if not key:
+            print("GEMINI_API_KEY fehlt (im Repo unter Settings → Secrets → Actions anlegen).", file=sys.stderr)
+            return 1
+        model = os.environ.get("GEMINI_MODEL") or cfg["gemini"]["model"]
+        analyzer = GeminiAnalyzer(key, model, cfg)
+
+    status = run(cfg, store, analyzer)
+    for q in status["quellen"]:
+        mark = "OK " if q["ok"] else "FEHLER"
+        print(f"[{mark}] {q['name']}: {q['anzahl']} Meldungen {q['fehler']}")
+    print(
+        f"Neu: {status['neue_meldungen']}, verarbeitet: {status['verarbeitet']}, "
+        f"Bewertungen: {status['neue_bewertungen']}, Gemini-Anfragen: {status['gemini_anfragen']}. {status['hinweis']}"
+    )
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
