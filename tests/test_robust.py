@@ -245,3 +245,20 @@ def test_run_marks_duplicate_stories_as_seen(tmp_path):
     status = main.run(CFG, store, An(), results=[sources.SourceResult("google_news", True, 2, "", dup)], now=NOW,
                       sleep=lambda s: None, force=True, research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
     assert seen_ids == ["a"] and status["uebersprungen"] == 1 and set(store.seen) == {"a", "b"}
+
+
+def test_source_floor_keeps_status_right_even_if_model_is_vague():
+    sec = sources.Item(id="s", source="edgar_ipo", title="IPO-Antrag (S-1): Foo", text="", url="")
+    a = analyze.clean_assessment({"firma": "Foo", "ereignis": "Sonstiges", "eintrittswahrscheinlichkeit": 20}, sec, CFG, "m")
+    assert a["ereignis"] == "IPO-Antrag" and a["eintrittswahrscheinlichkeit"] == 70
+    rumor = analyze.clean_assessment({"firma": "Foo", "ereignis": "IPO-Gerücht", "eintrittswahrscheinlichkeit": 30}, sec, CFG, "m")
+    assert rumor["ereignis"] == "IPO-Antrag"
+    done = analyze.clean_assessment({"firma": "Foo", "ereignis": "IPO geplant"}, sources.Item(
+        id="n", source="nasdaq_ipo", title="IPO-Kalender (Nasdaq): Foo – Börsengang erfolgt (zu Kurs festgelegt)", text="", url=""),
+        CFG, "m")
+    assert done["ereignis"] == "Börsengang erfolgt" and done["eintrittswahrscheinlichkeit"] == 100
+    # nicht überschreiben, was höher ist oder kein IPO-Thema war
+    up = analyze.clean_assessment({"firma": "Foo", "ereignis": "Börsengang erfolgt", "eintrittswahrscheinlichkeit": 100}, sec, CFG, "m")
+    assert up["ereignis"] == "Börsengang erfolgt"
+    fin = analyze.clean_assessment({"firma": "Foo", "ereignis": "Finanzierungsrunde", "eintrittswahrscheinlichkeit": 15}, sec, CFG, "m")
+    assert fin["ereignis"] == "Finanzierungsrunde"
