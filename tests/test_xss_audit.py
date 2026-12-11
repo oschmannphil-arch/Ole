@@ -26,6 +26,7 @@ def _playwright():
 @pytest.mark.parametrize("modus", ["keep", "all"])
 def test_dashboard_fuehrt_keine_nutzlast_aus(tmp_path, modus):
     site = build_site.build(out_dir=tmp_path / "site")
+    _add_sample_agenda(site / "data.json")
     variant = tmp_path / "variant"
     xss_variant.make_variant(site, variant, keep=modus == "keep")
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(variant))
@@ -40,6 +41,31 @@ def test_dashboard_fuehrt_keine_nutzlast_aus(tmp_path, modus):
         srv.shutdown()
     assert res.returncode == 0, res.stdout + res.stderr
     assert "AUDIT OK" in res.stdout
+
+
+def _add_sample_agenda(path: Path):
+    """Termine und SEC-Meldungen zu echten Firmen ergänzen, damit der Termin-Tab und die Detail-Abschnitte mitgeprüft werden."""
+    import json
+    from datetime import date, timedelta
+
+    data = json.loads(path.read_text(encoding="utf-8"))
+    keys = [f["key"] for f in data.get("firmen", [])][:3] or ["x"]
+    soon = lambda d: (date.today() + timedelta(days=d)).isoformat()  # noqa: E731
+    data["termine"] = [
+        {"datum": soon(3), "art": "Börsengang", "titel": "Erster Handelstag erwartet", "quelle": "Nasdaq-IPO-Kalender",
+         "firma_key": keys[0], "firma": "Firma A", "url": "https://www.nasdaq.com/x", "geschaetzt": False},
+        {"datum": soon(40), "art": "Lock-up-Ende", "titel": "Haltefrist endet", "quelle": "berechnet", "firma_key": keys[-1],
+         "firma": "Firma B", "url": "", "geschaetzt": True},
+        {"datum": soon(10), "art": "Behördenfrist", "unterart": "Kommentarfrist", "titel": "Kommentarfrist: Regel",
+         "quelle": "Federal Register", "firma_key": "", "firma": "NRC", "url": "https://www.federalregister.gov/d/1",
+         "dokument": "2026-1", "geschaetzt": False}]
+    data["sec_ereignisse"] = {keys[0]: [
+        {"datum": date.today().isoformat(), "form": "4", "art": "insider", "titel": "Insider-Kauf: X", "acc": "1", "signal": "kauf",
+         "url": "https://www.sec.gov/a", "dokument": "a.xml", "details": {"insider": "X", "rolle": "CEO", "kauf_stueck": 1,
+                                                                            "kauf_usd": 1, "verkauf_stueck": 0, "verkauf_usd": 0}},
+        {"datum": date.today().isoformat(), "form": "8-K", "art": "ereignis", "titel": "Wichtige Mitteilung (8-K)", "acc": "2",
+         "url": "https://www.sec.gov/b", "dokument": "b.htm"}]}
+    path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
 
 def test_index_html_hat_nur_bekannte_tags():

@@ -108,11 +108,62 @@ sources:
       - 'data center cooling OR power equipment startup raises'
       - 'photonic OR cryogenic OR lithography startup funding'
       - 'SMR OR enrichment OR uranium company IPO'
+      - 'Y Combinator AI OR quantum OR energy startup'
+
+  # Finanzierungs-Ticker der Startup-Szene (RSS, kostenlos). Nur Meldungen mit Themenbezug (siehe filter.themen).
+  startup_news:
+    - https://techcrunch.com/category/venture/feed/
+    - https://news.crunchbase.com/feed/
+
+  # Neue Staatsaufträge, Förderungen und Kredite (USAspending.gov, ohne Schlüssel). Nur NEUE Vergaben ab dem Mindestbetrag.
+  usaspending:
+    enabled: true
+    tage: 7                 # Vergaben mit Buchung in den letzten 7 Tagen ...
+    neu_tage: 30            # ... deren Laufzeit vor höchstens 30 Tagen begonnen hat (alte Großverträge ausblenden)
+    mindestbetrag: 10000000 # ab 10 Mio. $
+    arten: [Auftrag, Förderung, Kredit]
+    begriffe:
+      - quantum
+      - artificial intelligence
+      - machine learning
+      - small modular reactor
+      - advanced reactor
+      - microreactor
+      - fusion energy
+      - HALEU
+      - uranium enrichment
+      - semiconductor
+      - supercomputer
+      - data center
+      - hydrogen
+      - critical minerals
+      - rare earth
+      - battery manufacturing
+      - grid modernization
+
+  # Amtliche Bekanntmachungen (Federal Register, ohne Schlüssel): Energieministerium, Atomaufsicht, Handelsministerium.
+  # Nur Dokumente mit einem der Begriffe. Fristen und Inkrafttreten landen im Termin-Kalender.
+  federal_register:
+    enabled: true
+    tage: 3
+    suchen:
+      - agentur: nuclear-regulatory-commission
+        begriffe: [advanced reactor, small modular, microreactor, construction permit, early site permit, fusion, Part 53, HALEU, enrichment, new reactor]
+      - agentur: energy-department
+        begriffe: [loan, quantum, artificial intelligence, AI, data center, supercomputer, advanced reactor, small modular, microreactor, fusion, HALEU, enrichment, hydrogen, critical mineral, transmission, battery, geothermal]
+      - agentur: commerce-department
+        begriffe: [CHIPS, semiconductor, export control, artificial intelligence, AI, quantum, Section 232, critical mineral, data center]
 
 # Vorfilter VOR der KI: spart Anfragen (ohne relevante neue Meldung wird gar nicht erst bewertet).
 filter:
   max_alter_tage: 10                 # ältere Meldungen (z. B. Feed-Archiv beim ersten Abruf) werden übersprungen
   nur_mit_stichwort: [truth_social, whitehouse]   # rauschige Quellen: nur Meldungen mit mindestens einem Stichwort
+  # Finanzierungs-Ticker nennen fast immer einen Geldbetrag: dort zählt nur ein echtes Thema aus dieser Liste.
+  nur_mit_thema: [startup_news]
+  themen: [AI, artificial intelligence, machine learning, LLM, GPU, quantum, nuclear, reactor, fusion, fission, uranium,
+           semiconductor, chip, photonic, laser, data center, datacenter, compute, supercomputer, grid, battery,
+           energy storage, hydrogen, geothermal, robot, autonomous, defense tech, space, satellite, rocket,
+           critical mineral, rare earth, lithium]
   stichwoerter:
     - AI
     - artificial intelligence
@@ -229,6 +280,28 @@ firmen_aliase:
   deepseek: ["deep seek", "hangzhou deepseek"]
   openai: ["open ai"]
   tsmc: ["taiwan semiconductor", "taiwan semiconductor manufacturing"]
+
+# SEC-Pflichtmeldungen der beobachteten Firmen (8-K, Insiderkäufe, 424B4, 13D ...), kostenlos und ohne KI-Anfragen.
+sec_ereignisse:
+  enabled: true
+  min_score: 60       # Firmen ab diesem Score
+  max_firmen: 40
+  alle_stunden: 3     # jede Firma höchstens so oft bei der SEC abfragen
+  max_abrufe: 20      # höchstens so viele Firmen pro Lauf
+  tage: 90            # Meldungen so lange zeigen
+  form4_max: 15       # so viele neue Insider-Meldungen pro Lauf im Detail auswerten (Kauf/Verkauf, Betrag)
+  max_je_firma: 40
+
+# Termin-Kalender: Börsengänge, Ende der Haltefrist, Quartalszahlen, Behördenfristen (ohne KI-Anfragen).
+termine:
+  enabled: true
+  lockup_tage: 180                 # übliche Haltefrist nach dem Börsengang (geschätzt)
+  quartalszahlen: true             # Termine für Quartalszahlen von Yahoo Finance
+  quartalszahlen_alle_stunden: 24
+  min_score: 60
+  max_firmen: 40
+  max_abrufe: 15                   # höchstens so viele Yahoo-Abfragen pro Lauf
+  horizont_tage: 550               # so weit in die Zukunft
 
 # Kostenlose Prüfquellen gegen veraltete IPO-Status (kein Schlüssel, keine KI-Anfragen).
 listen:

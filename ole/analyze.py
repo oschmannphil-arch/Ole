@@ -90,7 +90,11 @@ Lies Schlagzeilen genau: Formulierungen wie "set IPO record", "shares jump/soar 
 
 def system_prompt(sectors: list[str]) -> str:
     return f"""Du bist ein nüchterner Analyst für Wagniskapital und Börsengänge.
-Du bekommst eine Liste neuer Meldungen (SEC-Formulare, Weißes Haus, Posts von Donald Trump auf Truth Social, Nachrichten).
+Du bekommst eine Liste neuer Meldungen (SEC-Formulare, Weißes Haus, Posts von Donald Trump auf Truth Social, Nachrichten,
+Startup-Finanzierungsnews, neue Staatsaufträge/-förderungen/-kredite von USAspending.gov, amtliche Bekanntmachungen
+aus dem Federal Register von Energieministerium, Atomaufsicht NRC und Handelsministerium).
+Bei Staatsaufträgen ist die Firma der Empfänger ("Staatsbeteiligung/-auftrag"); große Konzerne und reine
+Beratungs-/IT-Dienstleister sind meist irrelevant, interessant sind junge Technologiefirmen.
 
 Aufgabe: Finde Meldungen über konkrete Firmen, die durch einen Börsengang (IPO), eine Neugründung,
 eine Finanzierungsrunde oder staatliche Unterstützung künftig große wirtschaftliche Bedeutung haben könnten,
@@ -189,6 +193,8 @@ def source_floor(item: Item) -> tuple[str, int] | None:
     ausdrücklich. So bleibt der Status auch bei einer ungenauen KI-Antwort richtig."""
     if item.source == "edgar_ipo":
         return "IPO-Antrag", 70
+    if item.source == "usaspending":  # Vergabe an eine Firma ist kein Politik-Signal
+        return "Staatsbeteiligung/-auftrag", 0
     if item.source == "nasdaq_ipo":
         if "Börsengang erfolgt" in item.title:
             return "Börsengang erfolgt", 100
@@ -289,6 +295,9 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
   (auch vor der bisherigen Bewertung). Ist sie "nicht verfügbar", stütze dich auf die Schlagzeilen.
 - Steht im Feld "boersennotiert_laut_sec" bzw. "boersennotiert_belegt" eine Börsennotierung, ist sie belegt:
   Widersprich ihr nicht (aktueller_stand = "Börsengang erfolgt", boersenkuerzel übernehmen).
+- "sec_meldungen" sind Pflichtmeldungen der Firma bei der SEC (amtlich, verlässlich). Insiderkäufe am Markt sind ein
+  starkes Signal, Insiderverkäufe sind oft Routine (Steuern, Vergütung). 424B4 = Börsengang zu festem Preis erfolgt.
+- "kommende_termine": nenne wichtige Termine (Quartalszahlen, Ende der Haltefrist mit möglichem Verkaufsdruck) bei "beobachten".
 - Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung.
 
 """

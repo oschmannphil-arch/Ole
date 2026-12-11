@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from . import entities, listing, registry
+from . import agenda, entities, events, listing, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
@@ -58,6 +58,14 @@ def _fetch_listings(cfg: dict, now: datetime) -> dict:
     return listing.fetch_listings(cfg, now)
 
 
+def sec_events(store, cfg: dict, listings: dict, now: datetime) -> dict:
+    return events.update(store, cfg, listings, now)
+
+
+def build_agenda(store, cfg: dict, listings: dict, now: datetime, results) -> dict:
+    return agenda.build(store, cfg, listings, now, results)
+
+
 def chunks(items: list, size: int):
     for i in range(0, len(items), size):
         yield items[i : i + size]
@@ -79,7 +87,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         now: datetime | None = None, force: bool = False, listings: dict | None = None) -> dict:
     started = now_iso()
     now = now or datetime.now(timezone.utc)
-    results = list(results if results is not None else fetch_all(cfg))
+    results = list(results if results is not None else fetch_all(cfg, now))
     # Kostenlose Prüflisten (SEC-Tickerliste, Nasdaq-IPO-Kalender): für Status-Prüfung und als zusätzliche Quelle.
     try:  # Prüflisten sind nur Zusatz: ein Ausfall (403, HTML statt JSON, Timeout, Programmfehler) stoppt nichts
         listings = listings if listings is not None else _fetch_listings(cfg, now)
@@ -173,14 +181,24 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         if book is not None:
             book.set_catch_up("analyse", bool(research_status.get("analyse_hinweis")))
 
-    freshness = {}
+    freshness, extras = {}, {}
     if analyzer is not None:
+        # SEC-Pflichtmeldungen der wichtigsten Firmen (8-K, Insider, 424B4 ...): kostenlos, ohne KI.
+        try:
+            extras["sec_ereignisse"] = sec_events(store, cfg, listings, now)
+        except Exception as exc:  # noqa: BLE001
+            extras["sec_ereignisse"] = {"ok": False, "fehler": str(exc)[:200]}
         # IPO-Status gegen kostenlose Listen prüfen, Register und Signale aktualisieren (ohne KI-Anfragen).
         try:
             registry.build(store, cfg, listings, now, results)
             freshness = registry.freshness(store, cfg, now)
         except Exception as exc:  # noqa: BLE001 – das Register darf den Lauf nie stoppen
             note = (note + " " if note else "") + f"Firmenregister-Fehler: {exc}"[:200]
+        # Termin-Kalender (Börsengänge, Haltefristen, Quartalszahlen, Behördenfristen)
+        try:
+            extras["termine"] = build_agenda(store, cfg, listings, now, results)
+        except Exception as exc:  # noqa: BLE001
+            extras["termine"] = {"ok": False, "fehler": str(exc)[:200]}
 
     status = {
         "letzter_lauf": started,
@@ -202,6 +220,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "quellen_ausfall": sorted(n for n, h in ((store.companies or {}).get("quellen_gesundheit") or {}).items()
                                   if h.get("fehler_in_folge", 0) >= 3),  # seit 3+ Läufen in Folge ausgefallen
         "listen": (store.companies or {}).get("listen", {}),
+        **extras,
         **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
     }

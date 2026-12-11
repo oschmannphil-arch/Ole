@@ -53,6 +53,14 @@ const port = process.argv[2], label = process.argv[3];
     await pg.click('#wimport'); await check('watch-import'); await pg.click('#wcopy'); await check('watch-export');
     // Politik-Signal-Zeilen mit Details-Link, Watchlist-Tab
     await pg.click('[data-tab=watch]'); await check('watch');
+    // Termin-Kalender: Filter, Watchlist, Export, Firma öffnen
+    await pg.click('[data-tab=termine]'); await check('termine');
+    for (const b of await pg.locator('[data-agart]').all()) { await b.click(); await check('termine-filter'); }
+    await pg.locator('[data-agart=""]').click();
+    await pg.click('#agwatch'); await check('termine-watch'); await pg.click('#agwatch');
+    if (await pg.locator('#agics:not([disabled])').count()) { await pg.click('#agics'); await check('termine-ics'); }
+    const ag = pg.locator('#list [data-agopen]');
+    for (let i = 0; i < Math.min(await ag.count(), 6); i++) { await ag.nth(i).click(); await pg.waitForTimeout(60); await check('termin-detail ' + i); await pg.keyboard.press('Escape'); }
     if (errs.length) { fail++; console.log(`FAIL ${label} ${w}px Konsole:`, errs.slice(0, 5)); }
     console.log(`${label} ${w}px: ${n} Zeilen, ${opened} Details geöffnet, window.__xss=${await pg.evaluate('window.__xss')}`);
     await ctx.close();

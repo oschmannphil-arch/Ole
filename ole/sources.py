@@ -25,7 +25,8 @@ BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
 DEFAULT_SEC_UA = "ole-monitor admin@example.com"
 
 # Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
-SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "whitehouse", "truth_social", "google_news", "edgar_form_d"]
+SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "usaspending", "whitehouse", "federal_register", "truth_social",
+                   "startup_news", "google_news", "edgar_form_d"]
 
 
 @dataclass
@@ -48,6 +49,7 @@ class SourceResult:
     count: int = 0
     error: str = ""
     items: list[Item] = field(default_factory=list)
+    extra: dict = field(default_factory=dict)  # Zusatzdaten einer Quelle (z. B. Fristen für den Termin-Kalender)
 
 
 def make_id(source: str, key: str) -> str:
@@ -289,14 +291,24 @@ def fetch_edgar(forms: list[str], form_d_keywords: list[str]) -> SourceResult:
 
 # ---------- alle zusammen ----------
 
-def fetch_all(cfg: dict) -> list[SourceResult]:
+def fetch_all(cfg: dict, now: datetime | None = None) -> list[SourceResult]:
+    from . import gov  # Staatsaufträge und Bundesregister (eigenes Modul)
+
     src = cfg["sources"]
-    return [
+    now = now or datetime.now(timezone.utc)
+    results = [
         fetch_edgar(src["edgar"]["forms"], src["edgar"].get("form_d_keywords", [])),
         fetch_whitehouse(src["whitehouse"]),
         fetch_truth_social(src["truth_social"].get("rss", []), src["truth_social"]["account_id"]),
         fetch_google_news(src["google_news"]["queries"]),
     ]
+    if src.get("startup_news"):  # Finanzierungs-Ticker (TechCrunch Venture, Crunchbase News)
+        results.append(_fetch_feeds("startup_news", src["startup_news"], max_text=800))
+    if (src.get("usaspending") or {}).get("enabled", False):
+        results.append(gov.fetch_usaspending(src["usaspending"], now))
+    if (src.get("federal_register") or {}).get("enabled", False):
+        results.append(gov.fetch_federal_register(src["federal_register"], now))
+    return results
 
 
 def prioritize(items: list[Item]) -> list[Item]:
@@ -340,10 +352,15 @@ def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item],
     noisy = set(fcfg.get("nur_mit_stichwort", []))
     pattern = keyword_regex(fcfg["stichwoerter"]) if noisy and fcfg.get("stichwoerter") else None
     deal = keyword_regex(fcfg.get("deal_woerter") or []) if pattern is not None and fcfg.get("deal_woerter") else None
+    # Quellen, bei denen fast jede Meldung einen Geldbetrag nennt (Finanzierungs-Ticker): nur mit echtem Themenbezug.
+    topical = set(fcfg.get("nur_mit_thema", []))
+    themes = keyword_regex(fcfg["themen"]) if topical and fcfg.get("themen") else None
     keep, skipped = [], []
     for it in items:
         age = item_age_days(it, now) if max_age else None
         if age is not None and age > max_age:
+            skipped.append(it)
+        elif themes and it.source in topical and not themes.search(f"{it.title} {it.text}"):
             skipped.append(it)
         elif pattern and it.source in noisy and not _is_signal(f"{it.title} {it.text}", pattern, deal):
             skipped.append(it)

@@ -17,6 +17,10 @@ und auf einem Dashboard (GitHub Pages) angezeigt.
 | Weißes Haus | Executive Orders, Fact Sheets, News | RSS |
 | Truth Social (Trump) | Trumps Posts | Archiv-RSS, sonst öffentliche Schnittstelle |
 | Google News | Nachrichten zu IPOs, Startups, Finanzierungen (Ersatz für X, dessen API nicht kostenlos ist) | RSS-Suche |
+| Startup-News | Finanzierungsrunden (TechCrunch Venture, Crunchbase News), nur mit Themenbezug | RSS |
+| USAspending.gov | neue Staatsaufträge, Förderungen und Kredite ab 10 Mio. $ zu KI, Quanten, Kernkraft, Chips … | offene API, ohne Schlüssel |
+| Federal Register | amtliche Bekanntmachungen von Energieministerium, Atomaufsicht (NRC), Handelsministerium (CHIPS, Exportkontrollen) | offene API, ohne Schlüssel |
+| SEC (je Firma) | Pflichtmeldungen der beobachteten Firmen: 8-K, Insiderkäufe/-verkäufe (Form 4), 424B4, Rückzug, 13D/13G | data.sec.gov, ohne KI |
 
 Ob jede Quelle funktioniert, zeigt das Dashboard oben rechts (grün/rot).
 
@@ -134,6 +138,15 @@ python -m http.server -d site         # → http://localhost:8000
 python -m pytest                      # Tests
 ```
 
+## Termin-Kalender (Tab „Termine“, ohne KI-Anfragen)
+
+- **Börsengänge:** erster Handelstag laut Nasdaq-IPO-Kalender; sonst das Ende des gemeldeten Zeitraums („Q2 2027“, geschätzt).
+- **Ende der Haltefrist (Lock-up):** üblich 180 Tage nach dem Börsengang (geschätzt; die genaue Frist steht im Prospekt).
+- **Quartalszahlen** der börsennotierten Firmen (Yahoo Finance, einmal am Tag abgefragt).
+- **Behördenfristen:** Inkrafttreten und Ende der Kommentarfrist aus dem Federal Register.
+- Filter nach Art, nur Watchlist, Export als `.ics` für Google, Apple oder Outlook. Jede Firma zeigt ihre Termine und
+  SEC-Meldungen auch in der Detailansicht; die Analyse bekommt beides als Kontext.
+
 ## Aufbau
 
 ```
@@ -144,6 +157,9 @@ ole/market.py      Kursdaten, Kennzahlen, ähnliche Muster, Entwicklung nach Bö
 ole/research.py    begründete Analyse: Auswahl der Firmen, Daten sammeln, Gemini
 ole/entities.py    Firmen unter verschiedenen Namen zusammenführen
 ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schlüssel)
+ole/gov.py         USAspending (Staatsaufträge) und Federal Register (DOE, NRC, Handelsministerium)
+ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
+ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen)
 ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
 ole/main.py        ein Lauf von Anfang bis Ende
