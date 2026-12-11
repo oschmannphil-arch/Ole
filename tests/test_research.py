@@ -184,7 +184,7 @@ def test_main_run_calls_research_when_enabled(tmp_path):
             return []
 
     called = []
-    status = main.run(CFG, Store(tmp_path), Both(), results=[], sleep=lambda s: None,
+    status = main.run(CFG, Store(tmp_path), Both(), results=[], sleep=lambda s: None, force=True,
                       research=lambda cfg, store, an, sleep: called.append(1) or {"analysen": 2, "analyse_hinweis": ""})
     assert called and status["analysen"] == 2
 

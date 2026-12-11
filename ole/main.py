@@ -111,8 +111,10 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             added += len(rows)
 
     research_status = {"analysen": 0, "analyse_hinweis": ""}
-    if analyzer is not None and not quota_gone and cfg.get("analysis", {}).get("enabled") \
-            and hasattr(analyzer, "analyze_company"):
+    acfg = cfg.get("analysis", {})
+    every = int(acfg.get("alle_stunden", 1) or 1)
+    if analyzer is not None and not quota_gone and acfg.get("enabled") and hasattr(analyzer, "analyze_company") \
+            and (force or every <= 1 or now.hour % every == 0):  # Analysen gebündelt in festen Zeitfenstern
         if calls:
             sleep(pause)
         research_status = research(cfg, store, analyzer, sleep=sleep)

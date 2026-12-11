@@ -85,11 +85,13 @@ ist sein Tageskontingent aufgebraucht oder gibt es das Modell für den Schlüsse
 das neueste Flash-Lite ein (`auto`). Die Reihenfolge steht in `config.yaml` unter `gemini.models`.
 Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell an die erste Stelle zu setzen.
 
-**Sparsam mit dem Gratis-Kontingent** (das Limit sind Anfragen pro Tag, nicht Tokens):
-- Quellen werden stündlich abgerufen, neue Meldungen aber gesammelt und alle 3 Stunden in **einer** Anfrage
-  bewertet (bis 150 Meldungen, das große Kontextfenster macht's möglich). IPO-Anträge bei der SEC und Läufe von
-  Hand werden sofort bewertet.
-- Analysen laufen gebündelt: bis zu 6 Firmen mit **2 Anfragen** (1× Google-Suche für alle, 1× Analyse für alle).
+**Sparsam mit dem Gratis-Kontingent** (das Limit sind Anfragen pro Tag, nicht Tokens). Eine Simulation von
+zwei Tagen mit dem echten Code ergibt **etwa 16–18 Gemini-Anfragen pro Tag**:
+- Quellen werden stündlich abgerufen. Neue Meldungen werden gesammelt und alle 3 Stunden in **einer** Anfrage
+  bewertet (bis 150 Meldungen, das große Kontextfenster macht's möglich): 8 Anfragen am Tag.
+  Läufe von Hand bewerten sofort. Mit `sofort_quellen: [edgar_ipo]` auch IPO-Anträge (ca. 5 Anfragen mehr).
+- Analysen laufen gebündelt alle 6 Stunden: bis zu 12 Firmen mit **2 Anfragen** (1× Google-Suche für alle,
+  1× Analyse für alle): 8–10 Anfragen am Tag. Keine Analyse ist älter als 24 Stunden.
 - Die Bewertung läuft mit niedriger Denktiefe (`thinking: bewertung: low`), Faktencheck und Analyse mit voller.
 - Ist das Tageskontingent eines Modells leer, merkt sich die App das in `data/quota.json` und fragt das Modell
   bis zum Reset (Mitternacht pazifische Zeit, 9 Uhr deutscher Winterzeit) nicht mehr. Das Dashboard zeigt oben,
