@@ -412,3 +412,27 @@ def test_run_collects_news_between_slots(tmp_path):
     status = main.run(CFG, Store(tmp_path), an, results=_results(4), sleep=lambda s: None, now=off_slot,
                       research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
     assert an.calls == 0 and status["offen"] == 4 and "gesammelt" in status["hinweis"]
+
+
+def test_failed_slot_is_caught_up_next_hour(tmp_path):
+    class Flaky(FakeAnalyzer):
+        def __init__(self):
+            super().__init__()
+            self.quota = qmod.QuotaBook({})
+
+        def analyze(self, items):
+            self.calls += 1
+            raise RuntimeError("503 überlastet")
+
+        def analyze_company(self, context):
+            raise RuntimeError("503 überlastet")
+
+    an, st = Flaky(), Store(tmp_path)
+    research_calls = []
+    research = lambda *a, **k: research_calls.append(1) or {"analysen": 0, "analyse_hinweis": "Analyse-Fehler: 503"}  # noqa: E731
+    main.run(CFG, st, an, results=_results(3), sleep=lambda s: None, research=research,
+             now=_dt(2026, 12, 11, 12, 17, tzinfo=_tz.utc))  # Zeitfenster: Bewertung und Analyse scheitern
+    assert an.quota.catch_up("bewertung") and an.quota.catch_up("analyse")
+    main.run(CFG, st, an, results=_results(3), sleep=lambda s: None, research=research,
+             now=_dt(2026, 12, 11, 13, 17, tzinfo=_tz.utc))  # außerhalb des Fensters: wird nachgeholt
+    assert an.calls == 2 and len(research_calls) == 2

@@ -463,6 +463,7 @@ class GeminiAnalyzer:
         self.exhausted: set[str] = set()  # in diesem Lauf nicht mehr nutzbar
         self.no_thinking: set[str] = set()  # Modelle, die die Denk-Einstellung ablehnen
         self.fehler: list[str] = []
+        self.details: list[str] = []  # Originaltext der Fehlermeldungen (zur Diagnose im Lauf-Log)
         self.requests = 0
 
     def resolve_chain(self) -> list[str]:
@@ -516,10 +517,12 @@ class GeminiAnalyzer:
                         self.sleep(self.retry_wait * attempt)
                         continue
                     self.fehler.append(f"{model}: überlastet")
+                    self.details.append(f"{model}: {str(exc)[:300]}")
                 except errors.ClientError as exc:
                     last = exc
                     message = str(exc)
                     if exc.code == 429:
+                        self.details.append(f"{model}: {message[:400]}")
                         info = parse_quota_error(message)
                         if search and info["search"]:
                             self.quota.block(SUCHE, info["limit"])
