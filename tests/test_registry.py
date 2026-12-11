@@ -388,3 +388,15 @@ def test_status_lists_sources_down_for_three_runs(tmp_path):
         status = main.run(CFG, store, An(), results=list(bad), now=NOW, sleep=lambda s: None, listings={},
                           research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
         assert status["quellen_ausfall"] == (["edgar"] if n == 2 else [])
+
+
+def test_registry_is_idempotent_across_runs(tmp_path):
+    rows = [row("Quantum Forge", "IPO geplant"), row("Helion Fusion", "IPO-Gerücht"), row("Exa"), row("Exa Labs")]
+    store = build(tmp_path, rows)
+    snap = json.dumps([store.assessments, store.companies["firmen"], store.companies["zuordnung"]], sort_keys=True)
+    for _ in range(3):
+        registry.build(store, CFG, listings(), NOW)
+    assert json.dumps([store.assessments, store.companies["firmen"], store.companies["zuordnung"]], sort_keys=True) == snap
+    saved = Store(tmp_path)
+    store.save({})
+    assert Store(tmp_path).companies["firmen"].keys() == store.companies["firmen"].keys() and saved is not None
