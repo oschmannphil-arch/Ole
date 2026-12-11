@@ -25,6 +25,7 @@ EVENT_TYPES = [
     "Politik-Signal",
     "Sonstiges",
 ]
+IPO_EVENTS = {"Börsengang erfolgt", "IPO-Antrag", "IPO geplant", "IPO-Gerücht"}
 ROLES = ["Hardware", "Software", "Infrastruktur", "Rohstoffe/Energieversorgung", "Anwender", "Sonstiges"]
 CONFIDENCE = ["niedrig", "mittel", "hoch"]
 CRITERIA = {
@@ -178,23 +179,51 @@ def normalize_company(name: str) -> str:
     return re.sub(r"\s+", " ", key).strip()
 
 
+# Mindeststufe und Mindest-Wahrscheinlichkeit, die schon die Quelle belegt (unabhängig von der KI-Antwort).
+_RANG = {name: n for n, name in enumerate(["Sonstiges", "Neugründung", "Finanzierungsrunde", "Staatsbeteiligung/-auftrag",
+                                           "Politik-Signal", "IPO-Gerücht", "IPO geplant", "IPO-Antrag", "Börsengang erfolgt"])}
+
+
+def source_floor(item: Item) -> tuple[str, int] | None:
+    """Was steht aufgrund der Quelle mindestens fest? S-1/F-1 = IPO-Antrag; der Nasdaq-Kalender nennt den Status
+    ausdrücklich. So bleibt der Status auch bei einer ungenauen KI-Antwort richtig."""
+    if item.source == "edgar_ipo":
+        return "IPO-Antrag", 70
+    if item.source == "nasdaq_ipo":
+        if "Börsengang erfolgt" in item.title:
+            return "Börsengang erfolgt", 100
+        if "IPO angesetzt" in item.title:
+            return "IPO geplant", 90
+        if "IPO beantragt" in item.title:
+            return "IPO-Antrag", 70
+    return None
+
+
 def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
     """Modell-Ausgabe säubern und mit Score und Quellen-Infos anreichern."""
     kriterien = {k: _clamp((raw.get("kriterien") or {}).get(k), 0, 10) for k in CRITERIA}
     sectors = [s for s in raw.get("sektoren") or [] if s in cfg["sectors"]] or ["Sonstige Technik"]
     ticker = (raw.get("boersenkuerzel") or "").strip().upper()
     firma = (raw.get("firma") or "").strip() or item.title[:80]
+    event = _pick(raw.get("ereignis", ""), EVENT_TYPES, "Sonstiges")
+    probability = _clamp(raw.get("eintrittswahrscheinlichkeit"), 0, 100)
+    floor = source_floor(item)
+    if floor:
+        if event in ("Sonstiges", "Politik-Signal") or _RANG[event] < _RANG[floor[0]] and event.startswith("IPO"):
+            event = floor[0]
+        if event == floor[0] or (event in IPO_EVENTS and floor[0] in IPO_EVENTS):
+            probability = max(probability, floor[1])
     return {
         "item_id": item.id,
         "firma": firma,
         "firma_key": canonical_key(firma) or normalize_company(firma),
-        "ereignis": _pick(raw.get("ereignis", ""), EVENT_TYPES, "Sonstiges"),
+        "ereignis": event,
         "sektoren": sectors,
         "rolle": _pick(raw.get("rolle", ""), ROLES, "Sonstiges"),
         "zusammenfassung": (raw.get("zusammenfassung") or "").strip(),
         "kriterien": kriterien,
         "score": total_score(kriterien, cfg["weights"]),
-        "eintrittswahrscheinlichkeit": _clamp(raw.get("eintrittswahrscheinlichkeit"), 0, 100),
+        "eintrittswahrscheinlichkeit": probability,
         "sicherheit": _pick(raw.get("sicherheit", ""), CONFIDENCE, "niedrig"),
         "begruendung": (raw.get("begruendung") or "").strip(),
         "risiken": (raw.get("risiken") or "").strip(),
