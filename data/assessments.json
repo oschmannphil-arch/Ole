@@ -1703,5 +1703,78 @@
   "veroeffentlicht": "Fri, 11 Dec 2026 12:00:00 GMT",
   "bewertet_am": "2026-12-11T12:05:09+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7a24ed71718519ec",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Startup Giga Energy, der modulare Rechenzentren baut, hat in einer Finanzierungsrunde 465 Millionen US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen profitiert stark vom enormen Energie- und Rechenzentrumshedarf durch KI und Bitcoin-Mining, indem es mobile Lösungen anbietet. Die hohe Finanzierungssumme unterstreicht das Investoreninteresse an flexibler Infrastruktur. Ein tatsächlicher Börsengang ist jedoch noch nicht konkret angekündigt worden.",
+  "risiken": "Abhängigkeit von Energiepreisen und regulatorischen Rahmenbedingungen für die Stromerzeugung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "OKLO"
+  ],
+  "quelle": "google_news",
+  "titel": "Modular Data Center Startup Giga Energy Raises $465 Million - Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZS15S1pkMnNsdDNKTWhOakkwQkZYSk9pcWFhblQzQ05aUEZBRnZZaWdzYTdINjhDV0lYV3NMZ09GYUhhX3pTOFFXaTd5d1dUQ0dxNHpuMGcyMWtOdzBXaEdoNGc2VnRRV2t3cDVNVTN2bm83MUtPVmNzbE13Umx5RFJZeXBuT2dyNFZXSnFWcnl3YmprZXpKSWJLUFg3OHBLV1lrUEc4MXdMR3NCZ3c?oc=5",
+  "veroeffentlicht": "Wed, 09 Dec 2026 13:00:04 GMT",
+  "bewertet_am": "2026-12-11T12:25:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b54eb7c744d0af11",
+  "firma": "LangChain",
+  "firma_key": "langchain",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "LangChain hat in einer von CapitalG geführten Series-C-Finanzierungsrunde 300 Millionen US-Dollar erhalten und erreicht eine Bewertung von 3 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 2
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "hoch",
+  "begruendung": "LangChain ist ein zentrales Entwickler-Framework für LLM-basierte Anwendungen und genießt im KI-Sektor eine hohe Relevanz. Die enorme Bewertung von 3 Milliarden Dollar zeigt das Vertrauen von Großinvestoren wie CapitalG in die Software-Infrastruktur für KI-Agenten.",
+  "risiken": "Intensiver Wettbewerb im Bereich der KI-Entwicklertools und schnelle technologische Veränderungen durch große Modell-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PATH"
+  ],
+  "quelle": "google_news",
+  "titel": "LangChain Soars to $3 Billion Valuation with $300 Million Series C Led by CapitalG - Vocal",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPalAyaU1kR3NyQ3hBNXE1bHJibXAwMHlKbHJ2NWplZjNsRTd0UGVkd2xURDhkVHBOOEhCYUEwN2JsUG0zME5GbTdXUlRUWFdNVTVZckFWT2liQUFQM1Q1SGY0RUV3T042dmxYUlJ4Ykt1V3BCbHdFR2NTVlN5NFotLWNJYWgtRzNHYXRaOUJ0OVM5SVRZcGJqWm1zamxINXlSdnJUdy1EMmItSTcy?oc=5",
+  "veroeffentlicht": "Fri, 11 Dec 2026 08:06:12 GMT",
+  "bewertet_am": "2026-12-11T12:25:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

@@ -1,18 +1,26 @@
 {
- "letzter_lauf": "2026-12-11T12:10:05+00:00",
- "ende": "2026-12-11T12:13:42+00:00",
+ "letzter_lauf": "2026-12-11T12:21:45+00:00",
+ "ende": "2026-12-11T12:27:15+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 2,
- "verarbeitet": 2,
+ "neue_meldungen": 9,
+ "verarbeitet": 9,
  "offen": 0,
- "neue_bewertungen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: Kontingent aufgebraucht",
-  "gemini-4-hydrogen: Kontingent aufgebraucht",
+  "gemini-3.5-flash-lite: Minutenlimit erreicht",
+  "gemini-4-hydrogen: Minutenlimit erreicht",
   "gemini-4-hydrogen: überlastet"
  ],
- "ki_anfragen": 1,
+ "ki_anfragen": 8,
+ "ki_kontingent": {
+  "tag": "2026-12-11",
+  "anfragen": {
+   "gemini-3.5-flash-lite": 1
+  },
+  "limits": {},
+  "gesperrt": {}
+ },
  "hinweis": "",
  "analysen": 0,
  "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später",
@@ -39,7 +47,7 @@
    "name": "google_news",
    "ok": true,
    "anzahl": 221,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+   "fehler": ""
   }
  ]
 }
