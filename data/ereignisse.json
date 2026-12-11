@@ -1,0 +1,1385 @@
+{
+ "tsmc arizona": {
+  "cik": 1046179,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Yuan Lipen (VP), 43 Aktien für 3.016 $",
+    "acc": "0001046179-26-000868",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000868/xslF345X06/wk-form4_1796816341.xml",
+    "dokument": "xslF345X06/wk-form4_1796816341.xml",
+    "details": {
+     "insider": "Yuan Lipen",
+     "rolle": "VP",
+     "kauf_stueck": 43,
+     "kauf_usd": 3016,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Yoo Chue-San (VP), 54 Aktien für 3.788 $",
+    "acc": "0001046179-26-000867",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000867/xslF345X06/wk-form4_1796816335.xml",
+    "dokument": "xslF345X06/wk-form4_1796816335.xml",
+    "details": {
+     "insider": "Yoo Chue-San",
+     "rolle": "VP",
+     "kauf_stueck": 54,
+     "kauf_usd": 3788,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Yeap Choh Fei (SVP), 58 Aktien für 4.068 $",
+    "acc": "0001046179-26-000866",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000866/xslF345X06/wk-form4_1796816328.xml",
+    "dokument": "xslF345X06/wk-form4_1796816328.xml",
+    "details": {
+     "insider": "Yeap Choh Fei",
+     "rolle": "SVP",
+     "kauf_stueck": 58,
+     "kauf_usd": 4068,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Mii Yuh-Jier (EVP and Co-COO), 74 Aktien für 5.190 $",
+    "acc": "0001046179-26-000862",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000862/xslF345X06/wk-form4_1796816273.xml",
+    "dokument": "xslF345X06/wk-form4_1796816273.xml",
+    "details": {
+     "insider": "Mii Yuh-Jier",
+     "rolle": "EVP and Co-COO",
+     "kauf_stueck": 74,
+     "kauf_usd": 5190,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Tien Bor-Zen (VP), 51 Aktien für 3.577 $",
+    "acc": "0001046179-26-000861",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000861/xslF345X06/wk-form4_1796816267.xml",
+    "dokument": "xslF345X06/wk-form4_1796816267.xml",
+    "details": {
+     "insider": "Tien Bor-Zen",
+     "rolle": "VP",
+     "kauf_stueck": 51,
+     "kauf_usd": 3577,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Wang Ying-Lang (SVP), 57 Aktien für 3.998 $",
+    "acc": "0001046179-26-000860",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000860/xslF345X06/wk-form4_1796816261.xml",
+    "dokument": "xslF345X06/wk-form4_1796816261.xml",
+    "details": {
+     "insider": "Wang Ying-Lang",
+     "rolle": "SVP",
+     "kauf_stueck": 57,
+     "kauf_usd": 3998,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Wu Shien-Yang (SVP), 58 Aktien für 4.068 $",
+    "acc": "0001046179-26-000859",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000859/xslF345X06/wk-form4_1796816255.xml",
+    "dokument": "xslF345X06/wk-form4_1796816255.xml",
+    "details": {
+     "insider": "Wu Shien-Yang",
+     "rolle": "SVP",
+     "kauf_stueck": 58,
+     "kauf_usd": 4068,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Wu Yi-Huang (VP), 42 Aktien für 2.946 $",
+    "acc": "0001046179-26-000858",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000858/xslF345X06/wk-form4_1796816250.xml",
+    "dokument": "xslF345X06/wk-form4_1796816250.xml",
+    "details": {
+     "insider": "Wu Yi-Huang",
+     "rolle": "VP",
+     "kauf_stueck": 42,
+     "kauf_usd": 2946,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Wei Che-Chia (Chairman and CEO, Aufsichtsrat), 156 Aktien für 10.942 $",
+    "acc": "0001046179-26-000857",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000857/xslF345X06/wk-form4_1796816243.xml",
+    "dokument": "xslF345X06/wk-form4_1796816243.xml",
+    "details": {
+     "insider": "Wei Che-Chia",
+     "rolle": "Chairman and CEO, Aufsichtsrat",
+     "kauf_stueck": 156,
+     "kauf_usd": 10942,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Lin Chris Horng-Dar (VP and CIO), 49 Aktien für 3.437 $",
+    "acc": "0001046179-26-000850",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000850/xslF345X06/wk-form4_1796816179.xml",
+    "dokument": "xslF345X06/wk-form4_1796816179.xml",
+    "details": {
+     "insider": "Lin Chris Horng-Dar",
+     "rolle": "VP and CIO",
+     "kauf_stueck": 49,
+     "kauf_usd": 3437,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Lu Lee-Chung (VP), 53 Aktien für 3.717 $",
+    "acc": "0001046179-26-000849",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000849/xslF345X06/wk-form4_1796816174.xml",
+    "dokument": "xslF345X06/wk-form4_1796816174.xml",
+    "details": {
+     "insider": "Lu Lee-Chung",
+     "rolle": "VP",
+     "kauf_stueck": 53,
+     "kauf_usd": 3717,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Lin Shyue-Shyh (VP), 48 Aktien für 3.367 $",
+    "acc": "0001046179-26-000848",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000848/xslF345X06/wk-form4_1796816167.xml",
+    "dokument": "xslF345X06/wk-form4_1796816167.xml",
+    "details": {
+     "insider": "Lin Shyue-Shyh",
+     "rolle": "VP",
+     "kauf_stueck": 48,
+     "kauf_usd": 3367,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Lu Chin-Sheng (VP), 39 Aktien für 2.735 $",
+    "acc": "0001046179-26-000847",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000847/xslF345X06/wk-form4_1796816160.xml",
+    "dokument": "xslF345X06/wk-form4_1796816160.xml",
+    "details": {
+     "insider": "Lu Chin-Sheng",
+     "rolle": "VP",
+     "kauf_stueck": 39,
+     "kauf_usd": 2735,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Ku Yao-Ching (VP), 49 Aktien für 3.437 $",
+    "acc": "0001046179-26-000846",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000846/xslF345X06/wk-form4_1796816153.xml",
+    "dokument": "xslF345X06/wk-form4_1796816153.xml",
+    "details": {
+     "insider": "Ku Yao-Ching",
+     "rolle": "VP",
+     "kauf_stueck": 49,
+     "kauf_usd": 3437,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Jang Syun-Ming (VP), 51 Aktien für 3.577 $",
+    "acc": "0001046179-26-000845",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000845/xslF345X06/wk-form4_1796816146.xml",
+    "dokument": "xslF345X06/wk-form4_1796816146.xml",
+    "details": {
+     "insider": "Jang Syun-Ming",
+     "rolle": "VP",
+     "kauf_stueck": 51,
+     "kauf_usd": 3577,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000844",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000844/xslF345X06/wk-form4_1796816139.xml",
+    "dokument": "xslF345X06/wk-form4_1796816139.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000836",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000836/xslF345X06/wk-form4_1796816044.xml",
+    "dokument": "xslF345X06/wk-form4_1796816044.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000835",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000835/xslF345X06/wk-form4_1796816037.xml",
+    "dokument": "xslF345X06/wk-form4_1796816037.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000834",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000834/xslF345X06/wk-form4_1796816030.xml",
+    "dokument": "xslF345X06/wk-form4_1796816030.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000833",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000833/xslF345X06/wk-form4_1796816023.xml",
+    "dokument": "xslF345X06/wk-form4_1796816023.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000832",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000832/xslF345X06/wk-form4_1796816016.xml",
+    "dokument": "xslF345X06/wk-form4_1796816016.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000831",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000831/xslF345X06/wk-form4_1796816008.xml",
+    "dokument": "xslF345X06/wk-form4_1796816008.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000824",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000824/xslF345X06/wk-form4_1796815865.xml",
+    "dokument": "xslF345X06/wk-form4_1796815865.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000823",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000823/xslF345X06/wk-form4_1796815858.xml",
+    "dokument": "xslF345X06/wk-form4_1796815858.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000822",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000822/xslF345X06/wk-form4_1796815852.xml",
+    "dokument": "xslF345X06/wk-form4_1796815852.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000821",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000821/xslF345X06/wk-form4_1796815845.xml",
+    "dokument": "xslF345X06/wk-form4_1796815845.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002115263-26-000002",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000211526326000002/xslF345X06/wk-form4_1796815710.xml",
+    "dokument": "xslF345X06/wk-form4_1796815710.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000816",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000816/xslF345X06/wk-form4_1796815680.xml",
+    "dokument": "xslF345X06/wk-form4_1796815680.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000815",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000815/xslF345X06/wk-form4_1796815433.xml",
+    "dokument": "xslF345X06/wk-form4_1796815433.xml"
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000814",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000814/xslF345X06/wk-form4_1796815185.xml",
+    "dokument": "xslF345X06/wk-form4_1796815185.xml"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002114032-26-000002",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000211403226000002/xslF345X06/wk-form4_1795172790.xml",
+    "dokument": "xslF345X06/wk-form4_1795172790.xml"
+   },
+   {
+    "datum": "2026-11-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000803",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000803/xslF345X06/wk-form4_1794999834.xml",
+    "dokument": "xslF345X06/wk-form4_1794999834.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000794",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000794/xslF345X06/wk-form4_1794310898.xml",
+    "dokument": "xslF345X06/wk-form4_1794310898.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000793",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000793/xslF345X06/wk-form4_1794310890.xml",
+    "dokument": "xslF345X06/wk-form4_1794310890.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000792",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000792/xslF345X06/wk-form4_1794310883.xml",
+    "dokument": "xslF345X06/wk-form4_1794310883.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000791",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000791/xslF345X06/wk-form4_1794310876.xml",
+    "dokument": "xslF345X06/wk-form4_1794310876.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000790",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000790/xslF345X06/wk-form4_1794310870.xml",
+    "dokument": "xslF345X06/wk-form4_1794310870.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000789",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000789/xslF345X06/wk-form4_1794310863.xml",
+    "dokument": "xslF345X06/wk-form4_1794310863.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000782",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000782/xslF345X06/wk-form4_1794310702.xml",
+    "dokument": "xslF345X06/wk-form4_1794310702.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001046179-26-000781",
+    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000781/xslF345X06/wk-form4_1794310695.xml",
+    "dokument": "xslF345X06/wk-form4_1794310695.xml"
+   }
+  ]
+ },
+ "anthropic": {
+  "cik": 2130357,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002158002-26-000003",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
+    "dokument": "xslF345X06/form4-12012026_091245.xml"
+   },
+   {
+    "datum": "2026-11-25",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft, Satzungsänderung, Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001628280-26-075973",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+    "dokument": "ant-20261119.htm"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001997244-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000199724426000005/xslF345X06/form4-11232026_101131.xml",
+    "dokument": "xslF345X06/form4-11232026_101131.xml"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001221820-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/xslF345X06/form4-11232026_101110.xml",
+    "dokument": "xslF345X06/form4-11232026_101110.xml"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002158120-26-000003",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/xslF345X06/form4-11232026_101148.xml",
+    "dokument": "xslF345X06/form4-11232026_101148.xml"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002157947-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/xslF345X06/form4-11232026_101129.xml",
+    "dokument": "xslF345X06/form4-11232026_101129.xml"
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "424B4",
+    "art": "ipo",
+    "titel": "Börsengang: endgültiger Prospekt, Preis festgelegt (424B4)",
+    "acc": "0001628280-26-074944",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+    "dokument": "anthropicpbc-424b4.htm"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001628280-26-074338",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074338/anthropicpbc-sx1ax3.htm",
+    "dokument": "anthropicpbc-sx1ax3.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001628280-26-072484",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm",
+    "dokument": "anthropicpbc-sx1ax2.htm"
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001628280-26-068676",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm",
+    "dokument": "anthropicpbc-sx1ax1.htm"
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001628280-26-067168",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm",
+    "dokument": "anthropicpbc-sx1.htm"
+   }
+  ]
+ },
+ "globalfoundries": {
+  "cik": 1709048,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000272",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000272/xslF345X06/wk-form4_1797022891.xml",
+    "dokument": "xslF345X06/wk-form4_1797022891.xml"
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-077451",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026077451/xslF345X06/wk-form4_1796419118.xml",
+    "dokument": "xslF345X06/wk-form4_1796419118.xml"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-076461",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026076461/xslF345X06/wk-form4_1796159132.xml",
+    "dokument": "xslF345X06/wk-form4_1796159132.xml"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000267",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000267/xslF345X06/wk-form4_1795208473.xml",
+    "dokument": "xslF345X06/wk-form4_1795208473.xml"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-073913",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026073913/xslF345X06/wk-form4_1794607434.xml",
+    "dokument": "xslF345X06/wk-form4_1794607434.xml"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000266",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000266/xslF345X06/wk-form4_1794262871.xml",
+    "dokument": "xslF345X06/wk-form4_1794262871.xml"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000264",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000264/xslF345X06/wk-form4_1794014462.xml",
+    "dokument": "xslF345X06/wk-form4_1794014462.xml"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-071813",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026071813/xslF345X06/wk-form4_1794006357.xml",
+    "dokument": "xslF345X06/wk-form4_1794006357.xml"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-071810",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026071810/xslF345X06/wk-form4_1794006197.xml",
+    "dokument": "xslF345X06/wk-form4_1794006197.xml"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-068581",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026068581/xslF345X06/wk-form4_1793391509.xml",
+    "dokument": "xslF345X06/wk-form4_1793391509.xml"
+   },
+   {
+    "datum": "2026-10-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-067060",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026067060/xslF345X06/wk-form4_1792786744.xml",
+    "dokument": "xslF345X06/wk-form4_1792786744.xml"
+   },
+   {
+    "datum": "2026-10-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-066161",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026066161/xslF345X06/wk-form4_1792184713.xml",
+    "dokument": "xslF345X06/wk-form4_1792184713.xml"
+   },
+   {
+    "datum": "2026-10-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-065555",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026065555/xslF345X06/wk-form4_1791579897.xml",
+    "dokument": "xslF345X06/wk-form4_1791579897.xml"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000245",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000245/xslF345X06/wk-form4_1791321048.xml",
+    "dokument": "xslF345X06/wk-form4_1791321048.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-064531",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026064531/xslF345X06/wk-form4_1790972292.xml",
+    "dokument": "xslF345X06/wk-form4_1790972292.xml"
+   },
+   {
+    "datum": "2026-09-29",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-063835",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026063835/xslF345X06/wk-form4_1790714934.xml",
+    "dokument": "xslF345X06/wk-form4_1790714934.xml"
+   },
+   {
+    "datum": "2026-09-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001709048-26-000243",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000243/xslF345X06/wk-form4_1790366939.xml",
+    "dokument": "xslF345X06/wk-form4_1790366939.xml"
+   },
+   {
+    "datum": "2026-09-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-062750",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026062750/xslF345X06/wk-form4_1789763847.xml",
+    "dokument": "xslF345X06/wk-form4_1789763847.xml"
+   }
+  ]
+ },
+ "amd": {
+  "cik": 2488,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-08",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0000002488-26-000223",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+    "dokument": "amd-20261202.htm"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Satzungsänderung",
+    "acc": "0000002488-26-000218",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm",
+    "dokument": "amd-20261118.htm"
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000215",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000215/xslF345X06/wk-form4_1795122423.xml",
+    "dokument": "xslF345X06/wk-form4_1795122423.xml"
+   },
+   {
+    "datum": "2026-11-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000213",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/xslF345X06/wk-form4_1795036763.xml",
+    "dokument": "xslF345X06/wk-form4_1795036763.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000211",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000211/xslF345X06/wk-form4_1794950949.xml",
+    "dokument": "xslF345X06/wk-form4_1794950949.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000209",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000209/xslF345X06/wk-form4_1794950650.xml",
+    "dokument": "xslF345X06/wk-form4_1794950650.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000207",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000207/xslF345X06/wk-form4_1794950524.xml",
+    "dokument": "xslF345X06/wk-form4_1794950524.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000205",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000205/xslF345X06/wk-form4_1794950405.xml",
+    "dokument": "xslF345X06/wk-form4_1794950405.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000203",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000203/xslF345X06/wk-form4_1794950257.xml",
+    "dokument": "xslF345X06/wk-form4_1794950257.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000201",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000201/xslF345X06/wk-form4_1794950130.xml",
+    "dokument": "xslF345X06/wk-form4_1794950130.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000199",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000199/xslF345X06/wk-form4_1794949930.xml",
+    "dokument": "xslF345X06/wk-form4_1794949930.xml"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000197",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/xslF345X06/wk-form4_1794870238.xml",
+    "dokument": "xslF345X06/wk-form4_1794870238.xml"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000195",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000195/xslF345X06/wk-form4_1794604681.xml",
+    "dokument": "xslF345X06/wk-form4_1794604681.xml"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000193",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000193/xslF345X06/wk-form4_1794604616.xml",
+    "dokument": "xslF345X06/wk-form4_1794604616.xml"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0000002488-26-000191",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "dokument": "amd-20260926.htm"
+   },
+   {
+    "datum": "2026-11-03",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen, Mitteilung an Investoren",
+    "acc": "0000002488-26-000188",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/amd-20261103.htm",
+    "dokument": "amd-20261103.htm"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000184",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000184/xslF345X06/wk-form4_1792441001.xml",
+    "dokument": "xslF345X06/wk-form4_1792441001.xml"
+   },
+   {
+    "datum": "2026-09-28",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Aktien ohne Registrierung verkauft",
+    "acc": "0000002488-26-000182",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
+    "dokument": "amd-20260926.htm"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000180",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000180/xslF345X06/wk-form4_1789676486.xml",
+    "dokument": "xslF345X06/wk-form4_1789676486.xml"
+   },
+   {
+    "datum": "2026-09-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000002488-26-000178",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000178/xslF345X06/wk-form4_1789417189.xml",
+    "dokument": "xslF345X06/wk-form4_1789417189.xml"
+   }
+  ]
+ },
+ "oracle": {
+  "cik": 1341439,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-08",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000129",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000127",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000127/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Hauptversammlung",
+    "acc": "0001193125-26-470351",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm",
+    "dokument": "orcl-20261118.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001193125-26-447507",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526447507/d131790d8k.htm",
+    "dokument": "d131790d8k.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001193125-26-445847",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526445847/d181425dexfilingfees.htm",
+    "dokument": "d181425dexfilingfees.htm"
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001193125-26-442729",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526442729/d181425d424b5.htm",
+    "dokument": "d181425d424b5.htm"
+   },
+   {
+    "datum": "2026-10-28",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001193125-26-435853",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526435853/d75538d8k.htm",
+    "dokument": "d75538d8k.htm"
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000125",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000125/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000123",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000123/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000121",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000121/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000119",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000119/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000117",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000117/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000116",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000116/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000113",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000113/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000111",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000111/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000109",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000109/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000107",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000107/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000105",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000105/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000103",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000103/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000101",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000101/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000099",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000096",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000096/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000094",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000094/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000092",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000092/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000090",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000090/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000088",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000088/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000086",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000086/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000084",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000084/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000083",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000083/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000082",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000082/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000081",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000081/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000080",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000080/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001341439-26-000079",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000079/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-14",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001193125-26-389753",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389753/d20034d8k.htm",
+    "dokument": "d20034d8k.htm"
+   }
+  ]
+ },
+ "intel": {
+  "cik": 50863,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000050863-26-000195",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000195/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000050863-26-000194",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000194/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0000050863-26-000191",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000191/intc-20260926.htm",
+    "dokument": "intc-20260926.htm"
+   },
+   {
+    "datum": "2026-10-29",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0000050863-26-000188",
+    "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000188/intc-20261029.htm",
+    "dokument": "intc-20261029.htm"
+   }
+  ]
+ },
+ "nuscale power": {
+  "cik": 1822966,
+  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-16",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0000905148-26-005003",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000090514826005003/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001822966-26-000091",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000091/smr-20260930.htm",
+    "dokument": "smr-20260930.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001822966-26-000089",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000182296626000089/smr-20261105.htm",
+    "dokument": "smr-20261105.htm"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0002100119-26-001663",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000210011926001663/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001922054-26-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000192205426000009/xslF345X06/wk-form4_1791230618.xml",
+    "dokument": "xslF345X06/wk-form4_1791230618.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001194751-26-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475126000006/xslF345X06/wk-form4_1790971958.xml",
+    "dokument": "xslF345X06/wk-form4_1790971958.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001197571-26-000002",
+    "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119757126000002/xslF345X06/wk-form4_1790971909.xml",
+    "dokument": "xslF345X06/wk-form4_1790971909.xml"
+   }
+  ]
+ }
+}
