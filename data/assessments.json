@@ -2396,5 +2396,131 @@
   "veroeffentlicht": "2026-12-09T19:33:01+00:00",
   "bewertet_am": "2026-12-11T12:55:45+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6009197a7e8f946b",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman Industries hat in einer neuen Finanzierungsrunde 320 Millionen US-Dollar bei einer Bewertung von 1,6 Milliarden US-Dollar eingesammelt, um von SpaceX inspirierte Kühltechnologien für KI-Rechenzentren zu kommerzialisieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen adressiert eines der größten physischen Nadelöhre der aktuellen KI-Welle: die extremen Kühlungsanforderungen großer Rechenzentren. Mit einer prominenten Finanzierungsrunde von 320 Mio. USD und einer Bewertung von 1,6 Mrd. USD hat das Unternehmen signifikante Marktbedeutung erlangt.",
+  "risiken": "Hoher Kapitalbedarf für die Skalierung der Hardware-Produktion und starke Konkurrenz im Bereich der Rechenzentrumskühlung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "EQIX"
+  ],
+  "aliase": [
+   "Karman"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries raises $320M at $1.6B valuation for SpaceX-inspired data center cooling - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMFlDR2poLWlHd2QxRi1odHR0Y19aUXJ4b0dJdlh6MFpOcDhVX3RndzFabkxRS2ttYWx6ZTlXWW94NHBId295RkxNdWJSUTNvc2plRW9iNTRMQW9nM1hvN24yNHFmcHVMdlllX2FHQmZVVVN1emFEUmJUNkRrSUNTOXZpWHFFUXR0STZsemszNzVNTVpfZ29nS1A0N2xpNFREMUhHeFF1NmFZRHc?oc=5",
+  "veroeffentlicht": "2026-12-11T16:21:12+00:00",
+  "bewertet_am": "2026-12-11T19:56:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "56ccf3dceebf6bba",
+  "firma": "Atom Computing",
+  "firma_key": "atom computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen Atom Computing hat 355 Millionen US-Dollar bei einer Bewertung von 5,9 Milliarden US-Dollar in einer neuen Finanzierungsrunde eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Atom Computing gehört zu den führenden privaten Entwicklern von Quantencomputern und erzielt mit einer Bewertung von fast 6 Milliarden USD eine erhebliche wirtschaftliche Relevanz im zukunftsweisenden Quantenmarkt.",
+  "risiken": "Der kommerzielle Durchbruch des Quantencomputings lässt weiter auf sich warten und verschlingt enorm viel Forschungskapital.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 5.9,
+  "finanzierung_mio_usd": 355.0,
+  "quelle": "google_news",
+  "titel": "Quantum firm Atom Computing raises $355m at $5.9bn valuation - Business Matters",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ja0R4bDBVUDlnVTJGdDRDY1BYX2JCcEYyd05mbmdvcUw3eEJxR0NfZWN3U1RDcHdNYkZramRfSGxJeWtIWHA2QXQydEhKVmJEZzFERE0tZTRhSHY4ZG9GU2pUNGtUMTdmUERTbkxJUzg0eHpadmtLWUk1UGw?oc=5",
+  "veroeffentlicht": "2026-12-11T15:30:00+00:00",
+  "bewertet_am": "2026-12-11T19:56:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3a00739eac290e5f",
+  "firma": "Momentive",
+  "firma_key": "momentive",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der in Strongsville ansässige Hersteller von Halbleitermaterialien Momentive hat vertraulich die Unterlagen für einen Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Als Lieferant von spezialisierten Materialien für die Halbleiterindustrie profitiert Momentive direkt vom Boom der Chipfertigung für KI und Infrastruktur. Ein vertraulicher S-1- bzw. IPO-Antrag zeigt fortgeschrittene Börsenpläne.",
+  "risiken": "Zyklizität der Halbleiterindustrie und Abhängigkeit von globalen Lieferketten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AMAT",
+   "LRCX",
+   "ENTG"
+  ],
+  "aliase": [
+   "Momentive Technologies"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Strongsville semiconductor materials maker Momentive files confidentially for IPO - Crain's Cleveland Business",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV1I0ZnBkOGJ6cWkxdXpLM1VLWmRqNk54UVJkR00yZ2hLM1hMQ1BubHM5Wng3eTYtR0JoUW9jZlZnUngzQ0ZJbkg5WmZEajVuQkR5cVdmSkM2NzNJWUp5ZDBsXzZFeDFVSVhoRHY4eDJvb21wR29WQzI3LVc1eFg5YzZmei1JUUZJWU5uQTd2RlR2VU9RbjBfeVRzYXJjNU5zbkY1NDRneFBBTGY5ZXc?oc=5",
+  "veroeffentlicht": "2026-12-11T16:45:00+00:00",
+  "bewertet_am": "2026-12-11T19:56:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
