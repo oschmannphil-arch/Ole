@@ -3,20 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d1117">
 <title>Ole · Zukunftsfirmen-Radar</title>
 <style>
   :root {
     --bg: #0d1117; --panel: #151b23; --panel2: #1b222c; --line: #2a323d;
-    --text: #e6e8eb; --muted: #8b95a3; --accent: #4cc38a; --amber: #e0a63a; --low: #6b7480;
-    --blue: #6aa8ff; --red: #f07272;
+    --text: #e6e8eb; --muted: #8b95a3; --accent: #4cc38a; --amber: #e0a63a; --low: #9aa4b2;
+    --blue: #6aa8ff; --red: #f07272; --violet: #c792ea;
     --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--text);
          font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body.lock { overflow: hidden; }
   a { color: var(--blue); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
   header { padding: 20px 28px 14px; border-bottom: 1px solid var(--line);
-           display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; }
+           display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
   h1 { margin: 0; font-size: 20px; letter-spacing: .2px; }
   h1 span { color: var(--muted); font-weight: 400; }
   .stand { color: var(--muted); font-size: 13px; }
@@ -26,62 +32,131 @@
   .src.err::before { color: var(--red); }
   main { padding: 18px 28px 40px; max-width: 1400px; margin: 0 auto; }
   .note { background: #2a2414; border: 1px solid #4d3f1c; color: #f0d79a; padding: 8px 12px;
-          border-radius: 6px; margin-bottom: 14px; font-size: 13px; }
-  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 18px; }
-  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+          border-radius: 6px; margin-bottom: 10px; font-size: 13px; }
+  .note.info { background: #12273a; border-color: #1f4466; color: #b9d8f5; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .note.info button { background: #1f4466; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; min-height: 32px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 8px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
   .kpi b { display: block; font-size: 24px; font-family: var(--mono); }
   .kpi span { color: var(--muted); font-size: 12px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 10px; }
+  h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; }
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
-          border-radius: 8px; padding: 12px 14px; cursor: pointer; }
+          border-radius: 8px; padding: 12px 14px; cursor: pointer; text-align: left; display: flex; flex-direction: column; justify-content: flex-start; width: 100%; }
   .card:hover { background: var(--panel2); }
   .card .top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
   .card .name { font-weight: 600; }
-  .card p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
-  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 26px; }
-  .tab { background: none; border: 0; color: var(--muted); padding: 8px 14px; cursor: pointer;
-         font: inherit; border-bottom: 2px solid transparent; }
+  .card p { margin: 6px 0 0; color: var(--muted); font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical; overflow: hidden; }
+  .card .meta { margin-top: 4px; font-size: 12px; color: var(--muted); }
+  .badge-new { background: var(--blue); color: #08121f; font-size: 10px; font-weight: 700; padding: 0 6px;
+               border-radius: 99px; margin-left: 6px; vertical-align: 1px; letter-spacing: .3px; }
+  .up { color: var(--accent); font-size: 12px; margin-left: 4px; } .down { color: var(--red); font-size: 12px; margin-left: 4px; }
+  /* Sektoren + Matrix */
+  details.box { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; margin-top: 10px; }
+  details.box > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+  details.box > .inner { padding: 4px 14px 14px; }
+  .sectors { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .sec { text-align: left; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer;
+         background: linear-gradient(0deg, rgba(76,195,138,var(--heat,0)) 0%, var(--panel2) 100%); }
+  .sec.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+  .sec b { display: block; } .sec span { font-size: 12px; color: var(--muted); display: block; }
+  .sec[disabled] { opacity: .45; cursor: default; }
+  .matrix { width: 100%; height: auto; max-height: 420px; display: block; }
+  .matrix circle.pt { cursor: pointer; }
+  .matrix text { fill: var(--muted); font-size: 15px; }
+  .legend .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 26px; overflow-x: auto; }
+  .tab { background: none; border: 0; color: var(--muted); padding: 10px 14px; cursor: pointer; white-space: nowrap;
+         border-bottom: 2px solid transparent; min-height: 44px; }
   .tab.on { color: var(--text); border-bottom-color: var(--accent); }
   .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 0; }
-  .filters input[type=search], .filters select { background: var(--panel); color: var(--text);
-          border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; }
-  .filters label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+  .filters input[type=search], .filters select { background: var(--panel); color: var(--text); min-height: 38px;
+          border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; max-width: 100%; }
+  .filters input[type=search] { flex: 1 1 200px; }
+  .filters select { flex: 1 1 130px; }
+  .filters label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; min-height: 38px; }
+  .filters input[type=checkbox] { width: 18px; height: 18px; }
+  .presets[hidden] { display: none; }
+  .presets { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 12px; }
+  .preset { background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; cursor: pointer; min-height: 36px; }
+  .preset[aria-pressed=true] { background: #163828; border-color: var(--accent); color: var(--accent); }
+  /* Vergleich + Watchlist-Werkzeuge */
+  .tray { position: fixed; left: 0; right: 0; bottom: 0; background: #12273a; border-top: 1px solid #1f4466; padding: 8px 12px;
+          display: flex; gap: 8px; align-items: center; flex-wrap: wrap; z-index: 20; }
+  .tray[hidden] { display: none; }
+  .tray span { flex: 1 1 140px; font-size: 13px; }
+  .btn { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; min-height: 40px; }
+  .btn.primary { background: #163828; border-color: var(--accent); color: var(--accent); }
+  .btn[disabled] { opacity: .45; cursor: default; }
+  #cmp { position: fixed; inset: 0; background: var(--bg); z-index: 40; overflow-y: auto; padding: 14px 12px 60px; visibility: hidden; }
+  #cmp.open { visibility: visible; }
+  #cmp .inner { max-width: 900px; margin: 0 auto; }
+  #cmp h3 { margin: 4px 44px 10px 0; font-size: 18px; }
+  #cmp .close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 26px; width: 44px; height: 44px; cursor: pointer; }
+  table.cmp { table-layout: fixed; }
+  table.cmp th, table.cmp td { padding: 6px 5px; vertical-align: top; font-size: 13px; overflow-wrap: break-word; hyphens: auto; }
+  table.cmp th:first-child, table.cmp td:first-child { width: 28%; color: var(--muted); font-weight: 400; font-size: 12px; }
+  table.cmp thead th { color: var(--text); font-size: 14px; white-space: normal; }
+  table.cmp select { width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px; font-size: 12px; margin-top: 4px; min-height: 36px; }
+  table.cmp tr.sec td { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .8px; padding-top: 14px; border-bottom: 1px solid var(--line); }
+  table.cmp td.win { color: var(--accent); font-weight: 700; }
+  .cmpbar { height: 5px; background: #2a2f36; border-radius: 3px; margin-top: 3px; overflow: hidden; } .cmpbar i { display: block; height: 100%; background: var(--blue); }
+  td.win .cmpbar i { background: var(--accent); }
+  .wtools textarea { width: 100%; min-height: 70px; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 8px; font: 12px var(--mono); }
+  .wtools .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+  .wmsg { font-size: 13px; min-height: 20px; }
+  .tablewrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; }
   th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px;
-       border-bottom: 1px solid var(--line); cursor: pointer; white-space: nowrap; user-select: none; }
+       border-bottom: 1px solid var(--line); white-space: nowrap; user-select: none; }
+  th[data-sort] { cursor: pointer; } th[data-sort]:hover { color: var(--text); }
   td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
   tbody tr { cursor: pointer; }
   tbody tr:hover { background: var(--panel); }
+  tbody tr.fresh td:first-child { box-shadow: 3px 0 0 var(--blue) inset; }
+  .namebtn { background: none; border: 0; padding: 0; text-align: left; font-weight: 700; cursor: pointer; }
+  .sub { display: none; color: var(--muted); font-size: 12px; }
   .score { display: inline-block; min-width: 38px; text-align: center; font-family: var(--mono); font-weight: 700;
            border-radius: 5px; padding: 2px 6px; background: #2a2f36; color: var(--low); }
   .score.hi { background: #163828; color: var(--accent); }
   .score.mid { background: #3a2f16; color: var(--amber); }
   .chip { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px;
           background: var(--panel2); border: 1px solid var(--line); margin: 1px 2px 1px 0; }
+  .chip.ph-Börse { color: var(--accent); border-color: #25583f; } .chip.ph-IPO-Pipeline { color: var(--amber); border-color: #5c4a1f; }
+  .chip.ph-Frühphase { color: var(--violet); border-color: #4b3a63; } .chip.ph-Staat { color: var(--blue); border-color: #264766; }
   .ticker { font-family: var(--mono); color: var(--muted); font-size: 12px; margin-left: 6px; }
   .bar { width: 70px; height: 6px; background: #2a2f36; border-radius: 3px; display: inline-block;
          vertical-align: middle; margin-right: 6px; overflow: hidden; }
   .bar i { display: block; height: 100%; background: var(--blue); }
   .muted { color: var(--muted); }
-  .star { background: none; border: 0; color: var(--low); font-size: 16px; cursor: pointer; padding: 0 4px; }
+  .star { background: none; border: 0; color: var(--low); font-size: 18px; cursor: pointer; padding: 0 6px;
+          min-width: 36px; min-height: 36px; }
   .star.on { color: var(--amber); }
-  .empty { padding: 40px; text-align: center; color: var(--muted); }
+  .more { display: block; margin: 14px auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+          padding: 10px 20px; cursor: pointer; min-height: 44px; }
+  .empty { padding: 40px 10px; text-align: center; color: var(--muted); }
   /* Detail */
   .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: none; }
   .overlay.open { display: block; }
   aside { position: fixed; top: 0; right: 0; height: 100%; width: min(620px, 100%); background: var(--panel);
-          border-left: 1px solid var(--line); padding: 22px 26px 40px; overflow-y: auto;
-          transform: translateX(100%); transition: transform .2s; }
-  aside.open { transform: none; }
-  aside h3 { margin: 0 30px 4px 0; font-size: 20px; }
+          border-left: 1px solid var(--line); padding: 22px 26px 40px; overflow-y: auto; overscroll-behavior: contain;
+          transform: translateX(100%); transition: transform .2s; visibility: hidden; }
+  aside.open { transform: none; visibility: visible; }
+  aside h3 { margin: 0 40px 4px 0; font-size: 20px; }
   aside h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 20px 0 6px; }
-  aside .close { position: absolute; top: 14px; right: 16px; background: none; border: 0; color: var(--muted);
-                 font-size: 22px; cursor: pointer; }
+  aside .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted);
+                 font-size: 26px; cursor: pointer; width: 44px; height: 44px; }
   .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
   .fact { background: var(--panel2); border-radius: 6px; padding: 8px 10px; }
   .fact b { display: block; font-size: 18px; font-family: var(--mono); }
   .fact span { font-size: 12px; color: var(--muted); }
+  .peer { cursor: pointer; font-size: 13px; padding: 5px 12px; min-height: 32px; }
+  .peer b { color: var(--accent); margin-left: 4px; }
+  .timeline { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .timeline b { color: var(--text); font-weight: 600; }
+  .stale { background: #2a2414; border: 1px solid #4d3f1c; color: #f0d79a; padding: 6px 10px; border-radius: 6px; font-size: 12.5px; margin: 8px 0; }
   .crit { display: grid; grid-template-columns: 1fr 120px 28px; gap: 8px; align-items: center; font-size: 13px; margin: 4px 0; }
   .crit .bar { width: 120px; }
   .crit .bar i { background: var(--accent); }
@@ -103,18 +178,33 @@
   .news li { margin: 4px 0; }
   .vchip { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; vertical-align: 1px; }
   .small { font-size: 12px; }
+  .scroll-x { overflow-x: auto; }
   footer { color: var(--muted); font-size: 12px; text-align: center; padding: 20px; border-top: 1px solid var(--line); }
   @media (max-width: 760px) {
-    header, main { padding-left: 14px; padding-right: 14px; }
+    header, main { padding-left: 12px; padding-right: 12px; }
+    header { padding-top: 14px; }
     .hide-sm { display: none; }
+    .sub { display: block; }
     .facts { grid-template-columns: 1fr 1fr; }
+    .kpis { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .kpi { padding: 8px 10px; } .kpi b { font-size: 20px; } .kpi span { font-size: 11px; line-height: 1.2; display: block; }
+    aside { padding: 18px 14px 40px; }
+    td, th { padding-left: 4px; padding-right: 4px; }
+    .crit { grid-template-columns: 1fr 70px 24px; } .crit .bar { width: 70px; }
+    .sources { margin-left: 0; }
+    .filters select { flex: 1 1 calc(50% - 10px); min-width: 0; }
+    .cards { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 8px; padding-bottom: 6px; }
+    .cards > .card { flex: 0 0 82%; scroll-snap-align: start; }
+    .cards > .muted { flex: 1; }
   }
+  body.tray-on main { padding-bottom: 90px; }
+  @media (prefers-reduced-motion: reduce) { aside { transition: none; } }
 </style>
 </head>
 <body>
 <header>
   <h1>Ole <span>· Zukunftsfirmen-Radar</span></h1>
-  <div class="stand" id="stand">lädt …</div>
+  <div class="stand" id="stand" role="status">lädt …</div>
   <div class="sources" id="sources"></div>
 </header>
 
@@ -122,31 +212,90 @@
   <div id="note"></div>
   <div class="kpis" id="kpis"></div>
 
-  <h2>Neu &amp; Top (letzte 7 Tage)</h2>
+  <h2>Radar <small>· beste Chancen der letzten 7 Tage (Potenzial × Wahrscheinlichkeit)</small></h2>
   <div class="cards" id="topcards"></div>
+  <details class="box">
+    <summary>So lese ich die Zahlen</summary>
+    <div class="inner small muted">
+      <p><b>Score (0–100)</b>: wie groß das Zukunftspotenzial ist, aus sechs gewichteten Kriterien (Markt, Technologie, Rolle in der Lieferkette, Team, Finanzen, Staat).</p>
+      <p><b>Wahrscheinlichkeit</b>: wie wahrscheinlich das Potenzial eintritt (bei Finanzierungsrunden: Börsengang innerhalb von 3 Jahren).</p>
+      <p><b>Chancen-Wert</b>: Score × Wahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der KI (mittel ×0,85, niedrig ×0,65). Er sortiert „groß und wahrscheinlich“ nach oben.</p>
+      <p><b>Phase</b>: Frühphase (Finanzierung, noch nicht an der Börse) · IPO-Pipeline (Börsengang beantragt, geplant oder Gerücht) · Börse · Staat.</p>
+      <p><b>NEU / ▲</b>: seit deinem letzten Besuch neu bewertet bzw. Score gestiegen. <b>✓</b>: mehrere unabhängige Meldungen bestätigen die Firma.</p>
+    </div>
+  </details>
 
-  <div class="tabs">
-    <button class="tab on" data-tab="firmen">Firmen</button>
-    <button class="tab" data-tab="watch">Watchlist</button>
-    <button class="tab" data-tab="politik">Politik-Signale</button>
+  <details class="box" id="secbox">
+    <summary>Sektoren im Überblick</summary>
+    <div class="inner"><div class="sectors" id="sectors"></div></div>
+  </details>
+  <details class="box" id="matrixbox">
+    <summary>Potenzial-Matrix: wie groß und wie wahrscheinlich?</summary>
+    <div class="inner">
+      <div class="muted small">Jeder Punkt ist eine Firma. Oben rechts liegen die Fälle mit hohem Potenzial UND hoher Eintrittswahrscheinlichkeit. Antippen öffnet die Firma.</div>
+      <div id="matrix"></div>
+    </div>
+  </details>
+
+  <div class="tabs" role="tablist">
+    <button class="tab on" role="tab" aria-selected="true" data-tab="firmen">Firmen</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="ipo">IPO-Pipeline</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="watch">Watchlist</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="politik">Politik-Signale</button>
   </div>
 
+  <div class="presets" id="presets" role="group" aria-label="Schnellfilter">
+    <button class="preset" data-preset="frueh" aria-pressed="false" title="Noch nicht an der Börse (Frühphase oder IPO-Pipeline), Chancen-Wert ab 60, Meldung aus den letzten 7 Tagen">Früh &amp; stark</button>
+    <button class="preset" data-preset="sicher" aria-pressed="false" title="Mehrere unabhängige Meldungen oder hohe Sicherheit der Einschätzung, Chancen-Wert ab 60">Gut belegt</button>
+    <button class="preset" data-preset="steigt" aria-pressed="false" title="Score seit der vorigen Meldung gestiegen">Score steigt</button>
+  </div>
   <div class="filters" id="filters">
-    <input type="search" id="q" placeholder="Firma, Ticker, Stichwort …">
-    <select id="sektor"><option value="">Alle Sektoren</option></select>
-    <select id="ereignis"><option value="">Alle Ereignisse</option></select>
-    <label>Score ≥ <input type="range" id="minscore" min="0" max="100" step="5" value="0"> <b id="minscoreval">0</b></label>
+    <input type="search" id="q" placeholder="Firma, Ticker, Stichwort …" aria-label="Suche">
+    <select id="sektor" aria-label="Sektor"><option value="">Alle Sektoren</option></select>
+    <select id="ereignis" aria-label="Ereignis"><option value="">Alle Ereignisse</option></select>
+    <select id="phase" aria-label="Phase"><option value="">Alle Phasen</option></select>
+    <select id="sort" aria-label="Sortierung">
+      <option value="chance">Chancen-Wert</option>
+      <option value="score">Score</option>
+      <option value="prob">Wahrscheinlichkeit</option>
+      <option value="neu">Neueste Meldung</option>
+      <option value="trend">Score-Anstieg</option>
+      <option value="name">Name A–Z</option>
+    </select>
+    <label>Score ≥ <input type="range" id="minscore" min="0" max="100" step="5" value="0" aria-label="Mindest-Score"> <b id="minscoreval">0</b></label>
     <label><input type="checkbox" id="onlytop"> nur Top</label>
+    <label id="newlabel" hidden><input type="checkbox" id="onlynew"> nur Neues</label>
   </div>
+
+  <details class="box wtools" id="watchtools" hidden>
+    <summary>Watchlist sichern oder übertragen (Export / Import)</summary>
+    <div class="inner">
+      <div class="muted small">Die Watchlist liegt nur in diesem Browser. Mit dem Code kannst du sie sichern oder auf ein anderes Gerät übertragen.</div>
+      <div class="row">
+        <button class="btn" id="wcopy">Code kopieren</button>
+        <button class="btn" id="wdownload">Als Datei speichern</button>
+      </div>
+      <label for="wcode" class="muted small">Code oder JSON einfügen, dann importieren:</label>
+      <textarea id="wcode" spellcheck="false" autocomplete="off" aria-describedby="wmsg"></textarea>
+      <div class="row">
+        <button class="btn primary" id="wimport">Importieren (zusammenführen)</button>
+        <label class="btn" for="wfile">Datei wählen …</label><input type="file" id="wfile" accept=".json,application/json,text/plain" hidden>
+      </div>
+      <div class="wmsg" id="wmsg" role="status" aria-live="polite"></div>
+    </div>
+  </details>
 
   <div id="list"></div>
 </main>
 
+<div class="tray" id="tray" hidden role="region" aria-label="Vergleich"></div>
+<section id="cmp" role="dialog" aria-modal="true" aria-label="Firmenvergleich" aria-hidden="true" inert></section>
 <div class="overlay" id="overlay"></div>
-<aside id="detail" aria-hidden="true"></aside>
+<aside id="detail" role="dialog" aria-modal="true" aria-label="Details" aria-hidden="true" inert></aside>
 
 <footer>
-  Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen (Gemini) auf Basis öffentlicher Meldungen und können falsch sein.
+  Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen auf Basis öffentlicher Meldungen und können falsch sein.
+  Der Chancen-Wert ist Score × Eintrittswahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der Einschätzung.
 </footer>
 
 <script>
@@ -155,17 +304,39 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "";
 const fmtDate = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleString("de-DE", {dateStyle: "medium", timeStyle: "short"}); };
 const fmtDay = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleDateString("de-DE", {dateStyle: "medium"}); };
+function ago(iso) {
+  const t = new Date(iso).getTime();
+  if (isNaN(t)) return "";
+  const m = Math.max(0, Math.round((Date.now() - t) / 6e4));
+  if (m < 2) return "gerade eben";
+  if (m < 60) return `vor ${m} Min.`;
+  const h = Math.round(m / 60);
+  if (h < 36) return `vor ${h} Std.`;
+  const d = Math.round(h / 24);
+  return `vor ${d} Tg.`;
+}
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch { /* privater Modus */ } },
+};
 const CONF = {niedrig: 0, mittel: 1, hoch: 2};
 const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_form_d: "SEC (Form D)",
   whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News"};
+const PHASE_HINT = {"Börse": "bereits börsennotiert", "IPO-Pipeline": "Börsengang beantragt, geplant oder gerüchteweise",
+  "Frühphase": "Finanzierungsrunde oder Neugründung, noch nicht an der Börse", "Staat": "Staatsbeteiligung oder Staatsauftrag", "Sonstige": "keine klare Phase"};
+const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea", "Staat": "#6aa8ff", "Sonstige": "#8b95a3"};
+const PAGE = 60;
 
-let DATA = null, COMPANIES = [], POLICY = [], tab = "firmen", sortKey = "score", sortDir = -1;
-let watch = new Set(JSON.parse(localStorage.getItem("ole-watch") || "[]"));
+let DATA = null, COMPANIES = [], POLICY = [], tab = "firmen", sortKey = "chance", sortDir = -1, shown = PAGE;
+let preset = "", prevVisit = 0, loadedAt = 0, wired = false, pushedHash = false;
+let watch = new Set();
+try { watch = new Set(JSON.parse(store.get("ole-watch", "[]"))); } catch { watch = new Set(); }
 
 function scoreClass(s) { return s >= 75 ? "hi" : s >= 50 ? "mid" : ""; }
+const chanceClass = (v) => v >= 65 ? "hi" : v >= 45 ? "mid" : "";
 function isTop(a) { return a.score >= DATA.top.min_score && CONF[a.sicherheit] >= CONF[DATA.top.min_confidence]; }
 
-function group(rows) {
+function group(rows, firmen) {
   const by = new Map();
   for (const a of rows) {
     if (a.ereignis === "Politik-Signal") continue;
@@ -173,6 +344,7 @@ function group(rows) {
     if (!by.has(key)) by.set(key, []);
     by.get(key).push(a);
   }
+  const meta = new Map((firmen || []).map((f) => [f.key, f]));
   return [...by.entries()].map(([key, list]) => {
     list.sort((x, y) => x.bewertet_am.localeCompare(y.bewertet_am));
     let latest = list[list.length - 1];
@@ -182,21 +354,49 @@ function group(rows) {
       latest = {...latest, ereignis: an.aktueller_stand || latest.ereignis,
                 boersenkuerzel: latest.boersenkuerzel || an.boersenkuerzel || "", standAusAnalyse: !!an.aktueller_stand};
     }
-    return {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))]};
+    const m = meta.get(key) || {};
+    const chance = m.chancen_wert ?? Math.round(latest.score * latest.eintrittswahrscheinlichkeit / 100);
+    const c = {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))],
+      m: {chance, phase: m.phase || "Sonstige", neueste: m.neueste_meldung || latest.bewertet_am,
+          erste: m.erste_meldung || list[0].bewertet_am, ersteBew: m.erste_bewertung || list[0].bewertet_am,
+          quellen: m.quellen || 1, bestaetigt: !!m.bestaetigt, trend: m.score_trend || 0}};
+    c.text = (latest.firma + " " + latest.boersenkuerzel + " " + latest.zusammenfassung + " " + list.map((h) => h.titel).join(" ")).toLowerCase();
+    return c;
   });
 }
 
-async function init() {
-  try {
-    DATA = await (await fetch("data.json", {cache: "no-store"})).json();
-  } catch (e) {
-    $("#list").innerHTML = `<div class="empty">data.json konnte nicht geladen werden.</div>`;
-    return;
-  }
-  COMPANIES = group(DATA.bewertungen);
+const isNew = (c) => prevVisit > 0 && new Date(c.m.ersteBew).getTime() > prevVisit;
+const isUp = (c) => prevVisit > 0 && c.m.trend > 0 && new Date(c.latest.bewertet_am).getTime() > prevVisit && !isNew(c);
+
+function visitInit() {
+  const now = Date.now();
+  let cur = +store.get("ole-visit-cur", 0), prev = +store.get("ole-visit-prev", 0);
+  if (cur && now - cur > 30 * 60e3) { prev = cur; store.set("ole-visit-prev", String(prev)); }  // neue Sitzung nach 30 Min. Pause
+  store.set("ole-visit-cur", String(now));
+  return prev;
+}
+
+async function loadData() {
+  const r = await fetch("data.json", {cache: "no-store"});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  DATA = await r.json();
+  DATA.bewertungen = DATA.bewertungen || [];
+  loadedAt = Date.now();
+  COMPANIES = group(DATA.bewertungen, DATA.firmen);
   POLICY = DATA.bewertungen.filter((a) => a.ereignis === "Politik-Signal")
                            .sort((x, y) => y.bewertet_am.localeCompare(x.bewertet_am));
-  renderHeader(); renderKpis(); renderTop(); fillFilters(); renderList();
+}
+
+async function init() {
+  prevVisit = visitInit();
+  try { await loadData(); }
+  catch (e) { $("#list").innerHTML = `<div class="empty">data.json konnte nicht geladen werden. Bitte Seite neu laden.</div>`; return; }
+  fillFilters(); renderAll();
+  openFromHash();
+}
+
+function renderAll() {
+  renderHeader(); renderKpis(); renderTop(); renderSectors(); renderMatrix(); renderList();
 }
 
 function renderHeader() {
@@ -205,64 +405,167 @@ function renderHeader() {
   const heute = Object.values(kk.anfragen || {}).reduce((a, b) => a + b, 0);
   const gesperrt = Object.entries(kk.gesperrt || {}).map(([m, t]) => `${m}: Kontingent leer bis ${fmtDate(t)}`);
   $("#stand").textContent = st.letzter_lauf
-    ? `Letzter Lauf: ${fmtDate(st.letzter_lauf)}${st.modell ? " · " + st.modell : ""} · KI heute: ${heute} Anfragen${gesperrt.length ? " ⚠" : ""}`
+    ? `Letzter Lauf: ${ago(st.letzter_lauf)} (${fmtDate(st.letzter_lauf)}) · KI heute: ${heute} ${heute === 1 ? "Anfrage" : "Anfragen"}${gesperrt.length ? " ⚠" : ""}`
     : "Noch kein Lauf";
-  $("#stand").title = [
+  $("#stand").title = [st.modell ? "Modell: " + st.modell : "",
     ...Object.entries(kk.anfragen || {}).map(([m, n]) => `${m}: ${n} Anfragen heute`),
     ...gesperrt, ...(st.modell_fehler || []), st.hinweis || "", st.analyse_hinweis || "",
   ].filter(Boolean).join("\n");
   $("#sources").innerHTML = (st.quellen || []).map((q) =>
     `<span class="src ${q.ok ? "" : "err"}" title="${esc(q.fehler || q.anzahl + " Meldungen")}">${esc(SOURCE_NAMES[q.name] || q.name)} · ${q.anzahl}</span>`).join("");
   const notes = [];
+  const stale = st.letzter_lauf ? (Date.now() - new Date(st.letzter_lauf)) / 36e5 : 0;
+  if (stale > 4) notes.push(`Achtung: Der letzte Lauf ist ${Math.round(stale)} Std. her (normal: stündlich). Die Daten könnten veraltet sein.`);
   if (st.hinweis) notes.push(esc(st.hinweis));
   const broken = (st.quellen || []).filter((q) => !q.ok);
-  if (broken.length) notes.push("Quelle nicht erreichbar: " + broken.map((q) => esc(SOURCE_NAMES[q.name] || q.name)).join(", ") + " (Details: Maus über die rote Markierung).");
-  $("#note").innerHTML = notes.length ? `<div class="note">${notes.join("<br>")}</div>` : "";
+  if (broken.length) notes.push("Quelle nicht erreichbar: " + broken.map((q) => esc(SOURCE_NAMES[q.name] || q.name)).join(", ") + " (Details: Maus über die rote Markierung oder lange tippen).");
+  let html = notes.length ? `<div class="note">${notes.join("<br>")}</div>` : "";
+  if (prevVisit > 0) {
+    const nNew = COMPANIES.filter(isNew).length, nUp = COMPANIES.filter(isUp).length;
+    const nWatch = COMPANIES.filter((c) => watch.has(c.key) && new Date(c.m.neueste).getTime() > prevVisit).length;
+    if (nNew || nUp || nWatch) html += `<div class="note info"><span>Seit deinem letzten Besuch (${ago(new Date(prevVisit).toISOString())}): <b>${nNew}</b> neue Firmen, <b>${nUp}</b> mit gestiegenem Score${watch.size ? `, <b>${nWatch}</b> ${nWatch === 1 ? "Watchlist-Firma" : "Watchlist-Firmen"} mit neuer Meldung` : ""}.</span>
+      <button id="shownew">Nur Neues zeigen</button></div>`;
+  }
+  $("#note").innerHTML = html;
+  const sn = $("#shownew");
+  if (sn) sn.onclick = () => { $("#onlynew").checked = true; setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"}); };
+  $("#newlabel").hidden = prevVisit <= 0;
 }
 
 function renderKpis() {
-  const weekAgo = Date.now() - 7 * 864e5, dayAgo = Date.now() - 864e5;
+  const dayAgo = Date.now() - 864e5;
   const recent = DATA.bewertungen.filter((a) => new Date(a.bewertet_am) >= dayAgo).length;
   const tops = COMPANIES.filter((c) => isTop(c.latest)).length;
-  const ipos = COMPANIES.filter((c) => c.latest.ereignis === "IPO-Antrag" && new Date(c.latest.bewertet_am) >= weekAgo).length;
-  const k = [[COMPANIES.length, "Firmen bewertet"], [tops, "Top-Treffer"], [recent, "Bewertungen (24 h)"],
-             [ipos, "IPO-Anträge (7 Tage)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
+  const ipos = COMPANIES.filter((c) => c.m.phase === "IPO-Pipeline").length;
+  const k = [[COMPANIES.length, "Firmen beobachtet"], [tops, "Top-Treffer"], [ipos, "in der IPO-Pipeline"],
+             [recent, "Bewertungen (24 h)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
   $("#kpis").innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+}
+
+function badges(c) {
+  return (isNew(c) ? `<span class="badge-new">NEU</span>` : "") +
+    (c.m.trend > 0 ? `<span class="up" title="Score seit der vorigen Meldung gestiegen">▲${c.m.trend}</span>` : c.m.trend < 0 ? `<span class="down" title="Score gesunken">▼${-c.m.trend}</span>` : "");
 }
 
 function renderTop() {
   const weekAgo = Date.now() - 7 * 864e5;
-  const list = COMPANIES.filter((c) => isTop(c.latest) && new Date(c.latest.bewertet_am) >= weekAgo)
-                        .sort((a, b) => b.latest.score - a.latest.score).slice(0, 8);
+  let list = COMPANIES.filter((c) => new Date(c.m.neueste) >= weekAgo);
+  list = list.sort((a, b) => b.m.chance - a.m.chance).slice(0, 8);
   $("#topcards").innerHTML = list.length ? list.map((c) => `
-    <div class="card" data-key="${esc(c.key)}">
-      <div class="top"><span class="name">${esc(c.latest.firma)}</span><span class="score hi">${c.latest.score}</span></div>
-      <div>${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
+    <button class="card" data-key="${esc(c.key)}" style="border-left-color:${PHASE_COLOR[c.m.phase] || "#4cc38a"}">
+      <div class="top"><span class="name">${esc(c.latest.firma)}${badges(c)}</span>
+        <span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert: Score × Wahrscheinlichkeit × Sicherheit">${c.m.chance}</span></div>
+      <div>${phaseChip(c.m.phase)}${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
+      <div class="meta">Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} % wahrscheinlich · Meldung ${ago(c.m.neueste)}${c.m.bestaetigt ? " · mehrfach bestätigt" : ""}</div>
       <p>${esc(c.latest.zusammenfassung)}</p>
-    </div>`).join("") : `<div class="muted">Diese Woche noch keine Top-Treffer.</div>`;
-  document.querySelectorAll("#topcards .card").forEach((el) => el.onclick = () => openCompany(el.dataset.key));
+    </button>`).join("") : `<div class="muted">In den letzten 7 Tagen gab es keine neuen Meldungen zu beobachteten Firmen.</div>`;
 }
 
 function chips(list) { return (list || []).map((s) => `<span class="chip">${esc(s)}</span>`).join(""); }
+function phaseChip(p) { if (p === "Sonstige") return ""; return `<span class="chip ph-${esc(p)}" title="${esc(PHASE_HINT[p] || "")}">${esc(p)}</span>`; }
+
+function renderSectors() {
+  const max = Math.max(1, ...(DATA.sektor_uebersicht || []).map((s) => s.schnitt_chance));
+  const cur = $("#sektor").value;
+  $("#sectors").innerHTML = (DATA.sektor_uebersicht || []).map((s) => `
+    <button class="sec ${cur === s.sektor ? "on" : ""}" data-sek="${esc(s.sektor)}" ${s.anzahl ? "" : "disabled"} style="--heat:${(s.schnitt_chance / max * .35).toFixed(2)}"
+      title="Ø Chancen-Wert ${s.schnitt_chance}">
+      <b>${esc(s.sektor)}</b><span>${s.anzahl} Firmen · Ø Score ${s.schnitt_score}</span>
+      <span>${s.beste ? "Top: " + esc(s.beste) : "–"}</span></button>`).join("");
+}
+
+function renderMatrix() {
+  const pts = COMPANIES;
+  if (!pts.length) { $("#matrix").innerHTML = `<div class="empty">Noch keine Daten.</div>`; return; }
+  const W = 600, H = 360, L = 40, B = 40, T = 24, R = 10;
+  const xs = pts.map((c) => c.latest.eintrittswahrscheinlichkeit), ys = pts.map((c) => c.latest.score);
+  const x0 = Math.max(0, Math.floor((Math.min(...xs) - 5) / 10) * 10), y0 = Math.max(0, Math.floor((Math.min(...ys) - 5) / 10) * 10);
+  const X = (v) => L + (v - x0) / Math.max(1, 100 - x0) * (W - L - R), Y = (v) => H - B - (v - y0) / Math.max(1, 100 - y0) * (H - B - T);
+  const mx = X(60), my = Y(DATA.top.min_score);
+  const grid = [];
+  for (let v = Math.ceil(x0 / 20) * 20; v <= 100; v += 20) grid.push(`<text x="${X(v)}" y="${H - 22}" text-anchor="middle">${v} %</text>`);
+  for (let v = Math.ceil(y0 / 10) * 10; v <= 100; v += 10) grid.push(`<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f2630"/><text x="${L - 4}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`);
+  const dots = [...pts].sort((a, b) => a.m.chance - b.m.chance).map((c) => {
+    const col = PHASE_COLOR[c.m.phase] || "#8b95a3";
+    return `<circle class="pt" data-key="${esc(c.key)}" cx="${X(c.latest.eintrittswahrscheinlichkeit).toFixed(1)}" cy="${Y(c.latest.score).toFixed(1)}" r="${(4 + c.m.chance / 25).toFixed(1)}"
+      fill="${col}" fill-opacity=".55" stroke="${col}" tabindex="0" role="button" aria-label="${esc(c.latest.firma)}: Score ${c.latest.score}, Wahrscheinlichkeit ${c.latest.eintrittswahrscheinlichkeit} Prozent"><title>${esc(c.latest.firma)} · Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} %</title></circle>`;
+  }).join("");
+  const labels = [...pts].sort((a, b) => b.m.chance - a.m.chance).slice(0, 5).map((c) =>
+    `<text x="${(X(c.latest.eintrittswahrscheinlichkeit) + 8).toFixed(1)}" y="${(Y(c.latest.score) + 4).toFixed(1)}" style="fill:#c9d1d9" pointer-events="none">${esc(c.latest.firma.slice(0, 14))}</text>`).join("");
+  const legend = Object.keys(PHASE_COLOR).map((p) => `<span><span class="dot" style="background:${PHASE_COLOR[p]}"></span>${esc(p)}</span>`).join("");
+  $("#matrix").innerHTML = `<svg class="matrix" viewBox="0 0 ${W} ${H}" role="group" aria-label="Potenzial-Matrix: Wahrscheinlichkeit (waagerecht) gegen Score (senkrecht)">
+    ${grid.join("")}
+    <rect x="${mx}" y="${T}" width="${W - R - mx}" height="${my - T}" fill="#4cc38a" fill-opacity=".07" stroke="#25583f" stroke-dasharray="4 4"/>
+    <text x="${W - R - 4}" y="${T + 16}" text-anchor="end" style="fill:#4cc38a">groß &amp; wahrscheinlich</text>
+    <text x="${(L + W) / 2}" y="${H - 2}" text-anchor="middle" style="font-size:13px">Eintrittswahrscheinlichkeit →</text>
+    <text x="4" y="12" style="font-size:13px">Score ↑</text>
+    ${dots}${labels}</svg><div class="legend">${legend}<span>Punktgröße = Chancen-Wert</span></div>`;
+}
 
 function fillFilters() {
-  const sectors = DATA.sektoren || [];
-  $("#sektor").innerHTML += sectors.map((s) => `<option>${esc(s)}</option>`).join("");
-  const events = [...new Set(COMPANIES.map((c) => c.latest.ereignis))].sort();
-  $("#ereignis").innerHTML += events.map((s) => `<option>${esc(s)}</option>`).join("");
-  ["#q", "#sektor", "#ereignis", "#minscore", "#onlytop"].forEach((id) => $(id).addEventListener("input", renderList));
-  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => {
-    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
-    tab = b.dataset.tab; renderList();
+  if (wired) return;
+  wired = true;
+  $("#sektor").innerHTML += (DATA.sektoren || []).map((s) => `<option>${esc(s)}</option>`).join("");
+  $("#ereignis").innerHTML += [...new Set(COMPANIES.map((c) => c.latest.ereignis))].sort().map((s) => `<option>${esc(s)}</option>`).join("");
+  $("#phase").innerHTML += Object.keys(PHASE_COLOR).map((s) => `<option>${esc(s)}</option>`).join("");
+  let t = 0;
+  const reset = () => { shown = PAGE; renderList(); };
+  $("#q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(reset, 150); });
+  ["#sektor", "#ereignis", "#phase", "#minscore", "#onlytop", "#onlynew"].forEach((id) => $(id).addEventListener("input", () => {
+    if (id === "#sektor") renderSectors();
+    reset();
+  }));
+  $("#sort").addEventListener("input", () => { sortKey = $("#sort").value; sortDir = sortKey === "name" ? 1 : -1; reset(); });
+  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => setTab(b.dataset.tab));
+  $("#presets").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-preset]"); if (!b) return;
+    preset = preset === b.dataset.preset ? "" : b.dataset.preset;
+    document.querySelectorAll(".preset").forEach((x) => x.setAttribute("aria-pressed", x.dataset.preset === preset));
+    reset();
+  });
+  $("#sectors").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-sek]"); if (!b || b.disabled) return;
+    $("#sektor").value = $("#sektor").value === b.dataset.sek ? "" : b.dataset.sek;
+    renderSectors(); setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"});
+  });
+  // Punkte sind am Handy winzig: der Tipp öffnet die nächstgelegene Firma im Umkreis von 28 px.
+  $("#matrix").addEventListener("click", (e) => {
+    let hit = e.target.closest("[data-key]");
+    if (!hit) {
+      let best = 28;
+      document.querySelectorAll("#matrix circle.pt").forEach((c) => {
+        const r = c.getBoundingClientRect(), d = Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY);
+        if (d < best) { best = d; hit = c; }
+      });
+    }
+    if (hit) openCompany(hit.dataset.key);
+  });
+  $("#matrix").addEventListener("keydown", (e) => { const p = e.target.closest("[data-key]"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCompany(p.dataset.key); } });
+  $("#topcards").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
+  $("#list").addEventListener("click", onListClick);
+  wireWatchTools();
+  $("#list").addEventListener("keydown", (e) => {
+    const th = e.target.closest("th[data-sort]");
+    if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); th.click(); }
+  });
+  document.addEventListener("visibilitychange", async () => {
+    if (document.visibilityState === "visible" && Date.now() - loadedAt > 10 * 60e3) {
+      try { await loadData(); renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
+    }
   });
 }
 
-function matches(a, extraText = "") {
+function setTab(name) {
+  tab = name; shown = PAGE; $("#presets").hidden = name === "politik"; $("#watchtools").hidden = name !== "watch";
+  document.querySelectorAll(".tab").forEach((x) => { const on = x.dataset.tab === name; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+  renderList();
+}
+
+function matches(a, text) {
   const q = $("#q").value.trim().toLowerCase();
   const sek = $("#sektor").value, ev = $("#ereignis").value;
   const min = +$("#minscore").value;
-  $("#minscoreval").textContent = min;
-  if (q && !(a.firma + " " + a.boersenkuerzel + " " + a.zusammenfassung + " " + extraText).toLowerCase().includes(q)) return false;
+  if (q && !text.includes(q)) return false;
   if (sek && !(a.sektoren || []).includes(sek)) return false;
   if (ev && a.ereignis !== ev && tab !== "politik") return false;
   if (a.score < min) return false;
@@ -270,71 +573,102 @@ function matches(a, extraText = "") {
   return true;
 }
 
+// Spalten: [Schlüssel, Titel, Sortierwert, Klasse, Erklärung]
 const COLS = [
-  ["", null], ["Score", (c) => c.latest.score], ["Firma", (c) => c.latest.firma.toLowerCase()],
-  ["Ereignis", (c) => c.latest.ereignis], ["Sektoren", null], ["Rolle", (c) => c.latest.rolle],
-  ["Eintritt", (c) => c.latest.eintrittswahrscheinlichkeit], ["Sicherheit", (c) => CONF[c.latest.sicherheit]],
-  ["Zuletzt", (c) => c.latest.bewertet_am], ["Meld.", (c) => c.history.length],
+  ["", "", null, "", ""],
+  ["chance", "Chance", (c) => c.m.chance, "", "Chancen-Wert 0–100: Score × Eintrittswahrscheinlichkeit, abgeschwächt bei geringer Sicherheit"],
+  ["score", "Score", (c) => c.latest.score, "hide-sm", "Potenzial-Score 0–100 aus sechs gewichteten Kriterien"],
+  ["name", "Firma", (c) => c.latest.firma.toLowerCase(), "", ""],
+  ["ereignis", "Ereignis", (c) => c.latest.ereignis, "hide-sm", ""],
+  ["", "Sektoren", null, "hide-sm", ""],
+  ["", "Rolle", null, "hide-sm", "Rolle in der Wertschöpfungskette"],
+  ["prob", "Wahrsch.", (c) => c.latest.eintrittswahrscheinlichkeit, "hide-sm", "Eintrittswahrscheinlichkeit des Potenzials"],
+  ["conf", "Sicherheit", (c) => CONF[c.latest.sicherheit], "hide-sm", "Wie sicher ist sich die KI bei ihrer Einschätzung?"],
+  ["neu", "Meldung", (c) => c.m.neueste, "", "Wann wurde die neueste Meldung veröffentlicht?"],
+  ["meld", "Anz.", (c) => c.history.length, "hide-sm", "Anzahl Meldungen zu dieser Firma"],
 ];
+const SORTERS = {chance: (c) => c.m.chance, score: (c) => c.latest.score, prob: (c) => c.latest.eintrittswahrscheinlichkeit,
+  neu: (c) => c.m.neueste, trend: (c) => c.m.trend, name: (c) => c.latest.firma.toLowerCase()};
+
+function visibleRows() {
+  let rows = COMPANIES.filter((c) => matches(c.latest, c.text));
+  if (tab === "watch") rows = rows.filter((c) => watch.has(c.key));
+  if (tab === "ipo") rows = rows.filter((c) => c.m.phase === "IPO-Pipeline");
+  const ph = $("#phase").value;
+  if (ph) rows = rows.filter((c) => c.m.phase === ph);
+  const wk = Date.now() - 7 * 864e5;
+  if (preset === "frueh") rows = rows.filter((c) => (c.m.phase === "Frühphase" || c.m.phase === "IPO-Pipeline") && c.m.chance >= 60 && new Date(c.m.neueste) >= wk);
+  if (preset === "sicher") rows = rows.filter((c) => c.m.chance >= 60 && (c.m.bestaetigt || c.latest.sicherheit === "hoch"));
+  if (preset === "steigt") rows = rows.filter((c) => c.m.trend > 0);
+  if ($("#onlynew").checked) rows = rows.filter((c) => isNew(c) || isUp(c));
+  const get = (COLS.find((col) => col[0] === sortKey) || [])[2] || SORTERS[sortKey] || SORTERS.chance;
+  rows.sort((a, b) => { const x = get(a), y = get(b); return (x > y ? 1 : x < y ? -1 : 0) * sortDir || b.m.chance - a.m.chance; });
+  return rows;
+}
 
 function renderList() {
   if (!DATA) return;
+  $("#minscoreval").textContent = $("#minscore").value;
+  $("#sort").value = SORTERS[sortKey] ? sortKey : $("#sort").value;
   if (tab === "politik") return renderPolicy();
-  let rows = COMPANIES.filter((c) => matches(c.latest, c.history.map((h) => h.titel).join(" ")));
-  if (tab === "watch") rows = rows.filter((c) => watch.has(c.key));
-  const getter = COLS.find(([n]) => n && sortKeyName(n) === sortKey)?.[1] || ((c) => c.latest.score);
-  rows.sort((a, b) => { const x = getter(a), y = getter(b); return (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
-
+  const rows = visibleRows();
   if (!rows.length) {
     const msg = !DATA.bewertungen.length
       ? "Noch keine Bewertungen. Der Monitor läuft stündlich – oder auf GitHub unter Actions → monitor → „Run workflow“ sofort starten."
-      : tab === "watch" ? "Watchlist ist leer. Mit ★ in der Tabelle Firmen hinzufügen." : "Keine Treffer für diese Filter.";
+      : tab === "watch" ? "Watchlist ist leer. Mit ★ in der Tabelle Firmen hinzufügen."
+      : tab === "ipo" ? "Keine Firmen in der IPO-Pipeline für diese Filter." : "Keine Treffer für diese Filter.";
     $("#list").innerHTML = `<div class="empty">${msg}</div>`;
     return;
   }
-  const head = COLS.map(([n, g], i) => `<th class="${[4, 5, 9].includes(i) ? "hide-sm" : ""}" data-sort="${g ? sortKeyName(n) : ""}">${n}${sortKey === sortKeyName(n) && g ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("");
-  const body = rows.map((c) => { const a = c.latest; return `
-    <tr data-key="${esc(c.key)}">
-      <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" title="Watchlist">★</button></td>
-      <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
-      <td><b>${esc(a.firma)}</b>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${verdictChip(c.key)}</td>
-      <td>${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}</td>
+  const head = COLS.map(([k, n, g, cls, tip]) => `<th class="${cls}" ${g ? `data-sort="${k}" tabindex="0" aria-sort="${sortKey === k ? (sortDir < 0 ? "descending" : "ascending") : "none"}"` : ""} ${tip ? `title="${esc(tip)}"` : ""}>${n}${sortKey === k && g ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("");
+  const body = rows.slice(0, shown).map((c) => { const a = c.latest; return `
+    <tr data-key="${esc(c.key)}" class="${isNew(c) || isUp(c) ? "fresh" : ""}">
+      <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" aria-pressed="${watch.has(c.key)}" aria-label="${esc(a.firma)} auf die Watchlist">★</button></td>
+      <td><span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert">${c.m.chance}</span></td>
+      <td class="hide-sm"><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
+      <td><button class="namebtn" data-open="${esc(c.key)}">${esc(a.firma)}</button>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${badges(c)}${verdictChip(c.key)}
+        <div class="sub">${phaseChip(c.m.phase)} ${esc(a.ereignis)} · Score ${a.score} · ${a.eintrittswahrscheinlichkeit} % · Sicherheit ${esc(a.sicherheit)}</div></td>
+      <td class="hide-sm">${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}<br>${phaseChip(c.m.phase)}</td>
       <td class="hide-sm">${chips(c.sectors)}</td>
       <td class="hide-sm muted">${esc(a.rolle)}</td>
-      <td><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
-      <td>${esc(a.sicherheit)}</td>
-      <td class="muted">${fmtDay(a.bewertet_am)}</td>
-      <td class="hide-sm muted">${c.history.length}</td>
+      <td class="hide-sm"><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
+      <td class="hide-sm">${esc(a.sicherheit)}</td>
+      <td class="muted" style="white-space:nowrap" title="${esc(fmtDate(c.m.neueste))}">${esc(ago(c.m.neueste))}</td>
+      <td class="hide-sm muted">${c.history.length}${c.m.bestaetigt ? ` <span title="mehrere unabhängige Meldungen">✓</span>` : ""}</td>
     </tr>`; }).join("");
-  $("#list").innerHTML = `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
-  document.querySelectorAll("th[data-sort]").forEach((th) => th.onclick = () => {
-    if (!th.dataset.sort) return;
-    sortDir = sortKey === th.dataset.sort ? -sortDir : -1; sortKey = th.dataset.sort; renderList();
-  });
-  document.querySelectorAll("tbody tr").forEach((tr) => tr.onclick = (e) => {
-    if (e.target.dataset.star) return toggleWatch(e.target.dataset.star);
-    openCompany(tr.dataset.key);
-  });
+  const more = rows.length > shown ? `<button class="more" id="more">Mehr anzeigen (${rows.length - shown} weitere)</button>` : "";
+  $("#list").innerHTML = `<div class="muted small" style="padding:0 0 6px">${rows.length} Firmen</div><div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>${more}`;
 }
 
-function sortKeyName(n) { return n.toLowerCase().replace(/\W/g, ""); }
+function onListClick(e) {
+  if (e.target.closest("#more")) { shown += PAGE; return renderList(); }
+  const th = e.target.closest("th[data-sort]");
+  if (th) { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; shown = PAGE; return renderList(); }
+  const star = e.target.closest("[data-star]");
+  if (star) return toggleWatch(star.dataset.star);
+  const pol = e.target.closest("tr[data-i]");
+  if (pol) { const a = POLICY_ROWS[+pol.dataset.i]; return openDetail(a, [a]); }
+  const tr = e.target.closest("tr[data-key]");
+  if (tr) openCompany(tr.dataset.key);
+}
 
 function toggleWatch(key) {
   watch.has(key) ? watch.delete(key) : watch.add(key);
-  localStorage.setItem("ole-watch", JSON.stringify([...watch]));
+  store.set("ole-watch", JSON.stringify([...watch]));
   renderList();
 }
 
+let POLICY_ROWS = [];
 function renderPolicy() {
-  const rows = POLICY.filter((a) => matches(a, a.titel));
-  $("#list").innerHTML = rows.length ? `<table><thead><tr><th>Score</th><th>Maßnahme</th><th class="hide-sm">Sektoren</th><th>Datum</th></tr></thead><tbody>` +
+  POLICY_ROWS = POLICY.filter((a) => matches(a, (a.firma + " " + a.zusammenfassung + " " + a.titel).toLowerCase()));
+  const rows = POLICY_ROWS;
+  $("#list").innerHTML = rows.length ? `<div class="tablewrap"><table><thead><tr><th>Score</th><th>Maßnahme</th><th class="hide-sm">Sektoren</th><th>Datum</th></tr></thead><tbody>` +
     rows.map((a, i) => `<tr data-i="${i}">
       <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
       <td><b>${esc(a.firma)}</b><div class="muted">${esc(a.zusammenfassung)}</div></td>
       <td class="hide-sm">${chips(a.sektoren)}</td>
-      <td class="muted">${fmtDay(a.bewertet_am)}</td></tr>`).join("") + `</tbody></table>`
+      <td class="muted">${fmtDay(a.veroeffentlicht && !isNaN(new Date(a.veroeffentlicht)) ? a.veroeffentlicht : a.bewertet_am)}</td></tr>`).join("") + `</tbody></table></div>`
     : `<div class="empty">Noch keine Politik-Signale.</div>`;
-  document.querySelectorAll("tbody tr").forEach((tr) => tr.onclick = () => openDetail(rows[+tr.dataset.i], [rows[+tr.dataset.i]]));
 }
 
 const COLORS = ["#4cc38a", "#6aa8ff", "#e0a63a", "#c792ea", "#f07272", "#5fd3e0", "#8b95a3"];
@@ -359,7 +693,8 @@ function lineChart(paths, own) {
   const all = names.flatMap((t) => paths[t].map((p) => p[1]));
   const lo = Math.min(...all, 100), hi = Math.max(...all, 100);
   const dates = [...new Set(names.flatMap((t) => paths[t].map((p) => p[0])))].sort();
-  const x = (d) => pad + dates.indexOf(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
+  const di = new Map(dates.map((d, i) => [d, i]));
+  const x = (d) => pad + di.get(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
   const y = (v) => h - pad - (v - lo) / Math.max(1, hi - lo) * (h - 2 * pad);
   const lines = names.map((t, i) => `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="${t === own ? 2.6 : 1.4}"
       opacity="${t === own || !own ? 1 : .75}" points="${paths[t].map((p) => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ")}"/>`).join("");
@@ -389,9 +724,12 @@ function analysisHtml(an) {
   const news = (an.news || []).map((n) => { const u = safeUrl(n.url); return `<li><span class="muted">${esc(n.datum)} · ${esc(n.quelle)}</span><br>
       ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.titel)}</a>` : esc(n.titel)}</li>`; }).join("");
   const errs = Object.entries(m.fehler || {});
+  const alterTage = (Date.now() - new Date(an.analysiert_am)) / 864e5;
+  const kursStand = (k[own] || Object.values(k)[0] || {}).stand || "";
   return `<div class="analysis">
     <h3>Begründete Analyse <span class="verdict ${esc(an.urteil)}">${esc(an.urteil)}</span></h3>
-    <div class="muted small">Stand ${fmtDate(an.analysiert_am)} · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}</div>
+    <div class="muted small">Stand ${fmtDate(an.analysiert_am)} (${esc(ago(an.analysiert_am))}) · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}${kursStand ? ` · Kurse vom ${esc(kursStand)}` : ""}</div>
+    ${alterTage >= 2 ? `<div class="stale">Diese Analyse ist ${Math.round(alterTage)} Tage alt. Kurse, Nachrichten und Faktencheck können überholt sein.</div>` : ""}
     ${an.aktueller_stand ? `<p>Aktueller Stand laut neuesten Meldungen: <b>${esc(an.aktueller_stand)}</b>${an.boersenkuerzel ? ` · Ticker <b>${esc(an.boersenkuerzel)}</b>` : ""}</p>` : ""}
     ${an.faktencheck ? `<h4>Live-Faktencheck (Websuche vom ${fmtDay(an.analysiert_am)})</h4>
       <p class="small" style="white-space:pre-line">${esc(an.faktencheck)}</p>
@@ -417,6 +755,8 @@ function analysisHtml(an) {
   </div>`;
 }
 
+
+
 function openCompany(key) {
   const c = COMPANIES.find((x) => x.key === key);
   if (c) openDetail(c.latest, c.history);
@@ -432,47 +772,276 @@ function sparkline(history) {
     ${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#4cc38a"/>`).join("")}</svg>`;
 }
 
+// Stärkstes und schwächstes Kriterium: zeigt, woher das Potenzial kommt und wo die Lücke liegt.
+function driversHtml(a) {
+  const ks = Object.entries(DATA.kriterien || {}).filter(([k]) => typeof a.kriterien?.[k] === "number");
+  if (ks.length < 2) return "";
+  const sorted = [...ks].sort((x, y) => a.kriterien[y[0]] - a.kriterien[x[0]]);
+  const best = sorted[0], worst = sorted[sorted.length - 1];
+  if (a.kriterien[best[0]] === a.kriterien[worst[0]]) return "";
+  return `<p class="small muted">Stärkster Treiber: <b class="pos">${esc(best[1])} (${a.kriterien[best[0]]})</b> · ${a.kriterien[worst[0]] <= 6 ? `Größte Lücke: <b class="neg">${esc(worst[1])} (${a.kriterien[worst[0]]})</b>` : "keine klare Schwäche"}</p>`;
+}
+
+// Andere Firmen aus denselben Sektoren, nach Chancen-Wert: Entdeckungshilfe ("wer ist noch dabei?").
+function peersHtml(c) {
+  if (!c) return "";
+  const mine = new Set(c.sectors);
+  const peers = COMPANIES.filter((x) => x.key !== c.key && x.sectors.some((s) => mine.has(s)))
+    .sort((x, y) => y.m.chance - x.m.chance).slice(0, 4);
+  if (!peers.length) return "";
+  return `<h4>Ähnliche Firmen im Radar</h4><div class="peers">${peers.map((x) =>
+    `<button class="chip peer" data-peer="${esc(x.key)}">${esc(x.latest.firma)} <b>${x.m.chance}</b></button>`).join("")}</div>`;
+}
+
+
+// ---------- Vergleich ----------
+let cmpSet = [];
+function renderTray() {
+  const tray = $("#tray");
+  tray.hidden = !cmpSet.length;
+  document.body.classList.toggle("tray-on", cmpSet.length > 0);
+  if (!cmpSet.length) { tray.innerHTML = ""; return; }
+  const names = cmpSet.map((k) => COMPANIES.find((c) => c.key === k)).filter(Boolean).map((c) => esc(c.latest.firma));
+  tray.innerHTML = `<span>Vergleich: <b>${names.join(" · ")}</b>${cmpSet.length < 2 ? " (eine weitere Firma wählen)" : ""}</span>
+    <button class="btn primary" id="cmpopen" ${cmpSet.length < 2 ? "disabled" : ""}>Vergleichen</button>
+    <button class="btn" id="cmpclear" aria-label="Vergleich leeren">Leeren</button>`;
+  $("#cmpclear").onclick = () => { cmpSet = []; renderTray(); const b = $("#cmpbtn"); if (b) b.textContent = "⇄ Vergleichen"; };
+  $("#cmpopen").onclick = openCompare;
+}
+function toggleCompare(key) {
+  const i = cmpSet.indexOf(key);
+  if (i >= 0) cmpSet.splice(i, 1); else { if (cmpSet.length >= 2) cmpSet.shift(); cmpSet.push(key); }
+  renderTray();
+}
+function openCompare() {
+  const cs = cmpSet.map((k) => COMPANIES.find((c) => c.key === k)).filter(Boolean);
+  if (cs.length < 2) return;
+  const [A, B] = cs;
+  const kk = (c) => { const m = ((DATA.analysen || {})[c.key] || {}).markt || {}; return (m.kennzahlen || {})[m.eigener_ticker] || null; };
+  const rows = [];
+  const win = (x, y) => (x > y ? [1, 0] : y > x ? [0, 1] : [0, 0]);
+  const num2 = (label, fx, fmt = (v) => v, bar = false, higherBetter = true) => {
+    const x = fx(A), y = fx(B);
+    const w = (typeof x === "number" && typeof y === "number" && higherBetter !== null) ? win(higherBetter ? x : -x, higherBetter ? y : -y) : [0, 0];
+    const cell = (v, wn) => `<td class="${wn ? "win" : ""}">${v === null || v === undefined ? `<span class="muted">–</span>` : fmt(v)}${wn ? " ✓" : ""}${bar && typeof v === "number" ? `<div class="cmpbar"><i style="width:${Math.max(0, Math.min(100, v * bar))}%"></i></div>` : ""}</td>`;
+    rows.push([`<td>${esc(label)}</td>`, cell(x, w[0]), cell(y, w[1]), w]);
+  };
+  const txt = (label, fx) => rows.push([`<td>${esc(label)}</td>`, `<td>${esc(fx(A) || "–")}</td>`, `<td>${esc(fx(B) || "–")}</td>`, [0, 0]]);
+  const sec = (label) => rows.push([`<tr class="sec"><td colspan="3">${esc(label)}</td></tr>`, null]);
+  sec("Einschätzung");
+  num2("Chancen-Wert", (c) => c.m.chance, (v) => v, 1);
+  num2("Score", (c) => c.latest.score, (v) => v, 1);
+  num2("Wahrsch.", (c) => c.latest.eintrittswahrscheinlichkeit, (v) => v + " %", 1);
+  txt("Sicherheit", (c) => c.latest.sicherheit);
+  sec("Profil");
+  txt("Phase", (c) => c.m.phase);
+  txt("Ereignis", (c) => c.latest.ereignis);
+  txt("Rolle", (c) => c.latest.rolle);
+  txt("Sektoren", (c) => c.sectors.join(", "));
+  txt("Börsenkürzel", (c) => c.latest.boersenkuerzel);
+  sec("Aktualität");
+  txt("Neueste Meldung", (c) => ago(c.m.neueste));
+  txt("Meldungen", (c) => `${c.history.length} aus ${c.m.quellen} Quelle${c.m.quellen === 1 ? "" : "n"}${c.m.bestaetigt ? " ✓" : ""}`);
+  num2("Score-Änderung", (c) => c.m.trend, (v) => (v > 0 ? "+" : "") + v);
+  sec("Kriterien (0–10)");
+  let aWins = 0, bWins = 0;
+  for (const [k, label] of Object.entries(DATA.kriterien || {})) {
+    num2(label, (c) => c.latest.kriterien?.[k] ?? null, (v) => v, 10);
+    const w = rows[rows.length - 1][3]; aWins += w[0]; bWins += w[1];
+  }
+  if (cs.every((c) => (DATA.analysen || {})[c.key])) {
+    sec("Kurs (aus Analyse)");
+    num2("Kurs", (c) => kk(c)?.kurs ?? null, (v) => Number(v).toLocaleString("de-DE"), false, null);
+    num2("1 Monat", (c) => kk(c)?.rendite_1m ?? null, pctText);
+    num2("3 Monate", (c) => kk(c)?.rendite_3m ?? null, pctText);
+    num2("1 Jahr", (c) => kk(c)?.rendite_1j ?? null, pctText);
+    num2("Volatilität", (c) => kk(c)?.volatilitaet ?? null, (v) => v + " %", false, false);
+    num2("Abstand Hoch", (c) => kk(c)?.abstand_hoch_1j ?? null, pctText);
+    txt("Urteil", (c) => ((DATA.analysen || {})[c.key] || {}).urteil);
+  }
+  const opts = (sel) => COMPANIES.slice().sort((x, y) => y.m.chance - x.m.chance)
+    .map((c) => `<option value="${esc(c.key)}" ${c.key === sel ? "selected" : ""}>${esc(c.latest.firma)}</option>`).join("");
+  const body = rows.map((r) => r[1] === null ? r[0] : `<tr>${r[0]}${r[1]}${r[2]}</tr>`).join("");
+  const crit = aWins || bWins ? `<p class="small muted">Bei den Kriterien liegt <b>${esc(aWins === bWins ? "keine Firma" : aWins > bWins ? A.latest.firma : B.latest.firma)}</b> vorn (${aWins} : ${bWins}${aWins === bWins ? ", gleichauf" : ""}).</p>` : "";
+  $("#cmp").innerHTML = `<div class="inner"><button class="close" aria-label="Vergleich schließen">×</button><h3>Vergleich</h3>${crit}
+    <table class="cmp"><thead><tr><th></th>
+      <th><button class="namebtn" data-open="${esc(A.key)}">${esc(A.latest.firma)}</button><select data-slot="0" aria-label="Erste Firma wählen">${opts(A.key)}</select></th>
+      <th><button class="namebtn" data-open="${esc(B.key)}">${esc(B.latest.firma)}</button><select data-slot="1" aria-label="Zweite Firma wählen">${opts(B.key)}</select></th></tr></thead>
+      <tbody>${body}</tbody></table>
+    <p class="muted small">Grün mit Haken = besserer Wert. Keine Anlageberatung.</p></div>`;
+  const el = $("#cmp");
+  if (!el.classList.contains("open")) cmpFocus = document.activeElement;
+  if ($("#detail").classList.contains("open")) closeDetail();
+  el.classList.add("open"); el.removeAttribute("inert"); el.setAttribute("aria-hidden", "false");
+  document.body.classList.add("lock");
+  el.querySelector(".close").onclick = closeCompare; el.querySelector(".close").focus({preventScroll: true});
+  el.scrollTop = 0;
+  el.querySelectorAll("select[data-slot]").forEach((sel) => sel.onchange = () => {
+    cmpSet[+sel.dataset.slot] = sel.value;
+    if (cmpSet[0] === cmpSet[1]) cmpSet[+sel.dataset.slot ^ 1] = (COMPANIES.find((c) => c.key !== sel.value) || {}).key;
+    renderTray(); openCompare();
+  });
+  el.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { closeCompare(); openCompany(b.dataset.open); });
+}
+let cmpFocus = null;
+function closeCompare() {
+  const el = $("#cmp");
+  el.classList.remove("open"); el.setAttribute("inert", ""); el.setAttribute("aria-hidden", "true");
+  if (!$("#detail").classList.contains("open")) document.body.classList.remove("lock");
+  if (cmpFocus && document.contains(cmpFocus) && cmpFocus.focus) cmpFocus.focus({preventScroll: true});
+}
+
+// ---------- Watchlist exportieren / importieren ----------
+const WCODE = "OLE1:";
+function watchExport() {
+  const json = JSON.stringify({ole: 1, watchlist: [...watch]});
+  const bytes = new TextEncoder().encode(json);
+  let bin = ""; bytes.forEach((b) => bin += String.fromCharCode(b));
+  return WCODE + btoa(bin);
+}
+// Liefert eine Liste gültiger Schlüssel oder wirft einen Fehler mit verständlichem Text.
+function watchParse(text) {
+  let t = String(text || "").trim();
+  if (!t) throw new Error("Bitte zuerst einen Code oder JSON einfügen.");
+  if (t.startsWith(WCODE)) {
+    try { const bin = atob(t.slice(WCODE.length).replace(/\s+/g, "")); t = new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))); }
+    catch { throw new Error("Der Code ist beschädigt."); }
+  }
+  let obj;
+  try { obj = JSON.parse(t); } catch { throw new Error("Das ist weder ein Ole-Code noch gültiges JSON."); }
+  const list = Array.isArray(obj) ? obj : obj && Array.isArray(obj.watchlist) ? obj.watchlist : null;
+  if (!list) throw new Error("Keine Watchlist gefunden.");
+  const keys = [...new Set(list.filter((k) => typeof k === "string" && k.length > 0 && k.length <= 200))].slice(0, 2000);
+  if (!keys.length) throw new Error("Die Watchlist im Code ist leer.");
+  return keys;
+}
+function watchImport(text) {
+  const keys = watchParse(text);
+  const before = watch.size;
+  keys.forEach((k) => watch.add(k));
+  store.set("ole-watch", JSON.stringify([...watch]));
+  const known = new Set(COMPANIES.map((c) => c.key));
+  renderList(); renderHeader();
+  return `${watch.size - before} neu hinzugefügt, ${keys.length - (watch.size - before)} schon vorhanden. ${keys.filter((k) => !known.has(k)).length} davon sind aktuell nicht im Radar.`;
+}
+function wireWatchTools() {
+  const msg = (t, bad) => { const m = $("#wmsg"); m.textContent = t; m.className = "wmsg " + (bad ? "neg" : "pos"); };
+  $("#wcopy").onclick = async () => {
+    const code = watchExport(); $("#wcode").value = code;
+    try { await navigator.clipboard.writeText(code); msg(`Code kopiert (${watch.size} Firmen). Er steht auch im Feld unten.`); }
+    catch { $("#wcode").select(); msg("Automatisches Kopieren nicht möglich: Der Code steht im Feld unten, bitte von Hand kopieren."); }
+  };
+  $("#wdownload").onclick = () => {
+    const blob = new Blob([JSON.stringify({ole: 1, watchlist: [...watch]}, null, 1)], {type: "application/json"});
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ole-watchlist.json";
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    msg(`Datei gespeichert (${watch.size} Firmen).`);
+  };
+  $("#wimport").onclick = () => { try { msg(watchImport($("#wcode").value)); } catch (e) { msg(e.message, true); } };
+  $("#wfile").onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 1e6) return msg("Datei ist zu groß.", true);
+    try { $("#wcode").value = await f.text(); msg(watchImport($("#wcode").value)); } catch (err) { msg(err.message, true); }
+    e.target.value = "";
+  };
+}
+
+let lastFocus = null;
 function openDetail(a, history) {
+  const key = a.firma_key || a.firma;
+  const c = COMPANIES.find((x) => x.key === key);
+  const isPolicy = a.ereignis === "Politik-Signal";
   const crit = Object.entries(DATA.kriterien).map(([k, label]) => `
     <div class="crit"><span>${esc(label)} <span class="muted">(${DATA.gewichte[k] ?? 0} %)</span></span>
     <span class="bar"><i style="width:${(a.kriterien?.[k] ?? 0) * 10}%"></i></span><b>${a.kriterien?.[k] ?? 0}</b></div>`).join("");
   const hist = [...history].reverse().map((h) => {
     const url = safeUrl(h.url);
-    return `<tr><td class="muted">${fmtDay(h.bewertet_am)}</td><td><span class="score ${scoreClass(h.score)}">${h.score}</span></td>
+    return `<tr><td class="muted">${fmtDay(h.veroeffentlicht && !isNaN(new Date(h.veroeffentlicht)) ? h.veroeffentlicht : h.bewertet_am)}</td><td><span class="score ${scoreClass(h.score)}">${h.score}</span></td>
       <td>${esc(h.ereignis)}<br><span class="muted">${esc(SOURCE_NAMES[h.quelle] || h.quelle)}:</span>
       ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(h.titel)}</a>` : esc(h.titel)}</td></tr>`;
   }).join("");
-  const key = a.firma_key || a.firma;
+  let radar = "";
+  if (c && !isPolicy) {
+    const rank = [...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1;
+    const sek = (DATA.sektor_uebersicht || []).filter((s) => (a.sektoren || []).includes(s.sektor));
+    const sekTxt = sek.map((s) => `${esc(s.sektor)}-Ø ${s.schnitt_score}`).join(", ");
+    radar = `<div class="timeline">Phase: ${phaseChip(c.m.phase)} · Erste Meldung <b>${esc(ago(c.m.erste))}</b>, neueste <b>${esc(ago(c.m.neueste))}</b>
+      · ${c.history.length} Meldung${c.history.length === 1 ? "" : "en"} aus ${c.m.quellen} Quelle${c.m.quellen === 1 ? "" : "n"}${c.m.bestaetigt ? " (mehrfach bestätigt)" : " (noch unbestätigt)"}
+      ${c.m.trend ? ` · Score-Änderung <b class="${c.m.trend > 0 ? "pos" : "neg"}">${c.m.trend > 0 ? "+" : ""}${c.m.trend}</b>` : ""}${sekTxt ? ` · Vergleich: ${sekTxt}` : ""}</div>`;
+  }
   $("#detail").innerHTML = `
     <button class="close" aria-label="Schließen">×</button>
     <h3>${esc(a.firma)}${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}</h3>
     <div>${chips([a.ereignis, a.rolle])}${chips(a.sektoren)}</div>
-    ${a.ereignis !== "Politik-Signal" ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
+    ${!isPolicy ? `<button class="star btn" id="cmpbtn" style="font-size:14px;color:var(--text)">${cmpSet.includes(key) ? "✓ im Vergleich" : "⇄ Vergleichen"}</button>` : ""}
+    ${!isPolicy ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar" aria-pressed="${watch.has(key)}">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
     <div class="facts">
+      ${c && !isPolicy ? `<div class="fact" title="Score × Wahrscheinlichkeit × Sicherheit"><b>${c.m.chance}</b><span>Chancen-Wert · Rang ${[...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1}/${COMPANIES.length}</span></div>` : ""}
       <div class="fact"><b>${a.score}</b><span>Potenzial-Score</span></div>
       <div class="fact"><b>${a.eintrittswahrscheinlichkeit}%</b><span>Eintrittswahrscheinlichkeit</span></div>
-      <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit</span></div>
+      <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit der Einschätzung</span></div>
     </div>
+    ${radar}
     <h4>Was ist passiert?</h4><p>${esc(a.zusammenfassung)}</p>
     <h4>Begründung</h4><p>${esc(a.begruendung)}</p>
     <h4>Risiken</h4><p>${esc(a.risiken)}</p>
-    <h4>Kriterien (0–10)</h4>${crit}
+    <h4>Kriterien (0–10)</h4>${crit}${driversHtml(a)}
     ${history.length > 1 ? `<h4>Score-Verlauf</h4>${sparkline(history)}` : ""}
+    ${peersHtml(c)}
     <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
     ${analysisHtml((DATA.analysen || {})[key])}`;
+  const wasOpen = $("#detail").classList.contains("open");
+  if (!wasOpen) lastFocus = document.activeElement;
   $("#detail").classList.add("open"); $("#overlay").classList.add("open");
-  $("#detail").setAttribute("aria-hidden", "false");
+  $("#detail").removeAttribute("inert"); $("#detail").setAttribute("aria-hidden", "false");
+  $("#detail").setAttribute("aria-label", a.firma);
+  document.body.classList.add("lock");
+  $("#detail").scrollTop = 0;
   $("#detail .close").onclick = closeDetail;
+  document.querySelectorAll("#detail [data-peer]").forEach((b) => b.onclick = () => openCompany(b.dataset.peer));
+  $("#detail .close").focus({preventScroll: true});
+  const cb = $("#cmpbtn");
+  if (cb) cb.onclick = () => { toggleCompare(key); cb.textContent = cmpSet.includes(key) ? "✓ im Vergleich" : "⇄ Vergleichen"; };
   const ds = $("#dstar");
-  if (ds) ds.onclick = () => { toggleWatch(key); openDetail(a, history); };
+  if (ds) ds.onclick = () => {
+    watch.has(key) ? watch.delete(key) : watch.add(key);
+    store.set("ole-watch", JSON.stringify([...watch]));
+    ds.classList.toggle("on", watch.has(key)); ds.setAttribute("aria-pressed", watch.has(key));
+    ds.textContent = "★ " + (watch.has(key) ? "auf der Watchlist" : "zur Watchlist");
+    renderList();
+  };
+  if (!isPolicy && location.hash !== "#f=" + encodeURIComponent(key)) {
+    if (wasOpen && location.hash.startsWith("#f=")) { try { window.history.replaceState(null, "", "#f=" + encodeURIComponent(key)); } catch { /* egal */ } }
+    else history_push("#f=" + encodeURIComponent(key));
+  }
 }
 
-function closeDetail() {
+function history_push(hash) { try { window.history.pushState(null, "", hash); pushedHash = true; } catch { /* file:// o. ä. */ } }
+
+function hideDetail() {
   $("#detail").classList.remove("open"); $("#overlay").classList.remove("open");
-  $("#detail").setAttribute("aria-hidden", "true");
+  $("#detail").setAttribute("aria-hidden", "true"); $("#detail").setAttribute("inert", "");
+  document.body.classList.remove("lock");
+  if (lastFocus && lastFocus.focus && document.contains(lastFocus)) lastFocus.focus({preventScroll: true});
 }
+function closeDetail() {
+  if (location.hash.startsWith("#f=")) {
+    if (pushedHash) { pushedHash = false; window.history.back(); return; }  // popstate schließt
+    try { window.history.replaceState(null, "", location.pathname + location.search); } catch { /* egal */ }
+  }
+  hideDetail();
+}
+function openFromHash() {
+  const m = location.hash.match(/^#f=(.+)$/);
+  if (m) { try { openCompany(decodeURIComponent(m[1])); } catch { /* kaputter Link */ } }
+}
+window.addEventListener("popstate", () => { if (location.hash.startsWith("#f=")) openFromHash(); else hideDetail(); });
 $("#overlay").onclick = closeDetail;
-document.addEventListener("keydown", (e) => e.key === "Escape" && closeDetail());
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  if ($("#cmp").classList.contains("open")) closeCompare();
+  else if ($("#detail").classList.contains("open")) closeDetail();
+});
 init();
 </script>
 </body>
