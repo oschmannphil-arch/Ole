@@ -205,7 +205,7 @@ def parse_edgar(xml: bytes | str, form: str, form_d_keywords: list[str]) -> list
 
 
 def fetch_edgar(forms: list[str], form_d_keywords: list[str]) -> SourceResult:
-    ua = os.environ.get("SEC_USER_AGENT") or DEFAULT_SEC_UA
+    ua = " ".join((os.environ.get("SEC_USER_AGENT") or DEFAULT_SEC_UA).split())  # Zeilenumbrüche entfernen
     items, errors = [], []
     for form in forms:
         try:
