@@ -202,6 +202,7 @@ async function init() {
 function renderHeader() {
   const st = DATA.status || {};
   $("#stand").textContent = st.letzter_lauf ? `Letzter Lauf: ${fmtDate(st.letzter_lauf)}${st.modell ? " · " + st.modell : ""}` : "Noch kein Lauf";
+  $("#stand").title = (st.modell_fehler || []).join("\n");
   $("#sources").innerHTML = (st.quellen || []).map((q) =>
     `<span class="src ${q.ok ? "" : "err"}" title="${esc(q.fehler || q.anzahl + " Meldungen")}">${esc(SOURCE_NAMES[q.name] || q.name)} · ${q.anzahl}</span>`).join("");
   const notes = [];

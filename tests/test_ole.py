@@ -215,3 +215,75 @@ def test_analyzer_resolves_model_via_list():
     an = analyze.GeminiAnalyzer("k", "auto", CFG, client=SimpleNamespace(models=fake_models))
     an.analyze([ITEM])
     assert an.model == "gemini-2.5-flash-lite"
+
+
+# ---------- Gemini-Modellkette ----------
+
+from google.genai import errors as gerrors  # noqa: E402
+
+ALL = ["models/gemini-4-hydrogen", "models/gemini-4-carbon"] + MODELS
+
+
+def test_model_chain():
+    assert analyze.model_chain(["gemini-4-hydrogen", "auto"], ALL) == ["gemini-4-hydrogen", "gemini-2.5-flash-lite"]
+    assert analyze.model_chain(["gemini-4-hydrogen", "auto"], MODELS) == ["gemini-2.5-flash-lite"]  # Hydrogen fehlt
+    assert analyze.model_chain(["gemini-4-hydrogen", "auto"], None) == ["gemini-4-hydrogen"]  # Liste nicht abrufbar
+
+
+class ChainModels:
+    """Fake-Client: pro Modell eine Liste von Antworten/Fehlern."""
+
+    def __init__(self, plan):
+        self.plan, self.calls = plan, []
+
+    def list(self):
+        return [SimpleNamespace(name=n, supported_actions=["generateContent"]) for n in ALL]
+
+    def generate_content(self, model, contents, config):
+        self.calls.append(model)
+        step = self.plan[model].pop(0)
+        if isinstance(step, Exception):
+            raise step
+        return SimpleNamespace(text=step)
+
+
+def chain_analyzer(plan):
+    cfg = dict(CFG, gemini=dict(CFG["gemini"], retry_seconds=0, web_search=False))
+    fake = ChainModels(plan)
+    return analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen", "auto"], cfg, client=SimpleNamespace(models=fake)), fake
+
+
+def busy():
+    return gerrors.ServerError(503, {"error": {"code": 503, "message": "high demand", "status": "UNAVAILABLE"}})
+
+
+def quota_day():
+    return gerrors.ClientError(429, {"error": {"code": 429, "message": "Quota exceeded: GenerateRequestsPerDay", "status": "RESOURCE_EXHAUSTED"}})
+
+
+def test_uses_hydrogen_first():
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [json.dumps({"bewertungen": [RAW]})]})
+    rows = an.analyze([ITEM])
+    assert fake.calls == ["gemini-4-hydrogen"] and rows[0]["modell"] == "gemini-4-hydrogen"
+
+
+def test_retries_then_falls_back_when_overloaded():
+    ok = json.dumps({"bewertungen": [RAW]})
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy(), busy(), busy()], "gemini-2.5-flash-lite": [ok]})
+    rows = an.analyze([ITEM])
+    assert fake.calls == ["gemini-4-hydrogen"] * 3 + ["gemini-2.5-flash-lite"]
+    assert rows[0]["modell"] == "gemini-2.5-flash-lite" and "überlastet" in an.fehler[0]
+
+
+def test_quota_falls_back_and_remembers():
+    ok = json.dumps({"bewertungen": []})
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [quota_day()], "gemini-2.5-flash-lite": [ok, ok]})
+    an.analyze([ITEM])
+    an.analyze([ITEM])  # Hydrogen wird in diesem Lauf nicht mehr versucht
+    assert fake.calls == ["gemini-4-hydrogen", "gemini-2.5-flash-lite", "gemini-2.5-flash-lite"]
+
+
+def test_all_quotas_gone_raises_quota_exhausted():
+    an, _ = chain_analyzer({"gemini-4-hydrogen": [quota_day()], "gemini-2.5-flash-lite": [quota_day()]})
+    with pytest.raises(analyze.QuotaExhausted):
+        an.analyze([ITEM])

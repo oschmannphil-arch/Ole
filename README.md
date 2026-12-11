@@ -79,8 +79,11 @@ sonst Gemini. Mit der Repo-Variable `LLM_PROVIDER` (`gemini` oder `claude`) läs
 4. **GitHub Pages einschalten:** Settings → Pages → Source: **GitHub Actions**.
 5. **Ersten Lauf starten:** Actions → *monitor* → *Run workflow*. Danach läuft alles stündlich von selbst.
 
-Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell zu verwenden. Standard ist `auto`: die App fragt
-bei Google ab, welche Modelle es gibt, und nimmt das neueste stabile Flash-Lite (größtes Gratis-Kontingent).
+**Modelle:** Standard ist **Gemini 4 Hydrogen** (`gemini-4-hydrogen`), das einzige Gemini-4-Modell mit
+Gratis-Kontingent; Carbon, Argon und Neon kosten Geld. Ist Hydrogen überlastet (503), wird zweimal neu versucht;
+ist sein Tageskontingent aufgebraucht oder gibt es das Modell für den Schlüssel nicht, springt automatisch
+das neueste Flash-Lite ein (`auto`). Die Reihenfolge steht in `config.yaml` unter `gemini.models`.
+Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell an die erste Stelle zu setzen.
 
 ## Anpassen
 
