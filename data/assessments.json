@@ -2604,5 +2604,89 @@
   "veroeffentlicht": "2026-12-11T18:41:50+00:00",
   "bewertet_am": "2026-12-11T20:10:07+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "10024743cd43ab39",
+  "firma": "AMD",
+  "firma_key": "amd",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Advanced Micro Devices (AMD) hat einen großen KI-Deal im Wert von 8,2 Milliarden US-Dollar mit dem Startup von Fei-Fei Li abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Deal zeigt die starke Position von AMD im Bereich der KI-Hardwarechips, die für moderne KI-Infrastruktur unerlässlich sind.",
+  "risiken": "Hoher Konkurrenzdruck durch etablierte Marktführer im Bereich KI-Beschleuniger.",
+  "boersenkuerzel": "AMD",
+  "vergleichsfirmen": [
+   "NVDA",
+   "INTC",
+   "MRVL"
+  ],
+  "aliase": [
+   "Advanced Micro Devices"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8200.0,
+  "quelle": "google_news",
+  "titel": "Advanced Micro Devices (AMD) Lands $8.2 Billion AI Deal With Fei Fei Li Startup - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1hNZmtmUlgzaXV1N21CdDhydmJQZ1laSEZPRkZhT3E2VEhJVkk5Zml6aFphRjlyM3ZYcFVFSEdwcWVXMFFPLTdvbkFaSFVUS3IzT1VUb3g4VHYzdnRvNFc3WExCYnV3TEpNNWJkd3pxM3FTTjhGZXZUWDVDWVppT0RMRDJlSGpyT2lGZ0VrQm9DWmdkQ1ZNMjFxYks?oc=5",
+  "veroeffentlicht": "2026-12-11T20:20:19+00:00",
+  "bewertet_am": "2026-12-11T21:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "428cd9ac37a85d83",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Startup Karman Industries, das sich auf die Kühlung von Rechenzentren spezialisiert hat, hat eine Finanzierungsrunde über 320 Millionen US-Dollar mit Unterstützung von Google und Microsoft abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Rechenzentrumskühlung ist ein absoluter Engpassfaktor und kritischer Wachstumsbereich für den aktuellen KI-Boom, unterstützt durch Tech-Giganten.",
+  "risiken": "Intensiver Wettbewerb im Bereich thermischer Managementlösungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "SMCI",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Data center cooling startup Karman Industries closes $320M round backed by Google, Microsoft - SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOGQyTkZaMlhHVkw3cHlvdXpZNWptSzUtb0dMVE9PZGp2VTA0REt6MUZybjBZQ2xzMGg0c2pBX3dJa0hGTVAxejhyWWFoQXVXUWF6b25jakVvUzFSeDV0czZTa2I4UVhUdGtTazlEa3ZFX0xUTHdCeEVIdThINUdxeXpfbjBQTDh6V29hSFpWR0w1bmRyeTljQkxLajFydnhXbDhMVGI0NUdxY0dtLVNoUGRkN0NiU0UxVU9QQkNpY2Jzdko2NlE?oc=5",
+  "veroeffentlicht": "2026-12-11T21:13:00+00:00",
+  "bewertet_am": "2026-12-11T21:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
