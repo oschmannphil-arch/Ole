@@ -18,16 +18,30 @@ class Store:
     def __init__(self, data_dir: str | Path):
         self.dir = Path(data_dir)
         self.dir.mkdir(parents=True, exist_ok=True)
+        self.warnings: list[str] = []
         self.seen: dict[str, str] = self._load("seen.json", {})
         self.assessments: list[dict] = self._load("assessments.json", [])
         self.analyses: dict[str, dict] = self._load("analyses.json", {})
+        self.companies: dict = self._load("firmen.json", {})  # Firmenregister (ole/registry.py)
         self.quota: dict = self._load("quota.json", {})  # KI-Kontingent: Anfragen heute, gesperrte Modelle
 
     def _load(self, name: str, default):
         path = self.dir / name
         if not path.exists():
             return default
-        return json.loads(path.read_text(encoding="utf-8"))
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(data, type(default)):
+                return data
+            reason = f"unerwarteter Inhalt ({type(data).__name__})"
+        except (ValueError, OSError) as exc:  # kaputte Datei (z. B. abgebrochener Lauf) darf nicht jeden Lauf stoppen
+            reason = str(exc)[:100]
+        self.warnings.append(f"{name} unlesbar, neu begonnen: {reason}")
+        try:
+            path.replace(path.with_suffix(".defekt"))  # zur Diagnose aufheben statt überschreiben
+        except OSError:
+            pass
+        return default
 
     def _save(self, name: str, data) -> None:
         path = self.dir / name
@@ -57,4 +71,5 @@ class Store:
         self._save("assessments.json", self.assessments)
         self._save("analyses.json", self.analyses)
         self._save("quota.json", self.quota)
+        self._save("firmen.json", self.companies)
         self._save("status.json", status)

@@ -82,6 +82,15 @@ sources:
       - neural
       - machine
       - labs
+      - photonic
+      - cryogenic
+      - laser
+      - optical
+      - uranium
+      - hydrogen
+      - geothermal
+      - storage
+      - autonomous
 
   google_news:
     # Ersatz für X: Google-News-Suchen (kostenlos).
@@ -95,6 +104,76 @@ sources:
       - 'fusion energy startup raises'
       - 'Trump administration stake company'
       - 'confidentially filed IPO technology'
+      - 'SPAC merger quantum OR AI OR nuclear OR fusion'
+      - 'data center cooling OR power equipment startup raises'
+      - 'photonic OR cryogenic OR lithography startup funding'
+      - 'SMR OR enrichment OR uranium company IPO'
+
+# Vorfilter VOR der KI: spart Anfragen (ohne relevante neue Meldung wird gar nicht erst bewertet).
+filter:
+  max_alter_tage: 10                 # ältere Meldungen (z. B. Feed-Archiv beim ersten Abruf) werden übersprungen
+  nur_mit_stichwort: [truth_social, whitehouse]   # rauschige Quellen: nur Meldungen mit mindestens einem Stichwort
+  stichwoerter:
+    - AI
+    - artificial intelligence
+    - chip
+    - semiconductor
+    - quantum
+    - energy
+    - nuclear
+    - reactor
+    - fusion
+    - fission
+    - uranium
+    - grid
+    - power plant
+    - electric
+    - battery
+    - data center
+    - datacenter
+    - compute
+    - robot
+    - drone
+    - space
+    - satellite
+    - rocket
+    - launch
+    - rare earth
+    - critical mineral
+    - lithium
+    - IPO
+    - stake
+    - equity
+    - invest
+    - billion
+    - Nvidia
+    - Intel
+    - Tesla
+    - SpaceX
+    - OpenAI
+    - Anthropic
+    - Stargate
+    - Genesis
+    - Section 232
+    - CHIPS
+    - export control
+    - tariff
+    - manufactur
+    - supercomputer
+    - startup
+    - technology
+
+# Namensvarianten zusammenführen: gleiche Firma unter verschiedenen Namen ("Exa" = "Exa Labs").
+# Hier ergänzbar für Sonderfälle (Schlüssel = normalisierter Name, Werte = Varianten).
+firmen_aliase:
+  deepseek: ["deep seek", "hangzhou deepseek"]
+  openai: ["open ai"]
+  tsmc: ["taiwan semiconductor", "taiwan semiconductor manufacturing"]
+
+# Kostenlose Prüfquellen gegen veraltete IPO-Status (kein Schlüssel, keine KI-Anfragen).
+listen:
+  sec_tickerliste: true      # SEC-Liste aller börsennotierten US-Firmen: Firma schon an der Börse?
+  nasdaq_ipo_kalender: true  # Nasdaq-IPO-Kalender: erfolgt / bevorstehend / beantragt / zurückgezogen
 
 # Sektoren, die Gemini zuordnen soll.
 sectors:

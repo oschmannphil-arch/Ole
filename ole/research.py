@@ -120,7 +120,9 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     cache = cache or PriceCache()
     now = datetime.now(timezone.utc)
     if hasattr(analyzer, "usable") and not analyzer.usable():  # Kontingent schon weg: nichts vorbereiten
-        return {"analysen": 0, "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später"}
+        daily = any(analyzer.quota.blocked(m) for m in analyzer.resolve_chain()) if hasattr(analyzer, "quota") else True
+        return {"analysen": 0, "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später" if daily
+                else "Gemini gerade ausgelastet (Minutenlimit/Überlastung) – Analysen folgen im nächsten Lauf"}
 
     # 1. Daten sammeln (Kurse, News) – kostet keine KI-Anfragen.
     jobs = []
