@@ -1,13 +1,15 @@
 {
- "letzter_lauf": "2026-12-11T11:50:42+00:00",
- "ende": "2026-12-11T11:52:05+00:00",
+ "letzter_lauf": "2026-12-11T11:59:03+00:00",
+ "ende": "2026-12-11T11:59:47+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 209,
- "verarbeitet": 200,
- "offen": 9,
- "neue_bewertungen": 48,
- "gemini_anfragen": 8,
- "hinweis": "Anfragen-Limit pro Lauf erreicht – Rest folgt im nächsten Lauf",
+ "neue_meldungen": 15,
+ "verarbeitet": 15,
+ "offen": 0,
+ "neue_bewertungen": 2,
+ "gemini_anfragen": 1,
+ "hinweis": "",
+ "analysen": 3,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -30,7 +32,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 220,
+   "anzahl": 222,
    "fehler": ""
   }
  ]
