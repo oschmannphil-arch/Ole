@@ -1,0 +1,88 @@
+{
+ "aktualisiert": "2026-12-11T22:55:39+00:00",
+ "eintraege": [
+  {
+   "datum": "2026-12-14",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (ORCL)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "oracle",
+   "firma": "Oracle",
+   "url": "https://finance.yahoo.com/quote/ORCL",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-01-28",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (INTC)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "intel",
+   "firma": "Intel",
+   "url": "https://finance.yahoo.com/quote/INTC",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-10",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (GFS)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "globalfoundries",
+   "firma": "GlobalFoundries",
+   "url": "https://finance.yahoo.com/quote/GFS",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-25",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (SMR)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "nuscale power",
+   "firma": "NuScale Power",
+   "url": "https://finance.yahoo.com/quote/SMR",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-05-18",
+   "art": "Lock-up-Ende",
+   "titel": "Haltefrist der Altaktionäre endet (üblich 180 Tage nach dem Börsengang am 2026-11-19) – oft Verkaufsdruck",
+   "quelle": "berechnet",
+   "firma_key": "anthropic",
+   "firma": "Anthropic",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "momentive",
+   "firma": "Momentive",
+   "url": "",
+   "geschaetzt": true
+  }
+ ],
+ "quartalszahlen": {
+  "ANT": {
+   "datum": "",
+   "abgerufen_am": "2026-12-11T22:55:39+00:00"
+  },
+  "GFS": {
+   "datum": "2027-02-10",
+   "abgerufen_am": "2026-12-11T22:55:39+00:00"
+  },
+  "ORCL": {
+   "datum": "2026-12-14",
+   "abgerufen_am": "2026-12-11T22:55:39+00:00"
+  },
+  "INTC": {
+   "datum": "2027-01-28",
+   "abgerufen_am": "2026-12-11T22:55:39+00:00"
+  },
+  "SMR": {
+   "datum": "2027-02-25",
+   "abgerufen_am": "2026-12-11T22:55:39+00:00"
+  }
+ },
+ "behoerden": {}
+}
