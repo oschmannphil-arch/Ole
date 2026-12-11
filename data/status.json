@@ -1,15 +1,16 @@
 {
- "letzter_lauf": "2026-12-11T11:59:03+00:00",
- "ende": "2026-12-11T11:59:47+00:00",
+ "letzter_lauf": "2026-12-11T12:04:58+00:00",
+ "ende": "2026-12-11T12:05:18+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 15,
- "verarbeitet": 15,
+ "neue_meldungen": 5,
+ "verarbeitet": 5,
  "offen": 0,
- "neue_bewertungen": 2,
- "gemini_anfragen": 1,
+ "neue_bewertungen": 1,
+ "anbieter": "gemini",
+ "ki_anfragen": 1,
  "hinweis": "",
- "analysen": 3,
- "analyse_hinweis": "",
+ "analysen": 0,
+ "analyse_hinweis": "Analyse-Fehler: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
  "quellen": [
   {
    "name": "edgar",
@@ -32,7 +33,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 222,
+   "anzahl": 221,
    "fehler": ""
   }
  ]
