@@ -3,20 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0d1117">
 <title>Ole · Zukunftsfirmen-Radar</title>
 <style>
   :root {
     --bg: #0d1117; --panel: #151b23; --panel2: #1b222c; --line: #2a323d;
-    --text: #e6e8eb; --muted: #8b95a3; --accent: #4cc38a; --amber: #e0a63a; --low: #6b7480;
-    --blue: #6aa8ff; --red: #f07272;
+    --text: #e6e8eb; --muted: #8b95a3; --accent: #4cc38a; --amber: #e0a63a; --low: #9aa4b2;
+    --blue: #6aa8ff; --red: #f07272; --violet: #c792ea;
     --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   }
   * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--text);
          font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  body.lock { overflow: hidden; }
   a { color: var(--blue); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
   header { padding: 20px 28px 14px; border-bottom: 1px solid var(--line);
-           display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: baseline; }
+           display: flex; flex-wrap: wrap; gap: 8px 28px; align-items: baseline; }
   h1 { margin: 0; font-size: 20px; letter-spacing: .2px; }
   h1 span { color: var(--muted); font-weight: 400; }
   .stand { color: var(--muted); font-size: 13px; }
@@ -26,62 +32,100 @@
   .src.err::before { color: var(--red); }
   main { padding: 18px 28px 40px; max-width: 1400px; margin: 0 auto; }
   .note { background: #2a2414; border: 1px solid #4d3f1c; color: #f0d79a; padding: 8px 12px;
-          border-radius: 6px; margin-bottom: 14px; font-size: 13px; }
-  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin-bottom: 18px; }
-  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+          border-radius: 6px; margin-bottom: 10px; font-size: 13px; }
+  .note.info { background: #12273a; border-color: #1f4466; color: #b9d8f5; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .note.info button { background: #1f4466; border: 0; border-radius: 6px; padding: 6px 12px; cursor: pointer; min-height: 32px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 8px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; }
   .kpi b { display: block; font-size: 24px; font-family: var(--mono); }
   .kpi span { color: var(--muted); font-size: 12px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 10px; }
+  h2 small { text-transform: none; letter-spacing: 0; font-weight: 400; }
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
   .card { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
-          border-radius: 8px; padding: 12px 14px; cursor: pointer; }
+          border-radius: 8px; padding: 12px 14px; cursor: pointer; text-align: left; display: flex; flex-direction: column; justify-content: flex-start; width: 100%; }
   .card:hover { background: var(--panel2); }
   .card .top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
   .card .name { font-weight: 600; }
-  .card p { margin: 6px 0 0; color: var(--muted); font-size: 13px; }
-  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 26px; }
-  .tab { background: none; border: 0; color: var(--muted); padding: 8px 14px; cursor: pointer;
-         font: inherit; border-bottom: 2px solid transparent; }
+  .card p { margin: 6px 0 0; color: var(--muted); font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical; overflow: hidden; }
+  .card .meta { margin-top: 4px; font-size: 12px; color: var(--muted); }
+  .badge-new { background: var(--blue); color: #08121f; font-size: 10px; font-weight: 700; padding: 0 6px;
+               border-radius: 99px; margin-left: 6px; vertical-align: 1px; letter-spacing: .3px; }
+  .up { color: var(--accent); font-size: 12px; margin-left: 4px; } .down { color: var(--red); font-size: 12px; margin-left: 4px; }
+  /* Sektoren + Matrix */
+  details.box { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; margin-top: 10px; }
+  details.box > summary { cursor: pointer; padding: 10px 14px; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+  details.box > .inner { padding: 4px 14px 14px; }
+  .sectors { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+  .sec { text-align: left; border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; cursor: pointer;
+         background: linear-gradient(0deg, rgba(76,195,138,var(--heat,0)) 0%, var(--panel2) 100%); }
+  .sec.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+  .sec b { display: block; } .sec span { font-size: 12px; color: var(--muted); display: block; }
+  .sec[disabled] { opacity: .45; cursor: default; }
+  .matrix { width: 100%; height: auto; max-height: 420px; display: block; }
+  .matrix circle.pt { cursor: pointer; }
+  .matrix text { fill: var(--muted); font-size: 15px; }
+  .legend .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 5px; }
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-top: 26px; overflow-x: auto; }
+  .tab { background: none; border: 0; color: var(--muted); padding: 10px 14px; cursor: pointer; white-space: nowrap;
+         border-bottom: 2px solid transparent; min-height: 44px; }
   .tab.on { color: var(--text); border-bottom-color: var(--accent); }
   .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 0; }
-  .filters input[type=search], .filters select { background: var(--panel); color: var(--text);
-          border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; }
-  .filters label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; }
+  .filters input[type=search], .filters select { background: var(--panel); color: var(--text); min-height: 38px;
+          border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font: inherit; max-width: 100%; }
+  .filters input[type=search] { flex: 1 1 200px; }
+  .filters select { flex: 1 1 130px; }
+  .filters label { color: var(--muted); font-size: 13px; display: flex; gap: 6px; align-items: center; min-height: 38px; }
+  .filters input[type=checkbox] { width: 18px; height: 18px; }
+  .tablewrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; }
   th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px;
-       border-bottom: 1px solid var(--line); cursor: pointer; white-space: nowrap; user-select: none; }
+       border-bottom: 1px solid var(--line); white-space: nowrap; user-select: none; }
+  th[data-sort] { cursor: pointer; } th[data-sort]:hover { color: var(--text); }
   td { padding: 9px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
   tbody tr { cursor: pointer; }
   tbody tr:hover { background: var(--panel); }
+  tbody tr.fresh td:first-child { box-shadow: 3px 0 0 var(--blue) inset; }
+  .namebtn { background: none; border: 0; padding: 0; text-align: left; font-weight: 700; cursor: pointer; }
+  .sub { display: none; color: var(--muted); font-size: 12px; }
   .score { display: inline-block; min-width: 38px; text-align: center; font-family: var(--mono); font-weight: 700;
            border-radius: 5px; padding: 2px 6px; background: #2a2f36; color: var(--low); }
   .score.hi { background: #163828; color: var(--accent); }
   .score.mid { background: #3a2f16; color: var(--amber); }
   .chip { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px;
           background: var(--panel2); border: 1px solid var(--line); margin: 1px 2px 1px 0; }
+  .chip.ph-Börse { color: var(--accent); border-color: #25583f; } .chip.ph-IPO-Pipeline { color: var(--amber); border-color: #5c4a1f; }
+  .chip.ph-Frühphase { color: var(--violet); border-color: #4b3a63; } .chip.ph-Staat { color: var(--blue); border-color: #264766; }
   .ticker { font-family: var(--mono); color: var(--muted); font-size: 12px; margin-left: 6px; }
   .bar { width: 70px; height: 6px; background: #2a2f36; border-radius: 3px; display: inline-block;
          vertical-align: middle; margin-right: 6px; overflow: hidden; }
   .bar i { display: block; height: 100%; background: var(--blue); }
   .muted { color: var(--muted); }
-  .star { background: none; border: 0; color: var(--low); font-size: 16px; cursor: pointer; padding: 0 4px; }
+  .star { background: none; border: 0; color: var(--low); font-size: 18px; cursor: pointer; padding: 0 6px;
+          min-width: 36px; min-height: 36px; }
   .star.on { color: var(--amber); }
-  .empty { padding: 40px; text-align: center; color: var(--muted); }
+  .more { display: block; margin: 14px auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+          padding: 10px 20px; cursor: pointer; min-height: 44px; }
+  .empty { padding: 40px 10px; text-align: center; color: var(--muted); }
   /* Detail */
   .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); display: none; }
   .overlay.open { display: block; }
   aside { position: fixed; top: 0; right: 0; height: 100%; width: min(620px, 100%); background: var(--panel);
-          border-left: 1px solid var(--line); padding: 22px 26px 40px; overflow-y: auto;
-          transform: translateX(100%); transition: transform .2s; }
-  aside.open { transform: none; }
-  aside h3 { margin: 0 30px 4px 0; font-size: 20px; }
+          border-left: 1px solid var(--line); padding: 22px 26px 40px; overflow-y: auto; overscroll-behavior: contain;
+          transform: translateX(100%); transition: transform .2s; visibility: hidden; }
+  aside.open { transform: none; visibility: visible; }
+  aside h3 { margin: 0 40px 4px 0; font-size: 20px; }
   aside h4 { font-size: 12px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 20px 0 6px; }
-  aside .close { position: absolute; top: 14px; right: 16px; background: none; border: 0; color: var(--muted);
-                 font-size: 22px; cursor: pointer; }
+  aside .close { position: absolute; top: 8px; right: 8px; background: none; border: 0; color: var(--muted);
+                 font-size: 26px; cursor: pointer; width: 44px; height: 44px; }
   .facts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
   .fact { background: var(--panel2); border-radius: 6px; padding: 8px 10px; }
   .fact b { display: block; font-size: 18px; font-family: var(--mono); }
   .fact span { font-size: 12px; color: var(--muted); }
+  .timeline { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .timeline b { color: var(--text); font-weight: 600; }
+  .stale { background: #2a2414; border: 1px solid #4d3f1c; color: #f0d79a; padding: 6px 10px; border-radius: 6px; font-size: 12.5px; margin: 8px 0; }
   .crit { display: grid; grid-template-columns: 1fr 120px 28px; gap: 8px; align-items: center; font-size: 13px; margin: 4px 0; }
   .crit .bar { width: 120px; }
   .crit .bar i { background: var(--accent); }
@@ -103,18 +147,32 @@
   .news li { margin: 4px 0; }
   .vchip { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; vertical-align: 1px; }
   .small { font-size: 12px; }
+  .scroll-x { overflow-x: auto; }
   footer { color: var(--muted); font-size: 12px; text-align: center; padding: 20px; border-top: 1px solid var(--line); }
   @media (max-width: 760px) {
-    header, main { padding-left: 14px; padding-right: 14px; }
+    header, main { padding-left: 12px; padding-right: 12px; }
+    header { padding-top: 14px; }
     .hide-sm { display: none; }
+    .sub { display: block; }
     .facts { grid-template-columns: 1fr 1fr; }
+    .kpis { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .kpi { padding: 8px 10px; } .kpi b { font-size: 20px; } .kpi span { font-size: 11px; line-height: 1.2; display: block; }
+    aside { padding: 18px 14px 40px; }
+    td, th { padding-left: 4px; padding-right: 4px; }
+    .crit { grid-template-columns: 1fr 70px 24px; } .crit .bar { width: 70px; }
+    .sources { margin-left: 0; }
+    .filters select { flex: 1 1 calc(50% - 10px); min-width: 0; }
+    .cards { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 8px; padding-bottom: 6px; }
+    .cards > .card { flex: 0 0 82%; scroll-snap-align: start; }
+    .cards > .muted { flex: 1; }
   }
+  @media (prefers-reduced-motion: reduce) { aside { transition: none; } }
 </style>
 </head>
 <body>
 <header>
   <h1>Ole <span>· Zukunftsfirmen-Radar</span></h1>
-  <div class="stand" id="stand">lädt …</div>
+  <div class="stand" id="stand" role="status">lädt …</div>
   <div class="sources" id="sources"></div>
 </header>
 
@@ -122,31 +180,55 @@
   <div id="note"></div>
   <div class="kpis" id="kpis"></div>
 
-  <h2>Neu &amp; Top (letzte 7 Tage)</h2>
+  <h2>Radar <small>· beste Chancen der letzten 7 Tage (Potenzial × Wahrscheinlichkeit)</small></h2>
   <div class="cards" id="topcards"></div>
 
-  <div class="tabs">
-    <button class="tab on" data-tab="firmen">Firmen</button>
-    <button class="tab" data-tab="watch">Watchlist</button>
-    <button class="tab" data-tab="politik">Politik-Signale</button>
+  <details class="box" id="secbox">
+    <summary>Sektoren im Überblick</summary>
+    <div class="inner"><div class="sectors" id="sectors"></div></div>
+  </details>
+  <details class="box" id="matrixbox">
+    <summary>Potenzial-Matrix: wie groß und wie wahrscheinlich?</summary>
+    <div class="inner">
+      <div class="muted small">Jeder Punkt ist eine Firma. Oben rechts liegen die Fälle mit hohem Potenzial UND hoher Eintrittswahrscheinlichkeit. Antippen öffnet die Firma.</div>
+      <div id="matrix"></div>
+    </div>
+  </details>
+
+  <div class="tabs" role="tablist">
+    <button class="tab on" role="tab" aria-selected="true" data-tab="firmen">Firmen</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="ipo">IPO-Pipeline</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="watch">Watchlist</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="politik">Politik-Signale</button>
   </div>
 
   <div class="filters" id="filters">
-    <input type="search" id="q" placeholder="Firma, Ticker, Stichwort …">
-    <select id="sektor"><option value="">Alle Sektoren</option></select>
-    <select id="ereignis"><option value="">Alle Ereignisse</option></select>
-    <label>Score ≥ <input type="range" id="minscore" min="0" max="100" step="5" value="0"> <b id="minscoreval">0</b></label>
+    <input type="search" id="q" placeholder="Firma, Ticker, Stichwort …" aria-label="Suche">
+    <select id="sektor" aria-label="Sektor"><option value="">Alle Sektoren</option></select>
+    <select id="ereignis" aria-label="Ereignis"><option value="">Alle Ereignisse</option></select>
+    <select id="phase" aria-label="Phase"><option value="">Alle Phasen</option></select>
+    <select id="sort" aria-label="Sortierung">
+      <option value="chance">Sortiert: Chancen-Wert</option>
+      <option value="score">Sortiert: Score</option>
+      <option value="prob">Sortiert: Wahrscheinlichkeit</option>
+      <option value="neu">Sortiert: Neueste Meldung</option>
+      <option value="trend">Sortiert: Score-Anstieg</option>
+      <option value="name">Sortiert: Name A–Z</option>
+    </select>
+    <label>Score ≥ <input type="range" id="minscore" min="0" max="100" step="5" value="0" aria-label="Mindest-Score"> <b id="minscoreval">0</b></label>
     <label><input type="checkbox" id="onlytop"> nur Top</label>
+    <label id="newlabel" hidden><input type="checkbox" id="onlynew"> nur Neues</label>
   </div>
 
   <div id="list"></div>
 </main>
 
 <div class="overlay" id="overlay"></div>
-<aside id="detail" aria-hidden="true"></aside>
+<aside id="detail" role="dialog" aria-modal="true" aria-label="Details" aria-hidden="true" inert></aside>
 
 <footer>
-  Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen (Gemini) auf Basis öffentlicher Meldungen und können falsch sein.
+  Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen auf Basis öffentlicher Meldungen und können falsch sein.
+  Der Chancen-Wert ist Score × Eintrittswahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der Einschätzung.
 </footer>
 
 <script>
@@ -155,17 +237,39 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "";
 const fmtDate = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleString("de-DE", {dateStyle: "medium", timeStyle: "short"}); };
 const fmtDay = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleDateString("de-DE", {dateStyle: "medium"}); };
+function ago(iso) {
+  const t = new Date(iso).getTime();
+  if (isNaN(t)) return "";
+  const m = Math.max(0, Math.round((Date.now() - t) / 6e4));
+  if (m < 2) return "gerade eben";
+  if (m < 60) return `vor ${m} Min.`;
+  const h = Math.round(m / 60);
+  if (h < 36) return `vor ${h} Std.`;
+  const d = Math.round(h / 24);
+  return `vor ${d} Tg.`;
+}
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, v); } catch { /* privater Modus */ } },
+};
 const CONF = {niedrig: 0, mittel: 1, hoch: 2};
 const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_form_d: "SEC (Form D)",
   whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News"};
+const PHASE_HINT = {"Börse": "bereits börsennotiert", "IPO-Pipeline": "Börsengang beantragt, geplant oder gerüchteweise",
+  "Frühphase": "Finanzierungsrunde oder Neugründung, noch nicht an der Börse", "Staat": "Staatsbeteiligung oder Staatsauftrag", "Sonstige": "keine klare Phase"};
+const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea", "Staat": "#6aa8ff", "Sonstige": "#8b95a3"};
+const PAGE = 60;
 
-let DATA = null, COMPANIES = [], POLICY = [], tab = "firmen", sortKey = "score", sortDir = -1;
-let watch = new Set(JSON.parse(localStorage.getItem("ole-watch") || "[]"));
+let DATA = null, COMPANIES = [], POLICY = [], tab = "firmen", sortKey = "chance", sortDir = -1, shown = PAGE;
+let prevVisit = 0, loadedAt = 0, wired = false, pushedHash = false;
+let watch = new Set();
+try { watch = new Set(JSON.parse(store.get("ole-watch", "[]"))); } catch { watch = new Set(); }
 
 function scoreClass(s) { return s >= 75 ? "hi" : s >= 50 ? "mid" : ""; }
+const chanceClass = (v) => v >= 65 ? "hi" : v >= 45 ? "mid" : "";
 function isTop(a) { return a.score >= DATA.top.min_score && CONF[a.sicherheit] >= CONF[DATA.top.min_confidence]; }
 
-function group(rows) {
+function group(rows, firmen) {
   const by = new Map();
   for (const a of rows) {
     if (a.ereignis === "Politik-Signal") continue;
@@ -173,6 +277,7 @@ function group(rows) {
     if (!by.has(key)) by.set(key, []);
     by.get(key).push(a);
   }
+  const meta = new Map((firmen || []).map((f) => [f.key, f]));
   return [...by.entries()].map(([key, list]) => {
     list.sort((x, y) => x.bewertet_am.localeCompare(y.bewertet_am));
     let latest = list[list.length - 1];
@@ -182,21 +287,49 @@ function group(rows) {
       latest = {...latest, ereignis: an.aktueller_stand || latest.ereignis,
                 boersenkuerzel: latest.boersenkuerzel || an.boersenkuerzel || "", standAusAnalyse: !!an.aktueller_stand};
     }
-    return {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))]};
+    const m = meta.get(key) || {};
+    const chance = m.chancen_wert ?? Math.round(latest.score * latest.eintrittswahrscheinlichkeit / 100);
+    const c = {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))],
+      m: {chance, phase: m.phase || "Sonstige", neueste: m.neueste_meldung || latest.bewertet_am,
+          erste: m.erste_meldung || list[0].bewertet_am, ersteBew: m.erste_bewertung || list[0].bewertet_am,
+          quellen: m.quellen || 1, bestaetigt: !!m.bestaetigt, trend: m.score_trend || 0}};
+    c.text = (latest.firma + " " + latest.boersenkuerzel + " " + latest.zusammenfassung + " " + list.map((h) => h.titel).join(" ")).toLowerCase();
+    return c;
   });
 }
 
-async function init() {
-  try {
-    DATA = await (await fetch("data.json", {cache: "no-store"})).json();
-  } catch (e) {
-    $("#list").innerHTML = `<div class="empty">data.json konnte nicht geladen werden.</div>`;
-    return;
-  }
-  COMPANIES = group(DATA.bewertungen);
+const isNew = (c) => prevVisit > 0 && new Date(c.m.ersteBew).getTime() > prevVisit;
+const isUp = (c) => prevVisit > 0 && c.m.trend > 0 && new Date(c.latest.bewertet_am).getTime() > prevVisit && !isNew(c);
+
+function visitInit() {
+  const now = Date.now();
+  let cur = +store.get("ole-visit-cur", 0), prev = +store.get("ole-visit-prev", 0);
+  if (cur && now - cur > 30 * 60e3) { prev = cur; store.set("ole-visit-prev", String(prev)); }  // neue Sitzung nach 30 Min. Pause
+  store.set("ole-visit-cur", String(now));
+  return prev;
+}
+
+async function loadData() {
+  const r = await fetch("data.json", {cache: "no-store"});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  DATA = await r.json();
+  DATA.bewertungen = DATA.bewertungen || [];
+  loadedAt = Date.now();
+  COMPANIES = group(DATA.bewertungen, DATA.firmen);
   POLICY = DATA.bewertungen.filter((a) => a.ereignis === "Politik-Signal")
                            .sort((x, y) => y.bewertet_am.localeCompare(x.bewertet_am));
-  renderHeader(); renderKpis(); renderTop(); fillFilters(); renderList();
+}
+
+async function init() {
+  prevVisit = visitInit();
+  try { await loadData(); }
+  catch (e) { $("#list").innerHTML = `<div class="empty">data.json konnte nicht geladen werden. Bitte Seite neu laden.</div>`; return; }
+  fillFilters(); renderAll();
+  openFromHash();
+}
+
+function renderAll() {
+  renderHeader(); renderKpis(); renderTop(); renderSectors(); renderMatrix(); renderList();
 }
 
 function renderHeader() {
@@ -205,64 +338,148 @@ function renderHeader() {
   const heute = Object.values(kk.anfragen || {}).reduce((a, b) => a + b, 0);
   const gesperrt = Object.entries(kk.gesperrt || {}).map(([m, t]) => `${m}: Kontingent leer bis ${fmtDate(t)}`);
   $("#stand").textContent = st.letzter_lauf
-    ? `Letzter Lauf: ${fmtDate(st.letzter_lauf)}${st.modell ? " · " + st.modell : ""} · KI heute: ${heute} Anfragen${gesperrt.length ? " ⚠" : ""}`
+    ? `Letzter Lauf: ${ago(st.letzter_lauf)} (${fmtDate(st.letzter_lauf)}) · KI heute: ${heute} ${heute === 1 ? "Anfrage" : "Anfragen"}${gesperrt.length ? " ⚠" : ""}`
     : "Noch kein Lauf";
-  $("#stand").title = [
+  $("#stand").title = [st.modell ? "Modell: " + st.modell : "",
     ...Object.entries(kk.anfragen || {}).map(([m, n]) => `${m}: ${n} Anfragen heute`),
     ...gesperrt, ...(st.modell_fehler || []), st.hinweis || "", st.analyse_hinweis || "",
   ].filter(Boolean).join("\n");
   $("#sources").innerHTML = (st.quellen || []).map((q) =>
     `<span class="src ${q.ok ? "" : "err"}" title="${esc(q.fehler || q.anzahl + " Meldungen")}">${esc(SOURCE_NAMES[q.name] || q.name)} · ${q.anzahl}</span>`).join("");
   const notes = [];
+  const stale = st.letzter_lauf ? (Date.now() - new Date(st.letzter_lauf)) / 36e5 : 0;
+  if (stale > 4) notes.push(`Achtung: Der letzte Lauf ist ${Math.round(stale)} Std. her (normal: stündlich). Die Daten könnten veraltet sein.`);
   if (st.hinweis) notes.push(esc(st.hinweis));
   const broken = (st.quellen || []).filter((q) => !q.ok);
-  if (broken.length) notes.push("Quelle nicht erreichbar: " + broken.map((q) => esc(SOURCE_NAMES[q.name] || q.name)).join(", ") + " (Details: Maus über die rote Markierung).");
-  $("#note").innerHTML = notes.length ? `<div class="note">${notes.join("<br>")}</div>` : "";
+  if (broken.length) notes.push("Quelle nicht erreichbar: " + broken.map((q) => esc(SOURCE_NAMES[q.name] || q.name)).join(", ") + " (Details: Maus über die rote Markierung oder lange tippen).");
+  let html = notes.length ? `<div class="note">${notes.join("<br>")}</div>` : "";
+  if (prevVisit > 0) {
+    const nNew = COMPANIES.filter(isNew).length, nUp = COMPANIES.filter(isUp).length;
+    if (nNew || nUp) html += `<div class="note info"><span>Seit deinem letzten Besuch (${ago(new Date(prevVisit).toISOString())}): <b>${nNew}</b> neue Firmen, <b>${nUp}</b> mit gestiegenem Score.</span>
+      <button id="shownew">Nur Neues zeigen</button></div>`;
+  }
+  $("#note").innerHTML = html;
+  const sn = $("#shownew");
+  if (sn) sn.onclick = () => { $("#onlynew").checked = true; setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"}); };
+  $("#newlabel").hidden = prevVisit <= 0;
 }
 
 function renderKpis() {
-  const weekAgo = Date.now() - 7 * 864e5, dayAgo = Date.now() - 864e5;
+  const dayAgo = Date.now() - 864e5;
   const recent = DATA.bewertungen.filter((a) => new Date(a.bewertet_am) >= dayAgo).length;
   const tops = COMPANIES.filter((c) => isTop(c.latest)).length;
-  const ipos = COMPANIES.filter((c) => c.latest.ereignis === "IPO-Antrag" && new Date(c.latest.bewertet_am) >= weekAgo).length;
-  const k = [[COMPANIES.length, "Firmen bewertet"], [tops, "Top-Treffer"], [recent, "Bewertungen (24 h)"],
-             [ipos, "IPO-Anträge (7 Tage)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
+  const ipos = COMPANIES.filter((c) => c.m.phase === "IPO-Pipeline").length;
+  const k = [[COMPANIES.length, "Firmen beobachtet"], [tops, "Top-Treffer"], [ipos, "in der IPO-Pipeline"],
+             [recent, "Bewertungen (24 h)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
   $("#kpis").innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+}
+
+function badges(c) {
+  return (isNew(c) ? `<span class="badge-new">NEU</span>` : "") +
+    (c.m.trend > 0 ? `<span class="up" title="Score seit der vorigen Meldung gestiegen">▲${c.m.trend}</span>` : c.m.trend < 0 ? `<span class="down" title="Score gesunken">▼${-c.m.trend}</span>` : "");
 }
 
 function renderTop() {
   const weekAgo = Date.now() - 7 * 864e5;
-  const list = COMPANIES.filter((c) => isTop(c.latest) && new Date(c.latest.bewertet_am) >= weekAgo)
-                        .sort((a, b) => b.latest.score - a.latest.score).slice(0, 8);
+  let list = COMPANIES.filter((c) => new Date(c.m.neueste) >= weekAgo);
+  list = list.sort((a, b) => b.m.chance - a.m.chance).slice(0, 8);
   $("#topcards").innerHTML = list.length ? list.map((c) => `
-    <div class="card" data-key="${esc(c.key)}">
-      <div class="top"><span class="name">${esc(c.latest.firma)}</span><span class="score hi">${c.latest.score}</span></div>
-      <div>${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
+    <button class="card" data-key="${esc(c.key)}" style="border-left-color:${PHASE_COLOR[c.m.phase] || "#4cc38a"}">
+      <div class="top"><span class="name">${esc(c.latest.firma)}${badges(c)}</span>
+        <span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert: Score × Wahrscheinlichkeit × Sicherheit">${c.m.chance}</span></div>
+      <div>${phaseChip(c.m.phase)}${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
+      <div class="meta">Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} % wahrscheinlich · Meldung ${ago(c.m.neueste)}${c.m.bestaetigt ? " · mehrfach bestätigt" : ""}</div>
       <p>${esc(c.latest.zusammenfassung)}</p>
-    </div>`).join("") : `<div class="muted">Diese Woche noch keine Top-Treffer.</div>`;
-  document.querySelectorAll("#topcards .card").forEach((el) => el.onclick = () => openCompany(el.dataset.key));
+    </button>`).join("") : `<div class="muted">In den letzten 7 Tagen gab es keine neuen Meldungen zu beobachteten Firmen.</div>`;
 }
 
 function chips(list) { return (list || []).map((s) => `<span class="chip">${esc(s)}</span>`).join(""); }
+function phaseChip(p) { if (p === "Sonstige") return ""; return `<span class="chip ph-${esc(p)}" title="${esc(PHASE_HINT[p] || "")}">${esc(p)}</span>`; }
+
+function renderSectors() {
+  const max = Math.max(1, ...(DATA.sektor_uebersicht || []).map((s) => s.schnitt_chance));
+  const cur = $("#sektor").value;
+  $("#sectors").innerHTML = (DATA.sektor_uebersicht || []).map((s) => `
+    <button class="sec ${cur === s.sektor ? "on" : ""}" data-sek="${esc(s.sektor)}" ${s.anzahl ? "" : "disabled"} style="--heat:${(s.schnitt_chance / max * .35).toFixed(2)}"
+      title="Ø Chancen-Wert ${s.schnitt_chance}">
+      <b>${esc(s.sektor)}</b><span>${s.anzahl} Firmen · Ø Score ${s.schnitt_score}</span>
+      <span>${s.beste ? "Top: " + esc(s.beste) : "–"}</span></button>`).join("");
+}
+
+function renderMatrix() {
+  const pts = COMPANIES;
+  if (!pts.length) { $("#matrix").innerHTML = `<div class="empty">Noch keine Daten.</div>`; return; }
+  const W = 600, H = 360, L = 40, B = 40, T = 24, R = 10;
+  const xs = pts.map((c) => c.latest.eintrittswahrscheinlichkeit), ys = pts.map((c) => c.latest.score);
+  const x0 = Math.max(0, Math.floor((Math.min(...xs) - 5) / 10) * 10), y0 = Math.max(0, Math.floor((Math.min(...ys) - 5) / 10) * 10);
+  const X = (v) => L + (v - x0) / Math.max(1, 100 - x0) * (W - L - R), Y = (v) => H - B - (v - y0) / Math.max(1, 100 - y0) * (H - B - T);
+  const mx = X(60), my = Y(DATA.top.min_score);
+  const grid = [];
+  for (let v = Math.ceil(x0 / 20) * 20; v <= 100; v += 20) grid.push(`<text x="${X(v)}" y="${H - 22}" text-anchor="middle">${v} %</text>`);
+  for (let v = Math.ceil(y0 / 10) * 10; v <= 100; v += 10) grid.push(`<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f2630"/><text x="${L - 4}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`);
+  const dots = [...pts].sort((a, b) => a.m.chance - b.m.chance).map((c) => {
+    const col = PHASE_COLOR[c.m.phase] || "#8b95a3";
+    return `<circle class="pt" data-key="${esc(c.key)}" cx="${X(c.latest.eintrittswahrscheinlichkeit).toFixed(1)}" cy="${Y(c.latest.score).toFixed(1)}" r="${(4 + c.m.chance / 25).toFixed(1)}"
+      fill="${col}" fill-opacity=".55" stroke="${col}" tabindex="0" role="button" aria-label="${esc(c.latest.firma)}: Score ${c.latest.score}, Wahrscheinlichkeit ${c.latest.eintrittswahrscheinlichkeit} Prozent"><title>${esc(c.latest.firma)} · Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} %</title></circle>`;
+  }).join("");
+  const labels = [...pts].sort((a, b) => b.m.chance - a.m.chance).slice(0, 5).map((c) =>
+    `<text x="${(X(c.latest.eintrittswahrscheinlichkeit) + 8).toFixed(1)}" y="${(Y(c.latest.score) + 4).toFixed(1)}" style="fill:#c9d1d9" pointer-events="none">${esc(c.latest.firma.slice(0, 14))}</text>`).join("");
+  const legend = Object.keys(PHASE_COLOR).map((p) => `<span><span class="dot" style="background:${PHASE_COLOR[p]}"></span>${esc(p)}</span>`).join("");
+  $("#matrix").innerHTML = `<svg class="matrix" viewBox="0 0 ${W} ${H}" role="group" aria-label="Potenzial-Matrix: Wahrscheinlichkeit (waagerecht) gegen Score (senkrecht)">
+    ${grid.join("")}
+    <rect x="${mx}" y="${T}" width="${W - R - mx}" height="${my - T}" fill="#4cc38a" fill-opacity=".07" stroke="#25583f" stroke-dasharray="4 4"/>
+    <text x="${W - R - 4}" y="${T + 16}" text-anchor="end" style="fill:#4cc38a">groß &amp; wahrscheinlich</text>
+    <text x="${(L + W) / 2}" y="${H - 2}" text-anchor="middle" style="font-size:13px">Eintrittswahrscheinlichkeit →</text>
+    <text x="4" y="12" style="font-size:13px">Score ↑</text>
+    ${dots}${labels}</svg><div class="legend">${legend}<span>Punktgröße = Chancen-Wert</span></div>`;
+}
 
 function fillFilters() {
-  const sectors = DATA.sektoren || [];
-  $("#sektor").innerHTML += sectors.map((s) => `<option>${esc(s)}</option>`).join("");
-  const events = [...new Set(COMPANIES.map((c) => c.latest.ereignis))].sort();
-  $("#ereignis").innerHTML += events.map((s) => `<option>${esc(s)}</option>`).join("");
-  ["#q", "#sektor", "#ereignis", "#minscore", "#onlytop"].forEach((id) => $(id).addEventListener("input", renderList));
-  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => {
-    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
-    tab = b.dataset.tab; renderList();
+  if (wired) return;
+  wired = true;
+  $("#sektor").innerHTML += (DATA.sektoren || []).map((s) => `<option>${esc(s)}</option>`).join("");
+  $("#ereignis").innerHTML += [...new Set(COMPANIES.map((c) => c.latest.ereignis))].sort().map((s) => `<option>${esc(s)}</option>`).join("");
+  $("#phase").innerHTML += Object.keys(PHASE_COLOR).map((s) => `<option>${esc(s)}</option>`).join("");
+  let t = 0;
+  const reset = () => { shown = PAGE; renderList(); };
+  $("#q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(reset, 150); });
+  ["#sektor", "#ereignis", "#phase", "#minscore", "#onlytop", "#onlynew"].forEach((id) => $(id).addEventListener("input", () => {
+    if (id === "#sektor") renderSectors();
+    reset();
+  }));
+  $("#sort").addEventListener("input", () => { sortKey = $("#sort").value; sortDir = sortKey === "name" ? 1 : -1; reset(); });
+  document.querySelectorAll(".tab").forEach((b) => b.onclick = () => setTab(b.dataset.tab));
+  $("#sectors").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-sek]"); if (!b || b.disabled) return;
+    $("#sektor").value = $("#sektor").value === b.dataset.sek ? "" : b.dataset.sek;
+    renderSectors(); setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"});
+  });
+  $("#matrix").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
+  $("#matrix").addEventListener("keydown", (e) => { const p = e.target.closest("[data-key]"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCompany(p.dataset.key); } });
+  $("#topcards").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
+  $("#list").addEventListener("click", onListClick);
+  $("#list").addEventListener("keydown", (e) => {
+    const th = e.target.closest("th[data-sort]");
+    if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); th.click(); }
+  });
+  document.addEventListener("visibilitychange", async () => {
+    if (document.visibilityState === "visible" && Date.now() - loadedAt > 10 * 60e3) {
+      try { await loadData(); renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
+    }
   });
 }
 
-function matches(a, extraText = "") {
+function setTab(name) {
+  tab = name; shown = PAGE;
+  document.querySelectorAll(".tab").forEach((x) => { const on = x.dataset.tab === name; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
+  renderList();
+}
+
+function matches(a, text) {
   const q = $("#q").value.trim().toLowerCase();
   const sek = $("#sektor").value, ev = $("#ereignis").value;
   const min = +$("#minscore").value;
-  $("#minscoreval").textContent = min;
-  if (q && !(a.firma + " " + a.boersenkuerzel + " " + a.zusammenfassung + " " + extraText).toLowerCase().includes(q)) return false;
+  if (q && !text.includes(q)) return false;
   if (sek && !(a.sektoren || []).includes(sek)) return false;
   if (ev && a.ereignis !== ev && tab !== "politik") return false;
   if (a.score < min) return false;
@@ -270,71 +487,98 @@ function matches(a, extraText = "") {
   return true;
 }
 
+// Spalten: [Schlüssel, Titel, Sortierwert, Klasse, Erklärung]
 const COLS = [
-  ["", null], ["Score", (c) => c.latest.score], ["Firma", (c) => c.latest.firma.toLowerCase()],
-  ["Ereignis", (c) => c.latest.ereignis], ["Sektoren", null], ["Rolle", (c) => c.latest.rolle],
-  ["Eintritt", (c) => c.latest.eintrittswahrscheinlichkeit], ["Sicherheit", (c) => CONF[c.latest.sicherheit]],
-  ["Zuletzt", (c) => c.latest.bewertet_am], ["Meld.", (c) => c.history.length],
+  ["", "", null, "", ""],
+  ["chance", "Chance", (c) => c.m.chance, "", "Chancen-Wert 0–100: Score × Eintrittswahrscheinlichkeit, abgeschwächt bei geringer Sicherheit"],
+  ["score", "Score", (c) => c.latest.score, "hide-sm", "Potenzial-Score 0–100 aus sechs gewichteten Kriterien"],
+  ["name", "Firma", (c) => c.latest.firma.toLowerCase(), "", ""],
+  ["ereignis", "Ereignis", (c) => c.latest.ereignis, "hide-sm", ""],
+  ["", "Sektoren", null, "hide-sm", ""],
+  ["", "Rolle", null, "hide-sm", "Rolle in der Wertschöpfungskette"],
+  ["prob", "Wahrsch.", (c) => c.latest.eintrittswahrscheinlichkeit, "hide-sm", "Eintrittswahrscheinlichkeit des Potenzials"],
+  ["conf", "Sicherheit", (c) => CONF[c.latest.sicherheit], "hide-sm", "Wie sicher ist sich die KI bei ihrer Einschätzung?"],
+  ["neu", "Meldung", (c) => c.m.neueste, "", "Wann wurde die neueste Meldung veröffentlicht?"],
+  ["meld", "Anz.", (c) => c.history.length, "hide-sm", "Anzahl Meldungen zu dieser Firma"],
 ];
+const SORTERS = {chance: (c) => c.m.chance, score: (c) => c.latest.score, prob: (c) => c.latest.eintrittswahrscheinlichkeit,
+  neu: (c) => c.m.neueste, trend: (c) => c.m.trend, name: (c) => c.latest.firma.toLowerCase()};
+
+function visibleRows() {
+  let rows = COMPANIES.filter((c) => matches(c.latest, c.text));
+  if (tab === "watch") rows = rows.filter((c) => watch.has(c.key));
+  if (tab === "ipo") rows = rows.filter((c) => c.m.phase === "IPO-Pipeline");
+  const ph = $("#phase").value;
+  if (ph) rows = rows.filter((c) => c.m.phase === ph);
+  if ($("#onlynew").checked) rows = rows.filter((c) => isNew(c) || isUp(c));
+  const get = (COLS.find((col) => col[0] === sortKey) || [])[2] || SORTERS[sortKey] || SORTERS.chance;
+  rows.sort((a, b) => { const x = get(a), y = get(b); return (x > y ? 1 : x < y ? -1 : 0) * sortDir || b.m.chance - a.m.chance; });
+  return rows;
+}
 
 function renderList() {
   if (!DATA) return;
+  $("#minscoreval").textContent = $("#minscore").value;
+  $("#sort").value = SORTERS[sortKey] ? sortKey : $("#sort").value;
   if (tab === "politik") return renderPolicy();
-  let rows = COMPANIES.filter((c) => matches(c.latest, c.history.map((h) => h.titel).join(" ")));
-  if (tab === "watch") rows = rows.filter((c) => watch.has(c.key));
-  const getter = COLS.find(([n]) => n && sortKeyName(n) === sortKey)?.[1] || ((c) => c.latest.score);
-  rows.sort((a, b) => { const x = getter(a), y = getter(b); return (x > y ? 1 : x < y ? -1 : 0) * sortDir; });
-
+  const rows = visibleRows();
   if (!rows.length) {
     const msg = !DATA.bewertungen.length
       ? "Noch keine Bewertungen. Der Monitor läuft stündlich – oder auf GitHub unter Actions → monitor → „Run workflow“ sofort starten."
-      : tab === "watch" ? "Watchlist ist leer. Mit ★ in der Tabelle Firmen hinzufügen." : "Keine Treffer für diese Filter.";
+      : tab === "watch" ? "Watchlist ist leer. Mit ★ in der Tabelle Firmen hinzufügen."
+      : tab === "ipo" ? "Keine Firmen in der IPO-Pipeline für diese Filter." : "Keine Treffer für diese Filter.";
     $("#list").innerHTML = `<div class="empty">${msg}</div>`;
     return;
   }
-  const head = COLS.map(([n, g], i) => `<th class="${[4, 5, 9].includes(i) ? "hide-sm" : ""}" data-sort="${g ? sortKeyName(n) : ""}">${n}${sortKey === sortKeyName(n) && g ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("");
-  const body = rows.map((c) => { const a = c.latest; return `
-    <tr data-key="${esc(c.key)}">
-      <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" title="Watchlist">★</button></td>
-      <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
-      <td><b>${esc(a.firma)}</b>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${verdictChip(c.key)}</td>
-      <td>${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}</td>
+  const head = COLS.map(([k, n, g, cls, tip]) => `<th class="${cls}" ${g ? `data-sort="${k}" tabindex="0" aria-sort="${sortKey === k ? (sortDir < 0 ? "descending" : "ascending") : "none"}"` : ""} ${tip ? `title="${esc(tip)}"` : ""}>${n}${sortKey === k && g ? (sortDir < 0 ? " ↓" : " ↑") : ""}</th>`).join("");
+  const body = rows.slice(0, shown).map((c) => { const a = c.latest; return `
+    <tr data-key="${esc(c.key)}" class="${isNew(c) || isUp(c) ? "fresh" : ""}">
+      <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" aria-pressed="${watch.has(c.key)}" aria-label="${esc(a.firma)} auf die Watchlist">★</button></td>
+      <td><span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert">${c.m.chance}</span></td>
+      <td class="hide-sm"><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
+      <td><button class="namebtn" data-open="${esc(c.key)}">${esc(a.firma)}</button>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${badges(c)}${verdictChip(c.key)}
+        <div class="sub">${phaseChip(c.m.phase)} ${esc(a.ereignis)} · Score ${a.score} · ${a.eintrittswahrscheinlichkeit} % · Sicherheit ${esc(a.sicherheit)}</div></td>
+      <td class="hide-sm">${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}<br>${phaseChip(c.m.phase)}</td>
       <td class="hide-sm">${chips(c.sectors)}</td>
       <td class="hide-sm muted">${esc(a.rolle)}</td>
-      <td><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
-      <td>${esc(a.sicherheit)}</td>
-      <td class="muted">${fmtDay(a.bewertet_am)}</td>
-      <td class="hide-sm muted">${c.history.length}</td>
+      <td class="hide-sm"><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
+      <td class="hide-sm">${esc(a.sicherheit)}</td>
+      <td class="muted" style="white-space:nowrap" title="${esc(fmtDate(c.m.neueste))}">${esc(ago(c.m.neueste))}</td>
+      <td class="hide-sm muted">${c.history.length}${c.m.bestaetigt ? ` <span title="mehrere unabhängige Meldungen">✓</span>` : ""}</td>
     </tr>`; }).join("");
-  $("#list").innerHTML = `<table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
-  document.querySelectorAll("th[data-sort]").forEach((th) => th.onclick = () => {
-    if (!th.dataset.sort) return;
-    sortDir = sortKey === th.dataset.sort ? -sortDir : -1; sortKey = th.dataset.sort; renderList();
-  });
-  document.querySelectorAll("tbody tr").forEach((tr) => tr.onclick = (e) => {
-    if (e.target.dataset.star) return toggleWatch(e.target.dataset.star);
-    openCompany(tr.dataset.key);
-  });
+  const more = rows.length > shown ? `<button class="more" id="more">Mehr anzeigen (${rows.length - shown} weitere)</button>` : "";
+  $("#list").innerHTML = `<div class="muted small" style="padding:0 0 6px">${rows.length} Firmen</div><div class="tablewrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>${more}`;
 }
 
-function sortKeyName(n) { return n.toLowerCase().replace(/\W/g, ""); }
+function onListClick(e) {
+  if (e.target.closest("#more")) { shown += PAGE; return renderList(); }
+  const th = e.target.closest("th[data-sort]");
+  if (th) { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; shown = PAGE; return renderList(); }
+  const star = e.target.closest("[data-star]");
+  if (star) return toggleWatch(star.dataset.star);
+  const pol = e.target.closest("tr[data-i]");
+  if (pol) { const a = POLICY_ROWS[+pol.dataset.i]; return openDetail(a, [a]); }
+  const tr = e.target.closest("tr[data-key]");
+  if (tr) openCompany(tr.dataset.key);
+}
 
 function toggleWatch(key) {
   watch.has(key) ? watch.delete(key) : watch.add(key);
-  localStorage.setItem("ole-watch", JSON.stringify([...watch]));
+  store.set("ole-watch", JSON.stringify([...watch]));
   renderList();
 }
 
+let POLICY_ROWS = [];
 function renderPolicy() {
-  const rows = POLICY.filter((a) => matches(a, a.titel));
-  $("#list").innerHTML = rows.length ? `<table><thead><tr><th>Score</th><th>Maßnahme</th><th class="hide-sm">Sektoren</th><th>Datum</th></tr></thead><tbody>` +
+  POLICY_ROWS = POLICY.filter((a) => matches(a, (a.firma + " " + a.zusammenfassung + " " + a.titel).toLowerCase()));
+  const rows = POLICY_ROWS;
+  $("#list").innerHTML = rows.length ? `<div class="tablewrap"><table><thead><tr><th>Score</th><th>Maßnahme</th><th class="hide-sm">Sektoren</th><th>Datum</th></tr></thead><tbody>` +
     rows.map((a, i) => `<tr data-i="${i}">
       <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
       <td><b>${esc(a.firma)}</b><div class="muted">${esc(a.zusammenfassung)}</div></td>
       <td class="hide-sm">${chips(a.sektoren)}</td>
-      <td class="muted">${fmtDay(a.bewertet_am)}</td></tr>`).join("") + `</tbody></table>`
+      <td class="muted">${fmtDay(a.veroeffentlicht && !isNaN(new Date(a.veroeffentlicht)) ? a.veroeffentlicht : a.bewertet_am)}</td></tr>`).join("") + `</tbody></table></div>`
     : `<div class="empty">Noch keine Politik-Signale.</div>`;
-  document.querySelectorAll("tbody tr").forEach((tr) => tr.onclick = () => openDetail(rows[+tr.dataset.i], [rows[+tr.dataset.i]]));
 }
 
 const COLORS = ["#4cc38a", "#6aa8ff", "#e0a63a", "#c792ea", "#f07272", "#5fd3e0", "#8b95a3"];
@@ -359,7 +603,8 @@ function lineChart(paths, own) {
   const all = names.flatMap((t) => paths[t].map((p) => p[1]));
   const lo = Math.min(...all, 100), hi = Math.max(...all, 100);
   const dates = [...new Set(names.flatMap((t) => paths[t].map((p) => p[0])))].sort();
-  const x = (d) => pad + dates.indexOf(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
+  const di = new Map(dates.map((d, i) => [d, i]));
+  const x = (d) => pad + di.get(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
   const y = (v) => h - pad - (v - lo) / Math.max(1, hi - lo) * (h - 2 * pad);
   const lines = names.map((t, i) => `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="${t === own ? 2.6 : 1.4}"
       opacity="${t === own || !own ? 1 : .75}" points="${paths[t].map((p) => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ")}"/>`).join("");
@@ -389,9 +634,12 @@ function analysisHtml(an) {
   const news = (an.news || []).map((n) => { const u = safeUrl(n.url); return `<li><span class="muted">${esc(n.datum)} · ${esc(n.quelle)}</span><br>
       ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.titel)}</a>` : esc(n.titel)}</li>`; }).join("");
   const errs = Object.entries(m.fehler || {});
+  const alterTage = (Date.now() - new Date(an.analysiert_am)) / 864e5;
+  const kursStand = (k[own] || Object.values(k)[0] || {}).stand || "";
   return `<div class="analysis">
     <h3>Begründete Analyse <span class="verdict ${esc(an.urteil)}">${esc(an.urteil)}</span></h3>
-    <div class="muted small">Stand ${fmtDate(an.analysiert_am)} · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}</div>
+    <div class="muted small">Stand ${fmtDate(an.analysiert_am)} (${esc(ago(an.analysiert_am))}) · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}${kursStand ? ` · Kurse vom ${esc(kursStand)}` : ""}</div>
+    ${alterTage >= 2 ? `<div class="stale">Diese Analyse ist ${Math.round(alterTage)} Tage alt. Kurse, Nachrichten und Faktencheck können überholt sein.</div>` : ""}
     ${an.aktueller_stand ? `<p>Aktueller Stand laut neuesten Meldungen: <b>${esc(an.aktueller_stand)}</b>${an.boersenkuerzel ? ` · Ticker <b>${esc(an.boersenkuerzel)}</b>` : ""}</p>` : ""}
     ${an.faktencheck ? `<h4>Live-Faktencheck (Websuche vom ${fmtDay(an.analysiert_am)})</h4>
       <p class="small" style="white-space:pre-line">${esc(an.faktencheck)}</p>
@@ -417,6 +665,8 @@ function analysisHtml(an) {
   </div>`;
 }
 
+
+
 function openCompany(key) {
   const c = COMPANIES.find((x) => x.key === key);
   if (c) openDetail(c.latest, c.history);
@@ -432,27 +682,41 @@ function sparkline(history) {
     ${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#4cc38a"/>`).join("")}</svg>`;
 }
 
+let lastFocus = null;
 function openDetail(a, history) {
+  const key = a.firma_key || a.firma;
+  const c = COMPANIES.find((x) => x.key === key);
+  const isPolicy = a.ereignis === "Politik-Signal";
   const crit = Object.entries(DATA.kriterien).map(([k, label]) => `
     <div class="crit"><span>${esc(label)} <span class="muted">(${DATA.gewichte[k] ?? 0} %)</span></span>
     <span class="bar"><i style="width:${(a.kriterien?.[k] ?? 0) * 10}%"></i></span><b>${a.kriterien?.[k] ?? 0}</b></div>`).join("");
   const hist = [...history].reverse().map((h) => {
     const url = safeUrl(h.url);
-    return `<tr><td class="muted">${fmtDay(h.bewertet_am)}</td><td><span class="score ${scoreClass(h.score)}">${h.score}</span></td>
+    return `<tr><td class="muted">${fmtDay(h.veroeffentlicht && !isNaN(new Date(h.veroeffentlicht)) ? h.veroeffentlicht : h.bewertet_am)}</td><td><span class="score ${scoreClass(h.score)}">${h.score}</span></td>
       <td>${esc(h.ereignis)}<br><span class="muted">${esc(SOURCE_NAMES[h.quelle] || h.quelle)}:</span>
       ${url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(h.titel)}</a>` : esc(h.titel)}</td></tr>`;
   }).join("");
-  const key = a.firma_key || a.firma;
+  let radar = "";
+  if (c && !isPolicy) {
+    const rank = [...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1;
+    const sek = (DATA.sektor_uebersicht || []).filter((s) => (a.sektoren || []).includes(s.sektor));
+    const sekTxt = sek.map((s) => `${esc(s.sektor)}-Ø ${s.schnitt_score}`).join(", ");
+    radar = `<div class="timeline">Phase: ${phaseChip(c.m.phase)} · Erste Meldung <b>${esc(ago(c.m.erste))}</b>, neueste <b>${esc(ago(c.m.neueste))}</b>
+      · ${c.history.length} Meldung${c.history.length === 1 ? "" : "en"} aus ${c.m.quellen} Quelle${c.m.quellen === 1 ? "" : "n"}${c.m.bestaetigt ? " (mehrfach bestätigt)" : " (noch unbestätigt)"}
+      ${c.m.trend ? ` · Score-Änderung <b class="${c.m.trend > 0 ? "pos" : "neg"}">${c.m.trend > 0 ? "+" : ""}${c.m.trend}</b>` : ""}${sekTxt ? ` · Vergleich: ${sekTxt}` : ""}</div>`;
+  }
   $("#detail").innerHTML = `
     <button class="close" aria-label="Schließen">×</button>
     <h3>${esc(a.firma)}${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}</h3>
     <div>${chips([a.ereignis, a.rolle])}${chips(a.sektoren)}</div>
-    ${a.ereignis !== "Politik-Signal" ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
+    ${!isPolicy ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar" aria-pressed="${watch.has(key)}">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
     <div class="facts">
+      ${c && !isPolicy ? `<div class="fact" title="Score × Wahrscheinlichkeit × Sicherheit"><b>${c.m.chance}</b><span>Chancen-Wert · Rang ${[...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1}/${COMPANIES.length}</span></div>` : ""}
       <div class="fact"><b>${a.score}</b><span>Potenzial-Score</span></div>
       <div class="fact"><b>${a.eintrittswahrscheinlichkeit}%</b><span>Eintrittswahrscheinlichkeit</span></div>
-      <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit</span></div>
+      <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit der Einschätzung</span></div>
     </div>
+    ${radar}
     <h4>Was ist passiert?</h4><p>${esc(a.zusammenfassung)}</p>
     <h4>Begründung</h4><p>${esc(a.begruendung)}</p>
     <h4>Risiken</h4><p>${esc(a.risiken)}</p>
@@ -460,19 +724,48 @@ function openDetail(a, history) {
     ${history.length > 1 ? `<h4>Score-Verlauf</h4>${sparkline(history)}` : ""}
     <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
     ${analysisHtml((DATA.analysen || {})[key])}`;
+  const wasOpen = $("#detail").classList.contains("open");
+  if (!wasOpen) lastFocus = document.activeElement;
   $("#detail").classList.add("open"); $("#overlay").classList.add("open");
-  $("#detail").setAttribute("aria-hidden", "false");
+  $("#detail").removeAttribute("inert"); $("#detail").setAttribute("aria-hidden", "false");
+  $("#detail").setAttribute("aria-label", a.firma);
+  document.body.classList.add("lock");
+  $("#detail").scrollTop = 0;
   $("#detail .close").onclick = closeDetail;
+  $("#detail .close").focus({preventScroll: true});
   const ds = $("#dstar");
-  if (ds) ds.onclick = () => { toggleWatch(key); openDetail(a, history); };
+  if (ds) ds.onclick = () => {
+    watch.has(key) ? watch.delete(key) : watch.add(key);
+    store.set("ole-watch", JSON.stringify([...watch]));
+    ds.classList.toggle("on", watch.has(key)); ds.setAttribute("aria-pressed", watch.has(key));
+    ds.textContent = "★ " + (watch.has(key) ? "auf der Watchlist" : "zur Watchlist");
+    renderList();
+  };
+  if (!isPolicy && location.hash !== "#f=" + encodeURIComponent(key)) { history_push("#f=" + encodeURIComponent(key)); }
 }
 
-function closeDetail() {
+function history_push(hash) { try { window.history.pushState(null, "", hash); pushedHash = true; } catch { /* file:// o. ä. */ } }
+
+function hideDetail() {
   $("#detail").classList.remove("open"); $("#overlay").classList.remove("open");
-  $("#detail").setAttribute("aria-hidden", "true");
+  $("#detail").setAttribute("aria-hidden", "true"); $("#detail").setAttribute("inert", "");
+  document.body.classList.remove("lock");
+  if (lastFocus && lastFocus.focus && document.contains(lastFocus)) lastFocus.focus({preventScroll: true});
 }
+function closeDetail() {
+  if (location.hash.startsWith("#f=")) {
+    if (pushedHash) { pushedHash = false; window.history.back(); return; }  // popstate schließt
+    try { window.history.replaceState(null, "", location.pathname + location.search); } catch { /* egal */ }
+  }
+  hideDetail();
+}
+function openFromHash() {
+  const m = location.hash.match(/^#f=(.+)$/);
+  if (m) { try { openCompany(decodeURIComponent(m[1])); } catch { /* kaputter Link */ } }
+}
+window.addEventListener("popstate", () => { if (location.hash.startsWith("#f=")) openFromHash(); else hideDetail(); });
 $("#overlay").onclick = closeDetail;
-document.addEventListener("keydown", (e) => e.key === "Escape" && closeDetail());
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#detail").classList.contains("open")) closeDetail(); });
 init();
 </script>
 </body>

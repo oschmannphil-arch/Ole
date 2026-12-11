@@ -1,0 +1,72 @@
+import json
+
+from ole import build_site as bs
+
+
+def _a(firma, score, prob=70, sich="mittel", ereignis="Finanzierungsrunde", quelle="google_news",
+       url=None, pub="Thu, 10 Dec 2026 10:00:00 GMT", bewertet="2026-12-11T10:00:00+00:00", sektoren=("KI",)):
+    return {"firma": firma, "firma_key": firma.lower(), "score": score, "eintrittswahrscheinlichkeit": prob,
+            "sicherheit": sich, "ereignis": ereignis, "quelle": quelle, "url": url or f"https://x.test/{firma}{score}",
+            "veroeffentlicht": pub, "bewertet_am": bewertet, "sektoren": list(sektoren)}
+
+
+def test_parse_zeit_rfc_iso_und_muell():
+    assert bs.parse_zeit("Thu, 10 Dec 2026 10:47:29 GMT").isoformat() == "2026-12-10T10:47:29+00:00"
+    assert bs.parse_zeit("2026-12-11T11:49:06+00:00").hour == 11
+    assert bs.parse_zeit("2026-12-11T11:49:06Z").hour == 11
+    assert bs.parse_zeit("kein datum") is None and bs.parse_zeit("") is None and bs.parse_zeit(None) is None
+
+
+def test_chancen_wert_gewichtet_nach_sicherheit_und_klemmt():
+    assert bs.chancen_wert(80, 50, "hoch") == 40
+    assert bs.chancen_wert(80, 50, "mittel") == 34
+    assert bs.chancen_wert(80, 50, "niedrig") < bs.chancen_wert(80, 50, "mittel")
+    assert bs.chancen_wert(150, 150, "hoch") == 100 and bs.chancen_wert(-5, 50, "hoch") == 0
+    assert bs.chancen_wert(80, 50, "unbekannt") == bs.chancen_wert(80, 50, "niedrig")
+
+
+def test_phase_nutzt_aktuellen_stand_aus_analyse():
+    assert bs.phase_von("IPO-Antrag") == "IPO-Pipeline"
+    assert bs.phase_von("IPO-Antrag", {"aktueller_stand": "Börsengang erfolgt"}) == "Börse"
+    assert bs.phase_von("Sonstiges") == "Sonstige"
+
+
+def test_firmen_kennzahlen_gruppiert_und_trend():
+    rows = [
+        _a("Acme", 60, bewertet="2026-12-10T10:00:00+00:00", pub="Wed, 09 Dec 2026 10:00:00 GMT"),
+        _a("Acme", 72, quelle="edgar_ipo", ereignis="IPO-Antrag"),
+        _a("Solo", 50),
+        _a("Regierung", 90, ereignis="Politik-Signal"),
+    ]
+    out = {f["key"]: f for f in bs.firmen_kennzahlen(rows, {})}
+    assert set(out) == {"acme", "solo"}  # Politik-Signale zählen nicht als Firma
+    acme = out["acme"]
+    assert acme["meldungen"] == 2 and acme["quellen"] == 2 and acme["bestaetigt"] is True
+    assert acme["score_trend"] == 12 and acme["score_start"] == 60
+    assert acme["phase"] == "IPO-Pipeline"
+    assert acme["erste_meldung"].startswith("2026-12-09") and acme["neueste_meldung"].startswith("2026-12-10")
+    assert out["solo"]["bestaetigt"] is False and out["solo"]["score_trend"] == 0
+
+
+def test_firmen_sortiert_nach_chancen_wert():
+    rows = [_a("Klein", 40), _a("Gross", 90, prob=90, sich="hoch")]
+    assert [f["key"] for f in bs.firmen_kennzahlen(rows, {})] == ["gross", "klein"]
+
+
+def test_sektor_uebersicht():
+    rows = [_a("A", 80, sektoren=("KI", "Energie")), _a("B", 60, sektoren=("KI",))]
+    firmen = bs.firmen_kennzahlen(rows, {})
+    ue = {s["sektor"]: s for s in bs.sektor_uebersicht(rows, firmen, ["KI", "Energie", "Robotik"])}
+    assert ue["KI"]["anzahl"] == 2 and ue["KI"]["schnitt_score"] == 70 and ue["KI"]["beste"] == "A"
+    assert ue["Energie"]["anzahl"] == 1
+    assert ue["Robotik"]["anzahl"] == 0 and ue["Robotik"]["beste"] == ""
+
+
+def test_build_schreibt_neue_felder(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "assessments.json").write_text(json.dumps([_a("Acme", 77)]))
+    out = bs.build(data, tmp_path / "site")
+    d = json.loads((out / "data.json").read_text())
+    assert d["firmen"][0]["key"] == "acme" and d["sektor_uebersicht"]
+    assert (out / "index.html").exists()
