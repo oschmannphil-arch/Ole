@@ -174,6 +174,10 @@
   .pos { color: var(--accent); } .neg { color: var(--red); }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
   .legend i { display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; }
+  .chart { position: relative; touch-action: pan-y; cursor: crosshair; }
+  .chart .tip { position: absolute; top: 4px; z-index: 2; pointer-events: none; background: #161b22; border: 1px solid #2a323d;
+    border-radius: 6px; padding: 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
+  .chart .tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
   .points { margin: 4px 0; padding-left: 18px; } .points li { margin: 2px 0; }
   .news li { margin: 4px 0; }
   .vchip { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; vertical-align: 1px; }
@@ -692,23 +696,75 @@ function pct(v) {
 const pctText = (v) => v === null || v === undefined ? "–" : `${v > 0 ? "+" : ""}${Number(v).toLocaleString("de-DE")} %`;
 const num = (v) => v === null || v === undefined ? `<span class="muted">–</span>` : Number(v).toLocaleString("de-DE");
 
-function lineChart(paths, own) {
-  const names = Object.keys(paths || {}).filter((t) => paths[t].length > 1);
+const CHARTS = [];
+const fmtPrice = (v) => Number(v).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+function lineChart(paths, own, kennzahlen) {
+  const names = Object.keys(paths || {}).filter((t) => Array.isArray(paths[t]) && paths[t].length > 1);
   if (!names.length) return "";
   const w = 560, h = 160, pad = 8;
   const all = names.flatMap((t) => paths[t].map((p) => p[1]));
   const lo = Math.min(...all, 100), hi = Math.max(...all, 100);
   const dates = [...new Set(names.flatMap((t) => paths[t].map((p) => p[0])))].sort();
   const di = new Map(dates.map((d, i) => [d, i]));
-  const x = (d) => pad + di.get(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
+  const xi = (i) => pad + i / Math.max(1, dates.length - 1) * (w - 2 * pad);
+  const x = (d) => xi(di.get(d));
   const y = (v) => h - pad - (v - lo) / Math.max(1, hi - lo) * (h - 2 * pad);
   const lines = names.map((t, i) => `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="${t === own ? 2.6 : 1.4}"
       opacity="${t === own || !own ? 1 : .75}" points="${paths[t].map((p) => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ")}"/>`).join("");
   const legend = names.map((t, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${esc(t)} ${pct(Math.round((paths[t].at(-1)[1] - 100) * 10) / 10)}</span>`).join("");
-  return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Kursverlauf 1 Jahr, normiert auf 100">
-    <line x1="0" x2="${w}" y1="${y(100)}" y2="${y(100)}" stroke="#2a323d" stroke-dasharray="4 4"/>${lines}</svg>
+  // Daten für den Tooltip: pro Datum je Ticker [Wert, Kurs]. Ältere Daten ohne Kurs: aus aktuellem Kurs zurückgerechnet.
+  const series = names.map((t, i) => {
+    const pts = paths[t], last = pts.at(-1), kurs = (kennzahlen || {})[t]?.kurs;
+    const byDate = new Map(pts.map((p) => [p[0], [p[1], typeof p[2] === "number" ? p[2]
+      : typeof kurs === "number" && last[1] ? kurs * p[1] / last[1] : null]]));
+    return { t, color: COLORS[i % COLORS.length], byDate, geschaetzt: typeof last[2] !== "number" };
+  });
+  const id = CHARTS.push({ dates, series, xi, y, w, h, pad }) - 1;
+  return `<div class="chart" data-chart="${id}"><svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Kursverlauf 1 Jahr, normiert auf 100. Für Kurse über die Linie fahren oder tippen.">
+    <line x1="0" x2="${w}" y1="${y(100)}" y2="${y(100)}" stroke="#2a323d" stroke-dasharray="4 4"/>${lines}
+    <g class="hover" style="display:none"><line class="hx" y1="0" y2="${h}" stroke="#8b95a3" stroke-width="1"/>${series.map((s) =>
+      `<circle r="5" fill="${s.color}" stroke="#0f1318" stroke-width="1.5"/>`).join("")}</g></svg>
+    <div class="tip" hidden></div></div>
     <div class="legend">${legend}</div>`;
 }
+
+function chartHover(el, clientX) {
+  const c = CHARTS[+el.dataset.chart]; if (!c) return;
+  const svg = el.querySelector("svg"), r = el.getBoundingClientRect(), m = svg.getScreenCTM();
+  if (!m) return;
+  const pt = svg.createSVGPoint(); pt.x = clientX; pt.y = 0;
+  const vx = pt.matrixTransform(m.inverse()).x;
+  const i = Math.max(0, Math.min(c.dates.length - 1, Math.round((vx - c.pad) / (c.w - 2 * c.pad) * (c.dates.length - 1))));
+  const d = c.dates[i], g = svg.querySelector(".hover"), tip = el.querySelector(".tip");
+  g.style.display = ""; g.querySelector(".hx").setAttribute("x1", c.xi(i)); g.querySelector(".hx").setAttribute("x2", c.xi(i));
+  const rows = [];
+  c.series.forEach((s, n) => {
+    const v = s.byDate.get(d), dot = g.querySelectorAll("circle")[n];
+    if (!v) { dot.style.display = "none"; return; }
+    dot.style.display = ""; dot.setAttribute("cx", c.xi(i)); dot.setAttribute("cy", c.y(v[0]));
+    const seitStart = Math.round((v[0] - 100) * 10) / 10;
+    rows.push(`<div><i style="background:${s.color}"></i><b>${esc(s.t)}</b> ${v[1] != null ? `${s.geschaetzt ? "≈ " : ""}${fmtPrice(v[1])}` : "–"}
+      <span class="muted">(${pctText(seitStart)})</span></div>`);
+  });
+  tip.innerHTML = `<div class="muted">Woche bis ${esc(new Date(d + "T12:00:00").toLocaleDateString("de-DE"))}</div>${rows.join("")}`;
+  tip.hidden = false;
+  pt.x = c.xi(i); const left = pt.matrixTransform(m).x - r.left, tw = tip.offsetWidth;
+  tip.style.left = Math.max(0, Math.min(r.width - tw, left + (left > r.width / 2 ? -tw - 10 : 10))) + "px";
+}
+function chartLeave(el) {
+  el.querySelector(".tip").hidden = true;
+  el.querySelector(".hover").style.display = "none";
+}
+document.addEventListener("pointermove", (e) => {
+  const el = e.target.closest && e.target.closest(".chart");
+  document.querySelectorAll(".chart .tip:not([hidden])").forEach((t) => { if (t.parentElement !== el) chartLeave(t.parentElement); });
+  if (el) chartHover(el, e.clientX);
+});
+document.addEventListener("pointerdown", (e) => {
+  const el = e.target.closest && e.target.closest(".chart");
+  if (el) chartHover(el, e.clientX);
+});
 
 function analysisHtml(an) {
   if (!an) return "";
@@ -744,7 +800,7 @@ function analysisHtml(an) {
       : an.websuche_fehler ? `<p class="muted small">Live-Faktencheck nicht möglich: ${esc(an.websuche_fehler)}</p>` : ""}
     <h4>Fazit</h4><p>${esc(an.fazit)}</p>
     <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
-    ${lineChart(m.verlauf, own) ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100</div>${lineChart(m.verlauf, own)}` : ""}
+    ${(() => { const ch = lineChart(m.verlauf, own, k); return ch ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100 · Linie antippen oder mit der Maus darüberfahren für den Kurs</div>${ch}` : ""; })()}
     ${kRows ? `<table class="mini"><tr><th>Ticker</th><th>Kurs</th><th>1 M</th><th>3 M</th><th>1 J</th><th>Vola</th><th>vom Hoch</th><th>RSI</th></tr>${kRows}</table>` : ""}
     <h4>Mustervergleich</h4><p>${esc(an.mustervergleich)}</p>
     ${muRows ? `<div class="muted small">Ähnlichste ${mu.fenster_tage}-Tage-Verläufe und was danach geschah (grau: Durchschnitt aller Zeiträume)</div>

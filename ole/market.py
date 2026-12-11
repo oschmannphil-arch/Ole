@@ -133,13 +133,13 @@ def metrics(s: pd.Series) -> dict:
 
 
 def weekly_path(s: pd.Series, days: int = 365) -> list[list]:
-    """Kursverlauf der letzten `days` Tage, wöchentlich, auf 100 normiert (für das Dashboard)."""
+    """Kursverlauf der letzten `days` Tage, wöchentlich: [Datum, Wert normiert auf 100, Schlusskurs]."""
     part = s[s.index >= s.index[-1] - timedelta(days=days)]
     if part.empty:
         return []
     weekly = part.resample("W-FRI").last().dropna()
     base = weekly.iloc[0]
-    return [[d.strftime("%Y-%m-%d"), round(float(v / base * 100), 1)] for d, v in weekly.items()]
+    return [[d.strftime("%Y-%m-%d"), round(float(v / base * 100), 1), round(float(v), 4)] for d, v in weekly.items()]
 
 
 # ---------- Ähnliche Kursmuster ----------
