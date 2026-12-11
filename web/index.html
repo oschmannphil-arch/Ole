@@ -310,6 +310,17 @@
 
 <script>
 const $ = (s) => document.querySelector(s);
+const APP_VERSION = "__APP_VERSION__";
+// Neue Version veröffentlicht? Dann einmal neu laden (höchstens alle 10 Min., falls der Server kurz noch die alte Seite liefert).
+function reloadIfOutdated() {
+  const v = DATA && DATA.app_version;
+  if (!v || v === APP_VERSION || APP_VERSION.startsWith("__")) return false;
+  let last = 0; try { last = +sessionStorage.getItem("ole-reload") || 0; } catch { /* egal */ }
+  if (Date.now() - last < 10 * 60e3) return false;
+  try { sessionStorage.setItem("ole-reload", String(Date.now())); } catch { /* egal */ }
+  location.reload();
+  return true;
+}
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "";
 const fmtDate = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleString("de-DE", {dateStyle: "medium", timeStyle: "short"}); };
@@ -407,6 +418,7 @@ async function init() {
   prevVisit = visitInit();
   try { await loadData(); }
   catch (e) { $("#list").innerHTML = `<div class="empty">data.json konnte nicht geladen werden. Bitte Seite neu laden.</div>`; return; }
+  if (reloadIfOutdated()) return;
   fillFilters(); renderAll();
   openFromHash();
 }
@@ -566,7 +578,7 @@ function fillFilters() {
   });
   document.addEventListener("visibilitychange", async () => {
     if (document.visibilityState === "visible" && Date.now() - loadedAt > 10 * 60e3) {
-      try { await loadData(); renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
+      try { await loadData(); if (!reloadIfOutdated()) renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
     }
   });
 }

@@ -285,15 +285,17 @@ def ticker_names(store, listings: dict, old: dict | None) -> dict:
         m = an.get("markt") or {}
         wanted |= set(m.get("kennzahlen") or {}) | set(m.get("verlauf") or {}) | set(m.get("nach_boersengang") or {})
         wanted |= {r.get("ticker") for r in (m.get("muster") or {}).get("treffer") or [] if r.get("ticker")}
-    by_ticker = {}
-    for row in ((listings or {}).get("sec") or {}).get("index", {}).values():
-        if row.get("ticker"):
-            by_ticker.setdefault(row["ticker"].upper(), row.get("name") or "")
+    sec = (listings or {}).get("sec") or {}
+    by_ticker = dict(sec.get("namen") or {})
+    if not by_ticker:  # ältere Listen-Struktur ohne "namen"
+        for row in (sec.get("index") or {}).values():
+            if row.get("ticker"):
+                by_ticker.setdefault(row["ticker"].upper(), row.get("name") or "")
     names = dict(old or {})
     for t in wanted:
         name = FONDS.get(t.upper()) or by_ticker.get(t.upper())
         if name:
-            names[t] = name
+            names[t] = name.title() if name.isupper() else name  # "NVIDIA CORP" -> "Nvidia Corp"
     return {t: n for t, n in names.items() if t in wanted}
 
 
