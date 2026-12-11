@@ -287,3 +287,10 @@ def test_prefilter_does_not_drop_realistic_trump_and_white_house_posts():
     keep, skipped = sources.prefilter(must_pass + must_drop, f, now)
     assert {i.id for i in keep} == {i.id for i in must_pass}, [i.title for i in skipped if i in must_pass]
     assert {i.id for i in skipped} == {i.id for i in must_drop}
+
+
+def test_dedupe_never_merges_different_companies_with_similar_headlines():
+    a = item("a", title="Exa raises $50M in Series B funding led by Acme Capital - Reuters")
+    b = item("b", title="Rogo raises $50M in Series B funding led by Acme Capital - Reuters")
+    kept, dropped = sources.dedupe_similar([a, b])
+    assert [i.id for i in kept] == ["a", "b"] and dropped == []

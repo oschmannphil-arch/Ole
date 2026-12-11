@@ -355,32 +355,36 @@ def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item],
 _OUTLET = re.compile(r"\s+[-–—|]\s+([^-–—|]{2,40})$")
 
 
-def _title_words(title: str) -> tuple[set[str], str]:
+def _title_words(title: str) -> tuple[set[str], str, set[str]]:
     m = _OUTLET.search(title)
     core = title[: m.start()] if m else title
-    return {w for w in re.findall(r"[a-z0-9$%.]{3,}", core.lower())}, (m.group(1).strip() if m else "")
+    words = {w for w in re.findall(r"[a-z0-9$%.]{3,}", core.lower())}
+    ordered = [w.lower() for w in re.findall(r"\b[A-Z][\w&.-]+", core)]  # Eigennamen: andere Firma = andere Geschichte
+    return words, (m.group(1).strip() if m else ""), ordered
 
 
 def dedupe_similar(items: list[Item], threshold: float = 0.7) -> tuple[list[Item], list[Item]]:
     """Dieselbe Geschichte in mehreren Medien (fast gleiche Schlagzeile) nur einmal an die KI geben. Das spart Tokens
     (und damit Minutenlimits). Die übrigen Medien stehen im Text des behaltenen Eintrags, damit die Mehrfach-Bestätigung
     nicht verloren geht. Gibt (behalten, entfernt) zurück; nur Google-News-Meldungen werden zusammengefasst."""
-    kept: list[tuple[Item, set[str], list[str]]] = []
+    kept: list[tuple[Item, set[str], list[str], list[str]]] = []
     dropped: list[Item] = []
     for it in items:
         if it.source != "google_news":
-            kept.append((it, set(), []))
+            kept.append((it, set(), [], []))
             continue
-        words, outlet = _title_words(it.title)
-        match = next((k for k in kept if k[1] and words and len(words & k[1]) / len(words | k[1]) >= threshold), None)
+        words, outlet, names = _title_words(it.title)
+        match = next((k for k in kept if k[1] and words and len(words & k[1]) / len(words | k[1]) >= threshold
+                      and names and k[3] and names[0] == k[3][0]
+                      and len(set(names) & set(k[3])) / len(set(names) | set(k[3])) >= 0.6), None)
         if match:
             if outlet and outlet not in match[2]:
                 match[2].append(outlet)
             dropped.append(it)
         else:
-            kept.append((it, words, []))
+            kept.append((it, words, [], names))
     out = []
-    for it, _words, outlets in kept:
+    for it, _words, outlets, _names in kept:
         if outlets:
             it.text = f"{it.text}\nAuch gemeldet von: {', '.join(outlets[:6])}".strip()
         out.append(it)
