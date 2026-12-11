@@ -147,7 +147,11 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
         own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
                                                          .get(key) or {}).get("boersenkuerzel", ""))
-        report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
+        try:
+            report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
+        except Exception as exc:  # noqa: BLE001 – seltsame Kursdaten dürfen nicht alle Analysen verhindern
+            report = {"eigener_ticker": own, "kennzahlen": {}, "verlauf": {}, "nach_boersengang": {}, "muster": {},
+                      "fehler": {"kurse": f"Auswertung fehlgeschlagen: {str(exc)[:100]}"}}
         try:
             news = news_fetcher(rows[-1]["firma"], own)
         except Exception as exc:  # noqa: BLE001

@@ -68,6 +68,8 @@ Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
   zurückgezogen, inkl. Termin und Preisspanne) und Schlagzeilen („shares soar in debut“). Ein erfolgter Börsengang ist
   „klebrig“: ein späterer, älterer Bericht macht ihn nicht rückgängig. Die neueste Bewertung wird korrigiert, das
   Original steht in `ereignis_modell`.
+- **IPO-Kalender als Quelle:** Themenbezogene Einträge des Nasdaq-Kalenders (Name enthält z. B. quantum, AI, energy)
+  gehen als Meldungen in die Bewertung – oft früher als Nachrichten. Jede Statusänderung ist eine neue Meldung.
 - **Frühwarn-Signal:** Neuheit, Erwähnungen und unabhängige Quellen der letzten 7 Tage, Aufstieg in der IPO-Leiter
   (Gerücht → geplant → Antrag → erfolgt), Score-Trend, daraus `signal.staerke` (0-100). Dazu ein Sektor-Puls.
 - **Nichts veraltet unbemerkt:** `status.json` meldet in `frische`, welche Analysen älter als erlaubt oder noch offen sind;

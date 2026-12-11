@@ -25,7 +25,7 @@ BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
 DEFAULT_SEC_UA = "ole-monitor admin@example.com"
 
 # Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
-SOURCE_PRIORITY = ["edgar_ipo", "whitehouse", "truth_social", "google_news", "edgar_form_d"]
+SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "whitehouse", "truth_social", "google_news", "edgar_form_d"]
 
 
 @dataclass

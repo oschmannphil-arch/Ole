@@ -79,7 +79,12 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         now: datetime | None = None, force: bool = False, listings: dict | None = None) -> dict:
     started = now_iso()
     now = now or datetime.now(timezone.utc)
-    results = results if results is not None else fetch_all(cfg)
+    results = list(results if results is not None else fetch_all(cfg))
+    # Kostenlose Prüflisten (SEC-Tickerliste, Nasdaq-IPO-Kalender): für Status-Prüfung und als zusätzliche Quelle.
+    listings = listings if listings is not None else _fetch_listings(cfg, now)
+    calendar = listing.calendar_result(listings, cfg, now)
+    if calendar is not None:
+        results.append(calendar)
     new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
     # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
     new_items = list({it.id: it for it in new_items}.values())
@@ -136,7 +141,10 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         # Analysen gebündelt in festen Zeitfenstern; ist eins gescheitert, wird stündlich nachgeholt.
         if calls:
             sleep(pause)
-        research_status = research(cfg, store, analyzer, sleep=sleep)
+        try:
+            research_status = research(cfg, store, analyzer, sleep=sleep)
+        except Exception as exc:  # noqa: BLE001 – ein Fehler hier darf die schon bezahlten Bewertungen nicht verlieren
+            research_status = {"analysen": 0, "analyse_hinweis": f"Analyse-Fehler: {exc}"[:300]}
         if book is not None:
             book.set_catch_up("analyse", bool(research_status.get("analyse_hinweis")))
 
@@ -144,7 +152,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     if analyzer is not None:
         # IPO-Status gegen kostenlose Listen prüfen, Register und Signale aktualisieren (ohne KI-Anfragen).
         try:
-            registry.build(store, cfg, listings if listings is not None else _fetch_listings(cfg, now), now, results)
+            registry.build(store, cfg, listings, now, results)
             freshness = registry.freshness(store, cfg, now)
         except Exception as exc:  # noqa: BLE001 – das Register darf den Lauf nie stoppen
             note = (note + " " if note else "") + f"Firmenregister-Fehler: {exc}"[:200]

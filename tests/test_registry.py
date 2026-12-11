@@ -212,3 +212,37 @@ def test_sector_pulse(tmp_path):
     assert p["Quantencomputing"]["firmen"] == 2 and p["Quantencomputing"]["neu_7d"] == 1
     assert p["Quantencomputing"]["durchschnitt_score"] == 80 and p["Quantencomputing"]["ipo_aktiv"] == 1
     assert p["Quantencomputing"]["staerkste"][0]["name"] == "A Quantum" and p["Energie"]["firmen"] == 1
+
+
+def test_calendar_items_become_a_source_for_new_candidates():
+    kw = CFG["sources"]["edgar"]["form_d_keywords"]
+    items = listing.calendar_items(listings(), kw, NOW)
+    titles = sorted(i.title for i in items)
+    assert titles == ["IPO-Kalender (Nasdaq): Helion Fusion Labs – IPO angesetzt",
+                      "IPO-Kalender (Nasdaq): Photonic Quantum Systems Inc. – IPO beantragt",
+                      "IPO-Kalender (Nasdaq): Quantum Forge Inc. – Börsengang erfolgt (zu Kurs festgelegt)"]
+    helion = next(i for i in items if "Helion" in i.title)
+    assert "14.00-16.00" in helion.text and "2026-12-17" in helion.text and helion.source == "nasdaq_ipo"
+    # Statuswechsel = neue Meldung, derselbe Status = gleiche ID
+    assert listing.calendar_items(listings(), kw, NOW)[0].id == items[0].id
+    assert listing.calendar_items({}, kw, NOW) == [] and listing.calendar_result({}, CFG, NOW) is None
+
+
+def test_calendar_source_flows_into_run_and_failure_is_visible(tmp_path):
+    seen = []
+
+    class An:
+        model = "fake"
+
+        def analyze(self, items):
+            seen.extend(i.source for i in items)
+            return []
+
+    status = main.run(CFG, Store(tmp_path), An(), results=[], now=NOW, sleep=lambda s: None, force=True, listings=listings(),
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert set(seen) == {"nasdaq_ipo"} and status["neue_meldungen"] == 3
+    assert status["quellen"][-1]["name"] == "nasdaq_ipo" and status["quellen"][-1]["ok"]
+    bad = {"sec": {"ok": False, "fehler": "x", "index": {}}, "nasdaq": {"ok": False, "fehler": "503", "zeilen": []}}
+    status = main.run(CFG, Store(tmp_path / "b"), An(), results=[], now=NOW, sleep=lambda s: None, listings=bad,
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert status["quellen"][-1] == {"name": "nasdaq_ipo", "ok": False, "anzahl": 0, "fehler": "503"}

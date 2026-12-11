@@ -11,7 +11,7 @@ import re
 from datetime import datetime, timedelta
 
 from .entities import canonical_key
-from .sources import DEFAULT_SEC_UA, _get
+from .sources import DEFAULT_SEC_UA, Item, SourceResult, _get, keyword_match, make_id
 
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers_exchange.json"
 NASDAQ_IPO = "https://api.nasdaq.com/api/ipo/calendar?date={month}"
@@ -125,3 +125,37 @@ def headline_says_listed(title: str) -> bool:
         return False
     m = LISTED_HEADLINE.search(title)
     return not PLANNED_HINT.search(title[: m.start()])
+
+
+# ---------- Nasdaq-IPO-Kalender als Quelle für neue Kandidaten ----------
+
+STATUS_TEXT = {"bevorstehend": "IPO angesetzt", "beantragt": "IPO beantragt", "erfolgt": "Börsengang erfolgt (zu Kurs festgelegt)"}
+
+
+def calendar_items(listings: dict, keywords: list[str], now: datetime) -> list[Item]:
+    """IPO-Kalender-Einträge mit Themenbezug (Stichwörter im Firmennamen) als Meldungen. Der Kalender kennt Börsengänge,
+    bevor Nachrichten darüber berichten; jede Statusänderung (beantragt -> angesetzt -> erfolgt) ist eine neue Meldung."""
+    items = []
+    for r in (listings.get("nasdaq") or {}).get("zeilen", []):
+        if r["status"] not in STATUS_TEXT or not keyword_match(r["name"], keywords):
+            continue
+        if r["datum"] and not (now - timedelta(days=7)).strftime("%Y-%m-%d") <= r["datum"] <= (now + timedelta(days=60)).strftime("%Y-%m-%d"):
+            continue
+        details = ", ".join(x for x in (f"Kürzel {r['ticker']}" if r["ticker"] else "", f"Börse {r['boerse']}" if r["boerse"] else "",
+                                        f"Preis/Spanne {r['preis']} USD" if r["preis"] else "",
+                                        f"Termin {r['datum']}" if r["datum"] else "") if x)
+        items.append(Item(
+            id=make_id("nasdaq_ipo", f"{r['key']}|{r['status']}|{r['datum']}"), source="nasdaq_ipo",
+            title=f"IPO-Kalender (Nasdaq): {r['name']} – {STATUS_TEXT[r['status']]}",
+            text=f"Der Nasdaq-IPO-Kalender führt {r['name']} mit Status \"{STATUS_TEXT[r['status']]}\". {details}.",
+            url="https://www.nasdaq.com/market-activity/ipos", published=(r["datum"] + "T00:00:00+00:00") if r["datum"] else now.isoformat(timespec="seconds")))
+    return items
+
+
+def calendar_result(listings: dict, cfg: dict, now: datetime) -> SourceResult | None:
+    nasdaq = (listings or {}).get("nasdaq")
+    if not nasdaq:
+        return None
+    keywords = (cfg.get("sources", {}).get("edgar") or {}).get("form_d_keywords", [])
+    items = calendar_items(listings, keywords, now)
+    return SourceResult("nasdaq_ipo", nasdaq.get("ok", False), len(items), nasdaq.get("fehler", ""), items)
