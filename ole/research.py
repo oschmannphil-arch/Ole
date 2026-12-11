@@ -98,40 +98,64 @@ def build_context(rows: list[dict], report: dict, news: list[dict]) -> dict:
     }
 
 
+def _store_analysis(store, key: str, rows: list[dict], analysis: dict, own: str | None, report: dict,
+                    news: list[dict], analyzer, now: datetime) -> None:
+    latest = rows[-1]
+    if own and not analysis.get("boersenkuerzel"):
+        analysis["boersenkuerzel"] = own
+    store.analyses[key] = {
+        **analysis,
+        "firma": latest["firma"],
+        "score_bei_analyse": latest["score"],
+        "analysiert_am": now.isoformat(timespec="seconds"),
+        "modell": getattr(analyzer, "model", None),
+        "markt": report,
+        "news": news,
+    }
+
+
 def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
                  news_fetcher=fetch_company_news, sleep=time.sleep) -> dict:
     acfg = cfg["analysis"]
     cache = cache or PriceCache()
     now = datetime.now(timezone.utc)
-    done, note = 0, ""
-    for n, (key, rows) in enumerate(select_companies(store.assessments, store.analyses, acfg, now)):
-        if n:
-            sleep(getattr(analyzer, "pause_seconds", 0))
-        latest = rows[-1]
+    if hasattr(analyzer, "usable") and not analyzer.usable():  # Kontingent schon weg: nichts vorbereiten
+        return {"analysen": 0, "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später"}
+
+    # 1. Daten sammeln (Kurse, News) – kostet keine KI-Anfragen.
+    jobs = []
+    for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
         own = own_ticker(rows, store.analyses.get(key))
         report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
         try:
-            news = news_fetcher(latest["firma"], own)
+            news = news_fetcher(rows[-1]["firma"], own)
         except Exception as exc:  # noqa: BLE001
             news, report["fehler"]["news"] = [], str(exc)[:120]
+        jobs.append((key, rows, own, report, news, build_context(rows, report, news)))
+
+    # 2. KI: mehrere Firmen pro Anfrage, wenn der Anbieter das kann (Gemini), sonst einzeln.
+    batch = acfg.get("batch_size", 1) if hasattr(analyzer, "analyze_companies") else 1
+    done, note = 0, ""
+    for n in range(0, len(jobs), batch):
+        group = jobs[n : n + batch]
+        if n:
+            sleep(getattr(analyzer, "pause_seconds", 0))
         try:
-            analysis = analyzer.analyze_company(build_context(rows, report, news))
+            if batch > 1:
+                results = analyzer.analyze_companies([job[-1] for job in group])
+            else:
+                results = [analyzer.analyze_company(group[0][-1])]
         except QuotaExhausted:
             note = "Gemini-Tageskontingent aufgebraucht – Analysen folgen später"
             break
         except Exception as exc:  # noqa: BLE001
             note = f"Analyse-Fehler: {exc}"[:300]
             break
-        if own and not analysis.get("boersenkuerzel"):
-            analysis["boersenkuerzel"] = own
-        store.analyses[key] = {
-            **analysis,
-            "firma": latest["firma"],
-            "score_bei_analyse": latest["score"],
-            "analysiert_am": now.isoformat(timespec="seconds"),
-            "modell": getattr(analyzer, "model", None),
-            "markt": report,
-            "news": news,
-        }
-        done += 1
+        for (key, rows, own, report, news, _ctx), analysis in zip(group, results):
+            if analysis:
+                _store_analysis(store, key, rows, analysis, own, report, news, analyzer, now)
+                done += 1
+        missing = sum(1 for a in results if not a)
+        if missing:
+            note = f"{missing} Analyse(n) ohne Antwort – nächster Lauf versucht es erneut"
     return {"analysen": done, "analyse_hinweis": note}

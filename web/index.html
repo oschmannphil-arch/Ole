@@ -201,8 +201,16 @@ async function init() {
 
 function renderHeader() {
   const st = DATA.status || {};
-  $("#stand").textContent = st.letzter_lauf ? `Letzter Lauf: ${fmtDate(st.letzter_lauf)}${st.modell ? " · " + st.modell : ""}` : "Noch kein Lauf";
-  $("#stand").title = (st.modell_fehler || []).join("\n");
+  const kk = st.ki_kontingent || {};
+  const heute = Object.values(kk.anfragen || {}).reduce((a, b) => a + b, 0);
+  const gesperrt = Object.entries(kk.gesperrt || {}).map(([m, t]) => `${m}: Kontingent leer bis ${fmtDate(t)}`);
+  $("#stand").textContent = st.letzter_lauf
+    ? `Letzter Lauf: ${fmtDate(st.letzter_lauf)}${st.modell ? " · " + st.modell : ""} · KI heute: ${heute} Anfragen${gesperrt.length ? " ⚠" : ""}`
+    : "Noch kein Lauf";
+  $("#stand").title = [
+    ...Object.entries(kk.anfragen || {}).map(([m, n]) => `${m}: ${n} Anfragen heute`),
+    ...gesperrt, ...(st.modell_fehler || []), st.hinweis || "", st.analyse_hinweis || "",
+  ].filter(Boolean).join("\n");
   $("#sources").innerHTML = (st.quellen || []).map((q) =>
     `<span class="src ${q.ok ? "" : "err"}" title="${esc(q.fehler || q.anzahl + " Meldungen")}">${esc(SOURCE_NAMES[q.name] || q.name)} · ${q.anzahl}</span>`).join("");
   const notes = [];

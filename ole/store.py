@@ -21,6 +21,7 @@ class Store:
         self.seen: dict[str, str] = self._load("seen.json", {})
         self.assessments: list[dict] = self._load("assessments.json", [])
         self.analyses: dict[str, dict] = self._load("analyses.json", {})
+        self.quota: dict = self._load("quota.json", {})  # KI-Kontingent: Anfragen heute, gesperrte Modelle
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -55,4 +56,5 @@ class Store:
         self._save("seen.json", self.seen)
         self._save("assessments.json", self.assessments)
         self._save("analyses.json", self.analyses)
+        self._save("quota.json", self.quota)
         self._save("status.json", status)

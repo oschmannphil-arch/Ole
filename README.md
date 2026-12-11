@@ -85,6 +85,16 @@ ist sein Tageskontingent aufgebraucht oder gibt es das Modell für den Schlüsse
 das neueste Flash-Lite ein (`auto`). Die Reihenfolge steht in `config.yaml` unter `gemini.models`.
 Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell an die erste Stelle zu setzen.
 
+**Sparsam mit dem Gratis-Kontingent** (das Limit sind Anfragen pro Tag, nicht Tokens):
+- Quellen werden stündlich abgerufen, neue Meldungen aber gesammelt und alle 3 Stunden in **einer** Anfrage
+  bewertet (bis 150 Meldungen, das große Kontextfenster macht's möglich). IPO-Anträge bei der SEC und Läufe von
+  Hand werden sofort bewertet.
+- Analysen laufen gebündelt: bis zu 6 Firmen mit **2 Anfragen** (1× Google-Suche für alle, 1× Analyse für alle).
+- Die Bewertung läuft mit niedriger Denktiefe (`thinking: bewertung: low`), Faktencheck und Analyse mit voller.
+- Ist das Tageskontingent eines Modells leer, merkt sich die App das in `data/quota.json` und fragt das Modell
+  bis zum Reset (Mitternacht pazifische Zeit, 9 Uhr deutscher Winterzeit) nicht mehr. Das Dashboard zeigt oben,
+  wie viele Anfragen heute verbraucht sind und welches Modell gesperrt ist (Maus über die Zeile).
+
 ## Anpassen
 
 Alles in `config.yaml`: Suchbegriffe für Google News, Stichwörter für Form D, Sektoren, Gewichte,

@@ -10,6 +10,7 @@ import hashlib
 import html
 import os
 import re
+import time
 from dataclasses import asdict, dataclass, field
 from urllib.parse import quote_plus
 
@@ -127,7 +128,8 @@ def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limi
 
 
 def fetch_google_news(queries: list[str]) -> SourceResult:
-    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries])
+    # Google drosselt schnelle Serien von RSS-Abrufen (429): kurze Pause zwischen den Suchen.
+    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5)
     # Dieselbe Meldung taucht oft unter mehreren Suchen auf: nach Titel entdoppeln.
     seen, unique = set(), []
     for item in result.items:
@@ -139,13 +141,24 @@ def fetch_google_news(queries: list[str]) -> SourceResult:
     return result
 
 
-def _fetch_feeds(name: str, urls: list[str]) -> SourceResult:
+def _fetch_feeds(name: str, urls: list[str], pause: float = 0.0) -> SourceResult:
     items, errors = [], []
-    for url in urls:
-        try:
-            items.extend(parse_feed(_get(url).content, name))
-        except Exception as exc:  # noqa: BLE001 – jede Quelle darf scheitern
-            errors.append(f"{url}: {exc}")
+    for n, url in enumerate(urls):
+        if n and pause:
+            time.sleep(pause)
+        for attempt in range(2):
+            try:
+                items.extend(parse_feed(_get(url).content, name))
+                break
+            except requests.HTTPError as exc:  # 429: einmal kurz warten und nochmal
+                if attempt == 0 and exc.response is not None and exc.response.status_code == 429:
+                    time.sleep(8)
+                    continue
+                errors.append(f"{url}: {exc}")
+                break
+            except Exception as exc:  # noqa: BLE001 – jede Quelle darf scheitern
+                errors.append(f"{url}: {exc}")
+                break
     ok = bool(items) or not errors
     return SourceResult(name, ok, len(items), "; ".join(errors)[:500], items)
 
