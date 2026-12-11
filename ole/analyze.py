@@ -184,6 +184,32 @@ class QuotaExhausted(Exception):
     """Gratis-Kontingent für heute aufgebraucht."""
 
 
+_SKIP_MODELS = ("tts", "image", "audio", "live", "embedding", "vision", "thinking", "learnlm", "robotics")
+
+
+def pick_model(available: list[str], wanted: str) -> str:
+    """Wählt das Modell: das gewünschte, falls vorhanden, sonst das neueste stabile Flash-Lite (größtes Gratis-Kontingent)."""
+    names = [n.removeprefix("models/") for n in available]
+    if wanted and wanted != "auto" and wanted in names:
+        return wanted
+
+    def key(name: str):
+        m = re.match(r"gemini-(\d+(?:\.\d+)?)", name)
+        version = float(m.group(1)) if m else 0.0
+        stable = not any(t in name for t in ("preview", "exp"))
+        return (stable, version, -len(name))
+
+    for family in ("flash-lite", "flash"):
+        candidates = [
+            n for n in names
+            if n.startswith("gemini-") and family in n and not any(s in n for s in _SKIP_MODELS)
+            and (family != "flash" or "flash-lite" not in n)
+        ]
+        if candidates:
+            return max(candidates, key=key)
+    return wanted
+
+
 class GeminiAnalyzer:
     def __init__(self, api_key: str, model: str, cfg: dict, client=None):
         if client is None:
@@ -193,12 +219,27 @@ class GeminiAnalyzer:
         self.client = client
         self.model = model
         self.cfg = cfg
+        self._resolved = False
+
+    def resolve_model(self) -> str:
+        """Fragt bei Google ab, welche Modelle es gibt, und wählt ein passendes (Modellnamen ändern sich oft)."""
+        if not self._resolved:
+            self._resolved = True
+            try:
+                available = [
+                    m.name for m in self.client.models.list()
+                    if not m.supported_actions or "generateContent" in m.supported_actions
+                ]
+                self.model = pick_model(available, self.model)
+            except Exception:  # noqa: BLE001 – dann eben mit dem konfigurierten Namen versuchen
+                pass
+        return self.model
 
     def _generate(self, items: list[Item]) -> str:
         from google.genai import types
 
         response = self.client.models.generate_content(
-            model=self.model,
+            model=self.resolve_model(),
             contents=render_items(items),
             config=types.GenerateContentConfig(
                 system_instruction=system_prompt(self.cfg["sectors"]),

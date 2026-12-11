@@ -15,7 +15,7 @@ wie groß das Potenzial ist und wie sicher die Einschätzung.
 | Trump | Truth Social **und** whitehouse.gov |
 | Ausgabe | Dashboard (GitHub Pages) |
 | Betrieb | GitHub Actions, stündlich, öffentliches Repo (unbegrenzte Minuten, Pages gratis) |
-| KI | Gemini, kostenloses Kontingent (`gemini-flash-lite-latest`), austauschbar über Konfiguration |
+| KI | Gemini, kostenloses Kontingent (neuestes Flash-Lite, automatisch gewählt), austauschbar über Konfiguration |
 | Kosten | 0 € |
 
 ## Ablauf
