@@ -355,7 +355,8 @@ function renderHeader() {
   let html = notes.length ? `<div class="note">${notes.join("<br>")}</div>` : "";
   if (prevVisit > 0) {
     const nNew = COMPANIES.filter(isNew).length, nUp = COMPANIES.filter(isUp).length;
-    if (nNew || nUp) html += `<div class="note info"><span>Seit deinem letzten Besuch (${ago(new Date(prevVisit).toISOString())}): <b>${nNew}</b> neue Firmen, <b>${nUp}</b> mit gestiegenem Score.</span>
+    const nWatch = COMPANIES.filter((c) => watch.has(c.key) && new Date(c.m.neueste).getTime() > prevVisit).length;
+    if (nNew || nUp || nWatch) html += `<div class="note info"><span>Seit deinem letzten Besuch (${ago(new Date(prevVisit).toISOString())}): <b>${nNew}</b> neue Firmen, <b>${nUp}</b> mit gestiegenem Score${watch.size ? `, <b>${nWatch}</b> ${nWatch === 1 ? "Watchlist-Firma" : "Watchlist-Firmen"} mit neuer Meldung` : ""}.</span>
       <button id="shownew">Nur Neues zeigen</button></div>`;
   }
   $("#note").innerHTML = html;
