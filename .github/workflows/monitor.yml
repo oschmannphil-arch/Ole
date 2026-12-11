@@ -2,7 +2,7 @@ name: monitor
 
 on:
   schedule:
-    - cron: "23 * * * *"   # stündlich (GitHub startet geplante Läufe manchmal etwas später)
+    - cron: "29 * * * *"   # stündlich (GitHub startet geplante Läufe manchmal etwas später)
   workflow_dispatch:         # manuell: Actions → monitor → Run workflow
   push:
     branches: [main]
