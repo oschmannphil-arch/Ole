@@ -24,6 +24,8 @@ class Store:
         self.analyses: dict[str, dict] = self._load("analyses.json", {})
         self.companies: dict = self._load("firmen.json", {})  # Firmenregister (ole/registry.py)
         self.quota: dict = self._load("quota.json", {})  # KI-Kontingent: Anfragen heute, gesperrte Modelle
+        # Gesammelte, noch nicht bewertete Meldungen: sie können vor dem nächsten Bewertungsfenster aus dem Feed fallen
+        self.pending: list[dict] = self._load("pending.json", [])
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -71,5 +73,6 @@ class Store:
         self._save("assessments.json", self.assessments)
         self._save("analyses.json", self.analyses)
         self._save("quota.json", self.quota)
+        self._save("pending.json", self.pending)
         self._save("firmen.json", self.companies)
         self._save("status.json", status)

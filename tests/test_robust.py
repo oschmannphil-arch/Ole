@@ -294,3 +294,52 @@ def test_dedupe_never_merges_different_companies_with_similar_headlines():
     b = item("b", title="Rogo raises $50M in Series B funding led by Acme Capital - Reuters")
     kept, dropped = sources.dedupe_similar([a, b])
     assert [i.id for i in kept] == ["a", "b"] and dropped == []
+
+
+# ---------- Review-Korrekturen ----------
+
+def test_force_only_with_sofort_input(monkeypatch):
+    from ole import main as m
+    seen = {}
+    monkeypatch.setattr(m, "load_config", lambda: {"llm": {}, "gemini": {"models": ["x"]}})
+    monkeypatch.setattr(m, "make_analyzer", lambda cfg, quota=None: None)
+    monkeypatch.setattr(m, "Store", lambda d: type("S", (), {"quota": {}})())
+
+    def fake_run(cfg, store, analyzer, force=False):
+        seen["force"] = force
+        return {"quellen": [], "neue_meldungen": 0, "verarbeitet": 0, "neue_bewertungen": 0, "ki_anfragen": 0,
+                "anbieter": None, "hinweis": "", "analysen": 0, "analyse_hinweis": "", "modell_fehler": [],
+                "modell_fehler_text": []}
+    monkeypatch.setattr(m, "run", fake_run)
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    monkeypatch.delenv("OLE_SOFORT", raising=False)
+    m.main(["--dry-run"])
+    assert seen["force"] is False  # stündlicher Anstoß über cron-job.org
+    monkeypatch.setenv("OLE_SOFORT", "true")
+    m.main(["--dry-run"])
+    assert seen["force"] is True
+
+
+def test_pending_items_survive_until_rated(tmp_path):
+    from datetime import datetime, timezone
+    from ole import main as m
+    from ole.sources import Item, SourceResult
+    from ole.store import Store
+    cfg = m.load_config()
+    cfg = dict(cfg, llm=dict(cfg["llm"], bewerten_alle_stunden=3), analysis=dict(cfg["analysis"], enabled=False), filter={})
+    now = datetime(2026, 12, 11, 10, 29, tzinfo=timezone.utc)  # 10 % 3 != 0: nur sammeln
+    item = Item("abc", "edgar_form_d", "Finanzierungsrunde gemeldet (Form D): Q Quantum Inc", "t", "", now.isoformat())
+
+    class A:
+        calls = 0
+        def analyze(self, batch):
+            A.calls += 1
+            return []
+    no_listings = {"sec": {"ok": False, "index": {}}, "nasdaq": None}
+    m.run(cfg, Store(tmp_path), A(), results=[SourceResult("edgar", True, 1, "", [item])], now=now, listings=no_listings)
+    assert A.calls == 0 and Store(tmp_path).pending[0]["id"] == "abc"
+    # Zwei Stunden später ist die Meldung nicht mehr im Feed, wird aber trotzdem bewertet
+    later = now.replace(hour=12)
+    m.run(cfg, Store(tmp_path), A(), results=[SourceResult("edgar", True, 0, "", [])], now=later, listings=no_listings)
+    st = Store(tmp_path)
+    assert A.calls == 1 and "abc" in st.seen and st.pending == []

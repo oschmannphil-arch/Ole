@@ -19,7 +19,7 @@ from . import entities, listing, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import SourceResult, dedupe_similar, fetch_all, prefilter, prioritize
+from .sources import Item, SourceResult, dedupe_similar, fetch_all, prefilter, prioritize
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,7 +90,12 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         calendar = SourceResult("nasdaq_ipo", False, 0, str(exc)[:150], [])
     if calendar is not None:
         results.append(calendar)
-    new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
+    new_items = [it for r in results for it in r.items if store.is_new(it.id)]
+    # Gespeicherte, noch offene Meldungen früherer Läufe (inzwischen evtl. nicht mehr im Feed) wieder aufnehmen.
+    fields = set(Item.__dataclass_fields__)
+    new_items += [Item(**{k: v for k, v in d.items() if k in fields}) for d in getattr(store, "pending", None) or []
+                  if isinstance(d, dict) and d.get("id") and store.is_new(d["id"])]
+    new_items = prioritize(new_items)
     # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
     new_items = list({it.id: it for it in new_items}.values())
     # Altes und Irrelevantes gar nicht erst der KI zeigen (spart Anfragen), aber als gesehen merken.
@@ -114,7 +119,11 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             note = (f"{len(new_items)} neue Meldungen werden gesammelt und spätestens in "
                     f"{lcfg.get('bewerten_alle_stunden', 1)} Std. gebündelt bewertet")
     else:
-        for batch in chunks(new_items, lcfg["batch_size"]):
+        # Kam eine Antwort zuletzt kaputt zurück (z. B. abgeschnitten), werden die Pakete kleiner statt dasselbe
+        # große Paket jede Stunde erneut scheitern zu lassen.
+        fails = int((book.data.get("bewertung_fehler") or 0)) if book is not None else 0
+        size = max(min(10, lcfg["batch_size"]), lcfg["batch_size"] >> min(fails, 4))
+        for batch in chunks(new_items, size):
             if calls >= lcfg["max_calls_per_run"]:
                 note = "Anfragen-Limit pro Lauf erreicht – Rest folgt im nächsten Lauf"
                 break
@@ -127,9 +136,13 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
                 note = "Gemini-Tageskontingent aufgebraucht – Rest folgt später"
                 quota_gone = True
                 break
-            except Exception as exc:  # noqa: BLE001 – Batch bleibt unmarkiert und wird erneut versucht
+            except Exception as exc:  # noqa: BLE001 – Batch bleibt unmarkiert und wird (kleiner) erneut versucht
                 note = f"Gemini-Fehler: {exc}"[:300]
+                if book is not None:
+                    book.data["bewertung_fehler"] = fails + 1
                 break
+            if book is not None:
+                book.data["bewertung_fehler"] = 0
             store.add_assessments(rows)
             store.mark_seen(it.id for it in batch)
             processed += len(batch)
@@ -195,6 +208,8 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     if analyzer is not None:
         if hasattr(analyzer, "quota"):
             store.quota = analyzer.quota.to_json()
+        if hasattr(store, "pending"):
+            store.pending = [it.to_dict() for it in new_items if store.is_new(it.id)][:1500]
         store.save(status)
     return status
 
@@ -215,8 +230,9 @@ def main(argv=None) -> int:
             print(exc, file=sys.stderr)
             return 1
 
-    # Von Hand gestartete Läufe bewerten sofort alles, was neu ist.
-    status = run(cfg, store, analyzer, force=os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch")
+    # Nur ein Lauf mit Häkchen "sofort" bewertet und analysiert außerhalb der Zeitfenster. Die stündlichen Läufe
+    # von cron-job.org sind technisch auch "workflow_dispatch" und dürfen das Kontingent nicht stündlich verbrauchen.
+    status = run(cfg, store, analyzer, force=os.environ.get("OLE_SOFORT", "").strip().lower() == "true")
     for q in status["quellen"]:
         mark = "OK " if q["ok"] else "FEHLER"
         print(f"[{mark}] {q['name']}: {q['anzahl']} Meldungen {q['fehler']}")

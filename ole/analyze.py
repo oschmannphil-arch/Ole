@@ -596,7 +596,10 @@ class GeminiAnalyzer:
                     if exc.code == 429:
                         self.details.append(f"{model}{' (Google-Suche)' if search else ''}: {error_summary(exc)}")
                         info = parse_quota_error(message)
-                        if search:
+                        # Ein Tageslimit des MODELLS (GenerateRequestsPer...) ist kein Suchlimit: dann das Modell
+                        # sperren und mit dem nächsten Modell suchen, statt die Suche für den ganzen Tag abzuschalten.
+                        model_quota = "generate" in info["quota_id"].lower()
+                        if search and not model_quota:
                             # Die Suche hat oft ein eigenes, kleineres Kontingent. Dann die Suche pausieren
                             # (nicht das Modell): die Analyse läuft ohne sie weiter, mit den News-Schlagzeilen.
                             daily = info["per_day"] or info["limit"] == 0 or info["search"]

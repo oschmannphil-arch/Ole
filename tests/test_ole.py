@@ -459,3 +459,27 @@ def test_search_quota_pauses_search_but_analysis_continues():
     assert "You exceeded your current quota" in an.details[0] and "links" not in an.details[0]
     an.analyze_companies([{"firma": {"firma": "A"}}])  # nächster Aufruf: Suche wird gar nicht erst versucht
     assert calls == ["suche", "analyse", "analyse"]
+
+
+def test_model_day_quota_during_search_switches_model_not_search():
+    body = {"error": {"code": 429, "message": "You exceeded your current quota", "status": "RESOURCE_EXHAUSTED",
+                      "details": [{"@type": "type.googleapis.com/google.rpc.QuotaFailure", "violations": [
+                          {"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier", "quotaValue": "20"}]}]}}
+    calls = []
+
+    def gen(model, contents, config):
+        calls.append((model, "suche" if config.tools else "analyse"))
+        if model == "m1":
+            raise gerrors.ClientError(429, body)
+        if config.tools:
+            return SimpleNamespace(text="### 1\nbörsennotiert seit gestern", candidates=[])
+        return SimpleNamespace(text=json.dumps({"analysen": [{"id": "1", "urteil": "neutral", "fazit": "f", "kursanalyse": "",
+            "mustervergleich": "", "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [],
+            "risiken": [], "beobachten": []}]}))
+
+    an = analyze.GeminiAnalyzer("k", ["m1", "m2"], CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
+                                quota=qmod.QuotaBook({}), sleep=lambda s: None)
+    out = an.analyze_companies([{"firma": {"firma": "A"}}])
+    assert calls == [("m1", "suche"), ("m2", "suche"), ("m2", "analyse")]
+    assert an.quota.blocked("m1") and not an.quota.blocked(qmod.SUCHE)
+    assert "börsennotiert" in out[0]["faktencheck"]

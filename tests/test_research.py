@@ -317,3 +317,11 @@ def test_repeated_story_does_not_trigger_reanalysis_but_real_change_does():
 def test_registered_ticker_is_used_when_rows_have_none():
     assert research.own_ticker([A("X", 80, NOW)], None, "QNTM") == "QNTM"
     assert research.own_ticker([A("X", 80, NOW, boersenkuerzel="ABC")], None, "QNTM") == "ABC"
+
+
+def test_young_ipo_with_few_trading_days_is_analysed():
+    import pandas as pd
+    s = pd.Series([80.0, 83.0, 90.0, 88.0, 91.0, 95.0, 93.0], index=pd.date_range("2026-11-19", periods=7, freq="B"))
+    cache = market.PriceCache(fetchers=[lambda t: s])
+    rep = market.market_report("ANT", [], cache, benchmark="QQQ")
+    assert rep["kennzahlen"]["ANT"]["kurs"] == 93.0 and len(rep["verlauf"]["ANT"]) >= 2

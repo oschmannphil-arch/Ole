@@ -266,6 +266,7 @@ analysis:
   batch_size: 12       # so viele Firmen pro Anfrage (Gemini): 2 Anfragen für alle (Faktencheck + Analyse)
   refresh_hours: 20    # neu analysieren, sobald die Analyse so alt ist
   min_hours_between: 4 # bei neuen Meldungen frühestens nach so vielen Stunden erneut analysieren
+  max_minuten: 12      # Zeitbudget pro Lauf; der Rest folgt im nächsten Lauf (GitHub bricht Jobs nach 35 Min. ab)
   benchmark: QQQ       # Vergleichsindex (Nasdaq-100)
   # Börsennotierte Vergleichsfirmen je Sektor (zusätzlich zu denen, die Gemini vorschlägt)
   peers:
