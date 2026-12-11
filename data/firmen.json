@@ -1,8 +1,9 @@
 {
- "aktualisiert": "2026-12-11T22:29:41+00:00",
+ "aktualisiert": "2026-12-11T22:55:39+00:00",
  "firmen": {
   "tsmc arizona": {
    "name": "TSMC Arizona",
+   "cik": 1046179,
    "aliase": [],
    "boersenkuerzel": "TSM",
    "ticker_belegt": true,
@@ -11,7 +12,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:49:06+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -36,6 +37,7 @@
   },
   "openai": {
    "name": "OpenAI",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -44,7 +46,7 @@
    "status": "IPO-Gerücht",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:49:35+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -69,6 +71,7 @@
   },
   "zap energy": {
    "name": "Zap Energy",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -77,7 +80,7 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -102,6 +105,7 @@
   },
   "nuscale power": {
    "name": "NuScale Power",
+   "cik": 1822966,
    "aliase": [],
    "boersenkuerzel": "SMR",
    "ticker_belegt": true,
@@ -110,7 +114,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -141,6 +145,7 @@
   },
   "lalbaba engineering": {
    "name": "Lalbaba Engineering",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -149,7 +154,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -174,6 +179,7 @@
   },
   "mtar": {
    "name": "MTAR Technologies",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "MTARTECH",
    "ticker_belegt": false,
@@ -182,7 +188,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -207,6 +213,7 @@
   },
   "plaid": {
    "name": "Plaid",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -215,7 +222,7 @@
    "status": "IPO geplant",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -240,6 +247,7 @@
   },
   "aquitaine metals": {
    "name": "Aquitaine Metals",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -248,7 +256,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -273,6 +281,7 @@
   },
   "deepseek": {
    "name": "DeepSeek",
+   "cik": null,
    "aliase": [
     "Deepseek"
    ],
@@ -283,7 +292,7 @@
    "status": "IPO geplant",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -308,6 +317,7 @@
   },
   "havuja": {
    "name": "Havuja",
+   "cik": null,
    "aliase": [
     "Havuja Solutions"
    ],
@@ -318,7 +328,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:05:09+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -343,6 +353,7 @@
   },
   "qpiai": {
    "name": "QpiAI",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -351,7 +362,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:02+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -376,6 +387,7 @@
   },
   "atom computing": {
    "name": "Atom Computing",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -384,7 +396,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T19:56:52+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -409,6 +421,7 @@
   },
   "lucidean": {
    "name": "Lucidean",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -417,7 +430,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -442,6 +455,7 @@
   },
   "iqm": {
    "name": "IQM",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "IQMX.HE",
    "ticker_belegt": null,
@@ -450,7 +464,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:55:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -475,6 +489,7 @@
   },
   "chipagents": {
    "name": "ChipAgents",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -483,7 +498,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:13+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -508,6 +523,7 @@
   },
   "psiquantum": {
    "name": "PsiQuantum",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -516,7 +532,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -541,6 +557,7 @@
   },
   "globalfoundries": {
    "name": "GlobalFoundries",
+   "cik": 1709048,
    "aliase": [],
    "boersenkuerzel": "GFS",
    "ticker_belegt": true,
@@ -549,7 +566,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -580,6 +597,7 @@
   },
   "zainar": {
    "name": "ZaiNar",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -588,7 +606,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -613,6 +631,7 @@
   },
   "exa": {
    "name": "Exa",
+   "cik": null,
    "aliase": [
     "Exa Labs"
    ],
@@ -623,7 +642,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -648,6 +667,7 @@
   },
   "rogo": {
    "name": "Rogo",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -656,7 +676,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -681,6 +701,7 @@
   },
   "nscale": {
    "name": "Nscale",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "NSCL",
    "ticker_belegt": true,
@@ -689,7 +710,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:59:17+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -719,6 +740,7 @@
   },
   "conduct": {
    "name": "Conduct",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -727,7 +749,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -752,6 +774,7 @@
   },
   "auterion": {
    "name": "Auterion",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -760,7 +783,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -785,6 +808,7 @@
   },
   "valkai": {
    "name": "Valkai",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -793,7 +817,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -818,6 +842,7 @@
   },
   "logicorigin": {
    "name": "LogicOrigin",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -826,7 +851,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -851,6 +876,7 @@
   },
   "amca": {
    "name": "Amca",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -859,7 +885,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -884,6 +910,7 @@
   },
   "runlayer": {
    "name": "Runlayer",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -892,7 +919,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -917,6 +944,7 @@
   },
   "latentworlds": {
    "name": "LatentWorlds",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -925,7 +953,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -950,6 +978,7 @@
   },
   "agentphone": {
    "name": "AgentPhone",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -958,7 +987,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -983,6 +1012,7 @@
   },
   "oracle": {
    "name": "Oracle",
+   "cik": 1341439,
    "aliase": [],
    "boersenkuerzel": "ORCL",
    "ticker_belegt": true,
@@ -991,7 +1021,7 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -1022,6 +1052,7 @@
   },
   "astrocade": {
    "name": "Astrocade",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1030,7 +1061,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1055,6 +1086,7 @@
   },
   "earthen": {
    "name": "EarthEn",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1063,7 +1095,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1088,6 +1120,7 @@
   },
   "atomcrest": {
    "name": "AtomCrest",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1096,7 +1129,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1121,6 +1154,7 @@
   },
   "intel": {
    "name": "Intel",
+   "cik": 50863,
    "aliase": [],
    "boersenkuerzel": "INTC",
    "ticker_belegt": true,
@@ -1129,7 +1163,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -1160,6 +1194,7 @@
   },
   "rayneo": {
    "name": "RayNeo",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1168,7 +1203,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:57+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1193,6 +1228,7 @@
   },
   "spacex": {
    "name": "SpaceX",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1201,7 +1237,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:52:05+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1226,6 +1262,7 @@
   },
   "anthropic": {
    "name": "Anthropic",
+   "cik": 2130357,
    "aliase": [],
    "boersenkuerzel": "ANT",
    "ticker_belegt": true,
@@ -1234,7 +1271,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:55:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "nasdaq_ipo_kalender",
@@ -1267,6 +1304,7 @@
   },
   "momentive": {
    "name": "Momentive",
+   "cik": null,
    "aliase": [
     "Momentive Technologies"
    ],
@@ -1277,7 +1315,7 @@
    "status": "IPO-Antrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T19:56:52+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -1302,6 +1340,7 @@
   },
   "giga energy": {
    "name": "Giga Energy",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1310,7 +1349,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:55:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1335,6 +1374,7 @@
   },
   "langchain": {
    "name": "LangChain",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1343,7 +1383,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:34:44+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1368,6 +1408,7 @@
   },
   "goodvision": {
    "name": "GoodVision AI",
+   "cik": null,
    "aliase": [
     "Goodvision AI Holding Limited"
    ],
@@ -1378,7 +1419,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1403,6 +1444,7 @@
   },
   "power upp": {
    "name": "Power Upp",
+   "cik": null,
    "aliase": [
     "Lia Invest",
     "Power Upp Holdings"
@@ -1414,7 +1456,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1439,6 +1481,7 @@
   },
   "zincfive": {
    "name": "ZincFive",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1447,7 +1490,7 @@
    "status": "IPO-Antrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1472,6 +1515,7 @@
   },
   "fort robotics": {
    "name": "FORT Robotics",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1480,7 +1524,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1505,6 +1549,7 @@
   },
   "zutacore": {
    "name": "ZutaCore",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1513,7 +1558,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:55:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1538,6 +1583,7 @@
   },
   "beebop": {
    "name": "Beebop",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1546,7 +1592,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1571,6 +1617,7 @@
   },
   "exponential": {
    "name": "Exponential Technologies",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1579,7 +1626,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1604,6 +1651,7 @@
   },
   "ceres": {
    "name": "Ceres",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1612,7 +1660,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1637,6 +1685,7 @@
   },
   "hercules": {
    "name": "Hercules",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1645,7 +1694,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1670,6 +1719,7 @@
   },
   "marlowe": {
    "name": "Marlowe",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1678,7 +1728,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-11T12:55:49+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1703,6 +1753,7 @@
   },
   "poin2": {
    "name": "Poin2 Technology",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1711,7 +1762,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1736,6 +1787,7 @@
   },
   "perimeter compute": {
    "name": "Perimeter Compute",
+   "cik": null,
    "aliase": [],
    "boersenkuerzel": "",
    "ticker_belegt": null,
@@ -1744,7 +1796,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1769,6 +1821,7 @@
   },
   "karman industries": {
    "name": "Karman Industries",
+   "cik": null,
    "aliase": [
     "Karman"
    ],
@@ -1779,7 +1832,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T21:30:59+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1804,6 +1857,7 @@
   },
   "amd": {
    "name": "AMD",
+   "cik": 2488,
    "aliase": [
     "Advanced Micro Devices"
    ],
@@ -1814,7 +1868,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T21:30:59+00:00",
-   "status_geprueft_am": "2026-12-11T22:29:41+00:00",
+   "status_geprueft_am": "2026-12-11T22:55:39+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1849,27 +1903,42 @@
  },
  "quellen_gesundheit": {
   "edgar": {
-   "letzter_erfolg": "2026-12-11T22:29:41+00:00",
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "whitehouse": {
-   "letzter_erfolg": "2026-12-11T22:29:41+00:00",
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "truth_social": {
-   "letzter_erfolg": "2026-12-11T22:29:41+00:00",
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "google_news": {
-   "letzter_erfolg": "2026-12-11T22:29:41+00:00",
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
+   "fehler_in_folge": 0,
+   "letzter_fehler": ""
+  },
+  "startup_news": {
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
+   "fehler_in_folge": 0,
+   "letzter_fehler": ""
+  },
+  "usaspending": {
+   "letzter_erfolg": "",
+   "fehler_in_folge": 1,
+   "letzter_fehler": "Kredit: 400 Client Error: Bad Request for url: https://api.usaspending.gov/api/v2/search/spending_by_award/"
+  },
+  "federal_register": {
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "nasdaq_ipo": {
-   "letzter_erfolg": "2026-12-11T22:29:41+00:00",
+   "letzter_erfolg": "2026-12-11T22:55:39+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   }
