@@ -70,3 +70,10 @@ def test_build_schreibt_neue_felder(tmp_path):
     d = json.loads((out / "data.json").read_text())
     assert d["firmen"][0]["key"] == "acme" and d["sektor_uebersicht"]
     assert (out / "index.html").exists()
+
+
+def test_fehlende_felder_brechen_den_build_nicht():
+    assert bs.chancen_wert(None, None, None) == 0
+    rows = [{"firma": "Lücke", "ereignis": "Sonstiges", "bewertet_am": "2026-12-11T10:00:00+00:00"}]
+    out = bs.firmen_kennzahlen(rows, {})
+    assert out[0]["key"] == "Lücke" and out[0]["chancen_wert"] == 0 and out[0]["erste_meldung"].startswith("2026-12-11")

@@ -49,6 +49,7 @@ def parse_zeit(value: str | None) -> datetime | None:
 def chancen_wert(score: float, wahrscheinlichkeit: float, sicherheit: str) -> int:
     """Potenzial x Eintrittswahrscheinlichkeit x Sicherheit, 0-100. Je höher, desto lohnender der Blick."""
     faktor = SICHERHEIT_FAKTOR.get(sicherheit, 0.65)
+    score, wahrscheinlichkeit = score or 0, wahrscheinlichkeit or 0  # fehlende Werte (None) zählen als 0
     return round(max(0, min(100, score)) * max(0, min(100, wahrscheinlichkeit)) / 100 * faktor)
 
 
