@@ -82,6 +82,31 @@
   .presets { display: flex; gap: 8px; flex-wrap: wrap; padding-top: 12px; }
   .preset { background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 6px 14px; cursor: pointer; min-height: 36px; }
   .preset[aria-pressed=true] { background: #163828; border-color: var(--accent); color: var(--accent); }
+  /* Vergleich + Watchlist-Werkzeuge */
+  .tray { position: fixed; left: 0; right: 0; bottom: 0; background: #12273a; border-top: 1px solid #1f4466; padding: 8px 12px;
+          display: flex; gap: 8px; align-items: center; flex-wrap: wrap; z-index: 20; }
+  .tray[hidden] { display: none; }
+  .tray span { flex: 1 1 140px; font-size: 13px; }
+  .btn { background: var(--panel2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; min-height: 40px; }
+  .btn.primary { background: #163828; border-color: var(--accent); color: var(--accent); }
+  .btn[disabled] { opacity: .45; cursor: default; }
+  #cmp { position: fixed; inset: 0; background: var(--bg); z-index: 40; overflow-y: auto; padding: 14px 12px 60px; visibility: hidden; }
+  #cmp.open { visibility: visible; }
+  #cmp .inner { max-width: 900px; margin: 0 auto; }
+  #cmp h3 { margin: 4px 44px 10px 0; font-size: 18px; }
+  #cmp .close { position: absolute; top: 6px; right: 8px; background: none; border: 0; color: var(--muted); font-size: 26px; width: 44px; height: 44px; cursor: pointer; }
+  table.cmp { table-layout: fixed; }
+  table.cmp th, table.cmp td { padding: 6px 5px; vertical-align: top; font-size: 13px; overflow-wrap: break-word; hyphens: auto; }
+  table.cmp th:first-child, table.cmp td:first-child { width: 28%; color: var(--muted); font-weight: 400; font-size: 12px; }
+  table.cmp thead th { color: var(--text); font-size: 14px; white-space: normal; }
+  table.cmp select { width: 100%; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px; font-size: 12px; margin-top: 4px; min-height: 36px; }
+  table.cmp tr.sec td { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .8px; padding-top: 14px; border-bottom: 1px solid var(--line); }
+  table.cmp td.win { color: var(--accent); font-weight: 700; }
+  .cmpbar { height: 5px; background: #2a2f36; border-radius: 3px; margin-top: 3px; overflow: hidden; } .cmpbar i { display: block; height: 100%; background: var(--blue); }
+  td.win .cmpbar i { background: var(--accent); }
+  .wtools textarea { width: 100%; min-height: 70px; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 8px; font: 12px var(--mono); }
+  .wtools .row { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+  .wmsg { font-size: 13px; min-height: 20px; }
   .tablewrap { overflow-x: auto; }
   table { width: 100%; border-collapse: collapse; }
   th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px;
@@ -172,6 +197,7 @@
     .cards > .card { flex: 0 0 82%; scroll-snap-align: start; }
     .cards > .muted { flex: 1; }
   }
+  body.tray-on main { padding-bottom: 90px; }
   @media (prefers-reduced-motion: reduce) { aside { transition: none; } }
 </style>
 </head>
@@ -229,21 +255,41 @@
     <select id="ereignis" aria-label="Ereignis"><option value="">Alle Ereignisse</option></select>
     <select id="phase" aria-label="Phase"><option value="">Alle Phasen</option></select>
     <select id="sort" aria-label="Sortierung">
-      <option value="chance"><Chancen-Wert</option>
-      <option value="score"><Score</option>
-      <option value="prob"><Wahrscheinlichkeit</option>
-      <option value="neu"><Neueste Meldung</option>
-      <option value="trend"><Score-Anstieg</option>
-      <option value="name"><Name A–Z</option>
+      <option value="chance">Chancen-Wert</option>
+      <option value="score">Score</option>
+      <option value="prob">Wahrscheinlichkeit</option>
+      <option value="neu">Neueste Meldung</option>
+      <option value="trend">Score-Anstieg</option>
+      <option value="name">Name A–Z</option>
     </select>
     <label>Score ≥ <input type="range" id="minscore" min="0" max="100" step="5" value="0" aria-label="Mindest-Score"> <b id="minscoreval">0</b></label>
     <label><input type="checkbox" id="onlytop"> nur Top</label>
     <label id="newlabel" hidden><input type="checkbox" id="onlynew"> nur Neues</label>
   </div>
 
+  <details class="box wtools" id="watchtools" hidden>
+    <summary>Watchlist sichern oder übertragen (Export / Import)</summary>
+    <div class="inner">
+      <div class="muted small">Die Watchlist liegt nur in diesem Browser. Mit dem Code kannst du sie sichern oder auf ein anderes Gerät übertragen.</div>
+      <div class="row">
+        <button class="btn" id="wcopy">Code kopieren</button>
+        <button class="btn" id="wdownload">Als Datei speichern</button>
+      </div>
+      <label for="wcode" class="muted small">Code oder JSON einfügen, dann importieren:</label>
+      <textarea id="wcode" spellcheck="false" autocomplete="off" aria-describedby="wmsg"></textarea>
+      <div class="row">
+        <button class="btn primary" id="wimport">Importieren (zusammenführen)</button>
+        <label class="btn" for="wfile">Datei wählen …</label><input type="file" id="wfile" accept=".json,application/json,text/plain" hidden>
+      </div>
+      <div class="wmsg" id="wmsg" role="status" aria-live="polite"></div>
+    </div>
+  </details>
+
   <div id="list"></div>
 </main>
 
+<div class="tray" id="tray" hidden role="region" aria-label="Vergleich"></div>
+<section id="cmp" role="dialog" aria-modal="true" aria-label="Firmenvergleich" aria-hidden="true" inert></section>
 <div class="overlay" id="overlay"></div>
 <aside id="detail" role="dialog" aria-modal="true" aria-label="Details" aria-hidden="true" inert></aside>
 
@@ -486,6 +532,7 @@ function fillFilters() {
   $("#matrix").addEventListener("keydown", (e) => { const p = e.target.closest("[data-key]"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCompany(p.dataset.key); } });
   $("#topcards").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
   $("#list").addEventListener("click", onListClick);
+  wireWatchTools();
   $("#list").addEventListener("keydown", (e) => {
     const th = e.target.closest("th[data-sort]");
     if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); th.click(); }
@@ -498,7 +545,7 @@ function fillFilters() {
 }
 
 function setTab(name) {
-  tab = name; shown = PAGE; $("#presets").hidden = name === "politik";
+  tab = name; shown = PAGE; $("#presets").hidden = name === "politik"; $("#watchtools").hidden = name !== "watch";
   document.querySelectorAll(".tab").forEach((x) => { const on = x.dataset.tab === name; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
   renderList();
 }
@@ -735,6 +782,159 @@ function peersHtml(c) {
     `<button class="chip peer" data-peer="${esc(x.key)}">${esc(x.latest.firma)} <b>${x.m.chance}</b></button>`).join("")}</div>`;
 }
 
+
+// ---------- Vergleich ----------
+let cmpSet = [];
+function renderTray() {
+  const tray = $("#tray");
+  tray.hidden = !cmpSet.length;
+  document.body.classList.toggle("tray-on", cmpSet.length > 0);
+  if (!cmpSet.length) { tray.innerHTML = ""; return; }
+  const names = cmpSet.map((k) => COMPANIES.find((c) => c.key === k)).filter(Boolean).map((c) => esc(c.latest.firma));
+  tray.innerHTML = `<span>Vergleich: <b>${names.join(" · ")}</b>${cmpSet.length < 2 ? " (eine weitere Firma wählen)" : ""}</span>
+    <button class="btn primary" id="cmpopen" ${cmpSet.length < 2 ? "disabled" : ""}>Vergleichen</button>
+    <button class="btn" id="cmpclear" aria-label="Vergleich leeren">Leeren</button>`;
+  $("#cmpclear").onclick = () => { cmpSet = []; renderTray(); const b = $("#cmpbtn"); if (b) b.textContent = "⇄ Vergleichen"; };
+  $("#cmpopen").onclick = openCompare;
+}
+function toggleCompare(key) {
+  const i = cmpSet.indexOf(key);
+  if (i >= 0) cmpSet.splice(i, 1); else { if (cmpSet.length >= 2) cmpSet.shift(); cmpSet.push(key); }
+  renderTray();
+}
+function openCompare() {
+  const cs = cmpSet.map((k) => COMPANIES.find((c) => c.key === k)).filter(Boolean);
+  if (cs.length < 2) return;
+  const [A, B] = cs;
+  const kk = (c) => { const m = ((DATA.analysen || {})[c.key] || {}).markt || {}; return (m.kennzahlen || {})[m.eigener_ticker] || null; };
+  const rows = [];
+  const win = (x, y) => (x > y ? [1, 0] : y > x ? [0, 1] : [0, 0]);
+  const num2 = (label, fx, fmt = (v) => v, bar = false, higherBetter = true) => {
+    const x = fx(A), y = fx(B);
+    const w = (typeof x === "number" && typeof y === "number" && higherBetter !== null) ? win(higherBetter ? x : -x, higherBetter ? y : -y) : [0, 0];
+    const cell = (v, wn) => `<td class="${wn ? "win" : ""}">${v === null || v === undefined ? `<span class="muted">–</span>` : fmt(v)}${wn ? " ✓" : ""}${bar && typeof v === "number" ? `<div class="cmpbar"><i style="width:${Math.max(0, Math.min(100, v * bar))}%"></i></div>` : ""}</td>`;
+    rows.push([`<td>${esc(label)}</td>`, cell(x, w[0]), cell(y, w[1]), w]);
+  };
+  const txt = (label, fx) => rows.push([`<td>${esc(label)}</td>`, `<td>${esc(fx(A) || "–")}</td>`, `<td>${esc(fx(B) || "–")}</td>`, [0, 0]]);
+  const sec = (label) => rows.push([`<tr class="sec"><td colspan="3">${esc(label)}</td></tr>`, null]);
+  sec("Einschätzung");
+  num2("Chancen-Wert", (c) => c.m.chance, (v) => v, 1);
+  num2("Score", (c) => c.latest.score, (v) => v, 1);
+  num2("Wahrsch.", (c) => c.latest.eintrittswahrscheinlichkeit, (v) => v + " %", 1);
+  txt("Sicherheit", (c) => c.latest.sicherheit);
+  sec("Profil");
+  txt("Phase", (c) => c.m.phase);
+  txt("Ereignis", (c) => c.latest.ereignis);
+  txt("Rolle", (c) => c.latest.rolle);
+  txt("Sektoren", (c) => c.sectors.join(", "));
+  txt("Börsenkürzel", (c) => c.latest.boersenkuerzel);
+  sec("Aktualität");
+  txt("Neueste Meldung", (c) => ago(c.m.neueste));
+  txt("Meldungen", (c) => `${c.history.length} aus ${c.m.quellen} Quelle${c.m.quellen === 1 ? "" : "n"}${c.m.bestaetigt ? " ✓" : ""}`);
+  num2("Score-Änderung", (c) => c.m.trend, (v) => (v > 0 ? "+" : "") + v);
+  sec("Kriterien (0–10)");
+  let aWins = 0, bWins = 0;
+  for (const [k, label] of Object.entries(DATA.kriterien || {})) {
+    num2(label, (c) => c.latest.kriterien?.[k] ?? null, (v) => v, 10);
+    const w = rows[rows.length - 1][3]; aWins += w[0]; bWins += w[1];
+  }
+  if (cs.every((c) => (DATA.analysen || {})[c.key])) {
+    sec("Kurs (aus Analyse)");
+    num2("Kurs", (c) => kk(c)?.kurs ?? null, (v) => Number(v).toLocaleString("de-DE"), false, null);
+    num2("1 Monat", (c) => kk(c)?.rendite_1m ?? null, pctText);
+    num2("3 Monate", (c) => kk(c)?.rendite_3m ?? null, pctText);
+    num2("1 Jahr", (c) => kk(c)?.rendite_1j ?? null, pctText);
+    num2("Volatilität", (c) => kk(c)?.volatilitaet ?? null, (v) => v + " %", false, false);
+    num2("Abstand Hoch", (c) => kk(c)?.abstand_hoch_1j ?? null, pctText);
+    txt("Urteil", (c) => ((DATA.analysen || {})[c.key] || {}).urteil);
+  }
+  const opts = (sel) => COMPANIES.slice().sort((x, y) => y.m.chance - x.m.chance)
+    .map((c) => `<option value="${esc(c.key)}" ${c.key === sel ? "selected" : ""}>${esc(c.latest.firma)}</option>`).join("");
+  const body = rows.map((r) => r[1] === null ? r[0] : `<tr>${r[0]}${r[1]}${r[2]}</tr>`).join("");
+  const crit = aWins || bWins ? `<p class="small muted">Bei den Kriterien liegt <b>${esc(aWins === bWins ? "keine Firma" : aWins > bWins ? A.latest.firma : B.latest.firma)}</b> vorn (${aWins} : ${bWins}${aWins === bWins ? ", gleichauf" : ""}).</p>` : "";
+  $("#cmp").innerHTML = `<div class="inner"><button class="close" aria-label="Vergleich schließen">×</button><h3>Vergleich</h3>${crit}
+    <table class="cmp"><thead><tr><th></th>
+      <th><button class="namebtn" data-open="${esc(A.key)}">${esc(A.latest.firma)}</button><select data-slot="0" aria-label="Erste Firma wählen">${opts(A.key)}</select></th>
+      <th><button class="namebtn" data-open="${esc(B.key)}">${esc(B.latest.firma)}</button><select data-slot="1" aria-label="Zweite Firma wählen">${opts(B.key)}</select></th></tr></thead>
+      <tbody>${body}</tbody></table>
+    <p class="muted small">Grün mit Haken = besserer Wert. Keine Anlageberatung.</p></div>`;
+  const el = $("#cmp");
+  if (!el.classList.contains("open")) cmpFocus = document.activeElement;
+  if ($("#detail").classList.contains("open")) closeDetail();
+  el.classList.add("open"); el.removeAttribute("inert"); el.setAttribute("aria-hidden", "false");
+  document.body.classList.add("lock");
+  el.querySelector(".close").onclick = closeCompare; el.querySelector(".close").focus({preventScroll: true});
+  el.scrollTop = 0;
+  el.querySelectorAll("select[data-slot]").forEach((sel) => sel.onchange = () => {
+    cmpSet[+sel.dataset.slot] = sel.value;
+    if (cmpSet[0] === cmpSet[1]) cmpSet[+sel.dataset.slot ^ 1] = (COMPANIES.find((c) => c.key !== sel.value) || {}).key;
+    renderTray(); openCompare();
+  });
+  el.querySelectorAll("[data-open]").forEach((b) => b.onclick = () => { closeCompare(); openCompany(b.dataset.open); });
+}
+let cmpFocus = null;
+function closeCompare() {
+  const el = $("#cmp");
+  el.classList.remove("open"); el.setAttribute("inert", ""); el.setAttribute("aria-hidden", "true");
+  if (!$("#detail").classList.contains("open")) document.body.classList.remove("lock");
+  if (cmpFocus && document.contains(cmpFocus) && cmpFocus.focus) cmpFocus.focus({preventScroll: true});
+}
+
+// ---------- Watchlist exportieren / importieren ----------
+const WCODE = "OLE1:";
+function watchExport() {
+  const json = JSON.stringify({ole: 1, watchlist: [...watch]});
+  const bytes = new TextEncoder().encode(json);
+  let bin = ""; bytes.forEach((b) => bin += String.fromCharCode(b));
+  return WCODE + btoa(bin);
+}
+// Liefert eine Liste gültiger Schlüssel oder wirft einen Fehler mit verständlichem Text.
+function watchParse(text) {
+  let t = String(text || "").trim();
+  if (!t) throw new Error("Bitte zuerst einen Code oder JSON einfügen.");
+  if (t.startsWith(WCODE)) {
+    try { const bin = atob(t.slice(WCODE.length).replace(/\s+/g, "")); t = new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0))); }
+    catch { throw new Error("Der Code ist beschädigt."); }
+  }
+  let obj;
+  try { obj = JSON.parse(t); } catch { throw new Error("Das ist weder ein Ole-Code noch gültiges JSON."); }
+  const list = Array.isArray(obj) ? obj : obj && Array.isArray(obj.watchlist) ? obj.watchlist : null;
+  if (!list) throw new Error("Keine Watchlist gefunden.");
+  const keys = [...new Set(list.filter((k) => typeof k === "string" && k.length > 0 && k.length <= 200))].slice(0, 2000);
+  if (!keys.length) throw new Error("Die Watchlist im Code ist leer.");
+  return keys;
+}
+function watchImport(text) {
+  const keys = watchParse(text);
+  const before = watch.size;
+  keys.forEach((k) => watch.add(k));
+  store.set("ole-watch", JSON.stringify([...watch]));
+  const known = new Set(COMPANIES.map((c) => c.key));
+  renderList(); renderHeader();
+  return `${watch.size - before} neu hinzugefügt, ${keys.length - (watch.size - before)} schon vorhanden. ${keys.filter((k) => !known.has(k)).length} davon sind aktuell nicht im Radar.`;
+}
+function wireWatchTools() {
+  const msg = (t, bad) => { const m = $("#wmsg"); m.textContent = t; m.className = "wmsg " + (bad ? "neg" : "pos"); };
+  $("#wcopy").onclick = async () => {
+    const code = watchExport(); $("#wcode").value = code;
+    try { await navigator.clipboard.writeText(code); msg(`Code kopiert (${watch.size} Firmen). Er steht auch im Feld unten.`); }
+    catch { $("#wcode").select(); msg("Automatisches Kopieren nicht möglich: Der Code steht im Feld unten, bitte von Hand kopieren."); }
+  };
+  $("#wdownload").onclick = () => {
+    const blob = new Blob([JSON.stringify({ole: 1, watchlist: [...watch]}, null, 1)], {type: "application/json"});
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ole-watchlist.json";
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    msg(`Datei gespeichert (${watch.size} Firmen).`);
+  };
+  $("#wimport").onclick = () => { try { msg(watchImport($("#wcode").value)); } catch (e) { msg(e.message, true); } };
+  $("#wfile").onchange = async (e) => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 1e6) return msg("Datei ist zu groß.", true);
+    try { $("#wcode").value = await f.text(); msg(watchImport($("#wcode").value)); } catch (err) { msg(err.message, true); }
+    e.target.value = "";
+  };
+}
+
 let lastFocus = null;
 function openDetail(a, history) {
   const key = a.firma_key || a.firma;
@@ -762,6 +962,7 @@ function openDetail(a, history) {
     <button class="close" aria-label="Schließen">×</button>
     <h3>${esc(a.firma)}${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}</h3>
     <div>${chips([a.ereignis, a.rolle])}${chips(a.sektoren)}</div>
+    ${!isPolicy ? `<button class="star btn" id="cmpbtn" style="font-size:14px;color:var(--text)">${cmpSet.includes(key) ? "✓ im Vergleich" : "⇄ Vergleichen"}</button>` : ""}
     ${!isPolicy ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar" aria-pressed="${watch.has(key)}">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
     <div class="facts">
       ${c && !isPolicy ? `<div class="fact" title="Score × Wahrscheinlichkeit × Sicherheit"><b>${c.m.chance}</b><span>Chancen-Wert · Rang ${[...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1}/${COMPANIES.length}</span></div>` : ""}
@@ -788,6 +989,8 @@ function openDetail(a, history) {
   $("#detail .close").onclick = closeDetail;
   document.querySelectorAll("#detail [data-peer]").forEach((b) => b.onclick = () => openCompany(b.dataset.peer));
   $("#detail .close").focus({preventScroll: true});
+  const cb = $("#cmpbtn");
+  if (cb) cb.onclick = () => { toggleCompare(key); cb.textContent = cmpSet.includes(key) ? "✓ im Vergleich" : "⇄ Vergleichen"; };
   const ds = $("#dstar");
   if (ds) ds.onclick = () => {
     watch.has(key) ? watch.delete(key) : watch.add(key);
@@ -823,7 +1026,11 @@ function openFromHash() {
 }
 window.addEventListener("popstate", () => { if (location.hash.startsWith("#f=")) openFromHash(); else hideDetail(); });
 $("#overlay").onclick = closeDetail;
-document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#detail").classList.contains("open")) closeDetail(); });
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  if ($("#cmp").classList.contains("open")) closeCompare();
+  else if ($("#detail").classList.contains("open")) closeDetail();
+});
 init();
 </script>
 </body>
