@@ -1,0 +1,56 @@
+"""Datenablage als JSON-Dateien im Repo (GitHub Actions speichert sonst nichts zwischen Läufen)."""
+
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+SEEN_DAYS = 45          # so lange merken wir uns bereits verarbeitete Meldungen
+MAX_ASSESSMENTS = 5000  # ältere Bewertungen werden abgeschnitten
+
+
+def now_iso() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+
+class Store:
+    def __init__(self, data_dir: str | Path):
+        self.dir = Path(data_dir)
+        self.dir.mkdir(parents=True, exist_ok=True)
+        self.seen: dict[str, str] = self._load("seen.json", {})
+        self.assessments: list[dict] = self._load("assessments.json", [])
+
+    def _load(self, name: str, default):
+        path = self.dir / name
+        if not path.exists():
+            return default
+        return json.loads(path.read_text(encoding="utf-8"))
+
+    def _save(self, name: str, data) -> None:
+        path = self.dir / name
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp.replace(path)
+
+    def is_new(self, item_id: str) -> bool:
+        return item_id not in self.seen
+
+    def mark_seen(self, item_ids) -> None:
+        stamp = now_iso()
+        for item_id in item_ids:
+            self.seen[item_id] = stamp
+
+    def add_assessments(self, rows: list[dict]) -> None:
+        self.assessments.extend(rows)
+        self.assessments = self.assessments[-MAX_ASSESSMENTS:]
+
+    def prune_seen(self) -> None:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=SEEN_DAYS)
+        self.seen = {k: v for k, v in self.seen.items() if datetime.fromisoformat(v) >= cutoff}
+
+    def save(self, status: dict) -> None:
+        self.prune_seen()
+        self._save("seen.json", self.seen)
+        self._save("assessments.json", self.assessments)
+        self._save("status.json", status)

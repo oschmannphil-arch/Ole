@@ -1,0 +1,94 @@
+# Ole – Konfiguration
+# Alles hier kann ohne Code-Änderung angepasst werden.
+
+gemini:
+  # Alias auf das jeweils aktuelle Flash-Lite-Modell (größtes Gratis-Kontingent).
+  # Kann auch über die Umgebungsvariable GEMINI_MODEL überschrieben werden.
+  model: gemini-flash-lite-latest
+  # Höchstens so viele Gemini-Anfragen pro Lauf (Gratis-Kontingent schonen).
+  max_calls_per_run: 8
+  # So viele Meldungen werden in einer Anfrage gemeinsam bewertet.
+  batch_size: 25
+  # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
+  pause_seconds: 6
+
+# Quellen. Jede Quelle meldet im Dashboard, ob sie funktioniert hat.
+sources:
+  whitehouse:
+    - https://www.whitehouse.gov/presidential-actions/feed/
+    - https://www.whitehouse.gov/fact-sheets/feed/
+    - https://www.whitehouse.gov/news/feed/
+
+  truth_social:
+    # Archiv-Dienst mit RSS (Truth Social selbst blockt Server-Zugriffe oft).
+    rss:
+      - https://trumpstruth.org/feed
+    # Zweiter Weg: öffentliche Mastodon-Schnittstelle von Truth Social.
+    account_id: "107780257626128497"   # @realDonaldTrump
+
+  edgar:
+    # SEC-Formulare: S-1/F-1 = IPO-Antrag, D = Finanzierungsrunde
+    forms: [S-1, F-1, D]
+    # Form D gibt es hunderte am Tag – nur Firmen mit diesen Begriffen im Namen.
+    form_d_keywords:
+      - quantum
+      - ai
+      - artificial intelligence
+      - intelligence
+      - robot
+      - fusion
+      - nuclear
+      - fission
+      - reactor
+      - energy
+      - power
+      - grid
+      - battery
+      - solar
+      - semiconductor
+      - chip
+      - silicon
+      - photon
+      - compute
+      - data center
+      - neural
+      - machine
+      - labs
+
+  google_news:
+    # Ersatz für X: Google-News-Suchen (kostenlos).
+    queries:
+      - '"files for IPO" AI'
+      - '"files for IPO" quantum'
+      - '"IPO" nuclear OR fusion OR SMR'
+      - '"plans IPO" OR "considering IPO" AI chips'
+      - 'quantum computing startup raises'
+      - 'AI infrastructure startup raises billion'
+      - 'fusion energy startup raises'
+      - 'Trump administration stake company'
+      - 'confidentially filed IPO technology'
+
+# Sektoren, die Gemini zuordnen soll.
+sectors:
+  - KI
+  - Quantencomputing
+  - Energie
+  - Halbleiter
+  - Rechenzentren
+  - Robotik
+  - Raumfahrt
+  - Sonstige Technik
+
+# Gewichte der Bewertungskriterien (Summe egal, wird normiert).
+weights:
+  markt: 20
+  technologie: 20
+  wertschoepfung: 15
+  team: 15
+  finanzen: 15
+  staat: 15
+
+# Ab hier gilt ein Treffer im Dashboard als "Top".
+top:
+  min_score: 75
+  min_confidence: mittel

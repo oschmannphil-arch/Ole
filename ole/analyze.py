@@ -1,0 +1,231 @@
+"""Bewertung der Meldungen mit Gemini (kostenloses Kontingent)."""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+from datetime import datetime, timezone
+
+from pydantic import BaseModel, Field, ValidationError
+
+from .sources import Item
+
+EVENT_TYPES = [
+    "IPO-Antrag",
+    "IPO geplant",
+    "IPO-Gerücht",
+    "Neugründung",
+    "Finanzierungsrunde",
+    "Staatsbeteiligung/-auftrag",
+    "Politik-Signal",
+    "Sonstiges",
+]
+ROLES = ["Hardware", "Software", "Infrastruktur", "Rohstoffe/Energieversorgung", "Anwender", "Sonstiges"]
+CONFIDENCE = ["niedrig", "mittel", "hoch"]
+CRITERIA = {
+    "markt": "Markt und Rückenwind",
+    "technologie": "Technologie und Burggraben",
+    "wertschoepfung": "Rolle in der Wertschöpfungskette",
+    "team": "Team und Geldgeber",
+    "finanzen": "Finanzen und Bewertung",
+    "staat": "Staat und Großkunden",
+}
+
+
+class Kriterien(BaseModel):
+    markt: int = Field(description="0-10: Wächst der Markt (Rechenzentren, Strombedarf, Quanten)? Politischer Rückenwind?")
+    technologie: int = Field(description="0-10: Echte, schwer kopierbare Technik? Patente? Vorsprung?")
+    wertschoepfung: int = Field(description="0-10: Liefert die Firma Hardware/Software/Infrastruktur, die viele andere brauchen?")
+    team: int = Field(description="0-10: Erfolgreiche Gründer, Top-Investoren, strategische Partner?")
+    finanzen: int = Field(description="0-10: Umsatz, Wachstum, plausible Bewertung?")
+    staat: int = Field(description="0-10: Regierungsaufträge, Staatsbeteiligung, große Lieferverträge?")
+
+
+class Bewertung(BaseModel):
+    item_id: str = Field(description="Die ID der Meldung, genau wie angegeben")
+    firma: str = Field(description="Name der Firma. Bei Politik-Signal: kurzer Name der Maßnahme")
+    ereignis: str = Field(description="Einer von: " + ", ".join(EVENT_TYPES))
+    sektoren: list[str]
+    rolle: str = Field(description="Einer von: " + ", ".join(ROLES))
+    zusammenfassung: str = Field(description="1-2 Sätze auf Deutsch: Was ist passiert?")
+    kriterien: Kriterien
+    eintrittswahrscheinlichkeit: int = Field(description="0-100, siehe Anleitung")
+    sicherheit: str = Field(description="niedrig, mittel oder hoch")
+    begruendung: str = Field(description="2-4 Sätze auf Deutsch")
+    risiken: str = Field(description="1-3 Sätze auf Deutsch")
+    boersenkuerzel: str = Field(description="Ticker, falls bekannt, sonst leer")
+
+
+class Antwort(BaseModel):
+    bewertungen: list[Bewertung]
+
+
+def system_prompt(sectors: list[str]) -> str:
+    return f"""Du bist ein nüchterner Analyst für Wagniskapital und Börsengänge.
+Du bekommst eine Liste neuer Meldungen (SEC-Formulare, Weißes Haus, Posts von Donald Trump auf Truth Social, Nachrichten).
+
+Aufgabe: Finde Meldungen über konkrete Firmen, die durch einen Börsengang (IPO), eine Neugründung,
+eine Finanzierungsrunde oder staatliche Unterstützung künftig große wirtschaftliche Bedeutung haben könnten,
+vor allem in KI, Quantencomputing und Energie – ausdrücklich auch Firmen, die dafür Hardware, Software
+oder Infrastruktur liefern (Chips, Rechenzentren, Kühlung, Netze, Reaktoren, Speicher, Laser, Kryotechnik ...).
+Politische Maßnahmen (Executive Orders, Förderprogramme), die diesen Sektoren klar Rückenwind geben,
+bewertest du als Ereignis "Politik-Signal".
+
+Sei streng: Die meisten Meldungen sind irrelevant. Gib NUR relevante Meldungen zurück, irrelevante lässt du weg.
+Eine leere Liste ist ein gültiges Ergebnis. Erfinde keine Fakten; was du nicht weißt, bewertest du vorsichtig
+und setzt die Sicherheit auf "niedrig".
+
+Sektoren (nur diese Namen verwenden): {", ".join(sectors)}
+
+Kriterien, jeweils 0-10 (0 = sehr schwach, 5 = durchschnittlich, 10 = herausragend):
+- markt: Marktgröße und Rückenwind
+- technologie: Technologie und Burggraben
+- wertschoepfung: Rolle in der Wertschöpfungskette (liefert sie etwas, das alle brauchen?)
+- team: Gründer, Investoren, Partner
+- finanzen: Umsatz, Wachstum, Bewertung
+- staat: Staatliche Aufträge, Beteiligungen, Großkunden
+
+eintrittswahrscheinlichkeit (0-100): Wie wahrscheinlich findet der Börsengang bzw. das gemeldete Ereignis
+tatsächlich statt? Orientierung: Gerücht 10-35, Bericht seriöser Medien 30-60, offizielle Ankündigung 60-80,
+S-1/F-1 eingereicht 70-90, Preisspanne festgelegt 90+. Bei bereits erfolgten Ereignissen (Gründung,
+Finanzierungsrunde): Wahrscheinlichkeit eines Börsengangs innerhalb von 3 Jahren.
+
+sicherheit: Wie gut ist deine Einschätzung belegt? niedrig = wenig bekannt, mittel = einige Fakten, hoch = gut dokumentiert.
+
+Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.)."""
+
+
+def render_items(items: list[Item]) -> str:
+    parts = []
+    for it in items:
+        parts.append(
+            f"### ID: {it.id}\nQuelle: {it.source}\nDatum: {it.published}\nTitel: {it.title}\n"
+            f"Text: {it.text}\nLink: {it.url}"
+        )
+    return "Neue Meldungen:\n\n" + "\n\n".join(parts)
+
+
+def _clamp(value, low: int, high: int) -> int:
+    try:
+        return max(low, min(high, int(round(float(value)))))
+    except (TypeError, ValueError):
+        return low
+
+
+def _pick(value: str, allowed: list[str], default: str) -> str:
+    low = (value or "").strip().lower()
+    for option in allowed:
+        if option.lower() == low:
+            return option
+    for option in allowed:  # tolerant: "IPO geplant (Bericht)" -> "IPO geplant"
+        if option.lower() in low or (low and low in option.lower()):
+            return option
+    return default
+
+
+def total_score(kriterien: dict, weights: dict) -> int:
+    total_weight = sum(weights.values()) or 1
+    weighted = sum(kriterien.get(k, 0) * w for k, w in weights.items())
+    return round(weighted / total_weight * 10)
+
+
+def normalize_company(name: str) -> str:
+    key = name.lower()
+    key = re.sub(r"[.,()&'’]", " ", key)
+    key = re.sub(r"\b(inc|corp|corporation|ltd|llc|plc|ag|gmbh|holdings?|co|company|sa|nv|se)\b", " ", key)
+    return re.sub(r"\s+", " ", key).strip()
+
+
+def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
+    """Modell-Ausgabe säubern und mit Score und Quellen-Infos anreichern."""
+    kriterien = {k: _clamp((raw.get("kriterien") or {}).get(k), 0, 10) for k in CRITERIA}
+    sectors = [s for s in raw.get("sektoren") or [] if s in cfg["sectors"]] or ["Sonstige Technik"]
+    firma = (raw.get("firma") or "").strip() or item.title[:80]
+    return {
+        "item_id": item.id,
+        "firma": firma,
+        "firma_key": normalize_company(firma),
+        "ereignis": _pick(raw.get("ereignis", ""), EVENT_TYPES, "Sonstiges"),
+        "sektoren": sectors,
+        "rolle": _pick(raw.get("rolle", ""), ROLES, "Sonstiges"),
+        "zusammenfassung": (raw.get("zusammenfassung") or "").strip(),
+        "kriterien": kriterien,
+        "score": total_score(kriterien, cfg["weights"]),
+        "eintrittswahrscheinlichkeit": _clamp(raw.get("eintrittswahrscheinlichkeit"), 0, 100),
+        "sicherheit": _pick(raw.get("sicherheit", ""), CONFIDENCE, "niedrig"),
+        "begruendung": (raw.get("begruendung") or "").strip(),
+        "risiken": (raw.get("risiken") or "").strip(),
+        "boersenkuerzel": (raw.get("boersenkuerzel") or "").strip().upper(),
+        "quelle": item.source,
+        "titel": item.title,
+        "url": item.url,
+        "veroeffentlicht": item.published,
+        "bewertet_am": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "modell": model,
+    }
+
+
+def parse_response(text: str) -> list[dict]:
+    """Antwort von Gemini lesen; einzelne kaputte Einträge werden übersprungen."""
+    data = json.loads(text)
+    rows = data.get("bewertungen", []) if isinstance(data, dict) else data
+    good = []
+    for row in rows if isinstance(rows, list) else []:
+        try:
+            good.append(Bewertung.model_validate(row).model_dump())
+        except ValidationError:
+            if isinstance(row, dict) and row.get("item_id"):
+                good.append(row)  # unvollständig, aber clean_assessment füllt Lücken
+    return good
+
+
+class QuotaExhausted(Exception):
+    """Gratis-Kontingent für heute aufgebraucht."""
+
+
+class GeminiAnalyzer:
+    def __init__(self, api_key: str, model: str, cfg: dict, client=None):
+        if client is None:
+            from google import genai
+
+            client = genai.Client(api_key=api_key)
+        self.client = client
+        self.model = model
+        self.cfg = cfg
+
+    def _generate(self, items: list[Item]) -> str:
+        from google.genai import types
+
+        response = self.client.models.generate_content(
+            model=self.model,
+            contents=render_items(items),
+            config=types.GenerateContentConfig(
+                system_instruction=system_prompt(self.cfg["sectors"]),
+                response_mime_type="application/json",
+                response_schema=Antwort,
+                temperature=0.2,
+            ),
+        )
+        return response.text or "{}"
+
+    def analyze(self, items: list[Item]) -> list[dict]:
+        from google.genai import errors
+
+        for attempt in range(2):
+            try:
+                text = self._generate(items)
+                break
+            except errors.ClientError as exc:
+                if exc.code != 429:
+                    raise
+                if attempt == 1 or "day" in str(exc).lower():
+                    raise QuotaExhausted(str(exc)) from exc
+                time.sleep(60)  # Minutenlimit: kurz warten, einmal neu versuchen
+        by_id = {it.id: it for it in items}
+        results = []
+        for raw in parse_response(text):
+            item = by_id.get(str(raw.get("item_id", "")).strip())
+            if item:
+                results.append(clean_assessment(raw, item, self.cfg, self.model))
+        return results

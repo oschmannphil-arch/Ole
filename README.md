@@ -1,0 +1,86 @@
+# Ole · Zukunftsfirmen-Radar
+
+Überwacht stündlich öffentliche Quellen nach **Börsengängen (IPOs), Neugründungen, Finanzierungsrunden und
+staatlicher Unterstützung** von Firmen in **KI, Quantencomputing und Energie** – inklusive der Firmen, die dafür
+Hardware, Software oder Infrastruktur liefern. Jede Meldung wird von **Gemini (kostenloses Kontingent)** bewertet
+und auf einem Dashboard (GitHub Pages) angezeigt.
+
+**Dashboard:** https://oschmannphil-arch.github.io/ole/
+
+> Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen und können falsch sein.
+
+## Quellen
+
+| Quelle | Was | Weg |
+|---|---|---|
+| SEC EDGAR | S-1/F-1 (IPO-Anträge), Form D (Finanzierungsrunden, nach Stichwörtern gefiltert) | offizieller Atom-Feed |
+| Weißes Haus | Executive Orders, Fact Sheets, News | RSS |
+| Truth Social (Trump) | Trumps Posts | Archiv-RSS, sonst öffentliche Schnittstelle |
+| Google News | Nachrichten zu IPOs, Startups, Finanzierungen (Ersatz für X, dessen API nicht kostenlos ist) | RSS-Suche |
+
+Ob jede Quelle funktioniert, zeigt das Dashboard oben rechts (grün/rot).
+
+## Bewertung
+
+Gemini vergibt pro Kriterium 0–10 Punkte, daraus wird ein **Potenzial-Score 0–100** (Gewichte in `config.yaml`):
+
+| Kriterium | Gewicht |
+|---|---|
+| Markt und Rückenwind | 20 % |
+| Technologie und Burggraben | 20 % |
+| Rolle in der Wertschöpfungskette | 15 % |
+| Team und Geldgeber | 15 % |
+| Finanzen und Bewertung | 15 % |
+| Staat und Großkunden | 15 % |
+
+Dazu: **Eintrittswahrscheinlichkeit** (findet der IPO wirklich statt?), **Sicherheit** der Einschätzung,
+Begründung, Risiken und Quellenlinks. „Top“ = Score ≥ 75 und Sicherheit mindestens „mittel“.
+
+## Einrichtung (einmalig)
+
+1. **Gemini-Schlüssel holen:** In [Google AI Studio](https://aistudio.google.com/apikey) „Create API key“.
+2. **Schlüssel im Repo hinterlegen:** Settings → Secrets and variables → Actions → *New repository secret*
+   Name `GEMINI_API_KEY`, Wert = der Schlüssel. (Niemals in Dateien oder Chats einfügen.)
+3. **SEC-Kontakt angeben:** Gleiche Seite, Reiter *Variables* → *New repository variable*
+   Name `SEC_USER_AGENT`, Wert z. B. `Ole-Monitor deinname@example.com` (die SEC verlangt eine Kontaktangabe).
+4. **GitHub Pages einschalten:** Settings → Pages → Source: **GitHub Actions**.
+5. **Ersten Lauf starten:** Actions → *monitor* → *Run workflow*. Danach läuft alles stündlich von selbst.
+
+Optional: Variable `GEMINI_MODEL`, um ein anderes Modell zu verwenden (Standard: `gemini-flash-lite-latest`,
+das hat das größte Gratis-Kontingent).
+
+## Anpassen
+
+Alles in `config.yaml`: Suchbegriffe für Google News, Stichwörter für Form D, Sektoren, Gewichte,
+Top-Schwelle und wie viele Gemini-Anfragen pro Lauf erlaubt sind. Reicht das Kontingent nicht,
+bleiben Meldungen einfach für den nächsten Lauf liegen.
+
+## Lokal ausführen
+
+```bash
+pip install -r requirements.txt
+python -m ole.main --dry-run          # nur Quellen abrufen, ohne Gemini
+GEMINI_API_KEY=... python -m ole.main # ein echter Lauf, schreibt nach data/
+python -m ole.build_site              # Dashboard nach site/ bauen
+python -m http.server -d site         # → http://localhost:8000
+python -m pytest                      # Tests
+```
+
+## Aufbau
+
+```
+ole/sources.py     Quellen abrufen (EDGAR, Weißes Haus, Truth Social, Google News)
+ole/analyze.py     Bewertung mit Gemini (Prompt, JSON-Schema, Score)
+ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
+ole/main.py        ein Lauf von Anfang bis Ende
+ole/build_site.py  Dashboard bauen
+web/index.html     das Dashboard
+.github/workflows/monitor.yml  stündlicher Lauf + Veröffentlichung
+```
+
+## Hinweise
+
+- Im kostenlosen Gemini-Kontingent darf Google die Eingaben zur Verbesserung seiner Produkte nutzen
+  (hier nur öffentliche Meldungen). Die Limits ändern sich gelegentlich – aktuelle Werte in AI Studio.
+- Truth Social blockt Server-Zugriffe teilweise; dann steht die Quelle im Dashboard auf rot.
+- Die Watchlist (★) wird nur im eigenen Browser gespeichert.

@@ -1,0 +1,67 @@
+name: monitor
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # stündlich (GitHub startet geplante Läufe manchmal etwas später)
+  workflow_dispatch:         # manuell: Actions → monitor → Run workflow
+  push:
+    branches: [main]
+    paths: ["web/**", "ole/build_site.py", "config.yaml"]   # Dashboard-Änderungen sofort veröffentlichen
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Quellen abrufen und mit Gemini bewerten
+        if: github.event_name != 'push'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
+        run: python -m ole.main
+
+      - name: Daten speichern
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Daten: Lauf $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push
+
+      - name: Dashboard bauen
+        run: python -m ole.build_site
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
