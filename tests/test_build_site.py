@@ -77,3 +77,17 @@ def test_fehlende_felder_brechen_den_build_nicht():
     rows = [{"firma": "Lücke", "ereignis": "Sonstiges", "bewertet_am": "2026-12-11T10:00:00+00:00"}]
     out = bs.firmen_kennzahlen(rows, {})
     assert out[0]["key"] == "Lücke" and out[0]["chancen_wert"] == 0 and out[0]["erste_meldung"].startswith("2026-12-11")
+
+
+def test_build_gibt_firmenregister_und_zuordnung_weiter(tmp_path):
+    data = tmp_path / "data"
+    data.mkdir()
+    (data / "firmen.json").write_text(json.dumps({
+        "zuordnung": {"exa labs": "exa"},
+        "firmen": {"anthropic": {"name": "Anthropic", "boersenkuerzel": "ANT", "boersennotiert": True,
+                                 "status": "Börsengang erfolgt", "status_quelle": "sec_tickerliste",
+                                 "ipo": {"status": "erfolgt", "ticker": "ANT"}, "signal": {"staerke": 70},
+                                 "aliase": [], "intern": "nicht ausliefern"}}}), encoding="utf-8")
+    out = json.loads((bs.build(data, tmp_path / "site") / "data.json").read_text(encoding="utf-8"))
+    assert out["zuordnung"] == {"exa labs": "exa"}
+    assert out["register"]["anthropic"]["ipo"]["ticker"] == "ANT" and "intern" not in out["register"]["anthropic"]

@@ -131,6 +131,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
 
     bewertungen = load("assessments.json", [])
     analysen = load("analyses.json", {})
+    register = load("firmen.json", {})  # Firmenregister: IPO-Belege, Frühwarn-Signal, zusammengeführte Namen
     firmen = firmen_kennzahlen(bewertungen, analysen)
     data = {
         "erstellt": now_iso(),
@@ -143,6 +144,11 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         "gewichte": cfg["weights"],
         "top": cfg["top"],
         "sektoren": cfg["sectors"],
+        # Alte Firmenschlüssel -> neue (nach dem Zusammenführen von Namen), damit die Merkliste erhalten bleibt
+        "zuordnung": register.get("zuordnung", {}),
+        "register": {k: {f: v.get(f) for f in ("ipo", "signal", "status", "status_quelle", "boersenkuerzel",
+                                                "boersennotiert", "aliase")}
+                     for k, v in (register.get("firmen") or {}).items()},
     }
     (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     shutil.copy(ROOT / "web" / "index.html", out_dir / "index.html")

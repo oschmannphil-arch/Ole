@@ -321,7 +321,7 @@ const store = {
 };
 const CONF = {niedrig: 0, mittel: 1, hoch: 2};
 const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_form_d: "SEC (Form D)",
-  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News"};
+  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "Nasdaq IPO-Kalender"};
 const PHASE_HINT = {"Börse": "bereits börsennotiert", "IPO-Pipeline": "Börsengang beantragt, geplant oder gerüchteweise",
   "Frühphase": "Finanzierungsrunde oder Neugründung, noch nicht an der Börse", "Staat": "Staatsbeteiligung oder Staatsauftrag", "Sonstige": "keine klare Phase"};
 const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea", "Staat": "#6aa8ff", "Sonstige": "#8b95a3"};
@@ -381,6 +381,12 @@ async function loadData() {
   if (!r.ok) throw new Error("HTTP " + r.status);
   DATA = await r.json();
   DATA.bewertungen = DATA.bewertungen || [];
+  // Zusammengeführte Firmen: Merkliste von alten auf neue Schlüssel umschreiben
+  const map = DATA.zuordnung || {};
+  if ([...watch].some((k) => map[k] && map[k] !== k)) {
+    watch = new Set([...watch].map((k) => map[k] || k));
+    store.set("ole-watch", JSON.stringify([...watch]));
+  }
   loadedAt = Date.now();
   COMPANIES = group(DATA.bewertungen, DATA.firmen);
   POLICY = DATA.bewertungen.filter((a) => a.ereignis === "Politik-Signal")
@@ -772,6 +778,36 @@ function sparkline(history) {
     ${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#4cc38a"/>`).join("")}</svg>`;
 }
 
+// Belege aus dem Firmenregister (ohne KI): Börsengang laut SEC/Nasdaq, Frühwarn-Signal.
+const IPO_TEXT = {erfolgt: "Börsengang erfolgt", bevorstehend: "Börsengang steht bevor", beantragt: "Börsengang beantragt",
+  zurueckgezogen: "Börsengang zurückgezogen"};
+const STATUS_QUELLE = {sec_tickerliste: "SEC-Liste börsennotierter Firmen", nasdaq_ipo_kalender: "Nasdaq IPO-Kalender",
+  schlagzeile: "Schlagzeile", analyse: "Analyse", bewertung: "KI-Bewertung"};
+function registerHtml(key) {
+  const r = (DATA.register || {})[key];
+  if (!r) return "";
+  const parts = [];
+  const ipo = r.ipo || {};
+  if (ipo.status) {
+    const where = [ipo.ticker && `Kürzel ${esc(ipo.ticker)}`, ipo.boerse && esc(ipo.boerse), ipo.datum && `am ${esc(ipo.datum)}`,
+      ipo.preis && `Preis ${esc(ipo.preis)}`].filter(Boolean).join(", ");
+    const src = esc(STATUS_QUELLE[ipo.quelle] || ipo.quelle || "");
+    const link = safeUrl(ipo.url);
+    const label = ipo.status === "erfolgt" && !ipo.datum ? "Börsennotiert" : (IPO_TEXT[ipo.status] || ipo.status);
+    parts.push(`<b>${esc(label)}</b>${where ? ` (${where})` : ""}${src ? ` · Beleg: ${link ? `<a href="${esc(link)}" target="_blank" rel="noopener">${src}</a>` : src}` : ""}`);
+  } else if (r.boersennotiert && r.boersenkuerzel) {
+    parts.push(`<b>Börsennotiert</b> (Kürzel ${esc(r.boersenkuerzel)}) · Beleg: ${esc(STATUS_QUELLE[r.status_quelle] || r.status_quelle || "")}`);
+  }
+  const sg = r.signal || {};
+  if (typeof sg.staerke === "number") {
+    parts.push(`Frühwarn-Signal <b>${sg.staerke}/100</b> · ${sg.erwaehnungen_7d || 0} Erwähnung${sg.erwaehnungen_7d === 1 ? "" : "en"} in 7 Tagen`
+      + ` aus ${(sg.quellen_7d || []).length} Quelle${(sg.quellen_7d || []).length === 1 ? "" : "n"}`
+      + (sg.eskalation ? ` · <b>${esc(sg.eskalation)}</b>` : "") + (sg.neu ? " · neu im Radar" : ""));
+  }
+  if ((r.aliase || []).length) parts.push(`Auch bekannt als: ${r.aliase.map(esc).join(", ")}`);
+  return parts.length ? `<div class="small" style="margin:8px 0">${parts.map((x) => `<div>${x}</div>`).join("")}</div>` : "";
+}
+
 // Stärkstes und schwächstes Kriterium: zeigt, woher das Potenzial kommt und wo die Lücke liegt.
 function driversHtml(a) {
   const ks = Object.entries(DATA.kriterien || {}).filter(([k]) => typeof a.kriterien?.[k] === "number");
@@ -981,6 +1017,7 @@ function openDetail(a, history) {
       <div class="fact"><b>${a.eintrittswahrscheinlichkeit}%</b><span>Eintrittswahrscheinlichkeit</span></div>
       <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit der Einschätzung</span></div>
     </div>
+    ${!isPolicy ? registerHtml(key) : ""}
     ${radar}
     <h4>Was ist passiert?</h4><p>${esc(a.zusammenfassung)}</p>
     <h4>Begründung</h4><p>${esc(a.begruendung)}</p>
