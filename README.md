@@ -74,7 +74,8 @@ Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
   (Gerücht → geplant → Antrag → erfolgt), Score-Trend, daraus `signal.staerke` (0-100). Dazu ein Sektor-Puls.
 - **Nichts veraltet unbemerkt:** `status.json` meldet in `frische`, welche Analysen älter als erlaubt oder noch offen sind;
   überfällige IPO-Zeiträume und ruhende Gerüchte (45 Tage ohne Meldung) sind markiert; ausgefallene Quellen werden gezählt.
-- **Sparsam:** Alte Meldungen und themenfremde Posts (Truth Social, Weißes Haus) gehen gar nicht erst an die KI;
+- **Sparsam:** Alte Meldungen und reiner Schnack (Truth Social, Weißes Haus: weder Themenstichwort, Firmenname, Geldbetrag,
+  Firmenzusatz noch Geschäftswort) gehen gar nicht erst an die KI; im Zweifel wird eine Meldung behalten;
   eine neue Analyse gibt es nur bei wesentlicher Änderung (andere Stufe, Score ±5, S-1/F-1, neues Börsenkürzel).
 
 ## KI: Gemini (gratis) oder Claude Haiku (günstig)
