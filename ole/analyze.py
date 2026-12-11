@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 
 from pydantic import BaseModel, Field, ValidationError
 
+from .market import valid_ticker
 from .sources import Item
 
 EVENT_TYPES = [
@@ -54,7 +55,10 @@ class Bewertung(BaseModel):
     sicherheit: str = Field(description="niedrig, mittel oder hoch")
     begruendung: str = Field(description="2-4 Sätze auf Deutsch")
     risiken: str = Field(description="1-3 Sätze auf Deutsch")
-    boersenkuerzel: str = Field(description="Ticker, falls bekannt, sonst leer")
+    boersenkuerzel: str = Field(description="Ticker, falls die Firma schon börsennotiert ist, sonst leer")
+    vergleichsfirmen: list[str] = Field(
+        description="2-4 Börsenkürzel ähnlicher, bereits börsennotierter Firmen (z. B. IONQ, OKLO, NVDA); nur echte Ticker"
+    )
 
 
 class Antwort(BaseModel):
@@ -92,6 +96,8 @@ S-1/F-1 eingereicht 70-90, Preisspanne festgelegt 90+. Bei bereits erfolgten Ere
 Finanzierungsrunde): Wahrscheinlichkeit eines Börsengangs innerhalb von 3 Jahren.
 
 sicherheit: Wie gut ist deine Einschätzung belegt? niedrig = wenig bekannt, mittel = einige Fakten, hoch = gut dokumentiert.
+
+vergleichsfirmen: 2-4 börsennotierte Firmen mit ähnlichem Geschäft (Börsenkürzel), damit ihre Kurse als Vergleich dienen.
 
 Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.)."""
 
@@ -141,6 +147,7 @@ def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
     """Modell-Ausgabe säubern und mit Score und Quellen-Infos anreichern."""
     kriterien = {k: _clamp((raw.get("kriterien") or {}).get(k), 0, 10) for k in CRITERIA}
     sectors = [s for s in raw.get("sektoren") or [] if s in cfg["sectors"]] or ["Sonstige Technik"]
+    ticker = (raw.get("boersenkuerzel") or "").strip().upper()
     firma = (raw.get("firma") or "").strip() or item.title[:80]
     return {
         "item_id": item.id,
@@ -156,7 +163,8 @@ def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
         "sicherheit": _pick(raw.get("sicherheit", ""), CONFIDENCE, "niedrig"),
         "begruendung": (raw.get("begruendung") or "").strip(),
         "risiken": (raw.get("risiken") or "").strip(),
-        "boersenkuerzel": (raw.get("boersenkuerzel") or "").strip().upper(),
+        "boersenkuerzel": ticker if valid_ticker(ticker) else "",
+        "vergleichsfirmen": [t.strip().upper() for t in raw.get("vergleichsfirmen") or [] if valid_ticker(t)][:4],
         "quelle": item.source,
         "titel": item.title,
         "url": item.url,
@@ -178,6 +186,34 @@ def parse_response(text: str) -> list[dict]:
             if isinstance(row, dict) and row.get("item_id"):
                 good.append(row)  # unvollständig, aber clean_assessment füllt Lücken
     return good
+
+
+class Analyse(BaseModel):
+    urteil: str = Field(description="positiv, neutral oder negativ")
+    fazit: str = Field(description="2-3 Sätze: Gesamteinschätzung mit Begründung")
+    kursanalyse: str = Field(description="Was zeigen Kurs und Kennzahlen der Firma bzw. der Vergleichsfirmen? Mit konkreten Zahlen aus den Daten")
+    mustervergleich: str = Field(description="Was ergab der Vergleich ähnlicher Kursmuster bzw. die Entwicklung vergleichbarer Firmen nach dem Börsengang – im Vergleich zur Grundrate")
+    nachrichtenlage: str = Field(description="Was sagen die aktuellen Schlagzeilen? Gibt es Neuigkeiten, die die Bewertung ändern?")
+    chancen: list[str] = Field(description="2-4 kurze Punkte")
+    risiken: list[str] = Field(description="2-4 kurze Punkte")
+    beobachten: list[str] = Field(description="1-3 Dinge, auf die man als Nächstes achten sollte")
+
+
+URTEILE = ["positiv", "neutral", "negativ"]
+
+ANALYSE_PROMPT = """Du bist ein sorgfältiger Aktien- und Wagniskapital-Analyst. Du bekommst zu einer Firma:
+die bisherige KI-Bewertung, berechnete Kurskennzahlen (der Firma, falls börsennotiert, und vergleichbarer Firmen),
+einen Vergleich ähnlicher historischer Kursmuster, die Entwicklung vergleichbarer Firmen nach ihrem Börsengang
+und aktuelle Schlagzeilen.
+
+Schreibe eine begründete Analyse auf Deutsch. Regeln:
+- Verwende NUR die gelieferten Zahlen und Schlagzeilen. Erfinde keine Kurse, Daten oder Ereignisse.
+- Fehlen Daten (z. B. weil die Firma nicht börsennotiert ist oder Kurse nicht abrufbar waren), sag das klar.
+- Ähnliche Kursmuster sind kein Beweis. Vergleiche ihr Ergebnis immer mit der Grundrate und nenne die geringe Fallzahl.
+- Renditen sind in Prozent, "danach_20t"/"danach_60t" = Entwicklung 20 bzw. 60 Handelstage nach dem Muster.
+- Bei nicht börsennotierten Firmen: Ordne über die Vergleichsfirmen ein (Bewertungsniveau, Entwicklung nach dem Börsengang).
+- urteil: positiv, neutral oder negativ – bezogen auf das wirtschaftliche Potenzial und die aktuelle Lage.
+- Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung."""
 
 
 class QuotaExhausted(Exception):
@@ -235,34 +271,50 @@ class GeminiAnalyzer:
                 pass
         return self.model
 
-    def _generate(self, items: list[Item]) -> str:
+    def _generate(self, contents: str, system: str, schema) -> str:
         from google.genai import types
 
         response = self.client.models.generate_content(
             model=self.resolve_model(),
-            contents=render_items(items),
+            contents=contents,
             config=types.GenerateContentConfig(
-                system_instruction=system_prompt(self.cfg["sectors"]),
+                system_instruction=system,
                 response_mime_type="application/json",
-                response_schema=Antwort,
+                response_schema=schema,
                 temperature=0.2,
             ),
         )
         return response.text or "{}"
 
-    def analyze(self, items: list[Item]) -> list[dict]:
+    def _call(self, contents: str, system: str, schema) -> str:
         from google.genai import errors
 
         for attempt in range(2):
             try:
-                text = self._generate(items)
-                break
+                return self._generate(contents, system, schema)
             except errors.ClientError as exc:
                 if exc.code != 429:
                     raise
                 if attempt == 1 or "day" in str(exc).lower():
                     raise QuotaExhausted(str(exc)) from exc
                 time.sleep(60)  # Minutenlimit: kurz warten, einmal neu versuchen
+        return "{}"
+
+    def analyze_company(self, context: dict) -> dict:
+        """Begründete Analyse einer Firma aus Kursdaten, Mustervergleich und News."""
+        text = self._call(json.dumps(context, ensure_ascii=False, default=str), ANALYSE_PROMPT, Analyse)
+        raw = json.loads(text)
+        try:
+            data = Analyse.model_validate(raw).model_dump()
+        except ValidationError:
+            data = {k: raw.get(k, [] if k in ("chancen", "risiken", "beobachten") else "") for k in Analyse.model_fields}
+        data["urteil"] = _pick(data.get("urteil", ""), URTEILE, "neutral")
+        for k in ("chancen", "risiken", "beobachten"):
+            data[k] = [str(x).strip() for x in data.get(k) or [] if str(x).strip()][:5]
+        return data
+
+    def analyze(self, items: list[Item]) -> list[dict]:
+        text = self._call(render_items(items), system_prompt(self.cfg["sectors"]), Antwort)
         by_id = {it.id: it for it in items}
         results = []
         for raw in parse_response(text):

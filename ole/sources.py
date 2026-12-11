@@ -101,8 +101,29 @@ def fetch_whitehouse(urls: list[str]) -> SourceResult:
 
 # ---------- Google News (Ersatz für X) ----------
 
-def google_news_url(query: str) -> str:
-    return f"https://news.google.com/rss/search?q={quote_plus(query + ' when:2d')}&hl=en-US&gl=US&ceid=US:en"
+def google_news_url(query: str, days: int = 2) -> str:
+    return f"https://news.google.com/rss/search?q={quote_plus(f'{query} when:{days}d')}&hl=en-US&gl=US&ceid=US:en"
+
+
+def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limit: int = 10) -> list[dict]:
+    """Aktuelle Schlagzeilen zu einer Firma (Google News, letzte `days` Tage), neueste zuerst."""
+    query = f'"{name}"' + (f" OR {ticker}" if ticker else "")
+    feed = feedparser.parse(_get(google_news_url(query, days)).content)
+    rows, seen = [], set()
+    for e in feed.entries:
+        title = strip_html(e.get("title", ""))
+        if not title or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        parsed = e.get("published_parsed")
+        rows.append({
+            "titel": title,
+            "quelle": (e.get("source") or {}).get("title", ""),
+            "datum": f"{parsed.tm_year:04d}-{parsed.tm_mon:02d}-{parsed.tm_mday:02d}" if parsed else "",
+            "url": e.get("link", ""),
+        })
+    rows.sort(key=lambda r: r["datum"], reverse=True)
+    return rows[:limit]
 
 
 def fetch_google_news(queries: list[str]) -> SourceResult:

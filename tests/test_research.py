@@ -1,0 +1,187 @@
+import json
+from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace
+
+import numpy as np
+import pandas as pd
+
+from ole import analyze, main, market, research
+from ole.store import Store
+
+CFG = main.load_config()
+
+
+def series(n=900, seed=0, drift=0.0005, start="2022-01-03"):
+    rng = np.random.default_rng(seed)
+    idx = pd.bdate_range(start, periods=n)
+    return pd.Series(100 * np.exp(np.cumsum(drift + rng.normal(0, 0.02, n))), index=idx)
+
+
+# ---------- Kennzahlen ----------
+
+def test_metrics_basic():
+    s = pd.Series(np.linspace(100, 200, 400), index=pd.bdate_range("2024-01-01", periods=400))
+    m = market.metrics(s)
+    assert m["kurs"] == 200.0 and m["rendite_1j"] > 0 and m["trend"] == "Aufwärtstrend"
+    assert m["abstand_hoch_1j"] == 0.0 and m["max_rueckgang_1j"] == 0.0 and m["rsi14"] == 100.0
+
+
+def test_weekly_path_starts_at_100():
+    path = market.weekly_path(series())
+    assert path[0][1] == 100.0 and 50 <= len(path) <= 54
+
+
+def test_clean_series_drops_timezone_and_bad_values():
+    idx = pd.date_range("2024-01-01", periods=40, freq="D", tz="America/New_York")
+    s = pd.Series([1.0] * 39 + [None], index=idx)
+    out = market.clean_series(s)
+    assert out.index.tz is None and len(out) == 39
+
+
+# ---------- Mustervergleich ----------
+
+def test_find_analogs_finds_planted_pattern():
+    s = series(n=1200, seed=1)
+    vals = s.values.copy()
+    shape = vals[-60:] / vals[-60] * vals[300]  # aktuelles Muster früher noch einmal einbauen
+    vals[300:360] = shape
+    s = pd.Series(vals, index=s.index)
+    res = market.find_analogs({"OWN": s}, s)
+    best = res["treffer"][0]
+    assert best["ticker"] == "OWN" and best["aehnlichkeit"] > 0.99
+    assert best["von"] == s.index[300].strftime("%Y-%m-%d")
+    assert {"median_20t", "grundrate_median_60t", "anteil_positiv_60t"} <= res.keys()
+
+
+def test_find_analogs_never_overlaps_present():
+    s = series(n=400, seed=2)
+    res = market.find_analogs({"OWN": s}, s)
+    last_allowed = s.index[len(s) - 60 - 60 - 60]
+    assert all(pd.Timestamp(r["von"]) <= last_allowed for r in res["treffer"])
+
+
+def test_find_analogs_too_short():
+    assert market.find_analogs({"X": series(n=30)}, series(n=30)) == {}
+
+
+def test_post_listing():
+    s = series(n=500, start="2023-03-01")
+    pl = market.post_listing(s)
+    assert pl["erster_handelstag"] == "2023-03-01" and pl["rendite_12m"] is not None
+    assert market.post_listing(series(n=4000, start="2005-01-03")) is None  # zu alt
+
+
+def test_price_cache_falls_back_and_remembers_errors():
+    calls = []
+
+    def broken(t):
+        calls.append(t)
+        raise RuntimeError("rate limit")
+
+    def ok(t):
+        return series(n=100)
+
+    cache = market.PriceCache([broken, ok])
+    assert cache.get("ionq") is not None and cache.get("IONQ") is not None and calls == ["IONQ"]
+    bad = market.PriceCache([broken])
+    assert bad.get("XYZ") is None and "rate limit" in bad.errors["XYZ"]
+
+
+def test_market_report_with_and_without_ticker():
+    data = {"OWN": series(seed=3), "P1": series(seed=4, start="2024-01-02", n=400), "QQQ": series(seed=5)}
+    cache = market.PriceCache([lambda t: data[t]])
+    rep = market.market_report("OWN", ["P1", "MISSING"], cache)
+    assert set(rep["kennzahlen"]) == {"OWN", "P1", "QQQ"} and "MISSING" in rep["fehler"]
+    assert rep["muster"]["treffer"] and "P1" in rep["nach_boersengang"]
+    rep2 = market.market_report(None, ["P1"], cache)
+    assert rep2["muster"] == {} and "P1" in rep2["kennzahlen"]
+
+
+def test_valid_ticker():
+    assert market.valid_ticker("BRK-B") and market.valid_ticker("IQM.HE")
+    assert not market.valid_ticker("") and not market.valid_ticker("not a ticker")
+
+
+# ---------- Auswahl und Ablauf ----------
+
+def A(firma, score, when, **kw):
+    return dict({"firma": firma, "firma_key": firma.lower(), "score": score, "bewertet_am": when.isoformat(),
+                 "ereignis": "IPO geplant", "sektoren": ["Quantencomputing"], "boersenkuerzel": "",
+                 "vergleichsfirmen": [], "titel": "t"}, **kw)
+
+
+NOW = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
+ACFG = dict(CFG["analysis"], min_score=70, max_per_run=2, refresh_days=3)
+
+
+def test_select_companies_rules():
+    rows = [A("Hoch", 90, NOW), A("Niedrig", 50, NOW), A("Mittel", 75, NOW),
+            A("Politik", 99, NOW, ereignis="Politik-Signal"), A("Frisch", 95, NOW - timedelta(hours=5))]
+    analyses = {"frisch": {"analysiert_am": (NOW - timedelta(hours=1)).isoformat()}}
+    picked = [k for k, _ in research.select_companies(rows, analyses, ACFG, NOW)]
+    assert picked == ["hoch", "mittel"]
+
+
+def test_select_reanalyzes_after_refresh_or_news():
+    old = {"x": {"analysiert_am": (NOW - timedelta(days=4)).isoformat()}}
+    assert research.select_companies([A("X", 80, NOW - timedelta(days=5))], old, ACFG, NOW)
+    news = {"x": {"analysiert_am": (NOW - timedelta(days=2)).isoformat()}}
+    assert research.select_companies([A("X", 80, NOW)], news, ACFG, NOW)
+    recent = {"x": {"analysiert_am": (NOW - timedelta(hours=3)).isoformat()}}
+    assert not research.select_companies([A("X", 80, NOW)], recent, ACFG, NOW)
+
+
+def test_peers_for_merges_gemini_and_sector_peers():
+    rows = [A("Q", 80, NOW, vergleichsfirmen=["ionq", "ABC", "bad ticker"], boersenkuerzel="ABC")]
+    peers = research.peers_for(rows, "ABC", CFG)
+    assert peers[0] == "IONQ" and "ABC" not in peers and "RGTI" in peers and len(peers) <= 5
+
+
+class FakeAnalyzer:
+    model = "fake"
+
+    def __init__(self):
+        self.contexts = []
+
+    def analyze_company(self, context):
+        self.contexts.append(context)
+        return {"urteil": "positiv", "fazit": "f", "kursanalyse": "k", "mustervergleich": "m",
+                "nachrichtenlage": "n", "chancen": ["c"], "risiken": ["r"], "beobachten": ["b"]}
+
+
+def test_run_research_end_to_end(tmp_path):
+    store = Store(tmp_path)
+    store.assessments = [A("Quanta", 88, datetime.now(timezone.utc), boersenkuerzel="OWN", vergleichsfirmen=["P1"])]
+    data = {"OWN": series(seed=3), "P1": series(seed=4)}
+    cache = market.PriceCache([lambda t: data[t]])
+    news = lambda name, ticker: [{"titel": f"{name} wächst", "quelle": "X", "datum": "2026-12-10", "url": "https://e.com"}]  # noqa: E731
+    an = FakeAnalyzer()
+    cfg = dict(CFG, analysis=dict(CFG["analysis"], min_score=70))
+    st = research.run_research(cfg, store, an, cache=cache, news_fetcher=news, sleep=lambda s: None)
+    assert st["analysen"] == 1
+    saved = store.analyses["quanta"]
+    assert saved["urteil"] == "positiv" and saved["news"][0]["titel"] == "Quanta wächst"
+    assert "OWN" in saved["markt"]["kennzahlen"] and saved["markt"]["muster"]["treffer"]
+    ctx = an.contexts[0]
+    assert ctx["kurse"]["eigener_ticker"] == "OWN" and ctx["aktuelle_schlagzeilen"]
+    json.dumps(saved)  # muss als JSON speicherbar sein
+
+
+def test_analyze_company_cleans_output():
+    reply = {"urteil": "Positiv!", "fazit": "f", "kursanalyse": "k", "mustervergleich": "m", "nachrichtenlage": "n",
+             "chancen": ["a", " ", "b"], "risiken": [], "beobachten": ["x"] * 9}
+    models = SimpleNamespace(generate_content=lambda **kw: SimpleNamespace(text=json.dumps(reply)))
+    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=models))
+    out = an.analyze_company({"firma": {}})
+    assert out["urteil"] == "positiv" and out["chancen"] == ["a", "b"] and len(out["beobachten"]) == 5
+
+
+def test_main_run_calls_research_when_enabled(tmp_path):
+    class Both(FakeAnalyzer):
+        def analyze(self, items):
+            return []
+
+    called = []
+    status = main.run(CFG, Store(tmp_path), Both(), results=[], sleep=lambda s: None,
+                      research=lambda cfg, store, an, sleep: called.append(1) or {"analysen": 2, "analyse_hinweis": ""})
+    assert called and status["analysen"] == 2
