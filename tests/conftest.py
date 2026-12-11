@@ -3,7 +3,15 @@ import pytest
 
 @pytest.fixture(autouse=True)
 def _no_network_listings(monkeypatch):
-    """Tests rufen nie SEC/Nasdaq ab."""
-    from ole import main
+    """Tests rufen nie SEC, Nasdaq oder Yahoo ab (eigene Tests für events/agenda geben Abruf-Funktionen mit)."""
+    from ole import agenda, events, main
 
     monkeypatch.setattr(main, "_fetch_listings", lambda cfg, now: {})
+    monkeypatch.setattr(main, "sec_events", lambda store, cfg, listings, now: events.update(
+        store, cfg, listings, now, fetch_json=_offline, fetch_text=_offline, sleep=lambda s: None))
+    monkeypatch.setattr(main, "build_agenda", lambda store, cfg, listings, now, results: agenda.build(
+        store, cfg, listings, now, results, earnings=lambda t: ""))
+
+
+def _offline(url):
+    raise RuntimeError(f"offline: {url}")

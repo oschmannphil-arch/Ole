@@ -184,6 +184,15 @@
   .chart .tip { position: absolute; top: 4px; z-index: 2; pointer-events: none; background: #161b22; border: 1px solid #2a323d;
     border-radius: 6px; padding: 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
   .chart .tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+  .agbar { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 4px 0 10px; }
+  .agmonth { font-size: 14px; margin: 18px 0 6px; color: var(--muted); text-transform: capitalize; }
+  .agitem { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .agdate { flex: 0 0 52px; text-align: center; border: 1px solid var(--line); border-radius: 8px; padding: 4px 0; height: fit-content; }
+  .agdate b { display: block; font-size: 18px; line-height: 1.1; } .agdate span { font-size: 11px; color: var(--muted); }
+  .agbody { flex: 1; min-width: 0; line-height: 1.5; }
+  .agart { background: transparent; border: 1px solid; }
+  .filters.agmode > :not(#q):not(#sektor) { display: none; }
+  a.pos { color: #4cc38a; } a.neg { color: #f07272; }
   .points { margin: 4px 0; padding-left: 18px; } .points li { margin: 2px 0; }
   .news li { margin: 4px 0; }
   .vchip { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; vertical-align: 1px; }
@@ -197,6 +206,7 @@
     .sub { display: block; }
     .facts { grid-template-columns: 1fr 1fr; }
     .kpis { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .kpi:last-child:nth-child(3n+1) { grid-column: span 3; }
     .kpi { padding: 8px 10px; } .kpi b { font-size: 20px; } .kpi span { font-size: 11px; line-height: 1.2; display: block; }
     aside { padding: 18px 14px 40px; }
     td, th { padding-left: 4px; padding-right: 4px; }
@@ -252,6 +262,7 @@
     <button class="tab" role="tab" aria-selected="false" data-tab="ipo">IPO-Pipeline</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="watch">Watchlist</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="politik">Politik-Signale</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="termine">Termine</button>
   </div>
 
   <div class="presets" id="presets" role="group" aria-label="Schnellfilter">
@@ -342,7 +353,8 @@ const store = {
 };
 const CONF = {niedrig: 0, mittel: 1, hoch: 2};
 const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_form_d: "SEC (Form D)",
-  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "Nasdaq IPO-Kalender"};
+  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "Nasdaq IPO-Kalender",
+  usaspending: "USAspending (Staatsaufträge)", federal_register: "Federal Register", startup_news: "Startup-News"};
 const PHASE_HINT = {"Börse": "bereits börsennotiert", "IPO-Pipeline": "Börsengang beantragt, geplant oder gerüchteweise",
   "Frühphase": "Finanzierungsrunde oder Neugründung, noch nicht an der Börse", "Staat": "Staatsbeteiligung oder Staatsauftrag", "Sonstige": "keine klare Phase"};
 const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea", "Staat": "#6aa8ff", "Sonstige": "#8b95a3"};
@@ -466,7 +478,8 @@ function renderKpis() {
   const tops = COMPANIES.filter((c) => isTop(c.latest)).length;
   const ipos = COMPANIES.filter((c) => c.m.phase === "IPO-Pipeline").length;
   const k = [[COMPANIES.length, "Firmen beobachtet"], [tops, "Top-Treffer"], [ipos, "in der IPO-Pipeline"],
-             [recent, "Bewertungen (24 h)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
+             [recent, "Bewertungen (24 h)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"],
+             [agendaUpcoming(30).length, "Termine (30 Tage)"]];
   $("#kpis").innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 
@@ -584,7 +597,9 @@ function fillFilters() {
 }
 
 function setTab(name) {
-  tab = name; shown = PAGE; $("#presets").hidden = name === "politik"; $("#watchtools").hidden = name !== "watch";
+  tab = name; shown = PAGE; $("#presets").hidden = name === "politik" || name === "termine";
+  $("#filters").classList.toggle("agmode", name === "termine");  /* im Kalender zählen nur Suche und Sektor */
+  $("#watchtools").hidden = name !== "watch";
   document.querySelectorAll(".tab").forEach((x) => { const on = x.dataset.tab === name; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); });
   renderList();
 }
@@ -639,6 +654,7 @@ function renderList() {
   $("#minscoreval").textContent = $("#minscore").value;
   $("#sort").value = SORTERS[sortKey] ? sortKey : $("#sort").value;
   if (tab === "politik") return renderPolicy();
+  if (tab === "termine") return renderAgenda();
   const rows = visibleRows();
   if (!rows.length) {
     const msg = !DATA.bewertungen.length
@@ -670,6 +686,12 @@ function renderList() {
 
 function onListClick(e) {
   if (e.target.closest("#more")) { shown += PAGE; return renderList(); }
+  const artBtn = e.target.closest("[data-agart]");
+  if (artBtn) { agendaArt = artBtn.dataset.agart; return renderAgenda(); }
+  if (e.target.closest("#agwatch")) { agendaWatch = e.target.closest("#agwatch").checked; return renderAgenda(); }
+  if (e.target.closest("#agics")) return downloadIcs(agendaRows());
+  const ag = e.target.closest("[data-agopen]");
+  if (ag) return openCompany(ag.dataset.agopen);
   const th = e.target.closest("th[data-sort]");
   if (th) { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; shown = PAGE; return renderList(); }
   const star = e.target.closest("[data-star]");
@@ -859,7 +881,7 @@ function sparkline(history) {
 // Belege aus dem Firmenregister (ohne KI): Börsengang laut SEC/Nasdaq, Frühwarn-Signal.
 const IPO_TEXT = {erfolgt: "Börsengang erfolgt", bevorstehend: "Börsengang steht bevor", beantragt: "Börsengang beantragt",
   zurueckgezogen: "Börsengang zurückgezogen"};
-const STATUS_QUELLE = {sec_tickerliste: "SEC-Liste börsennotierter Firmen", nasdaq_ipo_kalender: "Nasdaq IPO-Kalender",
+const STATUS_QUELLE = {sec_424b4: "SEC-Prospekt 424B4 (Preis festgelegt)", sec_rw: "SEC-Rückzug (RW)", sec_tickerliste: "SEC-Liste börsennotierter Firmen", nasdaq_ipo_kalender: "Nasdaq IPO-Kalender",
   schlagzeile: "Schlagzeile", analyse: "Analyse", bewertung: "KI-Bewertung"};
 function registerHtml(key) {
   const r = (DATA.register || {})[key];
@@ -907,6 +929,122 @@ function peersHtml(c) {
     `<button class="chip peer" data-peer="${esc(x.key)}">${esc(x.latest.firma)} <b>${x.m.chance}</b></button>`).join("")}</div>`;
 }
 
+
+// ---------- Termine (Kalender) und SEC-Pflichtmeldungen ----------
+const AG_ARTEN = ["Börsengang", "Lock-up-Ende", "Quartalszahlen", "Behördenfrist"];
+const AG_COLOR = {"Börsengang": "#e0a63a", "Lock-up-Ende": "#f07272", "Quartalszahlen": "#6aa8ff", "Behördenfrist": "#c792ea"};
+const AG_HINT = {"Börsengang": "Erster Handelstag bzw. erwarteter Zeitraum des Börsengangs",
+  "Lock-up-Ende": "Ende der Haltefrist: Altaktionäre dürfen verkaufen, oft Verkaufsdruck",
+  "Quartalszahlen": "Termin für Quartalszahlen laut Yahoo Finance (kann sich verschieben)",
+  "Behördenfrist": "Inkrafttreten oder Ende der Kommentarfrist laut Federal Register"};
+let agendaArt = "", agendaWatch = false;
+const todayIso = () => new Date().toISOString().slice(0, 10);
+const dayDiff = (iso) => Math.round((new Date(iso + "T12:00:00") - new Date(todayIso() + "T12:00:00")) / 864e5);
+const inDays = (n) => n === 0 ? "heute" : n === 1 ? "morgen" : n < 0 ? `vor ${-n} Tg.` : `in ${n} Tagen`;
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+function agendaUpcoming(days) {
+  const t = todayIso();
+  return (DATA.termine || []).filter((e) => ISO_DAY.test(e.datum || "") && e.datum >= t && (days == null || dayDiff(e.datum) <= days));
+}
+function agendaRows() {
+  const q = $("#q").value.trim().toLowerCase(), sek = $("#sektor").value;
+  return agendaUpcoming(null).filter((e) => {
+    if (agendaArt && e.art !== agendaArt) return false;
+    if (agendaWatch && !watch.has(e.firma_key)) return false;
+    if (q && !`${e.firma} ${e.titel} ${e.art}`.toLowerCase().includes(q)) return false;
+    if (sek) { const c = COMPANIES.find((x) => x.key === e.firma_key); if (!c || !c.sectors.includes(sek)) return false; }
+    return true;
+  });
+}
+function agendaItemHtml(e, withFirm = true) {
+  const d = new Date(e.datum + "T12:00:00"), n = dayDiff(e.datum), u = safeUrl(e.url);
+  const firm = !withFirm ? "" : e.firma_key && COMPANIES.some((c) => c.key === e.firma_key)
+    ? `<button class="namebtn" data-agopen="${esc(e.firma_key)}">${esc(e.firma)}</button>` : `<b>${esc(e.firma)}</b>`;
+  return `<div class="agitem">
+    <div class="agdate"><b>${d.toLocaleDateString("de-DE", {day: "2-digit"})}</b><span>${esc(d.toLocaleDateString("de-DE", {weekday: "short", month: "short"}))}</span></div>
+    <div class="agbody">
+      <span class="chip agart" style="border-color:${AG_COLOR[e.art] || "#8b95a3"};color:${AG_COLOR[e.art] || "#8b95a3"}" title="${esc(AG_HINT[e.art] || "")}">${esc(e.art)}</span>
+      ${e.geschaetzt ? `<span class="chip" title="Datum berechnet oder aus einem genannten Zeitraum abgeleitet">geschätzt</span>` : ""}
+      <span class="muted small">${esc(inDays(n))}</span><br>
+      ${firm}${firm ? " · " : ""}${esc(e.titel)}
+      <div class="muted small">Quelle: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(e.quelle)}</a>` : esc(e.quelle)}</div>
+    </div></div>`;
+}
+function renderAgenda() {
+  const rows = agendaRows();
+  const counts = Object.fromEntries(AG_ARTEN.map((a) => [a, agendaUpcoming(null).filter((e) => e.art === a).length]));
+  const head = `<div class="agbar">
+    <button class="preset" data-agart="" aria-pressed="${!agendaArt}">Alle</button>
+    ${AG_ARTEN.map((a) => `<button class="preset" data-agart="${esc(a)}" aria-pressed="${agendaArt === a}" title="${esc(AG_HINT[a])}">${esc(a)} (${counts[a]})</button>`).join("")}
+    <label class="small"><input type="checkbox" id="agwatch" ${agendaWatch ? "checked" : ""}> nur Watchlist</label>
+    <button class="btn" id="agics" ${rows.length ? "" : "disabled"} title="Die angezeigten Termine als Kalenderdatei (.ics) für Google, Apple oder Outlook">In Kalender exportieren</button>
+  </div>`;
+  let body = "";
+  if (!rows.length) body = `<div class="empty">${(DATA.termine || []).length ? "Keine Termine für diese Auswahl." : "Noch keine Termine. Sie entstehen beim nächsten stündlichen Lauf."}</div>`;
+  let month = "";
+  for (const e of rows) {
+    const m = new Date(e.datum + "T12:00:00").toLocaleDateString("de-DE", {month: "long", year: "numeric"});
+    if (m !== month) { body += `<h3 class="agmonth">${esc(m)}</h3>`; month = m; }
+    body += agendaItemHtml(e);
+  }
+  $("#list").innerHTML = head + body + recentFilingsHtml();
+}
+// Neue SEC-Pflichtmeldungen aller beobachteten Firmen (letzte 7 Tage), Insiderkäufe hervorgehoben
+function recentFilingsHtml() {
+  const since = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  const rows = [];
+  for (const [key, list] of Object.entries(DATA.sec_ereignisse || {})) {
+    const c = COMPANIES.find((x) => x.key === key);
+    for (const e of list || []) if (e.datum >= since && e.art !== "bericht") rows.push({...e, key, firma: c ? c.latest.firma : key});
+  }
+  if (!rows.length) return "";
+  rows.sort((a, b) => b.datum.localeCompare(a.datum) || (b.signal === "kauf") - (a.signal === "kauf"));
+  return `<h3 class="agmonth">Neu bei der SEC (7 Tage)</h3><div class="muted small">Pflichtmeldungen der beobachteten Firmen: wichtige Ereignisse (8-K), Insidergeschäfte (Form 4), IPO-Prospekte, Großaktionäre.</div>
+    <table class="hist">${rows.slice(0, 60).map((e) => filingRow(e, true)).join("")}</table>`;
+}
+function filingRow(e, withFirm) {
+  const u = safeUrl(e.url);
+  const cls = e.signal === "kauf" ? "pos" : e.signal === "verkauf" ? "neg" : "";
+  return `<tr><td class="muted" style="white-space:nowrap">${esc(fmtDay(e.datum))}</td><td>
+    ${withFirm ? `<button class="namebtn" data-agopen="${esc(e.key)}">${esc(e.firma)}</button> · ` : ""}
+    ${u ? `<a class="${cls}" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(e.titel)}</a>` : `<span class="${cls}">${esc(e.titel)}</span>`}
+    <span class="muted small">${/^\d/.test(e.form || "") ? "Form " : ""}${esc(e.form)}</span></td></tr>`;
+}
+function firmAgendaHtml(key) {
+  const list = agendaUpcoming(null).filter((e) => e.firma_key === key);
+  return list.length ? `<h4>Termine</h4>${list.map((e) => agendaItemHtml(e, false)).join("")}` : "";
+}
+function firmFilingsHtml(key) {
+  const list = (DATA.sec_ereignisse || {})[key] || [];
+  if (!list.length) return "";
+  return `<h4>SEC-Pflichtmeldungen (${list.length})</h4><table class="hist">${list.slice(0, 15).map((e) => filingRow(e, false)).join("")}</table>
+    ${list.length > 15 ? `<p class="muted small">… und ${list.length - 15} ältere (90 Tage)</p>` : ""}`;
+}
+// Kalenderdatei (.ics) für Google, Apple, Outlook: ganztägige Termine
+function icsText(s) { return String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+function icsFold(line) { const out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = " " + line.slice(73); } out.push(line); return out.join("\r\n"); }
+function icsUid(e) { let h = 5381; for (const ch of `${e.datum}|${e.art}|${e.firma_key}|${e.titel}`) h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0; return `${h.toString(36)}-${e.datum}@ole-radar`; }
+function buildIcs(rows) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ole Zukunftsfirmen-Radar//Termine//DE", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Ole Termine"];
+  for (const e of rows) {
+    const start = e.datum.replace(/-/g, "");
+    const next = new Date(e.datum + "T12:00:00Z"); next.setUTCDate(next.getUTCDate() + 1);
+    lines.push("BEGIN:VEVENT", `UID:${icsUid(e)}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${start}`,
+      `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, "")}`,
+      icsFold(`SUMMARY:${icsText(`${e.art}: ${e.firma}${e.geschaetzt ? " (geschätzt)" : ""}`)}`),
+      icsFold(`DESCRIPTION:${icsText(`${e.titel}\nQuelle: ${e.quelle}`)}`));
+    if (safeUrl(e.url)) lines.push(icsFold(`URL:${safeUrl(e.url)}`));
+    lines.push("END:VEVENT");
+  }
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n") + "\r\n";
+}
+function downloadIcs(rows) {
+  const blob = new Blob([buildIcs(rows)], {type: "text/calendar;charset=utf-8"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ole-termine.ics";
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
 
 // ---------- Vergleich ----------
 let cmpSet = [];
@@ -1105,6 +1243,7 @@ function openDetail(a, history) {
     ${history.length > 1 ? `<h4>Score-Verlauf</h4>${sparkline(history)}` : ""}
     ${peersHtml(c)}
     <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
+    ${!isPolicy ? firmAgendaHtml(key) + firmFilingsHtml(key) : ""}
     ${analysisHtml((DATA.analysen || {})[key])}`;
   const wasOpen = $("#detail").classList.contains("open");
   if (!wasOpen) lastFocus = document.activeElement;

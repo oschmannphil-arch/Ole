@@ -32,18 +32,26 @@ def _sec_rows(data) -> list[dict]:
     return []
 
 
-def sec_ticker_names(data) -> dict[str, str]:
-    """Börsenkürzel -> Firmenname aus ALLEN Zeilen der SEC-Liste (der Namens-Index unten verliert Kürzel, wenn sich
+def sec_ticker_info(data) -> dict[str, dict]:
+    """Börsenkürzel -> {name, cik} aus ALLEN Zeilen der SEC-Liste (der Namens-Index unten verliert Kürzel, wenn sich
     zwei Firmennamen gleich normalisieren). Bei mehreren Einträgen gewinnt der an einer echten Börse vor OTC."""
-    names: dict[str, tuple[bool, str]] = {}
+    info: dict[str, tuple[bool, dict]] = {}
     for r in _sec_rows(data):
         ticker, name = str(r.get("ticker") or "").strip().upper(), str(r.get("name") or "").strip()
         if not ticker or not name:
             continue
         otc = str(r.get("exchange") or "").upper() in ("OTC", "")
-        if ticker not in names or (names[ticker][0] and not otc):
-            names[ticker] = (otc, name)
-    return {t: n for t, (_otc, n) in names.items()}
+        try:
+            cik = int(r.get("cik") or r.get("cik_str") or 0)
+        except (TypeError, ValueError):
+            cik = 0
+        if ticker not in info or (info[ticker][0] and not otc):
+            info[ticker] = (otc, {"name": name, "cik": cik})
+    return {t: v for t, (_otc, v) in info.items()}
+
+
+def sec_ticker_names(data) -> dict[str, str]:
+    return {t: v["name"] for t, v in sec_ticker_info(data).items()}
 
 
 def parse_sec_tickers(data) -> dict[str, dict]:
@@ -115,9 +123,10 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
                 raw = _get(SEC_TICKERS, user_agent=ua, accept="application/json").json()
             except Exception:  # noqa: BLE001 – zweite Liste der SEC mit gleichem Inhalt versuchen
                 raw = _get(SEC_TICKERS_FALLBACK, user_agent=ua, accept="application/json").json()
-            index, names = parse_sec_tickers(raw), sec_ticker_names(raw)
+            index, info = parse_sec_tickers(raw), sec_ticker_info(raw)
             out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index,
-                          "namen": names, "tickers": sorted(names)}
+                          "namen": {t: v["name"] for t, v in info.items()},
+                          "ciks": {t: v["cik"] for t, v in info.items() if v["cik"]}, "tickers": sorted(info)}
         except Exception as exc:  # noqa: BLE001
             out["sec"] = {"ok": False, "fehler": str(exc)[:150], "index": {}}
     if lcfg.get("nasdaq_ipo_kalender", True):

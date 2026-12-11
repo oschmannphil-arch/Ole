@@ -109,7 +109,8 @@ def listing_fact(entry: dict | None) -> dict | None:
     return fact
 
 
-def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict | None = None) -> dict:
+def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict | None = None,
+                  filings: dict | None = None, termine: list[dict] | None = None) -> dict:
     latest = rows[-1]
     keep = ("firma", "ereignis", "sektoren", "rolle", "score", "eintrittswahrscheinlichkeit", "sicherheit",
             "zusammenfassung", "begruendung", "risiken", "boersenkuerzel")
@@ -129,6 +130,9 @@ def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict 
             "nicht_abrufbar": report.get("fehler"),
         },
         "aktuelle_schlagzeilen": [{k: n[k] for k in ("datum", "quelle", "titel")} for n in news],
+        # Pflichtmeldungen bei der SEC (8-K, Insiderkäufe/-verkäufe, IPO-Prospekt ...) und kommende Termine
+        "sec_meldungen": [{k: e.get(k) for k in ("datum", "form", "titel")} for e in (filings or {}).get("ereignisse", [])[:12]],
+        "kommende_termine": [{k: t.get(k) for k in ("datum", "art", "titel", "geschaetzt")} for t in (termine or [])[:6]],
     }
 
 
@@ -177,7 +181,9 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             news = news_fetcher(rows[-1]["firma"], own)
         except Exception as exc:  # noqa: BLE001
             news, report["fehler"]["news"] = [], str(exc)[:120]
-        jobs.append((key, rows, own, report, news, build_context(rows, report, news, firms.get(key))))
+        termine = [t for t in ((getattr(store, "agenda", None) or {}).get("eintraege") or []) if t.get("firma_key") == key]
+        jobs.append((key, rows, own, report, news, build_context(rows, report, news, firms.get(key),
+                                                                 (getattr(store, "events", None) or {}).get(key), termine)))
 
     # 2. KI: mehrere Firmen pro Anfrage, wenn der Anbieter das kann (Gemini), sonst einzeln.
     batch = acfg.get("batch_size", 1) if hasattr(analyzer, "analyze_companies") else 1

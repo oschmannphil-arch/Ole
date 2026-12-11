@@ -81,6 +81,17 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict |
     return best
 
 
+def filing_evidence(entry: dict | None) -> dict | None:
+    """IPO-Beleg aus den eigenen SEC-Meldungen der Firma (ole/events.py): 424B4 = Preis festgelegt, Börsengang erfolgt;
+    RW = Registrierung zurückgezogen. Die neueste der beiden Meldungen zählt."""
+    for e in (entry or {}).get("ereignisse") or []:  # neueste zuerst
+        if e.get("form") == "424B4":
+            return {"status": "erfolgt", "quelle": "sec_424b4", "datum": e["datum"], "url": e.get("url", "")}
+        if e.get("form") == "RW":
+            return {"status": "zurueckgezogen", "quelle": "sec_rw", "datum": e["datum"], "url": e.get("url", "")}
+    return None
+
+
 def ticker_known(ticker: str, listings: dict) -> bool | None:
     """Gibt es das Börsenkürzel wirklich? True/False nur, wenn die SEC-Liste geladen ist und es ein US-Kürzel ist
     (Kürzel mit Börsen-Endung wie ".HE" oder ".NS" kann sie nicht prüfen -> None)."""
@@ -179,6 +190,10 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         # Nur "erfolgt" bleibt über Läufe erhalten (klebrig); Termine aus dem Kalender werden jedes Mal neu belegt.
         ipo = dict(prev.get("ipo") or {}) if (prev.get("ipo") or {}).get("status") == "erfolgt" else {}
         ev = listing_evidence(key, name, ticker, listings)
+        sec_ev = filing_evidence((getattr(store, "events", None) or {}).get(key))
+        if sec_ev and (not ev or (sec_ev["status"] == "erfolgt" and ev["status"] != "erfolgt")
+                       or (sec_ev["status"] == "zurueckgezogen" and ev["status"] in ("beantragt", "bevorstehend"))):
+            ev = sec_ev  # eigene SEC-Meldung der Firma (424B4 = Preis festgelegt, RW = zurückgezogen)
         if ev and (ev["status"] == "erfolgt" or ipo.get("status") != "erfolgt"):
             ipo = {k: v for k, v in ev.items() if v}
         if ipo.get("status") != "erfolgt":
@@ -228,6 +243,7 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         aliases = sorted({r["firma"] for r in rows} - {name} | {a for r in rows for a in r.get("aliase") or []} - {name})[:8]
         registry["firmen"][key] = {
             "name": name,
+            "cik": ((getattr(store, "events", None) or {}).get(key) or {}).get("cik") or prev.get("cik"),
             "aliase": aliases,
             "boersenkuerzel": ticker,
             "ticker_belegt": ticker_known(ticker, listings),

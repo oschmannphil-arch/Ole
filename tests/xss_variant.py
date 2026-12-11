@@ -26,7 +26,9 @@ STRUKTUR = {"erstellt","status","bewertungen","analysen","firmen","sektor_uebers
   "min_score","min_confidence","faktencheck","web_quellen","aktueller_stand","analysiert_am","score_bei_analyse","datum","quelle","fehler","letzter_lauf","hinweis","analyse_hinweis",
   "quellen","name","ok","anzahl","ki_kontingent","anfragen","gesperrt","modell_fehler","chancen_wert","erste_meldung","neueste_meldung","erste_bewertung","meldungen","bestaetigt","score_trend","score_start",
   "sektor","schnitt_score","schnitt_chance","beste","beste_key","kurs","stand","rendite_1m","rendite_3m","rendite_1j","volatilitaet","abstand_hoch_1j","rsi14","ticker","von","bis","aehnlichkeit","danach_20t","danach_60t","erster_handelstag","rendite_6m","rendite_12m","rendite_bis_heute","websuche_fehler","fenster_tage",
-  "median_20t","median_60t","grundrate_median_20t","grundrate_median_60t","anteil_positiv_20t","anteil_positiv_60t","grundrate_positiv_20t","grundrate_positiv_60t","trend","limits","tag","schnitt"}
+  "median_20t","median_60t","grundrate_median_20t","grundrate_median_60t","anteil_positiv_20t","anteil_positiv_60t","grundrate_positiv_20t","grundrate_positiv_60t","trend","limits","tag","schnitt",
+  "termine","sec_ereignisse","art","geschaetzt","unterart","dokument","form","acc","details","signal","insider","rolle",
+  "kauf_stueck","kauf_usd","verkauf_stueck","verkauf_usd","ticker_namen","app_version"}
 
 
 def make_variant(src, dst, keep=True):

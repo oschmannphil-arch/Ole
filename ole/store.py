@@ -26,6 +26,8 @@ class Store:
         self.quota: dict = self._load("quota.json", {})  # KI-Kontingent: Anfragen heute, gesperrte Modelle
         # Gesammelte, noch nicht bewertete Meldungen: sie können vor dem nächsten Bewertungsfenster aus dem Feed fallen
         self.pending: list[dict] = self._load("pending.json", [])
+        self.events: dict = self._load("ereignisse.json", {})  # SEC-Pflichtmeldungen je Firma (ole/events.py)
+        self.agenda: dict = self._load("termine.json", {})     # Termin-Kalender (ole/agenda.py)
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -74,5 +76,7 @@ class Store:
         self._save("analyses.json", self.analyses)
         self._save("quota.json", self.quota)
         self._save("pending.json", self.pending)
+        self._save("ereignisse.json", self.events)
+        self._save("termine.json", self.agenda)
         self._save("firmen.json", self.companies)
         self._save("status.json", status)
