@@ -181,6 +181,8 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "hinweis": note,
         "datei_warnungen": store.warnings,
         "frische": freshness,
+        "quellen_ausfall": sorted(n for n, h in ((store.companies or {}).get("quellen_gesundheit") or {}).items()
+                                  if h.get("fehler_in_folge", 0) >= 3),  # seit 3+ Läufen in Folge ausgefallen
         "listen": (store.companies or {}).get("listen", {}),
         **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
