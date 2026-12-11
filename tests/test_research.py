@@ -185,3 +185,33 @@ def test_main_run_calls_research_when_enabled(tmp_path):
     status = main.run(CFG, Store(tmp_path), Both(), results=[], sleep=lambda s: None,
                       research=lambda cfg, store, an, sleep: called.append(1) or {"analysen": 2, "analyse_hinweis": ""})
     assert called and status["analysen"] == 2
+
+
+def test_analyze_company_reads_current_status_and_ticker():
+    reply = {"aktueller_stand": "Börsengang erfolgt", "boersenkuerzel": "anth", "urteil": "positiv", "fazit": "f",
+             "kursanalyse": "k", "mustervergleich": "m", "nachrichtenlage": "n", "chancen": [], "risiken": [], "beobachten": []}
+    seen = {}
+
+    def gen(**kw):
+        seen.update(kw)
+        return SimpleNamespace(text=json.dumps(reply))
+
+    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen)))
+    out = an.analyze_company({"firma": {}})
+    assert out["aktueller_stand"] == "Börsengang erfolgt" and out["boersenkuerzel"] == "ANTH"
+    assert "Heute ist der" in seen["config"].system_instruction
+
+
+def test_prompts_contain_today_and_ipo_done_hint():
+    p = analyze.system_prompt(CFG["sectors"])
+    assert analyze.today() in p and "Börsengang erfolgt" in p and "set IPO record" in p
+
+
+def test_ticker_found_by_analysis_triggers_price_analysis():
+    rows = [A("Anthropic", 90, NOW - timedelta(days=1))]
+    found = {"anthropic": {"analysiert_am": (NOW - timedelta(hours=2)).isoformat(), "boersenkuerzel": "ANTH",
+                           "markt": {"eigener_ticker": None}}}
+    assert research.select_companies(rows, found, ACFG, NOW)  # wird nachgeholt
+    assert research.own_ticker(rows, found["anthropic"]) == "ANTH"
+    found["anthropic"]["markt"]["eigener_ticker"] = "ANTH"
+    assert not research.select_companies(rows, found, ACFG, NOW)  # danach nicht nochmal

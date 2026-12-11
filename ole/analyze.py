@@ -13,6 +13,7 @@ from .market import valid_ticker
 from .sources import Item
 
 EVENT_TYPES = [
+    "Börsengang erfolgt",
     "IPO-Antrag",
     "IPO geplant",
     "IPO-Gerücht",
@@ -65,6 +66,17 @@ class Antwort(BaseModel):
     bewertungen: list[Bewertung]
 
 
+def today() -> str:
+    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+
+AKTUALITAET = """WICHTIG zur Aktualität: Heute ist der {heute}. Dein eigenes Wissen endet früher und kann veraltet sein.
+Was in den gelieferten Meldungen und Schlagzeilen steht, hat immer Vorrang vor deinem Wissen.
+Lies Schlagzeilen genau: Formulierungen wie "set IPO record", "shares jump/soar in debut", "began trading",
+"priced its IPO", "now public", "listed on" bedeuten, dass der Börsengang BEREITS ERFOLGT ist
+(Ereignis "Börsengang erfolgt"). Nur Pläne, Berichte über Vorbereitungen oder Gerüchte sind "IPO geplant"/"IPO-Gerücht"."""
+
+
 def system_prompt(sectors: list[str]) -> str:
     return f"""Du bist ein nüchterner Analyst für Wagniskapital und Börsengänge.
 Du bekommst eine Liste neuer Meldungen (SEC-Formulare, Weißes Haus, Posts von Donald Trump auf Truth Social, Nachrichten).
@@ -91,7 +103,7 @@ Kriterien, jeweils 0-10 (0 = sehr schwach, 5 = durchschnittlich, 10 = herausrage
 - staat: Staatliche Aufträge, Beteiligungen, Großkunden
 
 eintrittswahrscheinlichkeit (0-100): Wie wahrscheinlich findet der Börsengang bzw. das gemeldete Ereignis
-tatsächlich statt? Orientierung: Gerücht 10-35, Bericht seriöser Medien 30-60, offizielle Ankündigung 60-80,
+tatsächlich statt? Börsengang bereits erfolgt = 100. Sonst Orientierung: Gerücht 10-35, Bericht seriöser Medien 30-60, offizielle Ankündigung 60-80,
 S-1/F-1 eingereicht 70-90, Preisspanne festgelegt 90+. Bei bereits erfolgten Ereignissen (Gründung,
 Finanzierungsrunde): Wahrscheinlichkeit eines Börsengangs innerhalb von 3 Jahren.
 
@@ -99,7 +111,9 @@ sicherheit: Wie gut ist deine Einschätzung belegt? niedrig = wenig bekannt, mit
 
 vergleichsfirmen: 2-4 börsennotierte Firmen mit ähnlichem Geschäft (Börsenkürzel), damit ihre Kurse als Vergleich dienen.
 
-Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.)."""
+Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.).
+
+""" + AKTUALITAET.format(heute=today())
 
 
 def render_items(items: list[Item]) -> str:
@@ -189,6 +203,8 @@ def parse_response(text: str) -> list[dict]:
 
 
 class Analyse(BaseModel):
+    aktueller_stand: str = Field(description="Aktueller Stand laut den neuesten Schlagzeilen, einer von: " + ", ".join(EVENT_TYPES))
+    boersenkuerzel: str = Field(description="Börsenkürzel, falls die Firma laut Daten oder Schlagzeilen inzwischen börsennotiert ist, sonst leer")
     urteil: str = Field(description="positiv, neutral oder negativ")
     fazit: str = Field(description="2-3 Sätze: Gesamteinschätzung mit Begründung")
     kursanalyse: str = Field(description="Was zeigen Kurs und Kennzahlen der Firma bzw. der Vergleichsfirmen? Mit konkreten Zahlen aus den Daten")
@@ -213,7 +229,11 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
 - Renditen sind in Prozent, "danach_20t"/"danach_60t" = Entwicklung 20 bzw. 60 Handelstage nach dem Muster.
 - Bei nicht börsennotierten Firmen: Ordne über die Vergleichsfirmen ein (Bewertungsniveau, Entwicklung nach dem Börsengang).
 - urteil: positiv, neutral oder negativ – bezogen auf das wirtschaftliche Potenzial und die aktuelle Lage.
-- Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung."""
+- aktueller_stand: Prüfe anhand der Schlagzeilen, ob sich der Stand seit der bisherigen Bewertung geändert hat
+  (z. B. Börsengang inzwischen erfolgt). Die bisherige Bewertung kann veraltet oder falsch sein.
+- Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung.
+
+"""
 
 
 class QuotaExhausted(Exception):
@@ -302,13 +322,17 @@ class GeminiAnalyzer:
 
     def analyze_company(self, context: dict) -> dict:
         """Begründete Analyse einer Firma aus Kursdaten, Mustervergleich und News."""
-        text = self._call(json.dumps(context, ensure_ascii=False, default=str), ANALYSE_PROMPT, Analyse)
+        prompt = ANALYSE_PROMPT + AKTUALITAET.format(heute=today())
+        text = self._call(json.dumps(context, ensure_ascii=False, default=str), prompt, Analyse)
         raw = json.loads(text)
         try:
             data = Analyse.model_validate(raw).model_dump()
         except ValidationError:
             data = {k: raw.get(k, [] if k in ("chancen", "risiken", "beobachten") else "") for k in Analyse.model_fields}
         data["urteil"] = _pick(data.get("urteil", ""), URTEILE, "neutral")
+        data["aktueller_stand"] = _pick(data.get("aktueller_stand", ""), EVENT_TYPES, "")
+        ticker = str(data.get("boersenkuerzel") or "").strip().upper()
+        data["boersenkuerzel"] = ticker if valid_ticker(ticker) else ""
         for k in ("chancen", "risiken", "beobachten"):
             data[k] = [str(x).strip() for x in data.get(k) or [] if str(x).strip()][:5]
         return data
