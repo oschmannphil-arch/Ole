@@ -174,6 +174,12 @@
   .pos { color: var(--accent); } .neg { color: var(--red); }
   .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
   .legend i { display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; }
+  abbr.tk { text-decoration: underline dotted #5b6573; text-underline-offset: 3px; cursor: help; position: relative; }
+  abbr.tk:focus { outline: none; }
+  abbr.tk:focus::after { content: attr(data-name); position: absolute; left: 0; top: 100%; margin-top: 4px; z-index: 5; white-space: nowrap;
+    background: #161b22; border: 1px solid #2a323d; border-radius: 6px; padding: 4px 8px; font-size: 12px; font-weight: normal; color: #e6edf3; }
+  @media (hover: hover) { abbr.tk:hover::after { content: attr(data-name); position: absolute; left: 0; top: 100%; margin-top: 4px; z-index: 5;
+    white-space: nowrap; background: #161b22; border: 1px solid #2a323d; border-radius: 6px; padding: 4px 8px; font-size: 12px; font-weight: normal; color: #e6edf3; } }
   .chart { position: relative; touch-action: pan-y; cursor: crosshair; }
   .chart .tip { position: absolute; top: 4px; z-index: 2; pointer-events: none; background: #161b22; border: 1px solid #2a323d;
     border-radius: 6px; padding: 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
@@ -697,6 +703,9 @@ const pctText = (v) => v === null || v === undefined ? "–" : `${v > 0 ? "+" : 
 const num = (v) => v === null || v === undefined ? `<span class="muted">–</span>` : Number(v).toLocaleString("de-DE");
 
 const CHARTS = [];
+const tickerName = (t) => ((DATA && DATA.ticker_namen) || {})[t] || "";
+// Ticker mit Firmennamen als Tooltip (Maus) und zum Antippen (Handy)
+const tickerTag = (t) => { const n = tickerName(t); return n ? `<abbr class="tk" tabindex="0" aria-label="${esc(t)}: ${esc(n)}" data-name="${esc(n)}">${esc(t)}</abbr>` : esc(t); };
 const fmtPrice = (v) => Number(v).toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
 function lineChart(paths, own, kennzahlen) {
@@ -712,7 +721,7 @@ function lineChart(paths, own, kennzahlen) {
   const y = (v) => h - pad - (v - lo) / Math.max(1, hi - lo) * (h - 2 * pad);
   const lines = names.map((t, i) => `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="${t === own ? 2.6 : 1.4}"
       opacity="${t === own || !own ? 1 : .75}" points="${paths[t].map((p) => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ")}"/>`).join("");
-  const legend = names.map((t, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${esc(t)} ${pct(Math.round((paths[t].at(-1)[1] - 100) * 10) / 10)}</span>`).join("");
+  const legend = names.map((t, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${tickerTag(t)} ${pct(Math.round((paths[t].at(-1)[1] - 100) * 10) / 10)}</span>`).join("");
   // Daten für den Tooltip: pro Datum je Ticker [Wert, Kurs]. Ältere Daten ohne Kurs: aus aktuellem Kurs zurückgerechnet.
   const series = names.map((t, i) => {
     const pts = paths[t], last = pts.at(-1), kurs = (kennzahlen || {})[t]?.kurs;
@@ -744,7 +753,7 @@ function chartHover(el, clientX) {
     if (!v) { dot.style.display = "none"; return; }
     dot.style.display = ""; dot.setAttribute("cx", c.xi(i)); dot.setAttribute("cy", c.y(v[0]));
     const seitStart = Math.round((v[0] - 100) * 10) / 10;
-    rows.push(`<div><i style="background:${s.color}"></i><b>${esc(s.t)}</b> ${v[1] != null ? `${s.geschaetzt ? "≈ " : ""}${fmtPrice(v[1])}` : "–"}
+    rows.push(`<div><i style="background:${s.color}"></i><b>${esc(s.t)}</b>${tickerName(s.t) ? ` <span class="muted">${esc(tickerName(s.t))}</span>` : ""} ${v[1] != null ? `${s.geschaetzt ? "≈ " : ""}${fmtPrice(v[1])}` : "–"}
       <span class="muted">(${pctText(seitStart)})</span></div>`);
   });
   tip.innerHTML = `<div class="muted">Woche bis ${esc(new Date(d + "T12:00:00").toLocaleDateString("de-DE"))}</div>${rows.join("")}`;
@@ -770,18 +779,18 @@ function analysisHtml(an) {
   if (!an) return "";
   const m = an.markt || {}, k = m.kennzahlen || {}, own = m.eigener_ticker;
   const list = (arr) => arr && arr.length ? `<ul class="points">${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">–</p>`;
-  const kRows = Object.entries(k).map(([t, v]) => `<tr><td>${esc(t)}${t === own ? " ★" : ""}</td><td>${num(v.kurs)}</td>
+  const kRows = Object.entries(k).map(([t, v]) => `<tr><td>${tickerTag(t)}${t === own ? " ★" : ""}</td><td>${num(v.kurs)}</td>
       <td>${pct(v.rendite_1m)}</td><td>${pct(v.rendite_3m)}</td><td>${pct(v.rendite_1j)}</td><td>${num(v.volatilitaet)}</td>
       <td>${pct(v.abstand_hoch_1j)}</td><td>${num(v.rsi14)}</td></tr>`).join("");
   const mu = m.muster || {};
-  const muRows = (mu.treffer || []).map((r) => `<tr><td>${esc(r.ticker)}</td><td>${esc(r.von)} – ${esc(r.bis)}</td>
+  const muRows = (mu.treffer || []).map((r) => `<tr><td>${tickerTag(r.ticker)}</td><td>${esc(r.von)} – ${esc(r.bis)}</td>
       <td>${num(r.aehnlichkeit)}</td><td>${pct(r.danach_20t)}</td><td>${pct(r.danach_60t)}</td></tr>`).join("");
   const muSummary = mu.treffer ? `<tr><td>Median</td><td class="muted">ähnliche Muster vs. Grundrate</td><td></td>
       <td>${pct(mu.median_20t)}<br><span class="muted">Ø ${pctText(mu.grundrate_median_20t)}</span></td>
       <td>${pct(mu.median_60t)}<br><span class="muted">Ø ${pctText(mu.grundrate_median_60t)}</span></td></tr>
       <tr><td>Anteil positiv</td><td></td><td></td><td>${mu.anteil_positiv_20t ?? "–"} %<br><span class="muted">Ø ${mu.grundrate_positiv_20t ?? "–"} %</span></td>
       <td>${mu.anteil_positiv_60t ?? "–"} %<br><span class="muted">Ø ${mu.grundrate_positiv_60t ?? "–"} %</span></td></tr>` : "";
-  const ipo = Object.entries(m.nach_boersengang || {}).map(([t, v]) => `<tr><td>${esc(t)}</td><td>${esc(v.erster_handelstag)}</td>
+  const ipo = Object.entries(m.nach_boersengang || {}).map(([t, v]) => `<tr><td>${tickerTag(t)}</td><td>${esc(v.erster_handelstag)}</td>
       <td>${pct(v.rendite_1m)}</td><td>${pct(v.rendite_6m)}</td><td>${pct(v.rendite_12m)}</td><td>${pct(v.rendite_bis_heute)}</td></tr>`).join("");
   const news = (an.news || []).map((n) => { const u = safeUrl(n.url); return `<li><span class="muted">${esc(n.datum)} · ${esc(n.quelle)}</span><br>
       ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.titel)}</a>` : esc(n.titel)}</li>`; }).join("");

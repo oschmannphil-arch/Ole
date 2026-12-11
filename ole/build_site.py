@@ -146,6 +146,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         "sektoren": cfg["sectors"],
         # Alte Firmenschlüssel -> neue (nach dem Zusammenführen von Namen), damit die Merkliste erhalten bleibt
         "zuordnung": register.get("zuordnung", {}),
+        "ticker_namen": register.get("ticker_namen", {}),
         "register": {k: {f: v.get(f) for f in ("ipo", "signal", "status", "status_quelle", "boersenkuerzel",
                                                 "boersennotiert", "aliase")}
                      for k, v in (register.get("firmen") or {}).items()},

@@ -485,3 +485,12 @@ def test_nasdaq_timeout_stops_after_first_month(monkeypatch):
     monkeypatch.setattr(listing, "_get", slow)
     listing.fetch_listings(dict(CFG, listen={"sec_tickerliste": False, "nasdaq_ipo_kalender": True}), NOW)
     assert len(calls) == 1
+
+
+def test_ticker_names_from_sec_list_and_funds():
+    from types import SimpleNamespace
+    store = SimpleNamespace(analyses={"x": {"markt": {"kennzahlen": {"VRT": {}, "QQQ": {}, "ZZZZ": {}},
+                                                       "verlauf": {"VRT": []}, "muster": {"treffer": [{"ticker": "VRT"}]}}}})
+    listings = {"sec": {"index": {"vertiv": {"name": "Vertiv Holdings Co", "ticker": "VRT"}}}}
+    names = registry.ticker_names(store, listings, {"ZZZZ": "Alte Firma", "OLD": "weg"})
+    assert names == {"VRT": "Vertiv Holdings Co", "QQQ": "Invesco QQQ (Nasdaq-100)", "ZZZZ": "Alte Firma"}
