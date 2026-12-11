@@ -498,12 +498,12 @@ def test_ticker_names_from_sec_list_and_funds():
 
 def test_sec_ticker_names_keep_every_ticker_and_prefer_exchange():
     raw = {"fields": ["cik", "name", "ticker", "exchange"], "data": [
-        [1, "MODEXUS SOLUTIONS, INC.", "MOD", "OTC"],
-        [2, "MODINE MANUFACTURING CO", "MOD", "NYSE"],
+        [1, "ALTER MANTEL CORP", "ABC", "OTC"],
+        [2, "ECHTE FIRMA CO", "ABC", "NYSE"],
         [3, "NVIDIA CORP", "NVDA", "Nasdaq"]]}
     names = listing.sec_ticker_names(raw)
-    assert names == {"MOD": "MODINE MANUFACTURING CO", "NVDA": "NVIDIA CORP"}
+    assert names == {"ABC": "ECHTE FIRMA CO", "NVDA": "NVIDIA CORP"}
     from types import SimpleNamespace
-    store = SimpleNamespace(analyses={"x": {"markt": {"kennzahlen": {"MOD": {}, "NVDA": {}}}}})
-    out = registry.ticker_names(store, {"sec": {"namen": names, "index": {}}}, {"MOD": "Modexus Solutions, Inc."})
-    assert out == {"MOD": "Modine Manufacturing Co", "NVDA": "Nvidia Corp"}
+    store = SimpleNamespace(analyses={"x": {"markt": {"kennzahlen": {"ABC": {}, "NVDA": {}}}}})
+    out = registry.ticker_names(store, {"sec": {"namen": names, "index": {}}}, {"ABC": "Alter Mantel Corp"})
+    assert out == {"ABC": "Echte Firma Co", "NVDA": "Nvidia Corp"}
