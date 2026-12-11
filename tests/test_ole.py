@@ -187,3 +187,31 @@ def test_build_site(tmp_path):
     data = json.loads((out / "data.json").read_text())
     assert data["bewertungen"] and data["status"]["letzter_lauf"]
     assert (out / "index.html").read_text().startswith("<!DOCTYPE html>")
+
+
+# ---------- Modellwahl ----------
+
+MODELS = ["models/gemini-2.0-flash", "models/gemini-2.0-flash-lite-001", "models/gemini-2.5-flash",
+          "models/gemini-2.5-flash-lite", "models/gemini-3.0-flash-lite-preview", "models/gemini-2.5-flash-preview-tts",
+          "models/text-embedding-004"]
+
+
+def test_pick_model_prefers_newest_stable_flash_lite():
+    assert analyze.pick_model(MODELS, "auto") == "gemini-2.5-flash-lite"
+    assert analyze.pick_model(MODELS, "gibt-es-nicht") == "gemini-2.5-flash-lite"
+
+
+def test_pick_model_keeps_wanted_if_available():
+    assert analyze.pick_model(MODELS, "gemini-2.5-flash") == "gemini-2.5-flash"
+
+
+def test_pick_model_falls_back_to_flash():
+    assert analyze.pick_model(["models/gemini-2.5-flash", "models/gemini-2.5-flash-preview-tts"], "auto") == "gemini-2.5-flash"
+
+
+def test_analyzer_resolves_model_via_list():
+    fake_models = FakeModels(json.dumps({"bewertungen": []}))
+    fake_models.list = lambda: [SimpleNamespace(name=n, supported_actions=["generateContent"]) for n in MODELS]
+    an = analyze.GeminiAnalyzer("k", "auto", CFG, client=SimpleNamespace(models=fake_models))
+    an.analyze([ITEM])
+    assert an.model == "gemini-2.5-flash-lite"

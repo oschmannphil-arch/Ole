@@ -2,9 +2,10 @@
 # Alles hier kann ohne Code-Änderung angepasst werden.
 
 gemini:
-  # Alias auf das jeweils aktuelle Flash-Lite-Modell (größtes Gratis-Kontingent).
-  # Kann auch über die Umgebungsvariable GEMINI_MODEL überschrieben werden.
-  model: gemini-flash-lite-latest
+  # "auto" = neuestes stabiles Flash-Lite-Modell (größtes Gratis-Kontingent), wird bei Google abgefragt.
+  # Ein fester Name (z. B. gemini-2.5-flash-lite) wird genommen, wenn es ihn gibt.
+  # Kann auch über die Repo-Variable GEMINI_MODEL überschrieben werden.
+  model: auto
   # Höchstens so viele Gemini-Anfragen pro Lauf (Gratis-Kontingent schonen).
   max_calls_per_run: 8
   # So viele Meldungen werden in einer Anfrage gemeinsam bewertet.

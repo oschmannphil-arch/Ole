@@ -5,7 +5,7 @@ staatlicher Unterstützung** von Firmen in **KI, Quantencomputing und Energie** 
 Hardware, Software oder Infrastruktur liefern. Jede Meldung wird von **Gemini (kostenloses Kontingent)** bewertet
 und auf einem Dashboard (GitHub Pages) angezeigt.
 
-**Dashboard:** https://oschmannphil-arch.github.io/ole/
+**Dashboard:** https://oschmannphil-arch.github.io/Ole/
 
 > Keine Anlageberatung. Alle Bewertungen sind automatische KI-Einschätzungen und können falsch sein.
 
@@ -46,8 +46,8 @@ Begründung, Risiken und Quellenlinks. „Top“ = Score ≥ 75 und Sicherheit m
 4. **GitHub Pages einschalten:** Settings → Pages → Source: **GitHub Actions**.
 5. **Ersten Lauf starten:** Actions → *monitor* → *Run workflow*. Danach läuft alles stündlich von selbst.
 
-Optional: Variable `GEMINI_MODEL`, um ein anderes Modell zu verwenden (Standard: `gemini-flash-lite-latest`,
-das hat das größte Gratis-Kontingent).
+Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell zu verwenden. Standard ist `auto`: die App fragt
+bei Google ab, welche Modelle es gibt, und nimmt das neueste stabile Flash-Lite (größtes Gratis-Kontingent).
 
 ## Anpassen
 
