@@ -208,3 +208,40 @@ def test_bad_market_data_for_one_company_does_not_block_others(tmp_path, monkeyp
     out = rs.run_research(dict(CFG, analysis=dict(CFG["analysis"], batch_size=1)), store, An(), cache=object(),
                           news_fetcher=lambda *a: [], sleep=lambda s: None)
     assert out["analysen"] == 2
+
+
+def test_keyword_filter_matches_whole_acronyms_only():
+    rx = sources.keyword_regex(CFG["filter"]["stichwoerter"])
+    assert rx.search("We will win with AI chips") and rx.search("big investment in nuclear") and rx.search("IPO soon")
+    assert not rx.search("I aim to be fair on this airline") and not rx.search("Happy Thanksgiving, great weekend")
+
+
+def test_same_story_from_several_outlets_is_sent_once():
+    gn = lambda i, t: item(i, title=t)  # noqa: E731
+    items = [gn("1", "Atom Computing raises $200M Series B led by Acme Capital - Reuters"),
+             gn("2", "Atom Computing raises $200M Series B, led by Acme Capital - TechCrunch"),
+             gn("3", "Atom Computing raises $200M in Series B led by Acme Capital - The Verge"),
+             gn("4", "Helion starts building fusion plant for Microsoft - Reuters"),
+             item("5", "edgar_ipo", title="IPO-Antrag (S-1): Atom Computing raises $200M Series B led by Acme Capital")]
+    kept, dropped = sources.dedupe_similar(items)
+    assert [i.id for i in kept] == ["1", "4", "5"] and [i.id for i in dropped] == ["2", "3"]
+    assert "TechCrunch" in kept[0].text and "The Verge" in kept[0].text
+    assert kept[1].text == ""  # andere Geschichte bleibt unberührt
+
+
+def test_run_marks_duplicate_stories_as_seen(tmp_path):
+    seen_ids = []
+
+    class An:
+        model = "fake"
+
+        def analyze(self, items):
+            seen_ids.extend(i.id for i in items)
+            return []
+
+    dup = [item("a", title="PsiQuantum raises $1B for quantum computers - Reuters", published="2026-12-11T10:00:00+00:00"),
+           item("b", title="PsiQuantum raises $1B for quantum computers - CNBC", published="2026-12-11T10:00:00+00:00")]
+    store = Store(tmp_path)
+    status = main.run(CFG, store, An(), results=[sources.SourceResult("google_news", True, 2, "", dup)], now=NOW,
+                      sleep=lambda s: None, force=True, research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert seen_ids == ["a"] and status["uebersprungen"] == 1 and set(store.seen) == {"a", "b"}

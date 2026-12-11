@@ -246,3 +246,10 @@ def test_calendar_source_flows_into_run_and_failure_is_visible(tmp_path):
     status = main.run(CFG, Store(tmp_path / "b"), An(), results=[], now=NOW, sleep=lambda s: None, listings=bad,
                       research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
     assert status["quellen"][-1] == {"name": "nasdaq_ipo", "ok": False, "anzahl": 0, "fehler": "503"}
+
+
+def test_otc_shell_with_same_name_is_not_taken_as_listing(tmp_path):
+    lst = {"sec": {"ok": True, "index": listing.parse_sec_tickers({"fields": ["cik", "name", "ticker", "exchange"],
+           "data": [[9, "Plaidco Inc", "PLDC", "OTC"]]}), "tickers": ["PLDC"]}}
+    store = build(tmp_path, [row("Plaidco", "IPO geplant")], lst)
+    assert store.assessments[0]["ereignis"] == "IPO geplant"

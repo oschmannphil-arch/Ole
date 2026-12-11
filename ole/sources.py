@@ -151,7 +151,7 @@ def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limi
 
 def fetch_google_news(queries: list[str]) -> SourceResult:
     # Google drosselt schnelle Serien von RSS-Abrufen (429): kurze Pause zwischen den Suchen.
-    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5)
+    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5, max_text=500)
     # Dieselbe Meldung taucht oft unter mehreren Suchen auf: nach Titel entdoppeln.
     seen, unique = set(), []
     for item in result.items:
@@ -163,14 +163,14 @@ def fetch_google_news(queries: list[str]) -> SourceResult:
     return result
 
 
-def _fetch_feeds(name: str, urls: list[str], pause: float = 0.0) -> SourceResult:
+def _fetch_feeds(name: str, urls: list[str], pause: float = 0.0, max_text: int = 2000) -> SourceResult:
     items, errors = [], []
     for n, url in enumerate(urls):
         if n and pause:
             time.sleep(pause)
         for attempt in range(2):
             try:
-                items.extend(parse_feed(_get(url).content, name))
+                items.extend(parse_feed(_get(url).content, name, max_text))
                 break
             except requests.HTTPError as exc:  # 429: einmal kurz warten und nochmal
                 if attempt == 0 and exc.response is not None and exc.response.status_code == 429:
@@ -301,7 +301,10 @@ def item_age_days(item: Item, now: datetime) -> float | None:
 
 
 def keyword_regex(words: list[str]) -> re.Pattern:
-    return re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + r")", re.I)
+    # Kurze Wörter und Abkürzungen (AI, IPO, CHIPS) nur als ganzes Wort ("AI" soll nicht in "aim"/"airline" treffen),
+    # längere als Wortanfang ("invest" trifft investment, investors).
+    parts = [rf"{re.escape(w)}\b" if len(w) <= 3 or w.isupper() else re.escape(w) for w in words]
+    return re.compile(r"\b(?:" + "|".join(parts) + r")", re.I)
 
 
 def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item], list[Item]]:
@@ -323,3 +326,38 @@ def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item],
         else:
             keep.append(it)
     return keep, skipped
+
+
+_OUTLET = re.compile(r"\s+[-–—|]\s+([^-–—|]{2,40})$")
+
+
+def _title_words(title: str) -> tuple[set[str], str]:
+    m = _OUTLET.search(title)
+    core = title[: m.start()] if m else title
+    return {w for w in re.findall(r"[a-z0-9$%.]{3,}", core.lower())}, (m.group(1).strip() if m else "")
+
+
+def dedupe_similar(items: list[Item], threshold: float = 0.7) -> tuple[list[Item], list[Item]]:
+    """Dieselbe Geschichte in mehreren Medien (fast gleiche Schlagzeile) nur einmal an die KI geben. Das spart Tokens
+    (und damit Minutenlimits). Die übrigen Medien stehen im Text des behaltenen Eintrags, damit die Mehrfach-Bestätigung
+    nicht verloren geht. Gibt (behalten, entfernt) zurück; nur Google-News-Meldungen werden zusammengefasst."""
+    kept: list[tuple[Item, set[str], list[str]]] = []
+    dropped: list[Item] = []
+    for it in items:
+        if it.source != "google_news":
+            kept.append((it, set(), []))
+            continue
+        words, outlet = _title_words(it.title)
+        match = next((k for k in kept if k[1] and words and len(words & k[1]) / len(words | k[1]) >= threshold), None)
+        if match:
+            if outlet and outlet not in match[2]:
+                match[2].append(outlet)
+            dropped.append(it)
+        else:
+            kept.append((it, words, []))
+    out = []
+    for it, _words, outlets in kept:
+        if outlets:
+            it.text = f"{it.text}\nAuch gemeldet von: {', '.join(outlets[:6])}".strip()
+        out.append(it)
+    return out, dropped

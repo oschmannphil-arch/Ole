@@ -74,7 +74,8 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict |
     if best and best["status"] == "erfolgt":
         return best
     hit = (listings.get("sec") or {}).get("index", {}).get(key)
-    if hit and len(entities.compact(key)) >= 4:
+    # OTC-Mäntel und sehr kurze Namen sind zu unsicher (zufällige Namensgleichheit mit einem Startup)
+    if hit and len(entities.compact(key)) >= 4 and str(hit.get("boerse", "")).upper() != "OTC":
         return {"status": "erfolgt", "quelle": "sec_tickerliste", "ticker": hit["ticker"], "datum": "", "preis": "",
                 "boerse": hit.get("boerse", ""), "gefunden_als": hit["name"]}
     return best
