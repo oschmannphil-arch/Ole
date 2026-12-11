@@ -373,3 +373,18 @@ def test_company_news_adds_ipo_search_over_60_days(monkeypatch):
 
     monkeypatch.setattr(s, "_news_rows", failing)
     assert len(s.fetch_company_news("Anthropic", None)) == 1
+
+
+def test_status_lists_sources_down_for_three_runs(tmp_path):
+    class An:
+        model = "fake"
+
+        def analyze(self, items):
+            return []
+
+    store = Store(tmp_path)
+    bad = [sources.SourceResult("edgar", False, 0, "403"), sources.SourceResult("whitehouse", True, 0)]
+    for n in range(3):
+        status = main.run(CFG, store, An(), results=list(bad), now=NOW, sleep=lambda s: None, listings={},
+                          research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+        assert status["quellen_ausfall"] == (["edgar"] if n == 2 else [])
