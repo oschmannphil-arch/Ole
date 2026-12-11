@@ -29,6 +29,10 @@ def test_metrics_basic():
 def test_weekly_path_starts_at_100():
     path = market.weekly_path(series())
     assert path[0][1] == 100.0 and 50 <= len(path) <= 54
+    # dritter Wert: echter Schlusskurs der Woche (für den Tooltip im Dashboard)
+    s = series()
+    assert path[-1][2] == round(float(s.iloc[-1]), 4)
+    assert abs(path[-1][1] - path[-1][2] / path[0][2] * 100) < 0.1
 
 
 def test_clean_series_drops_timezone_and_bad_values():
