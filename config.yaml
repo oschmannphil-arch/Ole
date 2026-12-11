@@ -14,7 +14,7 @@ llm:
   # Quellen werden jede Stunde abgerufen. Neue Meldungen werden gesammelt und alle 3 Stunden in EINER Anfrage
   # bewertet (spart Gratis-Kontingent). Sofort bewertet werden: Läufe von Hand, volle Pakete und diese Quellen:
   bewerten_alle_stunden: 3
-  sofort_quellen: [edgar_ipo]
+  sofort_quellen: []   # z. B. [edgar_ipo] = IPO-Anträge sofort bewerten (kostet ca. 5 Anfragen mehr am Tag)
 
 gemini:
   # Modelle in dieser Reihenfolge: zuerst Gemini 4 Hydrogen (neuestes Modell mit Gratis-Kontingent),
@@ -120,9 +120,12 @@ weights:
 analysis:
   enabled: true
   min_score: 70        # nur Firmen ab diesem Score
-  max_per_run: 6       # höchstens so viele Analysen pro Lauf
-  batch_size: 6        # so viele Firmen pro Anfrage (Gemini): 2 Anfragen für alle (Faktencheck + Analyse)
-  refresh_hours: 24    # jede Analyse ist höchstens so alt (nichts älter als einen Tag)
+  # Analysen laufen gebündelt alle 6 Stunden (0, 6, 12, 18 Uhr UTC) und bei Läufen von Hand.
+  # Mit refresh_hours 20 ist dadurch keine Analyse älter als 24 Stunden.
+  alle_stunden: 6
+  max_per_run: 36      # höchstens so viele Analysen pro Lauf
+  batch_size: 12       # so viele Firmen pro Anfrage (Gemini): 2 Anfragen für alle (Faktencheck + Analyse)
+  refresh_hours: 20    # neu analysieren, sobald die Analyse so alt ist
   min_hours_between: 4 # bei neuen Meldungen frühestens nach so vielen Stunden erneut analysieren
   benchmark: QQQ       # Vergleichsindex (Nasdaq-100)
   # Börsennotierte Vergleichsfirmen je Sektor (zusätzlich zu denen, die Gemini vorschlägt)
