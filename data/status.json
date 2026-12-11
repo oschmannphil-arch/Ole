@@ -1,16 +1,21 @@
 {
- "letzter_lauf": "2026-12-11T12:04:58+00:00",
- "ende": "2026-12-11T12:05:18+00:00",
+ "letzter_lauf": "2026-12-11T12:10:05+00:00",
+ "ende": "2026-12-11T12:13:42+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 5,
- "verarbeitet": 5,
+ "neue_meldungen": 2,
+ "verarbeitet": 2,
  "offen": 0,
- "neue_bewertungen": 1,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: Kontingent aufgebraucht",
+  "gemini-4-hydrogen: Kontingent aufgebraucht",
+  "gemini-4-hydrogen: überlastet"
+ ],
  "ki_anfragen": 1,
  "hinweis": "",
  "analysen": 0,
- "analyse_hinweis": "Analyse-Fehler: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+ "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später",
  "quellen": [
   {
    "name": "edgar",
@@ -34,7 +39,7 @@
    "name": "google_news",
    "ok": true,
    "anzahl": 221,
-   "fehler": ""
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   }
  ]
 }
