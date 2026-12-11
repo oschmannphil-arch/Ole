@@ -15,10 +15,11 @@ from pathlib import Path
 
 import yaml
 
+from . import entities, listing, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import fetch_all, prioritize
+from .sources import fetch_all, prefilter, prioritize
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -53,6 +54,10 @@ def make_analyzer(cfg: dict, env=os.environ, quota: QuotaBook | None = None):
     return GeminiAnalyzer(key, models, cfg, quota=quota)
 
 
+def _fetch_listings(cfg: dict, now: datetime) -> dict:
+    return listing.fetch_listings(cfg, now)
+
+
 def chunks(items: list, size: int):
     for i in range(0, len(items), size):
         yield items[i : i + size]
@@ -71,13 +76,17 @@ def assess_due(new_items: list, lcfg: dict, now: datetime, force: bool = False) 
 
 
 def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, research=run_research,
-        now: datetime | None = None, force: bool = False) -> dict:
+        now: datetime | None = None, force: bool = False, listings: dict | None = None) -> dict:
     started = now_iso()
     now = now or datetime.now(timezone.utc)
     results = results if results is not None else fetch_all(cfg)
     new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
     # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
     new_items = list({it.id: it for it in new_items}.values())
+    # Altes und Irrelevantes gar nicht erst der KI zeigen (spart Anfragen), aber als gesehen merken.
+    new_items, skipped = prefilter(new_items, cfg.get("filter") or {}, now)
+    if analyzer is not None:
+        store.mark_seen(it.id for it in skipped)
 
     lcfg = cfg["llm"]
     book = getattr(analyzer, "quota", None)  # merkt sich gescheiterte Zeitfenster (nur Gemini)
@@ -113,6 +122,9 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         if book is not None:
             book.set_catch_up("bewertung", processed < len(new_items))
 
+    if analyzer is not None:  # dieselbe Firma unter verschiedenen Namen vor der Analyse zusammenführen
+        entities.apply(store, cfg.get("firmen_aliase"), known=(store.companies or {}).get("zuordnung"))
+
     research_status = {"analysen": 0, "analyse_hinweis": ""}
     acfg = cfg.get("analysis", {})
     every = int(acfg.get("alle_stunden", 1) or 1)
@@ -125,11 +137,21 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         if book is not None:
             book.set_catch_up("analyse", bool(research_status.get("analyse_hinweis")))
 
+    freshness = {}
+    if analyzer is not None:
+        # IPO-Status gegen kostenlose Listen prüfen, Register und Signale aktualisieren (ohne KI-Anfragen).
+        try:
+            registry.build(store, cfg, listings if listings is not None else _fetch_listings(cfg, now), now, results)
+            freshness = registry.freshness(store, cfg, now)
+        except Exception as exc:  # noqa: BLE001 – das Register darf den Lauf nie stoppen
+            note = (note + " " if note else "") + f"Firmenregister-Fehler: {exc}"[:200]
+
     status = {
         "letzter_lauf": started,
         "ende": now_iso(),
         "modell": getattr(analyzer, "model", None),
         "neue_meldungen": len(new_items),
+        "uebersprungen": len(skipped),
         "verarbeitet": processed,
         "offen": len(new_items) - processed,
         "neue_bewertungen": added,
@@ -139,6 +161,9 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "ki_anfragen": getattr(analyzer, "requests", calls),
         "ki_kontingent": analyzer.quota.to_json() if hasattr(analyzer, "quota") else {},
         "hinweis": note,
+        "datei_warnungen": store.warnings,
+        "frische": freshness,
+        "listen": (store.companies or {}).get("listen", {}),
         **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
     }

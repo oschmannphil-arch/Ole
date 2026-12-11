@@ -1,0 +1,138 @@
+"""Robustheit: kaputte Dateien, Datumsformate, Vorfilter, Firmen-Auflösung."""
+import json
+from datetime import datetime, timezone
+
+from ole import analyze, entities, main, sources
+from ole.store import Store
+
+CFG = main.load_config()
+NOW = datetime(2026, 12, 11, 12, 17, tzinfo=timezone.utc)
+
+
+def item(i, source="google_news", title="t", text="", published=""):
+    return sources.Item(id=i, source=source, title=title, text=text, url="", published=published)
+
+
+# ---------- Store ----------
+
+def test_corrupt_json_does_not_stop_the_run(tmp_path):
+    (tmp_path / "seen.json").write_text('{"abc": "2026-12-1')       # abgebrochen geschrieben
+    (tmp_path / "assessments.json").write_text('{"falscher": "typ"}')  # Liste erwartet
+    store = Store(tmp_path)
+    assert store.seen == {} and store.assessments == []
+    assert len(store.warnings) == 2
+    assert (tmp_path / "seen.defekt").exists()
+
+
+# ---------- Datum ----------
+
+def test_dates_are_normalized_to_iso_utc():
+    assert sources.to_iso("Fri, 11 Dec 2026 08:06:12 GMT") == "2026-12-11T08:06:12+00:00"
+    assert sources.to_iso("2026-12-11T10:00:00.000Z") == "2026-12-11T10:00:00+00:00"
+    assert sources.to_iso("Fri, 11 Dec 2026 09:00:00 -0500") == "2026-12-11T14:00:00+00:00"
+    assert sources.to_iso("gestern") == "gestern" and sources.to_iso("") == ""
+
+
+def test_feed_dates_are_iso():
+    items = sources.parse_feed((__import__("pathlib").Path(__file__).parent / "fixtures" / "whitehouse.xml").read_bytes(),
+                               "whitehouse")
+    assert items[0].published == "" or items[0].published[4] == "-"
+
+
+# ---------- Vorfilter ----------
+
+def test_prefilter_drops_old_and_noise_but_keeps_ipo_filings():
+    f = CFG["filter"]
+    items = [
+        item("alt", published="2026-11-01T00:00:00+00:00", title="IPO AI"),                        # zu alt
+        item("rauschen", "truth_social", title="Happy Thanksgiving everyone", published="2026-12-11T10:00:00+00:00"),
+        item("trump", "truth_social", title="Quantum computing deal", published="2026-12-11T10:00:00+00:00"),
+        item("sec", "edgar_ipo", title="IPO-Antrag (S-1): Boring Bakery", published="2026-12-11T10:00:00+00:00"),
+        item("undatiert", "google_news", title="x"),
+    ]
+    keep, skipped = sources.prefilter(items, f, NOW)
+    assert [i.id for i in keep] == ["trump", "sec", "undatiert"]
+    assert [i.id for i in skipped] == ["alt", "rauschen"]
+    assert sources.prefilter(items, {}, NOW) == (items, [])
+
+
+def test_run_skips_noise_without_ai_request(tmp_path):
+    class Never:
+        model = "fake"
+
+        def analyze(self, items):
+            raise AssertionError("keine KI-Anfrage erwartet")
+
+    noise = [item(f"n{i}", "truth_social", title="Have a great weekend", published="2026-12-11T10:00:00+00:00")
+             for i in range(5)]
+    res = [sources.SourceResult("truth_social", True, 5, "", noise)]
+    store = Store(tmp_path)
+    status = main.run(CFG, store, Never(), results=res, sleep=lambda s: None, now=NOW, force=True,
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert status["uebersprungen"] == 5 and status["neue_meldungen"] == 0
+    assert len(store.seen) == 5  # nicht noch einmal anfassen
+
+
+# ---------- Firmen-Auflösung ----------
+
+def test_canonical_key_merges_name_variants():
+    k = entities.canonical_key
+    assert k("Exa") == k("Exa Labs") == "exa"
+    assert k("Havuja Solutions") == k("Havuja") == "havuja"
+    assert k("DeepSeek AI") == k("Deepseek") == "deepseek"
+    assert k("AI Labs") != ""                                  # nichts übrig: Rechtsform-Rest bleibt
+    assert k("Acme Holdings, Inc.") == "acme"
+
+
+def row(firma, key=None, ticker="", aliase=(), t="2026-12-11T10:00:00+00:00"):
+    return {"firma": firma, "firma_key": key or analyze.normalize_company(firma), "boersenkuerzel": ticker,
+            "aliase": list(aliase), "ereignis": "Finanzierungsrunde", "bewertet_am": t, "score": 70}
+
+
+def test_resolve_merges_variants_spaces_ticker_and_aliases_but_not_siblings():
+    rows = [row("Exa"), row("Exa Labs"), row("Exa"), row("Deep Seek"), row("DeepSeek"),
+            row("TSMC", ticker="TSM"), row("TSMC Arizona", ticker="TSM"),
+            row("Atom Computing"), row("Atom Energy"),
+            row("Mistral AI", aliase=["Mistral SAS"]), row("Mistral SAS"),
+            row("Nvidia", ticker="NVDA"), row("Rando Startup", ticker="NVDA")]  # gleiches Kürzel, aber fremder Name
+    m = entities.resolve(rows)
+    assert m["exa"] == m["exa labs"] == "exa"
+    assert m["deep seek"] == m["deepseek"]
+    assert m["tsmc"] == m["tsmc arizona"]
+    assert m["atom computing"] != m["atom energy"]
+    assert m["mistral"] == m["mistral sas"]
+    assert m["nvidia"] != m["rando startup"]
+
+
+def test_apply_rekeys_rows_and_moves_analyses(tmp_path):
+    store = Store(tmp_path)
+    store.assessments = [row("Exa", "exa"), row("Exa Labs", "exa labs"), row("Havuja Solutions", "havuja solutions")]
+    store.analyses = {"exa": {"firma": "Exa", "analysiert_am": "2026-12-10T00:00:00+00:00"},
+                      "exa labs": {"firma": "Exa Labs", "analysiert_am": "2026-12-11T00:00:00+00:00"}}
+    entities.apply(store)
+    assert {r["firma_key"] for r in store.assessments[:2]} == {"exa"}
+    assert store.assessments[2]["firma_key"] == "havuja"
+    assert list(store.analyses) == ["exa"] and store.analyses["exa"]["firma"] == "Exa Labs"  # neuere gewinnt
+    before = json.dumps(store.assessments)
+    entities.apply(store)  # idempotent
+    assert json.dumps(store.assessments) == before
+
+
+def test_known_mapping_keeps_chosen_key_stable():
+    rows = [row("Exa Labs", "exa labs"), row("Exa Labs", "exa labs"), row("Exa", "exa")]
+    assert entities.resolve(rows, known={"exa labs": "exa labs", "exa": "exa labs"})["exa"] == "exa labs"
+
+
+def test_clean_assessment_piggyback_fields():
+    it = item("i1", title="X raises")
+    raw = {"firma": "Exa Labs", "ereignis": "Finanzierungsrunde", "aliase": ["Exa"], "ipo_zeitraum": "Q2 2027",
+           "bewertung_mrd_usd": "3.0", "finanzierung_mio_usd": 0}
+    a = analyze.clean_assessment(raw, it, CFG, "m")
+    assert a["firma_key"] == "exa" and a["aliase"] == ["Exa"] and a["ipo_zeitraum"] == "Q2 2027"
+    assert a["bewertung_mrd_usd"] == 3.0 and a["finanzierung_mio_usd"] is None
+
+
+def test_open_ai_spelling_merges_into_openai():
+    rows = [row("OpenAI"), row("Open AI")]
+    m = entities.resolve(rows, config_aliases=CFG["firmen_aliase"])
+    assert m["open"] == m["openai"] == "openai"

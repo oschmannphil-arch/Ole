@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from pydantic import BaseModel, Field, ValidationError
 
 from .quota import SUCHE, QuotaBook, parse_quota_error
+from .entities import canonical_key
 from .market import valid_ticker
 from .sources import Item
 
@@ -61,6 +62,14 @@ class Bewertung(BaseModel):
     vergleichsfirmen: list[str] = Field(
         description="2-4 Börsenkürzel ähnlicher, bereits börsennotierter Firmen (z. B. IONQ, OKLO, NVDA); nur echte Ticker"
     )
+    aliase: list[str] = Field(
+        description="Andere Namen derselben Firma (Langname, frühere Namen, Schreibweisen), sonst leere Liste"
+    )
+    ipo_zeitraum: str = Field(
+        description="Genannter oder erwarteter Börsengang-Zeitraum, z. B. '2027', 'Q2 2027', 'noch 2026'; leer, wenn nichts genannt"
+    )
+    bewertung_mrd_usd: float = Field(description="Genannte Unternehmensbewertung in Mrd. US-Dollar, 0 wenn nicht genannt")
+    finanzierung_mio_usd: float = Field(description="Höhe der gemeldeten Finanzierungsrunde in Mio. US-Dollar, 0 wenn keine/unbekannt")
 
 
 class Antwort(BaseModel):
@@ -112,7 +121,9 @@ sicherheit: Wie gut ist deine Einschätzung belegt? niedrig = wenig bekannt, mit
 
 vergleichsfirmen: 2-4 börsennotierte Firmen mit ähnlichem Geschäft (Börsenkürzel), damit ihre Kurse als Vergleich dienen.
 
-Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.).
+Schreibe alle Texte auf Deutsch. Firmennamen ohne Rechtsform-Zusatz (ohne Inc., Corp., Ltd.) und immer in der
+gebräuchlichsten Schreibweise (z. B. "Exa", nicht mal "Exa Labs" und mal "Exa"); andere Namen gehören in "aliase".
+ipo_zeitraum, bewertung_mrd_usd und finanzierung_mio_usd nur füllen, wenn die Meldung die Angabe nennt (sonst leer bzw. 0).
 
 """ + AKTUALITAET.format(heute=today())
 
@@ -132,6 +143,15 @@ def _clamp(value, low: int, high: int) -> int:
         return max(low, min(high, int(round(float(value)))))
     except (TypeError, ValueError):
         return low
+
+
+def _number(value) -> float | None:
+    """Zahl > 0 oder None (0 heißt "nicht genannt")."""
+    try:
+        number = float(value)
+    except (TypeError, ValueError):
+        return None
+    return round(number, 2) if number > 0 and number < 1e7 else None
 
 
 def _pick(value: str, allowed: list[str], default: str) -> str:
@@ -167,7 +187,7 @@ def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
     return {
         "item_id": item.id,
         "firma": firma,
-        "firma_key": normalize_company(firma),
+        "firma_key": canonical_key(firma) or normalize_company(firma),
         "ereignis": _pick(raw.get("ereignis", ""), EVENT_TYPES, "Sonstiges"),
         "sektoren": sectors,
         "rolle": _pick(raw.get("rolle", ""), ROLES, "Sonstiges"),
@@ -180,6 +200,10 @@ def clean_assessment(raw: dict, item: Item, cfg: dict, model: str) -> dict:
         "risiken": (raw.get("risiken") or "").strip(),
         "boersenkuerzel": ticker if valid_ticker(ticker) else "",
         "vergleichsfirmen": [t.strip().upper() for t in raw.get("vergleichsfirmen") or [] if valid_ticker(t)][:4],
+        "aliase": [str(a).strip()[:80] for a in raw.get("aliase") or [] if str(a).strip()][:5],
+        "ipo_zeitraum": str(raw.get("ipo_zeitraum") or "").strip()[:40],
+        "bewertung_mrd_usd": _number(raw.get("bewertung_mrd_usd")),
+        "finanzierung_mio_usd": _number(raw.get("finanzierung_mio_usd")),
         "quelle": item.source,
         "titel": item.title,
         "url": item.url,
@@ -527,7 +551,7 @@ class GeminiAnalyzer:
                         if search and info["search"]:
                             self.quota.block(SUCHE, info["limit"])
                             raise SearchUnavailable(message) from exc
-                        if not info["per_day"] and info["limit"] != 0 and attempt == 1:
+                        if not info["per_day"] and info["limit"] != 0 and attempt < 3:
                             self.sleep(min(info["retry_seconds"] or 60, 65) + 1)  # Minutenlimit
                             continue
                         self.exhausted.add(model)

@@ -11,6 +11,8 @@ import html
 import os
 import re
 import time
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from dataclasses import asdict, dataclass, field
 from urllib.parse import quote_plus
 
@@ -65,10 +67,30 @@ def _get(url: str, user_agent: str = BROWSER_UA, accept: str = "*/*") -> request
     return resp
 
 
+def to_iso(value: str) -> str:
+    """Datum aus RSS (RFC 822) oder API (ISO 8601) einheitlich als ISO-8601 in UTC. Nicht lesbar: unverändert."""
+    value = (value or "").strip()
+    if not value:
+        return ""
+    try:
+        dt = parsedate_to_datetime(value)
+    except (TypeError, ValueError, IndexError):
+        try:
+            dt = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        except ValueError:
+            return value
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
+
+
 def _entry_date(entry) -> str:
+    parsed = entry.get("published_parsed") or entry.get("updated_parsed") or entry.get("created_parsed")
+    if parsed:
+        return datetime(*parsed[:6], tzinfo=timezone.utc).isoformat(timespec="seconds")
     for key in ("published", "updated", "created"):
         if entry.get(key):
-            return entry[key]
+            return to_iso(entry[key])
     return ""
 
 
@@ -180,7 +202,7 @@ def parse_truth_api(statuses: list[dict]) -> list[Item]:
                 title=text[:120],
                 text=text[:2000],
                 url=s.get("url", ""),
-                published=s.get("created_at", ""),
+                published=to_iso(s.get("created_at", "")),
             )
         )
     return items
@@ -266,3 +288,38 @@ def fetch_all(cfg: dict) -> list[SourceResult]:
 def prioritize(items: list[Item]) -> list[Item]:
     rank = {name: i for i, name in enumerate(SOURCE_PRIORITY)}
     return sorted(items, key=lambda it: rank.get(it.source, len(rank)))
+
+
+# ---------- Vorfilter: kein KI-Aufwand für Altes und Irrelevantes ----------
+
+def item_age_days(item: Item, now: datetime) -> float | None:
+    try:
+        dt = datetime.fromisoformat(to_iso(item.published))
+    except ValueError:
+        return None
+    return (now - dt).total_seconds() / 86400
+
+
+def keyword_regex(words: list[str]) -> re.Pattern:
+    return re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + r")", re.I)
+
+
+def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item], list[Item]]:
+    """Trennt Meldungen in (an die KI, übersprungen). Übersprungen werden zu alte Meldungen (z. B. beim ersten Abruf
+    eines Feeds mit Archiv) und Meldungen rauschiger Quellen (Truth Social, Weißes Haus) ohne ein einziges Stichwort
+    aus unseren Themen. Das spart Anfragen: ohne relevante neue Meldung wird gar nicht erst bewertet."""
+    if not fcfg:
+        return list(items), []
+    max_age = fcfg.get("max_alter_tage")
+    noisy = set(fcfg.get("nur_mit_stichwort", []))
+    pattern = keyword_regex(fcfg["stichwoerter"]) if noisy and fcfg.get("stichwoerter") else None
+    keep, skipped = [], []
+    for it in items:
+        age = item_age_days(it, now) if max_age else None
+        if age is not None and age > max_age:
+            skipped.append(it)
+        elif pattern and it.source in noisy and not pattern.search(f"{it.title} {it.text}"):
+            skipped.append(it)
+        else:
+            keep.append(it)
+    return keep, skipped

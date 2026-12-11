@@ -1,0 +1,12 @@
+{"data": {
+  "priced": {"rows": [
+    {"dealID": "1", "proposedTickerSymbol": "QNTM", "companyName": "Quantum Forge Inc.", "proposedExchange": "NASDAQ Global",
+     "proposedSharePrice": "18.00", "sharesOffered": "10,000,000", "pricedDate": "12/09/2026", "dealStatus": "Priced"}]},
+  "upcoming": {"upcomingTable": {"headers": {}, "rows": [
+    {"dealID": "2", "proposedTickerSymbol": "FUSN", "companyName": "Helion Fusion Labs", "proposedExchange": "NYSE",
+     "proposedSharePrice": "14.00-16.00", "sharesOffered": "8,000,000", "expectedPriceDate": "12/17/2026"}]}},
+  "filed": {"rows": [{"dealID": "3", "proposedTickerSymbol": "", "companyName": "Photonic Quantum Systems Inc.",
+                      "proposedSharePrice": "", "filedDate": "12/02/2026"}]},
+  "withdrawn": {"rows": [{"dealID": "4", "proposedTickerSymbol": "OLDX", "companyName": "Old Idea Corp",
+                          "withdrawDate": "11/30/2026"}]}
+}}
