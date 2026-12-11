@@ -94,6 +94,9 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     processed, added, calls, note, quota_gone = 0, 0, 0, "", False
     if analyzer is None:
         note = "Probelauf ohne Gemini"
+    elif not new_items:
+        if book is not None:
+            book.set_catch_up("bewertung", False)  # nichts nachzuholen
     elif not assess_due(new_items, lcfg, now, force or bool(book and book.catch_up("bewertung"))):
         if new_items:
             note = (f"{len(new_items)} neue Meldungen werden gesammelt und spätestens in "

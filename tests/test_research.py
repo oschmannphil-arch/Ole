@@ -294,3 +294,22 @@ def test_claude_analyze_company_with_web_search():
     assert fake.calls[0]["tools"][0]["type"] == "web_search_20260318"
     ctx = json.loads(fake.calls[1]["messages"][0]["content"])
     assert "Ticker ANTH" in ctx["faktencheck_websuche"]
+
+
+def test_repeated_story_does_not_trigger_reanalysis_but_real_change_does():
+    done = NOW - timedelta(hours=10)
+    an = {"x": {"analysiert_am": done.isoformat()}}
+    base = A("X", 80, done - timedelta(hours=2))
+    again = A("X", 82, NOW - timedelta(hours=1))                       # gleiche Geschichte, Score fast gleich
+    assert not research.select_companies([base, again], an, ACFG, NOW)
+    upgrade = A("X", 82, NOW - timedelta(hours=1), ereignis="IPO-Antrag")  # Stufe gestiegen
+    assert research.select_companies([base, upgrade], an, ACFG, NOW)
+    jump = A("X", 90, NOW - timedelta(hours=1))
+    assert research.select_companies([base, jump], an, ACFG, NOW)
+    stale = {"x": {"analysiert_am": (NOW - timedelta(hours=30)).isoformat()}}
+    assert research.select_companies([base, again], stale, ACFG, NOW)  # nach refresh_hours trotzdem
+
+
+def test_registered_ticker_is_used_when_rows_have_none():
+    assert research.own_ticker([A("X", 80, NOW)], None, "QNTM") == "QNTM"
+    assert research.own_ticker([A("X", 80, NOW, boersenkuerzel="ABC")], None, "QNTM") == "ABC"

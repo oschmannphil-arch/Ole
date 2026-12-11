@@ -25,6 +25,22 @@ def group_companies(assessments: list[dict]) -> dict[str, list[dict]]:
     return groups
 
 
+def material_news(rows: list[dict], analysed_at: str) -> bool:
+    """Ändert sich durch die Meldungen seit der letzten Analyse etwas Wesentliches? Dieselbe Geschichte noch einmal
+    (gleiches Ereignis, ähnlicher Score) ist kein Grund für eine neue Analyse – das spart Gemini-Zeitfenster."""
+    stamp = _ts(analysed_at)
+    before = [r for r in rows if _ts(r["bewertet_am"]) <= stamp]
+    new = [r for r in rows if _ts(r["bewertet_am"]) > stamp]
+    if not new or not before:
+        return bool(new)
+    base = before[-1]
+    for r in new:
+        if (r["ereignis"] != base["ereignis"] or abs(r["score"] - base["score"]) >= 5 or r.get("quelle") == "edgar_ipo"
+                or (r.get("boersenkuerzel") and not base.get("boersenkuerzel"))):
+            return True
+    return False
+
+
 def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: datetime) -> list[tuple[str, list[dict]]]:
     """Welche Firmen sind dran? Score hoch genug und noch keine (oder eine veraltete) Analyse."""
     due = []
@@ -38,7 +54,7 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
             old = None
         if old:
             age = now - _ts(old["analysiert_am"])
-            news_since = _ts(latest["bewertet_am"]) > _ts(old["analysiert_am"])
+            news_since = _ts(latest["bewertet_am"]) > _ts(old["analysiert_am"]) and material_news(rows, old["analysiert_am"])
             stale = age >= timedelta(hours=acfg["refresh_hours"])
             news = news_since and age >= timedelta(hours=acfg["min_hours_between"])
             if not (stale or news):
@@ -53,10 +69,12 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
     return due[: acfg["max_per_run"]]
 
 
-def own_ticker(rows: list[dict], old_analysis: dict | None = None) -> str | None:
+def own_ticker(rows: list[dict], old_analysis: dict | None = None, registered: str = "") -> str | None:
     for r in reversed(rows):
         if valid_ticker(r.get("boersenkuerzel", "")):
             return r["boersenkuerzel"]
+    if registered and valid_ticker(registered):  # vom Firmenregister belegt (SEC-Liste/Nasdaq-Kalender)
+        return registered
     if old_analysis and valid_ticker(old_analysis.get("boersenkuerzel", "")):
         return old_analysis["boersenkuerzel"]
     return None
@@ -127,7 +145,8 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     # 1. Daten sammeln (Kurse, News) – kostet keine KI-Anfragen.
     jobs = []
     for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
-        own = own_ticker(rows, store.analyses.get(key))
+        own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
+                                                         .get(key) or {}).get("boersenkuerzel", ""))
         report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
         try:
             news = news_fetcher(rows[-1]["firma"], own)
