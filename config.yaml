@@ -162,6 +162,66 @@ filter:
     - supercomputer
     - startup
     - technology
+    - MP Materials
+    - material
+    - mining
+    - mineral
+    - copper
+    - steel
+    - Apple
+    - Microsoft
+    - Amazon
+    - Google
+    - Meta
+    - Oracle
+    - Palantir
+    - AMD
+    - Micron
+    - Boeing
+    - Lockheed
+    - TSMC
+    - Samsung
+    - Westinghouse
+    - SoftBank
+    - Foxconn
+    - Broadcom
+    - Cisco
+    - Dell
+    - IBM
+    - GE
+    - Vistra
+    - Constellation
+    - uranium
+    - hydrogen
+  # Zusätzlich passiert jede Meldung mit Geldbetrag oder Geschäftswort (Firmenname + Betrag/Deal): lieber ein Treffer
+  # zu viel als ein echtes Signal verpassen. Nur Schnack ohne all das wird übersprungen.
+  deal_woerter:
+    - deal
+    - agreement
+    - partnership
+    - acquir
+    - merger
+    - contract
+    - funding
+    - loan
+    - subsidy
+    - grant
+    - shares
+    - stock
+    - ownership
+    - owns
+    - nationaliz
+    - license
+    - permit
+    - approval
+    - build
+    - factory
+    - plant
+    - facility
+    - jobs
+    - company
+    - companies
+    - CEO
 
 # Namensvarianten zusammenführen: gleiche Firma unter verschiedenen Namen ("Exa" = "Exa Labs").
 # Hier ergänzbar für Sonderfälle (Schlüssel = normalisierter Name, Werte = Varianten).

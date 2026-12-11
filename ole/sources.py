@@ -321,6 +321,15 @@ def keyword_regex(words: list[str]) -> re.Pattern:
     return re.compile(r"\b(?:" + "|".join(parts) + r")", re.I)
 
 
+MONEY = re.compile(r"\$\s?\d|\b\d[\d,.]*\s?(?:billion|million|trillion|bn|mn)\b|\b(?:billions?|millions?|trillions?)\b", re.I)
+COMPANY_SUFFIX = re.compile(r"\b(?:Inc|Corp|Corporation|Co|LLC|Ltd|Group|Holdings|Technologies|Industries|Systems|Labs)\b\.?")
+
+
+def _is_signal(text: str, topic: re.Pattern, deal: re.Pattern | None) -> bool:
+    """Themenstichwort, ODER Geldbetrag, ODER Firmenzusatz (Inc, Corp ...), ODER Geschäftswort (Deal, Beteiligung ...)."""
+    return bool(topic.search(text) or MONEY.search(text) or COMPANY_SUFFIX.search(text) or (deal and deal.search(text)))
+
+
 def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item], list[Item]]:
     """Trennt Meldungen in (an die KI, übersprungen). Übersprungen werden zu alte Meldungen (z. B. beim ersten Abruf
     eines Feeds mit Archiv) und Meldungen rauschiger Quellen (Truth Social, Weißes Haus) ohne ein einziges Stichwort
@@ -330,12 +339,13 @@ def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item],
     max_age = fcfg.get("max_alter_tage")
     noisy = set(fcfg.get("nur_mit_stichwort", []))
     pattern = keyword_regex(fcfg["stichwoerter"]) if noisy and fcfg.get("stichwoerter") else None
+    deal = keyword_regex(fcfg.get("deal_woerter") or []) if pattern is not None and fcfg.get("deal_woerter") else None
     keep, skipped = [], []
     for it in items:
         age = item_age_days(it, now) if max_age else None
         if age is not None and age > max_age:
             skipped.append(it)
-        elif pattern and it.source in noisy and not pattern.search(f"{it.title} {it.text}"):
+        elif pattern and it.source in noisy and not _is_signal(f"{it.title} {it.text}", pattern, deal):
             skipped.append(it)
         else:
             keep.append(it)
