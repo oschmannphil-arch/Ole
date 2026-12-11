@@ -5,6 +5,9 @@ from __future__ import annotations
 import json
 import shutil
 import sys
+from collections import defaultdict
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from .analyze import CRITERIA
@@ -12,6 +15,109 @@ from .main import load_config
 from .store import now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# Phase einer Firma auf dem Weg an die Börse (nur aus vorhandenen Daten abgeleitet, keine KI-Anfrage).
+PHASEN = {
+    "Börsengang erfolgt": "Börse",
+    "IPO-Antrag": "IPO-Pipeline",
+    "IPO geplant": "IPO-Pipeline",
+    "IPO-Gerücht": "IPO-Pipeline",
+    "Neugründung": "Frühphase",
+    "Finanzierungsrunde": "Frühphase",
+    "Staatsbeteiligung/-auftrag": "Staat",
+}
+# Abschlag je nach Sicherheit der KI-Einschätzung (unsichere Einschätzungen zählen weniger).
+SICHERHEIT_FAKTOR = {"hoch": 1.0, "mittel": 0.85, "niedrig": 0.65}
+
+
+def parse_zeit(value: str | None) -> datetime | None:
+    """RFC-822 (RSS) oder ISO-8601 -> aware datetime (UTC); None bei Müll."""
+    if not value:
+        return None
+    try:
+        dt = parsedate_to_datetime(value)
+    except (TypeError, ValueError, IndexError):
+        try:
+            dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if dt is None:
+        return None
+    return dt.replace(tzinfo=timezone.utc) if dt.tzinfo is None else dt.astimezone(timezone.utc)
+
+
+def chancen_wert(score: float, wahrscheinlichkeit: float, sicherheit: str) -> int:
+    """Potenzial x Eintrittswahrscheinlichkeit x Sicherheit, 0-100. Je höher, desto lohnender der Blick."""
+    faktor = SICHERHEIT_FAKTOR.get(sicherheit, 0.65)
+    return round(max(0, min(100, score)) * max(0, min(100, wahrscheinlichkeit)) / 100 * faktor)
+
+
+def phase_von(ereignis: str, analyse: dict | None = None) -> str:
+    stand = (analyse or {}).get("aktueller_stand")
+    return PHASEN.get(stand or ereignis, "Sonstige")
+
+
+def firmen_kennzahlen(bewertungen: list[dict], analysen: dict) -> list[dict]:
+    """Pro Firma: Chancen-Wert, Phase, Frische, Score-Entwicklung, Bestätigung durch mehrere Quellen."""
+    gruppen: dict[str, list[dict]] = defaultdict(list)
+    for a in bewertungen:
+        if a.get("ereignis") == "Politik-Signal":
+            continue
+        gruppen[a.get("firma_key") or a.get("firma", "")].append(a)
+
+    out = []
+    for key, liste in gruppen.items():
+        liste = sorted(liste, key=lambda a: a.get("bewertet_am", ""))
+        neu = liste[-1]
+        zeiten = [parse_zeit(a.get("veroeffentlicht")) or parse_zeit(a.get("bewertet_am")) for a in liste]
+        zeiten = [t for t in zeiten if t]
+        bewertet = [t for t in (parse_zeit(a.get("bewertet_am")) for a in liste) if t]
+        analyse = analysen.get(key)
+        urls = {a.get("url") for a in liste if a.get("url")}
+        quellen = {a.get("quelle") for a in liste if a.get("quelle")}
+        out.append({
+            "key": key,
+            "chancen_wert": chancen_wert(neu.get("score", 0), neu.get("eintrittswahrscheinlichkeit", 0), neu.get("sicherheit", "")),
+            "phase": phase_von(neu.get("ereignis", ""), analyse),
+            "erste_meldung": min(zeiten).isoformat() if zeiten else "",
+            "neueste_meldung": max(zeiten).isoformat() if zeiten else "",
+            "erste_bewertung": min(bewertet).isoformat() if bewertet else "",
+            "meldungen": len(liste),
+            "quellen": len(quellen),
+            "bestaetigt": len(urls) >= 2,
+            "score_trend": (neu.get("score", 0) - liste[-2].get("score", 0)) if len(liste) > 1 else 0,
+            "score_start": liste[0].get("score", 0),
+        })
+    return sorted(out, key=lambda f: -f["chancen_wert"])
+
+
+def sektor_uebersicht(bewertungen: list[dict], firmen: list[dict], sektoren: list[str]) -> list[dict]:
+    """Pro Sektor: Anzahl Firmen, Durchschnitts-Score, bester Kandidat. Eine Firma zählt in jedem ihrer Sektoren."""
+    neueste: dict[str, dict] = {}
+    sek_je_firma: dict[str, set] = defaultdict(set)
+    for a in sorted(bewertungen, key=lambda a: a.get("bewertet_am", "")):
+        if a.get("ereignis") == "Politik-Signal":
+            continue
+        key = a.get("firma_key") or a.get("firma", "")
+        neueste[key] = a
+        sek_je_firma[key].update(a.get("sektoren") or [])
+    wert = {f["key"]: f["chancen_wert"] for f in firmen}
+    out = []
+    for sektor in sektoren:
+        mitglieder = [k for k, s in sek_je_firma.items() if sektor in s]
+        if not mitglieder:
+            out.append({"sektor": sektor, "anzahl": 0, "schnitt_score": 0, "schnitt_chance": 0, "beste": "", "beste_key": ""})
+            continue
+        beste = max(mitglieder, key=lambda k: (wert.get(k, 0), neueste[k].get("score", 0)))
+        out.append({
+            "sektor": sektor,
+            "anzahl": len(mitglieder),
+            "schnitt_score": round(sum(neueste[k].get("score", 0) for k in mitglieder) / len(mitglieder)),
+            "schnitt_chance": round(sum(wert.get(k, 0) for k in mitglieder) / len(mitglieder)),
+            "beste": neueste[beste].get("firma", ""),
+            "beste_key": beste,
+        })
+    return out
 
 
 def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path:
@@ -22,11 +128,16 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         path = data_dir / name
         return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
 
+    bewertungen = load("assessments.json", [])
+    analysen = load("analyses.json", {})
+    firmen = firmen_kennzahlen(bewertungen, analysen)
     data = {
         "erstellt": now_iso(),
         "status": load("status.json", {}),
-        "bewertungen": load("assessments.json", []),
-        "analysen": load("analyses.json", {}),
+        "bewertungen": bewertungen,
+        "analysen": analysen,
+        "firmen": firmen,
+        "sektor_uebersicht": sektor_uebersicht(bewertungen, firmen, cfg["sectors"]),
         "kriterien": CRITERIA,
         "gewichte": cfg["weights"],
         "top": cfg["top"],
