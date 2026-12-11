@@ -2522,5 +2522,87 @@
   "veroeffentlicht": "2026-12-11T16:45:00+00:00",
   "bewertet_am": "2026-12-11T19:56:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8dc220f1ef369aaf",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat eine Finanzierungsrunde über 320 Millionen US-Dollar abgeschlossen, um Kühlsysteme für Rechenzentren zu entwickeln und zu skalieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an effizienter Kühlung für KI-Rechenzentren wächst rasant, was Karman Industries in einer kritischen Engpass-Position der Wertschöpfungskette platziert. Eine Finanzierungsrunde von 320 Millionen US-Dollar signalisiert starkes institutionelles Vertrauen und erhebliches Skalierungspotenzial.",
+  "risiken": "Starker Wettbewerb durch etablierte Anbieter wie Vertiv sowie hohe Kapitalintensität bei der Hardware-Produktion. Details zu Umsatz und konkreter Technologie sind aus der Kurzmeldung nicht ersichtlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "NVT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries secures $320 million for data center cooling - finway.com.ua",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fMUM4WGZMa1lvc3E0VW9PYzZ0X0YyQWtUdDFpc0d5OC1FaVZhcmFvejVKRFE1N2tEdkIxY3Q5REtNMU9TS19tVFRER2ppUU96WXBPU3RHeDFDWjhWTGxOMERjV3ktUFRqOWs3US1ncw?oc=5",
+  "veroeffentlicht": "2026-12-11T16:49:33+00:00",
+  "bewertet_am": "2026-12-11T20:10:07+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "beb77f9f371f7d00",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Ein von SpaceX-Technik inspiriertes Wärmepumpen-Startup (Karman Industries) hat 320 Millionen US-Dollar eingesammelt, um Kühllösungen für große KI-Rechenzentren bereitzustellen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Wärmepumpen- und Kühllösungen sind essenziell für die nächste Generation von KI-Rechenzentren mit extrem hoher Leistungsdichte. Das große Finanzierungsvolumen von 320 Millionen US-Dollar deutet auf eine fortgeschrittene Kommerzialisierung hin.",
+  "risiken": "Technologische Skalierungsrisiken bei neuartigen Kühlsystemen sowie Abhängigkeit vom weiteren Ausbautempo bei KI-Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "NVT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "SpaceX-Inspired Heat Pump Startup Raises $320 Million to Cool Massive AI Data Centers - Gadget Review",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbWkzbUh5RDZiZDlUU0pJRzBoWmtsZm1LTENCdklUY1owa0tiSWhhSjVLWGRpdDF4X0dzdlBxN2lMRGhjenppMGxXc3hZV0pWNTdNSDBZaTJJOE9sbVgtRDhzeDJtdVZpc3FKcERoRXBGTGVPaUJGVzdETVo3NG9yVmZiTkkzQ2dGZXNXUm9DYU54djJydGNhd0VOTUIzNTVLby1Nb2JSUjYyN29XWXpSaFZQQQ?oc=5",
+  "veroeffentlicht": "2026-12-11T18:41:50+00:00",
+  "bewertet_am": "2026-12-11T20:10:07+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
