@@ -46,10 +46,12 @@ class QuotaBook:
         self.now = now or datetime.now(timezone.utc)
         today = quota_day(self.now)
         if data.get("tag") != today:  # neuer Kontingent-Tag: Zähler zurücksetzen
-            data = {"tag": today, "anfragen": {}, "limits": data.get("limits", {}), "gesperrt": data.get("gesperrt", {})}
+            data = {"tag": today, "anfragen": {}, "limits": data.get("limits", {}), "gesperrt": data.get("gesperrt", {}),
+                    "nachholen": data.get("nachholen", {})}
         self.data = data
         self.data.setdefault("anfragen", {})
         self.data.setdefault("limits", {})
+        self.data.setdefault("nachholen", {})
         self.data["gesperrt"] = {m: t for m, t in self.data.get("gesperrt", {}).items()
                                  if datetime.fromisoformat(t) > self.now}
 
@@ -67,6 +69,14 @@ class QuotaBook:
 
     def used(self, name: str) -> int:
         return self.data["anfragen"].get(name, 0)
+
+    def catch_up(self, task: str) -> bool:
+        """Ist eine Aufgabe im letzten Zeitfenster gescheitert (z. B. Gemini überlastet)? Dann im nächsten
+        stündlichen Lauf nachholen, statt bis zum nächsten Zeitfenster zu warten."""
+        return bool(self.data["nachholen"].get(task))
+
+    def set_catch_up(self, task: str, value: bool) -> None:
+        self.data["nachholen"][task] = bool(value)
 
     def to_json(self) -> dict:
         return self.data

@@ -80,11 +80,12 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     new_items = list({it.id: it for it in new_items}.values())
 
     lcfg = cfg["llm"]
+    book = getattr(analyzer, "quota", None)  # merkt sich gescheiterte Zeitfenster (nur Gemini)
     pause = getattr(analyzer, "pause_seconds", 0)
     processed, added, calls, note, quota_gone = 0, 0, 0, "", False
     if analyzer is None:
         note = "Probelauf ohne Gemini"
-    elif not assess_due(new_items, lcfg, now, force):
+    elif not assess_due(new_items, lcfg, now, force or bool(book and book.catch_up("bewertung"))):
         if new_items:
             note = (f"{len(new_items)} neue Meldungen werden gesammelt und spätestens in "
                     f"{lcfg.get('bewerten_alle_stunden', 1)} Std. gebündelt bewertet")
@@ -109,15 +110,20 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             store.mark_seen(it.id for it in batch)
             processed += len(batch)
             added += len(rows)
+        if book is not None:
+            book.set_catch_up("bewertung", processed < len(new_items))
 
     research_status = {"analysen": 0, "analyse_hinweis": ""}
     acfg = cfg.get("analysis", {})
     every = int(acfg.get("alle_stunden", 1) or 1)
     if analyzer is not None and not quota_gone and acfg.get("enabled") and hasattr(analyzer, "analyze_company") \
-            and (force or every <= 1 or now.hour % every == 0):  # Analysen gebündelt in festen Zeitfenstern
+            and (force or every <= 1 or now.hour % every == 0 or bool(book and book.catch_up("analyse"))):
+        # Analysen gebündelt in festen Zeitfenstern; ist eins gescheitert, wird stündlich nachgeholt.
         if calls:
             sleep(pause)
         research_status = research(cfg, store, analyzer, sleep=sleep)
+        if book is not None:
+            book.set_catch_up("analyse", bool(research_status.get("analyse_hinweis")))
 
     status = {
         "letzter_lauf": started,
@@ -129,6 +135,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "neue_bewertungen": added,
         "anbieter": getattr(analyzer, "provider", None),
         "modell_fehler": sorted(set(getattr(analyzer, "fehler", []) or [])),
+        "modell_fehler_text": (getattr(analyzer, "details", []) or [])[-4:],
         "ki_anfragen": getattr(analyzer, "requests", calls),
         "ki_kontingent": analyzer.quota.to_json() if hasattr(analyzer, "quota") else {},
         "hinweis": note,
@@ -168,6 +175,8 @@ def main(argv=None) -> int:
         f"Bewertungen: {status['neue_bewertungen']}, KI-Anfragen: {status['ki_anfragen']} ({status['anbieter']}). {status['hinweis']}"
     )
     print(f"Analysen: {status['analysen']}. {status['analyse_hinweis']}")
+    for line in status["modell_fehler"] + status["modell_fehler_text"]:
+        print("Gemini:", line)
     return 0
 
 
