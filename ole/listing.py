@@ -22,14 +22,33 @@ NASDAQ_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gec
 NASDAQ_IPO = "https://api.nasdaq.com/api/ipo/calendar?date={month}"
 
 
-def parse_sec_tickers(data) -> dict[str, dict]:
-    """Normalisierter Firmenname -> {name, ticker, boerse}. Verträgt beide Formate der SEC."""
-    rows = []
+def _sec_rows(data) -> list[dict]:
+    """Zeilen der SEC-Liste; verträgt beide Formate der SEC."""
     if isinstance(data, dict) and "data" in data:  # {"fields": [...], "data": [[cik, name, ticker, exchange], ...]}
         fields = data.get("fields") or ["cik", "name", "ticker", "exchange"]
-        rows = [dict(zip(fields, r)) for r in data["data"] if isinstance(r, list)]
-    elif isinstance(data, dict):  # {"0": {"cik_str":..., "ticker":..., "title":...}}
-        rows = [dict(r, name=r.get("title") or r.get("name")) for r in data.values() if isinstance(r, dict)]
+        return [dict(zip(fields, r)) for r in data["data"] if isinstance(r, list)]
+    if isinstance(data, dict):  # {"0": {"cik_str":..., "ticker":..., "title":...}}
+        return [dict(r, name=r.get("title") or r.get("name")) for r in data.values() if isinstance(r, dict)]
+    return []
+
+
+def sec_ticker_names(data) -> dict[str, str]:
+    """Börsenkürzel -> Firmenname aus ALLEN Zeilen der SEC-Liste (der Namens-Index unten verliert Kürzel, wenn sich
+    zwei Firmennamen gleich normalisieren). Bei mehreren Einträgen gewinnt der an einer echten Börse vor OTC."""
+    names: dict[str, tuple[bool, str]] = {}
+    for r in _sec_rows(data):
+        ticker, name = str(r.get("ticker") or "").strip().upper(), str(r.get("name") or "").strip()
+        if not ticker or not name:
+            continue
+        otc = str(r.get("exchange") or "").upper() in ("OTC", "")
+        if ticker not in names or (names[ticker][0] and not otc):
+            names[ticker] = (otc, name)
+    return {t: n for t, (_otc, n) in names.items()}
+
+
+def parse_sec_tickers(data) -> dict[str, dict]:
+    """Normalisierter Firmenname -> {name, ticker, boerse}. Verträgt beide Formate der SEC."""
+    rows = _sec_rows(data)
     index: dict[str, dict] = {}
     for r in rows:
         name, ticker = str(r.get("name") or ""), str(r.get("ticker") or "").upper()
@@ -93,11 +112,12 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
     if lcfg.get("sec_tickerliste", True):
         try:
             try:
-                index = parse_sec_tickers(_get(SEC_TICKERS, user_agent=ua, accept="application/json").json())
+                raw = _get(SEC_TICKERS, user_agent=ua, accept="application/json").json()
             except Exception:  # noqa: BLE001 – zweite Liste der SEC mit gleichem Inhalt versuchen
-                index = parse_sec_tickers(_get(SEC_TICKERS_FALLBACK, user_agent=ua, accept="application/json").json())
+                raw = _get(SEC_TICKERS_FALLBACK, user_agent=ua, accept="application/json").json()
+            index, names = parse_sec_tickers(raw), sec_ticker_names(raw)
             out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index,
-                          "tickers": sorted({v["ticker"] for v in index.values()})}
+                          "namen": names, "tickers": sorted(names)}
         except Exception as exc:  # noqa: BLE001
             out["sec"] = {"ok": False, "fehler": str(exc)[:150], "index": {}}
     if lcfg.get("nasdaq_ipo_kalender", True):

@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
-import shutil
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -133,8 +133,13 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
     analysen = load("analyses.json", {})
     register = load("firmen.json", {})  # Firmenregister: IPO-Belege, Frühwarn-Signal, zusammengeführte Namen
     firmen = firmen_kennzahlen(bewertungen, analysen)
+    page = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
+    # Version der Seite: Ein schon geöffnetes Dashboard lädt nur data.json nach. Passt die Version nicht mehr,
+    # lädt es sich einmal komplett neu, damit neue Funktionen auch ohne manuelles Neuladen ankommen.
+    version = hashlib.sha1(page.encode()).hexdigest()[:12]
     data = {
         "erstellt": now_iso(),
+        "app_version": version,
         "status": load("status.json", {}),
         "bewertungen": bewertungen,
         "analysen": analysen,
@@ -152,7 +157,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
                      for k, v in (register.get("firmen") or {}).items()},
     }
     (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    shutil.copy(ROOT / "web" / "index.html", out_dir / "index.html")
+    (out_dir / "index.html").write_text(page.replace("__APP_VERSION__", version), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("")
     return out_dir
 
