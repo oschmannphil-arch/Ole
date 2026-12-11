@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-11T22:55:39+00:00",
- "ende": "2026-12-11T22:56:25+00:00",
+ "letzter_lauf": "2026-12-11T22:59:38+00:00",
+ "ende": "2026-12-11T23:00:14+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 65,
- "uebersprungen": 23,
+ "neue_meldungen": 67,
+ "uebersprungen": 2,
  "verarbeitet": 0,
- "offen": 65,
+ "offen": 67,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -29,14 +29,14 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "65 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "67 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 25,
   "ohne_analyse": [
    "amd"
   ],
-  "aelteste_analyse_stunden": 10.9,
+  "aelteste_analyse_stunden": 11.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,7 +56,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "firmen": 7
  },
  "termine": {
@@ -88,7 +88,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 356,
+   "anzahl": 358,
    "fehler": ""
   },
   {
@@ -99,9 +99,9 @@
   },
   {
    "name": "usaspending",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "fehler": "Kredit: 400 Client Error: Bad Request for url: https://api.usaspending.gov/api/v2/search/spending_by_award/"
+   "fehler": ""
   },
   {
    "name": "federal_register",
