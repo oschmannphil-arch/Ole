@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-11T22:59:38+00:00",
- "ende": "2026-12-11T23:00:14+00:00",
+ "letzter_lauf": "2026-12-11T23:29:33+00:00",
+ "ende": "2026-12-11T23:30:28+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 67,
- "uebersprungen": 2,
+ "neue_meldungen": 71,
+ "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 67,
+ "offen": 71,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -29,14 +29,14 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "67 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "71 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 25,
   "ohne_analyse": [
    "amd"
   ],
-  "aelteste_analyse_stunden": 11.0,
+  "aelteste_analyse_stunden": 11.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -88,7 +88,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 358,
+   "anzahl": 356,
    "fehler": ""
   },
   {

@@ -547,91 +547,181 @@
     "datum": "2026-11-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Lu Lee-Chung (VP), 5.000 Aktien für 302.850 $",
     "acc": "0002114032-26-000002",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000211403226000002/xslF345X06/wk-form4_1795172790.xml",
-    "dokument": "xslF345X06/wk-form4_1795172790.xml"
+    "dokument": "xslF345X06/wk-form4_1795172790.xml",
+    "details": {
+     "insider": "Lu Lee-Chung",
+     "rolle": "VP",
+     "kauf_stueck": 5000,
+     "kauf_usd": 302850,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-11-18",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: BURNS URSULA M (Aufsichtsrat), 1.375 Aktien für 500.039 $",
     "acc": "0001046179-26-000803",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000803/xslF345X06/wk-form4_1794999834.xml",
-    "dokument": "xslF345X06/wk-form4_1794999834.xml"
+    "dokument": "xslF345X06/wk-form4_1794999834.xml",
+    "details": {
+     "insider": "BURNS URSULA M",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 1375,
+     "kauf_usd": 500039,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Wu Shien-Yang (SVP), 59 Aktien für 4.160 $",
     "acc": "0001046179-26-000794",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000794/xslF345X06/wk-form4_1794310898.xml",
-    "dokument": "xslF345X06/wk-form4_1794310898.xml"
+    "dokument": "xslF345X06/wk-form4_1794310898.xml",
+    "details": {
+     "insider": "Wu Shien-Yang",
+     "rolle": "SVP",
+     "kauf_stueck": 59,
+     "kauf_usd": 4160,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Yoo Chue-San (VP), 54 Aktien für 3.807 $",
     "acc": "0001046179-26-000793",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000793/xslF345X06/wk-form4_1794310890.xml",
-    "dokument": "xslF345X06/wk-form4_1794310890.xml"
+    "dokument": "xslF345X06/wk-form4_1794310890.xml",
+    "details": {
+     "insider": "Yoo Chue-San",
+     "rolle": "VP",
+     "kauf_stueck": 54,
+     "kauf_usd": 3807,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Yeap Choh Fei (SVP), 57 Aktien für 4.018 $",
     "acc": "0001046179-26-000792",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000792/xslF345X06/wk-form4_1794310883.xml",
-    "dokument": "xslF345X06/wk-form4_1794310883.xml"
+    "dokument": "xslF345X06/wk-form4_1794310883.xml",
+    "details": {
+     "insider": "Yeap Choh Fei",
+     "rolle": "SVP",
+     "kauf_stueck": 57,
+     "kauf_usd": 4018,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Zhang Kevin Xiaoqiang (SVP and Deputy Co-COO), 65 Aktien für 4.582 $",
     "acc": "0001046179-26-000791",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000791/xslF345X06/wk-form4_1794310876.xml",
-    "dokument": "xslF345X06/wk-form4_1794310876.xml"
+    "dokument": "xslF345X06/wk-form4_1794310876.xml",
+    "details": {
+     "insider": "Zhang Kevin Xiaoqiang",
+     "rolle": "SVP and Deputy Co-COO",
+     "kauf_stueck": 65,
+     "kauf_usd": 4582,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Wu Yi-Huang (VP), 41 Aktien für 2.890 $",
     "acc": "0001046179-26-000790",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000790/xslF345X06/wk-form4_1794310870.xml",
-    "dokument": "xslF345X06/wk-form4_1794310870.xml"
+    "dokument": "xslF345X06/wk-form4_1794310870.xml",
+    "details": {
+     "insider": "Wu Yi-Huang",
+     "rolle": "VP",
+     "kauf_stueck": 41,
+     "kauf_usd": 2890,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Yuan Lipen (VP), 43 Aktien für 3.032 $",
     "acc": "0001046179-26-000789",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000789/xslF345X06/wk-form4_1794310863.xml",
-    "dokument": "xslF345X06/wk-form4_1794310863.xml"
+    "dokument": "xslF345X06/wk-form4_1794310863.xml",
+    "details": {
+     "insider": "Yuan Lipen",
+     "rolle": "VP",
+     "kauf_stueck": 43,
+     "kauf_usd": 3032,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Tien Bor-Zen (VP), 49 Aktien für 3.454 $",
     "acc": "0001046179-26-000782",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000782/xslF345X06/wk-form4_1794310702.xml",
-    "dokument": "xslF345X06/wk-form4_1794310702.xml"
+    "dokument": "xslF345X06/wk-form4_1794310702.xml",
+    "details": {
+     "insider": "Tien Bor-Zen",
+     "rolle": "VP",
+     "kauf_stueck": 49,
+     "kauf_usd": 3454,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Lin Chris Horng-Dar (VP and CIO), 50 Aktien für 3.525 $",
     "acc": "0001046179-26-000781",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000781/xslF345X06/wk-form4_1794310695.xml",
-    "dokument": "xslF345X06/wk-form4_1794310695.xml"
+    "dokument": "xslF345X06/wk-form4_1794310695.xml",
+    "details": {
+     "insider": "Lin Chris Horng-Dar",
+     "rolle": "VP and CIO",
+     "kauf_stueck": 50,
+     "kauf_usd": 3525,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  },
@@ -643,10 +733,19 @@
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Rao Krishna (Chief Financial Officer), 830.000 Aktien für 75,2 Mio, $",
     "acc": "0002158002-26-000003",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215800226000003/xslF345X06/form4-12012026_091245.xml",
-    "dokument": "xslF345X06/form4-12012026_091245.xml"
+    "dokument": "xslF345X06/form4-12012026_091245.xml",
+    "details": {
+     "insider": "Rao Krishna",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 830000,
+     "verkauf_usd": 75198376
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-25",
@@ -661,37 +760,73 @@
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Narasimhan Vasant (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001997244-26-000005",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000199724426000005/xslF345X06/form4-11232026_101131.xml",
-    "dokument": "xslF345X06/form4-11232026_101131.xml"
+    "dokument": "xslF345X06/form4-11232026_101131.xml",
+    "details": {
+     "insider": "Narasimhan Vasant",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: LIDDELL CHRISTOPHER P (Aufsichtsrat), 60.240 Aktien für 5,0 Mio, $",
     "acc": "0001221820-26-000005",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000122182026000005/xslF345X06/form4-11232026_101110.xml",
-    "dokument": "xslF345X06/form4-11232026_101110.xml"
+    "dokument": "xslF345X06/form4-11232026_101110.xml",
+    "details": {
+     "insider": "LIDDELL CHRISTOPHER P",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 60240,
+     "kauf_usd": 4999920,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Amodei Daniela (President, Aufsichtsrat), 3.378.378 Aktien für 280,4 Mio, $",
     "acc": "0002158120-26-000003",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215812026000003/xslF345X06/form4-11232026_101148.xml",
-    "dokument": "xslF345X06/form4-11232026_101148.xml"
+    "dokument": "xslF345X06/form4-11232026_101148.xml",
+    "details": {
+     "insider": "Amodei Daniela",
+     "rolle": "President, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 3378378,
+     "verkauf_usd": 280405374
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Amodei Dario (Chief Executive Officer, Aufsichtsrat), 3.378.378 Aktien für 280,4 Mio, $",
     "acc": "0002157947-26-000004",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000215794726000004/xslF345X06/form4-11232026_101129.xml",
-    "dokument": "xslF345X06/form4-11232026_101129.xml"
+    "dokument": "xslF345X06/form4-11232026_101129.xml",
+    "details": {
+     "insider": "Amodei Dario",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 3378378,
+     "verkauf_usd": 280405374
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-19",
