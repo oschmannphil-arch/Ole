@@ -19,7 +19,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -37,7 +37,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -55,7 +55,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -73,7 +73,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -91,7 +91,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -109,7 +109,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -127,7 +127,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -145,7 +145,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -163,7 +163,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -181,7 +181,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -199,7 +199,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -217,7 +217,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -235,7 +235,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -253,7 +253,7 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -271,142 +271,277 @@
      "verkauf_stueck": 0,
      "verkauf_usd": 0
     },
-    "signal": "kauf"
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Lee Chun-Hsien (SVP), 55 Aktien für 3.858 $",
     "acc": "0001046179-26-000844",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000844/xslF345X06/wk-form4_1796816139.xml",
-    "dokument": "xslF345X06/wk-form4_1796816139.xml"
+    "dokument": "xslF345X06/wk-form4_1796816139.xml",
+    "details": {
+     "insider": "Lee Chun-Hsien",
+     "rolle": "SVP",
+     "kauf_stueck": 55,
+     "kauf_usd": 3858,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Hwang Yuan-Ko (VP), 43 Aktien für 3.016 $",
     "acc": "0001046179-26-000836",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000836/xslF345X06/wk-form4_1796816044.xml",
-    "dokument": "xslF345X06/wk-form4_1796816044.xml"
+    "dokument": "xslF345X06/wk-form4_1796816044.xml",
+    "details": {
+     "insider": "Hwang Yuan-Ko",
+     "rolle": "VP",
+     "kauf_stueck": 43,
+     "kauf_usd": 3016,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Huang Jen-Chau (SVP and CFO), 30 Aktien für 2.104 $",
     "acc": "0001046179-26-000835",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000835/xslF345X06/wk-form4_1796816037.xml",
-    "dokument": "xslF345X06/wk-form4_1796816037.xml"
+    "dokument": "xslF345X06/wk-form4_1796816037.xml",
+    "details": {
+     "insider": "Huang Jen-Chau",
+     "rolle": "SVP and CFO",
+     "kauf_stueck": 30,
+     "kauf_usd": 2104,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Hsu Kuo-Chin (VP), 58 Aktien für 4.068 $",
     "acc": "0001046179-26-000834",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000834/xslF345X06/wk-form4_1796816030.xml",
-    "dokument": "xslF345X06/wk-form4_1796816030.xml"
+    "dokument": "xslF345X06/wk-form4_1796816030.xml",
+    "details": {
+     "insider": "Hsu Kuo-Chin",
+     "rolle": "VP",
+     "kauf_stueck": 58,
+     "kauf_usd": 4068,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Hou Yung-Chin (SVP and Deputy Co-COO), 64 Aktien für 4.489 $",
     "acc": "0001046179-26-000833",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000833/xslF345X06/wk-form4_1796816023.xml",
-    "dokument": "xslF345X06/wk-form4_1796816023.xml"
+    "dokument": "xslF345X06/wk-form4_1796816023.xml",
+    "details": {
+     "insider": "Hou Yung-Chin",
+     "rolle": "SVP and Deputy Co-COO",
+     "kauf_stueck": 64,
+     "kauf_usd": 4489,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: He Jun (VP), 49 Aktien für 3.437 $",
     "acc": "0001046179-26-000832",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000832/xslF345X06/wk-form4_1796816016.xml",
-    "dokument": "xslF345X06/wk-form4_1796816016.xml"
+    "dokument": "xslF345X06/wk-form4_1796816016.xml",
+    "details": {
+     "insider": "He Jun",
+     "rolle": "VP",
+     "kauf_stueck": 49,
+     "kauf_usd": 3437,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Fang Shu-Hua (SVP and GC), 57 Aktien für 3.998 $",
     "acc": "0001046179-26-000831",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000831/xslF345X06/wk-form4_1796816008.xml",
-    "dokument": "xslF345X06/wk-form4_1796816008.xml"
+    "dokument": "xslF345X06/wk-form4_1796816008.xml",
+    "details": {
+     "insider": "Fang Shu-Hua",
+     "rolle": "SVP and GC",
+     "kauf_stueck": 57,
+     "kauf_usd": 3998,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chang Tzonz-Sheng (SVP), 55 Aktien für 3.858 $",
     "acc": "0001046179-26-000824",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000824/xslF345X06/wk-form4_1796815865.xml",
-    "dokument": "xslF345X06/wk-form4_1796815865.xml"
+    "dokument": "xslF345X06/wk-form4_1796815865.xml",
+    "details": {
+     "insider": "Chang Tzonz-Sheng",
+     "rolle": "SVP",
+     "kauf_stueck": 55,
+     "kauf_usd": 3858,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chen Chih-Ho (Controller), 33 Aktien für 2.315 $",
     "acc": "0001046179-26-000823",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000823/xslF345X06/wk-form4_1796815858.xml",
-    "dokument": "xslF345X06/wk-form4_1796815858.xml"
+    "dokument": "xslF345X06/wk-form4_1796815858.xml",
+    "details": {
+     "insider": "Chen Chih-Ho",
+     "rolle": "Controller",
+     "kauf_stueck": 33,
+     "kauf_usd": 2315,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chuang Juiping (VP), 51 Aktien für 3.577 $",
     "acc": "0001046179-26-000822",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000822/xslF345X06/wk-form4_1796815852.xml",
-    "dokument": "xslF345X06/wk-form4_1796815852.xml"
+    "dokument": "xslF345X06/wk-form4_1796815852.xml",
+    "details": {
+     "insider": "Chuang Juiping",
+     "rolle": "VP",
+     "kauf_stueck": 51,
+     "kauf_usd": 3577,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chen Pei-Hung (VP), 48 Aktien für 3.367 $",
     "acc": "0001046179-26-000821",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000821/xslF345X06/wk-form4_1796815845.xml",
-    "dokument": "xslF345X06/wk-form4_1796815845.xml"
+    "dokument": "xslF345X06/wk-form4_1796815845.xml",
+    "details": {
+     "insider": "Chen Pei-Hung",
+     "rolle": "VP",
+     "kauf_stueck": 48,
+     "kauf_usd": 3367,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Zhang Kevin Xiaoqiang (SVP and Deputy Co-COO), 64 Aktien für 4.489 $",
     "acc": "0002115263-26-000002",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000211526326000002/xslF345X06/wk-form4_1796815710.xml",
-    "dokument": "xslF345X06/wk-form4_1796815710.xml"
+    "dokument": "xslF345X06/wk-form4_1796815710.xml",
+    "details": {
+     "insider": "Zhang Kevin Xiaoqiang",
+     "rolle": "SVP and Deputy Co-COO",
+     "kauf_stueck": 64,
+     "kauf_usd": 4489,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chin Yung-Pei (EVP and Co-COO), 74 Aktien für 5.190 $",
     "acc": "0001046179-26-000816",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000816/xslF345X06/wk-form4_1796815680.xml",
-    "dokument": "xslF345X06/wk-form4_1796815680.xml"
+    "dokument": "xslF345X06/wk-form4_1796815680.xml",
+    "details": {
+     "insider": "Chin Yung-Pei",
+     "rolle": "EVP and Co-COO",
+     "kauf_stueck": 74,
+     "kauf_usd": 5190,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Cao Min (VP), 58 Aktien für 4.068 $",
     "acc": "0001046179-26-000815",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000815/xslF345X06/wk-form4_1796815433.xml",
-    "dokument": "xslF345X06/wk-form4_1796815433.xml"
+    "dokument": "xslF345X06/wk-form4_1796815433.xml",
+    "details": {
+     "insider": "Cao Min",
+     "rolle": "VP",
+     "kauf_stueck": 58,
+     "kauf_usd": 4068,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Chuang Tzu-Sou (VP), 50 Aktien für 3.507 $",
     "acc": "0001046179-26-000814",
     "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000814/xslF345X06/wk-form4_1796815185.xml",
-    "dokument": "xslF345X06/wk-form4_1796815185.xml"
+    "dokument": "xslF345X06/wk-form4_1796815185.xml",
+    "details": {
+     "insider": "Chuang Tzu-Sou",
+     "rolle": "VP",
+     "kauf_stueck": 50,
+     "kauf_usd": 3507,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-20",
