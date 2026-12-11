@@ -400,3 +400,88 @@ def test_registry_is_idempotent_across_runs(tmp_path):
     saved = Store(tmp_path)
     store.save({})
     assert Store(tmp_path).companies["firmen"].keys() == store.companies["firmen"].keys() and saved is not None
+
+
+# ---------- Ausfall des Nasdaq-Kalenders darf nie den Lauf stören ----------
+
+import pytest  # noqa: E402
+import requests  # noqa: E402
+
+
+class _Html:
+    status_code = 200
+
+    def json(self):
+        raise ValueError("Expecting value: line 1 column 1 (char 0)")  # HTML statt JSON
+
+
+def _http_403(url, **kw):
+    resp = requests.Response()
+    resp.status_code = 403
+    raise requests.HTTPError("403 Forbidden", response=resp)
+
+
+def _timeout(url, **kw):
+    raise requests.Timeout("timed out")
+
+
+@pytest.mark.parametrize("failure", [_http_403, lambda u, **k: _Html(), _timeout,
+                                     lambda u, **k: type("R", (), {"json": lambda s: {"data": "kaputt"}})()])
+def test_nasdaq_failure_modes_never_raise_and_are_reported(monkeypatch, failure):
+    monkeypatch.setattr(listing, "_get", failure)
+    out = listing.fetch_listings(CFG, NOW)
+    assert out["nasdaq"]["zeilen"] == [] and out["sec"]["index"] == {}
+    assert out["sec"]["ok"] is False
+    assert listing.calendar_result(out, CFG, NOW).count == 0
+
+
+@pytest.mark.parametrize("failure", [_http_403, lambda u, **k: _Html(), _timeout])
+def test_run_continues_with_other_sources_when_listings_fail(tmp_path, monkeypatch, failure):
+    monkeypatch.setattr(listing, "_get", failure)
+    monkeypatch.setattr(main, "_fetch_listings", lambda cfg, now: listing.fetch_listings(cfg, now))  # echter Abruf
+    rated = []
+
+    class An:
+        model = "fake"
+
+        def analyze(self, items):
+            rated.extend(i.id for i in items)
+            return []
+
+    ok_items = [sources.Item(id="n1", source="google_news", title="PsiQuantum raises $1B", text="", url="",
+                             published="2026-12-11T10:00:00+00:00")]
+    status = main.run(CFG, Store(tmp_path), An(), results=[sources.SourceResult("google_news", True, 1, "", ok_items)],
+                      now=NOW, sleep=lambda s: None, force=True,
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert rated == ["n1"] and status["neue_meldungen"] == 1
+    names = {q["name"]: q for q in status["quellen"]}
+    assert names["google_news"]["ok"] and names["nasdaq_ipo"]["ok"] is False and names["nasdaq_ipo"]["fehler"]
+
+
+def test_run_survives_listing_code_raising_unexpectedly(tmp_path, monkeypatch):
+    def boom(cfg, now):
+        raise RuntimeError("unerwartet")
+
+    monkeypatch.setattr(main, "_fetch_listings", boom)
+
+    class An:
+        model = "fake"
+
+        def analyze(self, items):
+            return []
+
+    status = main.run(CFG, Store(tmp_path), An(), results=[], now=NOW, sleep=lambda s: None,
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert status["quellen"][-1]["name"] == "nasdaq_ipo" and not status["quellen"][-1]["ok"]
+
+
+def test_nasdaq_timeout_stops_after_first_month(monkeypatch):
+    calls = []
+
+    def slow(url, **kw):
+        calls.append(url)
+        raise requests.Timeout("timed out")
+
+    monkeypatch.setattr(listing, "_get", slow)
+    listing.fetch_listings(dict(CFG, listen={"sec_tickerliste": False, "nasdaq_ipo_kalender": True}), NOW)
+    assert len(calls) == 1

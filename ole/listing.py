@@ -10,6 +10,8 @@ import os
 import re
 from datetime import datetime, timedelta
 
+import requests
+
 from .entities import canonical_key
 from .sources import DEFAULT_SEC_UA, Item, SourceResult, _get, keyword_match, make_id
 
@@ -108,6 +110,8 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
                 rows += parse_nasdaq_calendar(resp.json())
             except Exception as exc:  # noqa: BLE001
                 errors.append(f"{month}: {str(exc)[:80]}")
+                if isinstance(exc, (requests.Timeout, requests.ConnectionError)):
+                    break  # Server nicht erreichbar: nicht noch zweimal 30 Sekunden warten
         rows = list({(r["key"], r["status"], r["datum"]): r for r in rows}.values())
         out["nasdaq"] = {"ok": bool(rows) or not errors, "fehler": "; ".join(errors)[:200], "zeilen": rows}
     return out

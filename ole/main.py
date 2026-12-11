@@ -19,7 +19,7 @@ from . import entities, listing, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import dedupe_similar, fetch_all, prefilter, prioritize
+from .sources import SourceResult, dedupe_similar, fetch_all, prefilter, prioritize
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -81,8 +81,13 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     now = now or datetime.now(timezone.utc)
     results = list(results if results is not None else fetch_all(cfg))
     # Kostenlose Prüflisten (SEC-Tickerliste, Nasdaq-IPO-Kalender): für Status-Prüfung und als zusätzliche Quelle.
-    listings = listings if listings is not None else _fetch_listings(cfg, now)
-    calendar = listing.calendar_result(listings, cfg, now)
+    try:  # Prüflisten sind nur Zusatz: ein Ausfall (403, HTML statt JSON, Timeout, Programmfehler) stoppt nichts
+        listings = listings if listings is not None else _fetch_listings(cfg, now)
+        calendar = listing.calendar_result(listings, cfg, now)
+    except Exception as exc:  # noqa: BLE001
+        listings = {"sec": {"ok": False, "fehler": str(exc)[:150], "index": {}},
+                    "nasdaq": {"ok": False, "fehler": str(exc)[:150], "zeilen": []}}
+        calendar = SourceResult("nasdaq_ipo", False, 0, str(exc)[:150], [])
     if calendar is not None:
         results.append(calendar)
     new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])

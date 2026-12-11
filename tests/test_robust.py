@@ -262,3 +262,28 @@ def test_source_floor_keeps_status_right_even_if_model_is_vague():
     assert up["ereignis"] == "Börsengang erfolgt"
     fin = analyze.clean_assessment({"firma": "Foo", "ereignis": "Finanzierungsrunde", "eintrittswahrscheinlichkeit": 15}, sec, CFG, "m")
     assert fin["ereignis"] == "Finanzierungsrunde"
+
+
+def test_prefilter_does_not_drop_realistic_trump_and_white_house_posts():
+    f, now = CFG["filter"], NOW
+    mk = lambda i, src, t: item(i, src, title=t, text="", published="2026-12-11T10:00:00+00:00")  # noqa: E731
+    must_pass = [
+        mk("p1", "truth_social", "Intel is doing great, the United States now owns 10%. Big win for America!"),
+        mk("p2", "truth_social", "Just signed a deal with MP Materials. Rare earths are back in the USA."),
+        mk("p3", "truth_social", "$500 BILLION investment into the USA, many thousands of jobs. Thank you SoftBank!"),
+        mk("p4", "truth_social", "Stargate will build data centers all over Texas. Congratulations to Sam and Larry."),
+        mk("p5", "whitehouse", "Fact Sheet: President Donald J. Trump Unleashes American Nuclear Energy"),
+        mk("p6", "truth_social", "Westinghouse to build 10 large reactors, a great agreement."),
+        mk("p7", "truth_social", "Acme Robotics Inc. will invest heavily in Ohio. Congratulations!"),
+        mk("p8", "truth_social", "Nvidia chips will be sold with a 15% cut to the US. Tim Cook of Apple is coming to the Oval."),
+    ]
+    must_drop = [
+        mk("d1", "truth_social", "Happy Thanksgiving to ALL! Have a great day with your families."),
+        mk("d2", "truth_social", "Thank you to the great people of Pennsylvania! MAGA!"),
+        mk("d3", "whitehouse", "Nominations Sent to the Senate"),
+        mk("d4", "whitehouse", "Presidential Message on the Anniversary of Veterans Day"),
+        mk("d5", "truth_social", "Watch Fox News tonight at 9 PM. Should be a very good interview!"),
+    ]
+    keep, skipped = sources.prefilter(must_pass + must_drop, f, now)
+    assert {i.id for i in keep} == {i.id for i in must_pass}, [i.title for i in skipped if i in must_pass]
+    assert {i.id for i in skipped} == {i.id for i in must_drop}
