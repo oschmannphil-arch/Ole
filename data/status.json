@@ -1,37 +1,46 @@
 {
- "letzter_lauf": "2026-12-11T20:29:36+00:00",
- "ende": "2026-12-11T20:30:04+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 3,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 3,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-11T21:29:36+00:00",
+ "ende": "2026-12-11T21:30:59+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 15,
+ "uebersprungen": 1,
+ "verarbeitet": 15,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: Tageskontingent aufgebraucht (Limit 20/Tag)"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate- | Kontingent: GenerateRequestsPerDayPerProjectPerModel-FreeTier=20 | warten: 37742s"
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-11",
   "anfragen": {
-   "gemini-3.5-flash-lite": 3,
+   "gemini-3.5-flash-lite": 4,
    "gemini-4-hydrogen": 6
   },
-  "limits": {},
+  "limits": {
+   "gemini-4-hydrogen": 20
+  },
   "gesperrt": {
-   "google-suche": "2026-12-11T20:56+00:00"
+   "gemini-4-hydrogen": "2026-12-12T08:05+00:00"
   },
   "nachholen": {
    "analyse": false,
    "bewertung": false
-  }
+  },
+  "bewertung_fehler": 0
  },
- "hinweis": "3 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 23,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 8.5,
+  "firmen_mit_analyse_pflicht": 25,
+  "ohne_analyse": [
+   "amd"
+  ],
+  "aelteste_analyse_stunden": 9.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -72,7 +81,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 333,
+   "anzahl": 327,
    "fehler": ""
   },
   {
