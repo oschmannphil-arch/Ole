@@ -384,6 +384,11 @@ function analysisHtml(an) {
     <h3>Begründete Analyse <span class="verdict ${esc(an.urteil)}">${esc(an.urteil)}</span></h3>
     <div class="muted small">Stand ${fmtDate(an.analysiert_am)} · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}</div>
     ${an.aktueller_stand ? `<p>Aktueller Stand laut neuesten Meldungen: <b>${esc(an.aktueller_stand)}</b>${an.boersenkuerzel ? ` · Ticker <b>${esc(an.boersenkuerzel)}</b>` : ""}</p>` : ""}
+    ${an.faktencheck ? `<h4>Live-Faktencheck (Websuche vom ${fmtDay(an.analysiert_am)})</h4>
+      <p class="small" style="white-space:pre-line">${esc(an.faktencheck)}</p>
+      ${(an.web_quellen || []).length ? `<ul class="points small">${an.web_quellen.map((q) => { const u = safeUrl(q.url);
+        return u ? `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(q.titel || u)}</a></li>` : ""; }).join("")}</ul>` : ""}`
+      : an.websuche_fehler ? `<p class="muted small">Live-Faktencheck nicht möglich: ${esc(an.websuche_fehler)}</p>` : ""}
     <h4>Fazit</h4><p>${esc(an.fazit)}</p>
     <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
     ${lineChart(m.verlauf, own) ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100</div>${lineChart(m.verlauf, own)}` : ""}

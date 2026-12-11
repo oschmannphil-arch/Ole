@@ -39,10 +39,17 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
         if old:
             age = now - _ts(old["analysiert_am"])
             news_since = _ts(latest["bewertet_am"]) > _ts(old["analysiert_am"])
-            if age < timedelta(days=acfg["refresh_days"]) and not (news_since and age >= timedelta(days=1)):
+            stale = age >= timedelta(hours=acfg["refresh_hours"])
+            news = news_since and age >= timedelta(hours=acfg["min_hours_between"])
+            if not (stale or news):
                 continue
         due.append((key, rows))
-    due.sort(key=lambda kr: -kr[1][-1]["score"])
+    # Zuerst Firmen ohne Analyse, dann die mit der ältesten Analyse; bei Gleichstand der höhere Score
+    def order(kr):
+        old = analyses.get(kr[0])
+        return (old is not None, old["analysiert_am"] if old else "", -kr[1][-1]["score"])
+
+    due.sort(key=order)
     return due[: acfg["max_per_run"]]
 
 
@@ -99,7 +106,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     done, note = 0, ""
     for n, (key, rows) in enumerate(select_companies(store.assessments, store.analyses, acfg, now)):
         if n:
-            sleep(cfg["gemini"]["pause_seconds"])
+            sleep(getattr(analyzer, "pause_seconds", 0))
         latest = rows[-1]
         own = own_ticker(rows, store.analyses.get(key))
         report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))

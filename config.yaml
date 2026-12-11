@@ -1,17 +1,30 @@
 # Ole – Konfiguration
 # Alles hier kann ohne Code-Änderung angepasst werden.
 
-gemini:
-  # "auto" = neuestes stabiles Flash-Lite-Modell (größtes Gratis-Kontingent), wird bei Google abgefragt.
-  # Ein fester Name (z. B. gemini-2.5-flash-lite) wird genommen, wenn es ihn gibt.
-  # Kann auch über die Repo-Variable GEMINI_MODEL überschrieben werden.
-  model: auto
-  # Höchstens so viele Gemini-Anfragen pro Lauf (Gratis-Kontingent schonen).
+# Welche KI bewertet?
+llm:
+  # auto   = Claude Haiku, sobald das Secret ANTHROPIC_API_KEY gesetzt ist, sonst Gemini (gratis)
+  # gemini / claude = fest wählen (auch über die Repo-Variable LLM_PROVIDER)
+  provider: auto
+  # Höchstens so viele Bewertungs-Anfragen pro Lauf.
   max_calls_per_run: 8
   # So viele Meldungen werden in einer Anfrage gemeinsam bewertet.
   batch_size: 25
+
+gemini:
+  # "auto" = neuestes stabiles Flash-Lite-Modell (größtes Gratis-Kontingent), wird bei Google abgefragt.
+  # Kann auch über die Repo-Variable GEMINI_MODEL überschrieben werden.
+  model: auto
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
   pause_seconds: 6
+  # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).
+  web_search: true
+
+claude:
+  model: claude-haiku-5-5
+  effort: low              # günstigste Stufe
+  web_search: true         # Live-Faktencheck über die Claude-Websuche (10 $ pro 1.000 Suchen)
+  web_search_max_uses: 2   # höchstens so viele Suchen pro Analyse
 
 # Quellen. Jede Quelle meldet im Dashboard, ob sie funktioniert hat.
 sources:
@@ -93,8 +106,9 @@ weights:
 analysis:
   enabled: true
   min_score: 70        # nur Firmen ab diesem Score
-  max_per_run: 3       # höchstens so viele Analysen pro Lauf (je 1 Gemini-Anfrage)
-  refresh_days: 3      # Analyse spätestens nach so vielen Tagen erneuern
+  max_per_run: 4       # höchstens so viele Analysen pro Lauf (je 2 KI-Anfragen: Faktencheck + Analyse)
+  refresh_hours: 24    # jede Analyse ist höchstens so alt (nichts älter als einen Tag)
+  min_hours_between: 3 # bei neuen Meldungen frühestens nach so vielen Stunden erneut analysieren
   benchmark: QQQ       # Vergleichsindex (Nasdaq-100)
   # Börsennotierte Vergleichsfirmen je Sektor (zusätzlich zu denen, die Gemini vorschlägt)
   peers:

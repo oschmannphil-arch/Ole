@@ -27,6 +27,27 @@ def load_config(path: str | Path = ROOT / "config.yaml") -> dict:
         return yaml.safe_load(fh)
 
 
+def choose_provider(cfg: dict, env=os.environ) -> str:
+    provider = (env.get("LLM_PROVIDER") or cfg["llm"].get("provider") or "auto").strip().lower()
+    if provider == "auto":
+        provider = "claude" if env.get("ANTHROPIC_API_KEY") else "gemini"
+    return provider
+
+
+def make_analyzer(cfg: dict, env=os.environ):
+    provider = choose_provider(cfg, env)
+    if provider == "claude":
+        if not env.get("ANTHROPIC_API_KEY"):
+            raise RuntimeError("ANTHROPIC_API_KEY fehlt (Settings → Secrets → Actions).")
+        from .claude_llm import ClaudeAnalyzer
+
+        return ClaudeAnalyzer(cfg)
+    key = env.get("GEMINI_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY fehlt (Settings → Secrets → Actions).")
+    return GeminiAnalyzer(key, env.get("GEMINI_MODEL") or cfg["gemini"]["model"], cfg)
+
+
 def chunks(items: list, size: int):
     for i in range(0, len(items), size):
         yield items[i : i + size]
@@ -39,17 +60,18 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
     new_items = list({it.id: it for it in new_items}.values())
 
-    gcfg = cfg["gemini"]
+    lcfg = cfg["llm"]
+    pause = getattr(analyzer, "pause_seconds", 0)
     processed, added, calls, note, quota_gone = 0, 0, 0, "", False
     if analyzer is None:
         note = "Probelauf ohne Gemini"
     else:
-        for batch in chunks(new_items, gcfg["batch_size"]):
-            if calls >= gcfg["max_calls_per_run"]:
+        for batch in chunks(new_items, lcfg["batch_size"]):
+            if calls >= lcfg["max_calls_per_run"]:
                 note = "Anfragen-Limit pro Lauf erreicht – Rest folgt im nächsten Lauf"
                 break
             if calls:
-                sleep(gcfg["pause_seconds"])
+                sleep(pause)
             calls += 1
             try:
                 rows = analyzer.analyze(batch)
@@ -69,7 +91,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     if analyzer is not None and not quota_gone and cfg.get("analysis", {}).get("enabled") \
             and hasattr(analyzer, "analyze_company"):
         if calls:
-            sleep(gcfg["pause_seconds"])
+            sleep(pause)
         research_status = research(cfg, store, analyzer, sleep=sleep)
 
     status = {
@@ -80,7 +102,8 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "verarbeitet": processed,
         "offen": len(new_items) - processed,
         "neue_bewertungen": added,
-        "gemini_anfragen": calls,
+        "anbieter": getattr(analyzer, "provider", None),
+        "ki_anfragen": calls,
         "hinweis": note,
         **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
@@ -100,12 +123,11 @@ def main(argv=None) -> int:
     store = Store(args.data_dir)
     analyzer = None
     if not args.dry_run:
-        key = os.environ.get("GEMINI_API_KEY")
-        if not key:
-            print("GEMINI_API_KEY fehlt (im Repo unter Settings → Secrets → Actions anlegen).", file=sys.stderr)
+        try:
+            analyzer = make_analyzer(cfg)
+        except RuntimeError as exc:
+            print(exc, file=sys.stderr)
             return 1
-        model = os.environ.get("GEMINI_MODEL") or cfg["gemini"]["model"]
-        analyzer = GeminiAnalyzer(key, model, cfg)
 
     status = run(cfg, store, analyzer)
     for q in status["quellen"]:
@@ -113,7 +135,7 @@ def main(argv=None) -> int:
         print(f"[{mark}] {q['name']}: {q['anzahl']} Meldungen {q['fehler']}")
     print(
         f"Neu: {status['neue_meldungen']}, verarbeitet: {status['verarbeitet']}, "
-        f"Bewertungen: {status['neue_bewertungen']}, Gemini-Anfragen: {status['gemini_anfragen']}. {status['hinweis']}"
+        f"Bewertungen: {status['neue_bewertungen']}, KI-Anfragen: {status['ki_anfragen']} ({status['anbieter']}). {status['hinweis']}"
     )
     print(f"Analysen: {status['analysen']}. {status['analyse_hinweis']}")
     return 0

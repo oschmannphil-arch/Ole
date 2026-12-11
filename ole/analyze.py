@@ -231,9 +231,59 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
 - urteil: positiv, neutral oder negativ – bezogen auf das wirtschaftliche Potenzial und die aktuelle Lage.
 - aktueller_stand: Prüfe anhand der Schlagzeilen, ob sich der Stand seit der bisherigen Bewertung geändert hat
   (z. B. Börsengang inzwischen erfolgt). Die bisherige Bewertung kann veraltet oder falsch sein.
+- "faktencheck_websuche" ist eine Websuche von heute. Sie ist die aktuellste Quelle und hat Vorrang vor allem anderen
+  (auch vor der bisherigen Bewertung). Ist sie "nicht verfügbar", stütze dich auf die Schlagzeilen.
 - Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung.
 
 """
+
+FAKTENCHECK_PROMPT = """Heute ist der {heute}. Recherchiere per Websuche den AKTUELLEN Stand zu "{firma}"{ticker_hint}.
+Beantworte knapp in Stichpunkten auf Deutsch, jeweils mit Datum der Quelle:
+1. Ist die Firma börsennotiert? Wenn ja: seit wann, an welcher Börse, Börsenkürzel, Ausgabepreis und aktueller Kurs.
+   Wenn nein: Gibt es einen eingereichten IPO-Antrag oder konkrete IPO-Pläne (Zeitpunkt, Bewertung)?
+2. Die wichtigsten Neuigkeiten der letzten 14 Tage (Finanzierung, Aufträge, Staatsbeteiligung, Produkte, Probleme).
+3. Letzte bekannte Bewertung bzw. Marktkapitalisierung.
+Nur belegte Fakten aus der Suche, nichts aus dem Gedächtnis. Wenn du etwas nicht findest, schreib "nicht gefunden"."""
+
+
+def faktencheck_prompt(firma: str, ticker: str | None) -> str:
+    hint = f" (Börsenkürzel vermutlich {ticker})" if ticker else ""
+    return FAKTENCHECK_PROMPT.format(heute=today(), firma=firma, ticker_hint=hint)
+
+
+def analysis_system() -> str:
+    return ANALYSE_PROMPT + AKTUALITAET.format(heute=today())
+
+
+def finish_analysis(raw: dict) -> dict:
+    """Analyse-Antwort (egal von welchem Modell) säubern."""
+    try:
+        data = Analyse.model_validate(raw).model_dump()
+    except ValidationError:
+        data = {k: raw.get(k, [] if k in ("chancen", "risiken", "beobachten") else "") for k in Analyse.model_fields}
+    data["urteil"] = _pick(data.get("urteil", ""), URTEILE, "neutral")
+    data["aktueller_stand"] = _pick(data.get("aktueller_stand", ""), EVENT_TYPES, "")
+    ticker = str(data.get("boersenkuerzel") or "").strip().upper()
+    data["boersenkuerzel"] = ticker if valid_ticker(ticker) else ""
+    for k in ("chancen", "risiken", "beobachten"):
+        data[k] = [str(x).strip() for x in data.get(k) or [] if str(x).strip()][:5]
+    return data
+
+
+def map_results(text: str, items: list[Item], cfg: dict, model: str) -> list[dict]:
+    """Bewertungs-Antwort den Meldungen zuordnen und säubern."""
+    by_id = {it.id: it for it in items}
+    results = []
+    for raw in parse_response(text):
+        item = by_id.get(str(raw.get("item_id", "")).strip())
+        if item:
+            results.append(clean_assessment(raw, item, cfg, model))
+    return results
+
+
+def with_faktencheck(context: dict, text: str, quellen: list[dict], fehler: str) -> dict:
+    return dict(context, faktencheck_websuche=text.strip() or f"nicht verfügbar ({fehler or 'keine Ergebnisse'})",
+                faktencheck_quellen=[q["url"] for q in quellen][:8])
 
 
 class QuotaExhausted(Exception):
@@ -267,6 +317,8 @@ def pick_model(available: list[str], wanted: str) -> str:
 
 
 class GeminiAnalyzer:
+    provider = "gemini"
+
     def __init__(self, api_key: str, model: str, cfg: dict, client=None):
         if client is None:
             from google import genai
@@ -275,6 +327,8 @@ class GeminiAnalyzer:
         self.client = client
         self.model = model
         self.cfg = cfg
+        self.pause_seconds = cfg.get("gemini", {}).get("pause_seconds", 6)
+        self.web_search = cfg.get("gemini", {}).get("web_search", True)
         self._resolved = False
 
     def resolve_model(self) -> str:
@@ -320,29 +374,38 @@ class GeminiAnalyzer:
                 time.sleep(60)  # Minutenlimit: kurz warten, einmal neu versuchen
         return "{}"
 
-    def analyze_company(self, context: dict) -> dict:
-        """Begründete Analyse einer Firma aus Kursdaten, Mustervergleich und News."""
-        prompt = ANALYSE_PROMPT + AKTUALITAET.format(heute=today())
-        text = self._call(json.dumps(context, ensure_ascii=False, default=str), prompt, Analyse)
-        raw = json.loads(text)
+    def faktencheck(self, firma: str, ticker: str | None) -> tuple[str, list[dict], str]:
+        """Live-Recherche über die Google-Suche (Grounding). Scheitert sie, geht es ohne weiter."""
+        if not self.web_search:
+            return "", [], "Websuche ausgeschaltet"
+        from google.genai import types
+
         try:
-            data = Analyse.model_validate(raw).model_dump()
-        except ValidationError:
-            data = {k: raw.get(k, [] if k in ("chancen", "risiken", "beobachten") else "") for k in Analyse.model_fields}
-        data["urteil"] = _pick(data.get("urteil", ""), URTEILE, "neutral")
-        data["aktueller_stand"] = _pick(data.get("aktueller_stand", ""), EVENT_TYPES, "")
-        ticker = str(data.get("boersenkuerzel") or "").strip().upper()
-        data["boersenkuerzel"] = ticker if valid_ticker(ticker) else ""
-        for k in ("chancen", "risiken", "beobachten"):
-            data[k] = [str(x).strip() for x in data.get(k) or [] if str(x).strip()][:5]
-        return data
+            resp = self.client.models.generate_content(
+                model=self.resolve_model(),
+                contents=faktencheck_prompt(firma, ticker),
+                config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.2),
+            )
+            quellen = []
+            meta = resp.candidates[0].grounding_metadata if resp.candidates else None
+            for chunk in (getattr(meta, "grounding_chunks", None) or []):
+                web = getattr(chunk, "web", None)
+                if web and web.uri:
+                    quellen.append({"url": web.uri, "titel": web.title or web.uri})
+            return resp.text or "", quellen, ""
+        except Exception as exc:  # noqa: BLE001
+            return "", [], f"Google-Suche nicht verfügbar: {str(exc)[:150]}"
+
+    def analyze_company(self, context: dict) -> dict:
+        """Begründete Analyse: erst Live-Faktencheck, dann Auswertung aller Daten."""
+        firma = (context.get("firma") or {}).get("firma", "")
+        text, quellen, fehler = self.faktencheck(firma, (context.get("kurse") or {}).get("eigener_ticker"))
+        if text:
+            time.sleep(self.pause_seconds)
+        ctx = with_faktencheck(context, text, quellen, fehler)
+        data = finish_analysis(json.loads(self._call(json.dumps(ctx, ensure_ascii=False, default=str), analysis_system(), Analyse)))
+        return dict(data, faktencheck=text.strip(), web_quellen=quellen[:8], websuche_fehler=fehler)
 
     def analyze(self, items: list[Item]) -> list[dict]:
         text = self._call(render_items(items), system_prompt(self.cfg["sectors"]), Antwort)
-        by_id = {it.id: it for it in items}
-        results = []
-        for raw in parse_response(text):
-            item = by_id.get(str(raw.get("item_id", "")).strip())
-            if item:
-                results.append(clean_assessment(raw, item, self.cfg, self.model))
-        return results
+        return map_results(text, items, self.cfg, self.model)
