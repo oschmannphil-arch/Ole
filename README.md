@@ -58,6 +58,23 @@ eine ausführliche Analyse, sichtbar in der Detailansicht des Dashboards:
 
 Vergleichsfirmen: Gemini schlägt pro Meldung 2–4 vor, dazu kommen feste Listen je Sektor in `config.yaml`.
 
+## Firmenregister und Aktualität (ohne KI-Anfragen)
+
+Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
+
+- **Eine Firma, ein Eintrag:** „Exa“ und „Exa Labs“, „Open AI“ und „OpenAI“ werden zusammengeführt
+  (`ole/entities.py`; Sonderfälle unter `firmen_aliase` in `config.yaml`).
+- **IPO-Status gegen Belege prüfen:** SEC-Tickerliste, Nasdaq-IPO-Kalender (erfolgt / bevorstehend / beantragt /
+  zurückgezogen, inkl. Termin und Preisspanne) und Schlagzeilen („shares soar in debut“). Ein erfolgter Börsengang ist
+  „klebrig“: ein späterer, älterer Bericht macht ihn nicht rückgängig. Die neueste Bewertung wird korrigiert, das
+  Original steht in `ereignis_modell`.
+- **Frühwarn-Signal:** Neuheit, Erwähnungen und unabhängige Quellen der letzten 7 Tage, Aufstieg in der IPO-Leiter
+  (Gerücht → geplant → Antrag → erfolgt), Score-Trend, daraus `signal.staerke` (0-100). Dazu ein Sektor-Puls.
+- **Nichts veraltet unbemerkt:** `status.json` meldet in `frische`, welche Analysen älter als erlaubt oder noch offen sind;
+  überfällige IPO-Zeiträume und ruhende Gerüchte (45 Tage ohne Meldung) sind markiert; ausgefallene Quellen werden gezählt.
+- **Sparsam:** Alte Meldungen und themenfremde Posts (Truth Social, Weißes Haus) gehen gar nicht erst an die KI;
+  eine neue Analyse gibt es nur bei wesentlicher Änderung (andere Stufe, Score ±5, S-1/F-1, neues Börsenkürzel).
+
 ## KI: Gemini (gratis) oder Claude Haiku (günstig)
 
 | | Gemini | Claude Haiku 5.5 |
@@ -122,6 +139,9 @@ ole/analyze.py     Prompts, JSON-Schemas, Score – und die Gemini-Anbindung
 ole/claude_llm.py  Claude-Haiku-Anbindung (inkl. Websuche)
 ole/market.py      Kursdaten, Kennzahlen, ähnliche Muster, Entwicklung nach Börsengang
 ole/research.py    begründete Analyse: Auswahl der Firmen, Daten sammeln, Gemini
+ole/entities.py    Firmen unter verschiedenen Namen zusammenführen
+ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schlüssel)
+ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
 ole/main.py        ein Lauf von Anfang bis Ende
 ole/build_site.py  Dashboard bauen

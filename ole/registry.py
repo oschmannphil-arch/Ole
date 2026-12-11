@@ -10,6 +10,7 @@ Alles deterministisch (kein KI-Aufruf). Zwei Aufgaben:
 
 from __future__ import annotations
 
+import re
 from datetime import datetime, timedelta, timezone
 
 from . import entities
@@ -19,6 +20,7 @@ RANG = {"Sonstiges": 0, "Politik-Signal": 0, "Neugründung": 1, "Finanzierungsru
         "IPO-Gerücht": 2, "IPO geplant": 3, "IPO-Antrag": 4, "Börsengang erfolgt": 5}
 IPO_OFFEN = {"IPO-Gerücht", "IPO geplant", "IPO-Antrag"}
 ERFOLGT = "Börsengang erfolgt"
+RUHEND_TAGE = 45  # IPO-Gerücht/-Plan ohne neue Meldung so lange: im Dashboard als ruhend/veraltet kennzeichnen
 
 
 def _ts(iso: str) -> datetime:
@@ -29,16 +31,40 @@ def _ts(iso: str) -> datetime:
     return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
 
 
+MONATE = {}
+for _n, _names in enumerate(["jan januar january", "feb februar february", "mär märz mar march", "apr april", "mai may",
+                             "jun juni june", "jul juli july", "aug august", "sep sept september", "okt oct oktober october",
+                             "nov november", "dez dec dezember december"], 1):
+    for _name in _names.split():
+        MONATE[_name] = _n
+
+
+def period_end(text: str) -> str:
+    """Ende eines genannten Zeitraums als ISO-Datum: "Q2 2027" -> 2027-06-30, "H1 2027" -> 2027-06-30,
+    "Juni 2027" -> 2027-06-30, "2026" -> 2026-12-31. Nicht lesbar: leer."""
+    low = (text or "").lower()
+    year = re.search(r"\b(20\d\d)\b", low)
+    if not year:
+        return ""
+    y = int(year.group(1))
+    q = re.search(r"\bq([1-4])\b", low)
+    h = re.search(r"\bh([12])\b", low)
+    month = next((n for k, n in MONATE.items() if re.search(rf"\b{k}\b", low)), None)
+    m = 3 * int(q.group(1)) if q else 6 * int(h.group(1)) if h else month or 12
+    last = (datetime(y + (m == 12), m % 12 + 1, 1) - timedelta(days=1)).strftime("%Y-%m-%d")
+    return last
+
+
 def _mentions_company(title: str, key: str) -> bool:
     low = (title or "").lower()
-    return bool(key) and all(tok in low for tok in key.split())
+    return bool(key) and all(re.search(rf"\b{re.escape(tok)}\b", low) for tok in key.split())
 
 
 def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict | None:
     """Stärkster Beleg zu IPO/Börsennotierung aus den kostenlosen Listen: {"status", "quelle", "ticker", ...}."""
     best = None
     for r in (listings.get("nasdaq") or {}).get("zeilen", []):
-        if r["key"] != key and (not ticker or r["ticker"] != ticker or entities.compact(r["key"]) != entities.compact(key)):
+        if r["key"] != key and not (ticker and r["ticker"] == ticker):
             continue
         order = {"erfolgt": 3, "bevorstehend": 2, "beantragt": 1, "zurueckgezogen": 0}
         cur = {"status": r["status"], "quelle": "nasdaq_ipo_kalender", "ticker": r["ticker"], "datum": r["datum"],
@@ -52,6 +78,43 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict |
         return {"status": "erfolgt", "quelle": "sec_tickerliste", "ticker": hit["ticker"], "datum": "", "preis": "",
                 "boerse": hit.get("boerse", ""), "gefunden_als": hit["name"]}
     return best
+
+
+def ticker_known(ticker: str, listings: dict) -> bool | None:
+    """Gibt es das Börsenkürzel wirklich? True/False nur, wenn die SEC-Liste geladen ist und es ein US-Kürzel ist
+    (Kürzel mit Börsen-Endung wie ".HE" oder ".NS" kann sie nicht prüfen -> None)."""
+    sec = listings.get("sec") or {}
+    if not ticker:
+        return None
+    if any(r["ticker"] == ticker for r in (listings.get("nasdaq") or {}).get("zeilen", [])):
+        return True
+    if not sec.get("ok") or "." in ticker:
+        return None
+    all_tickers = sec.get("tickers") or [v["ticker"] for v in sec.get("index", {}).values()]
+    return ticker in set(all_tickers)
+
+
+def sector_pulse(firms: dict, assessments: list[dict], now: datetime) -> dict:
+    """Wie heiß ist ein Sektor? Anzahl Firmen, neue Firmen der letzten 7 Tage, Durchschnitts-Score, stärkste Firmen."""
+    sectors: dict[str, list[tuple[str, dict]]] = {}
+    latest = {}
+    for a in sorted(assessments, key=lambda r: r["bewertet_am"]):
+        if a.get("ereignis") != "Politik-Signal":
+            latest[a.get("firma_key") or a["firma"]] = a
+    for key, a in latest.items():
+        for sec in a.get("sektoren") or []:
+            sectors.setdefault(sec, []).append((key, firms[key]))
+    out = {}
+    for sec, items in sectors.items():
+        top = sorted(items, key=lambda kv: -kv[1]["signal"]["staerke"])[:3]
+        out[sec] = {
+            "firmen": len(items),
+            "neu_7d": sum(1 for _, f in items if now - _ts(f["erste_meldung"]) <= timedelta(days=7)),
+            "durchschnitt_score": round(sum(f["score"] for _, f in items) / len(items)),
+            "ipo_aktiv": sum(1 for _, f in items if f["status"] in IPO_OFFEN),
+            "staerkste": [{"key": k, "name": f["name"], "staerke": f["signal"]["staerke"]} for k, f in top],
+        }
+    return out
 
 
 def signal(rows: list[dict], now: datetime) -> dict:
@@ -147,11 +210,13 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
                 latest["boersenkuerzel"] = ticker
                 latest["ticker_ergaenzt"] = True
 
+        zeitraum = next((r["ipo_zeitraum"] for r in reversed(rows) if r.get("ipo_zeitraum")), "")
         aliases = sorted({r["firma"] for r in rows} - {name} | {a for r in rows for a in r.get("aliase") or []} - {name})[:8]
         registry["firmen"][key] = {
             "name": name,
             "aliase": aliases,
             "boersenkuerzel": ticker,
+            "ticker_belegt": ticker_known(ticker, listings),
             "boersennotiert": ipo.get("status") == "erfolgt" or bool(ticker and latest["ereignis"] == ERFOLGT),
             "score": latest["score"],
             "status": status,
@@ -159,7 +224,12 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             "status_stand": stamp,
             "status_geprueft_am": now.isoformat(timespec="seconds"),
             "ipo": ipo,
-            "ipo_zeitraum": next((r["ipo_zeitraum"] for r in reversed(rows) if r.get("ipo_zeitraum")), ""),
+            "ipo_zeitraum": zeitraum,
+            "ipo_zeitraum_bis": period_end(zeitraum),
+            "ipo_ueberfaellig": bool(period_end(zeitraum)) and period_end(zeitraum) < now.strftime("%Y-%m-%d")
+                                and ipo.get("status") != "erfolgt" and status != ERFOLGT,
+            "tage_seit_meldung": (now - _ts(latest["bewertet_am"])).days,
+            "ruhend": status in IPO_OFFEN and (now - _ts(latest["bewertet_am"])).days > RUHEND_TAGE,
             "bewertung_mrd_usd": next((r["bewertung_mrd_usd"] for r in reversed(rows) if r.get("bewertung_mrd_usd")), None),
             "finanzierung_mio_usd": next((r["finanzierung_mio_usd"] for r in reversed(rows) if r.get("finanzierung_mio_usd")), None),
             "erste_meldung": rows[0]["bewertet_am"],
@@ -167,6 +237,8 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             "meldungen": len(rows),
             "signal": signal(rows, now),
         }
+
+    registry["sektor_puls"] = sector_pulse(registry["firmen"], store.assessments, now)
 
     # Gesundheit der Quellen: wie oft in Folge ausgefallen?
     health_old = old.get("quellen_gesundheit") or {}

@@ -20,7 +20,7 @@ def row(firma, ereignis="IPO geplant", t="2026-12-10T10:00:00+00:00", score=80, 
     from ole.entities import canonical_key
     return {"firma": firma, "firma_key": canonical_key(firma), "ereignis": ereignis, "bewertet_am": t, "score": score,
             "titel": titel or f"{firma} news", "boersenkuerzel": ticker, "eintrittswahrscheinlichkeit": 60, "quelle": quelle,
-            "url": "https://x/" + firma, "aliase": [], **kw}
+            "url": "https://x/" + firma, "aliase": [], "sektoren": ["KI"], **kw}
 
 
 def build(tmp_path, rows, lst=None, analyses=None):
@@ -170,3 +170,45 @@ def test_run_writes_registry_and_status(tmp_path):
     assert store.assessments[0]["ereignis"] == "Börsengang erfolgt"
     assert (tmp_path / "firmen.json").exists() and status["listen"]["nasdaq"]["anzahl"] == 4
     assert status["frische"]["firmen_mit_analyse_pflicht"] == 0
+
+
+def test_period_end_parsing():
+    pe = registry.period_end
+    assert pe("Q2 2027") == "2027-06-30" and pe("H1 2027") == "2027-06-30" and pe("noch 2026") == "2026-12-31"
+    assert pe("Juni 2027") == "2027-06-30" and pe("early 2027") == "2027-12-31" and pe("bald") == "" and pe("") == ""
+    assert pe("Marktstart 2027") == "2027-12-31"  # "Markt" ist kein März
+    assert pe("Q4 2026") == "2026-12-31" and pe("February 2027") == "2027-02-28"
+
+
+def test_overdue_and_dormant_flags(tmp_path):
+    rows = [row("Late Co", "IPO geplant", ipo_zeitraum="Q3 2026"), row("Fresh Co", "IPO geplant", ipo_zeitraum="2027"),
+            row("Quiet Co", "IPO-Gerücht", t="2026-09-01T10:00:00+00:00")]
+    store = build(tmp_path, rows, {})
+    f = store.companies["firmen"]
+    assert f["late"]["ipo_ueberfaellig"] and not f["fresh"]["ipo_ueberfaellig"]
+    assert f["quiet"]["ruhend"] and not f["late"]["ruhend"] and f["quiet"]["tage_seit_meldung"] > 45
+
+
+def test_company_mention_needs_whole_words():
+    assert registry._mentions_company("Exa raises $50M", "exa") and not registry._mentions_company("Example Corp soars in debut", "exa")
+
+
+def test_ticker_check_against_sec_list(tmp_path):
+    lst = listings()
+    lst["sec"]["tickers"] = ["QNTM", "ORCL", "ORBT", "EXAC", "AI"]
+    assert registry.ticker_known("ORCL", lst) is True and registry.ticker_known("ZZZZ", lst) is False
+    assert registry.ticker_known("IQM.HE", lst) is None and registry.ticker_known("", lst) is None
+    assert registry.ticker_known("ZZZZ", {}) is None  # Liste nicht geladen: nicht behaupten
+    store = build(tmp_path, [row("Oracle", "Sonstiges", ticker="ORCL"), row("Phantom Co", "IPO geplant", ticker="ZZZZ")], lst)
+    assert store.companies["firmen"]["oracle"]["ticker_belegt"] is True
+    assert store.companies["firmen"]["phantom"]["ticker_belegt"] is False
+
+
+def test_sector_pulse(tmp_path):
+    rows = [row("A Quantum", score=90, sektoren=["Quantencomputing"]), row("B Quantum", "Finanzierungsrunde", score=70,
+            sektoren=["Quantencomputing"], t="2026-10-01T00:00:00+00:00"), row("C Grid", score=60, sektoren=["Energie"])]
+    store = build(tmp_path, rows, {})
+    p = store.companies["sektor_puls"]
+    assert p["Quantencomputing"]["firmen"] == 2 and p["Quantencomputing"]["neu_7d"] == 1
+    assert p["Quantencomputing"]["durchschnitt_score"] == 80 and p["Quantencomputing"]["ipo_aktiv"] == 1
+    assert p["Quantencomputing"]["staerkste"][0]["name"] == "A Quantum" and p["Energie"]["firmen"] == 1

@@ -88,7 +88,8 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
     if lcfg.get("sec_tickerliste", True):
         try:
             index = parse_sec_tickers(_get(SEC_TICKERS, user_agent=ua, accept="application/json").json())
-            out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index}
+            out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index,
+                          "tickers": sorted({v["ticker"] for v in index.values()})}
         except Exception as exc:  # noqa: BLE001
             out["sec"] = {"ok": False, "fehler": str(exc)[:150], "index": {}}
     if lcfg.get("nasdaq_ipo_kalender", True):

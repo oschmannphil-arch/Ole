@@ -136,3 +136,22 @@ def test_open_ai_spelling_merges_into_openai():
     rows = [row("OpenAI"), row("Open AI")]
     m = entities.resolve(rows, config_aliases=CFG["firmen_aliase"])
     assert m["open"] == m["openai"] == "openai"
+
+
+def test_catch_up_flag_is_cleared_when_nothing_is_open(tmp_path):
+    from ole import quota as qmod
+
+    class An:
+        model = "fake"
+
+        def __init__(self):
+            self.quota = qmod.QuotaBook({})
+
+        def analyze(self, items):
+            raise AssertionError("nichts zu bewerten")
+
+    an = An()
+    an.quota.set_catch_up("bewertung", True)
+    main.run(CFG, Store(tmp_path), an, results=[sources.SourceResult("google_news", True, 0, "", [])], now=NOW,
+             sleep=lambda s: None, research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert not an.quota.catch_up("bewertung")
