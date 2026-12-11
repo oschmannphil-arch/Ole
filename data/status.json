@@ -1,37 +1,39 @@
 {
- "letzter_lauf": "2026-12-11T12:29:25+00:00",
- "ende": "2026-12-11T12:31:58+00:00",
+ "letzter_lauf": "2026-12-11T12:34:07+00:00",
+ "ende": "2026-12-11T12:41:32+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 0,
- "verarbeitet": 0,
+ "neue_meldungen": 1,
+ "verarbeitet": 1,
  "offen": 0,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: Minutenlimit erreicht",
-  "gemini-4-hydrogen: Minutenlimit erreicht"
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': ",
-  "gemini-4-hydrogen: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': ",
-  "gemini-3.5-flash-lite: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': ",
-  "gemini-3.5-flash-lite: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': "
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 4,
+ "ki_anfragen": 9,
  "ki_kontingent": {
   "tag": "2026-12-11",
   "anfragen": {
-   "gemini-3.5-flash-lite": 1
+   "gemini-3.5-flash-lite": 2,
+   "gemini-4-hydrogen": 2
   },
   "limits": {},
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-11T13:34+00:00"
+  },
   "nachholen": {
-   "analyse": true
+   "analyse": false,
+   "bewertung": false
   }
  },
  "hinweis": "",
- "analysen": 0,
- "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später",
+ "analysen": 19,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -54,7 +56,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 220,
+   "anzahl": 221,
    "fehler": ""
   }
  ]
