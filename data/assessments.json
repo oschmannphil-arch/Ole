@@ -1594,5 +1594,78 @@
   "veroeffentlicht": "Thu, 10 Dec 2026 10:36:40 GMT",
   "bewertet_am": "2026-12-11T11:52:05+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c0d6981fba79c2f5",
+  "firma": "Nscale",
+  "firma_key": "nscale",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Nscale hat die Bauarbeiten für ein großes Rechenzentrum für Anthropic aufgrund von Liquiditätsproblemen vorübergehend gestoppt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 3,
+   "staat": 2
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Der enorme Bedarf an Rechenzentrumskapazitäten für generative KI treibt den Markt stark an, doch Lieferanten und Infrastrukturbetreiber kämpfen mit immensen Finanzierungsanforderungen. Ein Zahlungsengpass bei einem wichtigen Projekt verdeutlicht die Risiken hochverschuldeter Infrastruktur-Anbieter.",
+  "risiken": "Finanzielle Instabilität, Verzögerungen bei kritischen KI-Infrastrukturprojekten und hohe Abhängigkeit von wenigen Großkunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "SMCI"
+  ],
+  "quelle": "google_news",
+  "titel": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch - Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXo4WGZTcUltZWlqWmhxTXQ1c2wydWcxZjJSWTRLNGhQVDBLLXYyNVllazJya0ljTmtlcm04ZGVBQkhEdGNEb1pLYmZSWHlnVHk0bThrNkxfZmdvei03VVBPYmY2N01PZENGWlRqd0FHcGc3dEdmT3BYR2xkLTZEa0lHNTMwMVJIaXV0NTFyUklGOUlMenZCb2hEdnk2SFlHVWEwRmFKTDRBaDJhX2hOUndSZEU?oc=5",
+  "veroeffentlicht": "Wed, 09 Dec 2026 23:29:02 GMT",
+  "bewertet_am": "2026-12-11T11:59:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4b9978a7a290450e",
+  "firma": "Deepseek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Deepseek plant angeblich einen Börsengang im Februar und strebt dabei eine Bewertung von 250 Milliarden US-Dollar an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Als Vorreiter bei hocheffizienten KI-Modellen generiert das Unternehmen enorme Aufmerksamkeit und steuert auf eine gigantische Bewertung zu. Ein IPO dieser Größe würde den Technologie- und KI-Sektor stark beeinflussen.",
+  "risiken": "Geopolitische Spannungen, regulatorische Hürden für chinesische Tech-Firmen und extrem hohe Erwartungen an die finanzielle Leistungsfähigkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "quelle": "google_news",
+  "titel": "Deepseek Targets $250B Valuation In Planned February IPO Filing - MENAFN.com",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVFBZc1VzOXppeWdUam1NZ0g4SThQcm5WRTg0ZEEza3kteEVVREVGeGhPMjFocWx0Vk94cW1QTHliZTdVSHVQMktlYXlFMHk0Qk9ONXQyd1BJOVZVY1laMDNfUTUyMkp2LVRCRjJSVEtvZ3hiSVhGSWlzd1daMlV1T2pqMVFhN0dJM3U5aTBaNzUyTFo1OEo4?oc=5",
+  "veroeffentlicht": "Thu, 10 Dec 2026 11:30:12 GMT",
+  "bewertet_am": "2026-12-11T11:59:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
