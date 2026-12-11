@@ -3,7 +3,12 @@ name: monitor
 on:
   schedule:
     - cron: "29 * * * *"   # stündlich (GitHub startet geplante Läufe manchmal etwas später)
-  workflow_dispatch:         # manuell: Actions → monitor → Run workflow
+  workflow_dispatch:         # stündlich über cron-job.org; manuell: Actions → monitor → Run workflow
+    inputs:
+      sofort:
+        description: "Sofort bewerten und analysieren (kostet zusätzliche Gemini-Anfragen)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["web/**", "ole/build_site.py", "config.yaml"]   # Dashboard-Änderungen sofort veröffentlichen
@@ -20,9 +25,13 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
+      # Den aktuellen Stand des Branches holen (nicht den Commit vom Auslösezeitpunkt): ein Lauf, der hinter
+      # einem anderen gewartet hat, arbeitet sonst mit veralteten Daten und überschreibt dessen Ergebnisse.
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v6
         with:
@@ -39,6 +48,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || secrets.SEC_USER_AGENT }}
+          OLE_SOFORT: ${{ inputs.sofort }}
         run: python -m ole.main
 
       - name: Daten speichern

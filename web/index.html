@@ -772,6 +772,7 @@ document.addEventListener("pointermove", (e) => {
 });
 document.addEventListener("pointerdown", (e) => {
   const el = e.target.closest && e.target.closest(".chart");
+  document.querySelectorAll(".chart .tip:not([hidden])").forEach((t) => { if (t.parentElement !== el) chartLeave(t.parentElement); });
   if (el) chartHover(el, e.clientX);
 });
 
@@ -1049,6 +1050,7 @@ function wireWatchTools() {
 
 let lastFocus = null;
 function openDetail(a, history) {
+  CHARTS.length = 0;  // nur die geöffnete Detailansicht zeigt Kursgrafiken
   const key = a.firma_key || a.firma;
   const c = COMPANIES.find((x) => x.key === key);
   const isPolicy = a.ereignis === "Politik-Signal";
@@ -1135,7 +1137,7 @@ function closeDetail() {
 }
 function openFromHash() {
   const m = location.hash.match(/^#f=(.+)$/);
-  if (m) { try { openCompany(decodeURIComponent(m[1])); } catch { /* kaputter Link */ } }
+  if (m) { try { const k = decodeURIComponent(m[1]); openCompany(((DATA && DATA.zuordnung) || {})[k] || k); } catch { /* kaputter Link */ } }
 }
 window.addEventListener("popstate", () => { if (location.hash.startsWith("#f=")) openFromHash(); else hideDetail(); });
 $("#overlay").onclick = closeDetail;

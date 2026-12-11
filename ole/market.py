@@ -68,7 +68,7 @@ class PriceCache:
         for fetch in self.fetchers:
             try:
                 s = clean_series(fetch(ticker))
-                if len(s) >= 30:
+                if len(s) >= 5:  # auch frische Börsengänge (wenige Handelstage) auswerten
                     series = s
                     break
                 errs.append(f"{fetch.__name__}: zu wenig Daten")

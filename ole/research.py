@@ -149,8 +149,10 @@ def _store_analysis(store, key: str, rows: list[dict], analysis: dict, own: str 
 
 
 def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
-                 news_fetcher=fetch_company_news, sleep=time.sleep) -> dict:
+                 news_fetcher=fetch_company_news, sleep=time.sleep, clock=time.monotonic) -> dict:
     acfg = cfg["analysis"]
+    # Zeitbudget: der Lauf muss vor dem Job-Limit von GitHub seine Daten speichern. Was nicht passt, folgt im nächsten Lauf.
+    deadline = clock() + float(acfg.get("max_minuten", 12)) * 60
     cache = cache or PriceCache()
     now = datetime.now(timezone.utc)
     if hasattr(analyzer, "usable") and not analyzer.usable():  # Kontingent schon weg: nichts vorbereiten
@@ -162,6 +164,8 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     jobs = []
     firms = (getattr(store, "companies", None) or {}).get("firmen", {})
     for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
+        if clock() > deadline:
+            break
         own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
                                                          .get(key) or {}).get("boersenkuerzel", ""))
         try:
@@ -180,6 +184,9 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     done, note = 0, ""
     for n in range(0, len(jobs), batch):
         group = jobs[n : n + batch]
+        if clock() > deadline:
+            note = "Zeitbudget des Laufs erreicht – restliche Analysen folgen im nächsten Lauf"
+            break
         if n:
             sleep(getattr(analyzer, "pause_seconds", 0))
         try:
