@@ -316,63 +316,118 @@ def pick_model(available: list[str], wanted: str) -> str:
     return wanted
 
 
+def model_chain(preferred: list[str], available: list[str] | None) -> list[str]:
+    """Reihenfolge der Modelle: die gewünschten (sofern vorhanden), "auto" = neuestes stabiles Flash-Lite."""
+    names = [n.removeprefix("models/") for n in available] if available else None
+    chain = []
+    for want in preferred:
+        if want == "auto":
+            if names is None:
+                continue  # ohne Modell-Liste lässt sich "auto" nicht auflösen
+            want = pick_model(names, "auto")
+            if want == "auto":
+                continue
+        elif names is not None and want not in names:
+            continue
+        if want not in chain:
+            chain.append(want)
+    return chain or [m for m in preferred if m != "auto"] or ["gemini-4-hydrogen"]
+
+
 class GeminiAnalyzer:
+    """Gemini mit Ausweich-Kette: zuerst das neueste Gratis-Modell (Gemini 4 Hydrogen), bei Überlastung
+    oder aufgebrauchtem Kontingent automatisch das nächste (Flash-Lite)."""
+
     provider = "gemini"
 
-    def __init__(self, api_key: str, model: str, cfg: dict, client=None):
+    def __init__(self, api_key: str, models, cfg: dict, client=None):
         if client is None:
             from google import genai
 
             client = genai.Client(api_key=api_key)
         self.client = client
-        self.model = model
         self.cfg = cfg
-        self.pause_seconds = cfg.get("gemini", {}).get("pause_seconds", 6)
-        self.web_search = cfg.get("gemini", {}).get("web_search", True)
-        self._resolved = False
+        gcfg = cfg.get("gemini", {})
+        self.preferred = [models] if isinstance(models, str) else list(models)
+        self.model = self.preferred[0]
+        self.pause_seconds = gcfg.get("pause_seconds", 6)
+        self.web_search = gcfg.get("web_search", True)
+        self.retry_wait = gcfg.get("retry_seconds", 20)
+        self.chain: list[str] | None = None
+        self.exhausted: set[str] = set()  # Modelle, deren Kontingent in diesem Lauf aufgebraucht ist
+        self.fehler: list[str] = []
+
+    def resolve_chain(self) -> list[str]:
+        """Fragt einmal pro Lauf bei Google ab, welche Modelle es gibt (Modellnamen ändern sich oft)."""
+        if self.chain is None:
+            try:
+                available = [m.name for m in self.client.models.list()
+                             if not m.supported_actions or "generateContent" in m.supported_actions]
+            except Exception:  # noqa: BLE001
+                available = None
+            self.chain = model_chain(self.preferred, available)
+            self.model = self.chain[0]
+        return self.chain
 
     def resolve_model(self) -> str:
-        """Fragt bei Google ab, welche Modelle es gibt, und wählt ein passendes (Modellnamen ändern sich oft)."""
-        if not self._resolved:
-            self._resolved = True
-            try:
-                available = [
-                    m.name for m in self.client.models.list()
-                    if not m.supported_actions or "generateContent" in m.supported_actions
-                ]
-                self.model = pick_model(available, self.model)
-            except Exception:  # noqa: BLE001 – dann eben mit dem konfigurierten Namen versuchen
-                pass
-        return self.model
+        return self.resolve_chain()[0]
 
-    def _generate(self, contents: str, system: str, schema) -> str:
-        from google.genai import types
-
-        response = self.client.models.generate_content(
-            model=self.resolve_model(),
-            contents=contents,
-            config=types.GenerateContentConfig(
-                system_instruction=system,
-                response_mime_type="application/json",
-                response_schema=schema,
-                temperature=0.2,
-            ),
-        )
-        return response.text or "{}"
-
-    def _call(self, contents: str, system: str, schema) -> str:
+    def _with_fallback(self, request):
+        """Führt request(model) mit dem ersten verfügbaren Modell aus. 503 = kurz warten und nochmal,
+        429/404 = nächstes Modell. Sind alle Kontingente weg: QuotaExhausted."""
         from google.genai import errors
 
-        for attempt in range(2):
-            try:
-                return self._generate(contents, system, schema)
-            except errors.ClientError as exc:
-                if exc.code != 429:
+        last = None
+        for model in self.resolve_chain():
+            if model in self.exhausted:
+                continue
+            for attempt in range(3):
+                try:
+                    result = request(model)
+                    self.model = model
+                    return result
+                except errors.ServerError as exc:  # 500/503: überlastet
+                    last = exc
+                    if attempt < 2:
+                        time.sleep(self.retry_wait * (attempt + 1))
+                        continue
+                    self.fehler.append(f"{model}: überlastet")
+                    break
+                except errors.ClientError as exc:
+                    last = exc
+                    if exc.code == 429:
+                        if "day" not in str(exc).lower() and attempt == 0:
+                            time.sleep(60)  # Minutenlimit: warten, einmal neu versuchen
+                            continue
+                        self.exhausted.add(model)
+                        self.fehler.append(f"{model}: Kontingent aufgebraucht")
+                        break
+                    if exc.code in (403, 404):  # Modell (nicht mehr) verfügbar
+                        self.exhausted.add(model)
+                        self.fehler.append(f"{model}: nicht verfügbar")
+                        break
                     raise
-                if attempt == 1 or "day" in str(exc).lower():
-                    raise QuotaExhausted(str(exc)) from exc
-                time.sleep(60)  # Minutenlimit: kurz warten, einmal neu versuchen
-        return "{}"
+        if all(m in self.exhausted for m in self.resolve_chain()):
+            raise QuotaExhausted(str(last))
+        raise RuntimeError(f"Alle Gemini-Modelle überlastet: {last}")
+
+    def _call(self, contents: str, system: str, schema) -> str:
+        from google.genai import types
+
+        def request(model):
+            response = self.client.models.generate_content(
+                model=model,
+                contents=contents,
+                config=types.GenerateContentConfig(
+                    system_instruction=system,
+                    response_mime_type="application/json",
+                    response_schema=schema,
+                    temperature=0.2,
+                ),
+            )
+            return response.text or "{}"
+
+        return self._with_fallback(request)
 
     def faktencheck(self, firma: str, ticker: str | None) -> tuple[str, list[dict], str]:
         """Live-Recherche über die Google-Suche (Grounding). Scheitert sie, geht es ohne weiter."""
@@ -380,9 +435,9 @@ class GeminiAnalyzer:
             return "", [], "Websuche ausgeschaltet"
         from google.genai import types
 
-        try:
+        def request(model):
             resp = self.client.models.generate_content(
-                model=self.resolve_model(),
+                model=model,
                 contents=faktencheck_prompt(firma, ticker),
                 config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.2),
             )
@@ -392,7 +447,13 @@ class GeminiAnalyzer:
                 web = getattr(chunk, "web", None)
                 if web and web.uri:
                     quellen.append({"url": web.uri, "titel": web.title or web.uri})
-            return resp.text or "", quellen, ""
+            return resp.text or "", quellen
+
+        try:
+            text, quellen = self._with_fallback(request)
+            return text, quellen, ""
+        except QuotaExhausted:
+            raise
         except Exception as exc:  # noqa: BLE001
             return "", [], f"Google-Suche nicht verfügbar: {str(exc)[:150]}"
 

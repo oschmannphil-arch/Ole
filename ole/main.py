@@ -45,7 +45,10 @@ def make_analyzer(cfg: dict, env=os.environ):
     key = env.get("GEMINI_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY fehlt (Settings → Secrets → Actions).")
-    return GeminiAnalyzer(key, env.get("GEMINI_MODEL") or cfg["gemini"]["model"], cfg)
+    models = list(cfg["gemini"]["models"])
+    if env.get("GEMINI_MODEL"):
+        models.insert(0, env["GEMINI_MODEL"])
+    return GeminiAnalyzer(key, models, cfg)
 
 
 def chunks(items: list, size: int):
@@ -103,6 +106,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "offen": len(new_items) - processed,
         "neue_bewertungen": added,
         "anbieter": getattr(analyzer, "provider", None),
+        "modell_fehler": sorted(set(getattr(analyzer, "fehler", []) or [])),
         "ki_anfragen": calls,
         "hinweis": note,
         **research_status,

@@ -12,9 +12,12 @@ llm:
   batch_size: 25
 
 gemini:
-  # "auto" = neuestes stabiles Flash-Lite-Modell (größtes Gratis-Kontingent), wird bei Google abgefragt.
-  # Kann auch über die Repo-Variable GEMINI_MODEL überschrieben werden.
-  model: auto
+  # Modelle in dieser Reihenfolge: zuerst Gemini 4 Hydrogen (neuestes Modell mit Gratis-Kontingent),
+  # bei Überlastung oder aufgebrauchtem Kontingent automatisch weiter zum nächsten.
+  # "auto" = neuestes stabiles Flash-Lite (größtes Gratis-Kontingent), wird bei Google abgefragt.
+  # Carbon, Argon und Neon sind kostenpflichtig. Die Repo-Variable GEMINI_MODEL stellt ein Modell an den Anfang.
+  models: [gemini-4-hydrogen, auto]
+  retry_seconds: 20   # Wartezeit bei Überlastung (503), dann zweiter und dritter Versuch
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
   pause_seconds: 6
   # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).
