@@ -683,6 +683,16 @@ function sparkline(history) {
     ${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="3" fill="#4cc38a"/>`).join("")}</svg>`;
 }
 
+// Stärkstes und schwächstes Kriterium: zeigt, woher das Potenzial kommt und wo die Lücke liegt.
+function driversHtml(a) {
+  const ks = Object.entries(DATA.kriterien || {}).filter(([k]) => typeof a.kriterien?.[k] === "number");
+  if (ks.length < 2) return "";
+  const sorted = [...ks].sort((x, y) => a.kriterien[y[0]] - a.kriterien[x[0]]);
+  const best = sorted[0], worst = sorted[sorted.length - 1];
+  if (a.kriterien[best[0]] === a.kriterien[worst[0]]) return "";
+  return `<p class="small muted">Stärkster Treiber: <b class="pos">${esc(best[1])} (${a.kriterien[best[0]]})</b> · ${a.kriterien[worst[0]] <= 6 ? `Größte Lücke: <b class="neg">${esc(worst[1])} (${a.kriterien[worst[0]]})</b>` : "keine klare Schwäche"}</p>`;
+}
+
 let lastFocus = null;
 function openDetail(a, history) {
   const key = a.firma_key || a.firma;
@@ -721,7 +731,7 @@ function openDetail(a, history) {
     <h4>Was ist passiert?</h4><p>${esc(a.zusammenfassung)}</p>
     <h4>Begründung</h4><p>${esc(a.begruendung)}</p>
     <h4>Risiken</h4><p>${esc(a.risiken)}</p>
-    <h4>Kriterien (0–10)</h4>${crit}
+    <h4>Kriterien (0–10)</h4>${crit}${driversHtml(a)}
     ${history.length > 1 ? `<h4>Score-Verlauf</h4>${sparkline(history)}` : ""}
     <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
     ${analysisHtml((DATA.analysen || {})[key])}`;
