@@ -121,7 +121,7 @@ sources:
     tage: 7                 # Vergaben mit Buchung in den letzten 7 Tagen ...
     neu_tage: 30            # ... deren Laufzeit vor höchstens 30 Tagen begonnen hat (alte Großverträge ausblenden)
     mindestbetrag: 10000000 # ab 10 Mio. $
-    arten: [Auftrag, Förderung, Kredit]
+    arten: [Auftrag, Förderung]
     begriffe:
       - quantum
       - artificial intelligence

@@ -14,11 +14,11 @@ import requests
 from .sources import BROWSER_UA, TIMEOUT, Item, SourceResult, keyword_regex, make_id
 
 USASPENDING = "https://api.usaspending.gov/api/v2/search/spending_by_award/"
-# USAspending erlaubt pro Anfrage nur Arten aus EINER Gruppe.
+# USAspending erlaubt pro Anfrage nur Arten aus EINER Gruppe. Kredite haben andere Felder (kein "Award Amount") und
+# werden darum nicht abgefragt; große DOE-Kredite kommen über Federal Register und Nachrichten.
 AWARD_GROUPS = {
     "Auftrag": ["A", "B", "C", "D"],
     "Förderung": ["02", "03", "04", "05"],
-    "Kredit": ["07", "08"],
 }
 AWARD_FIELDS = ["Award ID", "Recipient Name", "Award Amount", "Description", "Awarding Agency", "Awarding Sub Agency",
                 "Start Date", "generated_internal_id"]
