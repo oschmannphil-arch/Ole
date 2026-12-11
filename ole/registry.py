@@ -150,6 +150,11 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             a.pop("status_quelle", None)
             if a.pop("ticker_ergaenzt", False):
                 a["boersenkuerzel"] = ""
+    for an in store.analyses.values():
+        if "aktueller_stand_modell" in an:
+            an["aktueller_stand"] = an.pop("aktueller_stand_modell")
+            if an.pop("ticker_ergaenzt", False):
+                an["boersenkuerzel"] = ""
     mapping = entities.apply(store, cfg.get("firmen_aliase"), known=old.get("zuordnung"))
     registry["zuordnung"] = {**(old.get("zuordnung") or {}), **mapping}
 
@@ -212,6 +217,14 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
                 latest["ticker_ergaenzt"] = True
 
         zeitraum = next((r["ipo_zeitraum"] for r in reversed(rows) if r.get("ipo_zeitraum")), "")
+        if status == ERFOLGT and analysis and quelle not in ("analyse", "bewertung"):
+            # Auch die Analyse zeigt den belegten Stand (das Dashboard bevorzugt aktueller_stand der Analyse)
+            if analysis.get("aktueller_stand") != ERFOLGT:
+                analysis["aktueller_stand_modell"] = analysis.get("aktueller_stand", "")
+                analysis["aktueller_stand"] = ERFOLGT
+            if ticker and not analysis.get("boersenkuerzel"):
+                analysis["boersenkuerzel"] = ticker
+                analysis["ticker_ergaenzt"] = True
         aliases = sorted({r["firma"] for r in rows} - {name} | {a for r in rows for a in r.get("aliase") or []} - {name})[:8]
         registry["firmen"][key] = {
             "name": name,

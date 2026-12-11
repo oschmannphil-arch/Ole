@@ -14,6 +14,7 @@ from .entities import canonical_key
 from .sources import DEFAULT_SEC_UA, Item, SourceResult, _get, keyword_match, make_id
 
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers_exchange.json"
+SEC_TICKERS_FALLBACK = "https://www.sec.gov/files/company_tickers.json"  # ohne Börsenangabe
 # Die öffentliche Nasdaq-Schnittstelle antwortet nur auf browserähnliche Anfragen.
 NASDAQ_UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 NASDAQ_IPO = "https://api.nasdaq.com/api/ipo/calendar?date={month}"
@@ -89,7 +90,10 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
     out = {"sec": {"ok": False, "fehler": "aus", "index": {}}, "nasdaq": {"ok": False, "fehler": "aus", "zeilen": []}}
     if lcfg.get("sec_tickerliste", True):
         try:
-            index = parse_sec_tickers(_get(SEC_TICKERS, user_agent=ua, accept="application/json").json())
+            try:
+                index = parse_sec_tickers(_get(SEC_TICKERS, user_agent=ua, accept="application/json").json())
+            except Exception:  # noqa: BLE001 – zweite Liste der SEC mit gleichem Inhalt versuchen
+                index = parse_sec_tickers(_get(SEC_TICKERS_FALLBACK, user_agent=ua, accept="application/json").json())
             out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index,
                           "tickers": sorted({v["ticker"] for v in index.values()})}
         except Exception as exc:  # noqa: BLE001
