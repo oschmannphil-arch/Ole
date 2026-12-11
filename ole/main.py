@@ -19,7 +19,7 @@ from . import entities, listing, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import fetch_all, prefilter, prioritize
+from .sources import dedupe_similar, fetch_all, prefilter, prioritize
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,6 +90,8 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     new_items = list({it.id: it for it in new_items}.values())
     # Altes und Irrelevantes gar nicht erst der KI zeigen (spart Anfragen), aber als gesehen merken.
     new_items, skipped = prefilter(new_items, cfg.get("filter") or {}, now)
+    new_items, doubles = dedupe_similar(new_items)
+    skipped = skipped + doubles
     if analyzer is not None:
         store.mark_seen(it.id for it in skipped)
 
