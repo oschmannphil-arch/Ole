@@ -175,7 +175,13 @@ function group(rows) {
   }
   return [...by.entries()].map(([key, list]) => {
     list.sort((x, y) => x.bewertet_am.localeCompare(y.bewertet_am));
-    const latest = list[list.length - 1];
+    let latest = list[list.length - 1];
+    // Neuere Analyse kennt den aktuellen Stand (z. B. Börsengang inzwischen erfolgt)
+    const an = (DATA.analysen || {})[key];
+    if (an && an.analysiert_am >= latest.bewertet_am && (an.aktueller_stand || an.boersenkuerzel)) {
+      latest = {...latest, ereignis: an.aktueller_stand || latest.ereignis,
+                boersenkuerzel: latest.boersenkuerzel || an.boersenkuerzel || "", standAusAnalyse: !!an.aktueller_stand};
+    }
     return {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))]};
   });
 }
@@ -283,7 +289,7 @@ function renderList() {
       <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" title="Watchlist">★</button></td>
       <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
       <td><b>${esc(a.firma)}</b>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${verdictChip(c.key)}</td>
-      <td>${esc(a.ereignis)}</td>
+      <td>${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}</td>
       <td class="hide-sm">${chips(c.sectors)}</td>
       <td class="hide-sm muted">${esc(a.rolle)}</td>
       <td><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
@@ -377,6 +383,7 @@ function analysisHtml(an) {
   return `<div class="analysis">
     <h3>Begründete Analyse <span class="verdict ${esc(an.urteil)}">${esc(an.urteil)}</span></h3>
     <div class="muted small">Stand ${fmtDate(an.analysiert_am)} · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}</div>
+    ${an.aktueller_stand ? `<p>Aktueller Stand laut neuesten Meldungen: <b>${esc(an.aktueller_stand)}</b>${an.boersenkuerzel ? ` · Ticker <b>${esc(an.boersenkuerzel)}</b>` : ""}</p>` : ""}
     <h4>Fazit</h4><p>${esc(an.fazit)}</p>
     <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
     ${lineChart(m.verlauf, own) ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100</div>${lineChart(m.verlauf, own)}` : ""}

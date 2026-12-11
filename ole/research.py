@@ -33,6 +33,9 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
         if latest["score"] < acfg["min_score"]:
             continue
         old = analyses.get(key)
+        # Analyse hat inzwischen ein Börsenkürzel gefunden, aber die Kurse wurden noch nicht ausgewertet: nachholen
+        if old and old.get("boersenkuerzel") and not (old.get("markt") or {}).get("eigener_ticker"):
+            old = None
         if old:
             age = now - _ts(old["analysiert_am"])
             news_since = _ts(latest["bewertet_am"]) > _ts(old["analysiert_am"])
@@ -43,10 +46,12 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
     return due[: acfg["max_per_run"]]
 
 
-def own_ticker(rows: list[dict]) -> str | None:
+def own_ticker(rows: list[dict], old_analysis: dict | None = None) -> str | None:
     for r in reversed(rows):
         if valid_ticker(r.get("boersenkuerzel", "")):
             return r["boersenkuerzel"]
+    if old_analysis and valid_ticker(old_analysis.get("boersenkuerzel", "")):
+        return old_analysis["boersenkuerzel"]
     return None
 
 
@@ -70,6 +75,7 @@ def build_context(rows: list[dict], report: dict, news: list[dict]) -> dict:
     keep = ("firma", "ereignis", "sektoren", "rolle", "score", "eintrittswahrscheinlichkeit", "sicherheit",
             "zusammenfassung", "begruendung", "risiken", "boersenkuerzel")
     return {
+        "heute": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "firma": {k: latest.get(k) for k in keep},
         "bisherige_meldungen": [
             {"datum": r["bewertet_am"][:10], "ereignis": r["ereignis"], "titel": r.get("titel", "")} for r in rows[-6:]
@@ -95,7 +101,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
         if n:
             sleep(cfg["gemini"]["pause_seconds"])
         latest = rows[-1]
-        own = own_ticker(rows)
+        own = own_ticker(rows, store.analyses.get(key))
         report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
         try:
             news = news_fetcher(latest["firma"], own)
@@ -109,6 +115,8 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
         except Exception as exc:  # noqa: BLE001
             note = f"Analyse-Fehler: {exc}"[:300]
             break
+        if own and not analysis.get("boersenkuerzel"):
+            analysis["boersenkuerzel"] = own
         store.analyses[key] = {
             **analysis,
             "firma": latest["firma"],
