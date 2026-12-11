@@ -265,8 +265,36 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         registry["quellen_gesundheit"][r.name] = h
     if not results:
         registry["quellen_gesundheit"] = health_old
+    registry["ticker_namen"] = ticker_names(store, listings, old.get("ticker_namen"))
     store.companies = registry
     return registry
+
+
+# Fonds und Indizes, die nicht in der SEC-Firmenliste stehen, aber als Vergleich im Chart auftauchen.
+FONDS = {"QQQ": "Invesco QQQ (Nasdaq-100)", "SPY": "SPDR S&P 500 ETF", "IWM": "iShares Russell 2000 ETF",
+         "DIA": "SPDR Dow Jones ETF", "SMH": "VanEck Halbleiter-ETF", "SOXX": "iShares Halbleiter-ETF",
+         "ICLN": "iShares Clean Energy ETF", "TAN": "Invesco Solar ETF", "URA": "Global X Uran-ETF",
+         "QTUM": "Defiance Quanten-ETF", "BOTZ": "Global X Robotik & KI ETF", "ARKK": "ARK Innovation ETF",
+         "XLK": "Technology Select Sector ETF", "XLE": "Energy Select Sector ETF", "HYDR": "Global X Wasserstoff-ETF"}
+
+
+def ticker_names(store, listings: dict, old: dict | None) -> dict:
+    """Ticker -> Firmenname für alle Ticker in den Analysen (Legende und Tabellen im Dashboard)."""
+    wanted = set()
+    for an in (store.analyses or {}).values():
+        m = an.get("markt") or {}
+        wanted |= set(m.get("kennzahlen") or {}) | set(m.get("verlauf") or {}) | set(m.get("nach_boersengang") or {})
+        wanted |= {r.get("ticker") for r in (m.get("muster") or {}).get("treffer") or [] if r.get("ticker")}
+    by_ticker = {}
+    for row in ((listings or {}).get("sec") or {}).get("index", {}).values():
+        if row.get("ticker"):
+            by_ticker.setdefault(row["ticker"].upper(), row.get("name") or "")
+    names = dict(old or {})
+    for t in wanted:
+        name = FONDS.get(t.upper()) or by_ticker.get(t.upper())
+        if name:
+            names[t] = name
+    return {t: n for t, n in names.items() if t in wanted}
 
 
 def freshness(store, cfg: dict, now: datetime) -> dict:
