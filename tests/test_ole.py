@@ -150,21 +150,21 @@ def _results(n):
 
 
 def test_run_marks_seen_and_skips_next_time(tmp_path):
-    cfg = dict(CFG, gemini=dict(CFG["gemini"], batch_size=10, max_calls_per_run=5))
+    cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=10, max_calls_per_run=5))
     store = Store(tmp_path)
     status = main.run(cfg, store, FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
-    assert status["verarbeitet"] == 25 and status["gemini_anfragen"] == 3 and status["neue_bewertungen"] == 3
+    assert status["verarbeitet"] == 25 and status["ki_anfragen"] == 3 and status["neue_bewertungen"] == 3
     assert status["quellen"][1] == {"name": "edgar", "ok": False, "anzahl": 0, "fehler": "403 Forbidden"}
     for name in ("seen.json", "assessments.json", "status.json"):
         assert (tmp_path / name).exists()
 
     store2 = Store(tmp_path)
     status2 = main.run(cfg, store2, FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
-    assert status2["neue_meldungen"] == 0 and status2["gemini_anfragen"] == 0
+    assert status2["neue_meldungen"] == 0 and status2["ki_anfragen"] == 0
 
 
 def test_run_stops_on_quota_and_keeps_rest_for_later(tmp_path):
-    cfg = dict(CFG, gemini=dict(CFG["gemini"], batch_size=10, max_calls_per_run=5))
+    cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=10, max_calls_per_run=5))
     store = Store(tmp_path)
     status = main.run(cfg, store, FakeAnalyzer(fail_after=1), results=_results(25), sleep=lambda s: None)
     assert status["verarbeitet"] == 10 and status["offen"] == 15
@@ -173,9 +173,9 @@ def test_run_stops_on_quota_and_keeps_rest_for_later(tmp_path):
 
 
 def test_run_respects_call_limit(tmp_path):
-    cfg = dict(CFG, gemini=dict(CFG["gemini"], batch_size=5, max_calls_per_run=2))
+    cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=5, max_calls_per_run=2))
     status = main.run(cfg, Store(tmp_path), FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
-    assert status["gemini_anfragen"] == 2 and status["offen"] == 15
+    assert status["ki_anfragen"] == 2 and status["offen"] == 15
 
 
 def test_build_site(tmp_path):

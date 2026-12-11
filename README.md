@@ -50,10 +50,24 @@ eine ausführliche Analyse, sichtbar in der Detailansicht des Dashboards:
 - **Nach dem Börsengang:** Für nicht börsennotierte Firmen zeigt Ole, wie sich junge Vergleichsfirmen ab ihrem
   ersten Handelstag entwickelt haben.
 - **Aktuelle News:** Schlagzeilen der letzten 7 Tage (Google News).
+- **Live-Faktencheck:** Vor jeder Analyse eine Websuche von heute (Börsennotiz, Kürzel, Neuigkeiten der letzten
+  14 Tage). Sie hat Vorrang vor allem anderen, damit nichts veraltet ist – z. B. ein Börsengang, der gestern war.
+- **Aktualität:** Jede Analyse ist höchstens 24 Stunden alt; bei neuen Meldungen wird nach 3 Stunden neu analysiert.
 - **Gemini** fasst alles zu Urteil (positiv/neutral/negativ), Fazit, Kursanalyse, Mustervergleich,
   Nachrichtenlage, Chancen, Risiken und „Worauf achten“ zusammen. Alle Zahlen rechnet Python, nicht die KI.
 
 Vergleichsfirmen: Gemini schlägt pro Meldung 2–4 vor, dazu kommen feste Listen je Sektor in `config.yaml`.
+
+## KI: Gemini (gratis) oder Claude Haiku (günstig)
+
+| | Gemini | Claude Haiku 5.5 |
+|---|---|---|
+| Kosten | 0 € (Gratis-Kontingent) | ca. 0,10 $ / 0,50 $ pro Mio. Token + 10 $ pro 1.000 Websuchen |
+| Live-Faktencheck | Google-Suche, falls im Gratis-Kontingent verfügbar | Claude-Websuche (zuverlässig) |
+| Einschalten | Secret `GEMINI_API_KEY` | Secret `ANTHROPIC_API_KEY` (Claude Console, nicht im Claude-Abo enthalten) |
+
+Standard ist `auto`: Ist `ANTHROPIC_API_KEY` gesetzt, arbeitet Claude Haiku auf der günstigsten Stufe („low“),
+sonst Gemini. Mit der Repo-Variable `LLM_PROVIDER` (`gemini` oder `claude`) lässt sich das fest einstellen.
 
 ## Einrichtung (einmalig)
 
@@ -89,7 +103,8 @@ python -m pytest                      # Tests
 
 ```
 ole/sources.py     Quellen abrufen (EDGAR, Weißes Haus, Truth Social, Google News)
-ole/analyze.py     Bewertung und Analyse mit Gemini (Prompts, JSON-Schemas, Score)
+ole/analyze.py     Prompts, JSON-Schemas, Score – und die Gemini-Anbindung
+ole/claude_llm.py  Claude-Haiku-Anbindung (inkl. Websuche)
 ole/market.py      Kursdaten, Kennzahlen, ähnliche Muster, Entwicklung nach Börsengang
 ole/research.py    begründete Analyse: Auswahl der Firmen, Daten sammeln, Gemini
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)

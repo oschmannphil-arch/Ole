@@ -111,7 +111,7 @@ def A(firma, score, when, **kw):
 
 
 NOW = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
-ACFG = dict(CFG["analysis"], min_score=70, max_per_run=2, refresh_days=3)
+ACFG = dict(CFG["analysis"], min_score=70, max_per_run=2, refresh_hours=24, min_hours_between=3)
 
 
 def test_select_companies_rules():
@@ -127,8 +127,10 @@ def test_select_reanalyzes_after_refresh_or_news():
     assert research.select_companies([A("X", 80, NOW - timedelta(days=5))], old, ACFG, NOW)
     news = {"x": {"analysiert_am": (NOW - timedelta(days=2)).isoformat()}}
     assert research.select_companies([A("X", 80, NOW)], news, ACFG, NOW)
-    recent = {"x": {"analysiert_am": (NOW - timedelta(hours=3)).isoformat()}}
-    assert not research.select_companies([A("X", 80, NOW)], recent, ACFG, NOW)
+    recent = {"x": {"analysiert_am": (NOW - timedelta(hours=1)).isoformat()}}
+    assert not research.select_companies([A("X", 80, NOW)], recent, ACFG, NOW)  # neue Meldung, aber erst 1 h her
+    day_old = {"x": {"analysiert_am": (NOW - timedelta(hours=25)).isoformat()}}
+    assert research.select_companies([A("X", 80, NOW - timedelta(days=9))], day_old, ACFG, NOW)  # > 24 h: immer neu
 
 
 def test_peers_for_merges_gemini_and_sector_peers():
@@ -215,3 +217,75 @@ def test_ticker_found_by_analysis_triggers_price_analysis():
     assert research.own_ticker(rows, found["anthropic"]) == "ANTH"
     found["anthropic"]["markt"]["eigener_ticker"] = "ANTH"
     assert not research.select_companies(rows, found, ACFG, NOW)  # danach nicht nochmal
+
+
+def test_select_orders_missing_first_then_oldest():
+    rows = [A("Alt", 99, NOW - timedelta(days=9)), A("Neu", 71, NOW), A("Mittel", 80, NOW - timedelta(days=9))]
+    analyses = {"alt": {"analysiert_am": (NOW - timedelta(hours=30)).isoformat()},
+                "mittel": {"analysiert_am": (NOW - timedelta(hours=40)).isoformat()}}
+    picked = [k for k, _ in research.select_companies(rows, analyses, dict(ACFG, max_per_run=5), NOW)]
+    assert picked == ["neu", "mittel", "alt"]
+
+
+# ---------- Anbieter-Wahl ----------
+
+def test_choose_provider():
+    assert main.choose_provider(CFG, {}) == "gemini"
+    assert main.choose_provider(CFG, {"ANTHROPIC_API_KEY": "x"}) == "claude"
+    assert main.choose_provider(CFG, {"ANTHROPIC_API_KEY": "x", "LLM_PROVIDER": "gemini"}) == "gemini"
+    assert main.choose_provider(CFG, {"ANTHROPIC_API_KEY": ""}) == "gemini"  # leeres Secret = nicht gesetzt
+
+
+# ---------- Claude ----------
+
+from ole import claude_llm  # noqa: E402
+
+
+def test_strict_schema_inlines_refs_and_requires_everything():
+    sch = claude_llm.strict_schema(analyze.Antwort)
+    item = sch["properties"]["bewertungen"]["items"]
+    assert "$defs" not in json.dumps(sch) and "$ref" not in json.dumps(sch)
+    assert item["additionalProperties"] is False and set(item["required"]) == set(item["properties"])
+    assert item["properties"]["kriterien"]["additionalProperties"] is False
+
+
+def block(type_, **kw):
+    return SimpleNamespace(type=type_, **kw)
+
+
+class FakeClaude:
+    def __init__(self, responses):
+        self.responses, self.calls = list(responses), []
+        self.messages = self
+
+    def create(self, **kw):
+        self.calls.append(kw)
+        return self.responses.pop(0)
+
+
+def test_claude_analyzer_assessments():
+    reply = {"bewertungen": [{"item_id": "i1", "firma": "Acme Quantum", "ereignis": "IPO-Antrag", "sektoren": ["Quantencomputing"],
+                              "rolle": "Hardware", "zusammenfassung": "z", "kriterien": {"markt": 8}, "eintrittswahrscheinlichkeit": 80,
+                              "sicherheit": "hoch", "begruendung": "b", "risiken": "r", "boersenkuerzel": "", "vergleichsfirmen": ["IONQ"]}]}
+    fake = FakeClaude([SimpleNamespace(stop_reason="end_turn", content=[block("thinking", thinking=""), block("text", text=json.dumps(reply))])])
+    an = claude_llm.ClaudeAnalyzer(CFG, client=fake)
+    item = analyze.Item(id="i1", source="edgar_ipo", title="t", text="x", url="")
+    rows = an.analyze([item])
+    assert rows[0]["firma"] == "Acme Quantum" and rows[0]["modell"] == "claude-haiku-5-5"
+    call = fake.calls[0]
+    assert call["model"] == "claude-haiku-5-5" and call["output_config"]["effort"] == "low"
+    assert call["output_config"]["format"]["type"] == "json_schema" and "Heute ist der" in call["system"]
+
+
+def test_claude_analyze_company_with_web_search():
+    cite = SimpleNamespace(url="https://news.example/ipo", title="IPO done")
+    search = SimpleNamespace(stop_reason="end_turn", content=[
+        block("server_tool_use", name="web_search"), block("text", text="Börsengang am 2026-12-09, Ticker ANTH.", citations=[cite])])
+    final = {"aktueller_stand": "Börsengang erfolgt", "boersenkuerzel": "ANTH", "urteil": "positiv", "fazit": "f", "kursanalyse": "k",
+             "mustervergleich": "m", "nachrichtenlage": "n", "chancen": ["c"], "risiken": ["r"], "beobachten": ["b"]}
+    fake = FakeClaude([search, SimpleNamespace(stop_reason="end_turn", content=[block("text", text=json.dumps(final))])])
+    out = claude_llm.ClaudeAnalyzer(CFG, client=fake).analyze_company({"firma": {"firma": "Anthropic"}, "kurse": {}})
+    assert out["aktueller_stand"] == "Börsengang erfolgt" and out["web_quellen"][0]["url"] == "https://news.example/ipo"
+    assert fake.calls[0]["tools"][0]["type"] == "web_search_20260318"
+    ctx = json.loads(fake.calls[1]["messages"][0]["content"])
+    assert "Ticker ANTH" in ctx["faktencheck_websuche"]
