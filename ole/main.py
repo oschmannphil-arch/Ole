@@ -10,11 +10,13 @@ import argparse
 import os
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
 
 from .analyze import GeminiAnalyzer, QuotaExhausted
+from .quota import QuotaBook
 from .research import run_research
 from .sources import fetch_all, prioritize
 from .store import Store, now_iso
@@ -34,7 +36,7 @@ def choose_provider(cfg: dict, env=os.environ) -> str:
     return provider
 
 
-def make_analyzer(cfg: dict, env=os.environ):
+def make_analyzer(cfg: dict, env=os.environ, quota: QuotaBook | None = None):
     provider = choose_provider(cfg, env)
     if provider == "claude":
         if not env.get("ANTHROPIC_API_KEY"):
@@ -48,7 +50,7 @@ def make_analyzer(cfg: dict, env=os.environ):
     models = list(cfg["gemini"]["models"])
     if env.get("GEMINI_MODEL"):
         models.insert(0, env["GEMINI_MODEL"])
-    return GeminiAnalyzer(key, models, cfg)
+    return GeminiAnalyzer(key, models, cfg, quota=quota)
 
 
 def chunks(items: list, size: int):
@@ -56,8 +58,22 @@ def chunks(items: list, size: int):
         yield items[i : i + size]
 
 
-def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, research=run_research) -> dict:
+def assess_due(new_items: list, lcfg: dict, now: datetime, force: bool = False) -> bool:
+    """Bewerten kostet KI-Anfragen. Darum sammeln wir Meldungen und bewerten sie gebündelt alle paar Stunden –
+    sofort nur bei wichtigen Quellen (z. B. IPO-Anträge), vollen Paketen oder einem Lauf von Hand."""
+    if not new_items:
+        return False
+    every = int(lcfg.get("bewerten_alle_stunden", 1) or 1)
+    if force or every <= 1 or now.hour % every == 0 or len(new_items) >= lcfg["batch_size"]:
+        return True
+    sofort = set(lcfg.get("sofort_quellen", []))
+    return any(it.source in sofort for it in new_items)
+
+
+def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, research=run_research,
+        now: datetime | None = None, force: bool = False) -> dict:
     started = now_iso()
+    now = now or datetime.now(timezone.utc)
     results = results if results is not None else fetch_all(cfg)
     new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
     # Dieselbe Meldung kann in mehreren Quellen stehen: nach ID entdoppeln.
@@ -68,6 +84,10 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     processed, added, calls, note, quota_gone = 0, 0, 0, "", False
     if analyzer is None:
         note = "Probelauf ohne Gemini"
+    elif not assess_due(new_items, lcfg, now, force):
+        if new_items:
+            note = (f"{len(new_items)} neue Meldungen werden gesammelt und spätestens in "
+                    f"{lcfg.get('bewerten_alle_stunden', 1)} Std. gebündelt bewertet")
     else:
         for batch in chunks(new_items, lcfg["batch_size"]):
             if calls >= lcfg["max_calls_per_run"]:
@@ -107,12 +127,15 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         "neue_bewertungen": added,
         "anbieter": getattr(analyzer, "provider", None),
         "modell_fehler": sorted(set(getattr(analyzer, "fehler", []) or [])),
-        "ki_anfragen": calls,
+        "ki_anfragen": getattr(analyzer, "requests", calls),
+        "ki_kontingent": analyzer.quota.to_json() if hasattr(analyzer, "quota") else {},
         "hinweis": note,
         **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
     }
     if analyzer is not None:
+        if hasattr(analyzer, "quota"):
+            store.quota = analyzer.quota.to_json()
         store.save(status)
     return status
 
@@ -128,12 +151,13 @@ def main(argv=None) -> int:
     analyzer = None
     if not args.dry_run:
         try:
-            analyzer = make_analyzer(cfg)
+            analyzer = make_analyzer(cfg, quota=QuotaBook(store.quota))
         except RuntimeError as exc:
             print(exc, file=sys.stderr)
             return 1
 
-    status = run(cfg, store, analyzer)
+    # Von Hand gestartete Läufe bewerten sofort alles, was neu ist.
+    status = run(cfg, store, analyzer, force=os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch")
     for q in status["quellen"]:
         mark = "OK " if q["ok"] else "FEHLER"
         print(f"[{mark}] {q['name']}: {q['anzahl']} Meldungen {q['fehler']}")

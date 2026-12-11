@@ -7,19 +7,30 @@ llm:
   # gemini / claude = fest wählen (auch über die Repo-Variable LLM_PROVIDER)
   provider: auto
   # Höchstens so viele Bewertungs-Anfragen pro Lauf.
-  max_calls_per_run: 8
-  # So viele Meldungen werden in einer Anfrage gemeinsam bewertet.
-  batch_size: 25
+  max_calls_per_run: 2
+  # So viele Meldungen werden in einer Anfrage gemeinsam bewertet. Gemini 4 Hydrogen hat ein Kontextfenster
+  # von rund 1 Mio. Tokens, 150 Meldungen sind etwa 40.000 Tokens. Die Antwort enthält nur relevante Meldungen.
+  batch_size: 150
+  # Quellen werden jede Stunde abgerufen. Neue Meldungen werden gesammelt und alle 3 Stunden in EINER Anfrage
+  # bewertet (spart Gratis-Kontingent). Sofort bewertet werden: Läufe von Hand, volle Pakete und diese Quellen:
+  bewerten_alle_stunden: 3
+  sofort_quellen: [edgar_ipo]
 
 gemini:
   # Modelle in dieser Reihenfolge: zuerst Gemini 4 Hydrogen (neuestes Modell mit Gratis-Kontingent),
   # bei Überlastung oder aufgebrauchtem Kontingent automatisch weiter zum nächsten.
   # "auto" = neuestes stabiles Flash-Lite (größtes Gratis-Kontingent), wird bei Google abgefragt.
   # Carbon, Argon und Neon sind kostenpflichtig. Die Repo-Variable GEMINI_MODEL stellt ein Modell an den Anfang.
+  # Ist das Tageskontingent eines Modells aufgebraucht, wird es bis zum Reset (Mitternacht pazifische Zeit)
+  # gesperrt und in späteren Läufen nicht mehr gefragt (data/quota.json).
   models: [gemini-4-hydrogen, auto]
+  # Denktiefe je Aufgabe (minimal/low/medium/high). Die Bewertung ist Routine: "low" spart Tokens und Zeit.
+  # Faktencheck und Analyse: Standard des Modells (leer). Lehnt ein Modell die Einstellung ab, geht es ohne.
+  thinking:
+    bewertung: low
   retry_seconds: 20   # Wartezeit bei Überlastung (503), dann zweiter und dritter Versuch
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
-  pause_seconds: 6
+  pause_seconds: 4
   # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).
   web_search: true
 
@@ -109,9 +120,10 @@ weights:
 analysis:
   enabled: true
   min_score: 70        # nur Firmen ab diesem Score
-  max_per_run: 4       # höchstens so viele Analysen pro Lauf (je 2 KI-Anfragen: Faktencheck + Analyse)
+  max_per_run: 6       # höchstens so viele Analysen pro Lauf
+  batch_size: 6        # so viele Firmen pro Anfrage (Gemini): 2 Anfragen für alle (Faktencheck + Analyse)
   refresh_hours: 24    # jede Analyse ist höchstens so alt (nichts älter als einen Tag)
-  min_hours_between: 3 # bei neuen Meldungen frühestens nach so vielen Stunden erneut analysieren
+  min_hours_between: 4 # bei neuen Meldungen frühestens nach so vielen Stunden erneut analysieren
   benchmark: QQQ       # Vergleichsindex (Nasdaq-100)
   # Börsennotierte Vergleichsfirmen je Sektor (zusätzlich zu denen, die Gemini vorschlägt)
   peers:

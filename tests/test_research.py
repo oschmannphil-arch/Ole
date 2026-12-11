@@ -173,8 +173,8 @@ def test_analyze_company_cleans_output():
     reply = {"urteil": "Positiv!", "fazit": "f", "kursanalyse": "k", "mustervergleich": "m", "nachrichtenlage": "n",
              "chancen": ["a", " ", "b"], "risiken": [], "beobachten": ["x"] * 9}
     models = SimpleNamespace(generate_content=lambda **kw: SimpleNamespace(text=json.dumps(reply)))
-    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=models))
-    out = an.analyze_company({"firma": {}})
+    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=models), sleep=lambda s: None)
+    out = an.analyze_company({"firma": {}})  # einzelnes Objekt statt Liste wird auch akzeptiert
     assert out["urteil"] == "positiv" and out["chancen"] == ["a", "b"] and len(out["beobachten"]) == 5
 
 
@@ -195,11 +195,16 @@ def test_analyze_company_reads_current_status_and_ticker():
     seen = {}
 
     def gen(**kw):
+        if kw["config"].tools:  # Faktencheck per Google-Suche
+            return SimpleNamespace(text="### 1\n- seit 2026 an der Nasdaq (ANTH)", candidates=[])
         seen.update(kw)
-        return SimpleNamespace(text=json.dumps(reply))
+        return SimpleNamespace(text=json.dumps({"analysen": [dict(reply, id="1")]}))
 
-    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen)))
-    out = an.analyze_company({"firma": {}})
+    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen)),
+                                sleep=lambda s: None)
+    out = an.analyze_company({"firma": {"firma": "Anthropic"}})
+    assert out["faktencheck"] == "- seit 2026 an der Nasdaq (ANTH)" and not out["websuche_fehler"]
+    assert "ANTH" in json.loads(seen["contents"])["firmen"][0]["faktencheck_websuche"]
     assert out["aktueller_stand"] == "Börsengang erfolgt" and out["boersenkuerzel"] == "ANTH"
     assert "Heute ist der" in seen["config"].system_instruction
 

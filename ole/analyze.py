@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 
 from pydantic import BaseModel, Field, ValidationError
 
+from .quota import SUCHE, QuotaBook, parse_quota_error
 from .market import valid_ticker
 from .sources import Item
 
@@ -255,6 +256,93 @@ def analysis_system() -> str:
     return ANALYSE_PROMPT + AKTUALITAET.format(heute=today())
 
 
+class AnalyseMitId(Analyse):
+    id: str = Field(description="Die id der Firma aus der Eingabe, unverändert")
+
+
+class AnalysenListe(BaseModel):
+    analysen: list[AnalyseMitId]
+
+
+SAMMEL_HINWEIS = """
+Du bekommst MEHRERE Firmen auf einmal (Feld "firmen", jede mit einer "id"). Schreibe für JEDE Firma eine eigene,
+vollständige Analyse und gib ihre id unverändert zurück. Vermische die Daten der Firmen nicht.
+"""
+
+
+def analysis_system_many() -> str:
+    return ANALYSE_PROMPT + SAMMEL_HINWEIS + AKTUALITAET.format(heute=today())
+
+
+FAKTENCHECK_SAMMEL_PROMPT = """Heute ist der {heute}. Recherchiere per Websuche den AKTUELLEN Stand zu jeder dieser Firmen:
+{liste}
+
+Schreibe für jede Firma einen eigenen Abschnitt, der genau mit der Zeile "### <Nummer>" beginnt (z. B. "### 1").
+Darin knapp in Stichpunkten auf Deutsch, jeweils mit Datum der Quelle:
+1. Ist die Firma börsennotiert? Wenn ja: seit wann, an welcher Börse, Börsenkürzel, Ausgabepreis und aktueller Kurs.
+   Wenn nein: Gibt es einen eingereichten IPO-Antrag oder konkrete IPO-Pläne (Zeitpunkt, Bewertung)?
+2. Die wichtigsten Neuigkeiten der letzten 14 Tage (Finanzierung, Aufträge, Staatsbeteiligung, Produkte, Probleme).
+3. Letzte bekannte Bewertung bzw. Marktkapitalisierung.
+Nur belegte Fakten aus der Suche, nichts aus dem Gedächtnis. Wenn du etwas nicht findest, schreib "nicht gefunden"."""
+
+
+def faktencheck_many_prompt(firms: list[tuple[str, str | None]]) -> str:
+    lines = [f"{n}. {name}" + (f" (Börsenkürzel vermutlich {ticker})" if ticker else "")
+             for n, (name, ticker) in enumerate(firms, 1)]
+    return FAKTENCHECK_SAMMEL_PROMPT.format(heute=today(), liste="\n".join(lines))
+
+
+_HEADING = re.compile(r"^#{2,4}\s*(\d+)\b.*$", re.MULTILINE)
+
+
+def section_starts(text: str, n: int) -> list[tuple[int, int]]:
+    """(Position, Nummer) jeder Abschnitts-Überschrift "### <Nummer>"."""
+    return [(m.start(), int(m.group(1))) for m in _HEADING.finditer(text) if 1 <= int(m.group(1)) <= n]
+
+
+def split_sections(text: str, n: int) -> dict[int, str]:
+    starts = section_starts(text, n)
+    if not starts:
+        return {1: text.strip()} if n == 1 and text.strip() else {}
+    out = {}
+    for k, (pos, num) in enumerate(starts):
+        end = starts[k + 1][0] if k + 1 < len(starts) else len(text)
+        body = text[pos:end].split("\n", 1)[1] if "\n" in text[pos:end] else ""
+        out[num] = (out.get(num, "") + "\n" + body).strip()
+    return out
+
+
+def sources_by_section(resp, text: str, n: int) -> dict[int, list[dict]]:
+    """Ordnet die Quellen der Google-Suche dem Abschnitt zu, in dem sie belegt werden."""
+    meta = resp.candidates[0].grounding_metadata if getattr(resp, "candidates", None) else None
+    chunks = list(getattr(meta, "grounding_chunks", None) or [])
+    links = []
+    for chunk in chunks:
+        web = getattr(chunk, "web", None)
+        links.append({"url": web.uri, "titel": web.title or web.uri} if web and web.uri else None)
+    out: dict[int, list[dict]] = {k: [] for k in range(1, n + 1)}
+
+    def add(num, link):
+        if link and link not in out[num]:
+            out[num].append(link)
+
+    if n == 1:
+        for link in links:
+            add(1, link)
+        return out
+    starts = section_starts(text, n)
+    for sup in getattr(meta, "grounding_supports", None) or []:
+        seg = getattr(getattr(sup, "segment", None), "text", "") or ""
+        pos = text.find(seg) if seg else -1
+        before = [num for start, num in starts if start <= pos]
+        if pos < 0 or not before:
+            continue
+        for idx in getattr(sup, "grounding_chunk_indices", None) or []:
+            if 0 <= idx < len(links):
+                add(before[-1], links[idx])
+    return out
+
+
 def finish_analysis(raw: dict) -> dict:
     """Analyse-Antwort (egal von welchem Modell) säubern."""
     try:
@@ -288,6 +376,17 @@ def with_faktencheck(context: dict, text: str, quellen: list[dict], fehler: str)
 
 class QuotaExhausted(Exception):
     """Gratis-Kontingent für heute aufgebraucht."""
+
+
+class SearchUnavailable(Exception):
+    """Kontingent der Google-Suche aufgebraucht (das Modell selbst geht noch)."""
+
+
+def quota_note(model: str, info: dict) -> str:
+    if info.get("limit") == 0:
+        return f"{model}: im Gratis-Kontingent nicht freigeschaltet (Limit 0)"
+    limit = f" (Limit {info['limit']}/Tag)" if info.get("limit") else ""
+    return f"{model}: Tageskontingent aufgebraucht{limit}"
 
 
 _SKIP_MODELS = ("tts", "image", "audio", "live", "embedding", "vision", "thinking", "learnlm", "robotics")
@@ -335,12 +434,16 @@ def model_chain(preferred: list[str], available: list[str] | None) -> list[str]:
 
 
 class GeminiAnalyzer:
-    """Gemini mit Ausweich-Kette: zuerst das neueste Gratis-Modell (Gemini 4 Hydrogen), bei Überlastung
-    oder aufgebrauchtem Kontingent automatisch das nächste (Flash-Lite)."""
+    """Gemini, so sparsam wie möglich mit dem Gratis-Kontingent:
+    - Modell-Kette: zuerst Gemini 4 Hydrogen, bei Überlastung oder leerem Kontingent das nächste (Flash-Lite).
+    - Ein Modell mit leerem Tageskontingent wird bis zum Reset (Mitternacht pazifische Zeit) gesperrt und in
+      späteren Läufen gar nicht erst gefragt (data/quota.json).
+    - Viele Meldungen bzw. mehrere Firmen pro Anfrage (großes Kontextfenster)."""
 
     provider = "gemini"
 
-    def __init__(self, api_key: str, models, cfg: dict, client=None):
+    def __init__(self, api_key: str, models, cfg: dict, client=None, quota: QuotaBook | None = None,
+                 sleep=time.sleep):
         if client is None:
             from google import genai
 
@@ -350,12 +453,17 @@ class GeminiAnalyzer:
         gcfg = cfg.get("gemini", {})
         self.preferred = [models] if isinstance(models, str) else list(models)
         self.model = self.preferred[0]
-        self.pause_seconds = gcfg.get("pause_seconds", 6)
+        self.pause_seconds = gcfg.get("pause_seconds", 4)
         self.web_search = gcfg.get("web_search", True)
         self.retry_wait = gcfg.get("retry_seconds", 20)
+        self.thinking = gcfg.get("thinking") or {}  # z. B. {"bewertung": "low"}
+        self.quota = quota if quota is not None else QuotaBook()
+        self.sleep = sleep
         self.chain: list[str] | None = None
-        self.exhausted: set[str] = set()  # Modelle, deren Kontingent in diesem Lauf aufgebraucht ist
+        self.exhausted: set[str] = set()  # in diesem Lauf nicht mehr nutzbar
+        self.no_thinking: set[str] = set()  # Modelle, die die Denk-Einstellung ablehnen
         self.fehler: list[str] = []
+        self.requests = 0
 
     def resolve_chain(self) -> list[str]:
         """Fragt einmal pro Lauf bei Google ab, welche Modelle es gibt (Modellnamen ändern sich oft)."""
@@ -372,101 +480,154 @@ class GeminiAnalyzer:
     def resolve_model(self) -> str:
         return self.resolve_chain()[0]
 
-    def _with_fallback(self, request):
-        """Führt request(model) mit dem ersten verfügbaren Modell aus. 503 = kurz warten und nochmal,
-        429/404 = nächstes Modell. Sind alle Kontingente weg: QuotaExhausted."""
+    def usable(self) -> list[str]:
+        return [m for m in self.resolve_chain() if m not in self.exhausted and not self.quota.blocked(m)]
+
+    def _config(self, model: str, task: str, **kwargs):
+        from google.genai import types
+
+        level = self.thinking.get(task)
+        if level and model not in self.no_thinking:
+            kwargs["thinking_config"] = types.ThinkingConfig(thinking_level=str(level).upper())
+        return types.GenerateContentConfig(temperature=0.2, **kwargs)
+
+    def _with_fallback(self, request, search: bool = False):
+        """Führt request(model) mit dem ersten nutzbaren Modell aus.
+        503 = kurz warten und nochmal; 429 pro Minute = warten und nochmal; 429 pro Tag = Modell bis zum
+        Reset sperren und nächstes Modell; 404/403 = nächstes Modell. Nichts mehr übrig: QuotaExhausted."""
         from google.genai import errors
 
         last = None
         for model in self.resolve_chain():
-            if model in self.exhausted:
+            if model in self.exhausted or self.quota.blocked(model):
                 continue
-            for attempt in range(3):
+            attempt = 0
+            while attempt < 3:
+                attempt += 1
                 try:
+                    self.requests += 1
                     result = request(model)
+                    self.quota.count(model)
                     self.model = model
                     return result
                 except errors.ServerError as exc:  # 500/503: überlastet
                     last = exc
-                    if attempt < 2:
-                        time.sleep(self.retry_wait * (attempt + 1))
+                    if attempt < 3:
+                        self.sleep(self.retry_wait * attempt)
                         continue
                     self.fehler.append(f"{model}: überlastet")
-                    break
                 except errors.ClientError as exc:
                     last = exc
+                    message = str(exc)
                     if exc.code == 429:
-                        if "day" not in str(exc).lower() and attempt == 0:
-                            time.sleep(60)  # Minutenlimit: warten, einmal neu versuchen
+                        info = parse_quota_error(message)
+                        if search and info["search"]:
+                            self.quota.block(SUCHE, info["limit"])
+                            raise SearchUnavailable(message) from exc
+                        if not info["per_day"] and info["limit"] != 0 and attempt == 1:
+                            self.sleep(min(info["retry_seconds"] or 60, 65) + 1)  # Minutenlimit
                             continue
                         self.exhausted.add(model)
-                        self.fehler.append(f"{model}: Kontingent aufgebraucht")
-                        break
-                    if exc.code in (403, 404):  # Modell (nicht mehr) verfügbar
+                        if info["per_day"] or info["limit"] == 0:
+                            self.quota.block(model, info["limit"])
+                            self.fehler.append(quota_note(model, info))
+                        else:
+                            self.fehler.append(f"{model}: Minutenlimit erreicht")
+                    elif exc.code == 400 and "think" in message.lower() and model not in self.no_thinking:
+                        self.no_thinking.add(model)  # Denk-Einstellung nicht unterstützt: ohne nochmal
+                        continue
+                    elif exc.code in (403, 404):  # Modell (nicht mehr) verfügbar
                         self.exhausted.add(model)
                         self.fehler.append(f"{model}: nicht verfügbar")
-                        break
-                    raise
-        if all(m in self.exhausted for m in self.resolve_chain()):
-            raise QuotaExhausted(str(last))
+                    else:
+                        raise
+                break
+        if not self.usable():
+            raise QuotaExhausted(str(last) if last else "Kontingent aller Modelle aufgebraucht")
         raise RuntimeError(f"Alle Gemini-Modelle überlastet: {last}")
 
-    def _call(self, contents: str, system: str, schema) -> str:
-        from google.genai import types
-
+    def _call(self, contents: str, system: str, schema, task: str = "analyse") -> str:
         def request(model):
             response = self.client.models.generate_content(
                 model=model,
                 contents=contents,
-                config=types.GenerateContentConfig(
-                    system_instruction=system,
-                    response_mime_type="application/json",
-                    response_schema=schema,
-                    temperature=0.2,
-                ),
+                config=self._config(model, task, system_instruction=system,
+                                    response_mime_type="application/json", response_schema=schema),
             )
             return response.text or "{}"
 
         return self._with_fallback(request)
 
-    def faktencheck(self, firma: str, ticker: str | None) -> tuple[str, list[dict], str]:
-        """Live-Recherche über die Google-Suche (Grounding). Scheitert sie, geht es ohne weiter."""
+    def faktencheck_many(self, firms: list[tuple[str, str | None]]) -> tuple[list[tuple[str, list[dict]]], str]:
+        """Live-Recherche für mehrere Firmen in EINER Anfrage über die Google-Suche (Grounding).
+        Scheitert sie, geht die Analyse ohne weiter."""
+        empty = [("", []) for _ in firms]
         if not self.web_search:
-            return "", [], "Websuche ausgeschaltet"
+            return empty, "Websuche ausgeschaltet"
+        if self.quota.blocked(SUCHE):
+            return empty, "Google-Suche: Tageskontingent aufgebraucht"
         from google.genai import types
 
         def request(model):
-            resp = self.client.models.generate_content(
+            return self.client.models.generate_content(
                 model=model,
-                contents=faktencheck_prompt(firma, ticker),
-                config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0.2),
+                contents=faktencheck_many_prompt(firms),
+                config=self._config(model, "faktencheck", tools=[types.Tool(google_search=types.GoogleSearch())]),
             )
-            quellen = []
-            meta = resp.candidates[0].grounding_metadata if resp.candidates else None
-            for chunk in (getattr(meta, "grounding_chunks", None) or []):
-                web = getattr(chunk, "web", None)
-                if web and web.uri:
-                    quellen.append({"url": web.uri, "titel": web.title or web.uri})
-            return resp.text or "", quellen
 
         try:
-            text, quellen = self._with_fallback(request)
-            return text, quellen, ""
+            resp = self._with_fallback(request, search=True)
         except QuotaExhausted:
             raise
+        except SearchUnavailable:
+            return empty, "Google-Suche: Tageskontingent aufgebraucht"
         except Exception as exc:  # noqa: BLE001
-            return "", [], f"Google-Suche nicht verfügbar: {str(exc)[:150]}"
+            return empty, f"Google-Suche nicht verfügbar: {str(exc)[:150]}"
+        text = resp.text or ""
+        sections = split_sections(text, len(firms))
+        sources = sources_by_section(resp, text, len(firms))
+        return [(sections.get(n, ""), sources.get(n, [])) for n in range(1, len(firms) + 1)], ""
+
+    def faktencheck(self, firma: str, ticker: str | None) -> tuple[str, list[dict], str]:
+        checks, fehler = self.faktencheck_many([(firma, ticker)])
+        text, quellen = checks[0]
+        return text, quellen, fehler
+
+    def analyze_companies(self, contexts: list[dict]) -> list[dict | None]:
+        """Begründete Analyse für mehrere Firmen: 1 Anfrage Faktencheck (alle Firmen) + 1 Anfrage Analyse."""
+        firms = [((c.get("firma") or {}).get("firma", ""), (c.get("kurse") or {}).get("eigener_ticker"))
+                 for c in contexts]
+        checks, fehler = self.faktencheck_many(firms)
+        if any(text for text, _ in checks):
+            self.sleep(self.pause_seconds)
+        firmen = [dict(with_faktencheck(c, text, quellen, fehler or ("" if text else "kein Ergebnis für diese Firma")),
+                       id=str(n))
+                  for n, (c, (text, quellen)) in enumerate(zip(contexts, checks), 1)]
+        payload = json.dumps({"heute": today(), "firmen": firmen}, ensure_ascii=False, default=str)
+        data = json.loads(self._call(payload, analysis_system_many(), AnalysenListe, task="analyse"))
+        if isinstance(data, dict) and "analysen" not in data and len(contexts) == 1:
+            data = {"analysen": [dict(data, id="1")]}  # einzelnes Objekt statt Liste
+        rows = data.get("analysen", []) if isinstance(data, dict) else data if isinstance(data, list) else []
+        rows = [r for r in rows if isinstance(r, dict)]
+        by_id = {str(r.get("id", "")).strip(): r for r in rows}
+        if not any(str(n) in by_id for n in range(1, len(contexts) + 1)) and len(rows) == len(contexts):
+            by_id = {str(n): r for n, r in enumerate(rows, 1)}  # ids fehlen: nach Reihenfolge zuordnen
+        out: list[dict | None] = []
+        for n, (text, quellen) in enumerate(checks, 1):
+            raw = by_id.get(str(n))
+            if raw is None:
+                out.append(None)
+                continue
+            out.append(dict(finish_analysis(raw), faktencheck=text.strip(), web_quellen=quellen[:8],
+                            websuche_fehler="" if text else (fehler or "kein Ergebnis für diese Firma")))
+        return out
 
     def analyze_company(self, context: dict) -> dict:
-        """Begründete Analyse: erst Live-Faktencheck, dann Auswertung aller Daten."""
-        firma = (context.get("firma") or {}).get("firma", "")
-        text, quellen, fehler = self.faktencheck(firma, (context.get("kurse") or {}).get("eigener_ticker"))
-        if text:
-            time.sleep(self.pause_seconds)
-        ctx = with_faktencheck(context, text, quellen, fehler)
-        data = finish_analysis(json.loads(self._call(json.dumps(ctx, ensure_ascii=False, default=str), analysis_system(), Analyse)))
-        return dict(data, faktencheck=text.strip(), web_quellen=quellen[:8], websuche_fehler=fehler)
+        result = self.analyze_companies([context])[0]
+        if result is None:
+            raise ValueError("Gemini hat keine Analyse geliefert")
+        return result
 
     def analyze(self, items: list[Item]) -> list[dict]:
-        text = self._call(render_items(items), system_prompt(self.cfg["sectors"]), Antwort)
+        text = self._call(render_items(items), system_prompt(self.cfg["sectors"]), Antwort, task="bewertung")
         return map_results(text, items, self.cfg, self.model)

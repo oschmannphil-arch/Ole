@@ -152,21 +152,21 @@ def _results(n):
 def test_run_marks_seen_and_skips_next_time(tmp_path):
     cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=10, max_calls_per_run=5))
     store = Store(tmp_path)
-    status = main.run(cfg, store, FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
+    status = main.run(cfg, store, FakeAnalyzer(), results=_results(25), sleep=lambda s: None, force=True)
     assert status["verarbeitet"] == 25 and status["ki_anfragen"] == 3 and status["neue_bewertungen"] == 3
     assert status["quellen"][1] == {"name": "edgar", "ok": False, "anzahl": 0, "fehler": "403 Forbidden"}
     for name in ("seen.json", "assessments.json", "status.json"):
         assert (tmp_path / name).exists()
 
     store2 = Store(tmp_path)
-    status2 = main.run(cfg, store2, FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
+    status2 = main.run(cfg, store2, FakeAnalyzer(), results=_results(25), sleep=lambda s: None, force=True)
     assert status2["neue_meldungen"] == 0 and status2["ki_anfragen"] == 0
 
 
 def test_run_stops_on_quota_and_keeps_rest_for_later(tmp_path):
     cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=10, max_calls_per_run=5))
     store = Store(tmp_path)
-    status = main.run(cfg, store, FakeAnalyzer(fail_after=1), results=_results(25), sleep=lambda s: None)
+    status = main.run(cfg, store, FakeAnalyzer(fail_after=1), results=_results(25), sleep=lambda s: None, force=True)
     assert status["verarbeitet"] == 10 and status["offen"] == 15
     assert "Tageskontingent" in status["hinweis"]
     assert len(store.seen) == 10
@@ -174,7 +174,7 @@ def test_run_stops_on_quota_and_keeps_rest_for_later(tmp_path):
 
 def test_run_respects_call_limit(tmp_path):
     cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=5, max_calls_per_run=2))
-    status = main.run(cfg, Store(tmp_path), FakeAnalyzer(), results=_results(25), sleep=lambda s: None)
+    status = main.run(cfg, Store(tmp_path), FakeAnalyzer(), results=_results(25), sleep=lambda s: None, force=True)
     assert status["ki_anfragen"] == 2 and status["offen"] == 15
 
 
@@ -182,7 +182,7 @@ def test_build_site(tmp_path):
     from ole import build_site
 
     store = Store(tmp_path / "data")
-    main.run(CFG, store, FakeAnalyzer(), results=_results(3), sleep=lambda s: None)
+    main.run(CFG, store, FakeAnalyzer(), results=_results(3), sleep=lambda s: None, force=True)
     out = build_site.build(tmp_path / "data", tmp_path / "site")
     data = json.loads((out / "data.json").read_text())
     assert data["bewertungen"] and data["status"]["letzter_lauf"]
@@ -287,3 +287,128 @@ def test_all_quotas_gone_raises_quota_exhausted():
     an, _ = chain_analyzer({"gemini-4-hydrogen": [quota_day()], "gemini-2.5-flash-lite": [quota_day()]})
     with pytest.raises(analyze.QuotaExhausted):
         an.analyze([ITEM])
+
+
+# ---------- Kontingent sparen ----------
+
+from datetime import datetime as _dt, timezone as _tz  # noqa: E402
+
+from ole import quota as qmod  # noqa: E402
+
+DAY_429 = ("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota. "
+           "Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, "
+           "limit: 20, model: gemini-4-hydrogen', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': "
+           "'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaId': "
+           "'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaValue': '20'}]}, {'@type': "
+           "'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '33s'}]}}")
+
+
+def test_parse_quota_error():
+    info = qmod.parse_quota_error(DAY_429)
+    assert info["per_day"] and info["limit"] == 20 and info["retry_seconds"] == 33 and not info["search"]
+    minute = qmod.parse_quota_error("429 {'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'retryDelay': '12s'}")
+    assert not minute["per_day"] and minute["retry_seconds"] == 12
+
+
+def test_quota_book_blocks_until_pacific_midnight_and_resets():
+    now = _dt(2026, 12, 11, 12, 0, tzinfo=_tz.utc)  # 04:00 in Kalifornien
+    assert qmod.next_reset(now) == _dt(2026, 12, 12, 8, 5, tzinfo=_tz.utc)
+    book = qmod.QuotaBook({}, now)
+    book.count("m")
+    book.data["gesperrt"]["m"] = "2999-01-01T00:00+00:00"
+    assert book.blocked("m") and book.used("m") == 1
+    old = qmod.QuotaBook({"tag": "2026-12-10", "anfragen": {"m": 9}, "gesperrt": {"x": "2026-12-11T08:05+00:00"}}, now)
+    assert old.used("m") == 0 and not old.blocked("x")  # neuer Tag, alte Sperre abgelaufen
+
+
+def test_day_quota_blocks_model_for_later_runs():
+    ok = json.dumps({"bewertungen": []})
+    day = gerrors.ClientError(429, {"error": {"code": 429, "message": DAY_429, "status": "RESOURCE_EXHAUSTED"}})
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [day], "gemini-2.5-flash-lite": [ok]})
+    an.analyze([ITEM])
+    assert an.quota.blocked("gemini-4-hydrogen") and an.quota.used("gemini-2.5-flash-lite") == 1
+    assert "Limit 20/Tag" in an.fehler[0]
+    # Nächster Lauf mit gespeichertem Kontingent: Hydrogen wird gar nicht erst gefragt.
+    cfg = dict(CFG, gemini=dict(CFG["gemini"], retry_seconds=0, web_search=False))
+    fake2 = ChainModels({"gemini-2.5-flash-lite": [ok]})
+    an2 = analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen", "auto"], cfg, client=SimpleNamespace(models=fake2),
+                                 quota=qmod.QuotaBook(an.quota.to_json()))
+    an2.analyze([ITEM])
+    assert fake2.calls == ["gemini-2.5-flash-lite"]
+
+
+def test_everything_blocked_makes_no_request():
+    fake = ChainModels({})
+    book = qmod.QuotaBook({})
+    for m in ("gemini-4-hydrogen", "gemini-2.5-flash-lite"):
+        book.data["gesperrt"][m] = "2999-01-01T00:00+00:00"
+    an = analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen", "auto"], CFG, client=SimpleNamespace(models=fake), quota=book)
+    with pytest.raises(analyze.QuotaExhausted):
+        an.analyze([ITEM])
+    assert fake.calls == []
+
+
+def test_thinking_low_for_assessment_and_dropped_if_rejected():
+    seen = []
+
+    class M(ChainModels):
+        def generate_content(self, model, contents, config):
+            seen.append(config.thinking_config)
+            if config.thinking_config is not None:
+                raise gerrors.ClientError(400, {"error": {"code": 400, "message": "Thinking level is not supported", "status": "INVALID_ARGUMENT"}})
+            return SimpleNamespace(text=json.dumps({"bewertungen": []}))
+
+    cfg = dict(CFG, gemini=dict(CFG["gemini"], thinking={"bewertung": "low"}, web_search=False))
+    an = analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen"], cfg, client=SimpleNamespace(models=M({})))
+    an.analyze([ITEM])
+    assert seen[0].thinking_level.value == "LOW" and seen[1] is None and not an.fehler
+
+
+def test_split_sections_and_sources():
+    text = "Einleitung\n### 1\n- A ist börsennotiert\n### 2\n- B plant IPO\n"
+    assert analyze.split_sections(text, 2) == {1: "- A ist börsennotiert", 2: "- B plant IPO"}
+    chunk = lambda u: SimpleNamespace(web=SimpleNamespace(uri=u, title=u))  # noqa: E731
+    sup = lambda t, i: SimpleNamespace(segment=SimpleNamespace(text=t), grounding_chunk_indices=i)  # noqa: E731
+    meta = SimpleNamespace(grounding_chunks=[chunk("https://a"), chunk("https://b")],
+                           grounding_supports=[sup("- A ist börsennotiert", [0]), sup("- B plant IPO", [1, 0])])
+    resp = SimpleNamespace(candidates=[SimpleNamespace(grounding_metadata=meta)])
+    out = analyze.sources_by_section(resp, text, 2)
+    assert [q["url"] for q in out[1]] == ["https://a"] and [q["url"] for q in out[2]] == ["https://b", "https://a"]
+
+
+def test_analyze_companies_two_requests_for_many_firms():
+    calls = []
+
+    def gen(model, contents, config):
+        calls.append("suche" if config.tools else "analyse")
+        if config.tools:
+            return SimpleNamespace(text="### 1\n- A neu\n### 2\n- B neu", candidates=[])
+        firmen = json.loads(contents)["firmen"]
+        return SimpleNamespace(text=json.dumps({"analysen": [
+            {"id": f["id"], "urteil": "positiv", "fazit": f["faktencheck_websuche"], "kursanalyse": "", "mustervergleich": "",
+             "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [], "risiken": [], "beobachten": []}
+            for f in reversed(firmen)]}))
+
+    models = SimpleNamespace(generate_content=gen, list=lambda: [])
+    an = analyze.GeminiAnalyzer("k", ["m"], CFG, client=SimpleNamespace(models=models), sleep=lambda s: None)
+    out = an.analyze_companies([{"firma": {"firma": "A"}}, {"firma": {"firma": "B"}}])
+    assert calls == ["suche", "analyse"]
+    assert [o["fazit"] for o in out] == ["- A neu", "- B neu"] and out[1]["faktencheck"] == "- B neu"
+
+
+def test_assess_due_bundles_until_slot():
+    lcfg = {"batch_size": 150, "bewerten_alle_stunden": 3, "sofort_quellen": ["edgar_ipo"]}
+    news = [sources.Item(id="n", source="google_news", title="t", text="", url="")]
+    at = lambda h: _dt(2026, 12, 11, h, 17, tzinfo=_tz.utc)  # noqa: E731
+    assert main.assess_due(news, lcfg, at(12)) and not main.assess_due(news, lcfg, at(13))
+    assert main.assess_due(news, lcfg, at(13), force=True)
+    ipo = sources.Item(id="x", source="edgar_ipo", title="S-1", text="", url="")
+    assert main.assess_due([ipo], lcfg, at(13)) and not main.assess_due([], lcfg, at(12))
+
+
+def test_run_collects_news_between_slots(tmp_path):
+    off_slot = _dt(2026, 12, 11, 13, 17, tzinfo=_tz.utc)
+    an = FakeAnalyzer()
+    status = main.run(CFG, Store(tmp_path), an, results=_results(4), sleep=lambda s: None, now=off_slot,
+                      research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
+    assert an.calls == 0 and status["offen"] == 4 and "gesammelt" in status["hinweis"]
