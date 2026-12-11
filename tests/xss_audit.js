@@ -1,0 +1,61 @@
+// (tests/test_xss_audit.py startet dieses Skript.) Lädt eine XSS-Variante des Dashboards und prüft: kein Skript läuft, keine Konsolenfehler, keine eingeschleusten Elemente.
+let pw; try { pw = require('playwright'); } catch { pw = require(process.env.OLE_PLAYWRIGHT || '/opt/node-tools/node_modules/playwright'); }
+const {chromium} = pw;
+const port = process.argv[2], label = process.argv[3];
+(async()=>{
+  const b = await chromium.launch(); let fail = 0;
+  for (const [w,h] of (process.env.OLE_XSS_WIDTHS || '360,1280').split(',').map(x => [+x, 800])) {
+    const ctx = await b.newContext({viewport:{width:w,height:h}});
+    const pg = await ctx.newPage(); const errs = [];
+    pg.on('console', m => { if (m.type()==='error') errs.push(m.text()); });
+    pg.on('pageerror', e => errs.push('pageerror: ' + e));
+    pg.on('dialog', d => { errs.push('dialog: ' + d.message()); d.dismiss(); });
+    pg.on('popup', () => errs.push('popup geöffnet'));
+    await pg.goto(`http://localhost:${port}/`); await pg.waitForSelector('#list tbody tr', {timeout: 5000});
+    const check = async (step) => {
+      const bad = await pg.evaluate(() => ({
+        xss: window.__xss, imgs: document.querySelectorAll('img').length,
+        inl: [...document.querySelectorAll('[onerror],[onload],[onmouseover],[onclick]')].length,
+        scripts: document.querySelectorAll('script:not([src])').length,
+        svgs: [...document.querySelectorAll('svg')].filter(s => s.hasAttribute('onload')).length,
+        jsLinks: [...document.querySelectorAll('a[href]')].filter(a => /^javascript:/i.test(a.getAttribute('href'))).length}));
+      if (bad.xss !== undefined || bad.imgs || bad.inl || bad.scripts !== 1 || bad.svgs || bad.jsLinks) { fail++; console.log(`FAIL ${label} ${w}px ${step}`, JSON.stringify(bad)); }
+    };
+    await check('liste');
+    await pg.click('#secbox summary'); await pg.click('#matrixbox summary'); await check('sektoren+matrix');
+    const secs = await pg.locator('.sec:not([disabled])'); if (await secs.count()) { await secs.first().click(); await check('sektor-filter'); await pg.click('.sec.on'); }
+    await pg.locator('#matrix [data-key]').first().click(); await pg.waitForTimeout(150); await check('matrix-klick');
+    await pg.keyboard.press('Escape');
+    await pg.fill('#q', 'window'); await pg.waitForTimeout(250); await check('suche'); await pg.fill('#q', '');
+    await pg.click('[data-tab=ipo]'); await check('ipo');
+    for (const p of ['frueh','sicher','steigt']) { await pg.click(`[data-tab=firmen]`); await pg.click(`[data-preset=${p}]`); await check('preset ' + p); await pg.click(`[data-preset=${p}]`); }
+    await pg.click('[data-tab=politik]'); await check('politik');
+    if (await pg.locator('#list tbody tr').count()) { await pg.locator('#list tbody tr').first().click(); await pg.waitForTimeout(150); await check('politik-detail'); await pg.keyboard.press('Escape'); }
+    await pg.click('[data-tab=firmen]');
+    // alle Firmen-Details öffnen (auch die mit Analyse)
+    const n = await pg.locator('#list tbody tr').count(); let opened = 0;
+    for (let i = 0; i < Math.min(n, 60); i++) {
+      await pg.locator('#list tbody tr .namebtn').nth(i).click(); await pg.waitForTimeout(40);
+      if (i % 4 === 0) await check('detail ' + i);
+      if (await pg.locator('#detail [data-peer]').count()) { await pg.locator('#detail [data-peer]').first().click(); }
+      if (await pg.locator('#detail #cmpbtn').count()) { await pg.locator('#detail #cmpbtn').click(); }
+      await pg.keyboard.press('Escape'); opened++;
+    }
+    await check('nach allen Details');
+    // Vergleich zweier Firmen
+    await pg.locator('#list tbody tr .namebtn').nth(0).click(); await pg.click('#cmpbtn'); await pg.keyboard.press('Escape');
+    await pg.locator('#list tbody tr .namebtn').nth(1).click(); await pg.click('#cmpbtn'); await pg.keyboard.press('Escape');
+    await pg.waitForTimeout(150); await check('tray'); await pg.click('#cmpopen'); await check('vergleich');
+    await pg.selectOption('select[data-slot="1"]', {index: 3}); await check('vergleich-tausch'); await pg.keyboard.press('Escape');
+    // Watchlist-Import mit Nutzlast-Schlüsseln
+    await pg.click('[data-tab=watch]'); await pg.click('#watchtools summary');
+    await pg.fill('#wcode', JSON.stringify({ole: 1, watchlist: ['<img src=x onerror=window.__xss=1>', '"><script>window.__xss=1</script>']}));
+    await pg.click('#wimport'); await check('watch-import'); await pg.click('#wcopy'); await check('watch-export');
+    // Politik-Signal-Zeilen mit Details-Link, Watchlist-Tab
+    await pg.click('[data-tab=watch]'); await check('watch');
+    if (errs.length) { fail++; console.log(`FAIL ${label} ${w}px Konsole:`, errs.slice(0, 5)); }
+    console.log(`${label} ${w}px: ${n} Zeilen, ${opened} Details geöffnet, window.__xss=${await pg.evaluate('window.__xss')}`);
+    await ctx.close();
+  }
+  await b.close(); console.log(fail ? `AUDIT FEHLGESCHLAGEN (${fail})` : `AUDIT OK ${label}`); process.exit(fail ? 1 : 0);
+})();
