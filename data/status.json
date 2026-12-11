@@ -1,26 +1,21 @@
 {
- "letzter_lauf": "2026-12-11T12:34:07+00:00",
- "ende": "2026-12-11T12:41:32+00:00",
+ "letzter_lauf": "2026-12-11T12:54:03+00:00",
+ "ende": "2026-12-11T12:56:34+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 1,
- "verarbeitet": 1,
+ "neue_meldungen": 121,
+ "uebersprungen": 0,
+ "verarbeitet": 121,
  "offen": 0,
- "neue_bewertungen": 0,
+ "neue_bewertungen": 15,
  "anbieter": "gemini",
- "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 9,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-11",
   "anfragen": {
    "gemini-3.5-flash-lite": 2,
-   "gemini-4-hydrogen": 2
+   "gemini-4-hydrogen": 4
   },
   "limits": {},
   "gesperrt": {
@@ -32,7 +27,28 @@
   }
  },
  "hinweis": "",
- "analysen": 19,
+ "datei_warnungen": [],
+ "frische": {
+  "firmen_mit_analyse_pflicht": 24,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 0.9,
+  "analysen_veraltet": [],
+  "grenze_stunden": 26
+ },
+ "quellen_ausfall": [],
+ "listen": {
+  "sec": {
+   "ok": true,
+   "fehler": "",
+   "anzahl": 7939
+  },
+  "nasdaq": {
+   "ok": true,
+   "fehler": "",
+   "anzahl": 46
+  }
+ },
+ "analysen": 5,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -56,7 +72,13 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 221,
+   "anzahl": 335,
+   "fehler": ""
+  },
+  {
+   "name": "nasdaq_ipo",
+   "ok": true,
+   "anzahl": 0,
    "fehler": ""
   }
  ]

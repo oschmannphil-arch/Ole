@@ -191,7 +191,7 @@
  {
   "item_id": "35b6a96748874171",
   "firma": "MTAR Technologies",
-  "firma_key": "mtar technologies",
+  "firma_key": "mtar",
   "ereignis": "Staatsbeteiligung/-auftrag",
   "sektoren": [
    "Energie",
@@ -1066,7 +1066,7 @@
  {
   "item_id": "df7d388fd989eaa8",
   "firma": "Exa Labs",
-  "firma_key": "exa labs",
+  "firma_key": "exa",
   "ereignis": "Finanzierungsrunde",
   "sektoren": [
    "KI"
@@ -1567,7 +1567,7 @@
  {
   "item_id": "06157fb49f75743c",
   "firma": "Momentive Technologies",
-  "firma_key": "momentive technologies",
+  "firma_key": "momentive",
   "ereignis": "IPO-Antrag",
   "sektoren": [
    "Halbleiter"
@@ -1671,7 +1671,7 @@
  {
   "item_id": "23eaad7c17c5ca8b",
   "firma": "Havuja Solutions",
-  "firma_key": "havuja solutions",
+  "firma_key": "havuja",
   "ereignis": "Finanzierungsrunde",
   "sektoren": [
    "Sonstige Technik"
@@ -1776,5 +1776,625 @@
   "veroeffentlicht": "Fri, 11 Dec 2026 08:06:12 GMT",
   "bewertet_am": "2026-12-11T12:25:01+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e28ecf5c22c175c6",
+  "firma": "Rogo",
+  "firma_key": "rogo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen Rogo hat 400 Millionen US-Dollar in einer Series-E-Finanzierungsrunde eingesammelt und dabei die Marke von 100 Millionen US-Dollar wiederkehrendem Jahresumsatz (ARR) überschritten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 9,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Mit über 100 Millionen US-Dollar ARR und einer 400-Millionen-Dollar-Series-E-Runde hat Rogo eine Größe erreicht, die einen Börsengang in den nächsten drei Jahren sehr wahrscheinlich macht. Die starke Umsatzbasis im KI-Softwarebereich untermauert das Geschäftsmodell.",
+  "risiken": "Hoher Wettbewerb im Bereich spezialisierter KI-Software und möglicher Margendruck durch steigende Rechenkosten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 400.0,
+  "quelle": "google_news",
+  "titel": "Rogo Raises $400 Million in Series E, Surpasses $100 Million in ARR - Howl.Link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBUbjNlYU5uek5vZ281Sm95WmV1YnFqR2g4dFhmd3VWckNNb2NjdUVCdkJtLWc2QlNCaGxZ?oc=5",
+  "veroeffentlicht": "2026-12-11T12:35:33+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e7f382ec8bbe2baa",
+  "firma": "GoodVision AI",
+  "firma_key": "goodvision",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "GoodVision AI hat die SPAC-Fusion mit Calisa Acquisition Corp. abgeschlossen und startet am 11. Dezember 2026 den Handel an der Nasdaq.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Börsengang über den SPAC-Zusammenschluss ist vollzogen und der Handelsstart an der Nasdaq erfolgt heute. Über die genaue technologische Tiefe und Finanzkennzahlen liegen in der Meldung jedoch nur begrenzte Details vor.",
+  "risiken": "SPAC-Börsengänge weisen häufig eine hohe Volatilität und Verwässerungsrisiken nach Handelsstart auf.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "BBAI",
+   "SOUN"
+  ],
+  "aliase": [
+   "Goodvision AI Holding Limited"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "GoodVision AI completes SPAC merger with Calisa to list on Nasdaq - scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeTU1QWttaUUycS14eGU4OEhjU0hwZlVnSkZnVzhyQlI2YXVwRmp6R24tZ2ZtMnJ0Wm1DNTM4TGFxUlUxdEQtTFo2MTFodTNTU0JucEVUa3NOLWRlMmV5Qm84T09jYzE3a3J6MW9fdUVCcjRRbFc3WVhncmYwOF9SUWhPWTFXaXZadXJ5dkdlRWFaT3NTX0ZCWGEwTlR5ZmNIODVUajF3bjU?oc=5",
+  "veroeffentlicht": "2026-12-11T10:54:46+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "91fcb4e983f307b9",
+  "firma": "Power Upp",
+  "firma_key": "power upp",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Power Upp plant den Börsengang über eine 1,56 Milliarden US-Dollar schwere SPAC-Fusion mit Burtech Acquisition Corp. II, um vom Energiebedarf für KI-Rechenzentren zu profitieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Die Vereinbarung zur SPAC-Fusion mit einer Bewertung von 1,56 Milliarden US-Dollar ist offiziell angekündigt. Die Stromversorgung von KI-Rechenzentren ist aktuell einer der größten Engpässe der Branche und bietet starkes Wachstumspotenzial.",
+  "risiken": "SPAC-Deals können bis zum endgültigen Abschluss scheitern oder durch hohe Rückgabequoten der Aktionäre weniger Kapital als geplant einbringen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VST",
+   "CEG",
+   "VRT"
+  ],
+  "aliase": [
+   "Power Upp Holdings",
+   "Lia Invest"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.56,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Power Upp to go public in $1.56 billion SPAC deal - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2VzY21tSFRMLWhMaW5uZzBZdGRwbjJrTWFEd2l0UGt6aGFRckg1LTh2T1BYMEJUeUJwSUFtQWZrVkZCOURZbzRNLW8yT3pOQnNjak0wT2h4X25Db2xYdzVCS0RXV1V1SG9TT3hTeXNnTHJaLW1sV3RrRzMycHlvSk45QWNLSTd0Y3dFNXpMbTBDS2E5NExqWGx3?oc=5",
+  "veroeffentlicht": "2026-12-10T18:20:30+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4e8b334f8c43b166",
+  "firma": "ZincFive",
+  "firma_key": "zincfive",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Registrierungserklärung für die geplante SPAC-Fusion von ZincFive mit Spark I SPAC wurde für wirksam erklärt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "mittel",
+  "begruendung": "Mit der Wirksamkeitserklärung der SEC-Registrierung ist eine zentrale regulatorische Hürde für den Börsengang genommen. ZincFive liefert unterbrechungsfreie Stromversorgungslösungen auf Basis von Nickel-Zink-Batterien, die besonders für Rechenzentren relevant sind.",
+  "risiken": "Abhängigkeit vom erfolgreichen Votum der SPAC-Aktionäre und potenziell hohe Kapitalabflüsse bei Abschluss.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "ETN",
+   "ENS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SPKL: Spark I SPAC's ZincFive merger registration declared effective - Quantisnow",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdi13Y3dCaUZEdUNlRU8wR25VcjNTX0ZXS1paUThXSlRMVm0tODU3T2R2TFVGMWlUZEJIMGI4ZVl5alYyZnlVdHlqaTc5WXZFS0RFbTZpVGphRXhGdkxFNXMxdlJXNFFFSFA4NUEtNVJ1dzBWRFJrWTZrdWZqLWNPRld5aDctcnNheFMyVnNIQWtSZ0k?oc=5",
+  "veroeffentlicht": "2026-12-09T13:34:46+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "38744041d4ba5d93",
+  "firma": "FORT Robotics",
+  "firma_key": "fort robotics",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "FORT Robotics hat Manisha Patel zur neuen Finanzchefin (CFO) ernannt, um die geplante Börsennotierung an der Nasdaq vorzubereiten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Berufung einer erfahrenen CFO ist ein klarer Vorbereitungsschritt für einen geplanten Nasdaq-Börsengang. Sicherheits- und Steuerungssysteme für autonome Roboter gewinnen mit der zunehmenden Verbreitung von Robotik an Bedeutung.",
+  "risiken": "Ein konkreter Zeitplan oder ein offizieller S-1-Antrag liegen noch nicht vor, sodass sich der Börsengang verzögern kann.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "SERV",
+   "ISRG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FORT Robotics Appoints Manisha Patel as CFO Ahead of Planned Nasdaq Listing - citybiz",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzBJRFRROGd5MWJBN0VELXZndTZzUEJfTHZ3Y090dGVvSU93cDJ3RXpLaXAzelExODhxRGpFdVVNang0RnZ6RE0wcGxzSXZwZXFRWUNSTllxZUE0TnVJS0JUVnM4M1lZejNFcjhSUExUb3VSaGhFUkN5eG51Z29KeXc2TEV4ZXFUbVJjXzBQb2RmNFhPQzFZVFc1akFIRTRBaW41bl8waGZpMmcyN1Q0NFE2WVc?oc=5",
+  "veroeffentlicht": "2026-12-09T16:00:02+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bda927f4918c7ea9",
+  "firma": "ZutaCore",
+  "firma_key": "zutacore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "ZutaCore hat seine Series-C-Finanzierungsrunde auf 125 Millionen US-Dollar erweitert, um Flüssigkeitskühlung für KI-Rechenzentren auszubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "hoch",
+  "begruendung": "Die zweiphasige direkte Flüssigkeitskühlung adressiert eines der drängendsten Hardware-Probleme moderner KI-Rechenzentren. Die Beteiligung namhafter Industriepartner wie Mitsubishi Chemical und NTT Finance unterstreicht die strategische Bedeutung.",
+  "risiken": "Starker Wettbewerb im Kühlungsmarkt durch etablierte Anbieter wie Vertiv sowie lange Verkaufszyklen bei Rechenzentrumsbetreibern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "SMCI",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 125.0,
+  "quelle": "google_news",
+  "titel": "ZutaCore expands Series C to $125 million as AI data centers face cooling constraints - CTech",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5djNqamZleXJDR3ZyNk1MWTVHUVpJTHZNMDZmZXdZbUFFZ09PU1JXRzJLOGFzdzJhRVhUZ0VlZGhNRGQ2UXZ1RzBvbVpmY1NQTDhpcHdyMV9zbHFVRTJvbm1Nb2xmMTg?oc=5",
+  "veroeffentlicht": "2026-12-10T12:14:00+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a239f594f5931c8b",
+  "firma": "Beebop",
+  "firma_key": "beebop",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das belgische Energie-Startup Beebop hat 20 Millionen US-Dollar eingesammelt, um Heimspeicher und Elektrofahrzeuge zur Entlastung der Stromnetze zu vernetzen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Mit 1,8 GW angebundener Flexibilität adressiert Beebop Netzengpässe, die unter anderem durch den steigenden KI-Strombedarf verschärft werden. Für einen Börsengang ist das Unternehmen mit dieser Finanzierungsrunde aber noch in einem frühen Stadium.",
+  "risiken": "Regulatorische Hürden in verschiedenen europäischen Strommärkten und Abhängigkeit von Netzbetreibern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "STEM",
+   "FLNC",
+   "ENPH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 20.0,
+  "quelle": "google_news",
+  "titel": "Beebop Raises $20 Million and Reports 1.8 GW of Connected Flexibility - energynews.pro",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcy0zRUtpR3FYTnYxT25hRUZBMzFBdlJFbHZadXVqVzJqRE0zTEhpUUhlaE1ycXFHcFJEZkk4T3NLTlhqdnRONVFCeFR1QlZtZktQME9uQVFFOGh0UVNHdUlxMGlHQm4yRS1Iak5LODlONHZNeVFfbmRLbW90M2FselJacW5Yd3hvRDNqTUlVUElVcWJiRDNIOQ?oc=5",
+  "veroeffentlicht": "2026-12-11T12:07:03+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4fe9b8c1ee72c342",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Anbieter modularer KI-Rechenzentren Giga Energy hat 465 Millionen US-Dollar aufgenommen, davon rund zwei Drittel als Fremdkapital, um den Bau in den USA zu beschleunigen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Das Kapitalvolumen von 465 Millionen US-Dollar ermöglicht eine schnelle Skalierung modularer Rechenzentren für KI-Anwendungen. Die Kombination aus Energieversorgung und Rechenzentrumsbau trifft genau den aktuellen Engpass des Marktes.",
+  "risiken": "Der hohe Fremdkapitalanteil erhöht das Zins- und Auslastungsrisiko, falls die Nachfrage nach Rechenzentrumskapazität nachlässt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "APLD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Modular AI Data Center Builder Giga Energy Raises $465M, Two-Thirds of It Debt - Tech Times",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSEY0LWtacUlDRzBHalBIVklBajIxNmRHd3VnekFsUEpCaU4yNTMwVEpYWE5ZYTFaWTdaV1pJZEh3MzEydUVnbmtLNjFmS2NaNVFlcEJJS0pNOG1nMUZ0YUtmbVRzaGpEci1TaERvQnBvbWU1VkdpMDhJWnhXdEpCVHNZMG5kNnFzVmxsZ05MWEs0UG1kVHpMY0tYUm5zb0RMZ3A2ZGpZOXMxMGV5dXI5ZEIybzdNZGg2OWtzYjNoWFBQWjFmR3Jr?oc=5",
+  "veroeffentlicht": "2026-12-10T07:05:56+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c6cf3c6f158a5d4d",
+  "firma": "Exponential Technologies",
+  "firma_key": "exponential",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das vom ehemaligen OpenAI-COO Brad Lightcap geführte Unternehmen Exponential Technologies befindet sich in Gesprächen über eine Finanzierungsrunde von 300 Millionen US-Dollar zur Lösung des KI-Stromengpasses.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Führung durch den ehemaligen OpenAI-COO Brad Lightcap verschafft dem Vorhaben enormes Gewicht und Zugang zu Top-Investoren. Da sich die 300-Millionen-Dollar-Runde noch in Verhandlungen befindet, sind konkrete Details zur Technik noch spärlich.",
+  "risiken": "Die Finanzierungsrunde ist noch nicht abgeschlossen und Details zum Geschäftsmodell sind bislang kaum öffentlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "VST",
+   "GEV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 300.0,
+  "quelle": "google_news",
+  "titel": "Former OpenAI COO Brad Lightcap Seeks $300 Million to Solve AI’s Power Bottleneck - PYMNTS.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNGNrZklDU3lhcTl3dVFybnFKREpXajlVWWdmOFlEOHpnZmx1VHdwTHZnbzNObWRsbVA2cVpoNnBkd2dhZEZpYWMwdEtIMkJEbllleFBJU0RNY01tX25mSWVSTngtWkpnREhvNkNiNnNPaXZSZHJLNE9fN3ZUOEZUbnAydmRvdjdEb1FUVlJkTGI1dkdFSDZJMGk0YlJyMjZIOThfNzE5NjBxamNZWnd1SF9XTGNOUFVw?oc=5",
+  "veroeffentlicht": "2026-12-09T15:32:31+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ad6d2b036b7a05e2",
+  "firma": "Ceres",
+  "firma_key": "ceres",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ceres ist mit einer Finanzierungsrunde über 65 Millionen US-Dollar aus dem Stealth-Modus getreten, um Stromverbrauchs- und Leistungsengpässe in KI-Rechenzentren zu lösen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Eine 65-Millionen-Dollar-Runde direkt zum Marktstart zeigt starkes Investorenvertrauen in die Technologie. Die Optimierung von Stromverbrauch und Leistung in KI-Rechenzentren ist ein hochrelevanter Markt.",
+  "risiken": "Als junges Unternehmen direkt aus dem Stealth-Modus muss Ceres die Serienreife und Kundenakzeptanz erst noch beweisen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 65.0,
+  "quelle": "google_news",
+  "titel": "Ceres Emerges from Stealth with $65 Million to Break the Power Consumption and Performance Bottleneck in AI Data Centers - AiThority",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcmRQSmhSM1pvS2lfSzJ4NFhWd3Nyam95a3pTNUw2UU5PUkY1a1FETkwxT3ZwbnhWWmVBX2VSMUo4aW1lWG5WdERzanozM0MzSEJLV1ZwVjRkZDVGcTJWd2tOMmNTSmZCbGtheVRfbzVCQmhVaElXSUxwNXB3WEJKVUxHeGpZc3EweUZCZGFQcjVJQXlrenZiSDh1MzFzVDBPYkZHaUFGd1F2d3NMOXVkMlJOVEpKNU9CM2pkdkNtNmNnM0hIdHdzQXBxWm5KSmRIZzFGMURmMDVSSnVSSXFDZDRnMmdBeDJiTnB5QVg2N2hKSmg1T2dwTDM3Uklua2RT?oc=5",
+  "veroeffentlicht": "2026-12-10T13:22:31+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "93a6b8edb5497d2f",
+  "firma": "Hercules",
+  "firma_key": "hercules",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Hercules hat eine Series-A-Finanzierungsrunde über 41 Millionen US-Dollar unter Führung von General Catalyst abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit General Catalyst als Lead-Investor hat Hercules einen renommierten Geldgeber für seine 41-Millionen-Dollar-Series-A gewonnen. Für einen möglichen Börsengang befindet sich das Startup jedoch noch in einer frühen Phase.",
+  "risiken": "Hoher Wettbewerbsdruck im KI-Softwaresektor und noch wenig öffentliche Informationen zu Umsätzen oder Burggraben.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 41.0,
+  "quelle": "google_news",
+  "titel": "AI Startup Hercules Raises $41M Series A Led by General Catalyst - AiThority",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1FVOEhqTVdrM0xxTDlOMThwZEVxX2RQRmdPVFdxMmxLSW0wQzF2TFV3ejZNNUJOUHlNZTZjVlN0bVg2SzFrcnBOaU9RUm1GQWpXN25SeWJ2ZmZ3eklnTmtiSXYyWXkzMlFBNDRwQ250MEFkY1RLQzlURlozbkQzN2VPdVZnSDU1NmJlNUZSSFlBcFZTUEpuX25aZVJ1Wl9hR0NGUm0yQlV5NjhmczlGRzJKV0s5MmM?oc=5",
+  "veroeffentlicht": "2026-12-10T13:19:38+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7daf00118c705f70",
+  "firma": "Marlowe",
+  "firma_key": "marlowe",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Marlowe hat 277 Millionen US-Dollar eingesammelt, um eine KI-Computing-Alternative zu Nvidia aufzubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Finanzierung von 277 Millionen US-Dollar unterstreicht den großen Bedarf des Marktes an Hardware-Alternativen zu Nvidia. Sollte sich die Technologie durchsetzen, ist Marlowe ein klarer Kandidat für einen späteren Börsengang.",
+  "risiken": "Nvidias CUDA-Ökosystem stellt einen extrem hohen Burggraben dar, gegen den neue Chip-Architekturen nur schwer ankommen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 277.0,
+  "quelle": "google_news",
+  "titel": "Marlowe raises $277 million to build AI computing alternative to Nvidia - Techli",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZXVBbWFuVmp2WEFoRXlqeVo4QjdiREFpTkZhX09ibVFraE55bmczWnBxQ0pYRkpZb1ZsQ1ZiX1F1ZzZNaEhobVhvcnFQTTROcE1GbE9SOGJYNjVVMmhXSWQ0VE1LODJQX0dydHBFb056QlYyei05X3l1OUFDQ0RPYVpRdzlNeFRjcmZ3N1cwM1Bja3JzWjQ5NHVDb2Y?oc=5",
+  "veroeffentlicht": "2026-12-10T23:01:10+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "17f427bb22191cbc",
+  "firma": "Lucidean",
+  "firma_key": "lucidean",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Lucidean hat eine Series-A-Runde über 44 Millionen US-Dollar abgeschlossen, um optische Verbindungstechnologie für KI-Rechenzentren zu kommerzialisieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Optische Verbindungen sind entscheidend, um Datenengpässe und Stromverbrauch zwischen KI-Chips in Rechenzentren zu reduzieren. Die 44-Millionen-Dollar-Series-A ermöglicht den Übergang in die Kommerzialisierung.",
+  "risiken": "Starke Konkurrenz durch etablierte Anbieter wie Coherent, Lumentum oder Broadcom sowie Herausforderungen bei der Massenfertigung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "COHR",
+   "LITE",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 44.0,
+  "quelle": "google_news",
+  "titel": "Lucidean Raises $44M Series A to Commercialize AI Data Center Optics - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2dDUTB0c1IwaEhhcU9JczN0dV9acFJsc0FLY09lZGluYXo3eHl5b0ZMdk1Gd1BJYldZMWFvWDZpMHA0U1lHYWpYMFRCYVJFVF9vQkNGaWJ6S0pWUDhWNWpCeDhqakdrMTF6NEFZRG1sV0taQUtGdmk5MnlrTlNUQ01aODBiQXU0Zk5KMDlJc2tOVUE?oc=5",
+  "veroeffentlicht": "2026-12-10T11:46:04+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b7651797101cb998",
+  "firma": "Poin2 Technology",
+  "firma_key": "poin2",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Poin2 Technology hat insgesamt 142 Millionen US-Dollar an Finanzierungsmitteln eingesammelt und wurde dafür ausgezeichnet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit 142 Millionen US-Dollar eingeworbenem Kapital hat Poin2 Technology eine beachtliche Größe für ein Hardware- und Infrastruktur-Startup erreicht. Die genaue Bewertung und der Zeitplan für einen Börsengang sind jedoch nicht genannt.",
+  "risiken": "Wenig öffentliche Details zur aktuellen Umsatzentwicklung und zum genauen Kommerzialisierungsgrad.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ALAB",
+   "CRDO",
+   "MRVL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 142.0,
+  "quelle": "google_news",
+  "titel": "Poin2 Technology Takes Grand Prize After Raising $142 Million - 코리아스타트업포스트",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NS2ZWaFo3aktwWGpIbk5rRWZxNnZvX2dVM2ZzTlBDdVk4QU9vdEZVVGJsbFpxdGZSdEhtMGtEbmE5WUg4bUFweFR3Y2J5VXo5YVlDcw?oc=5",
+  "veroeffentlicht": "2026-12-11T01:37:00+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b55466776560a7e5",
+  "firma": "Perimeter Compute",
+  "firma_key": "perimeter compute",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Perimeter Compute hat eine Seed-Finanzierungsrunde über 41 Millionen US-Dollar abgeschlossen, um dezentrale KI-Inferenz-Hubs aufzubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Seed-Runde von 41 Millionen US-Dollar ist außergewöhnlich groß und zeigt das starke Investoreninteresse an spezialisierter Infrastruktur für KI-Inferenz. Bis zu einem möglichen Börsengang dürfte es aber noch einige Jahre dauern.",
+  "risiken": "Hoher Kapitalbedarf beim Aufbau physischer Rechenzentrums-Hubs und Konkurrenz durch große Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NBIS",
+   "CRWV",
+   "EQIX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 41.0,
+  "quelle": "google_news",
+  "titel": "Perimeter Compute Raises $41M Seed to Deploy AI Inference Hubs - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0VtdFBEblY1Yldzck5fUWs4Zk9tRkhjaENBc2MyTmtlUzdXMTRnTG41ZDEzRjRUTVRrcDlza0FuSWdQNFZaYnhhbGRFcHl6NFZJUnFCWm1lZmY1Y3RjQ3VLWHZWUnpfQ3g1UU4tNjlJeVJubWRtWG5Yc194NGw4cjhvX2MtX3BxZWY0?oc=5",
+  "veroeffentlicht": "2026-12-09T19:33:01+00:00",
+  "bewertet_am": "2026-12-11T12:55:45+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
