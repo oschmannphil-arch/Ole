@@ -95,13 +95,29 @@ def peers_for(rows: list[dict], own: str | None, cfg: dict, limit: int = 5) -> l
     return out[:limit]
 
 
-def build_context(rows: list[dict], report: dict, news: list[dict]) -> dict:
+def listing_fact(entry: dict | None) -> dict | None:
+    """Belegte Börsennotierung (SEC-Liste, Nasdaq-Kalender, Schlagzeile) als Tatsache für die Analyse."""
+    ipo = (entry or {}).get("ipo") or {}
+    if ipo.get("status") != "erfolgt":
+        return None
+    quelle = {"sec_tickerliste": "SEC company_tickers.json", "nasdaq_ipo_kalender": "Nasdaq-IPO-Kalender",
+              "schlagzeile": "Schlagzeile"}.get(ipo.get("quelle", ""), ipo.get("quelle", ""))
+    fact = {"ticker": (entry or {}).get("boersenkuerzel") or ipo.get("ticker", ""), "quelle": quelle}
+    for k in ("boerse", "datum", "beleg"):
+        if ipo.get(k):
+            fact[k] = ipo[k]
+    return fact
+
+
+def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict | None = None) -> dict:
     latest = rows[-1]
     keep = ("firma", "ereignis", "sektoren", "rolle", "score", "eintrittswahrscheinlichkeit", "sicherheit",
             "zusammenfassung", "begruendung", "risiken", "boersenkuerzel")
+    fact = listing_fact(entry)
     return {
         "heute": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
         "firma": {k: latest.get(k) for k in keep},
+        **({"boersennotiert_laut_sec" if fact["quelle"].startswith("SEC") else "boersennotiert_belegt": fact} if fact else {}),
         "bisherige_meldungen": [
             {"datum": r["bewertet_am"][:10], "ereignis": r["ereignis"], "titel": r.get("titel", "")} for r in rows[-6:]
         ],
@@ -144,6 +160,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
 
     # 1. Daten sammeln (Kurse, News) – kostet keine KI-Anfragen.
     jobs = []
+    firms = (getattr(store, "companies", None) or {}).get("firmen", {})
     for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
         own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
                                                          .get(key) or {}).get("boersenkuerzel", ""))
@@ -156,7 +173,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             news = news_fetcher(rows[-1]["firma"], own)
         except Exception as exc:  # noqa: BLE001
             news, report["fehler"]["news"] = [], str(exc)[:120]
-        jobs.append((key, rows, own, report, news, build_context(rows, report, news)))
+        jobs.append((key, rows, own, report, news, build_context(rows, report, news, firms.get(key))))
 
     # 2. KI: mehrere Firmen pro Anfrage, wenn der Anbieter das kann (Gemini), sonst einzeln.
     batch = acfg.get("batch_size", 1) if hasattr(analyzer, "analyze_companies") else 1

@@ -278,3 +278,98 @@ def test_fetch_listings_parses_responses_and_survives_partial_failure(monkeypatc
     assert out["sec"]["ok"] and "QNTM" in out["sec"]["tickers"]
     assert out["nasdaq"]["ok"] and len(out["nasdaq"]["zeilen"]) == 4 and "2026-11" in out["nasdaq"]["fehler"]
     assert any(h and h.get("Referer") for u, h in calls if "nasdaq" in u)
+
+
+# ---------- Anthropic-Fall: börsennotiert laut SEC, Analyse sagt noch "IPO geplant" ----------
+
+def sec_only():
+    idx = listing.parse_sec_tickers(json.loads((FIX / "company_tickers.json").read_text()))
+    return {"sec": {"ok": True, "fehler": "", "index": idx, "tickers": sorted(v["ticker"] for v in idx.values())},
+            "nasdaq": {"ok": False, "fehler": "", "zeilen": []}}
+
+
+def test_sec_company_tickers_exact_match_only():
+    idx = listing.parse_sec_tickers(json.loads((FIX / "company_tickers.json").read_text()))
+    assert idx["anthropic"]["ticker"] == "ANT" and idx["exact sciences"]["ticker"] == "EXAS"
+    store = Store(__import__("tempfile").mkdtemp())
+    store.assessments = [row("Exa", "IPO geplant"), row("Anthropic", "IPO geplant")]
+    registry.build(store, CFG, sec_only(), NOW)
+    assert store.assessments[0]["ereignis"] == "IPO geplant"            # "Exa" ist nicht "Exact Sciences"
+    assert store.assessments[1]["ereignis"] == "Börsengang erfolgt" and store.assessments[1]["boersenkuerzel"] == "ANT"
+
+
+def test_fallback_to_company_tickers_json(monkeypatch):
+    class Resp:
+        def __init__(self, p):
+            self.p = p
+
+        def json(self):
+            return self.p
+
+    def fake_get(url, **kw):
+        if "exchange" in url:
+            raise OSError("404")
+        return Resp(json.loads((FIX / "company_tickers.json").read_text()))
+
+    monkeypatch.setattr(listing, "_get", fake_get)
+    out = listing.fetch_listings(dict(CFG, listen={"sec_tickerliste": True, "nasdaq_ipo_kalender": False}), NOW)
+    assert out["sec"]["ok"] and "ANT" in out["sec"]["tickers"]
+
+
+def test_research_uses_sec_ticker_and_tells_gemini(tmp_path):
+    from ole import research
+    captured = {}
+
+    class An:
+        model = "fake"
+        quota = None
+
+        def analyze_company(self, ctx):
+            captured["ctx"] = ctx
+            return {"aktueller_stand": "IPO geplant", "boersenkuerzel": "", "urteil": "neutral"}  # Modell widerspricht
+
+    class Cache:
+        errors = {}
+        asked = []
+
+        def get(self, t):
+            self.asked.append(t)
+            return None
+
+    store = Store(tmp_path)
+    store.assessments = [row("Anthropic", "IPO geplant", t="2026-12-11T10:00:00+00:00")]
+    registry.build(store, CFG, sec_only(), NOW)                       # wie vor der Analyse im Lauf
+    cache = Cache()
+    out = research.run_research(dict(CFG, analysis=dict(CFG["analysis"], batch_size=1)), store, An(), cache=cache,
+                                news_fetcher=lambda *a: [], sleep=lambda s: None)
+    assert out["analysen"] == 1 and "ANT" in cache.asked              # Kursanalyse läuft mit dem SEC-Kürzel
+    assert captured["ctx"]["boersennotiert_laut_sec"] == {"ticker": "ANT", "quelle": "SEC company_tickers.json"}
+    assert store.analyses["anthropic"]["markt"]["eigener_ticker"] == "ANT"
+    registry.build(store, CFG, sec_only(), NOW)                       # nach der Analyse: Anzeige-Stand korrigiert
+    assert store.analyses["anthropic"]["aktueller_stand"] == "Börsengang erfolgt"
+    assert store.analyses["anthropic"]["aktueller_stand_modell"] == "IPO geplant"
+    assert store.analyses["anthropic"]["boersenkuerzel"] == "ANT"
+
+
+def test_company_news_adds_ipo_search_over_60_days(monkeypatch):
+    from ole import sources as s
+    seen_queries = []
+
+    def fake_rows(query, days):
+        seen_queries.append((query, days))
+        if "IPO" in query:
+            return [{"titel": "Anthropic debuts on Nasdaq", "quelle": "X", "datum": "2026-11-19", "url": "u"}]
+        return [{"titel": "Anthropic news", "quelle": "Y", "datum": "2026-12-10", "url": "v"}]
+
+    monkeypatch.setattr(s, "_news_rows", fake_rows)
+    news = s.fetch_company_news("Anthropic", None)
+    assert [n["titel"] for n in news] == ["Anthropic news", "Anthropic debuts on Nasdaq"]
+    assert seen_queries == [('"Anthropic"', 7), ('"Anthropic" IPO', 60)]
+
+    def failing(query, days):
+        if "IPO" in query:
+            raise OSError("429")
+        return [{"titel": "t", "quelle": "", "datum": "2026-12-10", "url": ""}]
+
+    monkeypatch.setattr(s, "_news_rows", failing)
+    assert len(s.fetch_company_news("Anthropic", None)) == 1

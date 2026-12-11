@@ -287,6 +287,8 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
   (z. B. Börsengang inzwischen erfolgt). Die bisherige Bewertung kann veraltet oder falsch sein.
 - "faktencheck_websuche" ist eine Websuche von heute. Sie ist die aktuellste Quelle und hat Vorrang vor allem anderen
   (auch vor der bisherigen Bewertung). Ist sie "nicht verfügbar", stütze dich auf die Schlagzeilen.
+- Steht im Feld "boersennotiert_laut_sec" bzw. "boersennotiert_belegt" eine Börsennotierung, ist sie belegt:
+  Widersprich ihr nicht (aktueller_stand = "Börsengang erfolgt", boersenkuerzel übernehmen).
 - Keine Anlageberatung, keine Kauf-/Verkaufsempfehlung.
 
 """

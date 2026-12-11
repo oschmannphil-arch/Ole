@@ -132,8 +132,13 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         if book is not None:
             book.set_catch_up("bewertung", processed < len(new_items))
 
-    if analyzer is not None:  # dieselbe Firma unter verschiedenen Namen vor der Analyse zusammenführen
-        entities.apply(store, cfg.get("firmen_aliase"), known=(store.companies or {}).get("zuordnung"))
+    if analyzer is not None:
+        # Vor der Analyse: Firmen zusammenführen und belegte Börsennotierungen (SEC-Liste) eintragen, damit
+        # die Kursanalyse schon in diesem Lauf mit dem richtigen Kürzel läuft.
+        try:
+            registry.build(store, cfg, listings, now)
+        except Exception:  # noqa: BLE001
+            entities.apply(store, cfg.get("firmen_aliase"), known=(store.companies or {}).get("zuordnung"))
 
     research_status = {"analysen": 0, "analyse_hinweis": ""}
     acfg = cfg.get("analysis", {})
