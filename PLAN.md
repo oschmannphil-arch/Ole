@@ -40,7 +40,9 @@ GitHub Actions (stündlich)
 
 1. **MVP (fertig):** alle vier Quellen, Gemini-Bewertung, Dashboard mit Filtern, Watchlist,
    Politik-Signalen, Quellen-Status und Score-Verlauf.
-2. **Recherche:** Bewertungen mit Google-Suche anreichern (Grounding), sofern im Gratis-Kontingent verfügbar.
+2. **Begründete Analyse (fertig):** Kurskennzahlen, Vergleich ähnlicher Kursmuster (eigene Firma und
+   Vergleichsfirmen, gegen Grundrate), Entwicklung vergleichbarer Firmen nach dem Börsengang, aktuelle News,
+   von Gemini zu Urteil, Chancen und Risiken zusammengefasst.
 3. **Kalibrierung:** Nach einigen Monaten prüfen, welche Bewertungen gestimmt haben
    (Kurs nach 6/12 Monaten, Folgefinanzierungen), und die Gewichte anpassen.
 4. **Optional:** Benachrichtigung bei neuen Top-Treffern (z. B. E-Mail oder Telegram).

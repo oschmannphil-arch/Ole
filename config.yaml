@@ -89,6 +89,24 @@ weights:
   finanzen: 15
   staat: 15
 
+# Begründete Analyse (Kurse, ähnliche Muster, Vergleichsfirmen, aktuelle News)
+analysis:
+  enabled: true
+  min_score: 70        # nur Firmen ab diesem Score
+  max_per_run: 3       # höchstens so viele Analysen pro Lauf (je 1 Gemini-Anfrage)
+  refresh_days: 3      # Analyse spätestens nach so vielen Tagen erneuern
+  benchmark: QQQ       # Vergleichsindex (Nasdaq-100)
+  # Börsennotierte Vergleichsfirmen je Sektor (zusätzlich zu denen, die Gemini vorschlägt)
+  peers:
+    KI: [NVDA, PLTR, CRWV, AMD]
+    Quantencomputing: [IONQ, RGTI, QBTS, QUBT]
+    Energie: [OKLO, SMR, CEG, VST, NNE]
+    Halbleiter: [TSM, NVDA, AVGO, ARM, GFS]
+    Rechenzentren: [VRT, CRWV, EQIX, NBIS]
+    Robotik: [ISRG, SYM, TSLA]
+    Raumfahrt: [RKLB, ASTS, LUNR, PL]
+    Sonstige Technik: [QQQ]
+
 # Ab hier gilt ein Treffer im Dashboard als "Top".
 top:
   min_score: 75

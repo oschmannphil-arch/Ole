@@ -36,6 +36,25 @@ Gemini vergibt pro Kriterium 0–10 Punkte, daraus wird ein **Potenzial-Score 0�
 Dazu: **Eintrittswahrscheinlichkeit** (findet der IPO wirklich statt?), **Sicherheit** der Einschätzung,
 Begründung, Risiken und Quellenlinks. „Top“ = Score ≥ 75 und Sicherheit mindestens „mittel“.
 
+## Begründete Analyse
+
+Für Firmen mit Score ≥ 70 (höchstens 3 pro Lauf, alle 3 Tage oder bei neuen Meldungen erneuert) erstellt Ole
+eine ausführliche Analyse, sichtbar in der Detailansicht des Dashboards:
+
+- **Kurse:** Kennzahlen (Rendite 1 M / 3 M / 1 J, Volatilität, Abstand vom Jahreshoch, Trend, RSI) der Firma –
+  falls börsennotiert – und ihrer Vergleichsfirmen sowie des Nasdaq-100 (QQQ), mit 1-Jahres-Chart.
+  Kursdaten kommen kostenlos von Yahoo Finance (Ersatz: Stooq).
+- **Ähnliche Muster:** Ole sucht in den letzten 10 Jahren der Firma und der Vergleichsfirmen die 60-Tage-Verläufe,
+  die dem aktuellen Verlauf am meisten ähneln, und zeigt, wie es danach (20 / 60 Handelstage) weiterging –
+  immer neben der Grundrate (Durchschnitt aller Zeiträume), damit Zufall erkennbar bleibt.
+- **Nach dem Börsengang:** Für nicht börsennotierte Firmen zeigt Ole, wie sich junge Vergleichsfirmen ab ihrem
+  ersten Handelstag entwickelt haben.
+- **Aktuelle News:** Schlagzeilen der letzten 7 Tage (Google News).
+- **Gemini** fasst alles zu Urteil (positiv/neutral/negativ), Fazit, Kursanalyse, Mustervergleich,
+  Nachrichtenlage, Chancen, Risiken und „Worauf achten“ zusammen. Alle Zahlen rechnet Python, nicht die KI.
+
+Vergleichsfirmen: Gemini schlägt pro Meldung 2–4 vor, dazu kommen feste Listen je Sektor in `config.yaml`.
+
 ## Einrichtung (einmalig)
 
 1. **Gemini-Schlüssel holen:** In [Google AI Studio](https://aistudio.google.com/apikey) „Create API key“.
@@ -70,7 +89,9 @@ python -m pytest                      # Tests
 
 ```
 ole/sources.py     Quellen abrufen (EDGAR, Weißes Haus, Truth Social, Google News)
-ole/analyze.py     Bewertung mit Gemini (Prompt, JSON-Schema, Score)
+ole/analyze.py     Bewertung und Analyse mit Gemini (Prompts, JSON-Schemas, Score)
+ole/market.py      Kursdaten, Kennzahlen, ähnliche Muster, Entwicklung nach Börsengang
+ole/research.py    begründete Analyse: Auswahl der Firmen, Daten sammeln, Gemini
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
 ole/main.py        ein Lauf von Anfang bis Ende
 ole/build_site.py  Dashboard bauen

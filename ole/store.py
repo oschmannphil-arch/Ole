@@ -20,6 +20,7 @@ class Store:
         self.dir.mkdir(parents=True, exist_ok=True)
         self.seen: dict[str, str] = self._load("seen.json", {})
         self.assessments: list[dict] = self._load("assessments.json", [])
+        self.analyses: dict[str, dict] = self._load("analyses.json", {})
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -53,4 +54,5 @@ class Store:
         self.prune_seen()
         self._save("seen.json", self.seen)
         self._save("assessments.json", self.assessments)
+        self._save("analyses.json", self.analyses)
         self._save("status.json", status)

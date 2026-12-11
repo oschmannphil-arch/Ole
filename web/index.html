@@ -87,6 +87,22 @@
   .crit .bar i { background: var(--accent); }
   .hist { width: 100%; font-size: 13px; }
   .hist td { padding: 6px 4px; }
+  .analysis { margin-top: 26px; padding-top: 6px; border-top: 1px solid var(--line); }
+  .analysis h3 { font-size: 16px; margin: 14px 0 4px; display: flex; gap: 10px; align-items: center; }
+  .verdict { font-size: 12px; padding: 2px 9px; border-radius: 99px; font-weight: 600; background: #2a2f36; color: var(--muted); }
+  .verdict.positiv { background: #163828; color: var(--accent); }
+  .verdict.negativ { background: #3a1a1a; color: var(--red); }
+  .mini { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 6px 0; }
+  .mini th { font-size: 11px; padding: 4px 5px; cursor: default; }
+  .mini td { padding: 5px; font-family: var(--mono); font-size: 12px; }
+  .mini td:first-child { font-family: inherit; font-weight: 600; }
+  .pos { color: var(--accent); } .neg { color: var(--red); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 3px; margin-right: 5px; vertical-align: middle; }
+  .points { margin: 4px 0; padding-left: 18px; } .points li { margin: 2px 0; }
+  .news li { margin: 4px 0; }
+  .vchip { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; vertical-align: 1px; }
+  .small { font-size: 12px; }
   footer { color: var(--muted); font-size: 12px; text-align: center; padding: 20px; border-top: 1px solid var(--line); }
   @media (max-width: 760px) {
     header, main { padding-left: 14px; padding-right: 14px; }
@@ -195,7 +211,7 @@ function renderKpis() {
   const tops = COMPANIES.filter((c) => isTop(c.latest)).length;
   const ipos = COMPANIES.filter((c) => c.latest.ereignis === "IPO-Antrag" && new Date(c.latest.bewertet_am) >= weekAgo).length;
   const k = [[COMPANIES.length, "Firmen bewertet"], [tops, "Top-Treffer"], [recent, "Bewertungen (24 h)"],
-             [ipos, "IPO-Anträge (7 Tage)"], [POLICY.length, "Politik-Signale"]];
+             [ipos, "IPO-Anträge (7 Tage)"], [Object.keys(DATA.analysen || {}).length, "Analysen"], [POLICY.length, "Politik-Signale"]];
   $("#kpis").innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 
@@ -266,7 +282,7 @@ function renderList() {
     <tr data-key="${esc(c.key)}">
       <td><button class="star ${watch.has(c.key) ? "on" : ""}" data-star="${esc(c.key)}" title="Watchlist">★</button></td>
       <td><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
-      <td><b>${esc(a.firma)}</b>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}</td>
+      <td><b>${esc(a.firma)}</b>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${verdictChip(c.key)}</td>
       <td>${esc(a.ereignis)}</td>
       <td class="hide-sm">${chips(c.sectors)}</td>
       <td class="hide-sm muted">${esc(a.rolle)}</td>
@@ -304,6 +320,80 @@ function renderPolicy() {
       <td class="muted">${fmtDay(a.bewertet_am)}</td></tr>`).join("") + `</tbody></table>`
     : `<div class="empty">Noch keine Politik-Signale.</div>`;
   document.querySelectorAll("tbody tr").forEach((tr) => tr.onclick = () => openDetail(rows[+tr.dataset.i], [rows[+tr.dataset.i]]));
+}
+
+const COLORS = ["#4cc38a", "#6aa8ff", "#e0a63a", "#c792ea", "#f07272", "#5fd3e0", "#8b95a3"];
+
+function verdictChip(key) {
+  const an = (DATA.analysen || {})[key];
+  return an ? `<span class="vchip verdict ${esc(an.urteil)}" title="Analyse vom ${fmtDay(an.analysiert_am)}">${esc(an.urteil)}</span>` : "";
+}
+
+function pct(v) {
+  if (v === null || v === undefined) return `<span class="muted">–</span>`;
+  const cls = v > 0 ? "pos" : v < 0 ? "neg" : "";
+  return `<span class="${cls}">${v > 0 ? "+" : ""}${Number(v).toLocaleString("de-DE")} %</span>`;
+}
+const pctText = (v) => v === null || v === undefined ? "–" : `${v > 0 ? "+" : ""}${Number(v).toLocaleString("de-DE")} %`;
+const num = (v) => v === null || v === undefined ? `<span class="muted">–</span>` : Number(v).toLocaleString("de-DE");
+
+function lineChart(paths, own) {
+  const names = Object.keys(paths || {}).filter((t) => paths[t].length > 1);
+  if (!names.length) return "";
+  const w = 560, h = 160, pad = 8;
+  const all = names.flatMap((t) => paths[t].map((p) => p[1]));
+  const lo = Math.min(...all, 100), hi = Math.max(...all, 100);
+  const dates = [...new Set(names.flatMap((t) => paths[t].map((p) => p[0])))].sort();
+  const x = (d) => pad + dates.indexOf(d) / Math.max(1, dates.length - 1) * (w - 2 * pad);
+  const y = (v) => h - pad - (v - lo) / Math.max(1, hi - lo) * (h - 2 * pad);
+  const lines = names.map((t, i) => `<polyline fill="none" stroke="${COLORS[i % COLORS.length]}" stroke-width="${t === own ? 2.6 : 1.4}"
+      opacity="${t === own || !own ? 1 : .75}" points="${paths[t].map((p) => x(p[0]).toFixed(1) + "," + y(p[1]).toFixed(1)).join(" ")}"/>`).join("");
+  const legend = names.map((t, i) => `<span><i style="background:${COLORS[i % COLORS.length]}"></i>${esc(t)} ${pct(Math.round((paths[t].at(-1)[1] - 100) * 10) / 10)}</span>`).join("");
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img" aria-label="Kursverlauf 1 Jahr, normiert auf 100">
+    <line x1="0" x2="${w}" y1="${y(100)}" y2="${y(100)}" stroke="#2a323d" stroke-dasharray="4 4"/>${lines}</svg>
+    <div class="legend">${legend}</div>`;
+}
+
+function analysisHtml(an) {
+  if (!an) return "";
+  const m = an.markt || {}, k = m.kennzahlen || {}, own = m.eigener_ticker;
+  const list = (arr) => arr && arr.length ? `<ul class="points">${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">–</p>`;
+  const kRows = Object.entries(k).map(([t, v]) => `<tr><td>${esc(t)}${t === own ? " ★" : ""}</td><td>${num(v.kurs)}</td>
+      <td>${pct(v.rendite_1m)}</td><td>${pct(v.rendite_3m)}</td><td>${pct(v.rendite_1j)}</td><td>${num(v.volatilitaet)}</td>
+      <td>${pct(v.abstand_hoch_1j)}</td><td>${num(v.rsi14)}</td></tr>`).join("");
+  const mu = m.muster || {};
+  const muRows = (mu.treffer || []).map((r) => `<tr><td>${esc(r.ticker)}</td><td>${esc(r.von)} – ${esc(r.bis)}</td>
+      <td>${num(r.aehnlichkeit)}</td><td>${pct(r.danach_20t)}</td><td>${pct(r.danach_60t)}</td></tr>`).join("");
+  const muSummary = mu.treffer ? `<tr><td>Median</td><td class="muted">ähnliche Muster vs. Grundrate</td><td></td>
+      <td>${pct(mu.median_20t)}<br><span class="muted">Ø ${pctText(mu.grundrate_median_20t)}</span></td>
+      <td>${pct(mu.median_60t)}<br><span class="muted">Ø ${pctText(mu.grundrate_median_60t)}</span></td></tr>
+      <tr><td>Anteil positiv</td><td></td><td></td><td>${mu.anteil_positiv_20t ?? "–"} %<br><span class="muted">Ø ${mu.grundrate_positiv_20t ?? "–"} %</span></td>
+      <td>${mu.anteil_positiv_60t ?? "–"} %<br><span class="muted">Ø ${mu.grundrate_positiv_60t ?? "–"} %</span></td></tr>` : "";
+  const ipo = Object.entries(m.nach_boersengang || {}).map(([t, v]) => `<tr><td>${esc(t)}</td><td>${esc(v.erster_handelstag)}</td>
+      <td>${pct(v.rendite_1m)}</td><td>${pct(v.rendite_6m)}</td><td>${pct(v.rendite_12m)}</td><td>${pct(v.rendite_bis_heute)}</td></tr>`).join("");
+  const news = (an.news || []).map((n) => { const u = safeUrl(n.url); return `<li><span class="muted">${esc(n.datum)} · ${esc(n.quelle)}</span><br>
+      ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.titel)}</a>` : esc(n.titel)}</li>`; }).join("");
+  const errs = Object.entries(m.fehler || {});
+  return `<div class="analysis">
+    <h3>Begründete Analyse <span class="verdict ${esc(an.urteil)}">${esc(an.urteil)}</span></h3>
+    <div class="muted small">Stand ${fmtDate(an.analysiert_am)} · Score damals ${an.score_bei_analyse} · ${esc(an.modell || "")}</div>
+    <h4>Fazit</h4><p>${esc(an.fazit)}</p>
+    <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
+    ${lineChart(m.verlauf, own) ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100</div>${lineChart(m.verlauf, own)}` : ""}
+    ${kRows ? `<table class="mini"><tr><th>Ticker</th><th>Kurs</th><th>1 M</th><th>3 M</th><th>1 J</th><th>Vola</th><th>vom Hoch</th><th>RSI</th></tr>${kRows}</table>` : ""}
+    <h4>Mustervergleich</h4><p>${esc(an.mustervergleich)}</p>
+    ${muRows ? `<div class="muted small">Ähnlichste ${mu.fenster_tage}-Tage-Verläufe und was danach geschah (grau: Durchschnitt aller Zeiträume)</div>
+      <table class="mini"><tr><th>Ticker</th><th>Zeitraum</th><th>Ähnl.</th><th>+20 T</th><th>+60 T</th></tr>${muRows}${muSummary}</table>` : ""}
+    ${ipo ? `<div class="muted small">Vergleichsfirmen: Entwicklung ab dem ersten Handelstag</div>
+      <table class="mini"><tr><th>Ticker</th><th>Start</th><th>1 M</th><th>6 M</th><th>12 M</th><th>bis heute</th></tr>${ipo}</table>` : ""}
+    <h4>Nachrichtenlage</h4><p>${esc(an.nachrichtenlage)}</p>
+    ${news ? `<ul class="news points">${news}</ul>` : ""}
+    <h4>Chancen</h4>${list(an.chancen)}
+    <h4>Risiken</h4>${list(an.risiken)}
+    <h4>Worauf achten</h4>${list(an.beobachten)}
+    ${errs.length ? `<p class="muted small">Nicht abrufbar: ${errs.map(([t, e]) => esc(t)).join(", ")}</p>` : ""}
+    <p class="muted small">Historische Kursmuster sagen die Zukunft nicht voraus. Keine Anlageberatung.</p>
+  </div>`;
 }
 
 function openCompany(key) {
@@ -347,7 +437,8 @@ function openDetail(a, history) {
     <h4>Risiken</h4><p>${esc(a.risiken)}</p>
     <h4>Kriterien (0–10)</h4>${crit}
     ${history.length > 1 ? `<h4>Score-Verlauf</h4>${sparkline(history)}` : ""}
-    <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>`;
+    <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
+    ${analysisHtml((DATA.analysen || {})[key])}`;
   $("#detail").classList.add("open"); $("#overlay").classList.add("open");
   $("#detail").setAttribute("aria-hidden", "false");
   $("#detail .close").onclick = closeDetail;

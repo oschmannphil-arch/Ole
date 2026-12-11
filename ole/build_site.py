@@ -26,6 +26,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         "erstellt": now_iso(),
         "status": load("status.json", {}),
         "bewertungen": load("assessments.json", []),
+        "analysen": load("analyses.json", {}),
         "kriterien": CRITERIA,
         "gewichte": cfg["weights"],
         "top": cfg["top"],

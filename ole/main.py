@@ -15,6 +15,7 @@ from pathlib import Path
 import yaml
 
 from .analyze import GeminiAnalyzer, QuotaExhausted
+from .research import run_research
 from .sources import fetch_all, prioritize
 from .store import Store, now_iso
 
@@ -31,7 +32,7 @@ def chunks(items: list, size: int):
         yield items[i : i + size]
 
 
-def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) -> dict:
+def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, research=run_research) -> dict:
     started = now_iso()
     results = results if results is not None else fetch_all(cfg)
     new_items = prioritize([it for r in results for it in r.items if store.is_new(it.id)])
@@ -39,7 +40,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) 
     new_items = list({it.id: it for it in new_items}.values())
 
     gcfg = cfg["gemini"]
-    processed, added, calls, note = 0, 0, 0, ""
+    processed, added, calls, note, quota_gone = 0, 0, 0, "", False
     if analyzer is None:
         note = "Probelauf ohne Gemini"
     else:
@@ -54,6 +55,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) 
                 rows = analyzer.analyze(batch)
             except QuotaExhausted:
                 note = "Gemini-Tageskontingent aufgebraucht – Rest folgt später"
+                quota_gone = True
                 break
             except Exception as exc:  # noqa: BLE001 – Batch bleibt unmarkiert und wird erneut versucht
                 note = f"Gemini-Fehler: {exc}"[:300]
@@ -62,6 +64,13 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) 
             store.mark_seen(it.id for it in batch)
             processed += len(batch)
             added += len(rows)
+
+    research_status = {"analysen": 0, "analyse_hinweis": ""}
+    if analyzer is not None and not quota_gone and cfg.get("analysis", {}).get("enabled") \
+            and hasattr(analyzer, "analyze_company"):
+        if calls:
+            sleep(gcfg["pause_seconds"])
+        research_status = research(cfg, store, analyzer, sleep=sleep)
 
     status = {
         "letzter_lauf": started,
@@ -73,6 +82,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep) 
         "neue_bewertungen": added,
         "gemini_anfragen": calls,
         "hinweis": note,
+        **research_status,
         "quellen": [{"name": r.name, "ok": r.ok, "anzahl": r.count, "fehler": r.error} for r in results],
     }
     if analyzer is not None:
@@ -105,6 +115,7 @@ def main(argv=None) -> int:
         f"Neu: {status['neue_meldungen']}, verarbeitet: {status['verarbeitet']}, "
         f"Bewertungen: {status['neue_bewertungen']}, Gemini-Anfragen: {status['gemini_anfragen']}. {status['hinweis']}"
     )
+    print(f"Analysen: {status['analysen']}. {status['analyse_hinweis']}")
     return 0
 
 
