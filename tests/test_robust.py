@@ -155,3 +155,56 @@ def test_catch_up_flag_is_cleared_when_nothing_is_open(tmp_path):
     main.run(CFG, Store(tmp_path), an, results=[sources.SourceResult("google_news", True, 0, "", [])], now=NOW,
              sleep=lambda s: None, research=lambda *a, **k: {"analysen": 0, "analyse_hinweis": ""})
     assert not an.quota.catch_up("bewertung")
+
+
+def test_research_crash_keeps_paid_assessments(tmp_path):
+    from ole import quota as qmod
+
+    class An:
+        model = "fake"
+
+        def __init__(self):
+            self.quota = qmod.QuotaBook({})
+
+        def analyze(self, items):
+            return [analyze.clean_assessment({"firma": "Foo Quantum", "ereignis": "Finanzierungsrunde"}, items[0], CFG, "f")]
+
+        def analyze_company(self, c):
+            raise AssertionError
+
+    def boom(*a, **k):
+        raise ZeroDivisionError("kaputte Kursdaten")
+
+    store = Store(tmp_path)
+    status = main.run(CFG, store, An(), results=[sources.SourceResult("google_news", True, 1, "", [item("z")])], now=NOW,
+                      sleep=lambda s: None, force=True, research=boom)
+    assert "Analyse-Fehler" in status["analyse_hinweis"] and status["neue_bewertungen"] == 1
+    assert (tmp_path / "assessments.json").exists() and len(Store(tmp_path).assessments) == 1
+
+
+def test_bad_market_data_for_one_company_does_not_block_others(tmp_path, monkeypatch):
+    from ole import research as rs
+
+    calls = []
+
+    def fake_report(own, peers, cache, bench):
+        calls.append(own)
+        if len(calls) == 1:
+            raise ValueError("NaN im Kurs")
+        return {"eigener_ticker": own, "kennzahlen": {}, "verlauf": {}, "nach_boersengang": {}, "muster": {}, "fehler": {}}
+
+    monkeypatch.setattr(rs, "market_report", fake_report)
+
+    class An:
+        model = "fake"
+
+        def analyze_company(self, ctx):
+            return {"urteil": "neutral"}
+
+    store = Store(tmp_path)
+    mk = lambda f, k: {"firma": f, "firma_key": k, "score": 80, "bewertet_am": "2026-12-11T10:00:00+00:00",  # noqa: E731
+                       "ereignis": "IPO geplant", "sektoren": ["KI"], "boersenkuerzel": "", "vergleichsfirmen": [], "titel": "t"}
+    store.assessments = [mk("Aaa", "aaa"), mk("Bbb", "bbb")]
+    out = rs.run_research(dict(CFG, analysis=dict(CFG["analysis"], batch_size=1)), store, An(), cache=object(),
+                          news_fetcher=lambda *a: [], sleep=lambda s: None)
+    assert out["analysen"] == 2
