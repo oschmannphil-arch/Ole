@@ -1,1 +1,97 @@
-[]
+[
+ {
+  "item_id": "134b2b4aac205e51",
+  "firma": "TSMC Arizona",
+  "firma_key": "tsmc arizona",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Präsident Trump nahm am Spatenstich für die massive Expansion von TSMC Arizona teil, um die heimische Chip-Produktion in den USA zu stärken.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 9
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 95,
+  "sicherheit": "hoch",
+  "begruendung": "Das Projekt ist hochrelevant für die globale Halbleiter- und KI-Wertschöpfungskette. Die offizielle Beteiligung des Weißen Hauses unterstreicht die enorme politische und finanzielle Unterstützung für den Ausbau der heimischen Chipherstellung.",
+  "risiken": "Geopolitische Spannungen, Lieferkettenprobleme beim Bau von Hochtechnologie-Fabriken und mögliche Verzögerungen bei der Inbetriebnahme.",
+  "boersenkuerzel": "TSM",
+  "quelle": "whitehouse",
+  "titel": "President Trump Delivers Historic Investment in American Technological Dominance",
+  "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/",
+  "veroeffentlicht": "Sun, 06 Dec 2026 01:55:30 +0000",
+  "bewertet_am": "2026-12-11T11:49:06+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a0cc838e9281ff5e",
+  "firma": "Bipartisan American Affordability and Jobs Act",
+  "firma_key": "bipartisan american affordability and jobs act",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Präsident Trump hat ein weitreichendes Gesetz zur Genehmigungsreform unterzeichnet, um den Bau von Energie- und Infrastrukturprojekten drastisch zu beschleunigen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Gesetz wurde offiziell unterzeichnet und beseitigt bürokratische Hürden für den Bau neuer Energieanlagen und Rechenzentren, was dem gesamten Technologiesektor massiven Rückenwind gibt.",
+  "risiken": "Rechtliche Herausforderungen durch Umweltverbände und mögliche Verzögerungen bei der Umsetzung auf lokaler Ebene.",
+  "boersenkuerzel": "",
+  "quelle": "whitehouse",
+  "titel": "President Trump Signs Landmark Permitting Reform to Cut Energy Bills and Get America Building Again",
+  "url": "https://www.whitehouse.gov/releases/2026/12/president-trump-signs-landmark-permitting-reform-to-cut-energy-bills-and-get-america-building-again/",
+  "veroeffentlicht": "Fri, 04 Dec 2026 01:39:15 +0000",
+  "bewertet_am": "2026-12-11T11:49:06+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a14ac4fc19a898fa",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Medienberichte analysieren die Positionierung und Bereitschaft von OpenAI für einen möglichen Börsengang im Jahr 2027.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 6
+  },
+  "score": 91,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI dominiert den generativen KI-Markt und verfügt über gigantische Nutzerzahlen sowie Partnerschaften mit Microsoft. Ein IPO wird branchenweit spekuliert, ist aber von der Umstrukturierung und Kapitalisierung des Unternehmens abhängig.",
+  "risiken": "Enorme Rechenzentrumskosten, intensiver Wettbewerb und ungelöste Fragen zur langfristigen Profitabilität der kommerziellen Struktur.",
+  "boersenkuerzel": "",
+  "quelle": "google_news",
+  "titel": "How Well is OpenAI Positioned for a Potential IPO in 2027? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnJoV3dmZ1B4c3lQczIwdmdKeFVSWWRuNHNleUVuVnljOXVGcHFoUVl4YkhsOG5iOFVVZnI4MzhGS0t6U25CUWNxbG05MHdFUVFKTXViaFZGY1JDaFlkTDlwbGc3elJCTGw0aVNLd0NCZi1ja09CZzlJZ0RrZFJ4OEh1b080VVd2cHFaZFVaSkNlMjVTRk8wQm1FLVF6MjYzY1hj?oc=5",
+  "veroeffentlicht": "Fri, 11 Dec 2026 02:54:00 GMT",
+  "bewertet_am": "2026-12-11T11:49:35+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ }
+]

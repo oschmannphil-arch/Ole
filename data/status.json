@@ -1,13 +1,13 @@
 {
- "letzter_lauf": "2026-12-11T11:46:27+00:00",
- "ende": "2026-12-11T11:46:38+00:00",
- "modell": "gemini-flash-lite-latest",
- "neue_meldungen": 403,
- "verarbeitet": 0,
- "offen": 403,
- "neue_bewertungen": 0,
- "gemini_anfragen": 1,
- "hinweis": "Gemini-Fehler: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-flash-lite-latest is not found for API version v1, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}",
+ "letzter_lauf": "2026-12-11T11:48:35+00:00",
+ "ende": "2026-12-11T11:49:35+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 406,
+ "verarbeitet": 200,
+ "offen": 206,
+ "neue_bewertungen": 3,
+ "gemini_anfragen": 8,
+ "hinweis": "Anfragen-Limit pro Lauf erreicht – Rest folgt im nächsten Lauf",
  "quellen": [
   {
    "name": "edgar",
@@ -30,7 +30,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 214,
+   "anzahl": 217,
    "fehler": ""
   }
  ]
