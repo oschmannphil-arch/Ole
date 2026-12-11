@@ -528,7 +528,18 @@ function fillFilters() {
     $("#sektor").value = $("#sektor").value === b.dataset.sek ? "" : b.dataset.sek;
     renderSectors(); setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"});
   });
-  $("#matrix").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
+  // Punkte sind am Handy winzig: der Tipp öffnet die nächstgelegene Firma im Umkreis von 28 px.
+  $("#matrix").addEventListener("click", (e) => {
+    let hit = e.target.closest("[data-key]");
+    if (!hit) {
+      let best = 28;
+      document.querySelectorAll("#matrix circle.pt").forEach((c) => {
+        const r = c.getBoundingClientRect(), d = Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY);
+        if (d < best) { best = d; hit = c; }
+      });
+    }
+    if (hit) openCompany(hit.dataset.key);
+  });
   $("#matrix").addEventListener("keydown", (e) => { const p = e.target.closest("[data-key]"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCompany(p.dataset.key); } });
   $("#topcards").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
   $("#list").addEventListener("click", onListClick);
