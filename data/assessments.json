@@ -3018,5 +3018,287 @@
   "veroeffentlicht": "2026-12-12T03:54:00+00:00",
   "bewertet_am": "2026-12-12T06:30:10+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9ffc836caf1e54e7",
+  "firma": "REMATIQ",
+  "firma_key": "rematiq",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "REMATIQ hat eine Series-A-Finanzierungsrunde über 23 Mio. US-Dollar abgeschlossen, um seine KI-gestützte Produkt-Compliance-Software in den USA auszubauen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit 23 Mio. US-Dollar in der Series A adressiert REMATIQ den wachsenden Markt für regulatorische Compliance von KI-Produkten. Über das Gründerteam, konkrete Umsätze oder Kunden sind aus der Meldung jedoch kaum Details bekannt, weshalb die Einschätzung vorsichtig ausfällt.",
+  "risiken": "Starker Wettbewerb durch etablierte GRC-Softwareanbieter (Governance, Risk & Compliance) sowie sich schnell ändernde regulatorische Rahmenbedingungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PLTR",
+   "NOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 23.0,
+  "quelle": "google_news",
+  "titel": "REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5",
+  "veroeffentlicht": "2026-12-10T21:47:03+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "484f31bb884c7ca8",
+  "firma": "ZaiNar",
+  "firma_key": "zainar",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "ZaiNar hat 190 Mio. US-Dollar in einer Series-A2-Runde bei einer Bewertung von 3,5 Mrd. US-Dollar eingesammelt, um Infrastruktur für räumliche Intelligenz (Spatial Intelligence) für Physical AI aufzubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Bewertung von 3,5 Mrd. US-Dollar bereits in der Series A2 signalisiert außergewöhnlich hohes Investorenvertrauen in ZaiNars Infrastruktur für Physical AI. Sollte sich die Technologie als Standard für Robotik und autonome Systeme etablieren, ist ein Börsengang innerhalb von drei Jahren gut vorstellbar.",
+  "risiken": "Sehr hohe Bewertung in einer frühen Phase erhöht den Druck auf schnelles Umsatzwachstum; technologische Risiken bei der Skalierung von Physical-AI-Infrastruktur.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.5,
+  "finanzierung_mio_usd": 190.0,
+  "quelle": "google_news",
+  "titel": "ZaiNar Raises $190 Million Series A2 At $3.5 Billion Valuation To Build Spatial Intelligence Infrastructure For Physical AI - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMmtxdkRnSDJ5anBSNWY0NkpZbEFyRUtjRlJHVGhEZjhwTjZROVpGcGVvRzhlSG16cVd0OV9sNnhNMEEyZG0wUjktTWVheHpKZnZBUFNCSWtlazIzLU91UXNtck4wbmVmYmRPdlpFcGlwaWEweTdpR3RaUkhHZTRQX29wblplUG45dVd2WS12alNpWVpGa2R1ODFHTmk1M21STkhrck54VlIzclVCSl8zY0tOVmxpTVZDYmx2UlRUbFZPSW4xQ1otSkZmX3pwYmd2UDNTQjE5WWQ?oc=5",
+  "veroeffentlicht": "2026-12-10T19:56:36+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9770c875f5043519",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen DeepSeek strebt bei einem geplanten Börsengang in Shanghai eine Bewertung von 250 Mrd. US-Dollar an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "DeepSeek zählt zu den führenden KI-Modellentwicklern und peilt mit 250 Mrd. US-Dollar einen der größten Technologie-Börsengänge an der Börse in Shanghai an. Die Meldung stammt von Yahoo Finance, allerdings stehen formelle Anträge und behördliche Genehmigungen in China noch aus.",
+  "risiken": "Geopolitische Spannungen, US-Exportbeschränkungen für KI-Chips sowie strenge regulatorische Auflagen für Technologie-IPOs in China.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BABA",
+   "BIDU",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek targets $250 billion valuation in planned Shanghai IPO - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaVdNUENpV19XWkNIWTdTME53Z1gzaVpzR3IwOW5TcVRuMDhFUFppTURyLXdIZXQ1ZHVDbzM3eV92YWhFSmZGbVlWZkNvN05KZzdJY2stZ1VVbjhjNHJiLTJXVHgycEdWVHk4aXJsRHdOOWNhM2c5UzN5dmJiYzBUeWRTdWF2U2JsMEk3NVlUYjA2WWlGbzcyU1Vfd0NTX1l2QzZnWg?oc=5",
+  "veroeffentlicht": "2026-12-10T15:40:00+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "13ae0f762eb46e8c",
+  "firma": "Blue Origin",
+  "firma_key": "blue origin",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Raumfahrtunternehmen Blue Origin hat laut Medienberichten eine Finanzierungsrunde über 10 Mrd. US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Blue Origin ist ein zentraler Akteur in der kommerziellen Raumfahrt und verfügt über erhebliche finanzielle Ressourcen sowie staatliche Aufträge. Durch die frische Kapitalaufnahme von 10 Mrd. US-Dollar ist das Unternehmen jedoch gut durchfinanziert, was einen kurzfristigen Börsengang weniger dringlich macht.",
+  "risiken": "Hoher Kapitalbedarf, Verzögerungen bei Raketenstarts und intensiver Wettbewerb durch SpaceX.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LMT",
+   "NOC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10000.0,
+  "quelle": "google_news",
+  "titel": "Tech This Week: Blue Origin’s $10 Bn Raise, India’s Chip Push, Motorola’s Premium Comeback - The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSVZ3dncxNHdTNnF2VkJLSTgyWEdWTjhfZi1ROWEydExRQTdna2U5dXR4YXhGS1NJTndtRlg4QTVOd1M2dmxUbVlaeXMxY2hma0lQX1ktZmVGTjlSWUw1WHE0S3ZJMWljLVo0UXQ4RXVfd3Q3b3lDeHdHdTc5WUMxRTBxVV9FenJmemp5eTBiaGxmWVpUYnkyVHVjRnZ4WTRUWGI1azFzLWpJT0N0N0MzaGdxSW9JV1FxMjVualpUOUJpa0VaMDNTVzRkZURoOTRDQUUwYlQ4b0nSAd8BQVVfeXFMT09zX2ROV25TSEtKRGFzOGZXNlg5UzdiR05JTmdxaVp5ZWhhUnYydjk3REs2dHdXTVJacm9rMXNHT01VTFNIOFhQWkVQdFFPRXUySnc2Q2MxbDdtM3BNOVFYM0lINkgzUV8tQjVXMUxUSEVWX3Rzdk95SzVYWjNKZ1I0STRCb2JTTmpXQ3JMZTZOZ29tM1BzbHZzTmVuZGlwX0RTU29vendjMTNIYVFTZ3VXSzdJNklJTlNjQ3RBWGNZSHA3T2ZVTnNNemwyZVRmRWg2NTE0bHJYQ2o1UXNoUQ?oc=5",
+  "veroeffentlicht": "2026-12-12T01:30:00+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "af11c2d4e8ae6629",
+  "firma": "Foil",
+  "firma_key": "foil",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Ehemalige Führungskräfte von X und Plaid haben das neue KI-Startup Foil gegründet, das gute KI-Agenten zulassen und schädliche Bots abwehren soll.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der zunehmenden Verbreitung autonomer KI-Agenten wächst der Bedarf an Sicherheits- und Verifizierungslösungen im Netz. Das erfahrene Gründerteam von X und Plaid ist ein Pluspunkt, allerdings befindet sich Foil noch in einer sehr frühen Phase ohne gemeldete Finanzierung oder Umsätze.",
+  "risiken": "Sehr frühe Unternehmensphase, unklare Monetarisierung und starke Konkurrenz durch etablierte Cybersicherheits- und Bot-Schutz-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NET",
+   "CRWD",
+   "PANW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Good AI Agents In, Bad Bots Out: Inside Ex-X and Plaid Leaders’ Bold New Startup ‘Foil’ - Infomance",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQmR1bjM4QkdZdzVqNWMtUVFhb00tMWF0eXVhUVNYR0dLbF9mRGFaODNLdUhIbHYwVUJYUTdtb2V2XzJjQzV6RUZGRWp0cXUyNDlCWWRUWmM2YjBUY2x5ZE5hb0NWb2NSemk0TUZYWkp0ajFSNi05T1JaM2JPRndqVmdHelhwVlphUjlJOVk3RnNoM1lIOV80UWljZTJnZlkzYXN1TFozcVZrd2g1TjFEbDRBa2c?oc=5",
+  "veroeffentlicht": "2026-12-12T06:35:14+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3179e89f7220f0c7",
+  "firma": "Karman",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman hat sich eine Finanzierung in Höhe von 320 Mio. US-Dollar für den Ausbau von Rechenzentren gesichert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierung von 320 Mio. US-Dollar unterstreicht den massiven Kapitalbedarf und die Nachfrage im Bereich Rechenzentrumsinfrastruktur. Da aus der kurzen Meldung keine weiteren Details zu Investoren oder Technologie hervorgehen, bleibt die Bewertung konservativ.",
+  "risiken": "Hohe Kapitalintensität, mögliche Engpässe bei der Stromversorgung sowie Abhängigkeit von der weiteren KI-Investitionsbereitschaft großer Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "VRT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "SpaceX (SPCX) Stock:Climbs as Karman Secures $320M for Data Centers - Blockonomi",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHVYTGJnUFVPc0JWMzNPOU9Zb0xwX29LdmVVT3NRWkRPOXB0akQwc2kwS2hUSEZmQWVudV9zN2otNGk3NFYwTU1YbTBIZGJvNDM3aXl5dTNoSFpNVGV2Mm12NTdDR1oydHNuakRTQjNTQlZFaHlhMU5iWGNxaFdxWUR2WU14V1k0TlFyT1paNUk?oc=5",
+  "veroeffentlicht": "2026-12-11T17:57:19+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5bb9c5144f514502",
+  "firma": "Axiom Solutions International",
+  "firma_key": "axiom international",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Auftragsfertiger Flex hat die Abspaltung seiner Cloud- und Stromversorgungssparte als eigenständiges Unternehmen unter dem Namen Axiom Solutions International genehmigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Als Spin-off einer etablierten Sparte von Flex startet Axiom Solutions International direkt mit bestehendem Geschäft in den stark wachsenden Märkten für Cloud-Infrastruktur und Stromversorgung. Eine zeitnahe eigenständige Börsennotierung im Rahmen der Abspaltung ist sehr wahrscheinlich.",
+  "risiken": "Operative Übergangsrisiken durch die Abspaltung vom Mutterkonzern Flex sowie zyklische Nachfrageschwankungen bei Cloud-Hardware.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FLEX",
+   "VRT",
+   "ETN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Flex Approves Spin-Off of Cloud and Power Unit as Axiom Solutions International - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmhuV0RPbXJvSWJWX21TV1NkNUctVnJDeEtoY042cU1feXNVczItMVlqTVhoWHB3eFg1YjlaZWVCVWdSOFdJbnh6bVY5d2dxU29xZG5FeWp3SlNpcVVBQ0IyZmJzNC00aE5UeE1kMEdEemdHNTB1VlB4TmhSMWx6am5WcWtoYlF4LUhEVFJB?oc=5",
+  "veroeffentlicht": "2026-12-12T00:46:00+00:00",
+  "bewertet_am": "2026-12-12T09:30:30+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
