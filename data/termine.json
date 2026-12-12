@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T10:29:30+00:00",
+ "aktualisiert": "2026-12-12T11:29:34+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -9,6 +9,18 @@
    "firma_key": "oracle",
    "firma": "Oracle",
    "url": "https://finance.yahoo.com/quote/ORCL",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-01-28",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Virginia Electric and Power Company (Doing Business as Dominion Energy Virginia); North Anna Site; Early Site Permit Renewal Application; Notice of Intent To Conduct Scoping Process an",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25366/virginia-electric-and-power-company-doing-business-as-dominion-energy-virginia-north-anna-site-early",
+   "dokument": "2026-25366",
    "geschaetzt": false
   },
   {
@@ -108,5 +120,18 @@
    "abgerufen_am": "2026-12-12T09:29:36+00:00"
   }
  },
- "behoerden": {}
+ "behoerden": {
+  "2026-25366|Kommentarfrist": {
+   "datum": "2027-01-28",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Virginia Electric and Power Company (Doing Business as Dominion Energy Virginia); North Anna Site; Early Site Permit Renewal Application; Notice of Intent To Conduct Scoping Process an",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25366/virginia-electric-and-power-company-doing-business-as-dominion-energy-virginia-north-anna-site-early",
+   "dokument": "2026-25366",
+   "geschaetzt": false
+  }
+ }
 }

@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-12T10:29:30+00:00",
- "ende": "2026-12-12T10:30:10+00:00",
+ "letzter_lauf": "2026-12-12T11:29:34+00:00",
+ "ende": "2026-12-12T11:30:15+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 4,
+ "neue_meldungen": 14,
  "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 4,
+ "offen": 14,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -26,7 +26,7 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 26,
@@ -34,7 +34,7 @@
    "blue origin",
    "zainar"
   ],
-  "aelteste_analyse_stunden": 22.5,
+  "aelteste_analyse_stunden": 23.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -60,7 +60,7 @@
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 8
+  "eintraege": 9
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -86,7 +86,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 327,
+   "anzahl": 318,
    "fehler": ""
   },
   {
@@ -104,7 +104,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 7,
    "fehler": ""
   },
   {
