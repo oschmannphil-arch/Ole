@@ -3546,7 +3546,7 @@
   "item_id": "23448e941de548a8",
   "firma": "SB Energy",
   "firma_key": "sb energy",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie",
    "Rechenzentren"
@@ -3562,11 +3562,11 @@
    "staat": 5
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 65,
   "sicherheit": "mittel",
   "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
   "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
-  "boersenkuerzel": "SBE",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "CEG",
    "VST",
@@ -3581,11 +3581,7 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
   "veroeffentlicht": "2026-12-11T21:56:17+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 65,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "9e50a2edc12c1f15",
@@ -3707,6 +3703,173 @@
   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGtlZ3Qxa3pLcnNoYjZCVWs2UEo2VzFTdFMzVU9KQXg3LW9UNURIeEIyVWdaZUwwWDkxUEtxQ3B2TjI0VU9FOUV5ZldmYVhweVlYTnlGeDRXWThBTXBXelRqempNWEdoUWhjTGc0SERqRHBvS2tuUzZYWkNtWmtiV2VodTZGUEhWT3NKb1M4RjdZTU9rc1BnZlVwczJpZzhiX0tPZWFpSXBQckZlc2x3Ng?oc=5",
   "veroeffentlicht": "2026-12-12T13:31:00+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "12e071f83714059b",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "X-energy hat eine US-Genehmigung für sein Kernkraftprojekt erhalten und treibt den Bau von vier Reaktoren an einem Standort von Dow Chemical in Texas voran.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Der massive Strombedarf von KI-Rechenzentren treibt die Nachfrage nach grundlastfähiger Kernenergie stark an. Die US-Genehmigung und die Partnerschaft mit Dow Chemical in Texas sind wichtige Meilensteine für die Kommerzialisierung der SMR-Technologie von X-energy.",
+  "risiken": "Hohe Kapitalkosten, mögliche Bauverzögerungen und strenge regulatorische Auflagen im Nuklearsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "X Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "3 Nuclear Energy Stocks for AI Power After X Energy Wins US Approval - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUV3bmFjZnBlMS03XzhBcGg1Z19ydHBqVi1oaTJUNHNnb1N3ZDk4MWxnWFdrZVNlelFoMDQ4QnJQeHJVbjA1OGVVS0FtNDJJc3liM282Sk5NOEN1T0tXX2ZOZUFzLVVKaHBDSHpaZzdkVHk2X2JKcW41enJSQTdKd3ZjaU9MZ0pxY2Fj?oc=5",
+  "veroeffentlicht": "2026-12-12T16:08:59+00:00",
+  "bewertet_am": "2026-12-12T18:30:31+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fa82f85591dd1ea8",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat nach einer strategischen Neuausrichtung auf die Kühlung von KI-Rechenzentren 320 Millionen US-Dollar bei einer Bewertung von 1,6 Milliarden US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Effiziente Kühlung ist einer der größten Engpässe beim Ausbau moderner KI-Rechenzentren. Die hohe Bewertung von 1,6 Milliarden US-Dollar und das große Finanzierungsvolumen zeigen starkes Investorenvertrauen in den Schwenk auf Rechenzentrumsinfrastruktur.",
+  "risiken": "Starker Wettbewerb durch etablierte Kühlsystem-Anbieter sowie Risiken durch die noch junge strategische Neuausrichtung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVT",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries Raises $320m at $1.6bn Valuation After Pivot to AI Data Centre Cooling - Tekedia",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRjFLWWtnVmxRb0pPTmFQbnM0VzRzUjFkV29rejBhZ3lPZkt4M0ptQTZaUk80QnJYWmRwWnh1dVdYU2s2SC1rcE1kenFpcXhTdER2S20zOGVuRGh5WjVKb3JXVG9tbmhSQ0JhQy13dmpBeXRYR3NhVGFzNTJmVlVRNWxHR0J1QU1sc2ZjMml6cDh2MUVPQ1JQVS1xRXdUTTJEcTI4d09QbXRJV2RkWWRTbw?oc=5",
+  "veroeffentlicht": "2026-12-12T10:50:37+00:00",
+  "bewertet_am": "2026-12-12T18:30:31+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c9b0e2c0c4fa8d16",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das chinesische KI-Unternehmen DeepSeek strebt bei seinem geplanten Börsengang in Shanghai eine Bewertung von 250 Milliarden US-Dollar an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "DeepSeek zählt zu den führenden KI-Modellentwicklern und zeigt mit der angestrebten Bewertung von 250 Milliarden US-Dollar die enorme Bedeutung chinesischer KI-Alternativen. Ein Börsengang in Shanghai würde dem Unternehmen massives Kapital für weitere Rechenkapazitäten verschaffen.",
+  "risiken": "US-Exportbeschränkungen für Hochleistungschips, geopolitische Spannungen und intensiver globaler Wettbewerb bei Basismodellen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "BABA",
+   "BIDU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek targets $250 billion valuation in planned Shanghai IPO - Economies.com",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRFY4blRSZzRNQy1XZF9wS3c2QjVLZ1B3dHVlVWVVX3NEOU5LdDhKdGVGMjVJRV80Y1BCeDRWSHhrUHJsSWQ1bXRSS1MzYUE0eFEyVmVWMklRS2ZSa2dIWi1YMDVGckF4emRSczJzeXdVOVZieVEtV3BraDlGaUZOVF9nWm02VURzdzdIX0lXaVJvOFZMWUhQV1lxVnMySFBoci1jZC1FUWlFblpIUmpuVFMyY2JjN3JpTWZCYQ?oc=5",
+  "veroeffentlicht": "2026-12-11T17:14:00+00:00",
+  "bewertet_am": "2026-12-12T18:30:31+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9f2263571d59d92b",
+  "firma": "Rogo",
+  "firma_key": "rogo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das auf Finanz-KI spezialisierte Unternehmen Rogo hat eine Series-E-Finanzierungsrunde über 400 Millionen US-Dollar bei einer Bewertung von 3,75 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 2
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Series-E-Runde über 400 Millionen US-Dollar und einer Bewertung von 3,75 Milliarden US-Dollar hat Rogo eine Größe erreicht, die einen Börsengang in den nächsten Jahren wahrscheinlich macht. Spezialisierte KI-Lösungen für die Finanzbranche bieten hohe Margen und starke Kundenbindung.",
+  "risiken": "Starke Konkurrenz durch große Tech-Konzerne und etablierte Finanzdatenanbieter sowie hohe Anforderungen an Datenschutz und Genauigkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "FDS",
+   "SPGI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.75,
+  "finanzierung_mio_usd": 400.0,
+  "quelle": "google_news",
+  "titel": "Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQalFWOUxNTnR2bTdaN3RQM0hGcGx0dUVEcEJFNlZBZ1J5X0RvdWE5WXpGOUtTT3c3STRpdEtxUTVWdjhVdk02TFIxVDZuVzh3cTU2T1dJWW1tX2FaUEhsT1VJVUluRFlmRDE2WTZoU1RWdHhSbm9IMjZyLWhlbi1qeHp6eTFTekV1eGNMRTdQLXdra1E?oc=5",
+  "veroeffentlicht": "2026-12-10T17:51:04+00:00",
+  "bewertet_am": "2026-12-12T18:30:31+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
