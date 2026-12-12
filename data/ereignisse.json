@@ -883,136 +883,271 @@
     "datum": "2026-12-11",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 12.636 $",
     "acc": "0001709048-26-000272",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000272/xslF345X06/wk-form4_1797022891.xml",
-    "dokument": "xslF345X06/wk-form4_1797022891.xml"
+    "dokument": "xslF345X06/wk-form4_1797022891.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 12636
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 13.497 $",
     "acc": "0001628280-26-077451",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026077451/xslF345X06/wk-form4_1796419118.xml",
-    "dokument": "xslF345X06/wk-form4_1796419118.xml"
+    "dokument": "xslF345X06/wk-form4_1796419118.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 13497
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 12.495 $",
     "acc": "0001628280-26-076461",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026076461/xslF345X06/wk-form4_1796159132.xml",
-    "dokument": "xslF345X06/wk-form4_1796159132.xml"
+    "dokument": "xslF345X06/wk-form4_1796159132.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 12495
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 13.671 $",
     "acc": "0001709048-26-000267",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000267/xslF345X06/wk-form4_1795208473.xml",
-    "dokument": "xslF345X06/wk-form4_1795208473.xml"
+    "dokument": "xslF345X06/wk-form4_1795208473.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 13671
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-13",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 14.023 $",
     "acc": "0001628280-26-073913",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026073913/xslF345X06/wk-form4_1794607434.xml",
-    "dokument": "xslF345X06/wk-form4_1794607434.xml"
+    "dokument": "xslF345X06/wk-form4_1794607434.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 14023
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: LAZAR JACK R (Aufsichtsrat), 10.000 Aktien für 380.000 $",
     "acc": "0001709048-26-000266",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000266/xslF345X06/wk-form4_1794262871.xml",
-    "dokument": "xslF345X06/wk-form4_1794262871.xml"
+    "dokument": "xslF345X06/wk-form4_1794262871.xml",
+    "details": {
+     "insider": "LAZAR JACK R",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 10000,
+     "kauf_usd": 380000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-11-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Franklin Sam (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001709048-26-000264",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000264/xslF345X06/wk-form4_1794014462.xml",
-    "dokument": "xslF345X06/wk-form4_1794014462.xml"
+    "dokument": "xslF345X06/wk-form4_1794014462.xml",
+    "details": {
+     "insider": "Franklin Sam",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: MOORTHY GANESH (Aufsichtsrat), 2.500 Aktien für 93.688 $",
     "acc": "0001628280-26-071813",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026071813/xslF345X06/wk-form4_1794006357.xml",
-    "dokument": "xslF345X06/wk-form4_1794006357.xml"
+    "dokument": "xslF345X06/wk-form4_1794006357.xml",
+    "details": {
+     "insider": "MOORTHY GANESH",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 2500,
+     "kauf_usd": 93688,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 13.005 $",
     "acc": "0001628280-26-071810",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026071810/xslF345X06/wk-form4_1794006197.xml",
-    "dokument": "xslF345X06/wk-form4_1794006197.xml"
+    "dokument": "xslF345X06/wk-form4_1794006197.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 13005
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.199 $",
     "acc": "0001628280-26-068581",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026068581/xslF345X06/wk-form4_1793391509.xml",
-    "dokument": "xslF345X06/wk-form4_1793391509.xml"
+    "dokument": "xslF345X06/wk-form4_1793391509.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 15199
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.497 $",
     "acc": "0001628280-26-067060",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026067060/xslF345X06/wk-form4_1792786744.xml",
-    "dokument": "xslF345X06/wk-form4_1792786744.xml"
+    "dokument": "xslF345X06/wk-form4_1792786744.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 15497
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.678 $",
     "acc": "0001628280-26-066161",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026066161/xslF345X06/wk-form4_1792184713.xml",
-    "dokument": "xslF345X06/wk-form4_1792184713.xml"
+    "dokument": "xslF345X06/wk-form4_1792184713.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 15678
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 16.418 $",
     "acc": "0001628280-26-065555",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026065555/xslF345X06/wk-form4_1791579897.xml",
-    "dokument": "xslF345X06/wk-form4_1791579897.xml"
+    "dokument": "xslF345X06/wk-form4_1791579897.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 16418
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Franklin Sam (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001709048-26-000245",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000245/xslF345X06/wk-form4_1791321048.xml",
-    "dokument": "xslF345X06/wk-form4_1791321048.xml"
+    "dokument": "xslF345X06/wk-form4_1791321048.xml",
+    "details": {
+     "insider": "Franklin Sam",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 16.053 $",
     "acc": "0001628280-26-064531",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026064531/xslF345X06/wk-form4_1790972292.xml",
-    "dokument": "xslF345X06/wk-form4_1790972292.xml"
+    "dokument": "xslF345X06/wk-form4_1790972292.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 16053
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-29",
