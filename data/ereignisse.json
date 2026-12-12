@@ -1795,136 +1795,271 @@
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000105",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000105/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HENLEY JEFFREY",
+     "rolle": "Vice Chairman, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: ELLISON LAWRENCE JOSEPH (Executive Chairman, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000103",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000103/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "ELLISON LAWRENCE JOSEPH",
+     "rolle": "Executive Chairman, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: CATZ SAFRA (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000101",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000101/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "CATZ SAFRA",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: RUSCKOWSKI STEPHEN H (Aufsichtsrat), 25.000 Aktien für 3,5 Mio, $",
     "acc": "0001341439-26-000099",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "RUSCKOWSKI STEPHEN H",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 25000,
+     "kauf_usd": 3483800,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Smith Maria (EVP, Chief  Accounting Officer), 2.631 Aktien für 399.123 $",
     "acc": "0001341439-26-000096",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000096/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Smith Maria",
+     "rolle": "EVP, Chief  Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2631,
+     "verkauf_usd": 399123
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Sicilia Michael D. (Chief Executive Officer), 22.562 Aktien für 3,4 Mio, $",
     "acc": "0001341439-26-000094",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000094/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Sicilia Michael D.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 22562,
+     "verkauf_usd": 3420174
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Magouyrk Clayton M. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000092",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000092/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Magouyrk Clayton M.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000090",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000090/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Levey Stuart",
+     "rolle": "EVP, Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hura Mark (Pres., Global Field Operations) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000088",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000088/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Hura Mark",
+     "rolle": "Pres., Global Field Operations",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000086",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000086/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HENLEY JEFFREY",
+     "rolle": "Vice Chairman, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Smith Maria (EVP, Chief  Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000084",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000084/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Smith Maria",
+     "rolle": "EVP, Chief  Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Sicilia Michael D. (Chief Executive Officer), 10.882 Aktien für 1,5 Mio, $",
     "acc": "0001341439-26-000083",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000083/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Sicilia Michael D.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 10882,
+     "verkauf_usd": 1522827
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Magouyrk Clayton M. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000082",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000082/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Magouyrk Clayton M.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000081",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000081/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Levey Stuart",
+     "rolle": "EVP, Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hura Mark (Pres., Global Field Operations) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000080",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000080/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Hura Mark",
+     "rolle": "Pres., Global Field Operations",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-17",
