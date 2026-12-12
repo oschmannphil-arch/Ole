@@ -1,27 +1,32 @@
 {
- "letzter_lauf": "2026-12-11T23:29:33+00:00",
- "ende": "2026-12-11T23:30:28+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 71,
+ "letzter_lauf": "2026-12-12T00:29:36+00:00",
+ "ende": "2026-12-12T00:30:59+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 81,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 71,
- "neue_bewertungen": 0,
+ "verarbeitet": 81,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std."
+ ],
+ "modell_fehler_text": [
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-11",
   "anfragen": {
-   "gemini-3.5-flash-lite": 4,
+   "gemini-3.5-flash-lite": 6,
    "gemini-4-hydrogen": 6
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {
-   "gemini-4-hydrogen": "2026-12-12T08:05+00:00"
+   "gemini-4-hydrogen": "2026-12-12T08:05+00:00",
+   "google-suche": "2026-12-12T01:30+00:00"
   },
   "nachholen": {
    "analyse": false,
@@ -29,14 +34,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "71 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 25,
-  "ohne_analyse": [
-   "amd"
-  ],
-  "aelteste_analyse_stunden": 11.5,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 12.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -64,7 +67,7 @@
   "fehler": "",
   "eintraege": 6
  },
- "analysen": 0,
+ "analysen": 2,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -88,7 +91,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 356,
+   "anzahl": 357,
    "fehler": ""
   },
   {
@@ -106,7 +109,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 3,
    "fehler": ""
   },
   {

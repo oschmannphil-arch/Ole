@@ -2688,5 +2688,132 @@
   "veroeffentlicht": "2026-12-11T21:13:00+00:00",
   "bewertet_am": "2026-12-11T21:30:59+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5f1753b3ac4e7409",
+  "firma": "Atom Computing",
+  "firma_key": "atom computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Atom Computing hat in einer Series-D-Finanzierungsrunde 355 Millionen US-Dollar eingesammelt, um die Entwicklung von Quantencomputern auf Basis neutraler Atome voranzutreiben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "hoch",
+  "begruendung": "Atom Computing ist einer der führenden Pioniere im Bereich neutraler Atome für skalierbares Quantencomputing. Die beträchtliche Finanzierung von 355 Millionen US-Dollar untermauert das starke Investoreninteresse an alternativen Qubit-Architekturen neben supraleitenden Systemen. Ein möglicher Börsengang ist zwar noch nicht unmittelbar angekündigt, aber bei diesem Finanzierungsniveau mittelfristig wahrscheinlich.",
+  "risiken": "Der Markt für kommerzielles Quantencomputing steckt noch in der Entstehung und die technische Skalierbarkeit fehlerkorrigierter Systeme ist extrem anspruchsvoll.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [
+   "Atom Computing Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 355.0,
+  "quelle": "google_news",
+  "titel": "Neutral-Atom Quantum Computer Maker Atom Computing Raises $355M Series D - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80M2tkSWs3Rjl5Q3ZFMjRDRzlDclFZdGs1ZDVtTFhXamkzbXpQNkl1ODlSeVVBVGdRLTN3MVI4dUlQM0xtZF8zTUdtX1hnZGJLa0JF?oc=5",
+  "veroeffentlicht": "2026-12-11T22:14:11+00:00",
+  "bewertet_am": "2026-12-12T00:30:42+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "17ab30c30e1d6555",
+  "firma": "Exa",
+  "firma_key": "exa",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Exa hat in einer Series-D-Runde 500 Millionen US-Dollar bei einer Bewertung von 7 Milliarden US-Dollar aufgenommen, um Suchtechnologien speziell für KI-Agenten zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "hoch",
+  "begruendung": "Exa besetzt mit der Suche für autonome KI-Agenten eine extrem wichtige und schnell wachsende Nische im KI-Ökosystem. Die massive Bewertung von 7 Milliarden US-Dollar zeigt das immense Vertrauen der Investoren in die Infrastruktur rund um KI-Agenten. Langfristig ist ein Börsengang bei dieser Kapitalisierung und Wachstumsrate sehr naheliegend.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Suchmaschinenanbieter und große Sprachmodell-Entwickler, die eigene Suchlösungen integrieren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "PERP"
+  ],
+  "aliase": [
+   "Exa Labs"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 7.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "Exa Raises $500M Series D at $7B Valuation to Build Search for AI Agents - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Gd0otUnU1ZHQ2WXJoNldFMjc3eE5uenFwbndUNUJJS1p2a2FOUjFWNWRwNm9aSU9XWUdJVlUtd1FMYk84SGRTSnFHRzNTcE1RTGlN?oc=5",
+  "veroeffentlicht": "2026-12-11T22:15:57+00:00",
+  "bewertet_am": "2026-12-12T00:30:42+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "556824819cd0667a",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar in einer Series-B-Finanzierungsrunde bei einer Bewertung von 1,6 Milliarden US-Dollar eingeworben, um fortschrittliche Kühllösungen für KI-Rechenzentren bereitzustellen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "hoch",
+  "begruendung": "Mit dem enormen Energie- und Kühlbedarf von KI-Rechenzentren liefert Karman Industries kritische Infrastruktur (superkritische CO2-Wärmepumpen und Kühlsysteme). Die schnelle Bewertung auf 1,6 Milliarden US-Dollar spiegelt den akuten Bedarf der Branche wider. Ein IPO in den kommenden Jahren ist bei diesem Marktumfeld gut denkbar.",
+  "risiken": "Abhängigkeit vom anhaltenden Boom und Ausbau neuer Rechenzentren sowie technologischer Wandel bei Kühlmethoden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "SMCI",
+   "NEE"
+  ],
+  "aliase": [
+   "Karman"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5",
+  "veroeffentlicht": "2026-12-11T22:32:25+00:00",
+  "bewertet_am": "2026-12-12T00:30:42+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
