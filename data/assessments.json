@@ -3300,5 +3300,246 @@
   "veroeffentlicht": "2026-12-12T00:46:00+00:00",
   "bewertet_am": "2026-12-12T09:30:30+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4d63f00dc629f1d6",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das von Amazon unterstützte Kernenergie-Startup X-energy treibt den Bau eines modernen Kernkraftwerks neben einem Chemiekomplex in Texas voran.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "X-energy gehört zu den führenden Entwicklern kleiner modularer Reaktoren (SMR) und hat mit Amazon einen kapitalstarken strategischen Partner. Die Integration direkt neben Industrieanlagen in Texas adressiert den wachsenden Bedarf an CO2-freier Grundlastenergie.",
+  "risiken": "Hohe regulatorische Hürden durch die Atomaufsicht NRC sowie mögliche Kostensteigerungen und Bauzeitverzögerungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Amazon-backed X-energy is eager to build its next-gen nuclear plant—next to a Texas chemical complex - Fortune",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEZnSkR6VVlBaTJpZ25lNGZKaHdNWl9DUUNiMm5UV1hPTHR2WHVtSkc1dGJWbXFLRVNaU2liV0FmcjZyQ2MxQm5YTVVvU25OeVV2UHdaV1lzZ1A3Z1lNSlduTGtTSy02TVpXa010ai1HNC03RUVQN0xxenBwcFZobjdYSGtneXBKSTFKalB5UTNHLXl3S0NUVlB0Ni0?oc=5",
+  "veroeffentlicht": "2026-12-12T08:07:00+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2bea5760938289ea",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der geplante Börsengang des KI-Unternehmens Anthropic soll laut Medienberichten sechsfach überzeichnet sein.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 6
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Anthropic ist einer der weltweit führenden Entwickler von Frontier-KI-Modellen mit starker institutioneller Unterstützung. Eine sechsfache Überzeichnung des IPOs signalisiert enorme Nachfrage und macht einen erfolgreichen Börsengang sehr wahrscheinlich.",
+  "risiken": "Extrem hoher Kapitalbedarf für Rechenleistung, intensiver Wettbewerb durch OpenAI und Tech-Konzerne sowie mögliche regulatorische Eingriffe.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Anthropic IPO six times oversubscribed: what retail investors can realistically expect - investingLive",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1RGSnFrb3dsbnFwaUZ1cV92UzVHbjlsV1UweExVNThXYVl1TUpITjFacTNJUVZQbTc0NVRBU3MySVNYdWlNSGdzLWplTXpHbGZGamVoWkRmR0NEM3AwSmxSSV9QZ3o1UWdpWWdQSG1QM19BM3JJdUJsZ0hjTmkyMmlHUHRPMUZKRDY4YlpqWGtmVGQydF81V1pVS09lMUVZcmpxYlFnMFVOcjZxNnM2WDFzakpRTUg3UnN3?oc=5",
+  "veroeffentlicht": "2026-12-12T02:39:00+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fc71e5588db51b2d",
+  "firma": "Valkai",
+  "firma_key": "valkai",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Valkai hat über 250 Millionen US-Dollar für KI-Agenten eingesammelt, die die Medikamentenentwicklung beschleunigen sollen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierungsrunde von über 250 Mio. USD unterstreicht das starke Investoreninteresse an spezialisierten KI-Agenten für die Pharmabranche. Über die genauen Umsätze und Investoren liegen aus der Meldung jedoch nur begrenzte Details vor.",
+  "risiken": "Lange Entwicklungs- und Zulassungszyklen in der Pharmaindustrie sowie starker Wettbewerb im Bereich KI-gestützter Wirkstoffforschung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RXRX",
+   "SDGR",
+   "ABCL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 250.0,
+  "quelle": "google_news",
+  "titel": "Valkai Raises $250M+ for AI Agents That Speed Up Drug Development - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UUjIzVXhMZmtEaktjQXhqRmx3Q1JzeHhTSGZUR0pLS3F1U3d4TjFIdUFzQUFQT3dvQ1dDYmlJTE5kM1Y0RnhmUW50aTNZc0VQUEFB?oc=5",
+  "veroeffentlicht": "2026-12-11T21:55:28+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "073c67c529594148",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar eingesammelt, um moderne Wärme- und Strominfrastruktur für Rechenzentren mit über 3 GW Bedarf aufzubauen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Stromversorgung und Kühlung sind die zentralen Engpässe beim Ausbau von KI-Rechenzentren. Eine Pipeline bzw. Nachfrage von über 3 GW und eine 320-Mio.-USD-Finanzierung positionieren das Unternehmen als wichtigen Infrastruktur-Zulieferer.",
+  "risiken": "Kapitalintensive Skalierung der Fertigung, Lieferkettenengpässe bei elektrischen Komponenten und Abhängigkeit vom Bautempo großer Hyperscaler.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "ETN",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries Raises $320 Million to Build Modern Thermal and Power Infrastructure with over 3GW of Data Center Demand - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXJFNnl1MF9sRUVvMjVMWDMyWl9BaUZxbVJvZERKaVM1b2Ezb2NxWDJYaDdXLWJJZjlOVkJkaHVnc0VEZ3pNOE91WHlJMm9Ld1lOYjMtaDYzd3dwZjBXQ2R1RUlpdFU4OTd0eEdvOUZYTDBFbmMyZmpzOHkycGNHMERiXzNxeVEyV2JkdzRid2NLdlB2bXVodXY0WnZZdw?oc=5",
+  "veroeffentlicht": "2026-12-11T14:00:00+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c514b7f2f791c25c",
+  "firma": "River AI",
+  "firma_key": "river",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Laut Y Combinator hat das KI-Startup River AI einen jährlich wiederkehrenden Umsatz (ARR) von über 100 Millionen US-Dollar überschritten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 2
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Überschreiten von 100 Mio. USD ARR signalisiert eine starke Marktakzeptanz und schnelles kommerzielles Wachstum. Die Unterstützung durch Y Combinator bietet zudem Zugang zu einem starken Investorennetzwerk.",
+  "risiken": "Hoher Wettbewerbsdruck durch etablierte Modellanbieter und begrenzte öffentliche Informationen über die genauen Margen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "YC says River AI has topped $100M ARR. Its pitch: own the model - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE91dXNENnk5TkwwU09hOGJXOFdRcGVKY29wckQzdXUtZEdpMnUwYm0xbFQ0NmRNNjBBelBxZ2tiZW42Zw?oc=5",
+  "veroeffentlicht": "2026-12-12T11:13:44+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "38cf2620536a714f",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen DeepSeek strebt laut einem Bericht eine IPO-Bewertung von 250 Milliarden US-Dollar an und peilt eine Einreichung im Februar an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "DeepSeek hat sich als einer der effizientesten und leistungsfähigsten Entwickler von KI-Modellen etabliert. Eine angestrebte Bewertung von 250 Mrd. USD würde den Börsengang zu einem der größten Tech-IPOs machen, basiert aber bislang auf Medienberichten.",
+  "risiken": "Geopolitische Spannungen, Exportbeschränkungen für Hochleistungschips sowie regulatorische Unsicherheiten bei chinesischen Tech-Börsengängen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BIDU",
+   "BABA",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Februar 2027",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek eyes $250B IPO valuation with February filing target: Report - Cryptonews.net",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YZHJXTUhZX1JISFVsQmh5MDVlc0hhNTJrdVpHcmdOcmJZSWIyejFodlRYb2NDckhSMWZsRTRiRlR4Znd3ZEdXb3pQOWVkaXMyMWdvZHBza3A?oc=5",
+  "veroeffentlicht": "2026-12-10T11:54:15+00:00",
+  "bewertet_am": "2026-12-12T12:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

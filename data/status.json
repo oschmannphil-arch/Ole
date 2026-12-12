@@ -1,40 +1,43 @@
 {
- "letzter_lauf": "2026-12-12T11:29:34+00:00",
- "ende": "2026-12-12T11:30:15+00:00",
+ "letzter_lauf": "2026-12-12T12:29:38+00:00",
+ "ende": "2026-12-12T12:34:24+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "neue_meldungen": 26,
+ "uebersprungen": 1,
+ "verarbeitet": 26,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std."
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 6,
  "ki_kontingent": {
   "tag": "2026-12-12",
   "anfragen": {
-   "gemini-4-hydrogen": 1
+   "gemini-4-hydrogen": 5
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-12T13:31+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0
  },
- "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 26,
-  "ohne_analyse": [
-   "blue origin",
-   "zainar"
-  ],
-  "aelteste_analyse_stunden": 23.5,
+  "firmen_mit_analyse_pflicht": 27,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 12.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -54,15 +57,15 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 8
+  "abgerufen": 9,
+  "firmen": 9
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 9
+  "eintraege": 10
  },
- "analysen": 0,
+ "analysen": 25,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -86,7 +89,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 318,
+   "anzahl": 316,
    "fehler": ""
   },
   {

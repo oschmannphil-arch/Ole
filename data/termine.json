@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T11:29:34+00:00",
+ "aktualisiert": "2026-12-12T12:29:38+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -54,6 +54,26 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-02-28",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: Februar 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "deepseek",
+   "firma": "DeepSeek",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-03-18",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (XE)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "x energy",
+   "firma": "X-energy",
+   "url": "https://finance.yahoo.com/quote/XE",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-05-18",
    "art": "Lock-up-Ende",
    "titel": "Haltefrist der Altaktionäre endet (üblich 180 Tage nach dem Börsengang am 2026-11-19) – oft Verkaufsdruck",
@@ -70,16 +90,6 @@
    "quelle": "Meldungen",
    "firma_key": "openai",
    "firma": "OpenAI",
-   "url": "",
-   "geschaetzt": true
-  },
-  {
-   "datum": "2027-12-31",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
-   "firma_key": "deepseek",
-   "firma": "DeepSeek",
    "url": "",
    "geschaetzt": true
   },
@@ -118,6 +128,10 @@
   "AXM": {
    "datum": "",
    "abgerufen_am": "2026-12-12T09:29:36+00:00"
+  },
+  "XE": {
+   "datum": "2027-03-18",
+   "abgerufen_am": "2026-12-12T12:29:38+00:00"
   }
  },
  "behoerden": {

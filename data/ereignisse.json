@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -1528,7 +1528,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -2092,7 +2092,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2152,7 +2152,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-12T08:29:40+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2248,7 +2248,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-12T09:29:36+00:00",
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -2258,6 +2258,102 @@
     "acc": "0001193125-26-494210",
     "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526494210/d197448d8k.htm",
     "dokument": "d197448d8k.htm"
+   }
+  ]
+ },
+ "x energy": {
+  "cik": 2088896,
+  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0002088896-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000012/xe-20261208.htm",
+    "dokument": "xe-20261208.htm"
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung",
+    "acc": "0002088896-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000010/xe-20261203.htm",
+    "dokument": "xe-20261203.htm"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Aguilar Carlos Francisco (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002160756-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000216075626000005/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Aguilar Carlos Francisco",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat, Mitteilung an Investoren",
+    "acc": "0002088896-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000008/xe-20261130.htm",
+    "dokument": "xe-20261130.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0000869178-26-000108",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000086917826000108/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001193125-26-456659",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456659/xe-20260930.htm",
+    "dokument": "xe-20260930.htm"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001193125-26-456633",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526456633/xe-20261112.htm",
+    "dokument": "xe-20261112.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Ghaffarian Kamal Seyed (Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001193125-26-447405",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526447405/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ghaffarian Kamal Seyed",
+     "rolle": "Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  }
