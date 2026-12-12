@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-12T16:29:39+00:00",
- "ende": "2026-12-12T16:30:13+00:00",
+ "letzter_lauf": "2026-12-12T17:29:41+00:00",
+ "ende": "2026-12-12T17:30:14+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 6,
+ "neue_meldungen": 18,
  "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 6,
+ "offen": 18,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -26,14 +26,14 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "18 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 28,
   "ohne_analyse": [
    "sb energy"
   ],
-  "aelteste_analyse_stunden": 16.0,
+  "aelteste_analyse_stunden": 17.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -85,7 +85,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 298,
+   "anzahl": 297,
    "fehler": ""
   },
   {
