@@ -3871,5 +3871,291 @@
   "veroeffentlicht": "2026-12-10T17:51:04+00:00",
   "bewertet_am": "2026-12-12T18:30:31+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ca18e0541ec2b373",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Nach einem neuen Modell-Launch kursieren Berichte über Umsatzverfehlungen bei OpenAI sowie neue Gerüchte über einen möglichen Börsengang.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "OpenAI ist eines der führenden KI-Unternehmen weltweit, steht jedoch vor enormem Kapitalbedarf und hohem Wettbewerbsdruck. Die Kombination aus gemeldeten Umsatzverfehlungen und IPO-Gerüchten deutet auf möglichen Finanzierungs- oder Liquiditätsdruck hin.",
+  "risiken": "Hohe Verluste, intensiver Wettbewerb durch andere KI-Labore und mögliche Verzögerungen bei der Monetarisierung könnten einen Börsengang erschweren oder die Bewertung drücken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Reported OpenAI revenue shortfall and IPO chatter follow the model launch - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1CZmFjUGhwa3AxdDBSV1VWMDRYdTBPV3FuZExJVTl0QUJCTld4bDV3NTVBckVOenhGd0dOUWZuajZ1UWll?oc=5",
+  "veroeffentlicht": "2026-12-12T21:02:57+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f499d886be760a3d",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "X-energy treibt ein Kernkraftprojekt mit vier kleinen modularen Reaktoren in Texas nahe einer Anlage von Dow voran.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an CO2-freier Grundlastenergie für Industrie und Rechenzentren wächst stark, wovon SMR-Entwickler wie X-energy direkt profitieren. Die Zusammenarbeit mit einem Industriepartner wie Dow unterstreicht die praktische Relevanz der Technologie.",
+  "risiken": "Genehmigungsverfahren, hohe Baukosten und mögliche Zeitverzögerungen sind typische Risiken bei Kernkraftprojekten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "X Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X Energy Advances Four Reactor Nuclear Project in Texas - Demokratis.co.id",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hbzJQRGIxbndsLUZEbTJPMmltQWtkd0FwbkFlMGxjRVUzMUxUZHl1dGVPMUNJZFFuZG5RV3kwZ0w5MGUzdEhiMWdlSmc1dmpmNkRqLU94YURVd0JKNzJ3RHZnUzVicjdSUXc?oc=5",
+  "veroeffentlicht": "2026-12-12T18:13:00+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "92057ee499f03851",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das chinesische KI-Startup DeepSeek plant laut Medienberichten einen Börsengang im nächsten Jahr und strebt dabei eine Bewertung von 250 Milliarden US-Dollar an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "DeepSeek hat sich als leistungsfähiger Akteur im Bereich effizienter KI-Modelle etabliert und nutzt den starken Rückenwind im KI-Sektor. Eine angestrebte Bewertung von 250 Mrd. USD signalisiert enorme Wachstumserwartungen vor dem geplanten Börsengang 2027.",
+  "risiken": "Geopolitische Spannungen, US-Exportbeschränkungen für Hochleistungschips sowie regulatorische Hürden in China können die Geschäftsentwicklung und den Börsengang stark beeinträchtigen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BABA",
+   "BIDU",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year - The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeVI1eTJUVzJ1OFZ1cmgySDdPYlJKV3JNU2FqWDVuLU4zZGxBRUJQNS1CTElaaTNfY0F5U3VJOWlXcHBuY1JBRGR6NHZEZnJReFhRZGtJd0JlZU9FNVVNM0N3TTZDR21WVU5rWEw1MVp6ekg5YVRPNmR6SFYtRFRNWXVuTVdJM2JaZmdBakZlYi14dVJxd2x3TVBXN0J1MW94dTcwZTJRdU0zTkxDWW9JUGpkeHEtUy1ZckhvclIzSEl0SzQxZW1zeGlGemJkT3NYWXhlcHltU1BfUWhnQ1A0SWVkQWJ4a045cTl1Mlo1bWNkUHBQZFh1WFNzdC1OSU1CakVzQWk1b2LSAY4CQVVfeXFMTTBRdEFnV0dSTFV2Tm5xNFZMY3l5NWdvTEhNQVdQb1Z4VzBHYWdjSVBwekJnSXVJV3pRakg1OHBzTG1pT1dQN1htWDc1ZDFMZnpvZ2xJZEQwOWJ2MTZvOTR4bmROYnVZYkZ6NTRvTkMxUUl4a1RKU05CZDVlcE5SS21GODdad09fYTZBUWpGdlN6NzF1WTZHNlptN2ZnME5Ea0V4RkZsRFFHMTNYMGhYcGZqckRpUzFNaE1LTm1fb19rNlRYTkx5OXdpYlJRQVBTaGFvb1J5VXFMS2xxc0tBcDdlY3VDbmdCcEhTdEg1SFJMVkdQZEQ2WUdYZmg1ZlA4UnJzTm5Qa0RjMjk1YlJB?oc=5",
+  "veroeffentlicht": "2026-12-11T06:33:00+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b58277b6cad29216",
+  "firma": "LatentWorlds",
+  "firma_key": "latentworlds",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "LatentWorlds hat 31 Millionen US-Dollar eingesammelt, um eine Dateninfrastruktur für physische KI (Physical AI) aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Physische KI und Robotik benötigen spezialisierte Trainings- und Dateninfrastrukturen, was LatentWorlds als Zulieferer attraktiv macht. Die Finanzierungsrunde von 31 Mio. USD ermöglicht den weiteren Ausbau der Plattform.",
+  "risiken": "Das Unternehmen befindet sich noch in einer frühen Phase; die Konkurrenz durch große Tech-Konzerne und etablierte Datenplattformen ist hoch.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "PLTR",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 31.0,
+  "quelle": "google_news",
+  "titel": "LatentWorlds raises $31 million to build data infrastructure for physical AI - Robotics & Automation News",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNXE0eEpoQkhMa21HNDFTMy1rajBUVjB6XzdmelpIOEtuT196R3RLeGdDT19ZOEJIQXk4WVV3WUpZS0tvdjdkblZ3X1VwYnJqSXpXM0djUmQ5Wk90Xy1PWE1QQXlKS2xMUG5lUml6Y3k2ZTlhVG9sdmU2ejQ1X0ViVkRvQ3Q3X0tIWkVWd2pkdmEwaXo1dGxmRjVHRVV5RlVQRVJjeXNUOGdHbFdLMktZTFNXSDVTY2ZnVHVDX2pKSE9vSDk0QUk4X2tVQUY?oc=5",
+  "veroeffentlicht": "2026-12-11T19:25:22+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b15430ecbfb2caac",
+  "firma": "Nscale",
+  "firma_key": "nscale",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das von Nvidia unterstützte Rechenzentrumsunternehmen Nscale pausiert den Bau eines Rechenzentrums für Anthropic in West Virginia aufgrund von Finanzierungsverzögerungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Nscale baut spezialisierte KI-Rechenzentren und hat mit Nvidia einen starken strategischen Partner. Der Baustopp zeigt jedoch die aktuelle Anspannung bei der Finanzierung großer KI-Infrastrukturprojekte.",
+  "risiken": "Hohe Kapitalintensität und Abhängigkeiten von Fremdfinanzierungen sowie einzelnen Großkunden wie Anthropic bergen erhebliche Projektrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup - WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+  "veroeffentlicht": "2026-12-11T08:00:00+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fe6a1347777e269f",
+  "firma": "Vsora",
+  "firma_key": "vsora",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "OVHcloud hat Vsora als Technologiepartner ausgewählt, um dessen Jotunn8-Inferenzprozessor in seine Cloud-Infrastruktur zu integrieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Effiziente KI-Inferenz-Chips sind entscheidend, um die Betriebskosten von KI-Anwendungen zu senken. Die Partnerschaft mit einem großen europäischen Cloud-Anbieter wie OVHcloud verschafft Vsora wichtige Validierung.",
+  "risiken": "Der Markt für KI-Beschleuniger wird stark von Nvidia und AMD dominiert; kleinere Chip-Entwickler haben oft Schwierigkeiten bei der Skalierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OVHcloud Selects Vsora as Technology Partner to Integrate Jotunn8 Inference Processor - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSGJORkhIX3M5bmdocGZJclFDYVdjSzBtd1pOSEY2S3dmUnJoVmp1a0xUbS1oRld0RU5HWklpMlVNZDhYYUVmclFWRDJjNkV1T0tGVFNxN2tBSS1UbnR3Uk1DWkUyUS1ITU9OTXYzSlRvTEREY2NRdy1ZS05sR0FHcnYyMmR2SXFEc0VCMWtYMW83dkk?oc=5",
+  "veroeffentlicht": "2026-12-11T10:51:00+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "745a2e3c0b1ffbbb",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar bei einer Bewertung von 1,6 Milliarden US-Dollar eingesammelt, um Rechenzentren ohne Wasserverbrauch zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Kühlung ist eines der größten Engpass- und Nachhaltigkeitsprobleme moderner KI-Rechenzentren. Wasserlose Kühllösungen adressieren einen wachsenden Markt, was sich in der hohen Bewertung von 1,6 Mrd. USD widerspiegelt.",
+  "risiken": "Hohe Kapitalanforderungen für die industrielle Skalierung sowie Wettbewerb durch etablierte Anbieter von Rechenzentrums-Kühltechnik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "JCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries raises $320M at $1.6B to cool data centres without water - The Next Web",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlFDM2x4a2JhZHRmd2dNN0J2S3ZYYnlVa2VFcjhORFhGeWFqeXhBVlZ6Q3BrNE83V3dQZmNsMmxhNFVqNkZfZTNvaXBtU2o3Z21YbGplUW9feHA0bm8ybkZzWUk5b1Y5OGotVDFUdnBUeXBmRkhYc2o2ei1jdmdpNl9vTGZJcmg1dm4tZw?oc=5",
+  "veroeffentlicht": "2026-12-11T18:52:48+00:00",
+  "bewertet_am": "2026-12-12T21:30:33+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
