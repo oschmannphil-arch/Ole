@@ -2815,5 +2815,86 @@
   "veroeffentlicht": "2026-12-11T22:32:25+00:00",
   "bewertet_am": "2026-12-12T00:30:42+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "08e1f5d300edaf9f",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "DeepSeek plant angeblich einen Börsengang in Shanghai und peilt dabei eine Bewertung von 250 Milliarden US-Dollar an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "DeepSeek hat sich als starker KI-Entwickler etabliert, der mit kosteneffizienten Modellen den Markt aufmischt. Ein geplanter Börsengang in Shanghai mit einer massiven Bewertung von 250 Milliarden USD spiegelt das enorme Investoreninteresse wider.",
+  "risiken": "Geopolitische Spannungen und regulatorische Hürden in China sowie international können den Zeitplan und die Bewertung belasten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek Reportedly Targets $250B Valuation For Shanghai IPO — Nearly Triple Its October Valuation - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc3ZJcXFGYUJGbWFhRjduWVoxblZoVXlydExjVklBWGpNVjZPYVRrR3F4cENncjRvY2tGV2RlRTV4Y0M1WUVQSGgtcENnUGt4YlFfTWhUMUpXcXA3Q3NyMDllSlNndVNFdWkzdXpMd1VPSmxncUQxaFVHX2lEYWZ5TmMwbWZzM3Nva2Q5ekZRa3JKcG1IWGNVMkxCRDJaOTFucXk2UTVkTHVwT2dPZVg4SFk2OHJfRmFBRkRTUTBYWTBCcnAxTjE1STZiSHdMUHh0Rjg3U3RmNzFDT3NQMnBLSTVRZ1IxOXBRWlhDbg?oc=5",
+  "veroeffentlicht": "2026-12-10T12:02:13+00:00",
+  "bewertet_am": "2026-12-12T03:30:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "71ad7819bc70da81",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman Industries hat in einer neuen Finanzierungsrunde 320 Millionen US-Dollar eingesammelt und erreicht damit eine Bewertung von 1,6 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Startup konzentriert sich auf Rechenzentrumskühlung und Wärmepumpen, was angesichts des extremen Booms und des enormen Kühlbedarfs von KI-Rechenzentren ein extrem wachstumsstarker Markt ist. Die frische Finanzierung von 320 Mio. USD treibt die Bewertung auf 1,6 Mrd. USD.",
+  "risiken": "Intrenger Wettbewerb im Bereich Kühltechnologien und mögliche Verzögerungen beim Bau von Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "ETN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON3ZnWDFTaDd0d05DSE9BQmdIdGI3S2JIRmdTcnlodm11ajZQbWtoOXhZMzB5WHNZeEdMemtWd05FamVIb1lJRDNNU2xucTJNeEtMenNkM01oQVRyV09kbDZYREpONnk2ekhFMU00VktfeC1QdU41STRjWi1rMjZqa0FHOHRXb2g5a1FpTVNQY0JCN3V4Y0h6djV6anRjNjBTMnBDWXpEYzVsbmxxYlQyRXpQcU9TUEhN?oc=5",
+  "veroeffentlicht": "2026-12-11T22:46:00+00:00",
+  "bewertet_am": "2026-12-12T03:30:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
