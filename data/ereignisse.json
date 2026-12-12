@@ -2380,5 +2380,29 @@
     "dokument": "sbenergy-sx1a2.htm"
    }
   ]
+ },
+ "nscale": {
+  "cik": 2110365,
+  "abgerufen_am": "2026-12-12T21:29:36+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-12",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001193125-26-458722",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
+    "dokument": "ck0002110365-20261112.htm"
+   },
+   {
+    "datum": "2026-09-18",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001193125-26-395475",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
+    "dokument": "ck0002110365-20260918.htm"
+   }
+  ]
  }
 }
