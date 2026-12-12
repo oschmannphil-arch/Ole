@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T05:29:34+00:00",
+ "aktualisiert": "2026-12-12T06:29:30+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -48,6 +48,16 @@
    "quelle": "berechnet",
    "firma_key": "anthropic",
    "firma": "Anthropic",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-06-30",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: H1 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "openai",
+   "firma": "OpenAI",
    "url": "",
    "geschaetzt": true
   },

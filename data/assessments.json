@@ -2896,5 +2896,127 @@
   "veroeffentlicht": "2026-12-11T22:46:00+00:00",
   "bewertet_am": "2026-12-12T03:30:30+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0a058ec1e25f6411",
+  "firma": "Karman",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman hat in einer Finanzierungsrunde 320 Millionen US-Dollar eingesammelt, um wasserlose Kühlsysteme für KI-Rechenzentren zu produzieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Finanzierungsrunde über 320 Mio. USD zeigt großes Investoreninteresse an Technologien zur Lösung des Energie- und Kühlungsproblems in KI-Rechenzentren.",
+  "risiken": "Hoher Wettbewerb im Bereich Kühlung und Energieeffizienz für Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman raises $320 million to manufacture waterless cooling for AI data centers - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDBraUF3SmtELTdfUHNVSU9CandUNDh1RkFPUnQ0WlpfUWp6ZlNNWjI0ZjhNZ3BycjdibGJWeHpWTERkOHVITDdjUUtPcTdIREM1b1JzYy1lMFFKb09sblZLOXVYanIzR3hzSFRpaTF2SWtpM1ZNbkk2bHc2S254VVZGeC1sYWFQbDVwVklLNjllMWRMaHMxaml2c1psRC1kVUx6OF9DamFYS05NdTBFeXdR?oc=5",
+  "veroeffentlicht": "2026-12-12T05:46:00+00:00",
+  "bewertet_am": "2026-12-12T06:30:10+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "302833a09d015329",
+  "firma": "Drogue",
+  "firma_key": "drogue",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Drogue hat 20 Millionen US-Dollar erhalten, um KI-Rechenzentren mit Ozeanwärme zu versorgen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine innovative Finanzierungsrunde über 20 Mio. USD für alternative Energiequellen für Rechenzentren, die jedoch stark Nischen-behaftet ist.",
+  "risiken": "Sehr frühe Phase der Technologie und hohe geografische Abhängigkeit von Küstenstandorten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "VST"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 20.0,
+  "quelle": "google_news",
+  "titel": "Drogue Raises $20 Million to Power AI Data Centers with Ocean Heat - Vocal",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUpuNXdKMkc3TjI1QVVCTEg2UlM3R0d1SjdJQ2VFRWRUUlBtY0hwaWFVSENKSzNuLW5Sc29oTFhyb1RnVkdZQkF3eWNQZ3hWRDFaYnZHZkNrWE9EUHA3czMzeW43ZXJUN0JPNTJhYmpjMGoyOGV1WmRNUnVMTmZORGM5ODcxMGxROWRkRXFYWmJsQQ?oc=5",
+  "veroeffentlicht": "2026-12-12T04:10:21+00:00",
+  "bewertet_am": "2026-12-12T06:30:10+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6df042c622d7c7aa",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichten zufolge plant OpenAI einen Börsengang in der ersten Hälfte des Jahres 2027.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 7
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist der Marktführer im Bereich generative KI und ein potenzieller Mega-Börsengang, auch wenn es sich bisher um Berichte und Zielsetzungen handelt.",
+  "risiken": "Enorme Kapitalverbrennung, regulatorischer Druck und ungeklärte Konzernstrukturreformen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [
+   "Open AI"
+  ],
+  "ipo_zeitraum": "H1 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Reportedly Targets Public Listing in First Half of 2027 - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtT01KNnF1cHRKXzZaNWVkMlRvcXhHLVZwV1VEb3J3c0J1bTY5MF9LNW1lVVNWaVJ6TDBEWndveVdhc3hOeER0eGlrZi1WdjJiYkg5emdOR2lEUzdvLTlWbmdBek9pc3h2aFZZQm11MHNmTGIxRl9vYVJVdUd1Zw?oc=5",
+  "veroeffentlicht": "2026-12-12T03:54:00+00:00",
+  "bewertet_am": "2026-12-12T06:30:10+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

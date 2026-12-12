@@ -3063,949 +3063,1730 @@
   ]
  },
  "openai": {
-  "urteil": "neutral",
-  "fazit": "OpenAI zeigt starkes Marktwachstum und eine dominante Position im KI-Sektor, steht jedoch vor enormen Struktur- und Kostenfragen im Hinblick auf einen möglichen Börsengang. Die Datenbasis verdeutlicht sowohl das enorme Potenzial als auch hohe Risiken bei den Rechenzentrumskosten und der Unternehmensführung.",
-  "kursanalyse": "OpenAI ist aktuell nicht börsennotiert, weshalb keine direkten Kurse vorliegen. Die Kursanalyse stützt sich auf Vergleichsfirmen und Indizes wie NVDA (Kurs 125,57, 1-Monats-Rendite -25,5 Prozent), PLTR (Kurs 180,87, 1-Monats-Rendite 7,1 Prozent), CRWV (Kurs 43,93, 1-Monats-Rendite -9,9 Prozent) und den QQQ (Kurs 632,60), welche eine stark volatile und gemischte bis abwärtsgerichtete Marktphase im Technologiesektor widerspiegeln.",
-  "mustervergleich": "Ein direkter Mustervergleich liegt nicht vor. Die Betrachtung vergleichbarer Firmen nach ihrem Börsengang (wie Palantir mit einer Rendite von 1803,9 Prozent seit dem ersten Kurs von 9,5 oder CRWV mit 9,8 Prozent) zeigt historisch enorme Schwankungen und hohe Renditen nach 3 bis 12 Monaten, allerdings bei sehr geringer Fallzahl, weshalb keine allgemeingültige Prognose abgeleitet werden kann.",
-  "nachrichtenlage": "Die aktuellen Schlagzeilen berichten über die Gründung einer Tochtergesellschaft in Festlandchina, die Suche nach einem potenziellen Nachfolger für Sam Altman sowie über strategische Initiativen wie KI-Support für Kleinunternehmen und wissenschaftliche Fortschritte. Gleichzeitig gibt es Diskussionen über den Ressourcenverbrauch und die Umstrukturierung des Unternehmens.",
+  "aktueller_stand": "IPO geplant",
+  "boersenkuerzel": "",
+  "urteil": "positiv",
+  "fazit": "OpenAI baut seine Position als führender KI-Anbieter durch neue Modelle wie GPT-6.3 Astra weiter aus und treibt Pläne für einen Börsengang in der ersten Hälfte des Jahres 2027 voran. Die hohe Marktpräsenz und Kooperationen, u.a. mit Amazon, stützen das positive wirtschaftliche Potenzial, auch wenn regulatorischer Druck und enorme Kosten bestehen.",
+  "kursanalyse": "OpenAI ist nicht börsennotiert, daher liegen keine direkten eigenen Kursdaten vor. Vergleichbare Tech-Giganten wie Microsoft (Rendite 6m: 13,0%) und Meta (Rendite 6m: 21,4%) zeigen eine teils robuste Entwicklung trotz allgemeiner Marktschwankungen (z.B. QQQ 6m: -11,0%). Die Vergleichsfirma Palantir zeigt historisch nach dem Börsengang langfristig massive Renditen (bis heute +1792,9%, bei einer Startrendite von +6,6% im ersten Monat und +164,2% nach 3 Monaten).",
+  "mustervergleich": "Es liegen keine direkten ähnlichen Kursmuster vor. Der Vergleich mit Palantir nach dem Börsengang verdeutlicht das enorme Potenzial von KI- und Software-Firmen, jedoch mit einer geringen Fallzahl von nur einer Vergleichsfirma, weshalb dies keine Garantie darstellt.",
+  "nachrichtenlage": "Die neuesten Schlagzeilen berichten über die Einführung des Flaggschiffmodells GPT-6.3 Astra, eine China-Tochtergesellschaft sowie die Vorbereitung auf einen potenziellen Börsengang in der ersten Jahreshälfte 2027 nach dem erfolgreichen Debüt von Anthropic. Ein für 2026 geplantes Hardware-Gerät wurde laut Berichten verschoben.",
   "chancen": [
-   "Dominante Marktposition im Bereich der generativen Künstlichen Intelligenz",
-   "Strategische Partnerschaften mit Microsoft und starke Nutzerzahlen",
-   "Globale Expansion und neue Geschäftsfelder wie KMU-Support und China-Subsidiary"
+   "Führerschaft und kontinuierliche Innovation im Bereich generative KI (GPT-6.3 Astra)",
+   "Ausbau von Partnerschaften (z.B. mit Amazon für ChatGPT-Integration)",
+   "Hohes Investoreninteresse im Hinblick auf den für 2027 anvisierten IPO"
   ],
   "risiken": [
-   "Enorme Rechenzentrumskosten und hoher Ressourcenverbrauch",
-   "Intensiver Wettbewerb und ungelöste Fragen zur langfristigen Profitabilität",
-   "Interne Management-Fragen und Spekulationen um die Unternehmensführung"
+   "Enorme Kapitalverbrennung und hohe Infrastrukturkosten",
+   "Regulatorischer Druck und wissenschaftliche Bedenken bezüglich der KI-Sicherheit",
+   "Verschiebung geplanter Hardware-Projekte"
   ],
   "beobachten": [
-   "Fortschritte bei der Umstrukturierung und Kapitalisierung für einen potenziellen IPO 2027",
-   "Entwicklungen rund um die Führungsebene und mögliche Nachfolgeregelungen",
-   "Umgang mit den steigenden Infrastruktur- und Betriebskosten"
+   "Fortschritte und offizielle Ankündigungen bezüglich des Zeitplans für den IPO 2027",
+   "Marktakzeptanz des neuen Modells GPT-6.3 Astra",
+   "Entwicklung der regulatorischen Vorgaben für KI-Modelle"
   ],
+  "faktencheck": "",
+  "web_quellen": [],
+  "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "OpenAI",
-  "score_bei_analyse": 91,
-  "analysiert_am": "2026-12-11T11:59:23+00:00",
+  "score_bei_analyse": 92,
+  "analysiert_am": "2026-12-12T06:30:14+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
    "kennzahlen": {
-    "NVDA": {
-     "kurs": 125.57,
-     "stand": "2026-12-10",
-     "rendite_1m": -25.5,
-     "rendite_3m": -42.4,
-     "rendite_6m": -38.5,
-     "rendite_1j": -31.4,
-     "rendite_ytd": -32.4,
-     "volatilitaet": 79.8,
-     "max_rueckgang_1j": -47.5,
-     "abstand_hoch_1j": -47.4,
+    "MSFT": {
+     "kurs": 439.91,
+     "stand": "2026-12-11",
+     "rendite_1m": -15.4,
+     "rendite_3m": -11.1,
+     "rendite_6m": 13.0,
+     "rendite_1j": -8.3,
+     "rendite_ytd": -8.3,
+     "volatilitaet": 31.7,
+     "max_rueckgang_1j": -27.4,
+     "abstand_hoch_1j": -20.7,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 31.9,
+     "erster_handelstag": "1986-03-13"
+    },
+    "GOOGL": {
+     "kurs": 268.85,
+     "stand": "2026-12-11",
+     "rendite_1m": -8.3,
+     "rendite_3m": -20.5,
+     "rendite_6m": -25.1,
+     "rendite_1j": -13.7,
+     "rendite_ytd": -13.9,
+     "volatilitaet": 42.8,
+     "max_rueckgang_1j": -34.0,
+     "abstand_hoch_1j": -33.1,
      "trend": "Abwärtstrend",
-     "rsi14": 31.1,
+     "rsi14": 37.2,
+     "erster_handelstag": "2004-08-19"
+    },
+    "META": {
+     "kurs": 687.34,
+     "stand": "2026-12-11",
+     "rendite_1m": 9.3,
+     "rendite_3m": 6.1,
+     "rendite_6m": 21.4,
+     "rendite_1j": 5.7,
+     "rendite_ytd": 4.4,
+     "volatilitaet": 49.2,
+     "max_rueckgang_1j": -28.7,
+     "abstand_hoch_1j": -11.6,
+     "trend": "Aufwärtstrend",
+     "rsi14": 62.5,
+     "erster_handelstag": "2012-05-18"
+    },
+    "NVDA": {
+     "kurs": 127.53,
+     "stand": "2026-12-11",
+     "rendite_1m": -26.5,
+     "rendite_3m": -41.5,
+     "rendite_6m": -37.7,
+     "rendite_1j": -29.2,
+     "rendite_ytd": -31.3,
+     "volatilitaet": 79.6,
+     "max_rueckgang_1j": -47.5,
+     "abstand_hoch_1j": -46.6,
+     "trend": "Abwärtstrend",
+     "rsi14": 32.6,
      "erster_handelstag": "1999-01-22"
     },
     "PLTR": {
-     "kurs": 180.87,
-     "stand": "2026-12-10",
-     "rendite_1m": 7.1,
-     "rendite_3m": 9.0,
-     "rendite_6m": 38.0,
-     "rendite_1j": -3.7,
-     "rendite_ytd": 1.8,
+     "kurs": 179.83,
+     "stand": "2026-12-11",
+     "rendite_1m": 4.3,
+     "rendite_3m": 7.5,
+     "rendite_6m": 40.5,
+     "rendite_1j": -4.1,
+     "rendite_ytd": 1.2,
      "volatilitaet": 55.3,
      "max_rueckgang_1j": -44.8,
-     "abstand_hoch_1j": -13.5,
+     "abstand_hoch_1j": -14.0,
      "trend": "seitwärts/gemischt",
-     "rsi14": 54.2,
+     "rsi14": 53.3,
      "erster_handelstag": "2020-09-30"
     },
-    "CRWV": {
-     "kurs": 43.93,
-     "stand": "2026-12-10",
-     "rendite_1m": -9.9,
-     "rendite_3m": -50.7,
-     "rendite_6m": -54.1,
-     "rendite_1j": -50.2,
-     "rendite_ytd": -38.7,
-     "volatilitaet": 117.1,
-     "max_rueckgang_1j": -71.4,
-     "abstand_hoch_1j": -68.2,
-     "trend": "Abwärtstrend",
-     "rsi14": 42.2,
-     "erster_handelstag": "2025-03-28"
-    },
     "QQQ": {
-     "kurs": 632.6,
-     "stand": "2026-12-10",
-     "rendite_1m": -6.2,
-     "rendite_3m": -10.6,
-     "rendite_6m": -11.6,
-     "rendite_1j": 1.3,
-     "rendite_ytd": 3.3,
-     "volatilitaet": 33.1,
+     "kurs": 640.57,
+     "stand": "2026-12-11",
+     "rendite_1m": -7.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -11.0,
+     "rendite_1j": 2.9,
+     "rendite_ytd": 4.6,
+     "volatilitaet": 33.0,
      "max_rueckgang_1j": -19.9,
-     "abstand_hoch_1j": -16.7,
+     "abstand_hoch_1j": -15.7,
      "trend": "seitwärts/gemischt",
-     "rsi14": 40.1,
+     "rsi14": 43.0,
      "erster_handelstag": "1999-03-10"
     }
    },
    "verlauf": {
-    "NVDA": [
+    "MSFT": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      474.5964
      ],
      [
       "2025-12-19",
-      103.4
+      101.5,
+      481.9257
      ],
      [
       "2025-12-26",
-      108.9
+      101.9,
+      483.701
      ],
      [
       "2026-01-02",
-      107.9
+      98.8,
+      469.0524
      ],
      [
       "2026-01-09",
-      105.6
+      100.2,
+      475.3403
      ],
      [
       "2026-01-16",
-      106.4
+      96.1,
+      456.0799
      ],
      [
       "2026-01-23",
-      107.2
+      97.4,
+      462.1199
      ],
      [
       "2026-01-30",
-      109.2
+      89.9,
+      426.753
      ],
      [
       "2026-02-06",
-      105.9
+      83.8,
+      397.8427
      ],
      [
       "2026-02-13",
-      104.5
+      83.9,
+      398.0211
      ],
      [
       "2026-02-20",
-      108.5
+      83.2,
+      394.864
      ],
      [
       "2026-02-27",
-      101.2
+      82.3,
+      390.4007
      ],
      [
       "2026-03-06",
-      101.6
+      85.7,
+      406.524
      ],
      [
       "2026-03-13",
-      103.0
+      82.8,
+      393.1939
      ],
      [
       "2026-03-20",
-      98.7
+      80.0,
+      379.5954
      ],
      [
       "2026-03-27",
-      95.7
+      74.7,
+      354.6449
      ],
      [
       "2026-04-03",
-      101.4
+      78.2,
+      371.2355
      ],
      [
       "2026-04-10",
-      107.8
+      77.7,
+      368.6609
      ],
      [
       "2026-04-17",
-      115.2
+      88.6,
+      420.2717
      ],
      [
       "2026-04-24",
-      119.0
+      88.9,
+      422.0908
      ],
      [
       "2026-05-01",
-      113.4
+      86.8,
+      411.9715
      ],
      [
       "2026-05-08",
-      123.0
+      86.9,
+      412.6474
      ],
      [
       "2026-05-15",
-      128.7
+      88.4,
+      419.4069
      ],
      [
       "2026-05-22",
-      123.0
+      87.9,
+      416.978
      ],
      [
       "2026-05-29",
-      120.6
+      94.5,
+      448.5276
      ],
      [
       "2026-06-05",
-      117.3
+      87.5,
+      415.0852
      ],
      [
       "2026-06-12",
-      117.4
+      82.0,
+      389.2538
      ],
      [
       "2026-06-19",
-      120.5
+      79.6,
+      377.957
      ],
      [
       "2026-06-26",
-      110.1
+      78.3,
+      371.5515
      ],
      [
       "2026-07-03",
-      111.5
+      82.0,
+      389.0048
      ],
      [
       "2026-07-10",
-      120.7
+      80.8,
+      383.6353
      ],
      [
       "2026-07-17",
-      116.0
+      82.7,
+      392.3221
      ],
      [
       "2026-07-24",
-      118.3
+      80.1,
+      380.2483
      ],
      [
       "2026-07-31",
-      114.8
+      97.5,
+      462.9525
      ],
      [
       "2026-08-07",
-      128.1
+      104.9,
+      498.0883
      ],
      [
       "2026-08-14",
-      128.8
+      104.0,
+      493.5158
      ],
      [
       "2026-08-21",
-      122.8
+      101.6,
+      482.3083
      ],
      [
       "2026-08-28",
-      124.5
+      108.0,
+      512.5399
      ],
      [
       "2026-09-04",
-      131.8
+      105.1,
+      498.7366
      ],
      [
       "2026-09-11",
-      125.0
+      104.2,
+      494.6744
      ],
      [
       "2026-09-18",
-      127.3
+      103.8,
+      492.828
      ],
      [
       "2026-09-25",
-      128.9
+      108.6,
+      515.1748
      ],
      [
       "2026-10-02",
-      134.0
+      108.8,
+      516.5322
      ],
      [
       "2026-10-09",
-      131.3
+      112.5,
+      534.0384
      ],
      [
       "2026-10-16",
-      122.6
+      111.3,
+      528.03
      ],
      [
       "2026-10-23",
-      120.8
+      110.3,
+      523.4987
      ],
      [
       "2026-10-30",
-      117.2
+      109.8,
+      520.9037
      ],
      [
       "2026-11-06",
-      106.9
+      111.6,
+      529.587
      ],
      [
       "2026-11-13",
-      93.3
+      110.2,
+      522.8699
      ],
      [
       "2026-11-20",
-      71.9
+      102.1,
+      484.52
      ],
      [
       "2026-11-27",
-      86.2
+      103.8,
+      492.85
      ],
      [
       "2026-12-04",
-      79.6
+      94.8,
+      450.0
      ],
      [
       "2026-12-11",
-      72.0
+      92.7,
+      439.91
+     ]
+    ],
+    "GOOGL": [
+     [
+      "2025-12-12",
+      100.0,
+      308.4516
+     ],
+     [
+      "2025-12-19",
+      99.3,
+      306.3273
+     ],
+     [
+      "2025-12-26",
+      101.4,
+      312.6601
+     ],
+     [
+      "2026-01-02",
+      101.9,
+      314.2957
+     ],
+     [
+      "2026-01-09",
+      106.2,
+      327.6793
+     ],
+     [
+      "2026-01-16",
+      106.7,
+      329.1054
+     ],
+     [
+      "2026-01-23",
+      106.0,
+      327.041
+     ],
+     [
+      "2026-01-30",
+      109.3,
+      337.0837
+     ],
+     [
+      "2026-02-06",
+      104.4,
+      321.9847
+     ],
+     [
+      "2026-02-13",
+      98.8,
+      304.8912
+     ],
+     [
+      "2026-02-20",
+      101.8,
+      314.1261
+     ],
+     [
+      "2026-02-27",
+      100.8,
+      310.9149
+     ],
+     [
+      "2026-03-06",
+      96.5,
+      297.7108
+     ],
+     [
+      "2026-03-13",
+      97.8,
+      301.6728
+     ],
+     [
+      "2026-03-20",
+      97.4,
+      300.3954
+     ],
+     [
+      "2026-03-27",
+      88.8,
+      273.7889
+     ],
+     [
+      "2026-04-03",
+      95.7,
+      295.1758
+     ],
+     [
+      "2026-04-10",
+      102.6,
+      316.6027
+     ],
+     [
+      "2026-04-17",
+      110.6,
+      340.9936
+     ],
+     [
+      "2026-04-24",
+      111.4,
+      343.7082
+     ],
+     [
+      "2026-05-01",
+      124.8,
+      384.9152
+     ],
+     [
+      "2026-05-08",
+      129.7,
+      399.9948
+     ],
+     [
+      "2026-05-15",
+      128.4,
+      395.9829
+     ],
+     [
+      "2026-05-22",
+      123.9,
+      382.2007
+     ],
+     [
+      "2026-05-29",
+      123.1,
+      379.576
+     ],
+     [
+      "2026-06-05",
+      119.2,
+      367.7897
+     ],
+     [
+      "2026-06-12",
+      116.4,
+      359.1719
+     ],
+     [
+      "2026-06-19",
+      119.1,
+      367.5101
+     ],
+     [
+      "2026-06-26",
+      109.2,
+      336.9134
+     ],
+     [
+      "2026-07-03",
+      116.5,
+      359.4016
+     ],
+     [
+      "2026-07-10",
+      115.6,
+      356.6754
+     ],
+     [
+      "2026-07-17",
+      112.3,
+      346.2801
+     ],
+     [
+      "2026-07-24",
+      103.5,
+      319.2883
+     ],
+     [
+      "2026-07-31",
+      115.3,
+      355.6269
+     ],
+     [
+      "2026-08-07",
+      114.7,
+      353.7994
+     ],
+     [
+      "2026-08-14",
+      112.0,
+      345.4113
+     ],
+     [
+      "2026-08-21",
+      111.6,
+      344.3329
+     ],
+     [
+      "2026-08-28",
+      112.2,
+      346.1003
+     ],
+     [
+      "2026-09-04",
+      109.6,
+      338.1991
+     ],
+     [
+      "2026-09-11",
+      109.7,
+      338.2391
+     ],
+     [
+      "2026-09-18",
+      113.2,
+      349.2706
+     ],
+     [
+      "2026-09-25",
+      111.4,
+      343.6549
+     ],
+     [
+      "2026-10-02",
+      111.3,
+      343.2352
+     ],
+     [
+      "2026-10-09",
+      113.9,
+      351.3889
+     ],
+     [
+      "2026-10-16",
+      110.3,
+      340.3275
+     ],
+     [
+      "2026-10-23",
+      103.7,
+      319.9632
+     ],
+     [
+      "2026-10-30",
+      90.7,
+      279.6243
+     ],
+     [
+      "2026-11-06",
+      92.3,
+      284.5605
+     ],
+     [
+      "2026-11-13",
+      95.8,
+      295.542
+     ],
+     [
+      "2026-11-20",
+      85.9,
+      265.0855
+     ],
+     [
+      "2026-11-27",
+      89.1,
+      274.748
+     ],
+     [
+      "2026-12-04",
+      92.5,
+      285.17
+     ],
+     [
+      "2026-12-11",
+      87.2,
+      268.85
+     ]
+    ],
+    "META": [
+     [
+      "2025-12-12",
+      100.0,
+      642.0521
+     ],
+     [
+      "2025-12-19",
+      102.3,
+      657.0784
+     ],
+     [
+      "2025-12-26",
+      103.0,
+      661.5868
+     ],
+     [
+      "2026-01-02",
+      101.0,
+      648.7399
+     ],
+     [
+      "2026-01-09",
+      101.5,
+      651.3831
+     ],
+     [
+      "2026-01-16",
+      96.4,
+      618.6573
+     ],
+     [
+      "2026-01-23",
+      102.3,
+      657.0685
+     ],
+     [
+      "2026-01-30",
+      111.3,
+      714.6602
+     ],
+     [
+      "2026-02-06",
+      102.8,
+      659.7615
+     ],
+     [
+      "2026-02-13",
+      99.4,
+      638.1273
+     ],
+     [
+      "2026-02-20",
+      101.9,
+      653.9764
+     ],
+     [
+      "2026-02-27",
+      100.7,
+      646.5156
+     ],
+     [
+      "2026-03-06",
+      100.2,
+      643.2041
+     ],
+     [
+      "2026-03-13",
+      95.3,
+      612.1341
+     ],
+     [
+      "2026-03-20",
+      92.3,
+      592.6426
+     ],
+     [
+      "2026-03-27",
+      81.7,
+      524.819
+     ],
+     [
+      "2026-04-03",
+      89.3,
+      573.4755
+     ],
+     [
+      "2026-04-10",
+      97.9,
+      628.7805
+     ],
+     [
+      "2026-04-17",
+      107.1,
+      687.3699
+     ],
+     [
+      "2026-04-24",
+      105.0,
+      673.8732
+     ],
+     [
+      "2026-05-01",
+      94.7,
+      607.7067
+     ],
+     [
+      "2026-05-08",
+      94.8,
+      608.5852
+     ],
+     [
+      "2026-05-15",
+      95.5,
+      613.1774
+     ],
+     [
+      "2026-05-22",
+      94.9,
+      609.2142
+     ],
+     [
+      "2026-05-29",
+      98.3,
+      631.426
+     ],
+     [
+      "2026-06-05",
+      92.2,
+      591.9838
+     ],
+     [
+      "2026-06-12",
+      88.2,
+      566.0082
+     ],
+     [
+      "2026-06-19",
+      89.8,
+      576.7648
+     ],
+     [
+      "2026-06-26",
+      85.6,
+      549.8161
+     ],
+     [
+      "2026-07-03",
+      90.7,
+      582.4404
+     ],
+     [
+      "2026-07-10",
+      104.1,
+      668.6823
+     ],
+     [
+      "2026-07-17",
+      100.5,
+      645.5006
+     ],
+     [
+      "2026-07-24",
+      92.6,
+      594.7206
+     ],
+     [
+      "2026-07-31",
+      86.6,
+      556.271
+     ],
+     [
+      "2026-08-07",
+      92.1,
+      591.6331
+     ],
+     [
+      "2026-08-14",
+      91.8,
+      589.3848
+     ],
+     [
+      "2026-08-21",
+      85.6,
+      549.4664
+     ],
+     [
+      "2026-08-28",
+      90.0,
+      577.5642
+     ],
+     [
+      "2026-09-04",
+      96.0,
+      616.2836
+     ],
+     [
+      "2026-09-11",
+      100.9,
+      647.519
+     ],
+     [
+      "2026-09-18",
+      103.6,
+      665.225
+     ],
+     [
+      "2026-09-25",
+      117.1,
+      751.66
+     ],
+     [
+      "2026-10-02",
+      113.4,
+      728.08
+     ],
+     [
+      "2026-10-09",
+      111.9,
+      718.67
+     ],
+     [
+      "2026-10-16",
+      110.5,
+      709.33
+     ],
+     [
+      "2026-10-23",
+      100.1,
+      642.62
+     ],
+     [
+      "2026-10-30",
+      95.8,
+      614.99
+     ],
+     [
+      "2026-11-06",
+      95.0,
+      610.15
+     ],
+     [
+      "2026-11-13",
+      99.9,
+      641.69
+     ],
+     [
+      "2026-11-20",
+      87.4,
+      560.84
+     ],
+     [
+      "2026-11-27",
+      98.0,
+      628.96
+     ],
+     [
+      "2026-12-04",
+      97.5,
+      625.7
+     ],
+     [
+      "2026-12-11",
+      107.1,
+      687.34
+     ]
+    ],
+    "NVDA": [
+     [
+      "2025-12-12",
+      100.0,
+      174.3328
+     ],
+     [
+      "2025-12-19",
+      103.4,
+      180.2793
+     ],
+     [
+      "2025-12-26",
+      108.9,
+      189.7819
+     ],
+     [
+      "2026-01-02",
+      107.9,
+      188.1085
+     ],
+     [
+      "2026-01-09",
+      105.6,
+      184.1341
+     ],
+     [
+      "2026-01-16",
+      106.4,
+      185.4987
+     ],
+     [
+      "2026-01-23",
+      107.2,
+      186.9331
+     ],
+     [
+      "2026-01-30",
+      109.2,
+      190.3795
+     ],
+     [
+      "2026-02-06",
+      105.9,
+      184.682
+     ],
+     [
+      "2026-02-13",
+      104.5,
+      182.0922
+     ],
+     [
+      "2026-02-20",
+      108.5,
+      189.0747
+     ],
+     [
+      "2026-02-27",
+      101.2,
+      176.4943
+     ],
+     [
+      "2026-03-06",
+      101.6,
+      177.1218
+     ],
+     [
+      "2026-03-13",
+      103.0,
+      179.552
+     ],
+     [
+      "2026-03-20",
+      98.7,
+      172.0312
+     ],
+     [
+      "2026-03-27",
+      95.7,
+      166.8713
+     ],
+     [
+      "2026-04-03",
+      101.4,
+      176.703
+     ],
+     [
+      "2026-04-10",
+      107.8,
+      187.8995
+     ],
+     [
+      "2026-04-17",
+      115.2,
+      200.899
+     ],
+     [
+      "2026-04-24",
+      119.0,
+      207.4635
+     ],
+     [
+      "2026-05-01",
+      113.4,
+      197.6815
+     ],
+     [
+      "2026-05-08",
+      123.0,
+      214.3666
+     ],
+     [
+      "2026-05-15",
+      128.7,
+      224.4474
+     ],
+     [
+      "2026-05-22",
+      123.0,
+      214.4961
+     ],
+     [
+      "2026-05-29",
+      120.6,
+      210.3223
+     ],
+     [
+      "2026-06-05",
+      117.3,
+      204.5438
+     ],
+     [
+      "2026-06-12",
+      117.4,
+      204.6336
+     ],
+     [
+      "2026-06-19",
+      120.5,
+      210.1187
+     ],
+     [
+      "2026-06-26",
+      110.1,
+      192.0079
+     ],
+     [
+      "2026-07-03",
+      111.5,
+      194.3017
+     ],
+     [
+      "2026-07-10",
+      120.7,
+      210.388
+     ],
+     [
+      "2026-07-17",
+      116.0,
+      202.26
+     ],
+     [
+      "2026-07-24",
+      118.3,
+      206.2791
+     ],
+     [
+      "2026-07-31",
+      114.8,
+      200.2056
+     ],
+     [
+      "2026-08-07",
+      128.1,
+      223.3527
+     ],
+     [
+      "2026-08-14",
+      128.8,
+      224.5495
+     ],
+     [
+      "2026-08-21",
+      122.8,
+      214.1378
+     ],
+     [
+      "2026-08-28",
+      124.5,
+      216.9601
+     ],
+     [
+      "2026-09-04",
+      131.8,
+      229.7353
+     ],
+     [
+      "2026-09-11",
+      125.0,
+      217.9417
+     ],
+     [
+      "2026-09-18",
+      127.3,
+      221.9153
+     ],
+     [
+      "2026-09-25",
+      128.9,
+      224.7109
+     ],
+     [
+      "2026-10-02",
+      134.0,
+      233.5767
+     ],
+     [
+      "2026-10-09",
+      131.3,
+      228.9141
+     ],
+     [
+      "2026-10-16",
+      122.6,
+      213.7883
+     ],
+     [
+      "2026-10-23",
+      120.8,
+      210.6234
+     ],
+     [
+      "2026-10-30",
+      117.2,
+      204.3134
+     ],
+     [
+      "2026-11-06",
+      106.9,
+      186.3422
+     ],
+     [
+      "2026-11-13",
+      93.3,
+      162.5901
+     ],
+     [
+      "2026-11-20",
+      71.9,
+      125.3297
+     ],
+     [
+      "2026-11-27",
+      86.2,
+      150.2499
+     ],
+     [
+      "2026-12-04",
+      79.6,
+      138.81
+     ],
+     [
+      "2026-12-11",
+      73.2,
+      127.53
      ]
     ],
     "PLTR": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      183.57
      ],
      [
       "2025-12-19",
-      105.3
+      105.3,
+      193.38
      ],
      [
       "2025-12-26",
-      102.8
+      102.8,
+      188.71
      ],
      [
       "2026-01-02",
-      91.4
+      91.4,
+      167.86
      ],
      [
       "2026-01-09",
-      96.7
+      96.7,
+      177.49
      ],
      [
       "2026-01-16",
-      93.1
+      93.1,
+      170.96
      ],
      [
       "2026-01-23",
-      92.4
+      92.4,
+      169.6
      ],
      [
       "2026-01-30",
-      79.9
+      79.9,
+      146.59
      ],
      [
       "2026-02-06",
-      74.0
+      74.0,
+      135.9
      ],
      [
       "2026-02-13",
-      71.6
+      71.6,
+      131.41
      ],
      [
       "2026-02-20",
-      73.7
+      73.7,
+      135.24
      ],
      [
       "2026-02-27",
-      74.7
+      74.7,
+      137.19
      ],
      [
       "2026-03-06",
-      85.6
+      85.6,
+      157.16
      ],
      [
       "2026-03-13",
-      82.2
+      82.2,
+      150.95
      ],
      [
       "2026-03-20",
-      82.1
+      82.1,
+      150.68
      ],
      [
       "2026-03-27",
-      77.9
+      77.9,
+      143.06
      ],
      [
       "2026-04-03",
-      80.9
+      80.9,
+      148.46
      ],
      [
       "2026-04-10",
-      69.8
+      69.8,
+      128.06
      ],
      [
       "2026-04-17",
-      79.7
+      79.7,
+      146.39
      ],
      [
       "2026-04-24",
-      77.9
+      77.9,
+      143.09
      ],
      [
       "2026-05-01",
-      78.5
+      78.5,
+      144.07
      ],
      [
       "2026-05-08",
-      75.1
+      75.1,
+      137.8
      ],
      [
       "2026-05-15",
-      73.0
+      73.0,
+      133.99
      ],
      [
       "2026-05-22",
-      74.6
+      74.6,
+      136.88
      ],
      [
       "2026-05-29",
-      85.3
+      85.3,
+      156.54
      ],
      [
       "2026-06-05",
-      73.8
+      73.8,
+      135.53
      ],
      [
       "2026-06-12",
-      69.7
+      69.7,
+      127.99
      ],
      [
       "2026-06-19",
-      70.0
+      70.0,
+      128.47
      ],
      [
       "2026-06-26",
-      61.5
+      61.5,
+      112.93
      ],
      [
       "2026-07-03",
-      70.4
+      70.4,
+      129.3
      ],
      [
       "2026-07-10",
-      69.1
+      69.1,
+      126.79
      ],
      [
       "2026-07-17",
-      72.1
+      72.1,
+      132.38
      ],
      [
       "2026-07-24",
-      67.0
+      67.0,
+      122.92
      ],
      [
       "2026-07-31",
-      67.0
+      67.0,
+      123.06
      ],
      [
       "2026-08-07",
-      93.7
+      93.7,
+      172.01
      ],
      [
       "2026-08-14",
-      94.8
+      94.8,
+      174.04
      ],
      [
       "2026-08-21",
-      98.0
+      98.0,
+      179.94
      ],
      [
       "2026-08-28",
-      101.5
+      101.5,
+      186.29
      ],
      [
       "2026-09-04",
-      95.0
+      95.0,
+      174.33
      ],
      [
       "2026-09-11",
-      91.1
+      91.1,
+      167.23
      ],
      [
       "2026-09-18",
-      96.8
+      96.8,
+      177.64
      ],
      [
       "2026-09-25",
-      103.3
+      103.3,
+      189.67
      ],
      [
       "2026-10-02",
-      102.8
+      102.8,
+      188.75
      ],
      [
       "2026-10-09",
-      113.9
+      113.9,
+      209.05
      ],
      [
       "2026-10-16",
-      101.3
+      101.3,
+      186.03
      ],
      [
       "2026-10-23",
-      107.2
+      107.2,
+      196.75
      ],
      [
       "2026-10-30",
-      100.3
+      100.3,
+      184.11
      ],
      [
       "2026-11-06",
-      87.4
+      87.4,
+      160.38
      ],
      [
       "2026-11-13",
-      91.5
+      91.5,
+      167.99
      ],
      [
       "2026-11-20",
-      78.2
+      78.2,
+      143.49
      ],
      [
       "2026-11-27",
-      93.8
+      93.8,
+      172.17
      ],
      [
       "2026-12-04",
-      96.9
+      96.9,
+      177.92
      ],
      [
       "2026-12-11",
-      98.5
-     ]
-    ],
-    "CRWV": [
-     [
-      "2025-12-12",
-      100.0
-     ],
-     [
-      "2025-12-19",
-      105.6
-     ],
-     [
-      "2025-12-26",
-      97.2
-     ],
-     [
-      "2026-01-02",
-      100.9
-     ],
-     [
-      "2026-01-09",
-      102.0
-     ],
-     [
-      "2026-01-16",
-      128.8
-     ],
-     [
-      "2026-01-23",
-      118.3
-     ],
-     [
-      "2026-01-30",
-      118.6
-     ],
-     [
-      "2026-02-06",
-      114.5
-     ],
-     [
-      "2026-02-13",
-      122.2
-     ],
-     [
-      "2026-02-20",
-      113.6
-     ],
-     [
-      "2026-02-27",
-      101.2
-     ],
-     [
-      "2026-03-06",
-      92.9
-     ],
-     [
-      "2026-03-13",
-      103.2
-     ],
-     [
-      "2026-03-20",
-      103.7
-     ],
-     [
-      "2026-03-27",
-      95.2
-     ],
-     [
-      "2026-04-03",
-      104.6
-     ],
-     [
-      "2026-04-10",
-      129.8
-     ],
-     [
-      "2026-04-17",
-      148.7
-     ],
-     [
-      "2026-04-24",
-      140.1
-     ],
-     [
-      "2026-05-01",
-      151.4
-     ],
-     [
-      "2026-05-08",
-      145.2
-     ],
-     [
-      "2026-05-15",
-      136.5
-     ],
-     [
-      "2026-05-22",
-      134.2
-     ],
-     [
-      "2026-05-29",
-      139.4
-     ],
-     [
-      "2026-06-05",
-      127.7
-     ],
-     [
-      "2026-06-12",
-      127.9
-     ],
-     [
-      "2026-06-19",
-      150.1
-     ],
-     [
-      "2026-06-26",
-      122.9
-     ],
-     [
-      "2026-07-03",
-      104.0
-     ],
-     [
-      "2026-07-10",
-      113.1
-     ],
-     [
-      "2026-07-17",
-      93.2
-     ],
-     [
-      "2026-07-24",
-      91.5
-     ],
-     [
-      "2026-07-31",
-      91.3
-     ],
-     [
-      "2026-08-07",
-      115.4
-     ],
-     [
-      "2026-08-14",
-      133.9
-     ],
-     [
-      "2026-08-21",
-      111.8
-     ],
-     [
-      "2026-08-28",
-      107.2
-     ],
-     [
-      "2026-09-04",
-      113.7
-     ],
-     [
-      "2026-09-11",
-      113.2
-     ],
-     [
-      "2026-09-18",
-      103.5
-     ],
-     [
-      "2026-09-25",
-      111.5
-     ],
-     [
-      "2026-10-02",
-      114.0
-     ],
-     [
-      "2026-10-09",
-      104.4
-     ],
-     [
-      "2026-10-16",
-      78.1
-     ],
-     [
-      "2026-10-23",
-      69.0
-     ],
-     [
-      "2026-10-30",
-      69.8
-     ],
-     [
-      "2026-11-06",
-      59.0
-     ],
-     [
-      "2026-11-13",
-      67.6
-     ],
-     [
-      "2026-11-20",
-      50.3
-     ],
-     [
-      "2026-11-27",
-      56.2
-     ],
-     [
-      "2026-12-04",
-      61.0
-     ],
-     [
-      "2026-12-11",
-      55.9
+      98.0,
+      179.83
      ]
     ],
     "QQQ": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      610.7504
      ],
      [
       "2025-12-19",
-      100.6
+      100.6,
+      614.1643
      ],
      [
       "2025-12-26",
-      101.8
+      101.8,
+      621.7725
      ],
      [
       "2026-01-02",
-      100.0
+      100.0,
+      611.0389
      ],
      [
       "2026-01-09",
-      102.3
+      102.3,
+      624.5231
      ],
      [
       "2026-01-16",
-      101.4
+      101.4,
+      619.1514
      ],
      [
       "2026-01-23",
-      101.6
+      101.6,
+      620.6064
      ],
      [
       "2026-01-30",
-      101.5
+      101.5,
+      619.7592
      ],
      [
       "2026-02-06",
-      99.5
+      99.5,
+      607.5807
      ],
      [
       "2026-02-13",
-      98.2
+      98.2,
+      599.877
      ],
      [
       "2026-02-20",
-      99.3
+      99.3,
+      606.7437
      ],
      [
       "2026-02-27",
-      99.1
+      99.1,
+      605.2288
      ],
      [
       "2026-03-06",
-      97.9
+      97.9,
+      597.7143
      ],
      [
       "2026-03-13",
-      96.9
+      96.9,
+      591.7048
      ],
      [
       "2026-03-20",
-      95.0
+      95.0,
+      580.0844
      ],
      [
       "2026-03-27",
-      91.9
+      91.9,
+      561.3774
      ],
      [
       "2026-04-03",
-      95.6
+      95.6,
+      583.7296
      ],
      [
       "2026-04-10",
-      99.8
+      99.8,
+      609.7638
      ],
      [
       "2026-04-17",
-      106.0
+      106.0,
+      647.463
      ],
      [
       "2026-04-24",
-      108.5
+      108.5,
+      662.4609
      ],
      [
       "2026-05-01",
-      110.1
+      110.1,
+      672.709
      ],
      [
       "2026-05-08",
-      116.2
+      116.2,
+      709.7097
      ],
      [
       "2026-05-15",
-      115.8
+      115.8,
+      707.4146
      ],
      [
       "2026-05-22",
-      117.2
+      117.2,
+      716.0062
      ],
      [
       "2026-05-29",
-      120.6
+      120.6,
+      736.7318
      ],
      [
       "2026-06-05",
-      115.2
+      115.2,
+      703.5529
      ],
      [
       "2026-06-12",
-      117.9
+      117.9,
+      719.7982
      ],
      [
       "2026-06-19",
-      121.0
+      121.0,
+      739.0369
      ],
      [
       "2026-06-26",
-      115.6
+      115.6,
+      705.7846
      ],
      [
       "2026-07-03",
-      116.6
+      116.6,
+      711.8582
      ],
      [
       "2026-07-10",
-      118.7
+      118.7,
+      724.7548
      ],
      [
       "2026-07-17",
-      113.7
+      113.7,
+      694.6062
      ],
      [
       "2026-07-24",
-      111.9
+      111.9,
+      683.5178
      ],
      [
       "2026-07-31",
-      112.5
+      112.5,
+      687.2739
      ],
      [
       "2026-08-07",
-      118.3
+      118.3,
+      722.2774
      ],
      [
       "2026-08-14",
-      119.6
+      119.6,
+      730.309
      ],
      [
       "2026-08-21",
-      116.7
+      116.7,
+      712.6974
      ],
      [
       "2026-08-28",
-      117.2
+      117.2,
+      715.6843
      ],
      [
       "2026-09-04",
-      117.6
+      117.6,
+      718.2116
      ],
      [
       "2026-09-11",
-      116.9
+      116.9,
+      714.1359
      ],
      [
       "2026-09-18",
-      118.0
+      118.0,
+      720.699
      ],
      [
       "2026-09-25",
-      121.9
+      121.9,
+      744.5
      ],
      [
       "2026-10-02",
-      122.7
+      122.7,
+      749.58
      ],
      [
       "2026-10-09",
-      123.0
+      123.0,
+      751.27
      ],
      [
       "2026-10-16",
-      116.2
+      116.2,
+      709.8
      ],
      [
       "2026-10-23",
-      115.3
+      115.3,
+      704.4
      ],
      [
       "2026-10-30",
-      113.1
+      113.1,
+      690.49
      ],
      [
       "2026-11-06",
-      107.4
+      107.4,
+      656.1
      ],
      [
       "2026-11-13",
-      111.3
+      111.3,
+      679.89
      ],
      [
       "2026-11-20",
-      99.6
+      99.6,
+      608.45
      ],
      [
       "2026-11-27",
-      106.6
+      106.6,
+      650.99
      ],
      [
       "2026-12-04",
-      107.1
+      107.1,
+      654.41
      ],
      [
       "2026-12-11",
-      103.6
+      104.9,
+      640.57
      ]
     ]
    },
@@ -4017,82 +4798,73 @@
      "rendite_3m": 164.2,
      "rendite_6m": 145.2,
      "rendite_12m": 153.1,
-     "rendite_bis_heute": 1803.9
-    },
-    "CRWV": {
-     "erster_handelstag": "2025-03-28",
-     "erster_kurs": 40.0,
-     "rendite_1m": 5.1,
-     "rendite_3m": 300.0,
-     "rendite_6m": 200.8,
-     "rendite_12m": 72.9,
-     "rendite_bis_heute": 9.8
+     "rendite_bis_heute": 1792.9
     }
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-11"
+   "stand": "2026-12-12"
   },
   "news": [
    {
     "titel": "OpenAI sets up first mainland China subsidiary - Reuters",
     "quelle": "Reuters",
-    "datum": "2026-12-11",
+    "datum": "2026-12-12",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5"
    },
    {
     "titel": "How to get free AI support from OpenAI for your small business – in 18 US states - ZDNET",
     "quelle": "ZDNET",
-    "datum": "2026-12-11",
+    "datum": "2026-12-12",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUmVkVkdwMWM4czRXdExVN3dYRXZSelYtT1BsWkZUaGJsOGYxS29qZHVpa2dzbmVWUU9kRkgxMTlEMVJDUkpnOFl1SE1kOUppeTNFTnJxRnBMZFZPQnROMzZaaGtFQS1GZXVSbVJyZnVXVkVTaTRNclFxalBrZDNUV1ExZldVejlhWUdFYWx3?oc=5"
    },
    {
-    "titel": "Reconstructing molecular structures with AI - OpenAI",
-    "quelle": "OpenAI",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5"
+    "titel": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports - Reuters",
+    "quelle": "Reuters",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5"
    },
    {
-    "titel": "Honoring human rights defenders - OpenAI",
-    "quelle": "OpenAI",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWjNyTXlmbEhteXoza3FUa0J3b0xWR2toQnlOZGtIcm9xZTFyb1Zld05BVzFLVTBFQ1RxMEdkUDFiZzk0V1pxVndzSElIUDZMZGhlbWFrcTdLYnVuXzlZQWdMV0Nod1k4?oc=5"
-   },
-   {
-    "titel": "MoMA to Host OpenAI Holiday Party as Scrutiny Grows Over Tech “Artwashing” - Hyperallergic",
-    "quelle": "Hyperallergic",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM3pVTzU3OTVUTXdSRHlZa1MtMmNuOHRObUNvMUlUSktYMmlpTldCSFVNclRRbXZxdzVXZWtzd1JnQnN2RU1xZEZ5ZXl1VENpeXRXdklHbnA2WFQ3VVI5c1k5SjRLaVBjTGJuN1VjUzdQUGVuSGZ5LXZJN3FQUHV2Ti1uU2otZDNjVDhVenFaRU5nUm5DVDV3bW9sN0NkOGxM?oc=5"
-   },
-   {
-    "titel": "OpenAI Is Reportedly Looking for a Replacement for Sam Altman - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPejRBNGduVFhlSXB3NFp2cTdRdHZfLTlxaFpFYVFJR2VOX1pjRTVBd0dCaWkzdDl2NUFTMjZVbVJKYWZkazRaX1JZamFmeW9uTEpwUnF5N0NPN01XamRTQlNtOF9uMnJsdTExMnJ3emw2M29PU1dHR1Fva3EtME1qTWp2YVY0RExkRUFMVHhLUk5fZE0zaTdwNDFJRDFYb0pGY0o4Ymt6ZWU?oc=5"
-   },
-   {
-    "titel": "OpenAI Says 30 Million Queries Equal a Shower’s Worth of Water - Bloomberg.com",
-    "quelle": "Bloomberg.com",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYUl2UWdvTFBMeTRWOWVCRlB1dVQwNHNEcFpob3VFNWFER3VTeHNvcU83NUZkU3VRNHYwSzRNRm84cmhKOWpZcG5PVW91Z3lZaUhUM1JFWDZicHNqdWJROGFaaTIwV2x3d0dNWkE5YUVacnVXV0NaZjhmME92eDU2RktQNmxGdFFEVjhhWHFrRG9tZDVjN0tIVkhHbUdZaFcyR0trWVFmdWZFRTBUT05KNTBVaw?oc=5"
-   },
-   {
-    "titel": "Anthropic, OpenAI employees with newfound wealth want family compounds, often with $10M–$20M budgets - Fortune",
+    "titel": "OpenAI confirms it will not reveal its hardware device in 2026 as previously planned. - Fortune",
     "quelle": "Fortune",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTC13Y2xHY2FhNVJpY3VDUVdUQ280MWpQYnlOOHZWN0lIVGdLMDd0S3lzUWxFUjFnSkxONm4tZHlfRTJxNjNadW8zeEFUd3BLUjhoSklVbE1mQTZQY3Q0SlRwRk5PWW9wZGkzd00yZEJsTVg2bUFSSTRBVEowdjAzUVhvMDZDYXdWbUQ5Rw?oc=5"
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFBXMXFTRHlXc0Q1dk9ocnJlLS1YYWt3S2dmN0drLUNFYWxlc1RZd0VpUC10VmxpNS1PcXJiSjZRamRMZXNnSngyd2ZlaWpRYV84dm5zd3pNTE5XYm1EbUtQVlpralIyVTlTNlBhbXRVaElMUUN1TTFtbllSTFV1NDFsQ1dvSVBkeWJZMnBqeHNNQmhYMWwtZ19ya0wwZUpjYmktSkI4ZGFRMFhuVXc2czAtQnVidlFRNkJwNHVfeUNhMWc2clVSbWRCSUZxREJob0Nn?oc=5"
    },
    {
-    "titel": "Anthropic and OpenAI headline $240M San Francisco housing pledge - The San Francisco Standard",
-    "quelle": "The San Francisco Standard",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa2h4NjVEaEVjS2h0akttbmU4X1ZhUDgxRmx0aXZYNkRFYXVfV0k4MWdkT2gxTmVBRTY2a2VwZW5rYmNDQUVFaDA5SUZUSjJsWTN2VHk0MlFpanVCUHhMc0Y0NFd1RlV3ZS1ZeE5lbFlrY0NEbHdkX0ZKRUVqQTR6Vjl6WDM?oc=5"
+    "titel": "OpenAI launches flagship GPT-6.3 model with efficiency, video processing improvements - SiliconANGLE",
+    "quelle": "SiliconANGLE",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc3VuX0Y2Wlptd281N1kwSHJOWnZHVW00aGs4RV8tSzM5eGdUS3VQRDNPbVpEdE1mbUZUS1hyeWNma2dCNkQxeHZmeGpKV29XSGctck02N01UeUF5RkJ3YjRaTE5zRU1ZblVvZlpvRGdXTlhZT0dhZ2ZaN0lBTGxxMEpnYjk1Q1YwS3FwODN3cjJPRFJ1QVd4UFpyRzA0UzRTelAtVnhsTUZ5Q3V3c0VwNThIVFVoWFJIY0FZUmdR?oc=5"
    },
    {
-    "titel": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO - ADWEEK",
-    "quelle": "ADWEEK",
-    "datum": "2026-12-10",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa21wZWFqeHBfM19sdDZxalZ4OGE2aGFPU1NKSHZWUUUyQTk5SjNpck91cG1KejhSZXp1aVNEZGFoMXhMd3JvUkNlY0VmNWt1allRTXFTNzRNQmFLMFhlcUVFZm5idm9TVEZPSGRrU2FocEtET25xNERiYTh0UkU3cjBwU24?oc=5"
+    "titel": "Amazon Lets Advertisers Use ChatGPT Via OpenAI Partnership 09/11/2026 - MediaPost",
+    "quelle": "MediaPost",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmEzbHpWOUxnNXowOVA2bHNLWTJycWowTUlEd1E5Q09uNHRBbmlkdGgxalRoQnB0V2VObW11RllYLU1CSHJmemxVQlY0NFFWUUJ3ZGV1Q1E1Z1F4OUk4VHp1ZXRFWVhqZnRwMUdWWkVxZWVaeF9ITk40WV82S2NaNk1aZUlBOU9mXzRqSTZocnd1VFFsTUFsU3NQOHRGMGlBQ2FDZkswV1YxdFhtQnc?oc=5"
+   },
+   {
+    "titel": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+    "quelle": "CNBC",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5"
+   },
+   {
+    "titel": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut - Business Insider",
+    "quelle": "Business Insider",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5"
+   },
+   {
+    "titel": "Scientists call out Anthropic, OpenAI, saying preventing AI from code breaking is riskier in the long term - Scientific American",
+    "quelle": "Scientific American",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUxhZmR3bzZXa0F3MXlOZUFVekdxbUZNa1BpdUlyUG1mS24tUm5BeFRKejJ5WHBrU2ZMYXdhSC04S0RBcHVjVFpJMWZlVVdsSGN6ek9yZ19rYmZTbWJLcm91cU5QR1MtYUoyeVRkTFp1bVFCLXpubmNTYm1EZGhoT2x0dFJtMHFPdER1U3hSbkFLMTZvWExzRGo3U3oxT2JDRTQ2anpyb29zSkNZZ09MMGYtTzNrTjJSYktVSnQtZ0pzRjk2cnMxVkZRcG5RVUpOSEVfSDRDRFJDbFMyWGxuZw?oc=5"
+   },
+   {
+    "titel": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+    "quelle": "Reuters",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5"
    }
   ]
  },
@@ -6775,1409 +7547,1726 @@
   "aktueller_stand": "IPO geplant",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Deepseek zieht mit Plänen für einen Börsengang in Shanghai und einer angestrebten Bewertung von 250 Milliarden US-Dollar massive Aufmerksamkeit auf sich. Angesichts geopolitischer Spannungen und der enormen Erwartungen bleibt die Lage jedoch hochspekulativ.",
-  "kursanalyse": "Für Deepseek sind keine eigenen Kurse abrufbar. Vergleichbare Tech-Giganten (wie NVDA mit einer 1-Jahres-Rendite von -31.4% und GOOGL mit -14.8%) verzeichnen aktuell Abwärtstrends.",
-  "mustervergleich": "Vergleichbare historische Muster liegen für Deepseek nicht vor. Die herangezogene Vergleichsfirma PLTR zeigt nach ihrem Börsengang langfristig starke Zuwächse, was jedoch keinen direkten Rückschluss auf den Erfolg eines chinesischen KI-IPOs zulässt (geringe Fallzahl).",
-  "nachrichtenlage": "Aktuelle Medienberichte betonen die Diskussionen um eine Bewertung von 250 Milliarden US-Dollar und eine anvisierte Einreichung für den Shanghai STAR Market im Februar, begleitet von Berichten über nachlassende Dynamik bei chinesischen KI-Modellen.",
+  "fazit": "DeepSeek plant einen ambitionierten Börsengang am Shanghai STAR Market im Februar 2027 mit einer angestrebten Bewertung von 250 Milliarden US-Dollar. Trotz starker Nachfrage und effizienter Modelle belasten geopolitische Spannungen sowie Berichte über die Nutzung beschränkter Chips den Ausblick.",
+  "kursanalyse": "DeepSeek ist nicht direkt börsennotiert. Die Vergleichsfirmen im Halbleiter- und Technologiesektor (wie NVDA mit einer 6m-Rendite von -37,7% oder MSFT mit 13,0%) verzeichnen einen herausfordernden Trend. Die historische Vergleichsfirma Palantir erzielte nach ihrem Börsengang starke Zuwächse, allerdings ist dies bei einer geringen Fallzahl von einem historischen Wert nur eingeschränkt vergleichbar.",
+  "mustervergleich": "Es sind keine spezifischen historischen Kursmuster abrufbar. Der Vergleich stützt sich auf das IPO-Umfeld ähnlicher wachstumsstarker Technologiefirmen (wie Palantir mit +164,2% nach 3 Monaten), wobei die Grundrate und geringe Fallzahl zu beachten sind.",
+  "nachrichtenlage": "Aktuelle Meldungen bestätigen die Pläne für einen Shanghai-Börsengang im Februar 2027 mit einer Zielbewertung von 250 Milliarden USD, was fast dem Dreifachen der Bewertung vom Oktober entspricht. Gleichzeitig gibt es forensische Analysen über die mögliche Verwendung eingeschränkter Nvidia Blackwell-Chips durch chinesische Startups.",
   "chancen": [
-   "Potenziell gigantische Bewertung bei erfolgreicher Marktplatzierung",
-   "Vorreiterrolle bei hocheffizienten KI-Modellen",
-   "Starke VC-Unterstützung im Heimatmarkt"
+   "Hohe Nachfrage und starkes Interesse von Investoren an kosteneffizienten chinesischen KI-Modellen",
+   "Massives Bewertungswachstum bei erfolgreicher Umsetzung des Shanghai-IPO"
   ],
   "risiken": [
-   "Geopolitische Risiken und strenge regulatorische Hürden für chinesische Technologieunternehmen",
-   "Extrem hohe Erwartungen, die operativ schwer zu rechtfertigen sind",
-   "Möglicher Gegenwind durch internationale Exportkontrollen"
+   "Geopolitische Risiken und Handelsrestriktionen (z.B. bezüglich Nvidia-Chips)",
+   "Intensiver globaler Wettbewerb und regulatorische Hürden in China",
+   "Sehr ambitionierte Bewertungsziele, die schwer zu rechtfertigen sein könnten"
   ],
   "beobachten": [
-   "Offizielle Einreichung der IPO-Dokumente im Februar",
-   "Reaktionen der Regulierungsbehörden in China und international",
-   "Finanzielle Kennzahlen und tatsächliche Monetarisierung der KI-Modelle"
+   "Offizielle Einreichung der IPO-Unterlagen für Februar 2027",
+   "Entwicklungen bezüglich der Chip-Sanktionen und deren Auswirkungen auf das Geschäft",
+   "Reaktionen des Marktes auf die ambitionierte Bewertung von 250 Milliarden USD"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
-  "firma": "Deepseek",
-  "score_bei_analyse": 82,
-  "analysiert_am": "2026-12-11T12:34:44+00:00",
+  "firma": "DeepSeek",
+  "score_bei_analyse": 76,
+  "analysiert_am": "2026-12-12T06:30:14+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
    "kennzahlen": {
+    "NVDA": {
+     "kurs": 127.53,
+     "stand": "2026-12-11",
+     "rendite_1m": -26.5,
+     "rendite_3m": -41.5,
+     "rendite_6m": -37.7,
+     "rendite_1j": -29.2,
+     "rendite_ytd": -31.3,
+     "volatilitaet": 79.6,
+     "max_rueckgang_1j": -47.5,
+     "abstand_hoch_1j": -46.6,
+     "trend": "Abwärtstrend",
+     "rsi14": 32.6,
+     "erster_handelstag": "1999-01-22"
+    },
     "MSFT": {
-     "kurs": 441.6,
-     "stand": "2026-12-10",
-     "rendite_1m": -17.0,
-     "rendite_3m": -10.2,
-     "rendite_6m": 13.6,
-     "rendite_1j": -7.0,
-     "rendite_ytd": -7.9,
-     "volatilitaet": 31.9,
+     "kurs": 439.91,
+     "stand": "2026-12-11",
+     "rendite_1m": -15.4,
+     "rendite_3m": -11.1,
+     "rendite_6m": 13.0,
+     "rendite_1j": -8.3,
+     "rendite_ytd": -8.3,
+     "volatilitaet": 31.7,
      "max_rueckgang_1j": -27.4,
-     "abstand_hoch_1j": -20.4,
+     "abstand_hoch_1j": -20.7,
      "trend": "seitwärts/gemischt",
-     "rsi14": 32.3,
+     "rsi14": 31.9,
      "erster_handelstag": "1986-03-13"
     },
     "GOOGL": {
-     "kurs": 271.98,
-     "stand": "2026-12-10",
-     "rendite_1m": -5.3,
-     "rendite_3m": -18.2,
-     "rendite_6m": -23.9,
-     "rendite_1j": -14.8,
-     "rendite_ytd": -12.9,
-     "volatilitaet": 42.9,
+     "kurs": 268.85,
+     "stand": "2026-12-11",
+     "rendite_1m": -8.3,
+     "rendite_3m": -20.5,
+     "rendite_6m": -25.1,
+     "rendite_1j": -13.7,
+     "rendite_ytd": -13.9,
+     "volatilitaet": 42.8,
      "max_rueckgang_1j": -34.0,
-     "abstand_hoch_1j": -32.3,
+     "abstand_hoch_1j": -33.1,
      "trend": "Abwärtstrend",
-     "rsi14": 38.7,
+     "rsi14": 37.2,
      "erster_handelstag": "2004-08-19"
     },
     "META": {
-     "kurs": 649.34,
-     "stand": "2026-12-10",
-     "rendite_1m": 1.2,
-     "rendite_3m": 0.8,
-     "rendite_6m": 14.4,
-     "rendite_1j": 0.2,
-     "rendite_ytd": -1.4,
-     "volatilitaet": 47.8,
+     "kurs": 687.34,
+     "stand": "2026-12-11",
+     "rendite_1m": 9.3,
+     "rendite_3m": 6.1,
+     "rendite_6m": 21.4,
+     "rendite_1j": 5.7,
+     "rendite_ytd": 4.4,
+     "volatilitaet": 49.2,
      "max_rueckgang_1j": -28.7,
-     "abstand_hoch_1j": -16.5,
-     "trend": "seitwärts/gemischt",
-     "rsi14": 54.0,
+     "abstand_hoch_1j": -11.6,
+     "trend": "Aufwärtstrend",
+     "rsi14": 62.5,
      "erster_handelstag": "2012-05-18"
     },
-    "NVDA": {
-     "kurs": 125.57,
-     "stand": "2026-12-10",
-     "rendite_1m": -25.5,
-     "rendite_3m": -42.4,
-     "rendite_6m": -38.5,
-     "rendite_1j": -31.4,
-     "rendite_ytd": -32.4,
-     "volatilitaet": 79.8,
-     "max_rueckgang_1j": -47.5,
-     "abstand_hoch_1j": -47.4,
-     "trend": "Abwärtstrend",
-     "rsi14": 31.1,
-     "erster_handelstag": "1999-01-22"
-    },
     "PLTR": {
-     "kurs": 180.87,
-     "stand": "2026-12-10",
-     "rendite_1m": 7.1,
-     "rendite_3m": 9.0,
-     "rendite_6m": 38.0,
-     "rendite_1j": -3.7,
-     "rendite_ytd": 1.8,
+     "kurs": 179.83,
+     "stand": "2026-12-11",
+     "rendite_1m": 4.3,
+     "rendite_3m": 7.5,
+     "rendite_6m": 40.5,
+     "rendite_1j": -4.1,
+     "rendite_ytd": 1.2,
      "volatilitaet": 55.3,
      "max_rueckgang_1j": -44.8,
-     "abstand_hoch_1j": -13.5,
+     "abstand_hoch_1j": -14.0,
      "trend": "seitwärts/gemischt",
-     "rsi14": 54.2,
+     "rsi14": 53.3,
      "erster_handelstag": "2020-09-30"
     },
     "QQQ": {
-     "kurs": 632.6,
-     "stand": "2026-12-10",
-     "rendite_1m": -6.2,
-     "rendite_3m": -10.6,
-     "rendite_6m": -11.6,
-     "rendite_1j": 1.3,
-     "rendite_ytd": 3.3,
-     "volatilitaet": 33.1,
+     "kurs": 640.57,
+     "stand": "2026-12-11",
+     "rendite_1m": -7.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -11.0,
+     "rendite_1j": 2.9,
+     "rendite_ytd": 4.6,
+     "volatilitaet": 33.0,
      "max_rueckgang_1j": -19.9,
-     "abstand_hoch_1j": -16.7,
+     "abstand_hoch_1j": -15.7,
      "trend": "seitwärts/gemischt",
-     "rsi14": 40.1,
+     "rsi14": 43.0,
      "erster_handelstag": "1999-03-10"
     }
    },
    "verlauf": {
-    "MSFT": [
+    "NVDA": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      174.3328
      ],
      [
       "2025-12-19",
-      101.5
+      103.4,
+      180.2793
      ],
      [
       "2025-12-26",
-      101.9
+      108.9,
+      189.7819
      ],
      [
       "2026-01-02",
-      98.8
+      107.9,
+      188.1085
      ],
      [
       "2026-01-09",
-      100.2
+      105.6,
+      184.1341
      ],
      [
       "2026-01-16",
-      96.1
+      106.4,
+      185.4987
      ],
      [
       "2026-01-23",
-      97.4
+      107.2,
+      186.9331
      ],
      [
       "2026-01-30",
-      89.9
+      109.2,
+      190.3795
      ],
      [
       "2026-02-06",
-      83.8
+      105.9,
+      184.682
      ],
      [
       "2026-02-13",
-      83.9
+      104.5,
+      182.0922
      ],
      [
       "2026-02-20",
-      83.2
+      108.5,
+      189.0747
      ],
      [
       "2026-02-27",
-      82.3
+      101.2,
+      176.4943
      ],
      [
       "2026-03-06",
-      85.7
+      101.6,
+      177.1218
      ],
      [
       "2026-03-13",
-      82.8
+      103.0,
+      179.552
      ],
      [
       "2026-03-20",
-      80.0
+      98.7,
+      172.0312
      ],
      [
       "2026-03-27",
-      74.7
+      95.7,
+      166.8713
      ],
      [
       "2026-04-03",
-      78.2
+      101.4,
+      176.703
      ],
      [
       "2026-04-10",
-      77.7
+      107.8,
+      187.8995
      ],
      [
       "2026-04-17",
-      88.6
+      115.2,
+      200.899
      ],
      [
       "2026-04-24",
-      88.9
+      119.0,
+      207.4635
      ],
      [
       "2026-05-01",
-      86.8
+      113.4,
+      197.6815
      ],
      [
       "2026-05-08",
-      86.9
+      123.0,
+      214.3666
      ],
      [
       "2026-05-15",
-      88.4
+      128.7,
+      224.4474
      ],
      [
       "2026-05-22",
-      87.9
+      123.0,
+      214.4961
      ],
      [
       "2026-05-29",
-      94.5
+      120.6,
+      210.3223
      ],
      [
       "2026-06-05",
-      87.5
+      117.3,
+      204.5438
      ],
      [
       "2026-06-12",
-      82.0
+      117.4,
+      204.6336
      ],
      [
       "2026-06-19",
-      79.6
+      120.5,
+      210.1187
      ],
      [
       "2026-06-26",
-      78.3
+      110.1,
+      192.0079
      ],
      [
       "2026-07-03",
-      82.0
+      111.5,
+      194.3017
      ],
      [
       "2026-07-10",
-      80.8
+      120.7,
+      210.388
      ],
      [
       "2026-07-17",
-      82.7
+      116.0,
+      202.26
      ],
      [
       "2026-07-24",
-      80.1
+      118.3,
+      206.2791
      ],
      [
       "2026-07-31",
-      97.5
+      114.8,
+      200.2056
      ],
      [
       "2026-08-07",
-      104.9
+      128.1,
+      223.3527
      ],
      [
       "2026-08-14",
-      104.0
+      128.8,
+      224.5495
      ],
      [
       "2026-08-21",
-      101.6
+      122.8,
+      214.1378
      ],
      [
       "2026-08-28",
-      108.0
+      124.5,
+      216.9601
      ],
      [
       "2026-09-04",
-      105.1
+      131.8,
+      229.7353
      ],
      [
       "2026-09-11",
-      104.2
+      125.0,
+      217.9417
      ],
      [
       "2026-09-18",
-      103.8
+      127.3,
+      221.9153
      ],
      [
       "2026-09-25",
-      108.6
+      128.9,
+      224.7109
      ],
      [
       "2026-10-02",
-      108.8
+      134.0,
+      233.5767
      ],
      [
       "2026-10-09",
-      112.5
+      131.3,
+      228.9141
      ],
      [
       "2026-10-16",
-      111.3
+      122.6,
+      213.7883
      ],
      [
       "2026-10-23",
-      110.3
+      120.8,
+      210.6234
      ],
      [
       "2026-10-30",
-      109.8
+      117.2,
+      204.3134
      ],
      [
       "2026-11-06",
-      111.6
+      106.9,
+      186.3422
      ],
      [
       "2026-11-13",
-      110.2
+      93.3,
+      162.5901
      ],
      [
       "2026-11-20",
-      102.1
+      71.9,
+      125.3297
      ],
      [
       "2026-11-27",
-      103.8
+      86.2,
+      150.2499
      ],
      [
       "2026-12-04",
-      94.8
+      79.6,
+      138.81
      ],
      [
       "2026-12-11",
-      93.0
+      73.2,
+      127.53
+     ]
+    ],
+    "MSFT": [
+     [
+      "2025-12-12",
+      100.0,
+      474.5964
+     ],
+     [
+      "2025-12-19",
+      101.5,
+      481.9257
+     ],
+     [
+      "2025-12-26",
+      101.9,
+      483.701
+     ],
+     [
+      "2026-01-02",
+      98.8,
+      469.0524
+     ],
+     [
+      "2026-01-09",
+      100.2,
+      475.3403
+     ],
+     [
+      "2026-01-16",
+      96.1,
+      456.0799
+     ],
+     [
+      "2026-01-23",
+      97.4,
+      462.1199
+     ],
+     [
+      "2026-01-30",
+      89.9,
+      426.753
+     ],
+     [
+      "2026-02-06",
+      83.8,
+      397.8427
+     ],
+     [
+      "2026-02-13",
+      83.9,
+      398.0211
+     ],
+     [
+      "2026-02-20",
+      83.2,
+      394.864
+     ],
+     [
+      "2026-02-27",
+      82.3,
+      390.4007
+     ],
+     [
+      "2026-03-06",
+      85.7,
+      406.524
+     ],
+     [
+      "2026-03-13",
+      82.8,
+      393.1939
+     ],
+     [
+      "2026-03-20",
+      80.0,
+      379.5954
+     ],
+     [
+      "2026-03-27",
+      74.7,
+      354.6449
+     ],
+     [
+      "2026-04-03",
+      78.2,
+      371.2355
+     ],
+     [
+      "2026-04-10",
+      77.7,
+      368.6609
+     ],
+     [
+      "2026-04-17",
+      88.6,
+      420.2717
+     ],
+     [
+      "2026-04-24",
+      88.9,
+      422.0908
+     ],
+     [
+      "2026-05-01",
+      86.8,
+      411.9715
+     ],
+     [
+      "2026-05-08",
+      86.9,
+      412.6474
+     ],
+     [
+      "2026-05-15",
+      88.4,
+      419.4069
+     ],
+     [
+      "2026-05-22",
+      87.9,
+      416.978
+     ],
+     [
+      "2026-05-29",
+      94.5,
+      448.5276
+     ],
+     [
+      "2026-06-05",
+      87.5,
+      415.0852
+     ],
+     [
+      "2026-06-12",
+      82.0,
+      389.2538
+     ],
+     [
+      "2026-06-19",
+      79.6,
+      377.957
+     ],
+     [
+      "2026-06-26",
+      78.3,
+      371.5515
+     ],
+     [
+      "2026-07-03",
+      82.0,
+      389.0048
+     ],
+     [
+      "2026-07-10",
+      80.8,
+      383.6353
+     ],
+     [
+      "2026-07-17",
+      82.7,
+      392.3221
+     ],
+     [
+      "2026-07-24",
+      80.1,
+      380.2483
+     ],
+     [
+      "2026-07-31",
+      97.5,
+      462.9525
+     ],
+     [
+      "2026-08-07",
+      104.9,
+      498.0883
+     ],
+     [
+      "2026-08-14",
+      104.0,
+      493.5158
+     ],
+     [
+      "2026-08-21",
+      101.6,
+      482.3083
+     ],
+     [
+      "2026-08-28",
+      108.0,
+      512.5399
+     ],
+     [
+      "2026-09-04",
+      105.1,
+      498.7366
+     ],
+     [
+      "2026-09-11",
+      104.2,
+      494.6744
+     ],
+     [
+      "2026-09-18",
+      103.8,
+      492.828
+     ],
+     [
+      "2026-09-25",
+      108.6,
+      515.1748
+     ],
+     [
+      "2026-10-02",
+      108.8,
+      516.5322
+     ],
+     [
+      "2026-10-09",
+      112.5,
+      534.0384
+     ],
+     [
+      "2026-10-16",
+      111.3,
+      528.03
+     ],
+     [
+      "2026-10-23",
+      110.3,
+      523.4987
+     ],
+     [
+      "2026-10-30",
+      109.8,
+      520.9037
+     ],
+     [
+      "2026-11-06",
+      111.6,
+      529.587
+     ],
+     [
+      "2026-11-13",
+      110.2,
+      522.8699
+     ],
+     [
+      "2026-11-20",
+      102.1,
+      484.52
+     ],
+     [
+      "2026-11-27",
+      103.8,
+      492.85
+     ],
+     [
+      "2026-12-04",
+      94.8,
+      450.0
+     ],
+     [
+      "2026-12-11",
+      92.7,
+      439.91
      ]
     ],
     "GOOGL": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      308.4516
      ],
      [
       "2025-12-19",
-      99.3
+      99.3,
+      306.3273
      ],
      [
       "2025-12-26",
-      101.4
+      101.4,
+      312.6601
      ],
      [
       "2026-01-02",
-      101.9
+      101.9,
+      314.2957
      ],
      [
       "2026-01-09",
-      106.2
+      106.2,
+      327.6793
      ],
      [
       "2026-01-16",
-      106.7
+      106.7,
+      329.1054
      ],
      [
       "2026-01-23",
-      106.0
+      106.0,
+      327.041
      ],
      [
       "2026-01-30",
-      109.3
+      109.3,
+      337.0837
      ],
      [
       "2026-02-06",
-      104.4
+      104.4,
+      321.9847
      ],
      [
       "2026-02-13",
-      98.8
+      98.8,
+      304.8912
      ],
      [
       "2026-02-20",
-      101.8
+      101.8,
+      314.1261
      ],
      [
       "2026-02-27",
-      100.8
+      100.8,
+      310.9149
      ],
      [
       "2026-03-06",
-      96.5
+      96.5,
+      297.7108
      ],
      [
       "2026-03-13",
-      97.8
+      97.8,
+      301.6728
      ],
      [
       "2026-03-20",
-      97.4
+      97.4,
+      300.3954
      ],
      [
       "2026-03-27",
-      88.8
+      88.8,
+      273.7889
      ],
      [
       "2026-04-03",
-      95.7
+      95.7,
+      295.1758
      ],
      [
       "2026-04-10",
-      102.6
+      102.6,
+      316.6027
      ],
      [
       "2026-04-17",
-      110.6
+      110.6,
+      340.9936
      ],
      [
       "2026-04-24",
-      111.4
+      111.4,
+      343.7082
      ],
      [
       "2026-05-01",
-      124.8
+      124.8,
+      384.9152
      ],
      [
       "2026-05-08",
-      129.7
+      129.7,
+      399.9948
      ],
      [
       "2026-05-15",
-      128.4
+      128.4,
+      395.9829
      ],
      [
       "2026-05-22",
-      123.9
+      123.9,
+      382.2007
      ],
      [
       "2026-05-29",
-      123.1
+      123.1,
+      379.576
      ],
      [
       "2026-06-05",
-      119.2
+      119.2,
+      367.7897
      ],
      [
       "2026-06-12",
-      116.4
+      116.4,
+      359.1719
      ],
      [
       "2026-06-19",
-      119.1
+      119.1,
+      367.5101
      ],
      [
       "2026-06-26",
-      109.2
+      109.2,
+      336.9134
      ],
      [
       "2026-07-03",
-      116.5
+      116.5,
+      359.4016
      ],
      [
       "2026-07-10",
-      115.6
+      115.6,
+      356.6754
      ],
      [
       "2026-07-17",
-      112.3
+      112.3,
+      346.2801
      ],
      [
       "2026-07-24",
-      103.5
+      103.5,
+      319.2883
      ],
      [
       "2026-07-31",
-      115.3
+      115.3,
+      355.6269
      ],
      [
       "2026-08-07",
-      114.7
+      114.7,
+      353.7994
      ],
      [
       "2026-08-14",
-      112.0
+      112.0,
+      345.4113
      ],
      [
       "2026-08-21",
-      111.6
+      111.6,
+      344.3329
      ],
      [
       "2026-08-28",
-      112.2
+      112.2,
+      346.1003
      ],
      [
       "2026-09-04",
-      109.6
+      109.6,
+      338.1991
      ],
      [
       "2026-09-11",
-      109.7
+      109.7,
+      338.2391
      ],
      [
       "2026-09-18",
-      113.2
+      113.2,
+      349.2706
      ],
      [
       "2026-09-25",
-      111.4
+      111.4,
+      343.6549
      ],
      [
       "2026-10-02",
-      111.3
+      111.3,
+      343.2352
      ],
      [
       "2026-10-09",
-      113.9
+      113.9,
+      351.3889
      ],
      [
       "2026-10-16",
-      110.3
+      110.3,
+      340.3275
      ],
      [
       "2026-10-23",
-      103.7
+      103.7,
+      319.9632
      ],
      [
       "2026-10-30",
-      90.7
+      90.7,
+      279.6243
      ],
      [
       "2026-11-06",
-      92.3
+      92.3,
+      284.5605
      ],
      [
       "2026-11-13",
-      95.8
+      95.8,
+      295.542
      ],
      [
       "2026-11-20",
-      85.9
+      85.9,
+      265.0855
      ],
      [
       "2026-11-27",
-      89.1
+      89.1,
+      274.748
      ],
      [
       "2026-12-04",
-      92.5
+      92.5,
+      285.17
      ],
      [
       "2026-12-11",
-      88.2
+      87.2,
+      268.85
      ]
     ],
     "META": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      642.0521
      ],
      [
       "2025-12-19",
-      102.3
+      102.3,
+      657.0784
      ],
      [
       "2025-12-26",
-      103.0
+      103.0,
+      661.5868
      ],
      [
       "2026-01-02",
-      101.0
+      101.0,
+      648.7399
      ],
      [
       "2026-01-09",
-      101.5
+      101.5,
+      651.3831
      ],
      [
       "2026-01-16",
-      96.4
+      96.4,
+      618.6573
      ],
      [
       "2026-01-23",
-      102.3
+      102.3,
+      657.0685
      ],
      [
       "2026-01-30",
-      111.3
+      111.3,
+      714.6602
      ],
      [
       "2026-02-06",
-      102.8
+      102.8,
+      659.7615
      ],
      [
       "2026-02-13",
-      99.4
+      99.4,
+      638.1273
      ],
      [
       "2026-02-20",
-      101.9
+      101.9,
+      653.9764
      ],
      [
       "2026-02-27",
-      100.7
+      100.7,
+      646.5156
      ],
      [
       "2026-03-06",
-      100.2
+      100.2,
+      643.2041
      ],
      [
       "2026-03-13",
-      95.3
+      95.3,
+      612.1341
      ],
      [
       "2026-03-20",
-      92.3
+      92.3,
+      592.6426
      ],
      [
       "2026-03-27",
-      81.7
+      81.7,
+      524.819
      ],
      [
       "2026-04-03",
-      89.3
+      89.3,
+      573.4755
      ],
      [
       "2026-04-10",
-      97.9
+      97.9,
+      628.7805
      ],
      [
       "2026-04-17",
-      107.1
+      107.1,
+      687.3699
      ],
      [
       "2026-04-24",
-      105.0
+      105.0,
+      673.8732
      ],
      [
       "2026-05-01",
-      94.7
+      94.7,
+      607.7067
      ],
      [
       "2026-05-08",
-      94.8
+      94.8,
+      608.5852
      ],
      [
       "2026-05-15",
-      95.5
+      95.5,
+      613.1774
      ],
      [
       "2026-05-22",
-      94.9
+      94.9,
+      609.2142
      ],
      [
       "2026-05-29",
-      98.3
+      98.3,
+      631.426
      ],
      [
       "2026-06-05",
-      92.2
+      92.2,
+      591.9838
      ],
      [
       "2026-06-12",
-      88.2
+      88.2,
+      566.0082
      ],
      [
       "2026-06-19",
-      89.8
+      89.8,
+      576.7648
      ],
      [
       "2026-06-26",
-      85.6
+      85.6,
+      549.8161
      ],
      [
       "2026-07-03",
-      90.7
+      90.7,
+      582.4404
      ],
      [
       "2026-07-10",
-      104.1
+      104.1,
+      668.6823
      ],
      [
       "2026-07-17",
-      100.5
+      100.5,
+      645.5006
      ],
      [
       "2026-07-24",
-      92.6
+      92.6,
+      594.7206
      ],
      [
       "2026-07-31",
-      86.6
+      86.6,
+      556.271
      ],
      [
       "2026-08-07",
-      92.1
+      92.1,
+      591.6331
      ],
      [
       "2026-08-14",
-      91.8
+      91.8,
+      589.3848
      ],
      [
       "2026-08-21",
-      85.6
+      85.6,
+      549.4664
      ],
      [
       "2026-08-28",
-      90.0
+      90.0,
+      577.5642
      ],
      [
       "2026-09-04",
-      96.0
+      96.0,
+      616.2836
      ],
      [
       "2026-09-11",
-      100.9
+      100.9,
+      647.519
      ],
      [
       "2026-09-18",
-      103.6
+      103.6,
+      665.225
      ],
      [
       "2026-09-25",
-      117.1
+      117.1,
+      751.66
      ],
      [
       "2026-10-02",
-      113.4
+      113.4,
+      728.08
      ],
      [
       "2026-10-09",
-      111.9
+      111.9,
+      718.67
      ],
      [
       "2026-10-16",
-      110.5
+      110.5,
+      709.33
      ],
      [
       "2026-10-23",
-      100.1
+      100.1,
+      642.62
      ],
      [
       "2026-10-30",
-      95.8
+      95.8,
+      614.99
      ],
      [
       "2026-11-06",
-      95.0
+      95.0,
+      610.15
      ],
      [
       "2026-11-13",
-      99.9
+      99.9,
+      641.69
      ],
      [
       "2026-11-20",
-      87.4
+      87.4,
+      560.84
      ],
      [
       "2026-11-27",
-      98.0
+      98.0,
+      628.96
      ],
      [
       "2026-12-04",
-      97.5
+      97.5,
+      625.7
      ],
      [
       "2026-12-11",
-      101.1
-     ]
-    ],
-    "NVDA": [
-     [
-      "2025-12-12",
-      100.0
-     ],
-     [
-      "2025-12-19",
-      103.4
-     ],
-     [
-      "2025-12-26",
-      108.9
-     ],
-     [
-      "2026-01-02",
-      107.9
-     ],
-     [
-      "2026-01-09",
-      105.6
-     ],
-     [
-      "2026-01-16",
-      106.4
-     ],
-     [
-      "2026-01-23",
-      107.2
-     ],
-     [
-      "2026-01-30",
-      109.2
-     ],
-     [
-      "2026-02-06",
-      105.9
-     ],
-     [
-      "2026-02-13",
-      104.5
-     ],
-     [
-      "2026-02-20",
-      108.5
-     ],
-     [
-      "2026-02-27",
-      101.2
-     ],
-     [
-      "2026-03-06",
-      101.6
-     ],
-     [
-      "2026-03-13",
-      103.0
-     ],
-     [
-      "2026-03-20",
-      98.7
-     ],
-     [
-      "2026-03-27",
-      95.7
-     ],
-     [
-      "2026-04-03",
-      101.4
-     ],
-     [
-      "2026-04-10",
-      107.8
-     ],
-     [
-      "2026-04-17",
-      115.2
-     ],
-     [
-      "2026-04-24",
-      119.0
-     ],
-     [
-      "2026-05-01",
-      113.4
-     ],
-     [
-      "2026-05-08",
-      123.0
-     ],
-     [
-      "2026-05-15",
-      128.7
-     ],
-     [
-      "2026-05-22",
-      123.0
-     ],
-     [
-      "2026-05-29",
-      120.6
-     ],
-     [
-      "2026-06-05",
-      117.3
-     ],
-     [
-      "2026-06-12",
-      117.4
-     ],
-     [
-      "2026-06-19",
-      120.5
-     ],
-     [
-      "2026-06-26",
-      110.1
-     ],
-     [
-      "2026-07-03",
-      111.5
-     ],
-     [
-      "2026-07-10",
-      120.7
-     ],
-     [
-      "2026-07-17",
-      116.0
-     ],
-     [
-      "2026-07-24",
-      118.3
-     ],
-     [
-      "2026-07-31",
-      114.8
-     ],
-     [
-      "2026-08-07",
-      128.1
-     ],
-     [
-      "2026-08-14",
-      128.8
-     ],
-     [
-      "2026-08-21",
-      122.8
-     ],
-     [
-      "2026-08-28",
-      124.5
-     ],
-     [
-      "2026-09-04",
-      131.8
-     ],
-     [
-      "2026-09-11",
-      125.0
-     ],
-     [
-      "2026-09-18",
-      127.3
-     ],
-     [
-      "2026-09-25",
-      128.9
-     ],
-     [
-      "2026-10-02",
-      134.0
-     ],
-     [
-      "2026-10-09",
-      131.3
-     ],
-     [
-      "2026-10-16",
-      122.6
-     ],
-     [
-      "2026-10-23",
-      120.8
-     ],
-     [
-      "2026-10-30",
-      117.2
-     ],
-     [
-      "2026-11-06",
-      106.9
-     ],
-     [
-      "2026-11-13",
-      93.3
-     ],
-     [
-      "2026-11-20",
-      71.9
-     ],
-     [
-      "2026-11-27",
-      86.2
-     ],
-     [
-      "2026-12-04",
-      79.6
-     ],
-     [
-      "2026-12-11",
-      72.0
+      107.1,
+      687.34
      ]
     ],
     "PLTR": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      183.57
      ],
      [
       "2025-12-19",
-      105.3
+      105.3,
+      193.38
      ],
      [
       "2025-12-26",
-      102.8
+      102.8,
+      188.71
      ],
      [
       "2026-01-02",
-      91.4
+      91.4,
+      167.86
      ],
      [
       "2026-01-09",
-      96.7
+      96.7,
+      177.49
      ],
      [
       "2026-01-16",
-      93.1
+      93.1,
+      170.96
      ],
      [
       "2026-01-23",
-      92.4
+      92.4,
+      169.6
      ],
      [
       "2026-01-30",
-      79.9
+      79.9,
+      146.59
      ],
      [
       "2026-02-06",
-      74.0
+      74.0,
+      135.9
      ],
      [
       "2026-02-13",
-      71.6
+      71.6,
+      131.41
      ],
      [
       "2026-02-20",
-      73.7
+      73.7,
+      135.24
      ],
      [
       "2026-02-27",
-      74.7
+      74.7,
+      137.19
      ],
      [
       "2026-03-06",
-      85.6
+      85.6,
+      157.16
      ],
      [
       "2026-03-13",
-      82.2
+      82.2,
+      150.95
      ],
      [
       "2026-03-20",
-      82.1
+      82.1,
+      150.68
      ],
      [
       "2026-03-27",
-      77.9
+      77.9,
+      143.06
      ],
      [
       "2026-04-03",
-      80.9
+      80.9,
+      148.46
      ],
      [
       "2026-04-10",
-      69.8
+      69.8,
+      128.06
      ],
      [
       "2026-04-17",
-      79.7
+      79.7,
+      146.39
      ],
      [
       "2026-04-24",
-      77.9
+      77.9,
+      143.09
      ],
      [
       "2026-05-01",
-      78.5
+      78.5,
+      144.07
      ],
      [
       "2026-05-08",
-      75.1
+      75.1,
+      137.8
      ],
      [
       "2026-05-15",
-      73.0
+      73.0,
+      133.99
      ],
      [
       "2026-05-22",
-      74.6
+      74.6,
+      136.88
      ],
      [
       "2026-05-29",
-      85.3
+      85.3,
+      156.54
      ],
      [
       "2026-06-05",
-      73.8
+      73.8,
+      135.53
      ],
      [
       "2026-06-12",
-      69.7
+      69.7,
+      127.99
      ],
      [
       "2026-06-19",
-      70.0
+      70.0,
+      128.47
      ],
      [
       "2026-06-26",
-      61.5
+      61.5,
+      112.93
      ],
      [
       "2026-07-03",
-      70.4
+      70.4,
+      129.3
      ],
      [
       "2026-07-10",
-      69.1
+      69.1,
+      126.79
      ],
      [
       "2026-07-17",
-      72.1
+      72.1,
+      132.38
      ],
      [
       "2026-07-24",
-      67.0
+      67.0,
+      122.92
      ],
      [
       "2026-07-31",
-      67.0
+      67.0,
+      123.06
      ],
      [
       "2026-08-07",
-      93.7
+      93.7,
+      172.01
      ],
      [
       "2026-08-14",
-      94.8
+      94.8,
+      174.04
      ],
      [
       "2026-08-21",
-      98.0
+      98.0,
+      179.94
      ],
      [
       "2026-08-28",
-      101.5
+      101.5,
+      186.29
      ],
      [
       "2026-09-04",
-      95.0
+      95.0,
+      174.33
      ],
      [
       "2026-09-11",
-      91.1
+      91.1,
+      167.23
      ],
      [
       "2026-09-18",
-      96.8
+      96.8,
+      177.64
      ],
      [
       "2026-09-25",
-      103.3
+      103.3,
+      189.67
      ],
      [
       "2026-10-02",
-      102.8
+      102.8,
+      188.75
      ],
      [
       "2026-10-09",
-      113.9
+      113.9,
+      209.05
      ],
      [
       "2026-10-16",
-      101.3
+      101.3,
+      186.03
      ],
      [
       "2026-10-23",
-      107.2
+      107.2,
+      196.75
      ],
      [
       "2026-10-30",
-      100.3
+      100.3,
+      184.11
      ],
      [
       "2026-11-06",
-      87.4
+      87.4,
+      160.38
      ],
      [
       "2026-11-13",
-      91.5
+      91.5,
+      167.99
      ],
      [
       "2026-11-20",
-      78.2
+      78.2,
+      143.49
      ],
      [
       "2026-11-27",
-      93.8
+      93.8,
+      172.17
      ],
      [
       "2026-12-04",
-      96.9
+      96.9,
+      177.92
      ],
      [
       "2026-12-11",
-      98.5
+      98.0,
+      179.83
      ]
     ],
     "QQQ": [
      [
       "2025-12-12",
-      100.0
+      100.0,
+      610.7504
      ],
      [
       "2025-12-19",
-      100.6
+      100.6,
+      614.1643
      ],
      [
       "2025-12-26",
-      101.8
+      101.8,
+      621.7725
      ],
      [
       "2026-01-02",
-      100.0
+      100.0,
+      611.0389
      ],
      [
       "2026-01-09",
-      102.3
+      102.3,
+      624.5231
      ],
      [
       "2026-01-16",
-      101.4
+      101.4,
+      619.1514
      ],
      [
       "2026-01-23",
-      101.6
+      101.6,
+      620.6064
      ],
      [
       "2026-01-30",
-      101.5
+      101.5,
+      619.7592
      ],
      [
       "2026-02-06",
-      99.5
+      99.5,
+      607.5807
      ],
      [
       "2026-02-13",
-      98.2
+      98.2,
+      599.877
      ],
      [
       "2026-02-20",
-      99.3
+      99.3,
+      606.7437
      ],
      [
       "2026-02-27",
-      99.1
+      99.1,
+      605.2288
      ],
      [
       "2026-03-06",
-      97.9
+      97.9,
+      597.7143
      ],
      [
       "2026-03-13",
-      96.9
+      96.9,
+      591.7048
      ],
      [
       "2026-03-20",
-      95.0
+      95.0,
+      580.0844
      ],
      [
       "2026-03-27",
-      91.9
+      91.9,
+      561.3774
      ],
      [
       "2026-04-03",
-      95.6
+      95.6,
+      583.7296
      ],
      [
       "2026-04-10",
-      99.8
+      99.8,
+      609.7638
      ],
      [
       "2026-04-17",
-      106.0
+      106.0,
+      647.463
      ],
      [
       "2026-04-24",
-      108.5
+      108.5,
+      662.4609
      ],
      [
       "2026-05-01",
-      110.1
+      110.1,
+      672.709
      ],
      [
       "2026-05-08",
-      116.2
+      116.2,
+      709.7097
      ],
      [
       "2026-05-15",
-      115.8
+      115.8,
+      707.4146
      ],
      [
       "2026-05-22",
-      117.2
+      117.2,
+      716.0062
      ],
      [
       "2026-05-29",
-      120.6
+      120.6,
+      736.7318
      ],
      [
       "2026-06-05",
-      115.2
+      115.2,
+      703.5529
      ],
      [
       "2026-06-12",
-      117.9
+      117.9,
+      719.7982
      ],
      [
       "2026-06-19",
-      121.0
+      121.0,
+      739.0369
      ],
      [
       "2026-06-26",
-      115.6
+      115.6,
+      705.7846
      ],
      [
       "2026-07-03",
-      116.6
+      116.6,
+      711.8582
      ],
      [
       "2026-07-10",
-      118.7
+      118.7,
+      724.7548
      ],
      [
       "2026-07-17",
-      113.7
+      113.7,
+      694.6062
      ],
      [
       "2026-07-24",
-      111.9
+      111.9,
+      683.5178
      ],
      [
       "2026-07-31",
-      112.5
+      112.5,
+      687.2739
      ],
      [
       "2026-08-07",
-      118.3
+      118.3,
+      722.2774
      ],
      [
       "2026-08-14",
-      119.6
+      119.6,
+      730.309
      ],
      [
       "2026-08-21",
-      116.7
+      116.7,
+      712.6974
      ],
      [
       "2026-08-28",
-      117.2
+      117.2,
+      715.6843
      ],
      [
       "2026-09-04",
-      117.6
+      117.6,
+      718.2116
      ],
      [
       "2026-09-11",
-      116.9
+      116.9,
+      714.1359
      ],
      [
       "2026-09-18",
-      118.0
+      118.0,
+      720.699
      ],
      [
       "2026-09-25",
-      121.9
+      121.9,
+      744.5
      ],
      [
       "2026-10-02",
-      122.7
+      122.7,
+      749.58
      ],
      [
       "2026-10-09",
-      123.0
+      123.0,
+      751.27
      ],
      [
       "2026-10-16",
-      116.2
+      116.2,
+      709.8
      ],
      [
       "2026-10-23",
-      115.3
+      115.3,
+      704.4
      ],
      [
       "2026-10-30",
-      113.1
+      113.1,
+      690.49
      ],
      [
       "2026-11-06",
-      107.4
+      107.4,
+      656.1
      ],
      [
       "2026-11-13",
-      111.3
+      111.3,
+      679.89
      ],
      [
       "2026-11-20",
-      99.6
+      99.6,
+      608.45
      ],
      [
       "2026-11-27",
-      106.6
+      106.6,
+      650.99
      ],
      [
       "2026-12-04",
-      107.1
+      107.1,
+      654.41
      ],
      [
       "2026-12-11",
-      103.6
+      104.9,
+      640.57
      ]
     ]
    },
@@ -8189,25 +9278,25 @@
      "rendite_3m": 164.2,
      "rendite_6m": 145.2,
      "rendite_12m": 153.1,
-     "rendite_bis_heute": 1803.9
+     "rendite_bis_heute": 1792.9
     }
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-11"
+   "stand": "2026-12-12"
   },
   "news": [
    {
-    "titel": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say - Reuters",
-    "quelle": "Reuters",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5"
+    "titel": "Forensic analysis suggests DeepSeek, Moonshot, MiniMax used banned Nvidia Blackwell chips - Crypto Briefing",
+    "quelle": "Crypto Briefing",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHktdGJkV0lyMXJmTEhYQVNuWG9HejY5b1JFVFZTZUo0NVpwVnNnZzN2SGR2Tm5kR19QMkdHYWw4aDBjYS1yajB6YWdHRmdrNGNTLUVoczZmd2Nvc29IYU5WWGJyWkpRWHVrYUl0YjRua0RfNDhBZEhJd1dFTElJcVRn?oc=5"
    },
    {
-    "titel": "DeepSeek weighs $250 billion IPO valuation, sources say - The Japan Times",
-    "quelle": "The Japan Times",
+    "titel": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters - The Defiant",
+    "quelle": "The Defiant",
     "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEZtTWlaMUdhUk1XTzByUTBWWnhnd0UxaHZLRGlZX2lqQnR3OVprOWpacUNMNGFWdFdmWVRxNVYtOE5xeFo5RzNDNUFnQXpKVUctbzh5ck5ia1ZraEJxZDZuT04zQk9zbkxrM2JRaTJzd2FPUVFpWVNLejN2RGJ1eGtIYWZVdnd4Q1E?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEF2aVNjQ3NDa0hTdTFUOURhVnAzd18zYlBtUE5jUTNYTnRZcTVueEE2T3pQbXNZUUV2bEFYZXNSUGxvTnBGcDFPNXpnbldsOWg0ZE9CVTlPZEtkaHRCU25mVWRpSDdGdzVNaWpHMHFMa29FTzRFOUFpRUVBVVBqTXpldFJEcnE5cFhj?oc=5"
    },
    {
     "titel": "Breakingviews - COMMENTARY: China's VC push ups the stakes for DeepSeek IPO - Reuters",
@@ -8222,16 +9311,10 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFgyVVJDVDR0aVlaZUdxM3E5S0VCWmJuVWlFbTZ2QUVhODBaYkd3TEtpNkN3WkhyYk9LRXNfaDFJcGg3MW96UWJJRTZNNU5CbkF0Mmhpd1dnMVhpaEZYb2lpRXg2eFcwSTh5WG50M2lRVGNreGJBSkx6MU1YZFNEWXZHMkV4ZlQ4SmV3Tm8zMmxmbVpRallHV01mVVZBTUZGeGVTcA?oc=5"
    },
    {
-    "titel": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027 - TechNode",
-    "quelle": "TechNode",
+    "titel": "DeepSeek's Three-Step Strategy in Embodied Intelligence - Gasgoo",
+    "quelle": "Gasgoo",
     "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEQ2d091cG5pX3oxNzFLcUxJaHhBdmFab2VocFlvTlBNdFFRYTh3bEtXTFRYVy1oMnEzVGd1V3R0R2lfeWpHc2xuTGl5RzA1ZDlFZHB3LW1iUGpfNWZHamhYMS1RRm02UGFvMFlQVXlEaTBkeXJodGdmbzd1d2poNVdWdnFKcUlZRTR3cXYwYkpOQkZmWTl6MHpwSzBMZHM5aHpaRTJWWHJmVk9qWTJv?oc=5"
-   },
-   {
-    "titel": "China's DeepSeek Eyes USD250 Billion Valuation in IPO, Report Says - Yicai Global",
-    "quelle": "Yicai Global",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzl2enhKMEZzWHBLX21GNUZzWk9sWk41V1RoYWE3TmFoXzh4bTNTaEF5eTlrdkpsal96aHNEQlZEdjRKajVvSEdWZGRpUW1pZHRTTUZmdEdGUlpySElLQnJieWhEWmt4aldJT0FROUF5YjEzN0RYOGNvWWs0MUJaMDBUVDVjU01saHBheEdzZ0Q3d1RfWEp4SlFzb29Tdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTTh5TUc3ZGEtaFQzSDZBTXhKVEZzY3dFdmItQlpOTlJGU0UtR1p0eVpPZTk3c1doV3Ewai00RnZkQWhtYkVkcnY5VmVHM0lsS0JwSzhtVUtnMTluVVdNZXZyZTdvYXpUNkllVEJWZUQxTGRCTE43M2NFZ2pxa01HTTJxYTh5c1gtQm9aMkRUajBiUThRYU5PQlFrV1dpZUtjeUtTZlIxRUFydXVGR2xFakxHOXZJa0E?oc=5"
    },
    {
     "titel": "DeepSeek’s IPO Plans Come as Chinese Models Lose Steam - The Daily Upside",
@@ -8240,22 +9323,28 @@
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXl1cnRHRWJET2R2RW9iQVpGVFZDMkY5VmN4SUw3dTduejhRVmc1WUkwNlJCZnNQZVR0OUMycWxZblhsWVl1TzlOOXl6aWV6YVU2bTdyelZvb1ZEQmVYUks1VnNHaDZ5RnBLOFIwQ0lhS05yS015QTBKZHJTN3g0OG9rZVlZazUyYlNTa2p2Z251TXd6ZkxXczZmUkhJaEdCSklaZ1QzWGdEX0hZNkZBd2RnY1BnaG5RSXU5dA?oc=5"
    },
    {
+    "titel": "DeepSeek Plans a $250 Billion Shanghai IPO. It’s No Reason for Anthropic Stock Investors to Panic. - Barchart.com",
+    "quelle": "Barchart.com",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVlfWmQwM1gzaDl2NlhaRExQNlN4bFV3R256c2dzVVROMmhyc2tzVUlZbENrV29Tdnk5UUpSQ0dwM01XUmtUcVFmcUFyRXlJMGFjNGtFWVR6WWxDZXVROXpUc1VrcWpJOEhvNjRvdnZEUS1jV0c0VFIyMWszM0VSelRCZnp5cVJseF9hQmd5T3FmUXk2RC0xNl9VYkFmMXdTN0VleUNnUHdtdGRWMGh1ZDBBN0lfRFJMdVo5SGVhOW5xQ250WWpOeXktX2JJYWFjSWtncg?oc=5"
+   },
+   {
+    "titel": "DeepSeek Targets USD250 Billion Valuation in Shanghai IPO, Report Says - Yicai Global",
+    "quelle": "Yicai Global",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzl2enhKMEZzWHBLX21GNUZzWk9sWk41V1RoYWE3TmFoXzh4bTNTaEF5eTlrdkpsal96aHNEQlZEdjRKajVvSEdWZGRpUW1pZHRTTUZmdEdGUlpySElLQnJieWhEWmt4aldJT0FROUF5YjEzN0RYOGNvWWs0MUJaMDBUVDVjU01saHBheEdzZ0Q3d1RfWEp4SlFzb29Tdw?oc=5"
+   },
+   {
+    "titel": "DeepSeek reportedly targets $250 billion valuation in IPO planned for mid-2027 - TechNode",
+    "quelle": "TechNode",
+    "datum": "2026-12-11",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEQ2d091cG5pX3oxNzFLcUxJaHhBdmFab2VocFlvTlBNdFFRYTh3bEtXTFRYVy1oMnEzVGd1V3R0R2lfeWpHc2xuTGl5RzA1ZDlFZHB3LW1iUGpfNWZHamhYMS1RRm02UGFvMFlQVXlEaTBkeXJodGdmbzd1d2poNVdWdnFKcUlZRTR3cXYwYkpOQkZmWTl6MHpwSzBMZHM5aHpaRTJWWHJmVk9qWTJv?oc=5"
+   },
+   {
     "titel": "DeepSeek's big IPO bet: Chinese AI startup targets $250 billion valuation by next year - The Times of India",
     "quelle": "The Times of India",
     "datum": "2026-12-11",
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeVI1eTJUVzJ1OFZ1cmgySDdPYlJKV3JNU2FqWDVuLU4zZGxBRUJQNS1CTElaaTNfY0F5U3VJOWlXcHBuY1JBRGR6NHZEZnJReFhRZGtJd0JlZU9FNVVNM0N3TTZDR21WVU5rWEw1MVp6ekg5YVRPNmR6SFYtRFRNWXVuTVdJM2JaZmdBakZlYi14dVJxd2x3TVBXN0J1MW94dTcwZTJRdU0zTkxDWW9JUGpkeHEtUy1ZckhvclIzSEl0SzQxZW1zeGlGemJkT3NYWXhlcHltU1BfUWhnQ1A0SWVkQWJ4a045cTl1Mlo1bWNkUHBQZFh1WFNzdC1OSU1CakVzQWk1b2LSAY4CQVVfeXFMTTBRdEFnV0dSTFV2Tm5xNFZMY3l5NWdvTEhNQVdQb1Z4VzBHYWdjSVBwekJnSXVJV3pRakg1OHBzTG1pT1dQN1htWDc1ZDFMZnpvZ2xJZEQwOWJ2MTZvOTR4bmROYnVZYkZ6NTRvTkMxUUl4a1RKU05CZDVlcE5SS21GODdad09fYTZBUWpGdlN6NzF1WTZHNlptN2ZnME5Ea0V4RkZsRFFHMTNYMGhYcGZqckRpUzFNaE1LTm1fb19rNlRYTkx5OXdpYlJRQVBTaGFvb1J5VXFMS2xxc0tBcDdlY3VDbmdCcEhTdEg1SFJMVkdQZEQ2WUdYZmg1ZlA4UnJzTm5Qa0RjMjk1YlJB?oc=5"
-   },
-   {
-    "titel": "China's VC push ups the stakes for DeepSeek IPO - TradingView",
-    "quelle": "TradingView",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS0x4aUFUQ05MTE1qMWxwUGNDX01LOXRLX1pXS0FMOFM0YWI0czZvQUVPcFd4TWpvOXhYdzB5Wi14cFk5Y2ZKaHY4UUFLM2F5eWJuNV9adVBNN1Azb2pwR0NKczlDbno3Y1VzSFhpQk9OdzY3TWR1aEVQMWtRQnNORHFtVDR3Qk9TUzBCQ05mR3E3bUYyT1Atb1lnS21uZHdoV0daV19XOTk2aklhX3JVaVQzTXlfOHlk?oc=5"
-   },
-   {
-    "titel": "‘Going on the Offensive’ in AI. Nvidia, Dario & DeepSeek. ARD #226 - AI: Reset to Zero",
-    "quelle": "AI: Reset to Zero",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zN2ZQT0JHZlJWdURzVlJlc1ZGbmpNSjEwMFZ4VmpQTVhDNWlDRktTeGRoVXV1dWNmV2Z0dHctb041WGxJLS1ELW1INXZIQ1QzUlFoRmVVUmJqMzBDYkN3cGRlVy1udnltZFNvYnFqTFd1c0pxX3BsRk1UZVE?oc=5"
    }
   ]
  },
@@ -29680,31 +30769,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "positiv",
-  "fazit": "Karman Industries konnte in einer Series-B-Finanzierungsrunde erfolgreich 320 Millionen US-Dollar einwerben und erreicht eine Bewertung von 1,6 Milliarden US-Dollar. Das Unternehmen profitiert vom massiven Kühlbedarf moderner KI-Rechenzentren durch innovative, von SpaceX inspirierte Wärmepumpenlösungen.",
-  "kursanalyse": "Das Unternehmen ist nicht börsennotiert, weshalb keine direkten Kurse vorliegen. Vergleichsfirmen im Bereich Rechenzentrumsinfrastruktur und Kühlung (wie Vertiv VRT oder Modine MOD) zeigen starke Divergenzen; MOD verzeichnete beispielsweise eine starke 1-Monats-Rendite von 137,2 %, während andere Branchenwerte wie VRT und SMCI unter Abwärtsdruck stehen.",
-  "mustervergleich": "Da es sich um eine nicht börsennotierte Firma in einer Finanzierungsrunde handelt, ist kein direkter Mustervergleich verfügbar. Die Einordnung erfolgt über das enorme Bewertungsniveau von 1,6 Milliarden US-Dollar und den akuten Bedarf der Branche nach effizienten Kühllösungen.",
-  "nachrichtenlage": "Zahlreiche Berichte bestätigen die erfolgreiche Series-B-Runde über 320 Millionen US-Dollar unter Beteiligung prominenter Investoren wie Jane Street, Google und Microsoft, um wasserlose Kühllösungen für massive KI-Rechenzentren zu skalieren.",
+  "fazit": "Karman Industries hat in einer Series-B-Finanzierungsrunde erfolgreich 320 Millionen US-Dollar eingesammelt und eine Bewertung von 1,6 Milliarden US-Dollar erreicht. Unterstützt von namhaften Investoren wie Google und Microsoft profitiert das Unternehmen direkt vom enormen Bedarf an wasserlosen Kühlsystemen für KI-Rechenzentren.",
+  "kursanalyse": "Karman ist nicht börsennotiert. Vergleichbare Unternehmen im Bereich Rechenzentrumsinfrastruktur und Energie (wie VRT mit einer 6m-Rendite von -43,1% und ETN mit -17,7%) stehen im aktuellen Marktumfeld unter Druck, spiegeln aber den immensen Bedarf an Infrastrukturlösungen wider. Vergleichsfirmen-Daten nach Börsengang liegen für diesen Sektor nicht vor.",
+  "mustervergleich": "Es liegen keine vergleichbaren historischen Kursmuster vor. Das Marktumfeld für Rechenzentrums-Zulieferer ist volatil, zeigt aber durch die hohe Finanzierungsrunde starkes institutionelles Interesse.",
+  "nachrichtenlage": "Die erfolgreiche Series-B-Finanzierungsrunde über 320 Millionen US-Dollar bei einer Bewertung von 1,6 Milliarden US-Dollar (unterstützt unter anderem von Google, Microsoft und Jane Street) dominiert die Nachrichten. Das Kapital soll für die Skalierung von wasserlosen Kühlsystemen für massive KI-Rechenzentren verwendet werden.",
   "chancen": [
-   "Hohes Wachstumspotenzial durch ungedeckten Kühlbedarf in KI-Rechenzentren",
-   "Prominente Investoren und starke finanzielle Ausstattung nach der Series-B-Runde",
-   "Innovative Technologie mit Fokus auf Effizienz ohne großen Wasserverbrauch"
+   "Lösung eines der größten Engpässe (Kühlung und Energie) beim Betrieb von KI-Rechenzentren",
+   "Prominente und finanzstarke Investoren (Google, Microsoft)",
+   "Hohes Wachstumspotenzial durch den anhaltenden KI-Infrastrukturboom"
   ],
   "risiken": [
-   "Starke Abhängigkeit vom anhaltenden Boom des Rechenzentrumsausbaus",
-   "Technologischer Wandel und Konkurrenz durch etablierte Kühlanbieter",
-   "Derzeit noch keine Börsennotierung, daher geringe Liquidität für Investoren"
+   "Hoher Wettbewerb im Bereich der Rechenzentrumskühlung",
+   "Abhängigkeit von den Investitionszyklen der großen Hyperscaler",
+   "Allgemeine Volatilität und Abwärtstrends bei verwandten Infrastrukturwerten"
   ],
   "beobachten": [
-   "Skalierung der Produktion und Auslieferung der Wärmepumpen-Systeme",
-   "Mögliche Ankündigungen bezüglich eines zukünftigen IPOs",
-   "Nachfragetrend bei großen Cloud-Anbietern für Rechenzentrumsinfrastruktur"
+   "Skalierung der Produktion und kommerzielle Umsetzung der wasserlosen Kühlsysteme",
+   "Weitere Partnerschaften mit großen Cloud-Anbietern",
+   "Mögliche zukünftige IPO-Pläne nach erfolgreicher Series-B-Runde"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
-  "firma": "Karman Industries",
-  "score_bei_analyse": 79,
-  "analysiert_am": "2026-12-12T00:30:46+00:00",
+  "firma": "Karman",
+  "score_bei_analyse": 72,
+  "analysiert_am": "2026-12-12T06:30:14+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -29723,6 +30812,36 @@
      "trend": "Abwärtstrend",
      "rsi14": 41.9,
      "erster_handelstag": "2018-08-02"
+    },
+    "NVDA": {
+     "kurs": 127.53,
+     "stand": "2026-12-11",
+     "rendite_1m": -26.5,
+     "rendite_3m": -41.5,
+     "rendite_6m": -37.7,
+     "rendite_1j": -29.2,
+     "rendite_ytd": -31.3,
+     "volatilitaet": 79.6,
+     "max_rueckgang_1j": -47.5,
+     "abstand_hoch_1j": -46.6,
+     "trend": "Abwärtstrend",
+     "rsi14": 32.6,
+     "erster_handelstag": "1999-01-22"
+    },
+    "ETN": {
+     "kurs": 320.37,
+     "stand": "2026-12-11",
+     "rendite_1m": -11.2,
+     "rendite_3m": -24.5,
+     "rendite_6m": -17.7,
+     "rendite_1j": -7.5,
+     "rendite_ytd": 1.7,
+     "volatilitaet": 55.4,
+     "max_rueckgang_1j": -32.1,
+     "abstand_hoch_1j": -30.1,
+     "trend": "Abwärtstrend",
+     "rsi14": 40.8,
+     "erster_handelstag": "1972-06-01"
     },
     "SMCI": {
      "kurs": 21.58,
@@ -29753,36 +30872,6 @@
      "trend": "Abwärtstrend",
      "rsi14": 32.7,
      "erster_handelstag": "1973-02-21"
-    },
-    "IBM": {
-     "kurs": 275.3,
-     "stand": "2026-12-11",
-     "rendite_1m": 10.9,
-     "rendite_3m": 13.9,
-     "rendite_6m": 2.6,
-     "rendite_1j": -9.0,
-     "rendite_ytd": -4.5,
-     "volatilitaet": 35.4,
-     "max_rueckgang_1j": -37.5,
-     "abstand_hoch_1j": -15.2,
-     "trend": "Aufwärtstrend",
-     "rsi14": 63.8,
-     "erster_handelstag": "1962-01-02"
-    },
-    "MOD": {
-     "kurs": 253.0,
-     "stand": "2026-12-11",
-     "rendite_1m": 137.2,
-     "rendite_3m": 33.7,
-     "rendite_6m": -7.8,
-     "rendite_1j": 53.2,
-     "rendite_ytd": 89.5,
-     "volatilitaet": 124.0,
-     "max_rueckgang_1j": -70.2,
-     "abstand_hoch_1j": -17.6,
-     "trend": "seitwärts/gemischt",
-     "rsi14": 81.7,
-     "erster_handelstag": "1982-09-20"
     },
     "QQQ": {
      "kurs": 640.57,
@@ -29815,7 +30904,7 @@
      [
       "2025-12-26",
       103.9,
-      167.3744
+      167.3743
      ],
      [
       "2026-01-02",
@@ -30066,6 +31155,540 @@
       "2026-12-11",
       107.0,
       172.29
+     ]
+    ],
+    "NVDA": [
+     [
+      "2025-12-12",
+      100.0,
+      174.3328
+     ],
+     [
+      "2025-12-19",
+      103.4,
+      180.2793
+     ],
+     [
+      "2025-12-26",
+      108.9,
+      189.7819
+     ],
+     [
+      "2026-01-02",
+      107.9,
+      188.1085
+     ],
+     [
+      "2026-01-09",
+      105.6,
+      184.1341
+     ],
+     [
+      "2026-01-16",
+      106.4,
+      185.4987
+     ],
+     [
+      "2026-01-23",
+      107.2,
+      186.9331
+     ],
+     [
+      "2026-01-30",
+      109.2,
+      190.3795
+     ],
+     [
+      "2026-02-06",
+      105.9,
+      184.682
+     ],
+     [
+      "2026-02-13",
+      104.5,
+      182.0922
+     ],
+     [
+      "2026-02-20",
+      108.5,
+      189.0747
+     ],
+     [
+      "2026-02-27",
+      101.2,
+      176.4943
+     ],
+     [
+      "2026-03-06",
+      101.6,
+      177.1218
+     ],
+     [
+      "2026-03-13",
+      103.0,
+      179.552
+     ],
+     [
+      "2026-03-20",
+      98.7,
+      172.0312
+     ],
+     [
+      "2026-03-27",
+      95.7,
+      166.8713
+     ],
+     [
+      "2026-04-03",
+      101.4,
+      176.703
+     ],
+     [
+      "2026-04-10",
+      107.8,
+      187.8995
+     ],
+     [
+      "2026-04-17",
+      115.2,
+      200.899
+     ],
+     [
+      "2026-04-24",
+      119.0,
+      207.4635
+     ],
+     [
+      "2026-05-01",
+      113.4,
+      197.6815
+     ],
+     [
+      "2026-05-08",
+      123.0,
+      214.3666
+     ],
+     [
+      "2026-05-15",
+      128.7,
+      224.4474
+     ],
+     [
+      "2026-05-22",
+      123.0,
+      214.4961
+     ],
+     [
+      "2026-05-29",
+      120.6,
+      210.3223
+     ],
+     [
+      "2026-06-05",
+      117.3,
+      204.5438
+     ],
+     [
+      "2026-06-12",
+      117.4,
+      204.6336
+     ],
+     [
+      "2026-06-19",
+      120.5,
+      210.1187
+     ],
+     [
+      "2026-06-26",
+      110.1,
+      192.0079
+     ],
+     [
+      "2026-07-03",
+      111.5,
+      194.3017
+     ],
+     [
+      "2026-07-10",
+      120.7,
+      210.388
+     ],
+     [
+      "2026-07-17",
+      116.0,
+      202.26
+     ],
+     [
+      "2026-07-24",
+      118.3,
+      206.2791
+     ],
+     [
+      "2026-07-31",
+      114.8,
+      200.2056
+     ],
+     [
+      "2026-08-07",
+      128.1,
+      223.3527
+     ],
+     [
+      "2026-08-14",
+      128.8,
+      224.5495
+     ],
+     [
+      "2026-08-21",
+      122.8,
+      214.1378
+     ],
+     [
+      "2026-08-28",
+      124.5,
+      216.9601
+     ],
+     [
+      "2026-09-04",
+      131.8,
+      229.7353
+     ],
+     [
+      "2026-09-11",
+      125.0,
+      217.9417
+     ],
+     [
+      "2026-09-18",
+      127.3,
+      221.9153
+     ],
+     [
+      "2026-09-25",
+      128.9,
+      224.7109
+     ],
+     [
+      "2026-10-02",
+      134.0,
+      233.5767
+     ],
+     [
+      "2026-10-09",
+      131.3,
+      228.9141
+     ],
+     [
+      "2026-10-16",
+      122.6,
+      213.7883
+     ],
+     [
+      "2026-10-23",
+      120.8,
+      210.6234
+     ],
+     [
+      "2026-10-30",
+      117.2,
+      204.3134
+     ],
+     [
+      "2026-11-06",
+      106.9,
+      186.3422
+     ],
+     [
+      "2026-11-13",
+      93.3,
+      162.5901
+     ],
+     [
+      "2026-11-20",
+      71.9,
+      125.3297
+     ],
+     [
+      "2026-11-27",
+      86.2,
+      150.2499
+     ],
+     [
+      "2026-12-04",
+      79.6,
+      138.81
+     ],
+     [
+      "2026-12-11",
+      73.2,
+      127.53
+     ]
+    ],
+    "ETN": [
+     [
+      "2025-12-12",
+      100.0,
+      328.218
+     ],
+     [
+      "2025-12-19",
+      95.7,
+      314.1987
+     ],
+     [
+      "2025-12-26",
+      97.0,
+      318.5192
+     ],
+     [
+      "2026-01-02",
+      98.6,
+      323.6009
+     ],
+     [
+      "2026-01-09",
+      97.7,
+      320.8327
+     ],
+     [
+      "2026-01-16",
+      103.5,
+      339.8547
+     ],
+     [
+      "2026-01-23",
+      99.8,
+      327.4666
+     ],
+     [
+      "2026-01-30",
+      105.9,
+      347.4377
+     ],
+     [
+      "2026-02-06",
+      112.6,
+      369.5839
+     ],
+     [
+      "2026-02-13",
+      117.3,
+      384.8391
+     ],
+     [
+      "2026-02-20",
+      112.5,
+      369.1489
+     ],
+     [
+      "2026-02-27",
+      113.2,
+      371.6602
+     ],
+     [
+      "2026-03-06",
+      104.8,
+      343.8094
+     ],
+     [
+      "2026-03-13",
+      107.4,
+      352.4683
+     ],
+     [
+      "2026-03-20",
+      107.8,
+      353.8567
+     ],
+     [
+      "2026-03-27",
+      108.0,
+      354.4121
+     ],
+     [
+      "2026-04-03",
+      109.1,
+      358.1213
+     ],
+     [
+      "2026-04-10",
+      121.8,
+      399.6756
+     ],
+     [
+      "2026-04-17",
+      122.7,
+      402.8592
+     ],
+     [
+      "2026-04-24",
+      128.1,
+      420.4231
+     ],
+     [
+      "2026-05-01",
+      128.6,
+      422.0396
+     ],
+     [
+      "2026-05-08",
+      121.7,
+      399.2983
+     ],
+     [
+      "2026-05-15",
+      121.0,
+      397.2397
+     ],
+     [
+      "2026-05-22",
+      118.6,
+      389.1943
+     ],
+     [
+      "2026-05-29",
+      121.4,
+      398.3934
+     ],
+     [
+      "2026-06-05",
+      120.0,
+      393.759
+     ],
+     [
+      "2026-06-12",
+      118.6,
+      389.2341
+     ],
+     [
+      "2026-06-19",
+      127.8,
+      419.4467
+     ],
+     [
+      "2026-06-26",
+      122.0,
+      400.4619
+     ],
+     [
+      "2026-07-03",
+      120.8,
+      396.3248
+     ],
+     [
+      "2026-07-10",
+      123.4,
+      405.0366
+     ],
+     [
+      "2026-07-17",
+      121.2,
+      397.7867
+     ],
+     [
+      "2026-07-24",
+      122.4,
+      401.8443
+     ],
+     [
+      "2026-07-31",
+      125.8,
+      412.9129
+     ],
+     [
+      "2026-08-07",
+      136.3,
+      447.3063
+     ],
+     [
+      "2026-08-14",
+      137.1,
+      450.1277
+     ],
+     [
+      "2026-08-21",
+      127.3,
+      417.9166
+     ],
+     [
+      "2026-08-28",
+      122.3,
+      401.5469
+     ],
+     [
+      "2026-09-04",
+      124.8,
+      409.5922
+     ],
+     [
+      "2026-09-11",
+      129.2,
+      424.0677
+     ],
+     [
+      "2026-09-18",
+      129.0,
+      423.4695
+     ],
+     [
+      "2026-09-25",
+      133.6,
+      438.633
+     ],
+     [
+      "2026-10-02",
+      132.5,
+      434.7748
+     ],
+     [
+      "2026-10-09",
+      130.5,
+      428.3346
+     ],
+     [
+      "2026-10-16",
+      118.8,
+      390.0522
+     ],
+     [
+      "2026-10-23",
+      111.2,
+      364.9891
+     ],
+     [
+      "2026-10-30",
+      112.4,
+      368.8373
+     ],
+     [
+      "2026-11-06",
+      103.8,
+      340.6738
+     ],
+     [
+      "2026-11-13",
+      107.5,
+      352.97
+     ],
+     [
+      "2026-11-20",
+      94.9,
+      311.33
+     ],
+     [
+      "2026-11-27",
+      99.3,
+      325.92
+     ],
+     [
+      "2026-12-04",
+      104.4,
+      342.78
+     ],
+     [
+      "2026-12-11",
+      97.6,
+      320.37
      ]
     ],
     "SMCI": [
@@ -30602,540 +32225,6 @@
       80.04
      ]
     ],
-    "IBM": [
-     [
-      "2025-12-12",
-      100.0,
-      300.9851
-     ],
-     [
-      "2025-12-19",
-      97.3,
-      292.9456
-     ],
-     [
-      "2025-12-26",
-      98.7,
-      296.9459
-     ],
-     [
-      "2026-01-02",
-      94.3,
-      283.7187
-     ],
-     [
-      "2026-01-09",
-      98.4,
-      296.0992
-     ],
-     [
-      "2026-01-16",
-      98.8,
-      297.5104
-     ],
-     [
-      "2026-01-23",
-      94.6,
-      284.6336
-     ],
-     [
-      "2026-01-30",
-      99.2,
-      298.513
-     ],
-     [
-      "2026-02-06",
-      96.7,
-      290.9503
-     ],
-     [
-      "2026-02-13",
-      85.3,
-      256.8321
-     ],
-     [
-      "2026-02-20",
-      83.6,
-      251.7224
-     ],
-     [
-      "2026-02-27",
-      78.1,
-      235.1308
-     ],
-     [
-      "2026-03-06",
-      84.2,
-      253.3767
-     ],
-     [
-      "2026-03-13",
-      80.1,
-      241.0725
-     ],
-     [
-      "2026-03-20",
-      78.6,
-      236.6579
-     ],
-     [
-      "2026-03-27",
-      76.9,
-      231.3427
-     ],
-     [
-      "2026-04-03",
-      80.7,
-      242.9127
-     ],
-     [
-      "2026-04-10",
-      75.0,
-      225.8806
-     ],
-     [
-      "2026-04-17",
-      82.4,
-      248.1104
-     ],
-     [
-      "2026-04-24",
-      75.4,
-      227.0748
-     ],
-     [
-      "2026-05-01",
-      75.5,
-      227.2902
-     ],
-     [
-      "2026-05-08",
-      75.3,
-      226.5571
-     ],
-     [
-      "2026-05-15",
-      71.8,
-      216.2429
-     ],
-     [
-      "2026-05-22",
-      83.2,
-      250.3014
-     ],
-     [
-      "2026-05-29",
-      97.6,
-      293.6486
-     ],
-     [
-      "2026-06-05",
-      93.3,
-      280.8692
-     ],
-     [
-      "2026-06-12",
-      89.2,
-      268.4449
-     ],
-     [
-      "2026-06-19",
-      81.6,
-      245.6275
-     ],
-     [
-      "2026-06-26",
-      89.0,
-      267.8434
-     ],
-     [
-      "2026-07-03",
-      94.8,
-      285.484
-     ],
-     [
-      "2026-07-10",
-      94.2,
-      283.5513
-     ],
-     [
-      "2026-07-17",
-      69.7,
-      209.7053
-     ],
-     [
-      "2026-07-24",
-      70.2,
-      211.2041
-     ],
-     [
-      "2026-07-31",
-      73.3,
-      220.5322
-     ],
-     [
-      "2026-08-07",
-      77.7,
-      233.9722
-     ],
-     [
-      "2026-08-14",
-      77.3,
-      232.711
-     ],
-     [
-      "2026-08-21",
-      77.8,
-      234.0616
-     ],
-     [
-      "2026-08-28",
-      77.7,
-      233.9722
-     ],
-     [
-      "2026-09-04",
-      77.5,
-      233.277
-     ],
-     [
-      "2026-09-11",
-      80.3,
-      241.6194
-     ],
-     [
-      "2026-09-18",
-      75.7,
-      227.9737
-     ],
-     [
-      "2026-09-25",
-      74.4,
-      223.9614
-     ],
-     [
-      "2026-10-02",
-      73.5,
-      221.1112
-     ],
-     [
-      "2026-10-09",
-      74.9,
-      225.5703
-     ],
-     [
-      "2026-10-16",
-      76.6,
-      230.5459
-     ],
-     [
-      "2026-10-23",
-      83.7,
-      251.8188
-     ],
-     [
-      "2026-10-30",
-      85.1,
-      256.0396
-     ],
-     [
-      "2026-11-06",
-      80.8,
-      243.3176
-     ],
-     [
-      "2026-11-13",
-      82.1,
-      247.13
-     ],
-     [
-      "2026-11-20",
-      74.6,
-      224.44
-     ],
-     [
-      "2026-11-27",
-      82.4,
-      248.08
-     ],
-     [
-      "2026-12-04",
-      89.9,
-      270.61
-     ],
-     [
-      "2026-12-11",
-      91.5,
-      275.3
-     ]
-    ],
-    "MOD": [
-     [
-      "2025-12-12",
-      100.0,
-      139.88
-     ],
-     [
-      "2025-12-19",
-      97.3,
-      136.16
-     ],
-     [
-      "2025-12-26",
-      98.4,
-      137.65
-     ],
-     [
-      "2026-01-02",
-      100.7,
-      140.81
-     ],
-     [
-      "2026-01-09",
-      89.5,
-      125.14
-     ],
-     [
-      "2026-01-16",
-      97.9,
-      136.88
-     ],
-     [
-      "2026-01-23",
-      104.4,
-      145.99
-     ],
-     [
-      "2026-01-30",
-      132.0,
-      184.66
-     ],
-     [
-      "2026-02-06",
-      154.2,
-      215.72
-     ],
-     [
-      "2026-02-13",
-      154.8,
-      216.5
-     ],
-     [
-      "2026-02-20",
-      161.8,
-      226.36
-     ],
-     [
-      "2026-02-27",
-      162.5,
-      227.25
-     ],
-     [
-      "2026-03-06",
-      133.9,
-      187.29
-     ],
-     [
-      "2026-03-13",
-      134.8,
-      188.54
-     ],
-     [
-      "2026-03-20",
-      140.5,
-      196.55
-     ],
-     [
-      "2026-03-27",
-      153.0,
-      213.96
-     ],
-     [
-      "2026-04-03",
-      156.8,
-      219.32
-     ],
-     [
-      "2026-04-10",
-      172.6,
-      241.46
-     ],
-     [
-      "2026-04-17",
-      174.2,
-      243.71
-     ],
-     [
-      "2026-04-24",
-      179.9,
-      251.7
-     ],
-     [
-      "2026-05-01",
-      190.8,
-      266.83
-     ],
-     [
-      "2026-05-08",
-      195.2,
-      273.0
-     ],
-     [
-      "2026-05-15",
-      193.9,
-      271.26
-     ],
-     [
-      "2026-05-22",
-      186.2,
-      260.52
-     ],
-     [
-      "2026-05-29",
-      199.4,
-      278.91
-     ],
-     [
-      "2026-06-05",
-      197.7,
-      276.51
-     ],
-     [
-      "2026-06-12",
-      196.2,
-      274.5
-     ],
-     [
-      "2026-06-19",
-      212.6,
-      297.37
-     ],
-     [
-      "2026-06-26",
-      183.0,
-      255.99
-     ],
-     [
-      "2026-07-03",
-      165.1,
-      230.97
-     ],
-     [
-      "2026-07-10",
-      175.8,
-      245.91
-     ],
-     [
-      "2026-07-17",
-      164.0,
-      229.34
-     ],
-     [
-      "2026-07-24",
-      172.9,
-      241.79
-     ],
-     [
-      "2026-07-31",
-      143.7,
-      201.06
-     ],
-     [
-      "2026-08-07",
-      139.8,
-      195.6
-     ],
-     [
-      "2026-08-14",
-      149.8,
-      209.5
-     ],
-     [
-      "2026-08-21",
-      141.3,
-      197.68
-     ],
-     [
-      "2026-08-28",
-      127.0,
-      177.63
-     ],
-     [
-      "2026-09-04",
-      139.2,
-      194.66
-     ],
-     [
-      "2026-09-11",
-      135.3,
-      189.3
-     ],
-     [
-      "2026-09-18",
-      134.9,
-      188.72
-     ],
-     [
-      "2026-09-25",
-      141.6,
-      198.07
-     ],
-     [
-      "2026-10-02",
-      127.4,
-      178.2
-     ],
-     [
-      "2026-10-09",
-      129.8,
-      181.56
-     ],
-     [
-      "2026-10-16",
-      106.4,
-      148.86
-     ],
-     [
-      "2026-10-23",
-      95.3,
-      133.34
-     ],
-     [
-      "2026-10-30",
-      92.8,
-      129.76
-     ],
-     [
-      "2026-11-06",
-      69.1,
-      96.61
-     ],
-     [
-      "2026-11-13",
-      97.0,
-      135.66
-     ],
-     [
-      "2026-11-20",
-      89.1,
-      124.67
-     ],
-     [
-      "2026-11-27",
-      100.7,
-      140.85
-     ],
-     [
-      "2026-12-04",
-      101.9,
-      142.59
-     ],
-     [
-      "2026-12-11",
-      180.9,
-      253.0
-     ]
-    ],
     "QQQ": [
      [
       "2025-12-12",
@@ -31180,7 +32269,7 @@
      [
       "2026-02-06",
       99.5,
-      607.5808
+      607.5807
      ],
      [
       "2026-02-13",
@@ -31190,7 +32279,7 @@
      [
       "2026-02-20",
       99.3,
-      606.7436
+      606.7437
      ],
      [
       "2026-02-27",
@@ -31200,7 +32289,7 @@
      [
       "2026-03-06",
       97.9,
-      597.7144
+      597.7143
      ],
      [
       "2026-03-13",
@@ -31411,6 +32500,24 @@
   },
   "news": [
    {
+    "titel": "Defense Watch: Karman Award, Icebreaker News, Drone Swarms, M88A2 Upgrades - Defense Daily",
+    "quelle": "Defense Daily",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVFFnWElJdTllNTRMUFZLSEVnMktaNHdjS25zbUpueU4yTTNSSEIxUUdvUjNKU2t3V2IwZjVfdElzalptQUFSakpIampXc3BLYWxhbnB2WHJuX0ZGYlJibHJPLWRwQ200Y3VVV0xIQmVDWkN0VnMtRmc3UEY0ZVVUelpSamE5ZUIwSzBWZGZFSQ?oc=5"
+   },
+   {
+    "titel": "Karman Industries raises $320M at $1.6B for water-free AI data centre cooling, backed by Google and Microsoft - Dealroom",
+    "quelle": "Dealroom",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOem41VlJXS2NBRlRRcEVsWml3NnVJRWs4M2FDQkc5YVZpM0h2NWk1eU9qRkNaZWV0U2VGUHJqdUVuaXRBSjhITWxqNnZQLXNKdjBoa3psMFZKY0J5T25Cell0WDhVYWtOdDZ3Z043MHdWNmdpVTc0Z25xbGpuX2hxdllILXpnQWFwTHVRZGdMamh2a3pHenZsUHhqeTVrcDVXNXlQVGo5NnY4TkNrNElIV1QzalVpa1l2TjJQc2k0MWVUbzZKeVRIWVZ2WDAzTGk5U1FGdU1WWQ?oc=5"
+   },
+   {
+    "titel": "Karman raises $320 million to manufacture waterless cooling for AI data centers - Superpower Daily",
+    "quelle": "Superpower Daily",
+    "datum": "2026-12-12",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDBraUF3SmtELTdfUHNVSU9CandUNDh1RkFPUnQ0WlpfUWp6ZlNNWjI0ZjhNZ3BycjdibGJWeHpWTERkOHVITDdjUUtPcTdIREM1b1JzYy1lMFFKb09sblZLOXVYanIzR3hzSFRpaTF2SWtpM1ZNbkk2bHc2S254VVZGeC1sYWFQbDVwVklLNjllMWRMaHMxaml2c1psRC1kVUx6OF9DamFYS05NdTBFeXdR?oc=5"
+   },
+   {
     "titel": "Jane Street Backs Data Center Cooling Firm Karman Industries in New Round - Bloomberg",
     "quelle": "Bloomberg",
     "datum": "2026-12-11",
@@ -31429,10 +32536,10 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVF9zV3lpVXdVUjhibVpncWdqbmpjRElaMFZGd0ZrQWptRExiM0M5WFRPaGs2QWRXNk5fNUc3Z05jeHNJMElrem5ZVHpyUFRrTmpGd1hQbzZuek1iR0tnZHlma3NVNlQxYTdJaWd2a3pfOTJDNUYzMkJTQXdpZEpaUGNodzU0QndxZ2tJQ0dsTmFsTFRJMzNF?oc=5"
    },
    {
-    "titel": "Karman Industries raises $320M at $1.6B to cool data centres without water - The Next Web",
-    "quelle": "The Next Web",
+    "titel": "Karman: The Missile Defense Boom Is Just Getting Started - Seeking Alpha",
+    "quelle": "Seeking Alpha",
     "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUlFDM2x4a2JhZHRmd2dNN0J2S3ZYYnlVa2VFcjhORFhGeWFqeXhBVlZ6Q3BrNE83V3dQZmNsMmxhNFVqNkZfZTNvaXBtU2o3Z21YbGplUW9feHA0bm8ybkZzWUk5b1Y5OGotVDFUdnBUeXBmRkhYc2o2ei1jdmdpNl9vTGZJcmg1dm4tZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQelpNS1JMelh2ck1ibHhLaVRYNFhsbGZqR2VVcXJEZkZIc1Bod1l5ZkVrbHliUVl4UGcxZWpIa1BwOXc4bjZINTRUZlkyNWlvY240YnhNaENTOXdVY1lMTVE2MzRrUDh2ZlZBeU42eU1BY3pwU2g1UnlTV3lVRHVjZjBMVDlXZFJxSUpTb2JJMzZIOE0?oc=5"
    },
    {
     "titel": "Heat pump startup Karman Industries raises $320 million as it pivots to data center cooling - The American Bazaar",
@@ -31441,34 +32548,16 @@
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVXBGNlNmdTFIR3VYZlNMa2wwVnhCMm5YX19lckx6SGtKelNpZ2V6Y0dKb3hNVG9NZzhFMXBWTTBEbkh4SWs4bVo3YVpxc0xveXRzZW9UNlgxSHkwcXlSeXZtWXkwcHI0cllOc0pFdVVtR0Z4RlhiX09MUGZ0TzA2ZURQLVNLZ0RoSGI3dVBNSlpZdXpvSnI4US1wMTJfelFJYmNlU3lRQmdsaHpOTlIxUWFIRWkwUFEybzk4YjRWS2djMnA0aGN2MDBTaHBmMHdwWmtiVDhudjhDQQ?oc=5"
    },
    {
-    "titel": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio - L.A. Business First - The Business Journals",
-    "quelle": "The Business Journals",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1AzNHVKVXYxanp3QVdCQ2lOckNPS24yU1hpV1dPVERILWUzYzdCZURDNmtCdjZlYXMwNUxBX2VkWElWZmFNdW9VU3I2Y2NHNHhGdUFqaFRoR1lHUEZ0OXRUT0FCa0dxOGxkc1ROUXo4ajVCQkNaZ0ZTbVpxU1BqU3pOQUVyRll3RFFEZ0dIWE9Zek9fbjgteFdWQm4zSUJueHh0MWhqalktTVhV?oc=5"
-   },
-   {
-    "titel": "Jane Street backs data center cooling firm Karman Industries in new round - Bloomberg News - TradingView",
-    "quelle": "TradingView",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOSnI1TFByTVl4TmJuTHNLb3N0QVB3N3ppMGQ3dEFfcm03SnViZGV2Q3JYOXBpTExmdnJjLTR1dHFFaTRNUU1YaTNoSjdzOFpNWFVxR0xfNGRTNFItV0hRMjJpSzZqNHRGVnhERXFzY084Y0stazJ0REgzVlM1MFhjWWhTcWNqQXFteVNMcWRncmN3TzI3YW5qR0tQU1VPQV9rTUhXdml6eDNDa1VYaDQ4X1J0QjBXdG9fQzBIbGlkLWVySDRmUFBScU5CUUFSSmxJbk9oYVlJbERlNDZXTk9kV3lHSDhjYmRaVjlZQllGaw?oc=5"
-   },
-   {
-    "titel": "Karman Industries Raises $320 Million in Series B Funding Round - marketscreener.com",
-    "quelle": "marketscreener.com",
-    "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWkQtb1RfX21icldTcXludHdabzQ1eEdEd1ZVc29nTDZISW5ZQUJZWXhOSGd3bGdaLVdIY3ZrTGxWYWoxYWtyZFNia0xqOW9rRmRmSkoxUWxIa1FzQUtWOXJ0dUxxdUVhUklvVXZ3Q1BEdmV2Y01ycVpoTzlNWWhvZjVnYVB3UG9wT2FQTzVmUTBkd0dFQTVoQVBZZWl4OGNBVzctbVR2RDdqd09TdUFoQmd1MUVXdw?oc=5"
-   },
-   {
     "titel": "Karman Industries raises $320 million to cool AI data centers with rocket-style heat pumps - Crypto Briefing",
     "quelle": "Crypto Briefing",
     "datum": "2026-12-11",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTk1TzVQVzhvemc1MHQ1VGpjUHdaVkFVWjVEMDhXemdoWUpFZzJZZDc5WmRNUzlYcFhoUHgteWtuR1lmamlpTnYzYjhSWHA4MXlJOUpzQy1IelZjTC1XZkhoVWV0MXRpdmVzeDF4ekNVSWxGRFh3UkszUDQzaHZfbG9VeV9mbm93YndPSw?oc=5"
    },
    {
-    "titel": "Karman Industries Raises $320M Series B at $1.6B Valuation to Cool AI Data Centers - Wowtale",
-    "quelle": "Wowtale",
+    "titel": "Data center cooling startup Karman Industries raises $320M, reaching $1.6B valuatio - L.A. Business First - The Business Journals",
+    "quelle": "The Business Journals",
     "datum": "2026-12-11",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aZEF4ZWtPZDBXR3c0NGt0NjZhNWdndktIcGhDeHk0NDZJN2dMT3hiWFZyNXE5UnpmM19pVU1XeWdiWjllWlliR2hjVGZHaTlOTzJF?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS1AzNHVKVXYxanp3QVdCQ2lOckNPS24yU1hpV1dPVERILWUzYzdCZURDNmtCdjZlYXMwNUxBX2VkWElWZmFNdW9VU3I2Y2NHNHhGdUFqaFRoR1lHUEZ0OXRUT0FCa0dxOGxkc1ROUXo4ajVCQkNaZ0ZTbVpxU1BqU3pOQUVyRll3RFFEZ0dIWE9Zek9fbjgteFdWQm4zSUJueHh0MWhqalktTVhV?oc=5"
    }
   ]
  },
