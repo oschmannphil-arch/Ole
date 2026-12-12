@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-12T00:29:36+00:00",
- "ende": "2026-12-12T00:30:59+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 81,
+ "letzter_lauf": "2026-12-12T01:29:40+00:00",
+ "ende": "2026-12-12T01:30:19+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 11,
  "uebersprungen": 0,
- "verarbeitet": 81,
- "offen": 0,
- "neue_bewertungen": 3,
+ "verarbeitet": 0,
+ "offen": 11,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std."
- ],
- "modell_fehler_text": [
-  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
- ],
- "ki_anfragen": 4,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-11",
   "anfragen": {
@@ -34,12 +30,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 25,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 12.5,
+  "aelteste_analyse_stunden": 13.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -67,7 +63,7 @@
   "fehler": "",
   "eintraege": 6
  },
- "analysen": 2,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -91,7 +87,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 357,
+   "anzahl": 350,
    "fehler": ""
   },
   {

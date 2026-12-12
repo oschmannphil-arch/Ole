@@ -1153,28 +1153,55 @@
     "datum": "2026-09-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Raman Pradheepa (Chief People Officer), 2.145 Aktien für 104.740 $",
     "acc": "0001628280-26-063835",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026063835/xslF345X06/wk-form4_1790714934.xml",
-    "dokument": "xslF345X06/wk-form4_1790714934.xml"
+    "dokument": "xslF345X06/wk-form4_1790714934.xml",
+    "details": {
+     "insider": "Raman Pradheepa",
+     "rolle": "Chief People Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2145,
+     "verkauf_usd": 104740
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-25",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.316 $",
     "acc": "0001709048-26-000243",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000243/xslF345X06/wk-form4_1790366939.xml",
-    "dokument": "xslF345X06/wk-form4_1790366939.xml"
+    "dokument": "xslF345X06/wk-form4_1790366939.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 15316
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-18",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.031 $",
     "acc": "0001628280-26-062750",
     "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026062750/xslF345X06/wk-form4_1789763847.xml",
-    "dokument": "xslF345X06/wk-form4_1789763847.xml"
+    "dokument": "xslF345X06/wk-form4_1789763847.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 15031
+    },
+    "signal": ""
    }
   ]
  },
@@ -1204,109 +1231,217 @@
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hahn Ava (SVP, GC & Corporate Secretary), 34 Aktien für 17.374 $",
     "acc": "0000002488-26-000215",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000215/xslF345X06/wk-form4_1795122423.xml",
-    "dokument": "xslF345X06/wk-form4_1795122423.xml"
+    "dokument": "xslF345X06/wk-form4_1795122423.xml",
+    "details": {
+     "insider": "Hahn Ava",
+     "rolle": "SVP, GC & Corporate Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 34,
+     "verkauf_usd": 17374
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-18",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Su Lisa T (Chair, President & CEO, Aufsichtsrat), 70.000 Aktien für 35,5 Mio, $",
     "acc": "0000002488-26-000213",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000213/xslF345X06/wk-form4_1795036763.xml",
-    "dokument": "xslF345X06/wk-form4_1795036763.xml"
+    "dokument": "xslF345X06/wk-form4_1795036763.xml",
+    "details": {
+     "insider": "Su Lisa T",
+     "rolle": "Chair, President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 70000,
+     "verkauf_usd": 35489904
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Norrod Forrest Eugene (EVP & GM DSG), 10.000 Aktien für 5,1 Mio, $",
     "acc": "0000002488-26-000211",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000211/xslF345X06/wk-form4_1794950949.xml",
-    "dokument": "xslF345X06/wk-form4_1794950949.xml"
+    "dokument": "xslF345X06/wk-form4_1794950949.xml",
+    "details": {
+     "insider": "Norrod Forrest Eugene",
+     "rolle": "EVP & GM DSG",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 10000,
+     "verkauf_usd": 5060653
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: GRASBY PAUL DARREN (EVP & CSO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000209",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000209/xslF345X06/wk-form4_1794950650.xml",
-    "dokument": "xslF345X06/wk-form4_1794950650.xml"
+    "dokument": "xslF345X06/wk-form4_1794950650.xml",
+    "details": {
+     "insider": "GRASBY PAUL DARREN",
+     "rolle": "EVP & CSO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Papermaster Mark D (Chief Technology Officer & EVP) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000207",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000207/xslF345X06/wk-form4_1794950524.xml",
-    "dokument": "xslF345X06/wk-form4_1794950524.xml"
+    "dokument": "xslF345X06/wk-form4_1794950524.xml",
+    "details": {
+     "insider": "Papermaster Mark D",
+     "rolle": "Chief Technology Officer & EVP",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hahn Ava (SVP, GC & Corporate Secretary) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000205",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000205/xslF345X06/wk-form4_1794950405.xml",
-    "dokument": "xslF345X06/wk-form4_1794950405.xml"
+    "dokument": "xslF345X06/wk-form4_1794950405.xml",
+    "details": {
+     "insider": "Hahn Ava",
+     "rolle": "SVP, GC & Corporate Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: GUIDO PHILIP (EVP & Chief Commercial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000203",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000203/xslF345X06/wk-form4_1794950257.xml",
-    "dokument": "xslF345X06/wk-form4_1794950257.xml"
+    "dokument": "xslF345X06/wk-form4_1794950257.xml",
+    "details": {
+     "insider": "GUIDO PHILIP",
+     "rolle": "EVP & Chief Commercial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hu Jean X. (EVP, CFO and Treasurer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000201",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000201/xslF345X06/wk-form4_1794950130.xml",
-    "dokument": "xslF345X06/wk-form4_1794950130.xml"
+    "dokument": "xslF345X06/wk-form4_1794950130.xml",
+    "details": {
+     "insider": "Hu Jean X.",
+     "rolle": "EVP, CFO and Treasurer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HUYNH JACK M (SVP & GM, Computing & Graphics) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000199",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000199/xslF345X06/wk-form4_1794949930.xml",
-    "dokument": "xslF345X06/wk-form4_1794949930.xml"
+    "dokument": "xslF345X06/wk-form4_1794949930.xml",
+    "details": {
+     "insider": "HUYNH JACK M",
+     "rolle": "SVP & GM, Computing & Graphics",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Su Lisa T (Chair, President & CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000197",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000197/xslF345X06/wk-form4_1794870238.xml",
-    "dokument": "xslF345X06/wk-form4_1794870238.xml"
+    "dokument": "xslF345X06/wk-form4_1794870238.xml",
+    "details": {
+     "insider": "Su Lisa T",
+     "rolle": "Chair, President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-13",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Papermaster Mark D (Chief Technology Officer & EVP) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000002488-26-000195",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000195/xslF345X06/wk-form4_1794604681.xml",
-    "dokument": "xslF345X06/wk-form4_1794604681.xml"
+    "dokument": "xslF345X06/wk-form4_1794604681.xml",
+    "details": {
+     "insider": "Papermaster Mark D",
+     "rolle": "Chief Technology Officer & EVP",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-13",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Denzel Nora (Aufsichtsrat), 9.000 Aktien für 5,1 Mio, $",
     "acc": "0000002488-26-000193",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000193/xslF345X06/wk-form4_1794604616.xml",
-    "dokument": "xslF345X06/wk-form4_1794604616.xml"
+    "dokument": "xslF345X06/wk-form4_1794604616.xml",
+    "details": {
+     "insider": "Denzel Nora",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 9000,
+     "verkauf_usd": 5083920
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-04",
