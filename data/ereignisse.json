@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -1528,7 +1528,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -2092,7 +2092,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2152,7 +2152,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2248,7 +2248,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -2263,7 +2263,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-12T12:29:38+00:00",
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -2354,6 +2354,30 @@
      "verkauf_usd": 0
     },
     "signal": ""
+   }
+  ]
+ },
+ "sb energy": {
+  "cik": 2133037,
+  "abgerufen_am": "2026-12-12T15:29:40+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-19",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001628280-26-075026",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+    "dokument": "sbenergy-sx1a3.htm"
+   },
+   {
+    "datum": "2026-09-21",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001628280-26-062846",
+    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm",
+    "dokument": "sbenergy-sx1a2.htm"
    }
   ]
  }
