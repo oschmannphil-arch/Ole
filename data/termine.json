@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-12T14:29:34+00:00",
+ "aktualisiert": "2026-12-12T15:29:40+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -84,12 +84,12 @@
    "geschaetzt": true
   },
   {
-   "datum": "2027-06-30",
+   "datum": "2027-12-31",
    "art": "Börsengang",
-   "titel": "Börsengang erwartet: H1 2027 (spätestes Datum des Zeitraums)",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "quelle": "Meldungen",
-   "firma_key": "openai",
-   "firma": "OpenAI",
+   "firma_key": "momentive",
+   "firma": "Momentive",
    "url": "",
    "geschaetzt": true
   },
@@ -98,8 +98,8 @@
    "art": "Börsengang",
    "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "quelle": "Meldungen",
-   "firma_key": "momentive",
-   "firma": "Momentive",
+   "firma_key": "openai",
+   "firma": "OpenAI",
    "url": "",
    "geschaetzt": true
   }
@@ -132,6 +132,10 @@
   "XE": {
    "datum": "2027-03-18",
    "abgerufen_am": "2026-12-12T12:29:38+00:00"
+  },
+  "SBE": {
+   "datum": "",
+   "abgerufen_am": "2026-12-12T15:29:40+00:00"
   }
  },
  "behoerden": {

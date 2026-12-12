@@ -3541,5 +3541,172 @@
   "veroeffentlicht": "2026-12-10T11:54:15+00:00",
   "bewertet_am": "2026-12-12T12:30:51+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "23448e941de548a8",
+  "firma": "SB Energy",
+  "firma_key": "sb energy",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Nvidia investiert vor dem geplanten Börsengang weitere 1,5 Milliarden US-Dollar in Anteile von SB Energy.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
+  "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
+  "boersenkuerzel": "SBE",
+  "vergleichsfirmen": [
+   "CEG",
+   "VST",
+   "NEE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Nvidia Buying an Additional $1.5 Billion in SB Energy Shares Ahead of IPO - EnergyNow.com",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
+  "veroeffentlicht": "2026-12-11T21:56:17+00:00",
+  "bewertet_am": "2026-12-12T15:31:12+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 65,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "9e50a2edc12c1f15",
+  "firma": "ZaiNar",
+  "firma_key": "zainar",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "ZaiNar hat in einer Series-A2-Finanzierungsrunde 190 Millionen US-Dollar bei einer Bewertung von 3,5 Milliarden US-Dollar eingesammelt, um drahtlose Netzwerke als Sensoren für Physical AI zu nutzen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die Kombination aus Mobilfunkinfrastruktur und Sensorik für Physical AI adressiert einen wachsenden Markt für autonome Systeme und Robotik. Die hohe Bewertung von 3,5 Milliarden US-Dollar bereits in der Series A2 zeigt starkes Investorenvertrauen.",
+  "risiken": "Abhängigkeit von der Adaption durch große Telekommunikationsanbieter und technologische Hürden bei der Skalierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QCOM",
+   "NOK",
+   "ERIC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.5,
+  "finanzierung_mio_usd": 190.0,
+  "quelle": "google_news",
+  "titel": "ZaiNar Raises $190M at $3.5B Valuation to Turn Wireless Networks Into Sensors for Physical AI - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfX3NWNDAxU0ZEMk1xMDBBb1AwSC1DaFZpN3M5YXRSel83VkMwNFRkcW9HQWtIRXZ3cGdJWG9IVFBVaHVNRElUeEZfbmZjZWlPNFBV?oc=5",
+  "veroeffentlicht": "2026-12-11T21:50:11+00:00",
+  "bewertet_am": "2026-12-12T15:31:12+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a5698ca5299d0ffd",
+  "firma": "Nscale",
+  "firma_key": "nscale",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Nscale verschiebt ein US-Projekt für ein KI-Rechenzentrum aufgrund einer Finanzierungslücke.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 3,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Obwohl der Markt für KI-Rechenzentren stark wächst, zeigt die Projektverzögerung wegen fehlender Finanzierung erhebliche operative und finanzielle Schwächen. Nscale steht unter Druck, im kapitalintensiven Wettbewerb mit Hyperscalern mitzuhalten.",
+  "risiken": "Anhaltende Finanzierungsprobleme könnten zu weiteren Projektabbrüchen und dem Verlust potenzieller Großkunden führen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nscale delays US AI data center project due to funding shortfall - IDNFinancials",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUUsxYmQwMkgzdWdHQm9pX0tLX3lJMUhGSGo5My0yU1JHb2xBWjMtTks0bzloOEdZeTBJSGw4X1BGMU9VUTJYYmZtUGZRX1RTd3FoQWZvNHZkaU5kWkZyWExwLU16U0VwMnpMV1kyTC1UNFBfSmdDVzR0YVBXeWtneDBVSnlNemZ0VjZwd2FHYWdVV0ZGRUdlTWVRdzFhbWZ2WlhkSm5tOUU?oc=5",
+  "veroeffentlicht": "2026-12-12T12:00:00+00:00",
+  "bewertet_am": "2026-12-12T15:31:12+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ac5867a87c51399a",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Medienberichte spekulieren darüber, dass OpenAI im Jahr 2027 den größten Börsengang des Jahres vollziehen könnte.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist eines der führenden KI-Unternehmen weltweit und prägt die gesamte Branche. Ein möglicher Börsengang im Jahr 2027 wird von Marktbeobachtern nach den jüngsten großen Tech-IPOs intensiv diskutiert.",
+  "risiken": "Enorme Rechenzentrums- und Trainingskosten sowie intensiver Wettbewerb durch andere KI-Labore und Open-Source-Modelle.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSGtlZ3Qxa3pLcnNoYjZCVWs2UEo2VzFTdFMzVU9KQXg3LW9UNURIeEIyVWdaZUwwWDkxUEtxQ3B2TjI0VU9FOUV5ZldmYVhweVlYTnlGeDRXWThBTXBXelRqempNWEdoUWhjTGc0SERqRHBvS2tuUzZYWkNtWmtiV2VodTZGUEhWT3NKb1M4RjdZTU9rc1BnZlVwczJpZzhiX0tPZWFpSXBQckZlc2x3Ng?oc=5",
+  "veroeffentlicht": "2026-12-12T13:31:00+00:00",
+  "bewertet_am": "2026-12-12T15:31:12+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
