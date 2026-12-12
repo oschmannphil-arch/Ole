@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -1465,10 +1465,19 @@
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Norrod Forrest Eugene (EVP & GM DSG), 17.262 Aktien für 9,3 Mio, $",
     "acc": "0000002488-26-000184",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000184/xslF345X06/wk-form4_1792441001.xml",
-    "dokument": "xslF345X06/wk-form4_1792441001.xml"
+    "dokument": "xslF345X06/wk-form4_1792441001.xml",
+    "details": {
+     "insider": "Norrod Forrest Eugene",
+     "rolle": "EVP & GM DSG",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 17262,
+     "verkauf_usd": 9333585
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-28",
@@ -1483,43 +1492,79 @@
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Norrod Forrest Eugene (EVP & GM DSG), 17.261 Aktien für 8,7 Mio, $",
     "acc": "0000002488-26-000180",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000180/xslF345X06/wk-form4_1789676486.xml",
-    "dokument": "xslF345X06/wk-form4_1789676486.xml"
+    "dokument": "xslF345X06/wk-form4_1789676486.xml",
+    "details": {
+     "insider": "Norrod Forrest Eugene",
+     "rolle": "EVP & GM DSG",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 17261,
+     "verkauf_usd": 8683156
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-14",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Su Lisa T (Chair, President & CEO, Aufsichtsrat), 95.000 Aktien für 48,1 Mio, $",
     "acc": "0000002488-26-000178",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000178/xslF345X06/wk-form4_1789417189.xml",
-    "dokument": "xslF345X06/wk-form4_1789417189.xml"
+    "dokument": "xslF345X06/wk-form4_1789417189.xml",
+    "details": {
+     "insider": "Su Lisa T",
+     "rolle": "Chair, President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 95000,
+     "verkauf_usd": 48145666
+    },
+    "signal": "verkauf"
    }
   ]
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Smith Maria (EVP, Chief  Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000129",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Smith Maria",
+     "rolle": "EVP, Chief  Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: RUSCKOWSKI STEPHEN H (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000127",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000127/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "RUSCKOWSKI STEPHEN H",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-20",
@@ -1570,91 +1615,181 @@
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Smith Maria (EVP, Chief  Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000125",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000125/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Smith Maria",
+     "rolle": "EVP, Chief  Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000123",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000123/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HENLEY JEFFREY",
+     "rolle": "Vice Chairman, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: CATZ SAFRA (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000121",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000121/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "CATZ SAFRA",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000119",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000119/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Levey Stuart",
+     "rolle": "EVP, Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Sicilia Michael D. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000117",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000117/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Sicilia Michael D.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Smith Maria (EVP, Chief  Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000116",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000116/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Smith Maria",
+     "rolle": "EVP, Chief  Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Maxson Hilary B (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000113",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000113/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Maxson Hilary B",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Magouyrk Clayton M. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000111",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000111/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Magouyrk Clayton M.",
+     "rolle": "Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000109",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000109/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Levey Stuart",
+     "rolle": "EVP, Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hura Mark (Pres., Global Field Operations) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000107",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000107/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Hura Mark",
+     "rolle": "Pres., Global Field Operations",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
@@ -1813,7 +1948,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -1855,7 +1990,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-11T22:55:39+00:00",
+  "abgerufen_am": "2026-12-12T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
