@@ -2065,10 +2065,19 @@
     "datum": "2026-09-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001341439-26-000079",
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000079/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HENLEY JEFFREY",
+     "rolle": "Vice Chairman, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-14",
@@ -2089,19 +2098,37 @@
     "datum": "2026-11-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: TAN LIP BU (CEO, Aufsichtsrat), 150.000 Aktien für 9,7 Mio, $",
     "acc": "0000050863-26-000195",
     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000195/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "TAN LIP BU",
+     "rolle": "CEO, Aufsichtsrat",
+     "kauf_stueck": 150000,
+     "kauf_usd": 9709680,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
    },
    {
     "datum": "2026-11-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Chandrasekaran Nagasubramaniyan (EVP, CT & Ops Off, GM Foundry) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000050863-26-000194",
     "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000194/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Chandrasekaran Nagasubramaniyan",
+     "rolle": "EVP, CT & Ops Off, GM Foundry",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-30",
@@ -2167,28 +2194,55 @@
     "datum": "2026-10-05",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hamady Robert Ramsey (Chief Financial Officer), 20.000 Aktien für 157.800 $",
     "acc": "0001922054-26-000009",
     "url": "https://www.sec.gov/Archives/edgar/data/1822966/000192205426000009/xslF345X06/wk-form4_1791230618.xml",
-    "dokument": "xslF345X06/wk-form4_1791230618.xml"
+    "dokument": "xslF345X06/wk-form4_1791230618.xml",
+    "details": {
+     "insider": "Hamady Robert Ramsey",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 20000,
+     "verkauf_usd": 157800
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: BOECKMANN ALAN L (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001194751-26-000006",
     "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119475126000006/xslF345X06/wk-form4_1790971958.xml",
-    "dokument": "xslF345X06/wk-form4_1790971958.xml"
+    "dokument": "xslF345X06/wk-form4_1790971958.xml",
+    "details": {
+     "insider": "BOECKMANN ALAN L",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: KRESA KENT (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001197571-26-000002",
     "url": "https://www.sec.gov/Archives/edgar/data/1822966/000119757126000002/xslF345X06/wk-form4_1790971909.xml",
-    "dokument": "xslF345X06/wk-form4_1790971909.xml"
+    "dokument": "xslF345X06/wk-form4_1790971909.xml",
+    "details": {
+     "insider": "KRESA KENT",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  }
