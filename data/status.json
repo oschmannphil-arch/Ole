@@ -1,39 +1,39 @@
 {
- "letzter_lauf": "2026-12-13T19:29:37+00:00",
- "ende": "2026-12-13T19:30:13+00:00",
+ "letzter_lauf": "2026-12-13T21:29:35+00:00",
+ "ende": "2026-12-13T21:30:21+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 5,
+ "neue_meldungen": 14,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 5,
- "neue_bewertungen": 0,
+ "verarbeitet": 14,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-13",
   "anfragen": {
-   "gemini-4-hydrogen": 7
+   "gemini-4-hydrogen": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-13T19:30+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0
  },
- "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 30,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.9,
+  "firmen_mit_analyse_pflicht": 31,
+  "ohne_analyse": [
+   "nord quantique"
+  ],
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,7 +53,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 11,
   "firmen": 12
  },
  "termine": {
@@ -85,7 +85,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 186,
+   "anzahl": 175,
    "fehler": ""
   },
   {
