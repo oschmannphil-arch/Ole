@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-13T01:29:29+00:00",
- "ende": "2026-12-13T01:30:12+00:00",
+ "letzter_lauf": "2026-12-13T02:29:44+00:00",
+ "ende": "2026-12-13T02:30:27+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 0,
+ "neue_meldungen": 19,
+ "uebersprungen": 3,
  "verarbeitet": 0,
- "offen": 7,
+ "offen": 19,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -19,21 +19,19 @@
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-13T01:35+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 28,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 13.0,
+  "aelteste_analyse_stunden": 14.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,7 +51,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 10,
   "firmen": 10
  },
  "termine": {
@@ -85,7 +83,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 270,
+   "anzahl": 269,
    "fehler": ""
   },
   {
