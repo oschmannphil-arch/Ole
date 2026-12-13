@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-13T18:29:31+00:00",
- "ende": "2026-12-13T18:30:53+00:00",
+ "letzter_lauf": "2026-12-13T19:29:37+00:00",
+ "ende": "2026-12-13T19:30:13+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 23,
- "uebersprungen": 3,
- "verarbeitet": 23,
- "offen": 0,
- "neue_bewertungen": 4,
+ "neue_meldungen": 5,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std."
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
- ],
- "ki_anfragen": 3,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-13",
   "anfragen": {
@@ -32,12 +28,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 30,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.9,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,7 +53,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 11,
+  "abgerufen": 1,
   "firmen": 12
  },
  "termine": {
@@ -65,7 +61,7 @@
   "fehler": "",
   "eintraege": 12
  },
- "analysen": 2,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -89,7 +85,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 189,
+   "anzahl": 186,
    "fehler": ""
   },
   {
