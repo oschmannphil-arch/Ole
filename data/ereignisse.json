@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -1528,7 +1528,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -2092,7 +2092,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2152,7 +2152,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2248,7 +2248,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -2263,7 +2263,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -2359,7 +2359,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-13T14:29:40+00:00",
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -3074,6 +3074,255 @@
     "acc": "0001628280-26-062362",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026062362/crwvfilingfees091526.htm",
     "dokument": "crwvfilingfees091526.htm"
+   }
+  ]
+ },
+ "usa rare earth": {
+  "cik": 1970622,
+  "abgerufen_am": "2026-12-13T18:29:31+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Bushi David Michael (SVP, Head of Downstream), 1.295 Aktien für 10.341 $",
+    "acc": "0002163509-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000216350926000005/xslF345X06/wk-form4_1796332442.xml",
+    "dokument": "xslF345X06/wk-form4_1796332442.xml",
+    "details": {
+     "insider": "Bushi David Michael",
+     "rolle": "SVP, Head of Downstream",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1295,
+     "verkauf_usd": 10341
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: BLITZER MICHAEL (Aufsichtsrat), 450.000 Aktien für 3,0 Mio, $",
+    "acc": "0001458423-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000012/xslF345X06/wk-form4_1795051595.xml",
+    "dokument": "xslF345X06/wk-form4_1795051595.xml",
+    "details": {
+     "insider": "BLITZER MICHAEL",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 450000,
+     "kauf_usd": 2996645,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Trabuco Carolyn (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001897745-26-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000189774526000017/xslF345X06/wk-form4_1794521821.xml",
+    "dokument": "xslF345X06/wk-form4_1794521821.xml",
+    "details": {
+     "insider": "Trabuco Carolyn",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Steele William Robert Jr (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002060188-26-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000206018826000009/xslF345X06/wk-form4_1794521816.xml",
+    "dokument": "xslF345X06/wk-form4_1794521816.xml",
+    "details": {
+     "insider": "Steele William Robert Jr",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: SCHWETHELM OTTO C (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001236682-26-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000123668226000009/xslF345X06/wk-form4_1794521810.xml",
+    "dokument": "xslF345X06/wk-form4_1794521810.xml",
+    "details": {
+     "insider": "SCHWETHELM OTTO C",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: BLITZER MICHAEL (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001458423-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000008/xslF345X06/wk-form4_1794521802.xml",
+    "dokument": "xslF345X06/wk-form4_1794521802.xml",
+    "details": {
+     "insider": "BLITZER MICHAEL",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Senft Michael F (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001544115-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000154411526000010/xslF345X06/wk-form4_1794521796.xml",
+    "dokument": "xslF345X06/wk-form4_1794521796.xml",
+    "details": {
+     "insider": "Senft Michael F",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001970622-26-000072",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000072/usar-20260930.htm",
+    "dokument": "usar-20260930.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0000093751-26-000737",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000009375126000737/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001970622-26-000066",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000197062226000066/usar-20261109.htm",
+    "dokument": "usar-20261109.htm"
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Moraitis Thrasyvoulos (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001918084-26-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000191808426000009/xslF345X06/wk-form4_1791247712.xml",
+    "dokument": "xslF345X06/wk-form4_1791247712.xml",
+    "details": {
+     "insider": "Moraitis Thrasyvoulos",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Humpton Barbara (Former Chief Executive Officer), 88.391 Aktien für 1,2 Mio, $",
+    "acc": "0001790041-26-000003",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000179004126000003/xslF345X06/wk-form4_1791247706.xml",
+    "dokument": "xslF345X06/wk-form4_1791247706.xml",
+    "details": {
+     "insider": "Humpton Barbara",
+     "rolle": "Former Chief Executive Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 88391,
+     "verkauf_usd": 1215376
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Jacob Valerie (Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002119900-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000211990026000008/xslF345X06/wk-form4_1791247701.xml",
+    "dokument": "xslF345X06/wk-form4_1791247701.xml",
+    "details": {
+     "insider": "Jacob Valerie",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Caulfield Thomas (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001342570-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000134257026000012/xslF345X06/wk-form4_1791247695.xml",
+    "dokument": "xslF345X06/wk-form4_1791247695.xml",
+    "details": {
+     "insider": "Caulfield Thomas",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-01",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001213900-26-105454",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026105454/ea0307183-8k_usarare.htm",
+    "dokument": "ea0307183-8k_usarare.htm"
+   },
+   {
+    "datum": "2026-09-15",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001213900-26-100190",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026100190/ea0305526-8k_usarare.htm",
+    "dokument": "ea0305526-8k_usarare.htm"
    }
   ]
  }

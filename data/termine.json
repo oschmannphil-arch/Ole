@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T17:29:37+00:00",
+ "aktualisiert": "2026-12-13T18:29:31+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -71,6 +71,16 @@
    "firma_key": "x energy",
    "firma": "X-energy",
    "url": "https://finance.yahoo.com/quote/XE",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-03-29",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (USAR)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "usa rare earth",
+   "firma": "USA Rare Earth",
+   "url": "https://finance.yahoo.com/quote/USAR",
    "geschaetzt": false
   },
   {
@@ -150,6 +160,10 @@
   "CRWV": {
    "datum": "2027-02-25",
    "abgerufen_am": "2026-12-13T12:29:35+00:00"
+  },
+  "USAR": {
+   "datum": "2027-03-29",
+   "abgerufen_am": "2026-12-13T18:29:31+00:00"
   }
  },
  "behoerden": {
