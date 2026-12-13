@@ -4935,5 +4935,125 @@
   "veroeffentlicht": "2026-12-13T01:09:04+00:00",
   "bewertet_am": "2026-12-13T12:30:17+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "10daa7c67e7c3725",
+  "firma": "TerraWave Energy",
+  "firma_key": "terrawave energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "TerraWave Energy hat 22 Millionen US-Dollar eingesammelt, um Laserbohrtechnologie für tiefe Geothermie zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Tiefe Geothermie gewinnt als grundlastfähige, saubere Energiequelle für den steigenden Strombedarf von Rechenzentren an Bedeutung. Die Laserbohrtechnik könnte die Erschließungskosten senken, befindet sich aber noch in einer frühen Phase.",
+  "risiken": "Hohe technische Hürden bei Laserbohrungen im tiefen Gestein, hoher Kapitalbedarf für die Skalierung und lange Entwicklungszyklen im Energiesektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ORA",
+   "SLB",
+   "BKR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 22.0,
+  "quelle": "google_news",
+  "titel": "TerraWave Energy Raises $22 Million To Develop Laser Drilling Technology For Deep Geothermal Power - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlgxQU1vdTNVVWR2S3ZfY0ZlbXFacFdCc1hxbWcyUkJ6Tl82SE5NaEdISm5jUzB5MUY3MWtERDRaVW8zQmFzcVdOWWtOOGpEQ2ZqODVUT053ZkduMjctSXRPcENQSUVlMlVsdmxnRG1hQ1FZOE5PT3BacnhIM3hGSzZoVzBjRTByZkk5cUNtME53RlM2SkhrZnhCeWtGMEVOMTF5YWRlYjN1UEdBbWFJRUlhWUNhWnMt?oc=5",
+  "veroeffentlicht": "2026-12-13T13:01:39+00:00",
+  "bewertet_am": "2026-12-13T15:30:37+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dacdb753a2f6d786",
+  "firma": "New Lantern",
+  "firma_key": "new lantern",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Radiologie-KI-Startup New Lantern hat eine Series-B-Finanzierungsrunde über 55 Millionen US-Dollar unter Führung von Bessemer abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Mit Bessemer Venture Partners als Lead-Investor und einer Series B über 55 Millionen US-Dollar zeigt New Lantern solides Wachstum im Bereich medizinischer KI-Anwendungen. Der Markt für KI-gestützte Diagnostik wächst stetig.",
+  "risiken": "Strenge regulatorische Zulassungsprozesse im Gesundheitswesen, starker Wettbewerb und langsame Adaptionszyklen in Krankenhäusern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TEM",
+   "RXRX",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 55.0,
+  "quelle": "google_news",
+  "titel": "Radiology AI Startup New Lantern Raises $55M Series B Led by Bessemer - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5",
+  "veroeffentlicht": "2026-12-13T02:15:50+00:00",
+  "bewertet_am": "2026-12-13T15:30:37+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "75bc186bd58964f2",
+  "firma": "Formal",
+  "firma_key": "formal",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Cybersicherheits-Startup Formal hat eine Series-A-Finanzierungsrunde über 35 Millionen US-Dollar unter Führung von Andreessen Horowitz (a16z) abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Cybersicherheit für KI-Systeme und Dateninfrastrukturen wird mit zunehmender Verbreitung von KI-Anwendungen unverzichtbar. Die Beteiligung von a16z unterstreicht das Vertrauen in das Team und das Marktpotenzial.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Cybersicherheitskonzerne und zahlreiche junge Startups sowie frühe Unternehmensphase (Series A).",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "ZS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 35.0,
+  "quelle": "google_news",
+  "titel": "AI cybersecurity startup Formal completes $35 million Series A round led by a16z - KuCoin",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUzlwbWJvbE40NGYzTXBvZEJUSGxCNjdyUFN5NDNSaEtYNWN5SWxLRzZXSXhVdERnRktnYVJ1MmktT1hpMEVKZGRTb1ppTWZrclhGalJnUXN5eVFyWHNYZnM3b0FvdjhhZnBGclp0VkxTRE9jdDJjdnFRNldqUDNBeFpROEtlekQ0enBIVFpXcDZrM0lUMHNnSnE4SkFDR1RV?oc=5",
+  "veroeffentlicht": "2026-12-12T12:17:04+00:00",
+  "bewertet_am": "2026-12-13T15:30:37+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
