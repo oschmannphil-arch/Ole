@@ -4849,5 +4849,91 @@
   "veroeffentlicht": "2026-12-12T11:15:32+00:00",
   "bewertet_am": "2026-12-13T09:30:27+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c20ad3dffe25e8a1",
+  "firma": "CoreWeave",
+  "firma_key": "coreweave",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "CoreWeave hat sich zusätzliche Finanzmittel in Höhe von 9 Billionen Won gesichert, um den Ausbau seines Geschäfts mit KI-Infrastruktur weiter voranzutreiben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "CoreWeave zählt zu den wichtigsten spezialisierten Anbietern für KI-Rechenleistung und profitiert direkt vom massiven Ausbau der KI-Infrastruktur. Die enorme neue Finanzierung unterstreicht den hohen Kapitalbedarf, aber auch das große Vertrauen der Geldgeber in das Geschäftsmodell.",
+  "risiken": "Das Geschäft ist extrem kapitalintensiv und stark von der anhaltenden Nachfrage nach GPU-Rechenleistung sowie der Verfügbarkeit von Strom und Chips abhängig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NBIS",
+   "IREN",
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "CoreWeave secures 9 trillion won in additional funding to support AI infrastructure business - 재경일보",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51NlNfYlVXcXJ2VjhjZHg0ck9fQ01zRVdCVG5xeHlBdTk2b2NqZkYyOWlUa002WDBPUFJjR0lRVkx1TU5rR2QwaGRsdDEwdDNpRlV3TVZWN2FvaFRCT0x4eUhB?oc=5",
+  "veroeffentlicht": "2026-12-12T03:55:06+00:00",
+  "bewertet_am": "2026-12-13T12:30:17+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "56faa7502169b454",
+  "firma": "Ceres",
+  "firma_key": "ceres",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Halbleiter-Startup OptiCore benennt sich in Ceres um und hat 65 Millionen US-Dollar für die Entwicklung photonischer Rechenchips eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Photonische Rechenchips gelten als vielversprechender Ansatz, um Energieverbrauch und Bandbreitenengpässe bei KI-Rechenzentren zu lösen. Mit 65 Millionen US-Dollar erhält Ceres substanzielles Kapital für die Weiterentwicklung dieser Schlüsseltechnologie.",
+  "risiken": "Photonisches Computing ist technisch anspruchsvoll und steht in hartem Wettbewerb mit etablierten Silizium-Lösungen von Marktführern; die Kommerzialisierung kann lange dauern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AVGO",
+   "COHR",
+   "LITE"
+  ],
+  "aliase": [
+   "OptiCore"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 65.0,
+  "quelle": "google_news",
+  "titel": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips - EE Times",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRi1jMWFLcklKeVZDQ3NlQ041b09IeW9YcXdLX01SZ29RZG5VamtBSjZzTWxBcktwVmVyZEp1bnVuSjN3MzZiZTQ5NVlEUElTM05DVzhYQkxSNWxmbFlXSGtSRzlwTW5IRkhrcWJseDBCNTRrdVhwT0YxN0RGNzI2MmtaeXVVRklwR3RvYU1hMEFxUUU?oc=5",
+  "veroeffentlicht": "2026-12-13T01:09:04+00:00",
+  "bewertet_am": "2026-12-13T12:30:17+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

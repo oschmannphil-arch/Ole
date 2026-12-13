@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-13T11:29:36+00:00",
+ "aktualisiert": "2026-12-13T12:29:35+00:00",
  "eintraege": [
   {
    "datum": "2026-12-14",
@@ -41,6 +41,16 @@
    "firma_key": "globalfoundries",
    "firma": "GlobalFoundries",
    "url": "https://finance.yahoo.com/quote/GFS",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-25",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (CRWV)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "coreweave",
+   "firma": "CoreWeave",
+   "url": "https://finance.yahoo.com/quote/CRWV",
    "geschaetzt": false
   },
   {
@@ -136,6 +146,10 @@
   "SBE": {
    "datum": "",
    "abgerufen_am": "2026-12-12T15:29:40+00:00"
+  },
+  "CRWV": {
+   "datum": "2027-02-25",
+   "abgerufen_am": "2026-12-13T12:29:35+00:00"
   }
  },
  "behoerden": {

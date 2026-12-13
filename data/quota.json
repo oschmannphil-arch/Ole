@@ -1,12 +1,14 @@
 {
  "tag": "2026-12-13",
  "anfragen": {
-  "gemini-4-hydrogen": 1
+  "gemini-4-hydrogen": 4
  },
  "limits": {
   "gemini-4-hydrogen": 20
  },
- "gesperrt": {},
+ "gesperrt": {
+  "google-suche": "2026-12-13T13:30+00:00"
+ },
  "nachholen": {
   "analyse": false,
   "bewertung": false
