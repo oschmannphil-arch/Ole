@@ -2710,136 +2710,271 @@
     "datum": "2026-10-22",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: HUTCHINS GLENN H (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001769628-26-000450",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000450/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HUTCHINS GLENN H",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-14",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 22.579 Aktien für 1,8 Mio, $",
     "acc": "0001769628-26-000449",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000449/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 22579,
+     "verkauf_usd": 1809260
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-14",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Jones Jonathan (Chief Revenue Officer), 37.380 Aktien für 2,9 Mio, $",
     "acc": "0001769628-26-000448",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000448/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Jones Jonathan",
+     "rolle": "Chief Revenue Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 37380,
+     "verkauf_usd": 2940519
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-08",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Boone Karen (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001769628-26-000447",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000447/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Boone Karen",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-08",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 3 Aktien für 266 $",
     "acc": "0001769628-26-000446",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000446/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 3,
+     "verkauf_usd": 266
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Venturo Brian M (Chief Strategy Officer, Aufsichtsrat), 65.616 Aktien für 5,8 Mio, $",
     "acc": "0001769628-26-000445",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000445/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Venturo Brian M",
+     "rolle": "Chief Strategy Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 65616,
+     "verkauf_usd": 5753867
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: McVeety Kristen J (GC and Secretary), 5 Aktien für 438 $",
     "acc": "0001769628-26-000444",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000444/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "McVeety Kristen J",
+     "rolle": "GC and Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5,
+     "verkauf_usd": 438
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: McBee Brannin (Chief Development Officer), 56.531 Aktien für 5,0 Mio, $",
     "acc": "0001769628-26-000443",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000443/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "McBee Brannin",
+     "rolle": "Chief Development Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 56531,
+     "verkauf_usd": 4957203
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Jain Sachin (Chief Operating Officer), 4 Aktien für 351 $",
     "acc": "0001769628-26-000442",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000442/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Jain Sachin",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 4,
+     "verkauf_usd": 351
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 78.552 Aktien für 6,9 Mio, $",
     "acc": "0001769628-26-000441",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000441/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Intrator Michael N",
+     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 78552,
+     "verkauf_usd": 6888225
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Goldberg Chen (EVP, Product & Engineering), 5 Aktien für 438 $",
     "acc": "0001769628-26-000440",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000440/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Goldberg Chen",
+     "rolle": "EVP, Product & Engineering",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5,
+     "verkauf_usd": 438
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Baker Jeff (Principal Accounting Officer), 5 Aktien für 438 $",
     "acc": "0001769628-26-000439",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000439/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Baker Jeff",
+     "rolle": "Principal Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5,
+     "verkauf_usd": 438
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 5 Aktien für 438 $",
     "acc": "0001769628-26-000438",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000438/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5,
+     "verkauf_usd": 438
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 307.692 Aktien für 26,7 Mio, $",
     "acc": "0001769628-26-000437",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000437/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Intrator Michael N",
+     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 307692,
+     "verkauf_usd": 26661770
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-24",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 307.692 Aktien für 26,7 Mio, $",
     "acc": "0001769628-26-000435",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000435/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Intrator Michael N",
+     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 307692,
+     "verkauf_usd": 26713370
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-24",
