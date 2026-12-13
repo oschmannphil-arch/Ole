@@ -1,19 +1,21 @@
 {
- "letzter_lauf": "2026-12-13T08:29:42+00:00",
- "ende": "2026-12-13T08:31:53+00:00",
+ "letzter_lauf": "2026-12-13T09:29:32+00:00",
+ "ende": "2026-12-13T09:30:27+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
+ "neue_meldungen": 23,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 11,
- "neue_bewertungen": 0,
+ "verarbeitet": 23,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-13",
-  "anfragen": {},
+  "anfragen": {
+   "gemini-4-hydrogen": 1
+  },
   "limits": {
    "gemini-4-hydrogen": 20
   },
@@ -21,14 +23,18 @@
   "nachholen": {
    "analyse": false,
    "bewertung": false
-  }
+  },
+  "bewertung_fehler": 0
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 26,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.0,
+  "firmen_mit_analyse_pflicht": 28,
+  "ohne_analyse": [
+   "overland",
+   "rebellions"
+  ],
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -79,9 +85,9 @@
   },
   {
    "name": "google_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
+   "ok": true,
+   "anzahl": 242,
+   "fehler": ""
   },
   {
    "name": "startup_news",
