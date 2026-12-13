@@ -1,37 +1,43 @@
 {
- "letzter_lauf": "2026-12-12T23:29:39+00:00",
- "ende": "2026-12-12T23:30:15+00:00",
+ "letzter_lauf": "2026-12-13T00:29:37+00:00",
+ "ende": "2026-12-13T00:36:48+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
+ "neue_meldungen": 21,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "verarbeitet": 21,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std."
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-12",
   "anfragen": {
-   "gemini-4-hydrogen": 9
+   "gemini-4-hydrogen": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-13T01:35+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0
  },
- "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 28,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 12.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -52,14 +58,14 @@
   "ok": true,
   "fehler": "",
   "abgerufen": 0,
-  "firmen": 11
+  "firmen": 10
  },
  "termine": {
   "ok": true,
   "fehler": "",
   "eintraege": 10
  },
- "analysen": 0,
+ "analysen": 4,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -83,7 +89,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 272,
+   "anzahl": 274,
    "fehler": ""
   },
   {
@@ -101,7 +107,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 7,
+   "anzahl": 6,
    "fehler": ""
   },
   {
