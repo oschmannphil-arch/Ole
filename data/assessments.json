@@ -5055,5 +5055,168 @@
   "veroeffentlicht": "2026-12-12T12:17:04+00:00",
   "bewertet_am": "2026-12-13T15:30:37+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e57c430b7670800f",
+  "firma": "Kairos Materials",
+  "firma_key": "kairos materials",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Kairos Materials hat in einer Pre-A-Finanzierungsrunde fast 100 Mio. US-Dollar eingesammelt, um seine KI-gestützte Materialforschung zu skalieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Pre-A-Runde von fast 100 Mio. US-Dollar ist außergewöhnlich groß und deutet auf hohes Investorenvertrauen in die KI-gestützte Materialentwicklung hin. Da keine weiteren Details zu Gründern, Umsatz oder spezifischen Patenten vorliegen, bleibt die Einschätzung konservativ.",
+  "risiken": "Lange Entwicklungs- und Kommerzialisierungszyklen in der Materialwissenschaft sowie starker Wettbewerb durch etablierte Chemie- und Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SDGR",
+   "RXRX",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Kairos Materials raises nearly $100M Pre-A to scale AI-driven materials discovery - news.lavx.hu",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUEyWHExWUVrTmVEWVVod0dQLTVheVZRLUxwUnlaWnE5aFI1YWZGcUd5VEFpdG0zNzFDN1BFTzk5Z09jMkRHQ1dPTG9ndFFDcmE0SllJejFkVjVreTM4NFI2anRya2w4eFZLSHpfcDJRVkJPbEhER2tkaUJiMWhmVl9VT1JSUGwxYkhtYzJ0Szh2dlpZSXFfaDg5S1ZMY2JScjJlTlNfcFFDUV9JNHc?oc=5",
+  "veroeffentlicht": "2026-12-13T13:10:45+00:00",
+  "bewertet_am": "2026-12-13T18:30:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "90e0d90e1bd55c1e",
+  "firma": "LatentWorlds",
+  "firma_key": "latentworlds",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LatentWorlds hat eine Seed-Finanzierungsrunde über 31 Mio. US-Dollar abgeschlossen, um Dateninfrastruktur für Physical AI zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 1
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Physical AI (Robotik und KI in der physischen Welt) ist ein stark wachsender Sektor mit hohem Bedarf an spezialisierter Dateninfrastruktur. Die vergleichsweise große Seed-Runde von 31 Mio. US-Dollar unterstreicht das Marktpotenzial, auch wenn Details zu Team und Kunden fehlen.",
+  "risiken": "Frühe Unternehmensphase (Seed), technologische Unsicherheit und mögliche Konkurrenz durch große KI-Plattformanbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 31.0,
+  "quelle": "google_news",
+  "titel": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5",
+  "veroeffentlicht": "2026-12-13T11:43:02+00:00",
+  "bewertet_am": "2026-12-13T18:30:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "daeeffe261f78a6a",
+  "firma": "USA Rare Earth",
+  "firma_key": "usa rare earth",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Eine geplante staatliche Beteiligung der Trump-Regierung in Höhe von 1,6 Mrd. US-Dollar an USA Rare Earth steht im Fokus von US-Gesetzgebern.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Seltene Erden sind essenziell für Energietechnologie, Halbleiter und Verteidigung, was strategisches Staatsinteresse erklärt. Eine 1,6 Mrd. US-Dollar schwere Beteiligung wäre ein massiver Wachstumstreiber, unterliegt jedoch politischer Prüfung.",
+  "risiken": "Politischer Widerstand im US-Kongress könnte die staatliche Beteiligung verzögern oder verhindern; zudem bestehen operative Risiken im Rohstoffabbau.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MP",
+   "LAC",
+   "ALB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1600.0,
+  "quelle": "google_news",
+  "titel": "Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One - TIKR.com",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRWtYRTJFc2p2ZFhfYm8tYUFtV1lGTnVMRkJuOXlqbnJJMm5BSjJnMVNacU13TWtvTlpfMlhzZDN2RTFwWmRqaFZ6bmd1THNEMERVUjNBbWZMb1J0YXpTWUFTb0hOTXBUNjdjWVE0OHZLUVljZHpfdUlZbjdTSnJCbmNqVkdXc2d6WWVnQkdPSVhCZjFKZm1SYUtwRG1qd1hLaHJBZkRMRDNDNDgwal90X3lLQkJ3X1BiejQxWHFCSmI4S3pNdXZTLXVlQXpjWHBCSC1UYWZtZ0RBVUdBVktlYUtMZw?oc=5",
+  "veroeffentlicht": "2026-12-13T17:41:05+00:00",
+  "bewertet_am": "2026-12-13T18:30:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4a979a4c368b00c3",
+  "firma": "Beebop",
+  "firma_key": "beebop",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Beebop hat 20 Mio. US-Dollar eingesammelt, um Technologien für mehr Flexibilität in Stromnetzen zu skalieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Der steigende Strombedarf durch Rechenzentren und erneuerbare Energien macht Netzflexibilität zu einem zentralen Engpass. Die Finanzierung von 20 Mio. US-Dollar ermöglicht die Skalierung, wobei genauere Angaben zu Technologie und Kunden fehlen.",
+  "risiken": "Starke Regulierung im Energiesektor, lange Verkaufszyklen bei Netzbetreibern und Wettbewerb durch etablierte Energietechnik-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FLNC",
+   "STEM",
+   "ENPH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 20.0,
+  "quelle": "google_news",
+  "titel": "Beebop Raises $20M to Scale Grid Flexibility - Briefs Finance",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaXkzTWNkNHBpT3JybndUZUVsNEZTZ3pZSFRjZGVrdUZDU2tocWRzeU8xOTViUDJUU05PMFR0NVlsVHpZSTNISGttSjI5aWZPVElFb25qSzQtVS1Ec3VLN0hZeVBvdUN0b3A3SkRXVXdCVWZZaDFiQUF2REtKLXhXWEIzWHhxVHg3d0NRSTNNYw?oc=5",
+  "veroeffentlicht": "2026-12-13T16:30:00+00:00",
+  "bewertet_am": "2026-12-13T18:30:16+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
