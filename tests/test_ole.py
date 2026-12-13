@@ -483,3 +483,19 @@ def test_model_day_quota_during_search_switches_model_not_search():
     assert calls == [("m1", "suche"), ("m2", "suche"), ("m2", "analyse")]
     assert an.quota.blocked("m1") and not an.quota.blocked(qmod.SUCHE)
     assert "börsennotiert" in out[0]["faktencheck"]
+
+
+def test_rating_gives_up_smallest_batch_after_repeated_failures(tmp_path):
+    from datetime import datetime, timezone
+    from ole.quota import QuotaBook, quota_day
+
+    class Broken:  # heute schon viermal gescheitert, Paket ist am kleinsten
+        quota = QuotaBook({"tag": quota_day(datetime.now(timezone.utc)), "bewertung_fehler": 4})
+
+        def analyze(self, batch):
+            raise ValueError("kaputtes JSON")
+
+    st = Store(tmp_path)
+    cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=150), analysis=dict(CFG["analysis"], enabled=False))
+    status = main.run(cfg, st, Broken(), results=_results(25), sleep=lambda s: None, force=True)
+    assert "übersprungen" in status["hinweis"] and len(st.seen) == 10 and Broken.quota.data["bewertung_fehler"] == 0

@@ -337,7 +337,7 @@ function reloadIfOutdated() {
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "";
 const fmtDate = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleString("de-DE", {dateStyle: "medium", timeStyle: "short"}); };
-const fmtDay = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleDateString("de-DE", {dateStyle: "medium"}); };
+const fmtDay = (iso) => { const d = new Date(/^\d{4}-\d{2}-\d{2}$/.test(iso || "") ? iso + "T12:00:00" : iso); return isNaN(d) ? "" : d.toLocaleDateString("de-DE", {dateStyle: "medium"}); };
 function ago(iso) {
   const t = new Date(iso).getTime();
   if (isNaN(t)) return "";
@@ -1131,7 +1131,7 @@ function firmFilingsHtml(key) {
     ${list.length > 15 ? `<p class="muted small">… und ${list.length - 15} ältere (90 Tage)</p>` : ""}`;
 }
 // Kalenderdatei (.ics) für Google, Apple, Outlook: ganztägige Termine
-function icsText(s) { return String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
+function icsText(s) { return String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
 function icsFold(line) { const out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = " " + line.slice(73); } out.push(line); return out.join("\r\n"); }
 function icsUid(e) { let h = 5381; for (const ch of `${e.datum}|${e.art}|${e.firma_key}|${e.titel}`) h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0; return `${h.toString(36)}-${e.datum}@ole-radar`; }
 function buildIcs(rows) {

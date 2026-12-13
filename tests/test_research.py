@@ -400,3 +400,29 @@ def test_unfinished_day_is_not_the_last_volume_day():
     assert market.unfinished(df, during) and not market.unfinished(df, after)
     assert 0.9 <= market.volume_stats(df, now=during)["volumen_faktor"] <= 1.1  # Vortag
     assert market.volume_stats(df, now=after)["volumen_faktor"] < 0.3          # Tag fertig: wirklich wenig
+
+
+def test_failing_analysis_batch_is_paused_so_others_get_their_turn(tmp_path):
+    from ole.quota import QuotaBook
+    from ole.store import Store
+    st = Store(tmp_path)
+    t = "2026-12-10T10:00:00+00:00"
+    st.assessments = [{"firma": f, "firma_key": f.lower(), "ereignis": "IPO geplant", "bewertet_am": t, "score": s,
+                       "sektoren": ["KI"], "titel": f} for f, s in (("Kaputt", 95), ("Gut", 85))]
+
+    class A:
+        quota, calls = QuotaBook({}), []
+
+        def analyze_company(self, ctx):
+            A.calls.append(ctx["firma"]["firma"])
+            if ctx["firma"]["firma"] == "Kaputt":
+                raise ValueError("kaputtes JSON")
+            return {"urteil": "neutral", "fazit": "ok"}
+
+    cfg = {"analysis": {"min_score": 70, "refresh_hours": 20, "min_hours_between": 4, "max_per_run": 5, "batch_size": 1}}
+    cache = market.PriceCache([lambda t: (_ for _ in ()).throw(RuntimeError("offline"))])
+    kw = dict(cache=cache, news_fetcher=lambda *a: [], sleep=lambda s: None)
+    first = research.run_research(cfg, st, A(), **kw)
+    assert A.calls == ["Kaputt"] and "Analyse-Fehler" in first["analyse_hinweis"]
+    second = research.run_research(cfg, st, A(), **kw)  # nächster Lauf: Kaputt ruht, Gut kommt dran
+    assert A.calls == ["Kaputt", "Gut"] and second["analysen"] == 1 and "gut" in st.analyses

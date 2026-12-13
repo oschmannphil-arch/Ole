@@ -164,12 +164,18 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
         return {"analysen": 0, "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später" if daily
                 else "Gemini gerade ausgelastet (Minutenlimit/Überlastung) – Analysen folgen im nächsten Lauf"}
 
+    # Firmen, deren Analyse zuletzt scheiterte, ruhen einige Stunden: sonst blockiert ein kaputter Stapel jede Stunde alle anderen
+    book = getattr(analyzer, "quota", None)
+    paused = book.data.setdefault("analyse_pause", {}) if book is not None else {}
+
     # 1. Daten sammeln (Kurse, News) – kostet keine KI-Anfragen.
     jobs = []
     firms = (getattr(store, "companies", None) or {}).get("firmen", {})
     for key, rows in select_companies(store.assessments, store.analyses, acfg, now):
         if clock() > deadline:
             break
+        if paused.get(key, "") > now.isoformat():
+            continue
         own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
                                                          .get(key) or {}).get("boersenkuerzel", ""))
         try:
@@ -205,6 +211,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             break
         except Exception as exc:  # noqa: BLE001
             note = f"Analyse-Fehler: {exc}"[:300]
+            paused.update({job[0]: (now + timedelta(hours=6)).isoformat(timespec="seconds") for job in group})
             break
         for (key, rows, own, report, news, _ctx), analysis in zip(group, results):
             if analysis:
