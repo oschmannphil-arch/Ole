@@ -4157,5 +4157,166 @@
   "veroeffentlicht": "2026-12-11T18:52:48+00:00",
   "bewertet_am": "2026-12-12T21:30:33+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "740f712800dd5aaa",
+  "firma": "Delightful AI",
+  "firma_key": "delightful",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Delightful AI hat eine Seed-Finanzierungsrunde über 12,5 Millionen US-Dollar abgeschlossen, um private Datensätze für das Training von KI-Modellen nutzbar zu machen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Hochwertige Trainingsdaten sind ein zentraler Engpass für die Weiterentwicklung von KI-Modellen, was dem Geschäftsmodell Rückenwind verleiht. Da es sich um eine frühe Seed-Runde handelt und wenig über Kunden oder Technologie bekannt ist, bleibt die Einschätzung zurückhaltend.",
+  "risiken": "Starker Wettbewerb im Bereich KI-Datenaufbereitung sowie potenzielle rechtliche und datenschutzrechtliche Hürden bei der Nutzung privater Daten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 12.5,
+  "quelle": "google_news",
+  "titel": "Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXdfRDhKYUsyOVdzZmsyREkzbXBCQTYwUW56cnRsR3A1aG5JbVFlUmJHYnZ6bE5uMHJ4bHMzT3k3Q1R4VTI3MVoxbG5ZQUtmV2VfZ01lSEFTSzAzZGZpR2hWR094R21ubFhLMFlUemNjQUZmXzYzUHJLMTVfMDNlLVNKV0R1QTZ0V2hnbjZ0VVBlS0FpNWJsQ0x3?oc=5",
+  "veroeffentlicht": "2026-12-11T17:07:03+00:00",
+  "bewertet_am": "2026-12-13T00:35:40+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5628a520f7ba8d10",
+  "firma": "Nscale",
+  "firma_key": "nscale",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der KI-Rechenzentrumsbetreiber Nscale hat die Arbeiten an einem geplanten Standort für Anthropic aufgrund von Finanzierungsverzögerungen pausiert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 3,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Nscale agiert als Infrastruktur-Anbieter im stark wachsenden Markt für KI-Rechenzentren und arbeitet mit führenden KI-Laboren wie Anthropic zusammen. Die aktuelle Pause zeigt jedoch, dass der enorme Kapitalbedarf schwer zu decken ist.",
+  "risiken": "Finanzierungsengpässe können zu Projektverlusten, Verzögerungen und Vertrauensverlust bei Großkunden führen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nscale pauses work on Anthropic site amid funding lags - Taipei Times",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54X0hRcWpXYVdYZVJRbXh2RVNqTkxBeVlEVHppVERuQ3A0elU1b2FCdU9ST2FIVXotM09IWGhiQXllcXV1dTBIak9PQ2txZ0pMQzRoeWs3ekw1U2Y1LWt5UzFWZ3ZUMFljWmlpbmw5bGNvZHRrU1E?oc=5",
+  "veroeffentlicht": "2026-12-11T16:00:00+00:00",
+  "bewertet_am": "2026-12-13T00:35:40+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e4539ad95f02371c",
+  "firma": "Slip Robotics",
+  "firma_key": "slip robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Slip Robotics hat eine Series-C-Finanzierungsrunde über 60 Millionen US-Dollar abgeschlossen, um seine Automatisierungslösungen für Schwerlasten auszubauen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Series-C-Runde über 60 Millionen US-Dollar hat Slip Robotics bereits eine fortgeschrittene Wachstumsphase erreicht. Die Automatisierung von Logistik und Schwerlast-Handhabung profitiert von Arbeitskräftemangel und Effizienzdruck in der Industrie.",
+  "risiken": "Hohe Kapitalintensität bei Hardware-Rollouts sowie lange Verkaufszyklen bei Industriekunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "TER",
+   "ABB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 60.0,
+  "quelle": "google_news",
+  "titel": "Slip Robotics Raises $60M Series C to Expand Heavy-Load Automation - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUxyWG56czdVQmdmTlVmVWw5bGh5MC1mWUlMUVUtb1o3NjFaLW9iRTVMTzB3d0J1a1dpMWxSdGQwRy0zSW1TMWpxTDNIdGhXU0E4X3AyZ3hfdktpT1g4UWMtWU9lc1lhYUl5eTF0SGtFOWhvU3Q5ZXpKUTNoUm5jRmF6LVN3cDJxdVdyYzQwaDR2YkVodGhOZ1FNaE9JWHI2T1VLNE53?oc=5",
+  "veroeffentlicht": "2026-12-11T10:17:10+00:00",
+  "bewertet_am": "2026-12-13T00:35:40+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4978bb964836b736",
+  "firma": "Model ML",
+  "firma_key": "model ml",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Model ML hat 250 Millionen US-Dollar eingesammelt, um mit KI-Lösungen wiederkehrende Tabellenkalkulations- und Analyseaufgaben im Bankensektor zu automatisieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 1
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Finanzierungsrunde von 250 Millionen US-Dollar signalisiert starkes Investorenvertrauen und eine bereits relevante Marktposition. Die Automatisierung komplexer Finanzanalysen adressiert einen zahlungskräftigen Markt.",
+  "risiken": "Starke Konkurrenz durch etablierte Finanzsoftware-Anbieter und große KI-Modellentwickler sowie strenge Compliance-Anforderungen im Bankensektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FDS",
+   "MSCI",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 250.0,
+  "quelle": "google_news",
+  "titel": "Model ML raises $250M to take on banking’s spreadsheet grind, TechCrunch reports - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1cmFET0JVLTdqRF9qVEY4ZmUxOVloaG5halRabkJ2T2gxSS1qQlA0OUQ2d0YwU19nMGZ0WHRqekpRanhw?oc=5",
+  "veroeffentlicht": "2026-12-12T10:43:07+00:00",
+  "bewertet_am": "2026-12-13T00:35:40+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
