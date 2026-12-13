@@ -86,7 +86,7 @@ jobs:
         uses: actions/deploy-pages@v4
         continue-on-error: true
         with:
-          timeout: 300000   # 5 Minuten
+          timeout: 600000   # 10 Minuten (Pages braucht an langsamen Tagen 5 Minuten und mehr)
       - name: Kurz warten vor dem zweiten Versuch
         if: steps.deployment.outcome == 'failure'
         run: sleep 45
