@@ -45,7 +45,6 @@ ITEMS_8K = {
     "3.02": "Aktien ohne Registrierung verkauft", "5.01": "Kontrollwechsel", "5.02": "Wechsel in Vorstand/Aufsichtsrat",
     "5.03": "Satzungsänderung", "5.07": "Hauptversammlung", "7.01": "Mitteilung an Investoren", "8.01": "sonstiges Ereignis",
 }
-TX_CODES = {"P": "Kauf am Markt", "S": "Verkauf am Markt"}
 SIGNAL_USD = 100_000  # kleinere Käufe (z. B. Mitarbeiter-Sparpläne) sind kein Signal
 
 

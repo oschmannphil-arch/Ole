@@ -507,3 +507,15 @@ def test_sec_ticker_names_keep_every_ticker_and_prefer_exchange():
     store = SimpleNamespace(analyses={"x": {"markt": {"kennzahlen": {"ABC": {}, "NVDA": {}}}}})
     out = registry.ticker_names(store, {"sec": {"namen": names, "index": {}}}, {"ABC": "Alter Mantel Corp"})
     assert out == {"ABC": "Echte Firma Co", "NVDA": "Nvidia Corp"}
+
+
+def test_sec_filings_count_as_ipo_evidence_only_without_ticker(tmp_path):
+    rw = {"ereignisse": [{"form": "RW", "datum": "2026-12-01", "url": "u"}]}
+    b4 = {"ereignisse": [{"form": "424B4", "datum": "2026-12-01", "url": "u"}]}
+    store = Store(tmp_path)
+    store.assessments = [row("Alt Chip", "Finanzierungsrunde", ticker="ALTC"), row("Neu Quantum", "IPO-Antrag")]
+    store.analyses, store.events = {}, {"alt chip": rw, "neu quantum": b4}
+    registry.build(store, CFG, {"sec": {"ok": False, "index": {}}, "nasdaq": {"ok": False, "zeilen": []}}, NOW)
+    f = store.companies["firmen"]
+    assert f["alt chip"]["ipo"] == {}                                   # Rückzug eines Shelf-Antrags: kein IPO-Ereignis
+    assert f["neu quantum"]["ipo"]["status"] == "erfolgt" and f["neu quantum"]["status"] == "Börsengang erfolgt"
