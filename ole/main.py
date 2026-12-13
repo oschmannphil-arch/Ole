@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from . import agenda, entities, events, listing, registry
+from . import agenda, entities, events, listing, quotes, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
@@ -64,6 +64,10 @@ def sec_events(store, cfg: dict, listings: dict, now: datetime) -> dict:
 
 def build_agenda(store, cfg: dict, listings: dict, now: datetime, results) -> dict:
     return agenda.build(store, cfg, listings, now, results)
+
+
+def update_quotes(store, cfg: dict, now: datetime) -> dict:
+    return quotes.update(store, cfg, now)
 
 
 def chunks(items: list, size: int):
@@ -194,6 +198,11 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             freshness = registry.freshness(store, cfg, now)
         except Exception as exc:  # noqa: BLE001 – das Register darf den Lauf nie stoppen
             note = (note + " " if note else "") + f"Firmenregister-Fehler: {exc}"[:200]
+        # Tageskerzen mit Volumen für Kerzen-Chart und Volumen-Ausreißer
+        try:
+            extras["kurse"] = update_quotes(store, cfg, now)
+        except Exception as exc:  # noqa: BLE001
+            extras["kurse"] = {"ok": False, "fehler": str(exc)[:200]}
         # Termin-Kalender (Börsengänge, Haltefristen, Quartalszahlen, Behördenfristen)
         try:
             extras["termine"] = build_agenda(store, cfg, listings, now, results)

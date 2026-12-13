@@ -138,6 +138,14 @@ python -m http.server -d site         # → http://localhost:8000
 python -m pytest                      # Tests
 ```
 
+## Tageskerzen und Volumen (ohne KI-Anfragen)
+
+- Für die börsennotierten Firmen im Radar holt jeder Lauf Tageskerzen (Eröffnung, Hoch, Tief, Schluss, Volumen) von
+  Yahoo (Ersatz: Stooq), je Kürzel höchstens alle 3 Stunden (`data/kurse.json`, Einstellungen unter `kurse`).
+- Detailansicht: Kerzen-Chart mit Volumen, Zeitraum 1M/3M/6M/1J, Werte beim Überfahren/Antippen.
+- **Volumen-Ausreißer:** Tage mit mindestens dreifachem Volumen (gegenüber dem Median der 50 Tage davor) sind im Chart
+  markiert; ein frischer Ausreißer zeigt in der Liste „Vol ×N“. Die Analyse bekommt Volumen-Faktor und Ausreißer als Kontext.
+
 ## Termin-Kalender (Tab „Termine“, ohne KI-Anfragen)
 
 - **Börsengänge:** erster Handelstag laut Nasdaq-IPO-Kalender; sonst das Ende des gemeldeten Zeitraums („Q2 2027“, geschätzt).
@@ -160,6 +168,7 @@ ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schl
 ole/gov.py         USAspending (Staatsaufträge) und Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
 ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen)
+ole/quotes.py      Tageskerzen mit Volumen, Volumen-Ausreißer
 ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
 ole/main.py        ein Lauf von Anfang bis Ende

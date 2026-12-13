@@ -292,6 +292,15 @@ sec_ereignisse:
   form4_max: 15       # so viele neue Insider-Meldungen pro Lauf im Detail auswerten (Kauf/Verkauf, Betrag)
   max_je_firma: 40
 
+# Tageskerzen (Eröffnung, Hoch, Tief, Schluss, Volumen) der börsennotierten Firmen: Kerzen-Chart und Volumen-Ausreißer.
+kurse:
+  enabled: true
+  min_score: 60
+  max_firmen: 40
+  alle_stunden: 3     # jedes Kürzel höchstens so oft bei Yahoo abfragen
+  max_abrufe: 15      # höchstens so viele Kürzel pro Lauf
+  tage: 365           # so viel Verlauf im Chart
+
 # Termin-Kalender: Börsengänge, Ende der Haltefrist, Quartalszahlen, Behördenfristen (ohne KI-Anfragen).
 termine:
   enabled: true

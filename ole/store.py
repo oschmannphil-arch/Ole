@@ -28,6 +28,7 @@ class Store:
         self.pending: list[dict] = self._load("pending.json", [])
         self.events: dict = self._load("ereignisse.json", {})  # SEC-Pflichtmeldungen je Firma (ole/events.py)
         self.agenda: dict = self._load("termine.json", {})     # Termin-Kalender (ole/agenda.py)
+        self.quotes: dict = self._load("kurse.json", {})       # Tageskerzen mit Volumen (ole/quotes.py)
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -47,10 +48,16 @@ class Store:
             pass
         return default
 
-    def _save(self, name: str, data) -> None:
+    def _save(self, name: str, data, compact: bool = False) -> None:
         path = self.dir / name
         tmp = path.with_suffix(".tmp")
-        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        # Kursdaten kompakt (eine Zeile je Kürzel statt eine Zeile je Zahl), alles andere gut lesbar
+        if compact and isinstance(data, dict):
+            text = "{\n" + ",\n".join(json.dumps(k, ensure_ascii=False) + ":" + json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+                                       for k, v in data.items()) + "\n}"
+        else:
+            text = json.dumps(data, ensure_ascii=False, indent=1)
+        tmp.write_text(text, encoding="utf-8")
         tmp.replace(path)
 
     def is_new(self, item_id: str) -> bool:
@@ -78,5 +85,6 @@ class Store:
         self._save("pending.json", self.pending)
         self._save("ereignisse.json", self.events)
         self._save("termine.json", self.agenda)
+        self._save("kurse.json", self.quotes, compact=True)
         self._save("firmen.json", self.companies)
         self._save("status.json", status)

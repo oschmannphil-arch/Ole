@@ -66,6 +66,20 @@ def _add_sample_agenda(path: Path):
         {"datum": date.today().isoformat(), "form": "8-K", "art": "ereignis", "titel": "Wichtige Mitteilung (8-K)", "acc": "2",
          "url": "https://www.sec.gov/b", "dokument": "b.htm"}]}
     path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    # Tageskerzen mit einem Volumen-Ausreißer für die erste Firma
+    rows, price = [], 20.0
+    for n in range(80):
+        day = (date.today() - timedelta(days=80 - n)).isoformat()
+        vol = 9_000_000 if n == 75 else 1_000_000 + n * 1000
+        rows.append([day, price, price * 1.03, price * 0.97, price * (1.02 if n % 3 else 0.98), vol])
+        price *= 1.02 if n % 3 else 0.98
+    (path.parent / "kurse.json").write_text(json.dumps({"ABC": {
+        "firma_key": keys[0], "stand": rows[-1][0], "kerzen": rows, "hat_volumen": True,
+        "volumen": {"volumen": 1, "volumen_median_50t": 1, "volumen_faktor": 1.0,
+                    "ausreisser_90t": [{"datum": rows[75][0], "faktor": 8.4, "veraenderung": 2.0}]}}}), encoding="utf-8")
+    data["kurs_signale"] = {keys[0]: {"ticker": "ABC", "stand": rows[-1][0], "volumen_faktor": 1.0,
+                                      "ausreisser": {"datum": rows[-1][0], "faktor": 8.4, "veraenderung": 2.0}}}
+    path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
 
 def test_index_html_hat_nur_bekannte_tags():

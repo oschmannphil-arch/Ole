@@ -28,15 +28,21 @@ STRUKTUR = {"erstellt","status","bewertungen","analysen","firmen","sektor_uebers
   "sektor","schnitt_score","schnitt_chance","beste","beste_key","kurs","stand","rendite_1m","rendite_3m","rendite_1j","volatilitaet","abstand_hoch_1j","rsi14","ticker","von","bis","aehnlichkeit","danach_20t","danach_60t","erster_handelstag","rendite_6m","rendite_12m","rendite_bis_heute","websuche_fehler","fenster_tage",
   "median_20t","median_60t","grundrate_median_20t","grundrate_median_60t","anteil_positiv_20t","anteil_positiv_60t","grundrate_positiv_20t","grundrate_positiv_60t","trend","limits","tag","schnitt",
   "termine","sec_ereignisse","art","geschaetzt","unterart","dokument","form","acc","details","signal","insider","rolle",
-  "kauf_stueck","kauf_usd","verkauf_stueck","verkauf_usd","ticker_namen","app_version"}
+  "kauf_stueck","kauf_usd","verkauf_stueck","verkauf_usd","ticker_namen","app_version",
+  "kurs_signale","kerzen","volumen","hat_volumen","ausreisser","faktor","veraenderung","volumen_faktor","volumen_median_50t",
+  "ausreisser_90t","volumen_ausreisser_90t"}
 
 
 def make_variant(src, dst, keep=True):
     global keep_dates
     keep_dates = keep
     shutil.copytree(src, dst, dirs_exist_ok=True)
-    d = json.load(open(f"{src}/data.json", encoding="utf-8"))
-    json.dump(walk(d), open(f"{dst}/data.json", "w", encoding="utf-8"), ensure_ascii=False)
+    for name in ("data.json", "kurse.json"):
+        try:
+            d = json.load(open(f"{src}/{name}", encoding="utf-8"))
+        except FileNotFoundError:
+            continue
+        json.dump(walk(d), open(f"{dst}/{name}", "w", encoding="utf-8"), ensure_ascii=False)
 
 
 if __name__ == "__main__":
