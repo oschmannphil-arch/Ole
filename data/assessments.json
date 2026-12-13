@@ -5218,5 +5218,130 @@
   "veroeffentlicht": "2026-12-13T16:30:00+00:00",
   "bewertet_am": "2026-12-13T18:30:16+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d200ebbf7bed828e",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der bevorstehende Börsengang von Anthropic wird laut Marktberichten als wichtiger Test für die Tech-Rallye angesehen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Anthropic gehört zu den führenden KI-Unternehmen und ein Börsengang hätte erhebliche Signalwirkung für den gesamten Technologiesektor. Da die Meldung jedoch nur eine knappe Schlagzeile ohne weitere Details zu Zeitplan oder Bewertung ist, bleibt die genaue Ausgestaltung unklar.",
+  "risiken": "Hohe Kapitalintensität für KI-Training, starker Wettbewerb durch OpenAI und Tech-Konzerne sowie mögliche Marktvolatilität vor dem Börsengang.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Asian shares fall before Nvidia earnings, Anthropic IPO test tech rally - DD News",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa24wNEprejZQWGI5aUN5MDd0WXJ3SGVuR3VWTXlIMzFOWHZpM0Z0QV9KRjRFZDBKTHBKN3h5dVY0MFJFaG9tVFNNWklRYndlWTRnSnczRWowTHprb2QtUVduYmNFUER3ZlIwUEU2ZlRDNUNYbmFFQ0VxZ2NOWV9QYmxIM2xYTV9ZUS1faGRBWXNuREVJNjY5bGxYRWo?oc=5",
+  "veroeffentlicht": "2026-12-13T18:52:29+00:00",
+  "bewertet_am": "2026-12-13T21:30:18+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 65,
+  "status_quelle": "nasdaq_ipo_kalender",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "05b730623e142d18",
+  "firma": "Nord Quantique",
+  "firma_key": "nord quantique",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das kanadische Quantencomputing-Startup Nord Quantique hat seine Series-A-Finanzierungsrunde auf 64 Millionen US-Dollar aufgestockt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Nord Quantique entwickelt Quantencomputing-Hardware in einem stark wachsenden Zukunftsmarkt. Die Aufstockung der Series-A-Runde auf 64 Millionen US-Dollar zeigt solides Investorenvertrauen in die Technologie.",
+  "risiken": "Quantencomputing befindet sich noch in einem frühen Entwicklungsstadium mit langen Zeithorizonten bis zur breiten Kommerzialisierung und hohem Kapitalbedarf.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 64.0,
+  "quelle": "google_news",
+  "titel": "Quebec quantum startup Nord Quantique lifts Series A to $64 million - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnoxZnp1TUxzOXpDN3ZyMDBLRm5uTjFsVVpfdVJpMDdNNjFpbjNyQ3VrVWRIM1ZtY2NKOFdZNEg2eHFjQVdnOWg4N01QSjZuSDNfODQ0NTFVSEg1VEs3U2s2YllZYms4ZUUzdWFVcURzTnNDUzd1TE11UmhETWJQY2JzYl8xVTNXWG8wTElLWGs?oc=5",
+  "veroeffentlicht": "2026-12-13T19:19:58+00:00",
+  "bewertet_am": "2026-12-13T21:30:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "107f078f9426c7d2",
+  "firma": "Rebellions",
+  "firma_key": "rebellions",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Samsung erwägt Berichten zufolge eine Beteiligung in Höhe von 226 Millionen US-Dollar an dem KI-Chiphersteller Rebellions.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Rebellions entwickelt spezialisierte KI-Chips und adressiert damit einen zentralen Engpass in der KI-Infrastruktur. Eine potenzielle Großinvestition durch Samsung würde sowohl Kapital als auch strategische Partnerschaftsvorteile bringen.",
+  "risiken": "Der Einstieg ist bislang nur ein Medienbericht und noch nicht final bestätigt; zudem herrscht im Markt für KI-Beschleuniger enormer Wettbewerb durch Nvidia und Hyperscaler.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 226.0,
+  "quelle": "google_news",
+  "titel": "Samsung reportedly weighs a $226 million stake in chipmaker Rebellions - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPem5laElSQThHZHlTVS1xcGROMHdxVTkxZV9rc1c3eEhLMEJvbDRscl8tblF1OWFzYkhFeVdvSlluVnMtSU9mY2hmLXZ1akhxMVYxWTRsclJxZkRfSV8waDU4UXZzNUxvOFRMOTNhN3g0RTR5WFFJWU44Yk9mYTRqYU03TTg4MXFhRklHTmVvVk1JeFMt?oc=5",
+  "veroeffentlicht": "2026-12-13T08:27:38+00:00",
+  "bewertet_am": "2026-12-13T21:30:18+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
