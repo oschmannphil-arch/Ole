@@ -22,16 +22,17 @@ def valid_ticker(t: str) -> bool:
 
 # ---------- Kurse holen ----------
 
-def _from_yahoo(ticker: str) -> pd.Series:
+def _from_yahoo(ticker: str, period: str = "max") -> pd.DataFrame:
+    """Tageskerzen: Open, High, Low, Close (bereinigt um Splits/Dividenden), Volume."""
     import yfinance as yf
 
-    df = yf.Ticker(ticker).history(period="max", auto_adjust=True)
+    df = yf.Ticker(ticker).history(period=period, auto_adjust=True)
     if df is None or df.empty or "Close" not in df:
         raise ValueError("keine Daten von Yahoo")
-    return df["Close"]
+    return df
 
 
-def _from_stooq(ticker: str) -> pd.Series:
+def _from_stooq(ticker: str) -> pd.DataFrame:
     symbol = ticker.lower() if "." in ticker else f"{ticker.lower()}.us"
     resp = requests.get(f"https://stooq.com/q/d/l/?s={symbol}&i=d", timeout=30,
                         headers={"User-Agent": "Mozilla/5.0 (compatible; ole-monitor/1.0)"})
@@ -39,17 +40,27 @@ def _from_stooq(ticker: str) -> pd.Series:
     df = pd.read_csv(io.StringIO(resp.text))
     if "Close" not in df or df.empty:
         raise ValueError("keine Daten von Stooq")
-    return df.set_index(pd.to_datetime(df["Date"]))["Close"]
+    return df.set_index(pd.to_datetime(df["Date"]))
+
+
+OHLCV = ("open", "high", "low", "close", "volume")
+
+
+def clean_frame(data) -> pd.DataFrame:
+    """Kurse einheitlich als DataFrame mit Spalten open/high/low/close/volume (soweit vorhanden), Tagesindex ohne Zeitzone.
+    Eine reine Kursreihe (Series) wird zur Spalte "close"."""
+    df = pd.DataFrame({"close": data}) if isinstance(data, pd.Series) else data.rename(columns=lambda c: str(c).lower())
+    df = df[[c for c in OHLCV if c in df.columns]].apply(pd.to_numeric, errors="coerce")
+    df = df[df["close"].notna() & (df["close"] > 0)]
+    idx = pd.to_datetime(df.index)
+    if getattr(idx, "tz", None) is not None:
+        idx = idx.tz_localize(None)
+    df.index = idx.normalize()
+    return df[~df.index.duplicated(keep="last")].sort_index()
 
 
 def clean_series(s: pd.Series) -> pd.Series:
-    s = pd.to_numeric(s, errors="coerce").dropna()
-    s = s[s > 0]
-    idx = pd.to_datetime(s.index)
-    if getattr(idx, "tz", None) is not None:
-        idx = idx.tz_localize(None)
-    s.index = idx.normalize()
-    return s[~s.index.duplicated(keep="last")].sort_index()
+    return clean_frame(s)["close"]
 
 
 class PriceCache:
@@ -57,27 +68,35 @@ class PriceCache:
 
     def __init__(self, fetchers=None):
         self.fetchers = fetchers or [_from_yahoo, _from_stooq]
-        self.data: dict[str, pd.Series | None] = {}
+        self.data: dict[str, pd.Series | None] = {}      # Schlusskurse
+        self.frames: dict[str, pd.DataFrame | None] = {}  # Tageskerzen mit Volumen
         self.errors: dict[str, str] = {}
+
+    def frame(self, ticker: str) -> pd.DataFrame | None:
+        ticker = ticker.strip().upper()
+        if ticker in self.frames:
+            return self.frames[ticker]
+        df, errs = None, []
+        for fetch in self.fetchers:
+            try:
+                got = clean_frame(fetch(ticker))
+                if len(got) >= 5:  # auch frische Börsengänge (wenige Handelstage) auswerten
+                    df = got
+                    break
+                errs.append(f"{getattr(fetch, '__name__', 'abruf')}: zu wenig Daten")
+            except Exception as exc:  # noqa: BLE001
+                errs.append(f"{getattr(fetch, '__name__', 'abruf')}: {str(exc)[:80]}")
+        self.frames[ticker] = df
+        self.data[ticker] = df["close"] if df is not None else None
+        if df is None:
+            self.errors[ticker] = "; ".join(errs)
+        return df
 
     def get(self, ticker: str) -> pd.Series | None:
         ticker = ticker.strip().upper()
-        if ticker in self.data:
-            return self.data[ticker]
-        series, errs = None, []
-        for fetch in self.fetchers:
-            try:
-                s = clean_series(fetch(ticker))
-                if len(s) >= 5:  # auch frische Börsengänge (wenige Handelstage) auswerten
-                    series = s
-                    break
-                errs.append(f"{fetch.__name__}: zu wenig Daten")
-            except Exception as exc:  # noqa: BLE001
-                errs.append(f"{fetch.__name__}: {str(exc)[:80]}")
-        self.data[ticker] = series
-        if series is None:
-            self.errors[ticker] = "; ".join(errs)
-        return series
+        if ticker not in self.data:
+            self.frame(ticker)
+        return self.data[ticker]
 
 
 # ---------- Kennzahlen ----------
@@ -140,6 +159,45 @@ def weekly_path(s: pd.Series, days: int = 365) -> list[list]:
     weekly = part.resample("W-FRI").last().dropna()
     base = weekly.iloc[0]
     return [[d.strftime("%Y-%m-%d"), round(float(v / base * 100), 1), round(float(v), 4)] for d, v in weekly.items()]
+
+
+def candles(df: pd.DataFrame, days: int = 365) -> list[list]:
+    """Tageskerzen der letzten `days` Tage: [Datum, Eröffnung, Hoch, Tief, Schluss, Volumen] (fehlende Werte: Schluss bzw. 0)."""
+    part = df[df.index >= df.index[-1] - timedelta(days=days)]
+    out = []
+    for d, r in part.iterrows():
+        c = float(r["close"])
+
+        def val(col, default=c):
+            v = r.get(col)
+            return float(v) if v is not None and pd.notna(v) and v > 0 else default
+
+        nd = 2 if c >= 10 else 4
+        out.append([d.strftime("%Y-%m-%d"), round(val("open"), nd), round(max(val("high"), c), nd), round(min(val("low"), c), nd),
+                    round(c, nd), int(val("volume", 0.0))])
+    return out
+
+
+def volume_stats(df: pd.DataFrame, days: int = 90, window: int = 50, factor: float = 3.0) -> dict | None:
+    """Handelsvolumen im Vergleich zum Median der `window` Tage davor. Ausreißer (>= `factor`-fach) zeigen oft Neuigkeiten,
+    bevor sie in den Nachrichten stehen. Ohne Volumendaten: None."""
+    if df is None or "volume" not in df or (df["volume"].fillna(0) > 0).sum() < 20:
+        return None
+    v = df["volume"].fillna(0).astype(float)
+    base = v.where(v > 0).rolling(window, min_periods=20).median().shift(1)
+    ratio = v / base
+    change = df["close"].pct_change() * 100
+    cutoff = df.index[-1] - timedelta(days=days)
+    spikes = [{"datum": d.strftime("%Y-%m-%d"), "faktor": round(float(r), 1),
+               "veraenderung": round(float(change[d]), 1) if pd.notna(change[d]) else None}
+              for d, r in ratio[ratio.index >= cutoff].items() if pd.notna(r) and r >= factor]
+    last = ratio.iloc[-1]
+    return {
+        "volumen": int(v.iloc[-1]),
+        "volumen_median_50t": int(base.iloc[-1]) if pd.notna(base.iloc[-1]) else None,
+        "volumen_faktor": round(float(last), 1) if pd.notna(last) else None,
+        "ausreisser_90t": spikes[-10:],
+    }
 
 
 # ---------- Ähnliche Kursmuster ----------
@@ -239,6 +297,9 @@ def market_report(own_ticker: str | None, peers: list[str], cache: PriceCache, b
             continue
         series[t] = s
         report["kennzahlen"][t] = metrics(s)
+        vol = volume_stats(cache.frames.get(t.strip().upper()) if hasattr(cache, "frames") else None)
+        if vol:  # Volumen für die Analyse: Faktor zum Median, Ausreißer der letzten 90 Tage
+            report["kennzahlen"][t].update(volumen_faktor=vol["volumen_faktor"], volumen_ausreisser_90t=vol["ausreisser_90t"][-5:])
         report["verlauf"][t] = weekly_path(s)
         if t != benchmark and t != own_ticker:
             pl = post_listing(s)

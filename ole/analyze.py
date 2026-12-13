@@ -287,6 +287,9 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
 - Fehlen Daten (z. B. weil die Firma nicht börsennotiert ist oder Kurse nicht abrufbar waren), sag das klar.
 - Ähnliche Kursmuster sind kein Beweis. Vergleiche ihr Ergebnis immer mit der Grundrate und nenne die geringe Fallzahl.
 - Renditen sind in Prozent, "danach_20t"/"danach_60t" = Entwicklung 20 bzw. 60 Handelstage nach dem Muster.
+- "volumen_faktor" = Handelsvolumen des letzten Tages geteilt durch den Median der 50 Tage davor; "volumen_ausreisser_90t"
+  = Tage mit mindestens dreifachem Volumen (mit Kursänderung). Hohes Volumen bei steigendem Kurs deutet auf Kaufinteresse,
+  bei fallendem auf Verkaufsdruck; nenne auffällige Tage und ob es dazu eine Meldung gibt.
 - Bei nicht börsennotierten Firmen: Ordne über die Vergleichsfirmen ein (Bewertungsniveau, Entwicklung nach dem Börsengang).
 - urteil: positiv, neutral oder negativ – bezogen auf das wirtschaftliche Potenzial und die aktuelle Lage.
 - aktueller_stand: Prüfe anhand der Schlagzeilen, ob sich der Stand seit der bisherigen Bewertung geändert hat

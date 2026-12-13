@@ -325,3 +325,66 @@ def test_young_ipo_with_few_trading_days_is_analysed():
     cache = market.PriceCache(fetchers=[lambda t: s])
     rep = market.market_report("ANT", [], cache, benchmark="QQQ")
     assert rep["kennzahlen"]["ANT"]["kurs"] == 93.0 and len(rep["verlauf"]["ANT"]) >= 2
+
+
+# ---------- Tageskerzen und Volumen ----------
+
+def _ohlcv(n=120, spike_at=None):
+    import pandas as pd
+    idx = pd.date_range("2026-06-01", periods=n, freq="B", tz="America/New_York")
+    close = [100 + i * 0.5 for i in range(n)]
+    vol = [1_000_000 + (i % 5) * 10_000 for i in range(n)]
+    if spike_at is not None:
+        vol[spike_at] = 5_000_000
+    return pd.DataFrame({"Open": [c - 1 for c in close], "High": [c + 2 for c in close], "Low": [c - 2 for c in close],
+                         "Close": close, "Volume": vol}, index=idx)
+
+
+def test_clean_frame_keeps_ohlcv_and_series_still_work():
+    import pandas as pd
+    df = market.clean_frame(_ohlcv(30))
+    assert list(df.columns) == ["open", "high", "low", "close", "volume"] and df.index.tz is None
+    only = market.clean_frame(pd.Series([1.0, 2.0], index=pd.date_range("2026-01-01", periods=2)))
+    assert list(only.columns) == ["close"]
+    rows = market.candles(only)
+    assert rows[0][1:] == [1.0, 1.0, 1.0, 1.0, 0]  # ohne Hoch/Tief/Volumen: Schlusskurs bzw. 0
+
+
+def test_candles_and_volume_spike():
+    df = market.clean_frame(_ohlcv(120, spike_at=115))
+    rows = market.candles(df, days=30)
+    assert rows[-1][4] == round(100 + 119 * 0.5, 2) and rows[-1][2] >= rows[-1][4] >= rows[-1][3]
+    vol = market.volume_stats(df)
+    (spike,) = vol["ausreisser_90t"]
+    assert spike["datum"] == df.index[115].strftime("%Y-%m-%d") and spike["faktor"] >= 4.5
+    assert 0.9 <= vol["volumen_faktor"] <= 1.1  # letzter Tag normal
+    assert market.volume_stats(market.clean_frame(_ohlcv(10))) is None  # zu kurz
+
+
+def test_market_report_adds_volume_to_metrics():
+    data = {"ABC": _ohlcv(120, spike_at=110), "QQQ": _ohlcv(120)}
+    cache = market.PriceCache([lambda t: data[t]])
+    rep = market.market_report("ABC", [], cache, benchmark="QQQ")
+    k = rep["kennzahlen"]["ABC"]
+    assert k["volumen_faktor"] is not None and k["volumen_ausreisser_90t"][0]["faktor"] >= 4
+
+
+def test_quotes_update_respects_interval_and_budget(tmp_path):
+    from datetime import datetime, timezone
+    from ole import quotes
+    from ole.store import Store
+    st = Store(tmp_path)
+    st.companies = {"firmen": {f"f{i}": {"boersennotiert": True, "boersenkuerzel": f"T{i}", "score": 90 - i} for i in range(4)}
+                    | {"privat": {"boersennotiert": False, "boersenkuerzel": "", "score": 99}}}
+    calls = []
+    fetch = lambda t: calls.append(t) or _ohlcv(120, spike_at=118)  # noqa: E731
+    now = datetime(2026, 12, 11, 12, tzinfo=timezone.utc)
+    out = quotes.update(st, {"kurse": {"max_abrufe": 3}}, now, fetchers=[fetch], sleep=lambda s: None)
+    assert out["abgerufen"] == 3 and len(calls) == 3 and set(st.quotes) == {"T0", "T1", "T2"}
+    q = st.quotes["T0"]
+    assert q["firma_key"] == "f0" and q["hat_volumen"] and len(q["kerzen"]) > 100
+    quotes.update(st, {"kurse": {"max_abrufe": 3}}, now.replace(hour=13), fetchers=[fetch], sleep=lambda s: None)
+    assert calls[-1] == "T3" and len(calls) == 4  # nur das noch fehlende Kürzel; die anderen sind frisch
+    last_day = datetime.fromisoformat(st.quotes["T0"]["stand"]).replace(tzinfo=timezone.utc)
+    assert quotes.signals(st.quotes, last_day)["f0"]["ausreisser"]["faktor"] >= 4  # frischer Ausreißer
+    assert quotes.signals(st.quotes, now)["f0"]["ausreisser"] is None             # Wochen alt: kein Abzeichen

@@ -12,6 +12,11 @@ from pathlib import Path
 
 from .analyze import CRITERIA
 from .main import load_config
+from .quotes import signals as _quote_signals
+
+
+def quote_signals(quotes: dict) -> dict:
+    return _quote_signals(quotes, datetime.now(timezone.utc))
 from .store import now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -155,11 +160,16 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         # SEC-Pflichtmeldungen je Firma und Termin-Kalender (ohne KI)
         "sec_ereignisse": {k: v.get("ereignisse", []) for k, v in load("ereignisse.json", {}).items()},
         "termine": load("termine.json", {}).get("eintraege", []),
+        # Volumen-Ausreißer je Firma (Abzeichen in der Liste); die Kerzen selbst stehen in kurse.json (lädt erst bei Bedarf)
+        "kurs_signale": quote_signals(load("kurse.json", {})),
         "register": {k: {f: v.get(f) for f in ("ipo", "signal", "status", "status_quelle", "boersenkuerzel",
                                                 "boersennotiert", "aliase")}
                      for k, v in (register.get("firmen") or {}).items()},
     }
     (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "kurse.json").write_text(json.dumps({t: {k: q.get(k) for k in ("firma_key", "stand", "kerzen", "volumen", "hat_volumen")}
+                                                    for t, q in load("kurse.json", {}).items() if q.get("kerzen")},
+                                                   ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out_dir / "index.html").write_text(page.replace("__APP_VERSION__", version), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("")
     return out_dir

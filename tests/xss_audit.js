@@ -36,6 +36,12 @@ const port = process.argv[2], label = process.argv[3];
     const n = await pg.locator('#list tbody tr').count(); let opened = 0;
     for (let i = 0; i < Math.min(n, 60); i++) {
       await pg.locator('#list tbody tr .namebtn').nth(i).click(); await pg.waitForTimeout(40);
+      if (i === 0) {  // Kerzen-Chart: Zeiträume wechseln und Werte anzeigen
+        await pg.waitForTimeout(250);
+        for (const b of await pg.locator('#kursbox [data-krange]').all()) { await b.click(); }
+        const kc = pg.locator('#kurschart .chart');
+        if (await kc.count()) { const bb = await kc.boundingBox(); await pg.mouse.move(bb.x + bb.width * 0.7, bb.y + 40); await check('kerzen-hover'); }
+      }
       if (i % 4 === 0) await check('detail ' + i);
       if (await pg.locator('#detail [data-peer]').count()) { await pg.locator('#detail [data-peer]').first().click(); }
       if (await pg.locator('#detail #cmpbtn').count()) { await pg.locator('#detail #cmpbtn').click(); }

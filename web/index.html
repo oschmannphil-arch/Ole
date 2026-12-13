@@ -184,6 +184,8 @@
   .chart .tip { position: absolute; top: 4px; z-index: 2; pointer-events: none; background: #161b22; border: 1px solid #2a323d;
     border-radius: 6px; padding: 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.4); }
   .chart .tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+  .volb { font-size: 10.5px; padding: 0 6px; border-radius: 99px; margin-left: 6px; border: 1px solid #e0a63a; color: #e0a63a; vertical-align: 1px; white-space: nowrap; }
+  .warn { color: #e0a63a; }
   .agbar { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 4px 0 10px; }
   .agmonth { font-size: 14px; margin: 18px 0 6px; color: var(--muted); text-transform: capitalize; }
   .agitem { display: flex; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
@@ -483,8 +485,14 @@ function renderKpis() {
   $("#kpis").innerHTML = k.map(([v, l]) => `<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
 }
 
+function volBadge(key) {
+  const ks = (DATA.kurs_signale || {})[key], a = ks && ks.ausreisser;
+  if (!a || typeof a.faktor !== "number") return "";
+  const ch = typeof a.veraenderung === "number" ? `, Kurs ${a.veraenderung > 0 ? "+" : ""}${a.veraenderung.toLocaleString("de-DE")} %` : "";
+  return `<span class="volb" title="Handelsvolumen am ${esc(fmtDay(a.datum))} ${a.faktor.toLocaleString("de-DE")}-mal so hoch wie üblich${esc(ch)}">Vol ×${Math.round(a.faktor)}</span>`;
+}
 function badges(c) {
-  return (isNew(c) ? `<span class="badge-new">NEU</span>` : "") +
+  return (isNew(c) ? `<span class="badge-new">NEU</span>` : "") + volBadge(c.key) +
     (c.m.trend > 0 ? `<span class="up" title="Score seit der vorigen Meldung gestiegen">▲${c.m.trend}</span>` : c.m.trend < 0 ? `<span class="down" title="Score gesunken">▼${-c.m.trend}</span>` : "");
 }
 
@@ -591,7 +599,7 @@ function fillFilters() {
   });
   document.addEventListener("visibilitychange", async () => {
     if (document.visibilityState === "visible" && Date.now() - loadedAt > 10 * 60e3) {
-      try { await loadData(); if (!reloadIfOutdated()) renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
+      try { await loadData(); KURSE = null; if (!reloadIfOutdated()) renderAll(); } catch { /* alte Daten bleiben sichtbar */ }
     }
   });
 }
@@ -774,6 +782,7 @@ function lineChart(paths, own, kennzahlen) {
 
 function chartHover(el, clientX) {
   const c = CHARTS[+el.dataset.chart]; if (!c) return;
+  if (c.type === "candle") return candleHover(el, clientX, c);
   const svg = el.querySelector("svg"), r = el.getBoundingClientRect(), m = svg.getScreenCTM();
   if (!m) return;
   const pt = svg.createSVGPoint(); pt.x = clientX; pt.y = 0;
@@ -816,7 +825,7 @@ function analysisHtml(an) {
   const list = (arr) => arr && arr.length ? `<ul class="points">${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="muted">–</p>`;
   const kRows = Object.entries(k).map(([t, v]) => `<tr><td>${tickerTag(t)}${t === own ? " ★" : ""}</td><td>${num(v.kurs)}</td>
       <td>${pct(v.rendite_1m)}</td><td>${pct(v.rendite_3m)}</td><td>${pct(v.rendite_1j)}</td><td>${num(v.volatilitaet)}</td>
-      <td>${pct(v.abstand_hoch_1j)}</td><td>${num(v.rsi14)}</td></tr>`).join("");
+      <td>${pct(v.abstand_hoch_1j)}</td><td>${num(v.rsi14)}</td><td>${num(v.volumen_faktor)}</td></tr>`).join("");
   const mu = m.muster || {};
   const muRows = (mu.treffer || []).map((r) => `<tr><td>${tickerTag(r.ticker)}</td><td>${esc(r.von)} – ${esc(r.bis)}</td>
       <td>${num(r.aehnlichkeit)}</td><td>${pct(r.danach_20t)}</td><td>${pct(r.danach_60t)}</td></tr>`).join("");
@@ -845,7 +854,7 @@ function analysisHtml(an) {
     <h4>Fazit</h4><p>${esc(an.fazit)}</p>
     <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
     ${(() => { const ch = lineChart(m.verlauf, own, k); return ch ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100 · Linie antippen oder mit der Maus darüberfahren für den Kurs</div>${ch}` : ""; })()}
-    ${kRows ? `<table class="mini"><tr><th>Ticker</th><th>Kurs</th><th>1 M</th><th>3 M</th><th>1 J</th><th>Vola</th><th>vom Hoch</th><th>RSI</th></tr>${kRows}</table>` : ""}
+    ${kRows ? `<table class="mini"><tr><th>Ticker</th><th>Kurs</th><th>1 M</th><th>3 M</th><th>1 J</th><th>Vola</th><th>vom Hoch</th><th>RSI</th><th title="Volumen des letzten Handelstags ÷ Median der 50 Tage davor">Vol. ×</th></tr>${kRows}</table>` : ""}
     <h4>Mustervergleich</h4><p>${esc(an.mustervergleich)}</p>
     ${muRows ? `<div class="muted small">Ähnlichste ${mu.fenster_tage}-Tage-Verläufe und was danach geschah (grau: Durchschnitt aller Zeiträume)</div>
       <table class="mini"><tr><th>Ticker</th><th>Zeitraum</th><th>Ähnl.</th><th>+20 T</th><th>+60 T</th></tr>${muRows}${muSummary}</table>` : ""}
@@ -929,6 +938,106 @@ function peersHtml(c) {
     `<button class="chip peer" data-peer="${esc(x.key)}">${esc(x.latest.firma)} <b>${x.m.chance}</b></button>`).join("")}</div>`;
 }
 
+
+// ---------- Tageskerzen mit Volumen (kurse.json, wird erst bei Bedarf geladen) ----------
+let KURSE = null, kursRange = "3M";
+const RANGES = {"1M": 31, "3M": 92, "6M": 183, "1J": 366};
+async function loadKurse() {
+  if (KURSE) return KURSE;
+  try { const r = await fetch("kurse.json", {cache: "no-store"}); KURSE = r.ok ? await r.json() : {}; } catch { KURSE = {}; }
+  return KURSE;
+}
+async function fillKursbox(key) {
+  const box = $("#kursbox"); if (!box) return;
+  const all = await loadKurse();
+  if ($("#kursbox") !== box) return;  // inzwischen andere Firma geöffnet
+  const entry = Object.entries(all || {}).find(([, q]) => q && q.firma_key === key && Array.isArray(q.kerzen) && q.kerzen.length > 1);
+  if (!entry) { box.innerHTML = ""; return; }
+  const [ticker, q] = entry;
+  box.innerHTML = `<h4>Kurs ${tickerTag(ticker)} · Tageskerzen</h4>
+    <div class="agbar" role="group" aria-label="Zeitraum">${Object.keys(RANGES).map((k) =>
+      `<button class="preset" data-krange="${k}" aria-pressed="${kursRange === k}">${k}</button>`).join("")}</div>
+    <div id="kurschart"></div>`;
+  const draw = () => { $("#kurschart").innerHTML = candleChart(ticker, q); };
+  box.querySelectorAll("[data-krange]").forEach((b) => b.onclick = () => {
+    kursRange = b.dataset.krange;
+    box.querySelectorAll("[data-krange]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    draw();
+  });
+  draw();
+}
+// Volumen je Tag geteilt durch den Median der 50 Tage davor (wie im Python-Teil)
+function volumeRatios(rows) {
+  return rows.map((r, i) => {
+    const prev = rows.slice(Math.max(0, i - 50), i).map((x) => x[5]).filter((v) => v > 0).sort((a, b) => a - b);
+    if (prev.length < 20 || !(r[5] > 0)) return null;
+    const mid = prev.length >> 1, med = prev.length % 2 ? prev[mid] : (prev[mid - 1] + prev[mid]) / 2;
+    return med > 0 ? r[5] / med : null;
+  });
+}
+function candleChart(ticker, q) {
+  const allRows = q.kerzen.filter((r) => Array.isArray(r) && r.length >= 6 && ISO_DAY.test(r[0]) && r.slice(1, 5).every((v) => typeof v === "number" && v > 0));
+  if (allRows.length < 2) return "";
+  const ratiosAll = volumeRatios(allRows);
+  const from = new Date(new Date(allRows.at(-1)[0]).getTime() - RANGES[kursRange] * 864e5).toISOString().slice(0, 10);
+  const start = Math.max(0, allRows.findIndex((r) => r[0] >= from));
+  const rows = allRows.slice(start), ratios = ratiosAll.slice(start);
+  const hasVol = !!q.hat_volumen && rows.some((r) => r[5] > 0);
+  const w = 560, ph = 170, vh = hasVol ? 52 : 0, gap = hasVol ? 8 : 0, pad = 6, h = ph + gap + vh;
+  const lo = Math.min(...rows.map((r) => r[3])), hi = Math.max(...rows.map((r) => r[2]));
+  const slot = (w - 2 * pad) / rows.length, bw = Math.max(1, Math.min(10, slot * 0.66));
+  const xi = (i) => pad + slot * (i + 0.5);
+  const y = (v) => pad + (hi - v) / Math.max(1e-9, hi - lo) * (ph - 2 * pad);
+  // Volumen-Skala am Normalbereich ausrichten (4× Median), damit Ausreißer die übrigen Balken nicht plattdrücken
+  const vols = rows.map((r) => r[5] || 0).filter((v) => v > 0).sort((a, b) => a - b);
+  const vmax = Math.max(1, Math.min(vols.at(-1) || 1, (vols[vols.length >> 1] || 1) * 4));
+  const parts = rows.map((r, i) => {
+    const [, o, hh, l, c, v] = r, up = c >= o, col = up ? "#4cc38a" : "#f07272", x = xi(i);
+    const top = y(Math.max(o, c)), bot = y(Math.min(o, c));
+    let out = `<line x1="${x.toFixed(1)}" x2="${x.toFixed(1)}" y1="${y(hh).toFixed(1)}" y2="${y(l).toFixed(1)}" stroke="${col}" stroke-width="1"/>
+      <rect x="${(x - bw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${bw.toFixed(1)}" height="${Math.max(1, bot - top).toFixed(1)}" fill="${col}"/>`;
+    if (hasVol && v > 0) {
+      const spike = ratios[i] != null && ratios[i] >= 3, vy = ph + gap + vh - Math.min(1, v / vmax) * vh;
+      out += `<rect x="${(x - bw / 2).toFixed(1)}" y="${vy.toFixed(1)}" width="${bw.toFixed(1)}" height="${(ph + gap + vh - vy).toFixed(1)}" fill="${spike ? "#e0a63a" : col}" opacity="${spike ? 1 : 0.45}"/>`;
+      if (spike) out += `<path d="M${(x - 4).toFixed(1)},${(ph + gap - 1).toFixed(1)} l4,-6 l4,6 z" fill="#e0a63a"/>`;
+    }
+    return out;
+  }).join("");
+  const id = CHARTS.push({type: "candle", ticker, rows, ratios, xi, slot, pad, w, h}) - 1;
+  const first = rows[0], last = rows.at(-1);
+  const chg = Math.round((last[4] / first[4] - 1) * 1000) / 10;
+  const spikes = rows.map((r, i) => [r, ratios[i]]).filter(([, x]) => x != null && x >= 3);
+  const lastRatio = ratios.at(-1);
+  return `<div class="chart" data-chart="${id}"><svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img"
+      aria-label="Tageskerzen ${esc(ticker)}: Linie antippen oder mit der Maus darüberfahren für die Werte">
+    <line x1="0" x2="${w}" y1="${ph + gap / 2}" y2="${ph + gap / 2}" stroke="#2a323d"/>${parts}
+    <g class="hover" style="display:none"><line class="hx" y1="0" y2="${h}" stroke="#8b95a3" stroke-width="1"/></g></svg>
+    <div class="tip" hidden></div></div>
+    <div class="legend small">
+      <span>Schluss ${esc(fmtPrice(last[4]))} (${esc(fmtDay(last[0]))})</span>
+      <span>${esc(kursRange)}: ${pct(chg)}</span>
+      <span>Spanne ${esc(fmtPrice(lo))} – ${esc(fmtPrice(hi))}</span>
+      ${hasVol && lastRatio != null ? `<span title="Volumen des letzten Tages ÷ Median der 50 Tage davor">Volumen zuletzt ×${esc(lastRatio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}</span>` : ""}
+      ${hasVol ? `<span><i style="background:#e0a63a"></i>${spikes.length} Volumen-Ausreißer (≥ 3× üblich)</span>` : `<span class="muted">ohne Volumendaten</span>`}
+    </div>`;
+}
+function candleHover(el, clientX, c) {
+  const svg = el.querySelector("svg"), r = el.getBoundingClientRect(), m = svg.getScreenCTM();
+  if (!m) return;
+  const pt = svg.createSVGPoint(); pt.x = clientX; pt.y = 0;
+  const vx = pt.matrixTransform(m.inverse()).x;
+  const i = Math.max(0, Math.min(c.rows.length - 1, Math.floor((vx - c.pad) / c.slot)));
+  const [d, o, h, l, cl, v] = c.rows[i], prev = i ? c.rows[i - 1][4] : null, g = svg.querySelector(".hover"), tip = el.querySelector(".tip");
+  g.style.display = ""; g.querySelector(".hx").setAttribute("x1", c.xi(i)); g.querySelector(".hx").setAttribute("x2", c.xi(i));
+  const ch = prev ? Math.round((cl / prev - 1) * 1000) / 10 : null, ratio = c.ratios[i];
+  tip.innerHTML = `<div class="muted">${esc(new Date(d + "T12:00:00").toLocaleDateString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit", year: "numeric"}))}</div>
+    <div>Eröffnung <b>${esc(fmtPrice(o))}</b> · Schluss <b>${esc(fmtPrice(cl))}</b>${ch != null ? ` <span class="${ch > 0 ? "pos" : ch < 0 ? "neg" : ""}">(${esc(pctText(ch))})</span>` : ""}</div>
+    <div>Hoch ${esc(fmtPrice(h))} · Tief ${esc(fmtPrice(l))}</div>
+    ${v > 0 ? `<div>Volumen ${esc(Number(v).toLocaleString("de-DE"))}${ratio != null ? ` <span class="${ratio >= 3 ? "warn" : "muted"}">(${esc(ratio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}× üblich)</span>` : ""}</div>` : ""}`;
+  tip.hidden = false;
+  pt.x = c.xi(i); const left = pt.matrixTransform(m).x - r.left, tw = tip.offsetWidth;
+  tip.style.left = Math.max(0, Math.min(r.width - tw, left + (left > r.width / 2 ? -tw - 10 : 10))) + "px";
+}
 
 // ---------- Termine (Kalender) und SEC-Pflichtmeldungen ----------
 const AG_ARTEN = ["Börsengang", "Lock-up-Ende", "Quartalszahlen", "Behördenfrist"];
@@ -1236,6 +1345,7 @@ function openDetail(a, history) {
     </div>
     ${!isPolicy ? registerHtml(key) : ""}
     ${radar}
+    ${!isPolicy ? `<div id="kursbox"></div>` : ""}
     <h4>Was ist passiert?</h4><p>${esc(a.zusammenfassung)}</p>
     <h4>Begründung</h4><p>${esc(a.begruendung)}</p>
     <h4>Risiken</h4><p>${esc(a.risiken)}</p>
@@ -1253,6 +1363,7 @@ function openDetail(a, history) {
   document.body.classList.add("lock");
   $("#detail").scrollTop = 0;
   $("#detail .close").onclick = closeDetail;
+  if (!isPolicy) fillKursbox(key);
   document.querySelectorAll("#detail [data-peer]").forEach((b) => b.onclick = () => openCompany(b.dataset.peer));
   $("#detail .close").focus({preventScroll: true});
   const cb = $("#cmpbtn");
