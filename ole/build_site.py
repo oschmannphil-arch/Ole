@@ -167,7 +167,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
                      for k, v in (register.get("firmen") or {}).items()},
     }
     (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-    (out_dir / "kurse.json").write_text(json.dumps({t: {k: q.get(k) for k in ("firma_key", "stand", "kerzen", "volumen", "hat_volumen")}
+    (out_dir / "kurse.json").write_text(json.dumps({t: {k: q.get(k) for k in ("firma_key", "stand", "kerzen", "volumen", "hat_volumen", "unfertig")}
                                                     for t, q in load("kurse.json", {}).items() if q.get("kerzen")},
                                                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out_dir / "index.html").write_text(page.replace("__APP_VERSION__", version), encoding="utf-8")

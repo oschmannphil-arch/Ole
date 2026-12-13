@@ -190,7 +190,8 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         # Nur "erfolgt" bleibt über Läufe erhalten (klebrig); Termine aus dem Kalender werden jedes Mal neu belegt.
         ipo = dict(prev.get("ipo") or {}) if (prev.get("ipo") or {}).get("status") == "erfolgt" else {}
         ev = listing_evidence(key, name, ticker, listings)
-        sec_ev = filing_evidence((getattr(store, "events", None) or {}).get(key))
+        # 424B4/RW gibt es auch bei alten Börsenfirmen (Folgeangebot, Rückzug eines Shelf-Antrags): nur ohne Kürzel ein IPO-Beleg
+        sec_ev = None if ticker else filing_evidence((getattr(store, "events", None) or {}).get(key))
         if sec_ev and (not ev or (sec_ev["status"] == "erfolgt" and ev["status"] != "erfolgt")
                        or (sec_ev["status"] == "zurueckgezogen" and ev["status"] in ("beantragt", "bevorstehend"))):
             ev = sec_ev  # eigene SEC-Meldung der Firma (424B4 = Preis festgelegt, RW = zurückgezogen)

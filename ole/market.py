@@ -59,9 +59,6 @@ def clean_frame(data) -> pd.DataFrame:
     return df[~df.index.duplicated(keep="last")].sort_index()
 
 
-def clean_series(s: pd.Series) -> pd.Series:
-    return clean_frame(s)["close"]
-
 
 class PriceCache:
     """Holt jeden Ticker höchstens einmal pro Lauf; Fehler werden gemerkt statt geworfen."""
@@ -178,9 +175,18 @@ def candles(df: pd.DataFrame, days: int = 365) -> list[list]:
     return out
 
 
-def volume_stats(df: pd.DataFrame, days: int = 90, window: int = 50, factor: float = 3.0) -> dict | None:
+def unfinished(df: pd.DataFrame, now: datetime | None = None) -> bool:
+    """Ist die letzte Kerze der laufende Handelstag (Volumen erst bis jetzt)?
+    shortcut: US-Börsenschluss fest 21:30 UTC (Winterzeit, im Sommer 20:00), für Börsen in Asien/Europa zu spät."""
+    now = now or datetime.now(timezone.utc)
+    return df is not None and len(df) > 0 and df.index[-1].date() == now.date() and now.hour * 60 + now.minute < 21 * 60 + 30
+
+
+def volume_stats(df: pd.DataFrame, days: int = 90, window: int = 50, factor: float = 3.0, now: datetime | None = None) -> dict | None:
     """Handelsvolumen im Vergleich zum Median der `window` Tage davor. Ausreißer (>= `factor`-fach) zeigen oft Neuigkeiten,
-    bevor sie in den Nachrichten stehen. Ohne Volumendaten: None."""
+    bevor sie in den Nachrichten stehen. Ohne Volumendaten: None. Die unfertige heutige Kerze zählt nicht."""
+    if unfinished(df, now):
+        df = df.iloc[:-1]
     if df is None or "volume" not in df or (df["volume"].fillna(0) > 0).sum() < 20:
         return None
     v = df["volume"].fillna(0).astype(float)

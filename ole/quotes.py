@@ -8,7 +8,7 @@ from __future__ import annotations
 import time
 from datetime import datetime, timedelta
 
-from .market import _from_stooq, _from_yahoo, candles, clean_frame, valid_ticker, volume_stats
+from .market import _from_stooq, _from_yahoo, candles, clean_frame, unfinished, valid_ticker, volume_stats
 
 
 def _yahoo_2y(ticker: str):
@@ -58,7 +58,8 @@ def update(store, cfg: dict, now: datetime, fetchers=None, sleep=time.sleep) -> 
         fetched += 1
         data[t] = {"firma_key": wanted[t], "abgerufen_am": now.isoformat(timespec="seconds"),
                    "stand": df.index[-1].strftime("%Y-%m-%d"), "kerzen": candles(df, days),
-                   "volumen": volume_stats(df), "hat_volumen": "volume" in df and bool((df["volume"].fillna(0) > 0).any())}
+                   "volumen": volume_stats(df, now=now), "unfertig": unfinished(df, now),
+                   "hat_volumen": "volume" in df and bool((df["volume"].fillna(0) > 0).any())}
     store.quotes = data
     return {"ok": not errors or fetched > 0, "fehler": "; ".join(errors)[:300], "abgerufen": fetched, "kuerzel": len(wanted)}
 

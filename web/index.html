@@ -979,6 +979,7 @@ function candleChart(ticker, q) {
   const allRows = q.kerzen.filter((r) => Array.isArray(r) && r.length >= 6 && ISO_DAY.test(r[0]) && r.slice(1, 5).every((v) => typeof v === "number" && v > 0));
   if (allRows.length < 2) return "";
   const ratiosAll = volumeRatios(allRows);
+  if (q.unfertig) ratiosAll[ratiosAll.length - 1] = null;  // Tag lief beim Abruf noch: Volumen unvollständig
   const from = new Date(new Date(allRows.at(-1)[0]).getTime() - RANGES[kursRange] * 864e5).toISOString().slice(0, 10);
   const start = Math.max(0, allRows.findIndex((r) => r[0] >= from));
   const rows = allRows.slice(start), ratios = ratiosAll.slice(start);
@@ -1003,11 +1004,11 @@ function candleChart(ticker, q) {
     }
     return out;
   }).join("");
-  const id = CHARTS.push({type: "candle", ticker, rows, ratios, xi, slot, pad, w, h}) - 1;
+  const id = CHARTS.push({type: "candle", ticker, rows, ratios, xi, slot, pad, w, h, live: !!q.unfertig}) - 1;
   const first = rows[0], last = rows.at(-1);
   const chg = Math.round((last[4] / first[4] - 1) * 1000) / 10;
   const spikes = rows.map((r, i) => [r, ratios[i]]).filter(([, x]) => x != null && x >= 3);
-  const lastRatio = ratios.at(-1);
+  const lastRatio = (q.volumen || {}).volumen_faktor;
   return `<div class="chart" data-chart="${id}"><svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" role="img"
       aria-label="Tageskerzen ${esc(ticker)}: Linie antippen oder mit der Maus darüberfahren für die Werte">
     <line x1="0" x2="${w}" y1="${ph + gap / 2}" y2="${ph + gap / 2}" stroke="#2a323d"/>${parts}
@@ -1017,7 +1018,7 @@ function candleChart(ticker, q) {
       <span>Schluss ${esc(fmtPrice(last[4]))} (${esc(fmtDay(last[0]))})</span>
       <span>${esc(kursRange)}: ${pct(chg)}</span>
       <span>Spanne ${esc(fmtPrice(lo))} – ${esc(fmtPrice(hi))}</span>
-      ${hasVol && lastRatio != null ? `<span title="Volumen des letzten Tages ÷ Median der 50 Tage davor">Volumen zuletzt ×${esc(lastRatio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}</span>` : ""}
+      ${hasVol && typeof lastRatio === "number" ? `<span title="Volumen des letzten abgeschlossenen Handelstags ÷ Median der 50 Tage davor">Volumen zuletzt ×${esc(lastRatio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}</span>` : ""}
       ${hasVol ? `<span><i style="background:#e0a63a"></i>${spikes.length} Volumen-Ausreißer (≥ 3× üblich)</span>` : `<span class="muted">ohne Volumendaten</span>`}
     </div>`;
 }
@@ -1033,7 +1034,7 @@ function candleHover(el, clientX, c) {
   tip.innerHTML = `<div class="muted">${esc(new Date(d + "T12:00:00").toLocaleDateString("de-DE", {weekday: "short", day: "2-digit", month: "2-digit", year: "numeric"}))}</div>
     <div>Eröffnung <b>${esc(fmtPrice(o))}</b> · Schluss <b>${esc(fmtPrice(cl))}</b>${ch != null ? ` <span class="${ch > 0 ? "pos" : ch < 0 ? "neg" : ""}">(${esc(pctText(ch))})</span>` : ""}</div>
     <div>Hoch ${esc(fmtPrice(h))} · Tief ${esc(fmtPrice(l))}</div>
-    ${v > 0 ? `<div>Volumen ${esc(Number(v).toLocaleString("de-DE"))}${ratio != null ? ` <span class="${ratio >= 3 ? "warn" : "muted"}">(${esc(ratio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}× üblich)</span>` : ""}</div>` : ""}`;
+    ${v > 0 ? `<div>Volumen ${esc(Number(v).toLocaleString("de-DE"))}${ratio != null ? ` <span class="${ratio >= 3 ? "warn" : "muted"}">(${esc(ratio.toLocaleString("de-DE", {minimumFractionDigits: 1, maximumFractionDigits: 1}))}× üblich)</span>` : c.live && i === c.rows.length - 1 ? ` <span class="muted">(Tag lief beim Abruf noch)</span>` : ""}</div>` : ""}`;
   tip.hidden = false;
   pt.x = c.xi(i); const left = pt.matrixTransform(m).x - r.left, tw = tip.offsetWidth;
   tip.style.left = Math.max(0, Math.min(r.width - tw, left + (left > r.width / 2 ? -tw - 10 : 10))) + "px";
@@ -1047,7 +1048,7 @@ const AG_HINT = {"Börsengang": "Erster Handelstag bzw. erwarteter Zeitraum des 
   "Quartalszahlen": "Termin für Quartalszahlen laut Yahoo Finance (kann sich verschieben)",
   "Behördenfrist": "Inkrafttreten oder Ende der Kommentarfrist laut Federal Register"};
 let agendaArt = "", agendaWatch = false;
-const todayIso = () => new Date().toISOString().slice(0, 10);
+const todayIso = () => new Date().toLocaleDateString("sv-SE");  // lokales Datum als JJJJ-MM-TT (UTC wäre nachts ein Tag zurück)
 const dayDiff = (iso) => Math.round((new Date(iso + "T12:00:00") - new Date(todayIso() + "T12:00:00")) / 864e5);
 const inDays = (n) => n === 0 ? "heute" : n === 1 ? "morgen" : n < 0 ? `vor ${-n} Tg.` : `in ${n} Tagen`;
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;

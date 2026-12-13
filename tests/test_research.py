@@ -38,7 +38,7 @@ def test_weekly_path_starts_at_100():
 def test_clean_series_drops_timezone_and_bad_values():
     idx = pd.date_range("2024-01-01", periods=40, freq="D", tz="America/New_York")
     s = pd.Series([1.0] * 39 + [None], index=idx)
-    out = market.clean_series(s)
+    out = market.clean_frame(s)["close"]
     assert out.index.tz is None and len(out) == 39
 
 
@@ -388,3 +388,15 @@ def test_quotes_update_respects_interval_and_budget(tmp_path):
     last_day = datetime.fromisoformat(st.quotes["T0"]["stand"]).replace(tzinfo=timezone.utc)
     assert quotes.signals(st.quotes, last_day)["f0"]["ausreisser"]["faktor"] >= 4  # frischer Ausreißer
     assert quotes.signals(st.quotes, now)["f0"]["ausreisser"] is None             # Wochen alt: kein Abzeichen
+
+
+def test_unfinished_day_is_not_the_last_volume_day():
+    from datetime import datetime, timezone
+    df = market.clean_frame(_ohlcv(120))
+    df.iloc[-1, df.columns.get_loc("volume")] = 200_000  # halber Tag
+    last = df.index[-1]
+    during = datetime(last.year, last.month, last.day, 16, 30, tzinfo=timezone.utc)
+    after = datetime(last.year, last.month, last.day, 22, 0, tzinfo=timezone.utc)
+    assert market.unfinished(df, during) and not market.unfinished(df, after)
+    assert 0.9 <= market.volume_stats(df, now=during)["volumen_faktor"] <= 1.1  # Vortag
+    assert market.volume_stats(df, now=after)["volumen_faktor"] < 0.3          # Tag fertig: wirklich wenig
