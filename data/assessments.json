@@ -4318,5 +4318,213 @@
   "veroeffentlicht": "2026-12-12T10:43:07+00:00",
   "bewertet_am": "2026-12-13T00:35:40+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c8d5d12ad0d7282a",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der KI-Rechenzentrumsentwickler Giga Energy hat 465 Millionen US-Dollar eingesammelt, um schlüsselfertige Rechenzentrums-Campuses innerhalb von neun Monaten zu liefern.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an schnell verfügbaren KI-Rechenzentren und der dazugehörigen Energieversorgung ist enorm. Eine Finanzierungsrunde über 465 Millionen US-Dollar zeigt starkes Investorenvertrauen in die schnelle Umsetzungsfähigkeit von Giga Energy.",
+  "risiken": "Lieferkettenengpässe bei Transformatoren und Stromnetzanbindungen sowie hohe Kapitalintensität können Bauzeiten verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "VRT",
+   "APLD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "AI Data Center Builder Giga Energy Raises $465M to Deliver Turnkey Campuses in Nine Months - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hX1RIV1JGVUFPblpsd0JVVFA4a3VfcDU4Si0xOGJTUU9iUVY1Q3E2UF91NzFMMXdsUXVtMS1vWjduei0yRnNTSDdVQkhLMm9MSVg4?oc=5",
+  "veroeffentlicht": "2026-12-13T01:34:48+00:00",
+  "bewertet_am": "2026-12-13T03:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "46f36ac25ab1c308",
+  "firma": "Reflexivity",
+  "firma_key": "reflexivity",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Reflexivity hat 52 Millionen US-Dollar für seine KI-gestützte Plattform für Investment-Research eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 1
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Anwendungen im Finanzsektor stoßen auf hohe Nachfrage. Mit 52 Millionen US-Dollar erhält Reflexivity solides Wachstumskapital, bewegt sich aber in einem kompetitiven Software-Markt.",
+  "risiken": "Starker Wettbewerb durch etablierte Finanzdatenanbieter und andere KI-Startups; geringerer Burggraben als bei Hardware- oder Infrastrukturfirmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "FDS",
+   "MSCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 52.0,
+  "quelle": "google_news",
+  "titel": "Reflexivity raises $52M for AI investment research platform — plus 8 more NYC VC deals to know - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT3Y1RlI3Y3BLNmZfNnhYX0J2clR5R3hPSERNb0hGWmN6X0h6TmpETEdWYTIyeXItVzhsUF96ZkJwUmh1STA5VDlHNXpiNVpvVzJ6ZklVZ3E5cFRWWktGUVZwZGZEVnVVY0c2dFNhMWhBM0t0bnI3eHF2UzhZcXF6X0ZIZkl6bFktbFMwZGJlZ1pBSEJMNDBjaExPOVJSQTNFbFFscmwxNlB6QQ?oc=5",
+  "veroeffentlicht": "2026-12-11T18:59:00+00:00",
+  "bewertet_am": "2026-12-13T03:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5a4083c1c5cb95f2",
+  "firma": "US-Army Rechenzentrums-Pachtprogramm Utah",
+  "firma_key": "us army rechenzentrums pachtprogramm utah",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Armee bietet ungenutztes Land auf einem Stützpunkt in Utah im Rahmen von 25-jährigen Pachtverträgen für den Bau von Rechenzentren an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 4,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Die Bereitstellung von staatlichem Land mit langfristigen Pachtverträgen beschleunigt den Ausbau von Rechenzentren erheblich und zeigt starke politische Unterstützung für digitale Infrastruktur.",
+  "risiken": "Bürokratische Genehmigungsverfahren und potenzielle Umwelt- oder Sicherheitsauflagen könnten die tatsächliche Nutzung verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "IRM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Army offers unused land at Utah base for data centers under 25-year leases - The Cool Down",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUHB1N0xyUU5POXozb3hxZlAyNFllNEhaVnRvSTNVRHBaT2VOZDdseGFFUkRBSXJrQmhVbVJENUlGbjlwamxtVGpWRmhkbFNkcmEwNzFIMXdDZFRKdjBXclg2T3NNUGZEN0lETjRjU3VibV84eGs0NmhjVVdQdlNHUkxn?oc=5",
+  "veroeffentlicht": "2026-12-12T13:17:00+00:00",
+  "bewertet_am": "2026-12-13T03:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "76b55ce1ad29f8c6",
+  "firma": "Karman",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman hat 320 Millionen US-Dollar für die Entwicklung von Kühlsystemen (Chillers) für KI-Chips und Rechenzentren eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Wärmemanagement ist einer der größten Engpässe bei modernen KI-Rechenzentren. Die hohe Finanzierungssumme von 320 Millionen US-Dollar unterstreicht die Relevanz von Karmans Kühltechnologie.",
+  "risiken": "Technologischer Wandel hin zu Chip-Designs oder Flüssigkühlung, die herkömmliche Chiller teilweise überflüssig machen könnten, wie Aussagen von Nvidia andeuten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVT",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Nvidia Says AI Chips Need No Chillers. Karman Raised $320M for One - Business Model Analyst",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMDlwUGdTTWJ4Ung5MTd0QUVNeV9WZVhZYTNwbm02QkkzdHoxYmZHRlc0NW9qcHVYMnBjdUdpS2ptaTN1b1VOZ2UwdXdFYzkweHRCOXVWOVE5WXM3VzNpYmNnWE90dUE3SlRGZzFIai1odUtiLUlHT1lZM2tfQ2IxTjJWYW5RRkRF?oc=5",
+  "veroeffentlicht": "2026-12-12T15:00:00+00:00",
+  "bewertet_am": "2026-12-13T03:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1a7ed4646c7268d9",
+  "firma": "Gorilla Technology",
+  "firma_key": "gorilla",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Gorilla Technology sucht eine Finanzierung über 1,7 Milliarden US-Dollar für den Aufbau einer auf Nvidia basierenden KI-Infrastruktur in Indien.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Der Aufbau souveräner KI-Infrastruktur in Wachstumsmärkten wie Indien bietet großes Potenzial. Das geplante Volumen von 1,7 Milliarden US-Dollar ist für das Unternehmen jedoch extrem ambitioniert.",
+  "risiken": "Es handelt sich bislang nur um die Suche nach Finanzierung; angesichts der Unternehmensgröße besteht ein erhebliches Risiko, dass die Summe nicht oder nur zu ungünstigen Konditionen aufgebracht wird.",
+  "boersenkuerzel": "GRRR",
+  "vergleichsfirmen": [
+   "NBIS",
+   "APLD",
+   "CORZ"
+  ],
+  "aliase": [
+   "Gorilla Technology Group"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1700.0,
+  "quelle": "google_news",
+  "titel": "Gorilla Technology seeks $1.7 billion financing for Nvidia-powered AI infrastructure in India. - CXO Digitalpulse",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU0lwR0Zrc211Z29tTDkxelZ4YVhLNkp0cVEtUzlaQmVPY2JqaWFObFBHSlkxSXJEaF9oYzZWZFI4SkE5YnAxU0FRTXpBbkN1bUlRblhqTDY1LW1hZkFBdTBJSnpjSk52YTlCQ0llQmFYbkROeXZqdjlVbXZVMEVmVlRpNHZhZUU4NURoN1ZLMFZzN2l5ZmFlNTBDZW1wODVGNVJzblcyRXhSUFplLUUzOVRReVdTRldnbzJ3SUliaFB4Uk0?oc=5",
+  "veroeffentlicht": "2026-12-11T06:31:04+00:00",
+  "bewertet_am": "2026-12-13T03:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
