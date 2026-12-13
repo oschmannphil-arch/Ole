@@ -501,8 +501,10 @@ def test_sec_ticker_names_keep_every_ticker_and_prefer_exchange():
         [1, "ALTER MANTEL CORP", "ABC", "OTC"],
         [2, "ECHTE FIRMA CO", "ABC", "NYSE"],
         [3, "NVIDIA CORP", "NVDA", "Nasdaq"]]}
-    names = listing.sec_ticker_names(raw)
+    names = {t: v["name"] for t, v in listing.sec_ticker_info(raw).items()}
     assert names == {"ABC": "ECHTE FIRMA CO", "NVDA": "NVIDIA CORP"}
+    idx = listing.parse_sec_tickers({"data": [[1, "ACME HOLDINGS INC", "ACMEF", "OTC"], [2, "Acme Holdings Corp", "ACME", "Nasdaq"]]})
+    assert idx["acme"]["ticker"] == "ACME"  # echte Börse verdrängt den früheren OTC-Eintrag
     from types import SimpleNamespace
     store = SimpleNamespace(analyses={"x": {"markt": {"kennzahlen": {"ABC": {}, "NVDA": {}}}}})
     out = registry.ticker_names(store, {"sec": {"namen": names, "index": {}}}, {"ABC": "Alter Mantel Corp"})

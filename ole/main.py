@@ -152,6 +152,10 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
                 note = f"Gemini-Fehler: {exc}"[:300]
                 if book is not None:
                     book.data["bewertung_fehler"] = fails + 1
+                    if fails >= 4:  # schon das kleinste Paket scheitert immer wieder: diese Meldungen aufgeben
+                        store.mark_seen(it.id for it in batch)
+                        book.data["bewertung_fehler"] = 0
+                        note += f" – {len(batch)} Meldungen nach wiederholten Fehlern übersprungen"
                 break
             if book is not None:
                 book.data["bewertung_fehler"] = 0

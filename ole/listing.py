@@ -50,9 +50,6 @@ def sec_ticker_info(data) -> dict[str, dict]:
     return {t: v for t, (_otc, v) in info.items()}
 
 
-def sec_ticker_names(data) -> dict[str, str]:
-    return {t: v["name"] for t, v in sec_ticker_info(data).items()}
-
 
 def parse_sec_tickers(data) -> dict[str, dict]:
     """Normalisierter Firmenname -> {name, ticker, boerse}. Verträgt beide Formate der SEC."""
@@ -61,8 +58,10 @@ def parse_sec_tickers(data) -> dict[str, dict]:
     for r in rows:
         name, ticker = str(r.get("name") or ""), str(r.get("ticker") or "").upper()
         key = canonical_key(name)
-        if key and ticker and key not in index:
-            index[key] = {"name": name, "ticker": ticker, "boerse": r.get("exchange") or ""}
+        boerse = r.get("exchange") or ""
+        old = index.get(key)
+        if key and ticker and (old is None or (old["boerse"] in ("", "OTC") and boerse not in ("", "OTC"))):
+            index[key] = {"name": name, "ticker": ticker, "boerse": boerse}
     return index
 
 
