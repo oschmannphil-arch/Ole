@@ -4526,5 +4526,206 @@
   "veroeffentlicht": "2026-12-11T06:31:04+00:00",
   "bewertet_am": "2026-12-13T03:32:23+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dd1d3f529d972017",
+  "firma": "Indien Halbleiter-Förderprogramm",
+  "firma_key": "indien halbleiter förderprogramm",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Indien startet einen umfassenden Halbleiter-Plan im Volumen von 1,27 Lakh Crore Rupien.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Staatliche Förderprogramme in dieser Größenordnung geben der globalen Halbleiter-Lieferkette und Ausrüstern starken Rückenwind. Indien positioniert sich damit als alternativer Fertigungsstandort.",
+  "risiken": "Umsetzungsrisiken, lange Bauzeiten für Chipfabriken und Abhängigkeit von ausländischem Know-how.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSM",
+   "ASML",
+   "AMAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "India Launches Massive 1.27 Lakh Crore Chip Plan - TechnoSports Media Group",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOblhWSUxPVVl1UURpQmhjVmZwam8zT3lSQ21CZUtreEdlNFRLODBsOHZ1SUV5OXlBakM5aXVfRlBJbEFTQjVJWWJndlhzYUtJSXRoV0dHcGdqX05sZy1MbXg1OGJtR05YTi1vWllDTHJRblRxREszaUFZd2JhV2JNeXhn?oc=5",
+  "veroeffentlicht": "2026-12-11T22:47:56+00:00",
+  "bewertet_am": "2026-12-13T06:31:17+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0b4d942b35932e0b",
+  "firma": "Blue Origin",
+  "firma_key": "blue origin",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Blue Origin hat seine erste externe Finanzierungsrunde in Höhe von 10 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Die erste externe Kapitalaufnahme über 10 Milliarden US-Dollar unterstreicht den hohen Kapitalbedarf für Raumfahrt-Infrastruktur und öffnet die Tür für spätere Kapitalmarktschritte.",
+  "risiken": "Hohe Entwicklungskosten, Verzögerungen bei Raketenstarts und starke Konkurrenz durch SpaceX.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "LMT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10000.0,
+  "quelle": "google_news",
+  "titel": "[WOWTALE Global Weekly #8] Blue Origin's $10B First Outside Round Leads a Week of Nine-Figure Bets on Space, Data Centers and Agents - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qMFpHZ2pjSVlmWVJSS05IY0lzY1dyMzlpXzYxQ293UWVfR3RZSjFfOWZxb3BoRWZwXy1HdVJDXzRhTk43OWdWaGl5SzQySE42dG53?oc=5",
+  "veroeffentlicht": "2026-12-13T03:38:46+00:00",
+  "bewertet_am": "2026-12-13T06:31:17+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dac82da436b5a50d",
+  "firma": "Mercor",
+  "firma_key": "mercor",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Google stoppt die Zusammenarbeit mit dem mit 20 Milliarden US-Dollar bewerteten Daten-Labeling-Anbieter Mercor aufgrund verstärkter China-Prüfungen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Mercor hat eine sehr hohe Bewertung von 20 Milliarden US-Dollar im Bereich KI-Trainingsdaten erreicht. Der Verlust oder das Pausieren eines Großkunden wie Google wegen geopolitischer Bedenken ist jedoch ein erheblicher Rückschlag.",
+  "risiken": "Kundenkonzentration, regulatorische und geopolitische Risiken im Zusammenhang mit China sowie Reputationsschäden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "APP",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Google Halts Work With $20 Billion Data Labeler Mercor as China Scrutiny Intensifies - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PT2N4Y3JJczcwdjdIS00yd3ZOMmxlYTZobTJhT0xpY1VaNW1Ob1BjX21tZ0czUndBU0JoN0ZHZGZJd0pEaW51dS1LNkxtMHJ1R3pVX3MxdzlWR3dYdjRNSlZtaXk3UUcxWjhBcnV1dlczXzZuOGc?oc=5",
+  "veroeffentlicht": "2026-12-13T04:55:00+00:00",
+  "bewertet_am": "2026-12-13T06:31:17+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f091c7b33292183e",
+  "firma": "Taiwan KI-Recheninitiative",
+  "firma_key": "taiwan ki recheninitiative",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Taiwan strebt ein 100-Milliarden-US-Dollar-Programm für KI-Rechenkapazitäten an, das auch kleineren Unternehmen Zugang bieten soll.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Eine staatlich gestützte Initiative über 100 Milliarden US-Dollar für KI-Rechenleistung stärkt die Nachfrage nach Chips, Servern und Rechenzentrums-Infrastruktur massiv.",
+  "risiken": "Geopolitische Spannungen in der Region sowie Energie- und Netzengpässe beim Ausbau von Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "TSM",
+   "SMCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Taiwan seeks $100 billion for AI computing, with access for smaller businesses - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNanI3cVZvbUFsbTQtM2ZCdjFhUjVNSzVtNEUtRG9Na0JENWpZMGlSY1pCa3cyNEQ3cHBmV184VElLVXVPTDY5YVBUZmhJNEJzZkNIRkFBT1gyeTMxTzJyZ3FDYURYQUJybm9WY2IxaDNkLV9nWnpYMjUtQ0FlT3JTbGhwVEVsWDdGTmUtWGl4Ykk5Q0hzXzVQbnBrSThyTHAyVEs3UkVFMDNSR3U0YWRj?oc=5",
+  "veroeffentlicht": "2026-12-12T21:36:47+00:00",
+  "bewertet_am": "2026-12-13T06:31:17+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "04675aeda0c5b664",
+  "firma": "New Lantern",
+  "firma_key": "new lantern",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "New Lantern meldet eine Versiebenfachung des vertraglich gesicherten Umsatzwachstums und schließt eine Finanzierungsrunde über 55 Millionen US-Dollar ab.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Starkes Umsatzwachstum kombiniert mit einer 55-Millionen-Dollar-Finanzierungsrunde zeigt gute kommerzielle Traktion.",
+  "risiken": "Wenig öffentliche Details zu Technologie und Wettbewerbsumfeld; frühe Wachstumsphase.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TEM",
+   "RXRX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 55.0,
+  "quelle": "google_news",
+  "titel": "New Lantern reports sevenfold contracted revenue growth alongside $55 million round - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNjZMRWV5bzhsaWJRVjM4dUNySG1jbkI3SE1DV0t1N1A1U0wzS2pmakI3YW5ZVTRTUkxQY2dxYXZNVGdiMTl1cF9JaVU5UVRidE9pXzg3anIxTEdjYkdZS2tURl9iaERfUVFIaUU1ZDJyNjZab1R4SFotbjROOHlfek1neEZIcmF0bE1FYmtQRV9MdVBtbVJsdGdBWHZzaldjTzlBYkRHRHpQaDhMUGd3WmVfSlcyMjA?oc=5",
+  "veroeffentlicht": "2026-12-13T04:54:00+00:00",
+  "bewertet_am": "2026-12-13T06:31:17+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
