@@ -4727,5 +4727,127 @@
   "veroeffentlicht": "2026-12-13T04:54:00+00:00",
   "bewertet_am": "2026-12-13T06:31:17+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "573a7832b35d2faf",
+  "firma": "Overland AI",
+  "firma_key": "overland",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das auf autonome Bodensysteme spezialisierte Startup Overland AI hat eine Series-B-Finanzierungsrunde über 360 Millionen US-Dollar bei einer Bewertung von 1,5 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Bewertung von 1,5 Milliarden US-Dollar erreicht Overland AI den Unicorn-Status in einem stark wachsenden Markt für autonome Bodensysteme. Die hohe Finanzierungssumme deutet auf starkes Investorenvertrauen und potenzielle Verteidigungs- oder Industrieanwendungen hin. Ein Börsengang innerhalb der nächsten drei Jahre ist bei weiterem Wachstum plausibel.",
+  "risiken": "Hoher Kapitalbedarf für Hardware-Integration und lange Beschaffungszyklen im Verteidigungs- und Industriesektor. Zudem besteht starker Wettbewerb durch etablierte Rüstungs- und Robotikunternehmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.5,
+  "finanzierung_mio_usd": 360.0,
+  "quelle": "google_news",
+  "titel": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
+  "veroeffentlicht": "2026-12-13T02:29:06+00:00",
+  "bewertet_am": "2026-12-13T09:30:27+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "90069928cd7d5191",
+  "firma": "Rebellions",
+  "firma_key": "rebellions",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Samsung prüft eine Beteiligung in Höhe von 300 Milliarden Won an dem südkoreanischen KI-Chip-Entwickler Rebellions.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Rebellions entwickelt spezialisierte KI-Beschleuniger und profitiert direkt vom globalen Bedarf an Alternativen zu Nvidia. Eine strategische Beteiligung durch Samsung würde sowohl die Kapitalbasis stärken als auch den Zugang zu führender Halbleiterfertigung sichern.",
+  "risiken": "Der Markt für KI-Chips wird extrem stark von Nvidia dominiert. Zudem ist der Deal laut Meldung noch in der Prüfung und nicht final abgeschlossen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "ARM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObmRiZWFuelRIU2lVOENMU3JCS2pIR05OODE1MVFXZ3lGUE0yTks1SXQ1ajlINGdCRW12VjhjYllFZjhoS3lUNVlJeld5eTUzY1FUS0YtNFBocTNYRXc3elNsOGMxbFhzZ2xYcElvUEtkUWs1cVE?oc=5",
+  "veroeffentlicht": "2026-12-13T08:05:00+00:00",
+  "bewertet_am": "2026-12-13T09:30:27+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6bfc282064a10da9",
+  "firma": "DeepSeek",
+  "firma_key": "deepseek",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup DeepSeek peilt laut Berichten eine Bewertung von 250 Milliarden US-Dollar im Vorfeld eines möglichen Börsengangs im Jahr 2027 an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "DeepSeek hat sich als einer der bedeutendsten Akteure im Bereich effizienter KI-Modelle etabliert. Eine angestrebte Bewertung von 250 Milliarden US-Dollar unterstreicht die enorme Marktbedeutung, auch wenn ein Börsengang im Jahr 2027 noch von vielen Faktoren abhängt.",
+  "risiken": "Geopolitische Spannungen, Exportbeschränkungen für KI-Chips sowie regulatorische Hürden könnten einen internationalen Börsengang erschweren oder verzögern. Zudem ist der Wettbewerb bei Basismodellen intensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 250.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DeepSeek IPO: AI Startup Eyes $250 Billion Valuation Ahead of Potential 2027 Listing - MEXC",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mRWFmd2VYZ3RDRVMxZFdUd2FLdzFibGZfXzM5RDhfM3kzWmFoRnFMbFpUdVE0MnBmclQzMFJlY1NDOVpoNUo5TjkzdUNOdkdrcjRUblk2RGJib0hLbDBfX2JyMVBMMk1XTmFtQ3lR?oc=5",
+  "veroeffentlicht": "2026-12-12T11:15:32+00:00",
+  "bewertet_am": "2026-12-13T09:30:27+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
