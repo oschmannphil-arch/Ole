@@ -2404,5 +2404,506 @@
     "dokument": "ck0002110365-20260918.htm"
    }
   ]
+ },
+ "coreweave": {
+  "cik": 1769628,
+  "abgerufen_am": "2026-12-13T12:29:35+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001769628-26-000490",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+    "dokument": "crwv-20261207.htm"
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 5.221 Aktien für 267.679 $",
+    "acc": "0001769628-26-000483",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000483/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5221,
+     "verkauf_usd": 267679
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Venturo Brian M (Chief Strategy Officer, Aufsichtsrat), 6.187 Aktien für 261.612 $",
+    "acc": "0001769628-26-000482",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000482/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Venturo Brian M",
+     "rolle": "Chief Strategy Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6187,
+     "verkauf_usd": 261612
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: McVeety Kristen J (GC and Secretary), 4.173 Aktien für 176.450 $",
+    "acc": "0001769628-26-000480",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000480/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "McVeety Kristen J",
+     "rolle": "GC and Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 4173,
+     "verkauf_usd": 176450
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: McBee Brannin (Chief Development Officer), 3.864 Aktien für 163.378 $",
+    "acc": "0001769628-26-000478",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000478/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "McBee Brannin",
+     "rolle": "Chief Development Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 3864,
+     "verkauf_usd": 163378
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Jain Sachin (Chief Operating Officer), 7.655 Aktien für 323.679 $",
+    "acc": "0001769628-26-000476",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000476/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Jain Sachin",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 7655,
+     "verkauf_usd": 323679
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 13.753 Aktien für 581.514 $",
+    "acc": "0001769628-26-000474",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000474/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Intrator Michael N",
+     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 13753,
+     "verkauf_usd": 581514
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Goldberg Chen (EVP, Product & Engineering), 9.053 Aktien für 382.794 $",
+    "acc": "0001769628-26-000472",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000472/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Goldberg Chen",
+     "rolle": "EVP, Product & Engineering",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 9053,
+     "verkauf_usd": 382794
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Baker Jeff (Principal Accounting Officer), 1.318 Aktien für 55.730 $",
+    "acc": "0001769628-26-000470",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000470/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Baker Jeff",
+     "rolle": "Principal Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1318,
+     "verkauf_usd": 55730
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 10.550 Aktien für 446.090 $",
+    "acc": "0001769628-26-000468",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000468/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 10550,
+     "verkauf_usd": 446090
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: HUTCHINS GLENN H (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001769628-26-000466",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000466/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "HUTCHINS GLENN H",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001769628-26-000465",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/crwv-20260930.htm",
+    "dokument": "crwv-20260930.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Jain Sachin (Chief Operating Officer), 13.611 Aktien für 629.237 $",
+    "acc": "0001769628-26-000462",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000462/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Jain Sachin",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 13611,
+     "verkauf_usd": 629237
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001769628-26-000461",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000461/crwv-20261110.htm",
+    "dokument": "crwv-20261110.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Baker Jeff (Principal Accounting Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001769628-26-000457",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000457/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Baker Jeff",
+     "rolle": "Principal Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Goldberg Chen (EVP, Product & Engineering), 19.904 Aktien für 925.505 $",
+    "acc": "0001769628-26-000453",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000453/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Goldberg Chen",
+     "rolle": "EVP, Product & Engineering",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 19904,
+     "verkauf_usd": 925505
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Baker Jeff (Principal Accounting Officer), 6.670 Aktien für 407.947 $",
+    "acc": "0001769628-26-000452",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000452/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Baker Jeff",
+     "rolle": "Principal Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6670,
+     "verkauf_usd": 407947
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: WHITMAN MARGARET C (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001769628-26-000451",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000451/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "WHITMAN MARGARET C",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000450",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000450/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000449",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000449/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000448",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000448/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-08",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000447",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000447/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-08",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000446",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000446/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000445",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000445/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000444",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000444/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000443",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000443/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000442",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000442/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000441",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000441/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000440",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000440/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000439",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000439/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000438",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000438/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-10-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000437",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000437/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000435",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000435/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000434",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000434/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000433",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000433/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-22",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft, sonstiges Ereignis",
+    "acc": "0001769628-26-000432",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/crwv-20260917.htm",
+    "dokument": "crwv-20260917.htm"
+   },
+   {
+    "datum": "2026-09-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001104659-26-109005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926109005/xslF345X06/tm2625774-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2625774-1_4seq1.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001769628-26-000430",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000430/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001769628-26-000429",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm",
+    "dokument": "crwv-20260917.htm"
+   },
+   {
+    "datum": "2026-09-17",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001628280-26-062362",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026062362/crwvfilingfees091526.htm",
+    "dokument": "crwvfilingfees091526.htm"
+   }
+  ]
  }
 }
