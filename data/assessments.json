@@ -5669,5 +5669,250 @@
   "veroeffentlicht": "2026-12-14T05:17:38+00:00",
   "bewertet_am": "2026-12-14T06:31:10+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "29e62b339e6ca2ab",
+  "firma": "planqc",
+  "firma_key": "planqc",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ein von planqc geführtes Konsortium hat einen britischen Regierungsauftrag im Wert von fast 16,77 Mio. Euro zur Entwicklung fehlertoleranten Quantencomputings gewonnen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "planqc positioniert sich als relevanter europäischer Akteur im Bereich Quantencomputing auf Basis neutraler Atome. Der staatliche Auftrag aus Großbritannien validiert die Technologie und sichert nicht-verwässernde Finanzierung.",
+  "risiken": "Fehlertolerantes Quantencomputing ist technologisch extrem anspruchsvoll und langfristig. Die Kommerzialisierung und ein möglicher Börsengang liegen noch weit in der Zukunft.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "planqc-led team wins nearly €16.77 million UK govt contract to push fault-tolerant quantum computing - EU-Startups",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYU94elQ1OXRrM0F1ZDc4TXhJVmp3eUpTNGljVm90WXVBbk52UlpYcWpYUjhaY3gxOHJXc0RiTUxET1RFeTZKaDdkM3N1dTZOOVRNTjNMZ2RjeWhxc1FtdTQ0RTZxbzg1aUMycnh0V3kzZTNpM0ItbWYxWnJxVDhZZzZCMXpsZU83eWZ1dnZPenRRN1BQeXJlUHVmLWtxSFI0TURnRTBZeWN2cGJXUUNYcWFQbk1zSzJGX29qdm1vaTFrdVlOSThabjFQdVk3TFRwY0UyZnVVU2hwaHpPd2twaVRMZXRXaVhJSlE?oc=5",
+  "veroeffentlicht": "2026-12-14T07:06:07+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4779d45e0e9ffbc0",
+  "firma": "PulpoSemi",
+  "firma_key": "pulposemi",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das irische Halbleiter-Startup PulpoSemi hat 10,5 Mio. US-Dollar eingesammelt, um Leistungsverluste bei der Stromversorgung von KI-Prozessoren in Rechenzentren um über 50 % zu senken.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Energieeffizienz bei der Stromversorgung von KI-Chips ist eines der größten Nadelöhre moderner Rechenzentren. Eine Reduktion der Verluste um über 50 % adressiert einen massiven Wachstumsmarkt.",
+  "risiken": "Das Unternehmen befindet sich noch in einer frühen Phase und muss die Serienreife sowie die Integration bei großen Chip- oder Rechenzentrumsbetreibern erst beweisen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MPWR",
+   "IFX",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.5,
+  "quelle": "google_news",
+  "titel": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50% - Tech.eu",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOXVRS0RGMlBLQjlGa1Qydi1vd1pLTEpQal84c201S2pkOUF0cjJ0U0EtR3NrNlFEMFZIMFo5OGwtYkl2TEY5b3I1NGNaZkpNcWZYR1pwcVlOQW9yNFRxOE5XdHVoNUREREEzQW5nMDZCNTlhTDU0STllbWNVaU9hYzB3ZTg0Q3FJa1BMZnBRR1JFdExrQ2ZRSTBaUEJUWkdWZWpaUjU4LU5FNjIz?oc=5",
+  "veroeffentlicht": "2026-12-14T08:00:42+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "30f84ebd0fefb2c1",
+  "firma": "LatentWorlds",
+  "firma_key": "latentworlds",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "LatentWorlds hat 31 Mio. US-Dollar eingesammelt, um eine Dateninfrastruktur-Schicht (Data Layer) speziell für Robotik-Anwendungen aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Trainings- und Betriebsdaten sind ein zentraler Engpass für KI-gestützte Robotik. Eine Finanzierungsrunde von 31 Mio. US-Dollar deutet auf starkes Investorenvertrauen in diese Infrastruktur-Nische hin.",
+  "risiken": "Über die genauen technologischen Alleinstellungsmerkmale und bestehende Kunden ist aus der Meldung wenig bekannt. Der Wettbewerb im Bereich KI-Dateninfrastruktur ist hoch.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "ISRG",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 31.0,
+  "quelle": "google_news",
+  "titel": "LatentWorlds Raises $31M to Build the Data Layer for Robots - FourWeekMBA",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaTZuTllCYWNXLXZBMDB6YUJ5ZjJuMDRoYWY5eUxjTnBsRnNDcmVvLU15NU5mZjBvSkRKc3c2UGJoUm9rMmdRaGN1UHdfUW9Vbkh1Zm0yQUkxTjJpdFdEbFJ1WE1nc0ZmRlI5TERObmRPM1N2RUFJQ25MWjZiTmVkYkN4S296ZG9BMnpuT0tPcw?oc=5",
+  "veroeffentlicht": "2026-12-14T06:43:58+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d9dc9dbfd86effb1",
+  "firma": "Constl",
+  "firma_key": "constl",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Constl hat 60 Mio. US-Dollar unter Führung von 360 ONE Asset eingesammelt, um Indiens KI-fähige Glasfaser- und Netzwerkinfrastruktur auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Mit dem massiven Ausbau von Rechenzentren in Indien steigt der Bedarf an leistungsfähigen Glasfaserverbindungen rasant. Die 60-Mio.-Dollar-Runde ermöglicht den schnellen Ausbau dieser kritischen Infrastruktur.",
+  "risiken": "Der Aufbau von Glasfasernetzen ist kapitalintensiv und erfordert hohe Vorabinvestitionen. Zudem besteht Konkurrenz durch etablierte indische Telekommunikationskonzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "COHR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 60.0,
+  "quelle": "google_news",
+  "titel": "Constl Raises $60 Million Led by 360 ONE Asset to Expand India’s AI-Ready Network Infrastructure - ascendants.in",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM09KdUlxcnJVdFhZZnJTWmNGaHBMOThwSVNXYTBVUENuWFRWb0daMlBNSjhFYURoU19Db29pU05lYmxJcG1wS21kS3RWOEthZnlNTDgtMG9pSWpzUmx6TTdtZGV2OW9ISzUyYi1qSHhvNXhEVDRFLVQ5ZW0tbFBWTnZJRjhMMFY4cnoyUXlFYlhTdGM3ZW1LSXpkeXNEUjhEMUYyaDdsN093TE4welBGUzZNTFhmSVc0Z2lWek1hLUdJZw?oc=5",
+  "veroeffentlicht": "2026-12-14T09:08:14+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "62bb19a6f3cc0078",
+  "firma": "Rivan",
+  "firma_key": "rivan",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Rivan hat eine Series-B-Finanzierungsrunde über 100 Mio. US-Dollar abgeschlossen, um synthetisches Erdgas direkt aus Sonnenlicht herzustellen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-B-Runde über 100 Mio. US-Dollar signalisiert erhebliches institutionelles Interesse an synthetischen Kraftstoffen. Wenn die Produktion wirtschaftlich skaliert werden kann, adressiert Rivan einen riesigen Energiemarkt.",
+  "risiken": "Synthetische Kraftstoffe stehen oft vor hohen Energieverlusten und Kostennachteilen gegenüber fossilem Erdgas oder direkter Elektrifizierung. Die industrielle Skalierung ist noch unbewiesen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLUG",
+   "BE",
+   "FSLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Rivan Raises $100M Series B to Make Natural Gas From Sunlight - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NRnJFMTU0dmJ5WTNOclhNODNKZFVBcjVRVjhfOUVjR2hRN0hhaVJnWklhRHRneHU1UVdpVmpsUEVlOEZBMWZ3WWF2ejR3WHZlQmRj?oc=5",
+  "veroeffentlicht": "2026-12-14T08:51:13+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d1da84b409666901",
+  "firma": "DeepX",
+  "firma_key": "deepx",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Entwickler von On-Device-KI-Chips DeepX hat eine Direktinvestition von 15 Mio. US-Dollar von der staatlichen Korea Eximbank erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Energieeffiziente KI-Chips für Endgeräte (Edge AI) sind ein stark wachsendes Segment. Die Direktinvestition durch die Korea Eximbank unterstreicht die strategische Bedeutung des Unternehmens für die südkoreanische Halbleiterindustrie.",
+  "risiken": "Der Markt für Edge-KI-Chips ist hart umkämpft, sowohl durch etablierte Halbleiterriesen als auch durch zahlreiche andere Startups.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ARM",
+   "QCOM",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "On-Device AI Chipmaker DeepX Draws $15M Direct Investment from Korea Eximbank - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Jd2VJSFUtVVFWUVhuem53Z0JoMWFnNXByTGs2OFdPWG40MXYxUFBJQzdxbXlzRW1POC1oWjU2bFJUMHNBcGVpVzRUaHFlV2dGM3Br?oc=5",
+  "veroeffentlicht": "2026-12-14T08:01:12+00:00",
+  "bewertet_am": "2026-12-14T09:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
