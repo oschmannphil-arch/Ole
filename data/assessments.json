@@ -6442,5 +6442,211 @@
   "veroeffentlicht": "2026-12-14T09:17:01+00:00",
   "bewertet_am": "2026-12-14T18:34:19+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "160fdbed730e4f94",
+  "firma": "Antares Nuclear",
+  "firma_key": "antares nuclear",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Antares Nuclear hat in weniger als 5 Monaten 935 Millionen US-Dollar an Finanzierung eingeworben, um der stark steigenden Stromnachfrage durch KI-Rechenzentren gerecht zu werden.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen profitiert massiv vom Energiehunger von KI-Infrastrukturen und zieht erhebliche Summen an Kapital an. Die rasche Mittelbeschaffung unterstreicht das hohe Investoreninteresse an nuklearen Energielösungen für Rechenzentren.",
+  "risiken": "Regulatorische Hürden im Nuklearbereich und lange Bauzeiten für Reaktoren bergen erhebliche Projektrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 935.0,
+  "quelle": "google_news",
+  "titel": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzNKN2RJSmYyVWZoaV9ac2pXUjhwaEd1T0lnM2FzWW5TaktaTGRjVGtkOUtjUkNhcWZEanBfNEFoc3lOQWZYRnp6U1JVS3ZSRnRwSWNiLUUyUU1HTXROeFRMM2Z2a09nbGhEWm5UelRDVkhUUHhuTFpJcktuLWVXMFVKZGNoS0Y4d29admNacGdma3loaERpcE91eFc?oc=5",
+  "veroeffentlicht": "2026-12-14T19:13:47+00:00",
+  "bewertet_am": "2026-12-14T21:31:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2f4a777d783127f9",
+  "firma": "TAE",
+  "firma_key": "tae",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die Aktionäre von Trump Media haben der geplanten Fusion mit dem Kernfusionsunternehmen TAE grünes Licht gegeben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die Zustimmung der Aktionäre bringt TAE einen Schritt näher an einen Börsengang oder eine öffentlich gehandelte Struktur über den Zusammenschluss. Kernfusion ist ein potenzieller Gamechanger für die Energieversorgung von KI und Rechenzentren.",
+  "risiken": "Die kommerzielle Machbarkeit der Kernfusion ist weiterhin technologisch hochriskant und zeitlich ungewiss.",
+  "boersenkuerzel": "DJT",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [
+   "TAE Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Media shareholders greenlight proposed merger with nuclear fusion firm TAE - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUXB2cXBlV0tNMmlkdzMyWVA5d0M4cmVzQy0wYk1DeU5EdmdmUURyNlFEOU12emN3Xy0wUXFycTNDNzJYdXMwdTZvTm5TM1BuYnFXNHk1aXhGNmR4N19TaVJuTlU5em1CTVhlbEpGRF9fZUFnZDVUdWN6aC1udlNKd1U3TkpPZDV1R3k1TW56ZExpTHBiUmxialgycHc1TUNlbGE2VTE1SXBEWTQ5elNjTUdwVzZoZDctZF9mSmYxUGdLQ3VZaXZpSjRQSUpyS3kxSUhVU1Vhc2p0dHQ2?oc=5",
+  "veroeffentlicht": "2026-12-14T21:20:20+00:00",
+  "bewertet_am": "2026-12-14T21:31:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "25b38792dbd30cc4",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Wall-Street-Banken haben die Beobachtung von Anthropic mit einer Kaufempfehlung und Kurszielen von bis zu 185 US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 6
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Als einer der führenden KI-Modellentwickler treibt Anthropic den Markt voran. Die Analystenberichte deuten auf eine zunehmende finanzielle Reife und Marktpräsenz hin.",
+  "risiken": "Hohe Entwicklungskosten und starker Wettbewerb durch OpenAI und Google.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Wall Street banks start Anthropic at Buy with targets up to $185 - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUS1BM0RrSkMwM0FSVVdSZHYzd0pLLWlPbEhaM3gzbVJ0aU4zcjlwWTI2UWlaVERIZEZ4U2V5dkVVSEdabEZRbVBXSDdGWG1kSEVJcHN6ZnZCbndSVFNzVGVfMzdZNkRjM2JPZE5fRGxqVURuV0dGbGdLdzlJTy12UktHUTRZOGcwYXljQ0w4QzhhcEVxRkJxMXN0NTUweXB3WU5NcWQ0TQ?oc=5",
+  "veroeffentlicht": "2026-12-14T13:27:38+00:00",
+  "bewertet_am": "2026-12-14T21:31:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8b27cfa9fe20aab0",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "ClickHouse hat in einer Finanzierungsrunde 500 Millionen US-Dollar bei einer Bewertung von 25 Milliarden US-Dollar unter Führung von Goldman Sachs eingenommen und peilt einen Börsengang für 2028 an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 4
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die enorme Bewertung und die Beteiligung tierischer Investoren wie Goldman Sachs spiegeln die hohe Nachfrage nach effizienten Datenbanken für KI-Datenströme wider.",
+  "risiken": "Intensiver Wettbewerb im Bereich Cloud-Datenbanken und Datenanalytik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MDB",
+   "ESTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2028",
+  "bewertung_mrd_usd": 25.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "ClickHouse Lands $500M at $25B Valuation, Eyes 2028 Listing as AI Data Demand Surges - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiclhGbTdBY2FzQi1xNjlZTHQtdlhvV001cW5EU2N6NzFVT2dEVlI2YUNUZV90NjNZWklYUXpBN2UyUkplbU5iaTNIR0lFejE2a0xka0FTaVhHTlF4QmROYWVERk1QYkxJT2xrMzZEWXBKUG1hU1E?oc=5",
+  "veroeffentlicht": "2026-12-14T17:35:00+00:00",
+  "bewertet_am": "2026-12-14T21:31:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d5ec27b2683a1d8a",
+  "firma": "Perplexity",
+  "firma_key": "perplexity",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Perplexity hat eine von Nvidia unterstützte Finanzierungsrunde bei einer Bewertung von 35 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 4
+  },
+  "score": 81,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Die Beteiligung von Branchengrößen wie Nvidia und die enorme Bewertung von 35 Milliarden US-Dollar unterstreichen Perplexitys starke Position im KI-Suchmarkt.",
+  "risiken": "Hoher Konkurrenzdruck durch etablierte Suchmaschinenriesen und andere KI-Assistenten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "NVDA"
+  ],
+  "aliase": [
+   "Perplexity AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 35.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Perplexity closes Nvidia-backed round at a $35 billion valuation - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGpzdlU5T3VlMzN4UkdDVzdaaXVqYjJsRElLWWxMOUxkaDVUVmdHcnVJRlV5dldVbVRGbGxsRG8xME9wVFlTX3BTX2sySFc1cmFQN09UQkJsYVZFaDBoUm52ZGVIU092dUZ4RWdneFlZZ2laUlNYWWd6UjVROHFZeEVQcmRsY2NXaGJKYw?oc=5",
+  "veroeffentlicht": "2026-12-14T18:35:21+00:00",
+  "bewertet_am": "2026-12-14T21:31:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

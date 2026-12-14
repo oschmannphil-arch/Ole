@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -1510,8 +1510,17 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-14",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen, sonstiges Ereignis",
+    "acc": "0001193125-26-495937",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+    "dokument": "orcl-20261214.htm"
+   },
    {
     "datum": "2026-12-08",
     "form": "4",
@@ -2065,7 +2074,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2125,7 +2134,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2221,8 +2230,17 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-14",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung, sonstiges Ereignis",
+    "acc": "0001193125-26-495914",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130999/000119312526495914/d356370d8k.htm",
+    "dokument": "d356370d8k.htm"
+   },
    {
     "datum": "2026-12-11",
     "form": "8-K",
@@ -2236,7 +2254,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -2332,7 +2350,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -3052,7 +3070,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-14T18:29:35+00:00",
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3314,6 +3332,165 @@
     "acc": "0001213900-26-100190",
     "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026100190/ea0305526-8k_usarare.htm",
     "dokument": "ea0305526-8k_usarare.htm"
+   }
+  ]
+ },
+ "tae": {
+  "cik": 1849635,
+  "abgerufen_am": "2026-12-14T21:29:37+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-02",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, neue Verbindlichkeit, sonstiges Ereignis",
+    "acc": "0001437749-26-038691",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+    "dokument": "djt20261201_8k.htm"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001437749-26-038576",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038576/djt20261125_8k.htm",
+    "dokument": "djt20261125_8k.htm"
+   },
+   {
+    "datum": "2026-11-30",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Vertrag beendet, neue Verbindlichkeit, Mitteilung an Investoren",
+    "acc": "0001437749-26-038459",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038459/djt20261130_8k.htm",
+    "dokument": "djt20261130_8k.htm"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: McGurn Kevin (Interim CEO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-038086",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038086/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "McGurn Kevin",
+     "rolle": "Interim CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001437749-26-037406",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926037406/djt20261117_8k.htm",
+    "dokument": "djt20261117_8k.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Novachki Vladimir (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-036966",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036966/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Novachki Vladimir",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Glabe Scott (General Counsel) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-036963",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036963/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Glabe Scott",
+     "rolle": "General Counsel",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Juhan Phillip (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-036960",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036960/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Juhan Phillip",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: McGurn Kevin (Interim CEO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-036958",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926036958/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "McGurn Kevin",
+     "rolle": "Interim CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001437749-26-035886",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035886/djt20260819_8k.htm",
+    "dokument": "djt20260819_8k.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001437749-26-035884",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
+    "dokument": "djt20260930_10q.htm"
+   },
+   {
+    "datum": "2026-09-30",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Mitteilung an Investoren",
+    "acc": "0001437749-26-031535",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926031535/djt20260930_8k.htm",
+    "dokument": "djt20260930_8k.htm"
    }
   ]
  }
