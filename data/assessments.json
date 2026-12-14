@@ -5503,5 +5503,171 @@
   "veroeffentlicht": "2026-12-12T12:31:00+00:00",
   "bewertet_am": "2026-12-14T03:30:11+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8dc7104181f3dd04",
+  "firma": "Beacon Photonics",
+  "firma_key": "beacon photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI",
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Beacon Photonics hat 20 Mio. US-Dollar eingesammelt, um Präzisionslaser auf Chips zu miniaturisieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Integrierte Präzisionslaser auf Chips (Photonik) sind eine wichtige Schlüsseltechnologie für optische Verbindungen in KI-Rechenzentren sowie für Quantencomputing. Die Finanzierung von 20 Mio. US-Dollar ermöglicht die Weiterentwicklung der Chip-Miniaturisierung.",
+  "risiken": "Hohe technische Komplexität bei der Skalierung und Integration in bestehende Halbleiterfertigungsprozesse.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "COHR",
+   "LITE",
+   "IPGP"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 20.0,
+  "quelle": "google_news",
+  "titel": "Beacon Photonics raises $20M to shrink precision lasers onto chips, SiliconANGLE reports - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0xcEhic0U5bDBuMk11b3ZQVmFiNXg4SWxrdGczeUc5X0puN3BlcEhZQi1QZ0RDM1pGMFJpOGtNakM4RVZE?oc=5",
+  "veroeffentlicht": "2026-12-14T02:42:36+00:00",
+  "bewertet_am": "2026-12-14T06:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f4f29426f3131da3",
+  "firma": "Constl",
+  "firma_key": "constl",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Constl hat in einer von 360 ONE Asset angeführten Finanzierungsrunde 60 Mio. US-Dollar für den Ausbau KI-fähiger Netzwerkinfrastruktur erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Der Bedarf an leistungsfähiger Netzwerkinfrastruktur für KI-Rechenzentren wächst stark. Mit 60 Mio. US-Dollar frischem Kapital kann Constl seine Infrastruktur deutlich ausbauen.",
+  "risiken": "Hoher Kapitalbedarf beim Infrastrukturausbau und starker Wettbewerb durch etablierte Telekommunikations- und Netzwerkanbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "ANET"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 60.0,
+  "quelle": "google_news",
+  "titel": "Constl raises $60 Mn led by 360 ONE Asset to expand AI-ready network infrastructure - Entrackr",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMjE2RnljRGR4RDBCUl90enJiVUhhTUdjbUJKVWhiTllla0w1ZGVmczdQMjRURE5TeUVKSVVVeE9TcDlYNkxNY0JDb2x2b1V3c3FXc0J3RDYzb1l4M1dBSFJQYnpaRlY1aVh3bmNoU1dSdzhYWkk4V2FJcXhXYVJ4bVJiYUVYQ19jaGh2RWROb2xVWUdwYlhqNHY3SHBnbUZNYk1zaEdPRE1zNGphZW5iSU9CallDelZL0gG4AUFVX3lxTFAyMTZGeWNEZHhEMEJSX3R6cmJVSGFNR2NtQkpVaGJOWWVrTDVkZWZzN1AyNFRETlN5RUpJVVV4T1NwOVg2TE1jQkNvbHZvVXdzcVdzQndENjNvWXgzV0FIUlBielpGVjVpWHduY2hTV1J3OFhaSThXYUlxeFdhUnhtUmJhRVhDX2NoaHZFZE5vbFVZR3BiWGo0djdIcGdtRk1iTXNoR09ETXM0amFlbmJJT0JqWUN6Vks?oc=5",
+  "veroeffentlicht": "2026-12-14T06:12:21+00:00",
+  "bewertet_am": "2026-12-14T06:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1f2caf7258716e0d",
+  "firma": "Plural",
+  "firma_key": "plural",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Plural hat 1 Milliarde Euro für Energieprojekte zur Versorgung von KI-Infrastruktur eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Stromversorgung von KI-Rechenzentren ist einer der größten Engpässe der Branche. Eine Finanzierungsrunde über 1 Milliarde Euro unterstreicht die enorme Dimension und Relevanz des Vorhabens.",
+  "risiken": "Lange Genehmigungsverfahren für Energieprojekte sowie hohe regulatorische und finanzielle Risiken bei der Umsetzung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CEG",
+   "VST",
+   "NEE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Energy for AI: Plural Raises 1 Billion Euros - Brief IA",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM21xekQwNUREV0VuZExudmNyeG9VaDlfd2VMSDN3WTRPVmlOMGxMZkVya2ZQZElLYlFqdWNIb0xzSXUxelZVNTBmRWRLaFVaZnlTeWpSLVFZcG5jNXppNW1ZSXRWNUo4bERUQlJCZlFRWHFJWmZ0LWlxd09hUnBMMWFmTQ?oc=5",
+  "veroeffentlicht": "2026-12-12T07:04:58+00:00",
+  "bewertet_am": "2026-12-14T06:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f990d596397dc9ba",
+  "firma": "PulpoSemi",
+  "firma_key": "pulposemi",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "PulpoSemi hat 10,5 Mio. US-Dollar für die Entwicklung von 100-Mikrometer-Spannungsreglern für KI-Chips eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Effiziente Stromversorgung und Spannungsregelung direkt auf Chipebene sind entscheidend, um den hohen Energiebedarf moderner KI-Beschleuniger zu bewältigen. Die Technologie adressiert ein klares Hardware-Problem.",
+  "risiken": "Frühe Entwicklungsphase und Abhängigkeit von der Design-Integration durch große Halbleiterhersteller.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MPWR",
+   "ADI",
+   "TXN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.5,
+  "quelle": "google_news",
+  "titel": "PulpoSemi raises $10.5M for 100-micron AI chip voltage regulators - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlhTRlN6LU9ucGtoLWZqblhyUnBiVWI3ZXZPRFpMY1hLSWpNYTlKOTNIOG1yTnNiQjlycWZsMkpXY21uVGNQbHlUeThCbHliUEJSajl1MVNwT0RaZXhOVnMxMUV0ZThwa3FxM2lxWTFBYTNVdF9aeUtOb2ZmSEUwWW96Y3I5WGVRbWJOTA?oc=5",
+  "veroeffentlicht": "2026-12-14T05:17:38+00:00",
+  "bewertet_am": "2026-12-14T06:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
