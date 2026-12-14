@@ -2398,8 +2398,17 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-14T20:29:39+00:00",
+  "abgerufen_am": "2026-12-14T23:29:47+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-14",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, neue Verbindlichkeit, Mitteilung an Investoren",
+    "acc": "0001769628-26-000496",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+    "dokument": "crwv-20261211.htm"
+   },
    {
     "datum": "2026-12-09",
     "form": "8-K",
@@ -3056,15 +3065,6 @@
     "acc": "0001769628-26-000429",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm",
     "dokument": "crwv-20260917.htm"
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "424B5",
-    "art": "kapital",
-    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
-    "acc": "0001628280-26-062362",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026062362/crwvfilingfees091526.htm",
-    "dokument": "crwvfilingfees091526.htm"
    }
   ]
  },
