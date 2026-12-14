@@ -5914,5 +5914,209 @@
   "veroeffentlicht": "2026-12-14T08:01:12+00:00",
   "bewertet_am": "2026-12-14T09:31:11+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dd1b7bfcdc6fc484",
+  "firma": "QuamCore",
+  "firma_key": "quamcore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Startup QuamCore hat 34 Mio. US-Dollar eingesammelt, um mit einer neuen Quantenarchitektur gegen etablierte Anbieter wie IBM und Google anzutreten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "QuamCore adressiert mit einer neuartigen Architektur eines der zentralen Skalierungsprobleme im Quantencomputing. Eine Finanzierungsrunde über 34 Mio. US-Dollar signalisiert solides Investorenvertrauen in einem kapitalintensiven Sektor. Konkrete Details zu Umsatz, Kunden oder technischen Benchmarks liegen in der Meldung jedoch nicht vor.",
+  "risiken": "Der Wettbewerb gegen Tech-Giganten wie IBM und Google sowie gut finanzierte Spezialisten ist extrem hart. Zudem sind die technischen Hürden bis zur kommerziellen Nutzbarkeit hoch.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 34.0,
+  "quelle": "google_news",
+  "titel": "QuamCore raises $34 million to challenge IBM and Google with a new quantum architecture - CTech",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XMlJnZV9lODU2MGotaVFZWUdWRHA1UDk3b1loUFB1R3N3MGhiMTluWHNPY3B5aTFDeFkyaWdEUFFCQXFhTll2ak5RSlVvSWtSYTlTd0MwRlYxQ1E3THBnSmlaeHUtVjg?oc=5",
+  "veroeffentlicht": "2026-12-14T12:00:00+00:00",
+  "bewertet_am": "2026-12-14T12:34:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3c03365a166c2a4e",
+  "firma": "IQM",
+  "firma_key": "iqm",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das finnische Quantencomputing-Unternehmen IQM hat 82,5 Mio. Euro von institutionellen Investoren erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "IQM zählt zu den führenden europäischen Herstellern von Quantencomputern und baut mit der neuen Finanzierung seine Position weiter aus. Der Einstieg bzw. das starke Engagement institutioneller Investoren unterstreicht die Reife des Unternehmens. Staatliche Forschungsaufträge und Rechenzentrums-Integrationen in Europa stützen das Geschäftsmodell.",
+  "risiken": "Die Kommerzialisierung von Quantencomputern erfordert weiterhin hohe Kapitalzuflüsse. Zudem bleibt der globale Wettbewerb durch US-amerikanische Anbieter intensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [
+   "IQM Quantum Computers"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Finland's IQM raises €82.5 million in a major vote of confidence from institutional investors - - ArcticStartup",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qYThXYzhJbl9HSE5DUWJldXA3Z3hTWU9rOTJlb0R6SmQ1R3hFZ0RVNXh3Q3ZkZG9SZDRCUy15M0dvS2VuQ2VaS1dTc2w1VVVaSTVTNnF0c3lnZE5lcjFhRnVQRXRETVdROS1PYUUtRnNJRHJvRGE1OdIBeEFVX3lxTE1qYThXYzhJbl9HSE5DUWJldXA3Z3hTWU9rOTJlb0R6SmQ1R3hFZ0RVNXh3Q3ZkZG9SZDRCUy15M0dvS2VuQ2VaS1dTc2w1VVVaSTVTNnF0c3lnZE5lcjFhRnVQRXRETVdROS1PYUUtRnNJRHJvRGE1OQ?oc=5",
+  "veroeffentlicht": "2026-12-14T08:13:19+00:00",
+  "bewertet_am": "2026-12-14T12:34:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0225e566c4ffd56c",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat 320 Mio. US-Dollar eingesammelt, um CO2-basierte Wärmeverarbeitungseinheiten für Rechenzentren zu finanzieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die Kühlung und Wärmerückgewinnung in KI-Rechenzentren ist einer der größten Engpässe der Branche. Eine Finanzierungsrunde von 320 Mio. US-Dollar zeigt erhebliches institutionelles Interesse und ermöglicht den schnellen Ausbau der Produktionskapazitäten. Als Infrastruktur-Zulieferer profitiert das Unternehmen direkt vom weltweiten Rechenzentrums-Boom.",
+  "risiken": "Die Skalierung neuer industrieller Kühltechnologien birgt Ausführungsrisiken. Zudem könnten etablierte Klimatisierungs- und Wärmemanagement-Anbieter ähnliche Lösungen entwickeln.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "CARR",
+   "JCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries raises $320m to fund CO2-based heat proccessing units for data centers - Data Center Dynamics",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYlAxT3l0akR2SXM4NC10M3BUOWFXZnl1YVBwNkR5LXIxU3Y2SHZDOG5MMDNHN2JwdzdXUHJRRXZWTU1KS0hjTGFkcENOZ0EzRkdGVVVJNnlQRmVCMGg5S25ORnBYWDVwY0JySjJKZlNLVWROdEYxMjkxYkppRDY5N0hSTE12UWNXRWNOX0YtaFE0ejE1OVZmeS1ZRk9pY0pkRFB3U1hObUhMX2Zuc1FTQndwS1hPdEtrMWlGMmlPLXQ1Mzg0SVl3Z3MzVQ?oc=5",
+  "veroeffentlicht": "2026-12-14T11:09:18+00:00",
+  "bewertet_am": "2026-12-14T12:34:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2bbbc001ee7135be",
+  "firma": "PulpoSemi",
+  "firma_key": "pulposemi",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "PulpoSemi hat eine Seed-Finanzierungsrunde über 10,5 Mio. US-Dollar für Lösungen zur Stromversorgung von KI-Chips abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die effiziente Stromversorgung von KI-Beschleunigern ist entscheidend für die Leistungsfähigkeit moderner Rechenzentren. Eine Seed-Runde von 10,5 Mio. US-Dollar ist für diese frühe Phase beachtlich und zeigt die Relevanz des Themas. Über die genaue Technologie und das Team liegen jedoch noch wenige Informationen vor.",
+  "risiken": "Als Seed-Startup steht PulpoSemi noch ganz am Anfang der Produktentwicklung und Kommerzialisierung. Etablierte Halbleiterkonzerne dominieren den Markt für Power-Management-ICs.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MPWR",
+   "IFX",
+   "ADI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.5,
+  "quelle": "google_news",
+  "titel": "PulpoSemi Raises $10.5M Seed for AI Chip Power - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEpzVzZMVlZIVHpXUmlSOFV2djdvbndxTWhORTh6WGQ3UEVTTGZiR3VFdU5VVTVOSDV3b2w3NGpJNFJCa2FMVDJ5bkVxUTRfdlpSVGx6b3h2d09NMm9BVktVejAtUGU3UnY5bUJJSUR6TVl0NW5iNE5SeEI5SXhCUzFrWGUydDY4VXhJdTFTYnFlS0Z3SWxhUmxRdw?oc=5",
+  "veroeffentlicht": "2026-12-14T10:46:27+00:00",
+  "bewertet_am": "2026-12-14T12:34:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1851beaf80422c06",
+  "firma": "DISA Uranium",
+  "firma_key": "disa uranium",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "DISA Uranium hat sich über eine überzeichnete Privatplatzierung über 150 Mio. US-Dollar gesichert, unterstützt von Constellation und zwei großen Pensionsfonds.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Der stark steigende Strombedarf durch KI-Rechenzentren treibt die Nachfrage nach Kernenergie und damit nach Uran. Die Beteiligung von Constellation Energy als größtem US-Kernkraftwerksbetreiber sowie zweier großer Pensionsfonds verleiht dem Unternehmen hohe Glaubwürdigkeit. Die überzeichnete Finanzierung über 150 Mio. US-Dollar schafft eine starke Kapitalbasis.",
+  "risiken": "Rohstoff- und Uranprojekte unterliegen langen Genehmigungsverfahren sowie Preis- und Regulierungsrisiken. Die tatsächliche Förder- oder Lieferkapazität muss erst noch aufgebaut werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CCJ",
+   "UEC",
+   "NXE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "DISA Uranium Secures Over US$150 Million, Backed by Constellation and Two Major Pension Funds - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWgwOEstNXRZc2EtRUExWmE0VXA4cXFDRjJtM1lYUFpsZXdRT2w1UzI4cGxHdGY1R29YUDdYTkc0Uy1ieDBCWjkxVkVsdGFYdFNXWHFuWnQxRW5oNXpyRmVqT0ZZam1NVUp6N1lOeU9kRDhwdGNGLVRvdDhhMW9HUmNwQVlyUGFrNzAwOFhB?oc=5",
+  "veroeffentlicht": "2026-12-14T12:00:00+00:00",
+  "bewertet_am": "2026-12-14T12:34:08+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
