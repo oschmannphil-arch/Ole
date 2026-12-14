@@ -5421,5 +5421,87 @@
   "veroeffentlicht": "2026-12-13T22:07:30+00:00",
   "bewertet_am": "2026-12-14T00:30:21+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "42f3c0816e8acb6e",
+  "firma": "Rebellions",
+  "firma_key": "rebellions",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Samsung investiert 265,5 Milliarden Won in das südkoreanische KI-Chip-Startup Rebellions, um eine heimische Allianz für KI-Halbleiter voranzutreiben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Rebellions entwickelt spezialisierte KI-Beschleuniger und profitiert stark vom globalen Bedarf an Alternativen zu Nvidia. Die strategische Beteiligung von Samsung stärkt die Fertigungs- und Lieferkettenbasis erheblich.",
+  "risiken": "Der Markt für KI-Chips wird extrem stark von Nvidia sowie den Eigenentwicklungen großer Cloud-Anbieter dominiert. Zudem sind detaillierte Umsatz- und Bewertungszahlen aus der Meldung nicht bekannt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Samsung to Invest 265.5 Billion Won in Rebellions, Accelerating Domestic AI Chip Alliance - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSV9WYWg4bk55TUMtZjNvV0pxeGxlUGU0VlRfem55R0ZwS0JKZlZnOVoxX2FsbG5ZT1p5NHRocFJySmVKQ0J3UnB5X1d3cmJDV1BwZmJvUmRwZ3lWN2d4cGljWGY5RExTLThWVkw2cVNKRy1QNDd3WHhLcDZRbXBveGN6SkRZOWJYUTFNMExVNnZreEp1?oc=5",
+  "veroeffentlicht": "2026-12-14T01:36:36+00:00",
+  "bewertet_am": "2026-12-14T03:30:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bbd3118101d308ee",
+  "firma": "Formal",
+  "firma_key": "formal",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Formal hat eine Series-A-Finanzierungsrunde über 35 Millionen US-Dollar unter Führung von Andreessen Horowitz abgeschlossen, um Zugriffskontrollen für KI-Agenten zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Mit dem zunehmenden Einsatz autonomer KI-Agenten in Unternehmen wächst der Bedarf an Sicherheits- und Zugriffssteuerungs-Software. Ein Investment von Andreessen Horowitz in dieser Höhe unterstreicht das Marktpotenzial.",
+  "risiken": "Das Unternehmen befindet sich noch in einer frühen Phase (Series A) und steht im Wettbewerb mit etablierten Cybersicherheits- und Identitätsmanagement-Anbietern, die ähnliche Funktionen integrieren könnten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKTA",
+   "CRWD",
+   "PANW",
+   "ZS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 35.0,
+  "quelle": "google_news",
+  "titel": "Formal Raises $35 Million Series A Led by Andreessen Horowitz to Build AI Agent Access Controls - Wisevoter",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JOWtOZ3VvNEZ0SG9XUVlWQmk0NHF1NkU2UUdVR2syMFAyQkpsc2U0SVFhRmZBblNJelQzbzZJQkZCQ2daeDhEVkJRVDhPTHlCQ2ZpanNacWx4c1duUmlaQkI2d09ydWtnN0xidGhmUjcyUW41QUpCRkV6bXg?oc=5",
+  "veroeffentlicht": "2026-12-12T12:31:00+00:00",
+  "bewertet_am": "2026-12-14T03:30:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
