@@ -5223,7 +5223,7 @@
   "item_id": "d200ebbf7bed828e",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "KI"
   ],
@@ -5238,11 +5238,11 @@
    "staat": 6
   },
   "score": 83,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 65,
   "sicherheit": "niedrig",
   "begruendung": "Anthropic gehört zu den führenden KI-Unternehmen und ein Börsengang hätte erhebliche Signalwirkung für den gesamten Technologiesektor. Da die Meldung jedoch nur eine knappe Schlagzeile ohne weitere Details zu Zeitplan oder Bewertung ist, bleibt die genaue Ausgestaltung unklar.",
   "risiken": "Hohe Kapitalintensität für KI-Training, starker Wettbewerb durch OpenAI und Tech-Konzerne sowie mögliche Marktvolatilität vor dem Börsengang.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -5257,11 +5257,7 @@
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa24wNEprejZQWGI5aUN5MDd0WXJ3SGVuR3VWTXlIMzFOWHZpM0Z0QV9KRjRFZDBKTHBKN3h5dVY0MFJFaG9tVFNNWklRYndlWTRnSnczRWowTHprb2QtUVduYmNFUER3ZlIwUEU2ZlRDNUNYbmFFQ0VxZ2NOWV9QYmxIM2xYTV9ZUS1faGRBWXNuREVJNjY5bGxYRWo?oc=5",
   "veroeffentlicht": "2026-12-13T18:52:29+00:00",
   "bewertet_am": "2026-12-13T21:30:18+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 65,
-  "status_quelle": "nasdaq_ipo_kalender",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "05b730623e142d18",
@@ -5383,6 +5379,47 @@
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMzhUODVHVlNZMzJLaDNiUkltV0Q1TUhUcEptcWlyYnNkY0RMTmZqRUtMa18yM05PWVhJTlpwc0M4VXRYbmhEdXRCMXZsX0J5OVVsbVlGQ3V6UUdkU0RFTWVMTHhXUDNzWFhaVmpSS0xGaTIyRy1vd24ySndYX0xxN0EwRFZVWkhZTXRqX180S1MyMnhjcFhUSU1ZTGE0d3ZGTFhhVS1ySlBDOXNvbTRLU0M0MDJsVHc2eFdzS2Z3?oc=5",
   "veroeffentlicht": "2026-12-13T19:41:15+00:00",
   "bewertet_am": "2026-12-13T21:49:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4ddbd75c52b4745c",
+  "firma": "USA Rare Earth",
+  "firma_key": "usa rare earth",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Sonstige Technik",
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die geplante staatliche Beteiligung in Höhe von 1,6 Milliarden US-Dollar an USA Rare Earth steht im Fokus von US-Gesetzgebern, die solche direkten Staatsbeteiligungen unter der Trump-Regierung überprüfen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "niedrig",
+  "begruendung": "Seltene Erden sind eine kritische Rohstoffbasis für Halbleiter, Elektromobilität, erneuerbare Energien und Verteidigungstechnik, weshalb die USA heimische Lieferketten stark fördern. Eine staatliche Beteiligung von 1,6 Milliarden US-Dollar wäre ein massiver Wachstumstreiber, steht jedoch aktuell unter politischem Druck.",
+  "risiken": "Es besteht ein erhebliches politisches Risiko, dass der US-Kongress die geplante Staatsbeteiligung blockiert oder einschränkt. Zudem sind Rohstoffprojekte kapitalintensiv und mit langen Entwicklungszeiten verbunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MP",
+   "ALB",
+   "LAC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One - TIKR.com",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN2J3UUJqcndGTjRadW1GdFJsLTAwQVJzWFYxM1N4emFRc1BCXzFnQkU1UkNfeE1yTVZ1VmVNbFE2bk9OSUxLQ3ZZVFBiNm9RcEtFMlp0VDRTVWlka2RMamp0aDQ4Sm1vT0d5WlJvTERPTGRoUUpHUTZDQlBYbV9DUUxGYmtzb0t4aTNLeGFONlo3NERvczAwUG1uSU8zanRzdDJQbkNSVWZIWGda?oc=5",
+  "veroeffentlicht": "2026-12-13T22:07:30+00:00",
+  "bewertet_am": "2026-12-14T00:30:21+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
