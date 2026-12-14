@@ -6118,5 +6118,329 @@
   "veroeffentlicht": "2026-12-14T12:00:00+00:00",
   "bewertet_am": "2026-12-14T12:34:08+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b9334683958df753",
+  "firma": "Rolls-Royce",
+  "firma_key": "rolls royce",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die britische Regierung hat Rolls-Royce einen Auftrag im Wert von 773 Millionen US-Dollar für die Erweiterung von U-Boot-Reaktorkernen erteilt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Rolls-Royce ist ein etablierter Player im Bereich Nukleartechnologie und Rüstung. Der Großauftrag der britischen Regierung unterstreicht die strategische Bedeutung der Reaktorkern-Fertigung.",
+  "risiken": "Geopolitische Risiken und hohe Abhängigkeit von staatlichen Rüstungs- und Energiebudgets.",
+  "boersenkuerzel": "RR.L",
+  "vergleichsfirmen": [
+   "GE",
+   "BWXT",
+   "NANO"
+  ],
+  "aliase": [
+   "Rolls-Royce Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 773.0,
+  "quelle": "google_news",
+  "titel": "UK Awards Rolls-Royce $773M for Submarine Reactor Core Expansion - Global Banking & Finance Review",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWGpoWGRlT3VfMGVWSURtbENudGFWWlQ0dGNCZXNlWkx2a1dGVGwzZ2xheEpsbXkzeERfekVtcm5IdjFoYUw1ck5vMFk2WFpNN0RlTXVPVm11dFY4RGtRa3FVek9heWFrRFRQc2doemQxclI0RWlRZUM0aDc5cDVCY01rQ05scjlnWXlpUzhjc3NfZ3hTV2xnb3dHMFBOS29rV2c?oc=5",
+  "veroeffentlicht": "2026-12-14T16:46:54+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "232f736dc7f40a1f",
+  "firma": "QuamCore",
+  "firma_key": "quamcore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das israelische Startup QuamCore hat in einer Finanzierungsrunde 34 Millionen US-Dollar eingesammelt, um einen Quantencomputer mit einer Million Qubits zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Quantencomputing ist ein stark wachsender Zukunftsmarkt mit hohem technologischem Anspruch. Die frische Finanzierung ermöglicht QuamCore die Weiterentwicklung ihrer ambitionierten Hardware-Architektur.",
+  "risiken": "Hoher technischer Wettbewerb und extreme Entwicklungsrisiken im Bereich skalierbarer Qubits.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 34.0,
+  "quelle": "google_news",
+  "titel": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer - Ynetnews",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
+  "veroeffentlicht": "2026-12-14T17:38:03+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "05ea5ea385708857",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Kara hat in einer Seed-Runde 8,2 Millionen US-Dollar eingesammelt, um KI-Chips mithilfe von im Labor gezüchteten Diamanten zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Kühlung von KI-Chips wird angesichts steigender Rechenleistungen zu einem kritischen Flaschenhals. Diamantbasierte Wärmeleiter bieten einen innovativen Ansatz.",
+  "risiken": "Skalierbarkeit der Produktion von Labor-Diamanten und Integration in bestehende Chip-Designs.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "MRVL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "Kara raises $8.2M to cool AI chips with lab-grown diamonds - TechCrunch",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcTY1YjZHNnBCUXhQZnl5bUotM2p6UExOaGgtU09Ob29LakNpc25aaVBvV1M2cVoxckVDLXBkQ2RGS25tM3J3UURIbXlNLWN2NEp3cEhKMGtwQ2c5dmg3X0xmdXFET1d4djh1RWF5QWh1SkRrOUM4eGxJVGVHT2FmLXJLZUdjUFpWc0JETm8xVmt0TmhMZG0w?oc=5",
+  "veroeffentlicht": "2026-12-14T17:00:00+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3fab5bd5cfa34387",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "ClickHouse hat eine Serie-E-Finanzierungsrunde über 500 Millionen US-Dollar bei einer Bewertung von 25,5 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Mit einem jährlich wiederkehrenden Umsatz (ARR) von über 500 Millionen US-Dollar gehört ClickHouse zu den etablierten Dateninfrastruktur-Anbietern für KI und Analytics.",
+  "risiken": "Intensiver Wettbewerb im Bereich Datenbanken und Cloud-Infrastruktur.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "ESTC",
+   "MDB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 25.5,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "ClickHouse raises $500M Series E at $25.5B valuation as ARR heads past $500M - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjRicUE0cmNkc3NFSmpYbXdwUGF6WGRFa1pHX20zZVFlVmVIQWQwbVc2TGV0bVF3aHdIMU5JZFJhcWg3VldIVE1zU2xRaHBxbG5zbkcxb19PVmRmOWRfR0Z4T2w2bmpzUkk1ekQwZEpMWV9EdWVWUExGS2I5QXZQeWFEWElxNGJCcmRQUldYWmdUUzEyMUFCeA?oc=5",
+  "veroeffentlicht": "2026-12-14T14:37:38+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "bc916e533bfa1486",
+  "firma": "Antares Nuclear",
+  "firma_key": "antares nuclear",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Antares Nuclear hat in einer Serie-D-Finanzierungsrunde 465 Millionen US-Dollar bei einer Bewertung von 4 Milliarden US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der enorme Energiebedarf von KI-Rechenzentren treibt Investitionen in nukleare Energielösungen stark voran.",
+  "risiken": "Regulatorische Hürden und lange Entwicklungszeiten im Nuklearsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.0,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Antares Nuclear raises $465M Series D at $4B valuation - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0ybmhCWU11SDVla1h6NzlUNk9LWDZHLW03MkM5NmYzYy1zM1lxazZ1ZTFLZTRaR1dwZnRBYXE5UFdtM0lzX2RqTzJmRGlxeG94Z3RwTzZjVkxjaGwxYXJHa1VVc3AzNXF3UWRxV0N1NjdUYzQ4LWV2Rjh3cHdhUQ?oc=5",
+  "veroeffentlicht": "2026-12-14T17:17:38+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5c95312f8022651e",
+  "firma": "Karman",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman hat 320 Millionen US-Dollar für die Entwicklung einer wasserlosen CO2-Kühlung für KI-Rechenzentren eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Wasserknappheit und Energieeffizienz sind zentrale Probleme moderner KI-Rechenzentren. Innovative Kühllösungen treffen auf enorme Nachfrage.",
+  "risiken": "Marktakzeptanz alternativer Kühltechnologien gegenüber etablierten Systemen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Raises $320 Million for Waterless CO2 Cooling of AI Data Centers - Technology Org",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWc3X3EzbjkwMDJDbllpdk10cDFXNXdXTnhCV0hlajlhb3lCazc3RjJqSjV5RFU5QkdIdF8xZkZMZTlXTklwQ2g2ZlNCbzBDU0w3R1ZTeGxIM1BFdVg1WXdFNFFjVXF2dTlKbFpmNW1Bb1NmNmh0Y3J2d1hQdXJ1U2hIWmxzcHRzZzRVcWxodHhCX2NVZC13LXRGTDVKdFk?oc=5",
+  "veroeffentlicht": "2026-12-14T13:46:00+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3ac9d3be8c5114dd",
+  "firma": "Exa",
+  "firma_key": "exa",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Exa hat in einer Serie-D-Finanzierungsrunde 500 Millionen US-Dollar bei einer Bewertung von 7 Milliarden US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Hohe Investitionen in KI-Infrastruktur und Such- bzw. Datentechnologien spiegeln sich in dieser massiven Finanzierungsrunde wider.",
+  "risiken": "Hoher Wettbewerbsdruck durch etablierte Tech-Giganten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "PPLAX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 7.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "Exa Raises $500 Million at $7 Billion Valuation in Series D - www.tokenpost.com",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QTnlWNFR1dEpEQTlCUVNNVzlBRFU5NWFaclBDNTZHM05qQk9OM0JSSzRnTUZtQmktY0k3SnlOU0ktTDlBaUNzNk5jVmZoNm1WTVRKU0JuLXM?oc=5",
+  "veroeffentlicht": "2026-12-14T15:43:38+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3b39f8dda179a5cf",
+  "firma": "Exportkontrollen für Quantentechnologie",
+  "firma_key": "exportkontrollen für quantentechnologie",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Die US-Regierung hat neue Exportkontrollen für Quantentechnologie angekündigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Staatliche Regulierung von Quantentechnologien beeinflusst die globale Wettbewerbsfähigkeit und schützt nationale Sicherheitsinteressen.",
+  "risiken": "Mögliche Verlangsamung internationaler Forschungskooperationen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "IBM",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Administration Announces Export Controls on Quantum Technology - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGhQVlhDVXQ0RE43QUdTN3NubUtLMS1yMktaNDBRVmxNNG1fbWJUd09KTWF2ZDN5RURDMkU1dzJXV2huM3VTczJJNVc5YTg3QV9HY0hhWkxIT2h0UWVPSDdJS2lpUGd4VjQtQUNBTjA4YUJUT3ItbDZ2OXlkSU10RnFlMHdqTGtmMnYxMEk0SkMxSWFWQi1zM09aTmZ6WmhzTTNXc29lODNhR20tNzJKcGtNbjV0SzdjTUluN3M1Qi1xQ1lUNkFvUVhlQQ?oc=5",
+  "veroeffentlicht": "2026-12-14T09:17:01+00:00",
+  "bewertet_am": "2026-12-14T18:34:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
