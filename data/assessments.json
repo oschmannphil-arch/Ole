@@ -6648,5 +6648,257 @@
   "veroeffentlicht": "2026-12-14T18:35:21+00:00",
   "bewertet_am": "2026-12-14T21:31:58+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "39664fd9826de9df",
+  "firma": "Game Foundry AI",
+  "firma_key": "game foundry",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Game Foundry AI hat bei der US-Börsenaufsicht SEC ein Formular S-1 für einen Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 41,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "niedrig",
+  "begruendung": "Durch die Einreichung des S-1-Formulars ist der Börsengang offiziell beantragt. Über das konkrete Geschäftsmodell, Umsätze oder Investoren liegen in der Meldung jedoch keine weiteren Details vor.",
+  "risiken": "Starke Konkurrenz im Bereich KI-gestützter Spieleentwicklung und unklare finanzielle Substanz.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "U",
+   "RBLX",
+   "APP"
+  ],
+  "aliase": [
+   "Game Foundry Ai Inc"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Game Foundry Ai Inc",
+  "url": "https://www.sec.gov/Archives/edgar/data/2152849/000152013826000577/0001520138-26-000577-index.htm",
+  "veroeffentlicht": "2026-12-14T21:45:16+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "da02e38935886ffe",
+  "firma": "Perplexity",
+  "firma_key": "perplexity",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der CEO von Perplexity meldet stark steigende Umsätze und eine aktuelle Finanzierungsrunde unter Beteiligung von Nvidia.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Perplexity etabliert sich als führende KI-Suchmaschine und verzeichnet laut CEO starkes Umsatzwachstum. Die Beteiligung von Nvidia unterstreicht die strategische Bedeutung und verbessert die Aussichten auf einen späteren Börsengang.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Suchmaschinen und Tech-Giganten wie Google und OpenAI sowie hohe Rechenkosten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "RDDT"
+  ],
+  "aliase": [
+   "Perplexity AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Perplexity CEO says revenue soaring, latest fundraising includes Nvidia investment (NVDA) - Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHlfOFBBYUZwV09hWk1EYUVmbXpUeVlfYUU1NEtjLUxGLXdsRDRxMDZpLTEzeDZ2cVNBZzJrWnVMRXpRT0JuVTVfTVFoeG51TlBocEh1bGJva1VMeXRTeU5hYVlhM1JBVUZSY2Z0TXVUVUVLYjE3RUoyV3BUWTVfQU5yZHBpSzZsNGlFU1ZQMTdzUHBDMTl6OFhQX3NZWTdLV2RCbFBsRzRwZFJfWUhka2Vvbk1TSm8tNFE4?oc=5",
+  "veroeffentlicht": "2026-12-14T16:20:14+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "79754bb9972134f6",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Kara hat eine Seed-Finanzierungsrunde über 8,2 Millionen US-Dollar abgeschlossen, um KI-Chips mithilfe von Diamant zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Kühlung von Hochleistungs-KI-Chips ist einer der größten Engpässe in modernen Rechenzentren. Diamantbasierte Wärmeleitung bietet technologisch großes Potenzial in der Wertschöpfungskette, befindet sich bei Kara aber noch in einer sehr frühen Phase.",
+  "risiken": "Hohe Produktionskosten für synthetischen Diamant und lange Qualifizierungszyklen bei Chipherstellern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "Kara raises $8.2 million seed round to cool AI chips with diamond - TechGig",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0ZheldTOUJKclNYZ080ZnQyMDNpLXR2czlYeWswdnZHUlRnejRwNzE1d3FqM2N1OERQNW1YUm03WmFfbmtWa20yZHF6NGJQQ0pCOVVhRmlJSUJpcWRPTHhNVnppNll0Y0xrOVE4WVhvcUQzR0w4VjdWWkJXelg2NGVqSnN0VXc4Qk82ZXYxVjBSZGoyRU1nTXl5dmpPQ2JpdV85T0tsMnVuSUNGZ1VmYmVrU1BEeUVPa203MmpLZEtjTWktVmZzaWNTdF85eUw4WFlhVnpoQ2VHSXlhWFBBNkpn0gGyAUFVX3lxTE9KbGZDVWFmWm83anFocFBrdGgySEQ2VmVZVlZZUkU5aWt1MzFONmVaYmQtbW1OcEJaQlhQTGhGU3J1TnlVc2FadXBsaGhyTVhrTS1YNmoyN2hBOXVwVU1pVGZMNFhZYjZNeDFnRF9SZERuUmFWUTYyUExjZ1BzWE9tYUVseHk4VlBjeFhVWFdSNkpjZFFydHNzeFVTZzltaHVDNlRWYWhQUTVTeFhKSVFGcXc?oc=5",
+  "veroeffentlicht": "2026-12-15T00:23:59+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5f9dc3bacababa02",
+  "firma": "Trump Media",
+  "firma_key": "trump media",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Aktionäre von Trump Media haben laut Medienberichten einer Fusion mit einem Fusionsenergie-Unternehmen zugestimmt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "niedrig",
+  "begruendung": "Durch die Zustimmung der Aktionäre rückt der Zusammenschluss im Bereich Fusionsenergie näher, was dem Sektor zusätzliche Aufmerksamkeit und Kapital verschafft. Politische Nähe könnte regulatorischen Rückenwind bieten.",
+  "risiken": "Kommerzielle Kernfusion ist technisch noch nicht ausgereift und die wirtschaftliche Tragfähigkeit des Fusionspartners ist unklar.",
+  "boersenkuerzel": "DJT",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [
+   "Trump Media & Technology Group"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Media shareholders approve fusion energy merger, sources say - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEpZYnU5ZC1VbjBXQWlRZFcwTzB0eE0tT29iUkszaldaT0FET0lxNDY5Vkx4VWxRbXNjekVuTk5rbGNWeXJJeUtlMlAtamR5bjdzeGZEczRJX0QyVy1yYzRfZERrc2R6UG0tWWE5Tmw2WWRBWjgybFJkSXhFOW5VU1ctLUpjLWFWSXFMUjQxVWZXaWVIa3hoVS1pZjF0d0RlMXZ4MUN1RmJxdWxhZ0JENl95WUpQT2pOaWZLVA?oc=5",
+  "veroeffentlicht": "2026-12-14T19:27:05+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a7c77830210e9306",
+  "firma": "Antares",
+  "firma_key": "antares",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Kernenergie-Unternehmen Antares hat 465 Millionen US-Dollar eingesammelt und wird nun mit 4 Milliarden US-Dollar bewertet.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 7
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Die enorme Finanzierungsrunde und die Bewertung von 4 Milliarden US-Dollar zeigen das starke institutionelle Interesse an kompakter Kernenergie für Rechenzentren und Verteidigung. Antares positioniert sich damit als klarer IPO-Kandidat der nächsten Jahre.",
+  "risiken": "Strenge atomrechtliche Genehmigungsverfahren und lange Entwicklungszeiten bis zur kommerziellen Stromerzeugung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.0,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Nuclear Biz Antares Valued At $4B After $465M Fundraise - Law360",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUx3VkFIcE5BRzgwNGdHRFp1SkdfRjUzaTd4dlZqZTVJWVBOaTZ4ZmU1bU9sMFpISWxkellGMXppNVQwWDhrbUNzMS1YWlNUYXBoQ25FZ2Fjc1JjWXpWMHZvdkpwV1ZLZmhPaTlTRndza0FNbWtWME1hLWktRk90N043emd0WHpjdFJGRXV6ejhHemstN2NrUHE3aUZnNnFVVU9xbWgzVkd0RmV2T0dwcW9sMnZTcDFmWkIxaEQ1OVNqV0tuOVHSAVZBVV95cUxQV3JtUUJNTjgxMmRHay16a05GRHh3U3VSd3p1REJGcF9iWE9QMEw5c1JtSnB1amZpUVdTZGtUUGpiUlhKN0pTQmZiVU5YVzFGOU11WmdHQQ?oc=5",
+  "veroeffentlicht": "2026-12-14T20:08:35+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ceed562e3b8d3301",
+  "firma": "Risercloud",
+  "firma_key": "risercloud",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Y-Combinator-Startup Risercloud wurde von Orcadian für die Entwicklung eines 200-MW-Offshore-KI-Rechenzentrums ausgewählt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Offshore-Rechenzentren verbinden direkte Energieversorgung und natürliche Kühlung für energiehungrige KI-Lasten. Der Auftrag über 200 MW ist ein bedeutender Meilenstein für das junge Startup.",
+  "risiken": "Hohe technische Komplexität und Wartungskosten bei Offshore-Infrastruktur sowie Finanzierungsbedarf für Großprojekte.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DLR",
+   "EQIX",
+   "IREN"
+  ],
+  "aliase": [
+   "risercloud"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Orcadian taps YC startup risercloud for 200MW offshore AI data centre - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGxQX1VPSjVrVEVuSzdIaTROMW5TNEowRDNNYWt1eFFROWI5UzlKczBCa2duaF9rcGJFcklmdzV3ZEdSYmN0VGRXd2QtSFNmT0VVeFhJSTQzRHZ0bi1VVUtjbjlEbWhyOWZVeGpHUUxQa1ByYWgtUzFMUWduSVRkUW5pNVR6SEh2NHlHV2FjdWtHRFFITV9UZ2l1NG5pczZYSW1uZmt3?oc=5",
+  "veroeffentlicht": "2026-12-14T22:49:59+00:00",
+  "bewertet_am": "2026-12-15T00:30:56+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
