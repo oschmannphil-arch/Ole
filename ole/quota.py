@@ -27,14 +27,11 @@ def parse_quota_error(message: str) -> dict:
     """Liest aus einer 429-Meldung von Google, welches Kontingent betroffen ist."""
     quota_id = re.search(r"quotaId['\"]?:\s*['\"]([^'\"]+)", message)
     value = re.search(r"quotaValue['\"]?:\s*['\"]?(\d+)", message) or re.search(r"limit:\s*(\d+)", message)
-    delay = re.search(r"retryDelay['\"]?:\s*['\"]?(\d+(?:\.\d+)?)s", message) or re.search(
-        r"retry in (\d+(?:\.\d+)?)s", message)
     qid = quota_id.group(1) if quota_id else ""
     text = (qid + " " + message).lower()
     return {
         "quota_id": qid,
         "limit": int(value.group(1)) if value else None,
-        "retry_seconds": float(delay.group(1)) if delay else None,
         "per_day": "perday" in text.replace("_", "").replace(" ", "") or "per day" in text,
         "search": any(w in text for w in ("search", "grounding")),
     }

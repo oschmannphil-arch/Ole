@@ -106,9 +106,9 @@ sonst Gemini. Mit der Repo-Variable `LLM_PROVIDER` (`gemini` oder `claude`) läs
 5. **Ersten Lauf starten:** Actions → *monitor* → *Run workflow*. Danach läuft alles stündlich von selbst.
 
 **Modelle:** Standard ist **Gemini 4 Hydrogen** (`gemini-4-hydrogen`), das einzige Gemini-4-Modell mit
-Gratis-Kontingent; Carbon, Argon und Neon kosten Geld. Ist Hydrogen überlastet (503), wird zweimal neu versucht;
-ist sein Tageskontingent aufgebraucht oder gibt es das Modell für den Schlüssel nicht, springt automatisch
-das neueste Flash-Lite ein (`auto`). Die Reihenfolge steht in `config.yaml` unter `gemini.models`.
+Gratis-Kontingent; Carbon, Argon und Neon kosten Geld. Ist Hydrogen überlastet, sein Tageskontingent aufgebraucht oder das Modell
+für den Schlüssel nicht verfügbar, springt sofort das neueste Flash-Lite ein (`auto`); scheitern beide, holt der
+nächste stündliche Lauf es nach. Die Reihenfolge steht in `config.yaml` unter `gemini.models`.
 Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell an die erste Stelle zu setzen.
 
 **Sparsam mit dem Gratis-Kontingent** (das Limit sind Anfragen pro Tag, nicht Tokens). Eine Simulation von

@@ -145,7 +145,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             try:
                 rows = analyzer.analyze(batch)
             except QuotaExhausted:
-                note = "Gemini-Tageskontingent aufgebraucht – Rest folgt später"
+                note = "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde"
                 quota_gone = True
                 break
             except Exception as exc:  # noqa: BLE001 – Batch bleibt unmarkiert und wird (kleiner) erneut versucht
