@@ -20,6 +20,10 @@ und auf einem Dashboard (GitHub Pages) angezeigt.
 | Startup-News | Finanzierungsrunden (TechCrunch Venture, Crunchbase News), nur mit Themenbezug | RSS |
 | USAspending.gov | neue Staatsaufträge, Förderungen und Kredite ab 10 Mio. $ zu KI, Quanten, Kernkraft, Chips … | offene API, ohne Schlüssel |
 | Federal Register | amtliche Bekanntmachungen von Energieministerium, Atomaufsicht (NRC), Handelsministerium (CHIPS, Exportkontrollen) | offene API, ohne Schlüssel |
+| Pressemitteilungen | PR Newswire, GlobeNewswire, Business Wire: Firmen melden Finanzierungen, Aufträge, IPO-Preise selbst | RSS, nur mit Themenbezug |
+| Pentagon-Aufträge | tägliche Liste aller Aufträge ab 7,5 Mio. $ (war.gov), ein Eintrag je Auftrag | RSS, nur mit Themenbezug |
+| DOE/NRC-News | Pressemitteilungen von Energieministerium und Atomaufsicht | RSS, nur mit Themenbezug |
+| Bluesky | Posts der letzten 2 Tage zu IPOs und Finanzierungen, ab 5 Likes | öffentliche Suche, ohne Konto |
 | SEC (je Firma) | Pflichtmeldungen der beobachteten Firmen: 8-K, Insiderkäufe/-verkäufe (Form 4), 424B4, Rückzug, 13D/13G | data.sec.gov, ohne KI |
 
 Ob jede Quelle funktioniert, zeigt das Dashboard oben rechts (grün/rot).

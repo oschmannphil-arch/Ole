@@ -210,3 +210,43 @@ def test_run_writes_events_and_agenda_files(tmp_path):
     st = Store(tmp_path)
     assert isinstance(st.agenda.get("eintraege"), list) and st.events == {}
     assert json.loads((tmp_path / "termine.json").read_text())["eintraege"] == []
+
+
+# ---------- Pentagon-Aufträge und Bluesky ----------
+
+DOD_RSS = b"""<?xml version="1.0"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
+<item><title>Contracts For Dec. 12, 2026</title><link>https://www.war.gov/News/Contracts/Contract/Article/1/</link>
+<pubDate>Fri, 12 Dec 2026 22:00:00 GMT</pubDate><content:encoded><![CDATA[<p>ARMY</p>
+<p>Anduril Industries Inc., Costa Mesa, California, was awarded a $99,000,000 firm-fixed-price contract for counter-drone systems with artificial intelligence.</p>
+<p>Lockheed Martin Corp., Grand Prairie, Texas, was awarded a $12,500,000 modification for missile spare parts and related logistics support.</p>
+<p>*Small business</p>]]></content:encoded></item>
+<item><title>Contracts For Dec. 11, 2026</title><link>https://www.war.gov/x/2</link><description>Short summary only.</description></item>
+</channel></rss>"""
+
+
+def test_dod_contracts_one_item_per_award(monkeypatch):
+    from ole import sources
+    monkeypatch.setattr(gov, "_get", lambda url: SimpleNamespace(content=DOD_RSS))
+    res = gov.fetch_dod_contracts(["https://x"])
+    titles = [it.title for it in res.items]
+    assert res.ok and len(titles) == 3 and titles[0].startswith("Pentagon-Auftrag: Anduril Industries")
+    assert titles[2] == "Pentagon-Aufträge: Contracts For Dec. 11, 2026"  # nur Kurzfassung: ein Sammeleintrag
+    keep, _ = sources.prefilter(res.items, {"nur_mit_thema": ["dod_contracts"], "themen": ["drone", "AI"]}, NOW)
+    assert [it.title[:30] for it in keep] == ["Pentagon-Auftrag: Anduril Indu"]  # Ersatzteile ohne Thema fallen raus
+
+
+def test_bluesky_needs_likes_and_falls_back_to_second_host():
+    from ole import sources
+    post = lambda uri, likes: {"uri": uri, "likeCount": likes, "repostCount": 1, "author": {"handle": "vc.bsky.social"},  # noqa: E731
+                               "record": {"text": "Quantum startup files for IPO", "createdAt": "2026-12-11T10:00:00Z"}}
+    hosts = []
+
+    def get(url, params):
+        hosts.append(url.split("/xrpc")[0])
+        if "public" not in url:
+            return Resp({}, 403)
+        return Resp({"posts": [post("at://did:plc:a/app.bsky.feed.post/3kxyz", 12), post("at://did:plc:a/app.bsky.feed.post/3kq", 1)]})
+
+    res = sources.fetch_bluesky({"suchen": ["IPO quantum"], "min_likes": 5}, NOW, get=get)
+    assert res.ok and res.count == 1 and hosts == ["https://api.bsky.app", "https://public.api.bsky.app"]
+    assert res.items[0].url == "https://bsky.app/profile/vc.bsky.social/post/3kxyz" and "12 Likes" in res.items[0].text

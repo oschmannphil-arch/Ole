@@ -11,7 +11,7 @@ import html
 import os
 import re
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from dataclasses import asdict, dataclass, field
 from urllib.parse import quote_plus
@@ -25,8 +25,8 @@ BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
 DEFAULT_SEC_UA = "ole-monitor admin@example.com"
 
 # Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
-SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "usaspending", "whitehouse", "federal_register", "truth_social",
-                   "startup_news", "google_news", "edgar_form_d"]
+SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "pressemitteilungen", "usaspending", "dod_contracts", "whitehouse",
+                   "federal_register", "behoerden_news", "truth_social", "startup_news", "bluesky", "google_news", "edgar_form_d"]
 
 
 @dataclass
@@ -201,6 +201,44 @@ def _fetch_feeds(name: str, urls: list[str], pause: float = 0.0, max_text: int =
     return SourceResult(name, ok, len(items), "; ".join(errors)[:500], items)
 
 
+# ---------- Bluesky (Suche ohne Konto) ----------
+
+BLUESKY_HOSTS = ["https://api.bsky.app", "https://public.api.bsky.app"]  # öffentliche Suche: der zweite Host liefert teils 403
+
+
+def parse_bluesky(payload: dict, min_likes: int) -> list[Item]:
+    items = []
+    for p in (payload or {}).get("posts") or []:
+        rec, author = p.get("record") or {}, p.get("author") or {}
+        text, handle, uri = str(rec.get("text") or "").strip(), author.get("handle", ""), p.get("uri", "")
+        if not text or not uri or (p.get("likeCount") or 0) < min_likes:
+            continue
+        items.append(Item(id=make_id("bluesky", uri), source="bluesky", title=f"@{handle}: {text[:120]}",
+                          text=f"{text[:1000]} ({p.get('likeCount', 0)} Likes, {p.get('repostCount', 0)} Reposts)",
+                          url=f"https://bsky.app/profile/{handle}/post/{uri.rsplit('/', 1)[-1]}", published=to_iso(rec.get("createdAt", ""))))
+    return items
+
+
+def fetch_bluesky(bcfg: dict, now: datetime, get=None) -> SourceResult:
+    get = get or (lambda url, params: requests.get(url, params=params, timeout=TIMEOUT,
+                                                   headers={"User-Agent": BROWSER_UA, "Accept": "application/json"}))
+    since = (now - timedelta(days=int(bcfg.get("tage", 2)))).strftime("%Y-%m-%dT%H:%M:%SZ")
+    items, errors = [], []
+    for q in bcfg.get("suchen") or []:
+        params = {"q": q, "limit": 25, "sort": "top", "since": since}
+        for host in BLUESKY_HOSTS:
+            try:
+                resp = get(f"{host}/xrpc/app.bsky.feed.searchPosts", params)
+                resp.raise_for_status()
+                items += parse_bluesky(resp.json(), int(bcfg.get("min_likes", 5)))
+                break
+            except Exception as exc:  # noqa: BLE001
+                if host == BLUESKY_HOSTS[-1]:
+                    errors.append(f"{q}: {str(exc)[:100]}")
+    items = list({it.id: it for it in items}.values())
+    return SourceResult("bluesky", bool(items) or not errors, len(items), "; ".join(errors)[:500], items)
+
+
 # ---------- Truth Social ----------
 
 def parse_truth_api(statuses: list[dict]) -> list[Item]:
@@ -302,8 +340,13 @@ def fetch_all(cfg: dict, now: datetime | None = None) -> list[SourceResult]:
         fetch_truth_social(src["truth_social"].get("rss", []), src["truth_social"]["account_id"]),
         fetch_google_news(src["google_news"]["queries"]),
     ]
-    if src.get("startup_news"):  # Finanzierungs-Ticker (TechCrunch Venture, Crunchbase News)
-        results.append(_fetch_feeds("startup_news", src["startup_news"], max_text=800))
+    for name in ("startup_news", "pressemitteilungen", "behoerden_news"):  # einfache RSS-Listen aus config.yaml
+        if src.get(name):
+            results.append(_fetch_feeds(name, src[name], max_text=1200))
+    if src.get("dod_contracts"):
+        results.append(gov.fetch_dod_contracts(src["dod_contracts"]))
+    if (src.get("bluesky") or {}).get("suchen"):
+        results.append(fetch_bluesky(src["bluesky"], now))
     if (src.get("usaspending") or {}).get("enabled", False):
         results.append(gov.fetch_usaspending(src["usaspending"], now))
     if (src.get("federal_register") or {}).get("enabled", False):

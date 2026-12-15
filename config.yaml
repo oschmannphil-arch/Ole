@@ -115,6 +115,34 @@ sources:
     - https://techcrunch.com/category/venture/feed/
     - https://news.crunchbase.com/feed/
 
+  # Pressemitteilungs-Dienste: Firmen melden Finanzierungen, Aufträge und IPO-Preise dort selbst. Nur mit Themenbezug.
+  pressemitteilungen:
+    - https://www.prnewswire.com/rss/news-releases-list.rss
+    - https://www.prnewswire.com/rss/energy-latest-news/energy-latest-news-list.rss
+    - https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies
+    - https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==
+
+  # Tägliche Pentagon-Auftragsliste (alle Aufträge ab 7,5 Mio. $, am selben Tag). Ein Eintrag je Auftrag, nur mit Themenbezug.
+  dod_contracts:
+    - https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10
+
+  # Pressemitteilungen von Energieministerium und Atomaufsicht (schneller als das Federal Register). Nur mit Themenbezug.
+  behoerden_news:
+    - https://www.energy.gov/listings/energy-news?view=rss
+    - https://www.nrc.gov/reading-rm/doc-collections/news/rss.xml
+
+  # Bluesky-Suche ohne Konto: nur Posts der letzten Tage mit genug Likes, nur mit Themenbezug.
+  bluesky:
+    tage: 2
+    min_likes: 5
+    suchen:
+      - files for IPO
+      - IPO AI
+      - IPO quantum
+      - nuclear startup raises
+      - AI chip startup raises
+      - fusion energy funding
+
   # Neue Staatsaufträge, Förderungen und Kredite (USAspending.gov, ohne Schlüssel). Nur NEUE Vergaben ab dem Mindestbetrag.
   usaspending:
     enabled: true
@@ -159,11 +187,11 @@ filter:
   max_alter_tage: 10                 # ältere Meldungen (z. B. Feed-Archiv beim ersten Abruf) werden übersprungen
   nur_mit_stichwort: [truth_social, whitehouse]   # rauschige Quellen: nur Meldungen mit mindestens einem Stichwort
   # Finanzierungs-Ticker nennen fast immer einen Geldbetrag: dort zählt nur ein echtes Thema aus dieser Liste.
-  nur_mit_thema: [startup_news]
+  nur_mit_thema: [startup_news, pressemitteilungen, dod_contracts, behoerden_news, bluesky]
   themen: [AI, artificial intelligence, machine learning, LLM, GPU, quantum, nuclear, reactor, fusion, fission, uranium,
            semiconductor, chip, photonic, laser, data center, datacenter, compute, supercomputer, grid, battery,
            energy storage, hydrogen, geothermal, robot, autonomous, defense tech, space, satellite, rocket,
-           critical mineral, rare earth, lithium]
+           critical mineral, rare earth, lithium, drone, unmanned, hypersonic]
   stichwoerter:
     - AI
     - artificial intelligence
