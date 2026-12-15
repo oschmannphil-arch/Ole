@@ -6,13 +6,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          UA="Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
-          echo "=== war.gov feed (Anfang) ==="
-          curl -sL -A "$UA" "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10" | head -c 5000; echo
-          for u in https://www.nrc.gov/rss-feeds https://www.nrc.gov/public-involve/rss-feeds.html https://www.energy.gov/newsroom https://www.energy.gov/listings/energy-news; do
-            echo "=== Links mit rss/xml/feed auf $u ==="
-            curl -sL -A "$UA" "$u" | grep -oiE 'href="[^"]*(rss|\.xml|feed)[^"]*"' | sort -u | head -40
+          URL="https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/"
+          for UA in "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"; do
+            echo "=== UA: $UA ==="
+            curl -sL -A "$UA" -H "Accept: text/html" -H "Accept-Language: en-US,en;q=0.9" -o /tmp/p -w "HTTP %{http_code} %{size_download} bytes\n" "$URL"
+            grep -c "was awarded" /tmp/p || true
+            grep -o "[^<>]\{0,200\}was awarded[^<>]\{0,120\}" /tmp/p | head -3
+            grep -io "access denied" /tmp/p | head -1
           done
-          for u in "https://www.energy.gov/rss/energygov/2193718" "https://www.energy.gov/listings/energy-news?view=rss"; do
-            echo "=== $u ==="; curl -sL -A "$UA" -o /tmp/f -w "HTTP %{http_code} %{content_type}\n" "$u"; head -c 600 /tmp/f; echo
-          done
+          echo "=== NRC feed ==="; curl -sL -A "Mozilla/5.0 (compatible; ole-monitor/1.0)" "https://www.nrc.gov/public-involve/rss?feed=news" | head -c 900; echo
