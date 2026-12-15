@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-15T08:29:30+00:00",
- "ende": "2026-12-15T08:30:09+00:00",
+ "letzter_lauf": "2026-12-15T09:29:38+00:00",
+ "ende": "2026-12-15T09:30:29+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 82,
- "uebersprungen": 12,
+ "neue_meldungen": 97,
+ "uebersprungen": 16,
  "verarbeitet": 0,
- "offen": 82,
+ "offen": 97,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -23,12 +23,12 @@
    "bewertung": false
   }
  },
- "hinweis": "82 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "97 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 38,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -48,7 +48,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 12,
   "firmen": 13
  },
  "kurse": {
@@ -60,7 +60,7 @@
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 11
+  "eintraege": 14
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -86,7 +86,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 268,
+   "anzahl": 277,
    "fehler": ""
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 32,
    "fehler": ""
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 6,
    "fehler": ""
   },
   {
