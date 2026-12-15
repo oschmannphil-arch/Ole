@@ -229,3 +229,15 @@ def test_bluesky_needs_likes_and_falls_back_to_second_host():
     res = sources.fetch_bluesky({"suchen": ["IPO quantum"], "min_likes": 5}, NOW, get=get)
     assert res.ok and res.count == 1 and hosts == ["https://api.bsky.app", "https://public.api.bsky.app"]
     assert res.items[0].url == "https://bsky.app/profile/vc.bsky.social/post/3kxyz" and "12 Likes" in res.items[0].text
+
+
+def test_translated_press_releases_are_dropped():
+    from ole import sources
+    titles = ["SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+              "SWI Compute choisit GIGABYTE comme principal fabricant OEM pour son cloud d'IA accéléré par NVIDIA en Europe",
+              "SWI Compute elige a GIGABYTE como OEM principal para su nube de IA acelerada por NVIDIA en Europa",
+              "Solidion Technology (NASDAQ: STI) übernimmt das Lithium-Eisenphosphat-Batteriegeschäft von Expion Energy",
+              "AUTOMOBILITY LA 探討自動駕駛新紀元",
+              "Uzbekistan unveils $33 billion package of new U.S. initiatives at Miami business forum as it makes G20 debut"]
+    res = sources.SourceResult("pressemitteilungen", True, 6, "", [Item(str(i), "pressemitteilungen", t, "", "") for i, t in enumerate(titles)])
+    assert [it.id for it in sources._english_only(res).items] == ["0", "5"] and res.count == 2
