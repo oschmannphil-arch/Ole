@@ -25,7 +25,7 @@ BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
 DEFAULT_SEC_UA = "ole-monitor admin@example.com"
 
 # Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
-SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "pressemitteilungen", "usaspending", "dod_contracts", "whitehouse",
+SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "pressemitteilungen", "usaspending", "whitehouse",
                    "federal_register", "behoerden_news", "truth_social", "startup_news", "bluesky", "google_news", "edgar_form_d"]
 
 
@@ -167,13 +167,15 @@ def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limi
 
 def fetch_google_news(queries: list[str]) -> SourceResult:
     # Google drosselt schnelle Serien von RSS-Abrufen (429): kurze Pause zwischen den Suchen.
-    result = _fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5, max_text=500)
-    # Dieselbe Meldung taucht oft unter mehreren Suchen auf: nach Titel entdoppeln.
+    return _unique_titles(_fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5, max_text=500))
+
+
+def _unique_titles(result: SourceResult) -> SourceResult:
+    """Dieselbe Meldung steht oft in mehreren Feeds bzw. Suchen: nach Titel entdoppeln."""
     seen, unique = set(), []
     for item in result.items:
-        key = item.title.lower()
-        if key not in seen:
-            seen.add(key)
+        if item.title.lower() not in seen:
+            seen.add(item.title.lower())
             unique.append(item)
     result.items, result.count = unique, len(unique)
     return result
@@ -342,9 +344,7 @@ def fetch_all(cfg: dict, now: datetime | None = None) -> list[SourceResult]:
     ]
     for name in ("startup_news", "pressemitteilungen", "behoerden_news"):  # einfache RSS-Listen aus config.yaml
         if src.get(name):
-            results.append(_fetch_feeds(name, src[name], max_text=1200))
-    if src.get("dod_contracts"):
-        results.append(gov.fetch_dod_contracts(src["dod_contracts"]))
+            results.append(_unique_titles(_fetch_feeds(name, src[name], max_text=1200)))
     if (src.get("bluesky") or {}).get("suchen"):
         results.append(fetch_bluesky(src["bluesky"], now))
     if (src.get("usaspending") or {}).get("enabled", False):

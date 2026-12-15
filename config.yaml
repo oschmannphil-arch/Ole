@@ -109,6 +109,8 @@ sources:
       - 'photonic OR cryogenic OR lithography startup funding'
       - 'SMR OR enrichment OR uranium company IPO'
       - 'Y Combinator AI OR quantum OR energy startup'
+      - '"Department of War" OR Pentagon awards contract AI OR drone OR satellite OR hypersonic'
+      - '"Nuclear Regulatory Commission" approves OR permit OR license reactor'
 
   # Finanzierungs-Ticker der Startup-Szene (RSS, kostenlos). Nur Meldungen mit Themenbezug (siehe filter.themen).
   startup_news:
@@ -119,17 +121,12 @@ sources:
   pressemitteilungen:
     - https://www.prnewswire.com/rss/news-releases-list.rss
     - https://www.prnewswire.com/rss/energy-latest-news/energy-latest-news-list.rss
-    - https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies
     - https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==
 
-  # Tägliche Pentagon-Auftragsliste (alle Aufträge ab 7,5 Mio. $, am selben Tag). Ein Eintrag je Auftrag, nur mit Themenbezug.
-  dod_contracts:
-    - https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10
-
-  # Pressemitteilungen von Energieministerium und Atomaufsicht (schneller als das Federal Register). Nur mit Themenbezug.
+  # Pressemitteilungen des Energieministeriums (schneller als das Federal Register). Nur mit Themenbezug.
+  # Atomaufsicht (nrc.gov) und Pentagon-Auftragsliste (war.gov) sperren GitHub-Server: die laufen über Google News.
   behoerden_news:
-    - https://www.energy.gov/listings/energy-news?view=rss
-    - https://www.nrc.gov/reading-rm/doc-collections/news/rss.xml
+    - https://www.energy.gov/rss/energygov/2193718
 
   # Bluesky-Suche ohne Konto: nur Posts der letzten Tage mit genug Likes, nur mit Themenbezug.
   bluesky:
@@ -187,7 +184,7 @@ filter:
   max_alter_tage: 10                 # ältere Meldungen (z. B. Feed-Archiv beim ersten Abruf) werden übersprungen
   nur_mit_stichwort: [truth_social, whitehouse]   # rauschige Quellen: nur Meldungen mit mindestens einem Stichwort
   # Finanzierungs-Ticker nennen fast immer einen Geldbetrag: dort zählt nur ein echtes Thema aus dieser Liste.
-  nur_mit_thema: [startup_news, pressemitteilungen, dod_contracts, behoerden_news, bluesky]
+  nur_mit_thema: [startup_news, pressemitteilungen, behoerden_news, bluesky]
   themen: [AI, artificial intelligence, machine learning, LLM, GPU, quantum, nuclear, reactor, fusion, fission, uranium,
            semiconductor, chip, photonic, laser, data center, datacenter, compute, supercomputer, grid, battery,
            energy storage, hydrogen, geothermal, robot, autonomous, defense tech, space, satellite, rocket,
