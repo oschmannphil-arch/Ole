@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-15T16:29:40+00:00",
- "ende": "2026-12-15T16:31:04+00:00",
+ "letzter_lauf": "2026-12-15T17:29:42+00:00",
+ "ende": "2026-12-15T17:31:23+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 47,
- "uebersprungen": 18,
+ "neue_meldungen": 74,
+ "uebersprungen": 21,
  "verarbeitet": 0,
- "offen": 47,
+ "offen": 74,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 11,
+   "gemini-3.5-flash-lite": 9
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,7 +39,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 43,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 27.9,
+  "aelteste_analyse_stunden": 28.9,
   "analysen_veraltet": [
    "atom computing",
    "auterion",
@@ -78,13 +78,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
+  "abgerufen": 1,
   "firmen": 14
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 1,
   "kuerzel": 11
  },
  "termine": {
@@ -98,7 +98,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 12,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -116,7 +116,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 319,
+   "anzahl": 326,
    "fehler": ""
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 35,
    "fehler": ""
   },
   {
