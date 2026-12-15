@@ -1,0 +1,30 @@
+name: feed-check
+on: workflow_dispatch
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          python3 - <<'PY'
+          import json, urllib.request, datetime as dt
+          end = dt.date.today(); start = end - dt.timedelta(days=7)
+          def ask(codes, kw, lower):
+              body = {"filters": {"keywords": kw, "time_period": [{"start_date": str(start), "end_date": str(end)}],
+                      "award_type_codes": codes, "award_amounts": [{"lower_bound": lower}]},
+                      "fields": ["Award ID", "Recipient Name", "Award Amount", "Description", "Awarding Agency", "Start Date", "generated_internal_id"],
+                      "page": 1, "limit": 100, "sort": "Start Date", "order": "desc", "subawards": False}
+              req = urllib.request.Request("https://api.usaspending.gov/api/v2/search/spending_by_award/", data=json.dumps(body).encode(),
+                                           headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (compatible; ole-monitor/1.0)"})
+              try:
+                  d = json.load(urllib.request.urlopen(req, timeout=60))
+              except Exception as e:
+                  print("FEHLER", codes, kw[:2], e, getattr(e, "read", lambda: b"")()[:300]); return
+              r = d.get("results") or []
+              print(f"{codes[0]} {kw[:2]}... >= {lower}: {len(r)} Treffer; Start Dates: {[x.get('Start Date') for x in r[:8]]}")
+              for x in r[:3]: print("   ", x.get("Recipient Name"), x.get("Award Amount"), x.get("Start Date"), (x.get("Description") or "")[:80])
+          kw = ["quantum", "artificial intelligence", "semiconductor", "small modular reactor", "hydrogen", "data center"]
+          ask(["A", "B", "C", "D"], kw, 10_000_000)
+          ask(["02", "03", "04", "05"], kw, 10_000_000)
+          ask(["A", "B", "C", "D"], kw, 1_000_000)
+          PY
