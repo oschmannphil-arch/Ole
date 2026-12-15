@@ -9,10 +9,9 @@ from __future__ import annotations
 import re
 from datetime import datetime, timedelta
 
-import feedparser
 import requests
 
-from .sources import BROWSER_UA, TIMEOUT, Item, SourceResult, _entry_date, _get, keyword_regex, make_id, strip_html
+from .sources import BROWSER_UA, TIMEOUT, Item, SourceResult, keyword_regex, make_id
 
 USASPENDING = "https://api.usaspending.gov/api/v2/search/spending_by_award/"
 # USAspending erlaubt pro Anfrage nur Arten aus EINER Gruppe. Kredite haben andere Felder (kein "Award Amount") und
@@ -172,32 +171,3 @@ def fetch_federal_register(fcfg: dict, now: datetime, get=None) -> SourceResult:
     result.extra["termine"] = dates
     return result
 
-
-# ---------- Pentagon: tägliche Auftragsliste (alle Aufträge ab 7,5 Mio. $) ----------
-
-def split_awards(text: str) -> list[str]:
-    """Die Tagesmeldung ist ein langer Text mit einem Absatz je Auftrag ("Firma, Ort, was awarded $...")."""
-    return [p.strip() for p in text.split("\n") if "$" in p and "award" in p.lower() and len(p.strip()) > 80]
-
-
-def fetch_dod_contracts(urls: list[str], max_days: int = 3) -> SourceResult:
-    items, errors = [], []
-    for url in urls:
-        try:
-            feed = feedparser.parse(_get(url).content)
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"{url}: {str(exc)[:120]}")
-            continue
-        for e in feed.entries[:max_days]:
-            body = strip_html(((e.get("content") or [{}])[0].get("value")) or e.get("summary") or "")
-            link, date = e.get("link", ""), _entry_date(e)
-            awards = split_awards(body)
-            for para in awards:
-                items.append(Item(id=make_id("dod_contracts", f"{link}|{para[:160]}"), source="dod_contracts",
-                                  title=f"Pentagon-Auftrag: {para[:180]}", text=para[:1500], url=link, published=date))
-            if not awards and body:  # Feed liefert nur eine Kurzfassung: dann wenigstens die
-                items.append(Item(id=make_id("dod_contracts", link or body[:160]), source="dod_contracts",
-                                  title=f"Pentagon-Aufträge: {strip_html(e.get('title', ''))}", text=body[:1500], url=link, published=date))
-        if not feed.entries and not errors:
-            errors.append(f"{url}: leerer Feed")
-    return SourceResult("dod_contracts", bool(items) or not errors, len(items), "; ".join(errors)[:500], items)
