@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-15T07:23:56+00:00",
- "ende": "2026-12-15T07:24:40+00:00",
+ "letzter_lauf": "2026-12-15T07:29:35+00:00",
+ "ende": "2026-12-15T07:30:31+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 23,
- "uebersprungen": 26,
+ "neue_meldungen": 69,
+ "uebersprungen": 10,
  "verarbeitet": 0,
- "offen": 23,
+ "offen": 69,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -31,12 +31,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "23 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "69 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 38,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.8,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -94,7 +94,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 222,
+   "anzahl": 263,
    "fehler": ""
   },
   {
@@ -106,19 +106,13 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
-   "fehler": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies: 403 Client Error: Forbidden for url: https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies"
+   "anzahl": 34,
+   "fehler": ""
   },
   {
    "name": "behoerden_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://www.energy.gov/listings/energy-news?view=rss: Kein gültiger Feed: <unknown>:41:65: not well-formed (invalid token); https://www.nrc.gov/reading-rm/doc-collections/news/rss.xml: 404 Client Error: Not Found for url: https://www.nrc.gov/reading-rm/doc-collections/news/rss.xml"
-  },
-  {
-   "name": "dod_contracts",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 10,
    "fehler": ""
   },
   {
