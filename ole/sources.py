@@ -25,7 +25,7 @@ BROWSER_UA = "Mozilla/5.0 (compatible; ole-monitor/1.0; +https://github.com)"
 DEFAULT_SEC_UA = "ole-monitor admin@example.com"
 
 # Reihenfolge = Priorität, falls das Gemini-Kontingent nicht für alles reicht.
-SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "pressemitteilungen", "usaspending", "whitehouse",
+SOURCE_PRIORITY = ["edgar_ipo", "nasdaq_ipo", "pressemitteilungen", "whitehouse",
                    "federal_register", "behoerden_news", "truth_social", "startup_news", "bluesky", "google_news", "edgar_form_d"]
 
 
@@ -175,13 +175,10 @@ _FOREIGN = re.compile(r"\b(?:le|la|les|des|du|pour|par|avec|el|los|las|para|por|
                       re.I)
 
 
-def _english_only(result: SourceResult) -> SourceResult:
+def translated(title: str) -> bool:
     """Pressemitteilungen gibt es auch übersetzt (FR, ES, DE, ZH ...); jede Fassung zählte sonst als eigener Beleg.
     shortcut: erkennt Fremdsprachen an kleinen Wörtern; englische Titel mit zwei davon ("Banco de la ...") fallen mit raus."""
-    result.items = [it for it in result.items
-                    if not _CJK.search(it.title) and len({w.lower() for w in _FOREIGN.findall(it.title)}) < 2]
-    result.count = len(result.items)
-    return result
+    return bool(_CJK.search(title)) or len({w.lower() for w in _FOREIGN.findall(title)}) >= 2
 
 
 def _unique_titles(result: SourceResult) -> SourceResult:
@@ -358,11 +355,9 @@ def fetch_all(cfg: dict, now: datetime | None = None) -> list[SourceResult]:
     ]
     for name in ("startup_news", "pressemitteilungen", "behoerden_news"):  # einfache RSS-Listen aus config.yaml
         if src.get(name):
-            results.append(_unique_titles(_english_only(_fetch_feeds(name, src[name], max_text=1200))))
+            results.append(_unique_titles(_fetch_feeds(name, src[name], max_text=1200)))
     if (src.get("bluesky") or {}).get("suchen"):
         results.append(fetch_bluesky(src["bluesky"], now))
-    if (src.get("usaspending") or {}).get("enabled", False):
-        results.append(gov.fetch_usaspending(src["usaspending"], now))
     if (src.get("federal_register") or {}).get("enabled", False):
         results.append(gov.fetch_federal_register(src["federal_register"], now))
     return results
@@ -417,7 +412,7 @@ def prefilter(items: list[Item], fcfg: dict, now: datetime) -> tuple[list[Item],
         age = item_age_days(it, now) if max_age else None
         if age is not None and age > max_age:
             skipped.append(it)
-        elif themes and it.source in topical and not themes.search(f"{it.title} {it.text}"):
+        elif themes and it.source in topical and (translated(it.title) or not themes.search(f"{it.title} {it.text}")):
             skipped.append(it)
         elif pattern and it.source in noisy and not _is_signal(f"{it.title} {it.text}", pattern, deal):
             skipped.append(it)

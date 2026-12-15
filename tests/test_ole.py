@@ -269,9 +269,10 @@ def test_uses_hydrogen_first():
 
 def test_retries_then_falls_back_when_overloaded():
     ok = json.dumps({"bewertungen": [RAW]})
-    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy(), busy(), busy()], "gemini-2.5-flash-lite": [ok]})
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy(), busy()], "gemini-2.5-flash-lite": [ok]})
     rows = an.analyze([ITEM])
-    assert fake.calls == ["gemini-4-hydrogen"] * 3 + ["gemini-2.5-flash-lite"]
+    assert fake.calls == ["gemini-4-hydrogen"] * 2 + ["gemini-2.5-flash-lite"]
+    assert an.quota.used("gemini-4-hydrogen") == 2 and an.quota.used("gemini-2.5-flash-lite") == 1  # jeder Versuch zählt
     assert rows[0]["modell"] == "gemini-2.5-flash-lite" and "überlastet" in an.fehler[0]
 
 
