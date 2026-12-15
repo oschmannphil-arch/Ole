@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,8 +1207,44 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Su Lisa T (Chair, President & CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000002488-26-000227",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/xslF345X06/wk-form4_1797369424.xml",
+    "dokument": "xslF345X06/wk-form4_1797369424.xml",
+    "details": {
+     "insider": "Su Lisa T",
+     "rolle": "Chair, President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: GRASBY PAUL DARREN (EVP & CSO), 7.500 Aktien für 3,2 Mio, $",
+    "acc": "0000002488-26-000225",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/xslF345X06/wk-form4_1797369095.xml",
+    "dokument": "xslF345X06/wk-form4_1797369095.xml",
+    "details": {
+     "insider": "GRASBY PAUL DARREN",
+     "rolle": "EVP & CSO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 7500,
+     "verkauf_usd": 3170925
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-08",
     "form": "8-K",
@@ -1510,8 +1546,17 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001193125-26-497485",
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+    "dokument": "orcl-20261130.htm"
+   },
    {
     "datum": "2026-12-14",
     "form": "8-K",
@@ -2074,7 +2119,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2134,7 +2179,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2230,7 +2275,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -2254,8 +2299,35 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Ferland E James Jr (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001404512-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000140451226000004/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ferland E James Jr",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat, Mitteilung an Investoren",
+    "acc": "0002088896-26-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000208889626000015/xe-20261213.htm",
+    "dokument": "xe-20261213.htm"
+   },
    {
     "datum": "2026-12-09",
     "form": "8-K",
@@ -2350,7 +2422,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2398,7 +2470,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3070,7 +3142,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3328,7 +3400,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-15T20:29:39+00:00",
+  "abgerufen_am": "2026-12-15T23:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3910,55 +3982,109 @@
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Faris M. Scott (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-037724",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037724/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Faris M. Scott",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Miranda Albert (CFO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-037720",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037720/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Miranda Albert",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Rubin Shmuel (President & CEO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-037718",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037718/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Rubin Shmuel",
+     "rolle": "President & CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Crider Kimberly Anne (Aufsichtsrat), 100 Aktien für 636 $",
     "acc": "0001437749-26-037387",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037387/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Crider Kimberly Anne",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 100,
+     "kauf_usd": 636,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Caylor Mark A (Aufsichtsrat), 3.962 Aktien für 25.000 $",
     "acc": "0001437749-26-037384",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037384/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Caylor Mark A",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 3962,
+     "kauf_usd": 25000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Rubin Shmuel (President & CEO), 2.860 Aktien für 19.191 $",
     "acc": "0001437749-26-037219",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037219/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Rubin Shmuel",
+     "rolle": "President & CEO",
+     "kauf_stueck": 2860,
+     "kauf_usd": 19191,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-10",
@@ -3991,19 +4117,37 @@
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Miranda Albert (CFO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-032962",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032962/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Miranda Albert",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Rubin Shmuel (President & CEO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-032959",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032959/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Rubin Shmuel",
+     "rolle": "President & CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-09",
@@ -4018,19 +4162,37 @@
     "datum": "2026-09-25",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Miranda Albert (CFO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-031251",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031251/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Miranda Albert",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-25",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Rubin Shmuel (President & CEO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001437749-26-031249",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031249/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml"
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Rubin Shmuel",
+     "rolle": "President & CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  }
