@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T21:29:39+00:00",
+ "aktualisiert": "2026-12-15T22:29:39+00:00",
  "eintraege": [
   {
    "datum": "2026-12-15",
@@ -58,6 +58,16 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-02-11",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (LPTH)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "lightpath",
+   "firma": "LightPath Technologies",
+   "url": "https://finance.yahoo.com/quote/LPTH",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-02-16",
    "art": "Behördenfrist",
    "unterart": "Kommentarfrist",
@@ -77,6 +87,16 @@
    "firma_key": "coreweave",
    "firma": "CoreWeave",
    "url": "https://finance.yahoo.com/quote/CRWV",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-25",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (UUUU)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "energy fuels",
+   "firma": "Energy Fuels",
+   "url": "https://finance.yahoo.com/quote/UUUU",
    "geschaetzt": false
   },
   {
@@ -194,6 +214,14 @@
   "SPAI": {
    "datum": "",
    "abgerufen_am": "2026-12-15T14:29:35+00:00"
+  },
+  "UUUU": {
+   "datum": "2027-02-25",
+   "abgerufen_am": "2026-12-15T22:29:39+00:00"
+  },
+  "LPTH": {
+   "datum": "2027-02-11",
+   "abgerufen_am": "2026-12-15T22:29:39+00:00"
   }
  },
  "behoerden": {

@@ -3546,7 +3546,7 @@
   "item_id": "23448e941de548a8",
   "firma": "SB Energy",
   "firma_key": "sb energy",
-  "ereignis": "IPO geplant",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Energie",
    "Rechenzentren"
@@ -3562,11 +3562,11 @@
    "staat": 5
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 65,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "mittel",
   "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
   "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "SBE",
   "vergleichsfirmen": [
    "CEG",
    "VST",
@@ -3581,7 +3581,11 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
   "veroeffentlicht": "2026-12-11T21:56:17+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 65,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "9e50a2edc12c1f15",
@@ -8698,6 +8702,474 @@
   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBFMTltWndDblVZNENfZ0VRQ0FacU9NOTRlZjBYMzhJMm1HU0piaWhPRGdOMU9veDgxMGo1WHFnWDVWVkt5dG0tS0ZWTEk1ZTdiWnF1bGRHMGxJREI1cUFJbFRUUmNIdTFRR08xRjZsYUV2a2tnUFhsMWZkRWl1WnBsMWRETzBVajdpN3g1amVScnRuWVZtMVR2WEI?oc=5",
   "veroeffentlicht": "2026-12-15T18:48:12+00:00",
   "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b03d745225160fba",
+  "firma": "Our Bond",
+  "firma_key": "our bond",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Our Bond hat ein SEC-Formular S-1 für einen geplanten Börsengang in den USA eingereicht.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 39,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der Einreichung des S-1-Formulars bei der SEC ist der formale Prozess für den Börsengang gestartet. Da aus der Meldung keine Details zum Geschäftsmodell oder den Finanzkennzahlen hervorgehen, bleibt die Bewertung konservativ.",
+  "risiken": "Unklare Marktpositionierung und fehlende öffentliche Finanzdaten in der Kurzmeldung erschweren eine fundierte Einschätzung.",
+  "boersenkuerzel": "OBAI",
+  "vergleichsfirmen": [
+   "AXON",
+   "MSI"
+  ],
+  "aliase": [
+   "Our Bond, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Our Bond, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1756064/000149315226056865/0001493152-26-056865-index.htm",
+  "veroeffentlicht": "2026-12-15T21:45:20+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "82abe3481dbfd03c",
+  "firma": "ParaZero Technologies",
+  "firma_key": "parazero",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das ausländische Drohnensicherheits-Unternehmen ParaZero Technologies hat ein SEC-Formular F-1 eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "ParaZero entwickelt Sicherheitssysteme und Fallschirme für kommerzielle und militärische Drohnen, ein Markt mit wachsender regulatorischer Nachfrage. Die Einreichung des F-1-Formulars signalisiert einen konkreten Kapitalmarktschritt in den USA.",
+  "risiken": "Abhängigkeit von Drohnen-Regulierungen und intensiver Wettbewerb im Bereich unbemannter Luftfahrtsysteme.",
+  "boersenkuerzel": "PRZO",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "ParaZero Technologies Ltd."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): ParaZero Technologies Ltd.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1916241/000118518526006056/0001185185-26-006056-index.htm",
+  "veroeffentlicht": "2026-12-15T21:16:42+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "f26e918d7af829f7",
+  "firma": "Energy Fuels",
+  "firma_key": "energy fuels",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Energy Fuels hat ein MoU mit der deutschen und niederländischen Regierung sowie europäischen Industriepartnern unterzeichnet, um die Produktion von Seltenerd-Magneten in Deutschland bis 2029 auf 2.000 Tonnen jährlich zu verdoppeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Seltene Erden und daraus gefertigte Magnete sind kritische Rohstoffe für Energiewende, Robotik und Verteidigung. Die politische Unterstützung aus Deutschland und den Niederlanden reduziert das Investitionsrisiko und stärkt die westliche Lieferkette.",
+  "risiken": "Es handelt sich zunächst um eine Absichtserklärung (MoU); konkrete Finanzierungszusagen und Genehmigungen stehen noch aus.",
+  "boersenkuerzel": "UUUU",
+  "vergleichsfirmen": [
+   "MP",
+   "LYSCF",
+   "CCJ"
+  ],
+  "aliase": [
+   "Energy Fuels Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Energy Fuels Signs Memorandum of Understanding with German and Dutch Governments and European Industrial Companies to Pursue Expansion of Rare Earth Magnet Production in Germany",
+  "url": "https://www.prnewswire.com/news-releases/energy-fuels-signs-memorandum-of-understanding-with-german-and-dutch-governments-and-european-industrial-companies-to-pursue-expansion-of-rare-earth-magnet-production-in-germany-302968299.html",
+  "veroeffentlicht": "2026-12-15T21:15:00+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1f98a80fc73133f7",
+  "firma": "All Purpose",
+  "firma_key": "all purpose",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Agenten-Startup All Purpose hat in einer Finanzierungsrunde 180 Mio. US-Dollar von prominenten Investoren eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Autonome KI-Agentenschwärme gelten als einer der wichtigsten Wachstumstreiber im Software-Sektor. Eine Runde von 180 Mio. USD durch namhafte Investoren unterstreicht das hohe Vertrauen in die Skalierbarkeit der Plattform.",
+  "risiken": "Extrem hoher Wettbewerb durch Tech-Giganten und andere gut finanzierte KI-Agenten-Startups; unklare langfristige Differenzierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "SNOW",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 180.0,
+  "quelle": "google_news",
+  "titel": "AI agent swarm startup All Purpose raises $180M from prominent investors - SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUklxX0hDM1hZLVBjb1Rpd2RBd2ZQSlJnQ01xZjdkWlQyaEN4emFER3V5bjc0U2NpRjl3LW1fV3lkVmVSbktqZHl6MW1GcVRfMGpkdmdkZzNBQy1wZmJzX0M3SndiNDJXWjAxYXpSZXRQd0k5THVoaW15NVNmRUk2YmQ4aVk0ZU94aHRQczE1NGxKWHl4bjJJelhUa1BQWXlRUWo2bUx1YjZ4NjA3?oc=5",
+  "veroeffentlicht": "2026-12-15T21:06:00+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1447ae1f12cf2a9a",
+  "firma": "Mistral",
+  "firma_key": "mistral",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das französische KI-Unternehmen Mistral erhält eine staatliche Garantie Frankreichs für einen Infrastrukturkredit in Höhe von 229 Mio. Euro.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Mistral ist der führende europäische Anbieter von Basismodellen und genießt massive politische Rückendeckung als strategischer KI-Champion. Die Staatsgarantie ermöglicht den günstigen Ausbau der eigenen Rechenzentrums- und Trainingsinfrastruktur.",
+  "risiken": "Hoher Kapitalbedarf im Wettlauf mit US-Hyperscalern wie OpenAI, Anthropic und Google.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [
+   "Mistral AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "AI startup Mistral receives France guarantee for €229 million infrastructure loan - Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFNpdEdiaUstOUVhemJEeUlXd0luT01lTWNQZDczQXFZTF9yMUlldjNWOWplSHkwX3FkSnRmR0I0bm96bFNFQW9BSXFob2pQWWE1WDBjZ09kRVk4UlQ2VVBzSXBLRTMtUTl6TFhJVm55OHZFcjVobG93UU1iS2lERTdzeW51T2FOaFFN?oc=5",
+  "veroeffentlicht": "2026-12-15T17:22:02+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0b0e9efdbe793a09",
+  "firma": "May Mobility",
+  "firma_key": "may mobility",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Unternehmen für autonomes Fahren May Mobility plant einen Börsengang durch eine Fusion mit der SPAC ACP Holdings Acquisition (ACGC).",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Mit der angekündigten SPAC-Fusion ist der Weg an die Börse konkret eingeleitet. May Mobility adressiert den wachsenden Markt für autonome Shuttles und urbane Mobilität.",
+  "risiken": "SPAC-Fusionen unterliegen oft hohen Rückgabequoten (Redemptions) und starken Kursschwankungen nach dem Börsengang; harter Wettbewerb durch Waymo und Zoox.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AUR",
+   "MBLY",
+   "TSLA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "ACP Holdings Acquisition (ACGC): SPAC ACP Holdings to combine with May Mobility via merger - Quantisnow",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFBVRlhSdnF5U0N4R3RlLWNfMGRBX0gtcUYzNXV0WFd2dTVxeDNkNGNIUEpqSVhiSEVRT3BIdmlPbHBpbnVWTndlbmM3Z3Q0V2Vjbm10Z3d0NEhLUXVOSkt5Y2wydGZ6OVA3TWpFS1ExNzZUMm9IUG10WTRIVnVVNWFlbnRrTFF1NVQ0TkxmRmRnT0g2Ync1TkZBYTlqTGZuUHNYVjJYeW4?oc=5",
+  "veroeffentlicht": "2026-12-15T22:28:55+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fc0ab07552076eca",
+  "firma": "Aktoria",
+  "firma_key": "aktoria",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Startup Aktoria, das Daten für Physical AI (Robotik-KI) bereitstellt, hat eine Seed-Runde über 6 Mio. US-Dollar unter Führung von Accel abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Trainingsdaten für physische KI und Robotik sind ein kritischer Engpass bei der Entwicklung humanoider und industrieller Roboter. Die Beteiligung von Top-Investor Accel validiert den Ansatz in dieser frühen Phase.",
+  "risiken": "Sehr frühe Unternehmensphase (Seed); Geschäftsmodell und langfristige Kundenbindung müssen sich erst beweisen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 6.0,
+  "quelle": "google_news",
+  "titel": "Physical AI Data Startup Aktoria Raises $6M Seed Led by Accel - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aZFdhSU5RUWNRQWt2aDRWSncxOUhtcy03dVJKOVhpYWhUN3EzYWhtX3dHb3VJU29zQVV2TXlkMUNuUHhCcVUyeGJMblY4cThkNVI4?oc=5",
+  "veroeffentlicht": "2026-12-15T21:13:07+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5024bd38fea2acb4",
+  "firma": "Hermeus",
+  "firma_key": "hermeus",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Hyperschall-Startup Hermeus erhält eine Vertragserweiterung der Defense Innovation Unit (DIU) des Pentagons im Umfang von fast 1 Mrd. US-Dollar für das Flugzeugprogramm Quarterhorse.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Ein Auftragsvolumen von nahezu einer Milliarde US-Dollar durch das Pentagon ist für ein junges Luft- und Raumfahrtunternehmen außergewöhnlich. Hermeus positioniert sich als Schlüsselakteur für wiederverwendbare Hyperschall-Technologien.",
+  "risiken": "Hohe technische Risiken bei der Entwicklung von Hyperschall-Antrieben und starke Abhängigkeit von militärischen Budgets.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "KTOS",
+   "LMT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Hermeus Scores a Nearly $1B DIU Contract Expansion for Quarterhorse - Tectonic Defense",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3ppN0tVT0FxOHVJc0NqLUxuRmhIU2RPR3JqSEpxbmpheTlOS05md3F6QmE0ejdjeW1KWUhQd2NsLTRWcnpZWk9QeFVkVzBSWjQxejBsSmJNbERLcVd1Tzl1OHp3eS1MUFB3cmkxX2xqQWsxdXQ0dmZYNzctLWJWcXhUbzNFdzRTY0g2eXU3dVdhY2lfbUhrZEdiS0d2VGZW?oc=5",
+  "veroeffentlicht": "2026-12-15T15:01:55+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2fc333ba3fd4ec7c",
+  "firma": "LightPath Technologies",
+  "firma_key": "lightpath",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LightPath Technologies hat einen Folgeauftrag über 19,9 Mio. US-Dollar für optische Baugruppen von einem führenden Anbieter von Drohnenabwehr- und Verteidigungssystemen erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Optische Komponenten und Infrarot-Technologien sind essenziell für moderne Verteidigungs- und Drohnenabwehrsysteme. Der Folgeauftrag über 19,9 Mio. USD bestätigt die technologische Qualität und sichert wiederkehrende Umsätze.",
+  "risiken": "Abhängigkeit von wenigen Großkunden aus dem Verteidigungssektor und Lieferkettenrisiken bei Spezialmaterialien.",
+  "boersenkuerzel": "LPTH",
+  "vergleichsfirmen": [
+   "COHR",
+   "IIVI",
+   "AVAV"
+  ],
+  "aliase": [
+   "LightPath Technologies, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LightPath Technologies Receives $19.9 Million Follow-On Optical Assembly Order from Leading C-UAS & Defense Systems Supplier - www.newswire.com",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQV1BWZ0ZHdS0tVUxkM051alRJaEh1RFFSNGVNRGZvcXZoYTRid2ZOUXR5NV84T0JmNXRkR3huaWtDME9sbW1QVm9JWGxRZXhfMUdTcFlURk00N2lzTmRTeGN5LWVmMk56UV9Bc0VMbnNHZE0wV2ppT2hESGtGNXY3VmVtbzhvUGY3Q0JlQy1kX0hhMkROXy1RRW14d1VacTdQakdVWDFFVFRmTDl5R2NIYi05ejUwSnhSSlhxTW42RE9jeTZORGdLTDlwZlVRTzh0ZFF0QjE0dFNGOHBFc0JVQU9pZUM?oc=5",
+  "veroeffentlicht": "2026-12-15T16:30:00+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "29e9bfb6de2302f0",
+  "firma": "Beacon Photonics",
+  "firma_key": "beacon photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Beacon Photonics hat bei der SEC ein Formular D für eine aktuelle Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Photonik ist eine Schlüsseltechnologie für schnelle Datenübertragung in Rechenzentren und für Halbleiteranwendungen. Das Form D belegt eine aktive Kapitalaufnahme, nennt jedoch keine Details zu Summe oder Investoren.",
+  "risiken": "Fehlende öffentliche Informationen zu Produktreife, Umsatz und Finanzierungsvolumen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "COHR",
+   "LITE",
+   "POET"
+  ],
+  "aliase": [
+   "Beacon Photonics Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Beacon Photonics Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/0002164417-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-15T22:00:31+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0ee7891949ab08f6",
+  "firma": "OpenMotion AI",
+  "firma_key": "openmotion",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenMotion AI hat bei der SEC ein Formular D für eine Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen ist im wachsenden KI-Sektor aktiv und beschafft über ein Form D privates Kapital. Konkrete Angaben zu Technologie, Kunden oder Rundenvolumen liegen nicht vor.",
+  "risiken": "Sehr geringe Informationslage; hoher Wettbewerbsdruck im KI-Softwaremarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [
+   "OpenMotion AI, Inc"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): OpenMotion AI, Inc",
+  "url": "https://www.sec.gov/Archives/edgar/data/2170397/000217039726000001/0002170397-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-15T20:58:16+00:00",
+  "bewertet_am": "2026-12-15T22:31:30+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
