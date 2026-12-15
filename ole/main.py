@@ -177,8 +177,11 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
     research_status = {"analysen": 0, "analyse_hinweis": ""}
     acfg = cfg.get("analysis", {})
     every = int(acfg.get("alle_stunden", 1) or 1)
-    if analyzer is not None and not quota_gone and acfg.get("enabled") and hasattr(analyzer, "analyze_company") \
-            and (force or every <= 1 or now.hour % every == 0 or bool(book and book.catch_up("analyse"))):
+    analysis_due = analyzer is not None and acfg.get("enabled") and hasattr(analyzer, "analyze_company") \
+        and (force or every <= 1 or now.hour % every == 0 or bool(book and book.catch_up("analyse")))
+    if analysis_due and quota_gone and book is not None:
+        book.set_catch_up("analyse", True)  # Gemini gerade weg (leer/überlastet): Fenster nächste Stunde nachholen
+    if analysis_due and not quota_gone:
         # Analysen gebündelt in festen Zeitfenstern; ist eins gescheitert, wird stündlich nachgeholt.
         if calls:
             sleep(pause)

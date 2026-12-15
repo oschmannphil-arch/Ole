@@ -513,3 +513,14 @@ def test_overload_is_no_broken_batch_and_is_asked_once_per_run(tmp_path):
     with pytest.raises(analyze.QuotaExhausted):  # im selben Lauf wird kein überlastetes Modell erneut gefragt
         an.analyze([ITEM])
     assert len(fake.calls) == 2
+
+
+def test_analysis_window_is_caught_up_after_overload(tmp_path):
+    from datetime import datetime, timezone
+    an, _ = chain_analyzer({"gemini-4-hydrogen": [busy()], "gemini-2.5-flash-lite": [busy()]})
+    an.analyze_company = lambda ctx: {}
+    calls = []
+    research = lambda *a, **k: calls.append(1) or {"analysen": 0, "analyse_hinweis": ""}  # noqa: E731
+    main.run(CFG, Store(tmp_path), an, results=_results(3), sleep=lambda s: None, research=research,
+             now=datetime(2026, 12, 15, 12, 29, tzinfo=timezone.utc))  # Analyse-Fenster, Bewertung scheitert
+    assert calls == [] and an.quota.catch_up("analyse")  # übersprungen, aber zum Nachholen vorgemerkt
