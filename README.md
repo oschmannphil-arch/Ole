@@ -113,7 +113,7 @@ Optional: Variable `GEMINI_MODEL`, um ein bestimmtes Modell an die erste Stelle 
 
 **Sparsam mit dem Gratis-Kontingent** (das Limit sind Anfragen pro Tag, nicht Tokens). Eine Simulation von
 zwei Tagen mit dem echten Code ergibt **etwa 16–18 Gemini-Anfragen pro Tag**:
-- Quellen werden stündlich abgerufen. Neue Meldungen werden gesammelt und alle 3 Stunden in **einer** Anfrage
+- Quellen werden stündlich abgerufen. Neue Meldungen werden gesammelt und alle 2 Stunden in **einer** Anfrage
   bewertet (bis 150 Meldungen, das große Kontextfenster macht's möglich): 8 Anfragen am Tag.
   Läufe von Hand bewerten sofort. Mit `sofort_quellen: [edgar_ipo]` auch IPO-Anträge (ca. 5 Anfragen mehr).
 - Analysen laufen gebündelt alle 6 Stunden: bis zu 12 Firmen mit **2 Anfragen** (1× Google-Suche für alle,

@@ -537,7 +537,6 @@ class GeminiAnalyzer:
         self.model = self.preferred[0]
         self.pause_seconds = gcfg.get("pause_seconds", 4)
         self.web_search = gcfg.get("web_search", True)
-        self.retry_wait = gcfg.get("retry_seconds", 20)
         self.thinking = gcfg.get("thinking") or {}  # z. B. {"bewertung": "low"}
         self.quota = quota if quota is not None else QuotaBook()
         self.sleep = sleep
@@ -575,18 +574,16 @@ class GeminiAnalyzer:
         return types.GenerateContentConfig(temperature=0.2, **kwargs)
 
     def _with_fallback(self, request, search: bool = False):
-        """Führt request(model) mit dem ersten nutzbaren Modell aus.
-        503 = kurz warten und nochmal; 429 pro Minute = warten und nochmal; 429 pro Tag = Modell bis zum
-        Reset sperren und nächstes Modell; 404/403 = nächstes Modell. Nichts mehr übrig: QuotaExhausted."""
+        """Führt request(model) mit dem ersten nutzbaren Modell aus, je Modell EIN Versuch (Google zählt auch gescheiterte).
+        503/Minutenlimit = gleich das nächste Modell, das gescheiterte Zeitfenster holt der nächste stündliche Lauf nach;
+        429 pro Tag = Modell bis zum Reset sperren; 404/403 = nächstes Modell. Nichts mehr übrig: QuotaExhausted."""
         from google.genai import errors
 
         last = None
         for model in self.resolve_chain():
             if model in self.exhausted or self.quota.blocked(model):
                 continue
-            attempt = 0
-            while attempt < 2:  # Google zählt auch gescheiterte Versuche: höchstens 2 je Modell
-                attempt += 1
+            while True:  # wiederholt nur, wenn ein Modell die Denk-Einstellung ablehnt
                 try:
                     self.requests += 1
                     self.quota.count(model)  # vor dem Abruf: auch Überlastung/Fehler kosten Kontingent
@@ -595,9 +592,6 @@ class GeminiAnalyzer:
                     return result
                 except errors.ServerError as exc:  # 500/503: überlastet
                     last = exc
-                    if attempt < 2:
-                        self.sleep(self.retry_wait * attempt)
-                        continue
                     self.fehler.append(f"{model}: überlastet")
                     self.details.append(f"{model}: {error_summary(exc)}")
                 except errors.ClientError as exc:
@@ -617,9 +611,6 @@ class GeminiAnalyzer:
                             self.fehler.append("Google-Suche: Kontingent aufgebraucht" if daily
                                                else "Google-Suche: Minutenlimit, Pause 1 Std.")
                             raise SearchUnavailable(message) from exc
-                        if not info["per_day"] and info["limit"] != 0 and attempt < 2:
-                            self.sleep(min(info["retry_seconds"] or 60, 65) + 1)  # Minutenlimit
-                            continue
                         self.exhausted.add(model)
                         if info["per_day"] or info["limit"] == 0:
                             self.quota.block(model, info["limit"])

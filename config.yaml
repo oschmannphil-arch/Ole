@@ -11,9 +11,9 @@ llm:
   # So viele Meldungen werden in einer Anfrage gemeinsam bewertet. Gemini 4 Hydrogen hat ein Kontextfenster
   # von rund 1 Mio. Tokens, 150 Meldungen sind etwa 40.000 Tokens. Die Antwort enthält nur relevante Meldungen.
   batch_size: 150
-  # Quellen werden jede Stunde abgerufen. Neue Meldungen werden gesammelt und alle 3 Stunden in EINER Anfrage
+  # Quellen werden jede Stunde abgerufen. Neue Meldungen werden gesammelt und alle 2 Stunden in EINER Anfrage
   # bewertet (spart Gratis-Kontingent). Sofort bewertet werden: Läufe von Hand, volle Pakete und diese Quellen:
-  bewerten_alle_stunden: 3
+  bewerten_alle_stunden: 2   # gescheitert (alle Modelle überlastet)? Der nächste stündliche Lauf holt es nach
   sofort_quellen: []   # z. B. [edgar_ipo] = IPO-Anträge sofort bewerten (kostet ca. 5 Anfragen mehr am Tag)
 
 gemini:
@@ -28,7 +28,6 @@ gemini:
   # Faktencheck und Analyse: Standard des Modells (leer). Lehnt ein Modell die Einstellung ab, geht es ohne.
   thinking:
     bewertung: low
-  retry_seconds: 20   # Wartezeit bei Überlastung (503), dann ein zweiter Versuch (Google zählt auch gescheiterte)
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
   pause_seconds: 4
   # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).

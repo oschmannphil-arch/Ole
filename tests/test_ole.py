@@ -248,7 +248,7 @@ class ChainModels:
 
 
 def chain_analyzer(plan):
-    cfg = dict(CFG, gemini=dict(CFG["gemini"], retry_seconds=0, web_search=False))
+    cfg = dict(CFG, gemini=dict(CFG["gemini"], web_search=False))
     fake = ChainModels(plan)
     return analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen", "auto"], cfg, client=SimpleNamespace(models=fake)), fake
 
@@ -267,12 +267,12 @@ def test_uses_hydrogen_first():
     assert fake.calls == ["gemini-4-hydrogen"] and rows[0]["modell"] == "gemini-4-hydrogen"
 
 
-def test_retries_then_falls_back_when_overloaded():
+def test_overload_falls_back_at_once_without_second_try():
     ok = json.dumps({"bewertungen": [RAW]})
-    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy(), busy()], "gemini-2.5-flash-lite": [ok]})
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy()], "gemini-2.5-flash-lite": [ok]})
     rows = an.analyze([ITEM])
-    assert fake.calls == ["gemini-4-hydrogen"] * 2 + ["gemini-2.5-flash-lite"]
-    assert an.quota.used("gemini-4-hydrogen") == 2 and an.quota.used("gemini-2.5-flash-lite") == 1  # jeder Versuch zählt
+    assert fake.calls == ["gemini-4-hydrogen", "gemini-2.5-flash-lite"]  # kein sofortiger Zweitversuch
+    assert an.quota.used("gemini-4-hydrogen") == 1 and an.quota.used("gemini-2.5-flash-lite") == 1  # jeder Versuch zählt
     assert rows[0]["modell"] == "gemini-2.5-flash-lite" and "überlastet" in an.fehler[0]
 
 
@@ -330,7 +330,7 @@ def test_day_quota_blocks_model_for_later_runs():
     assert an.quota.blocked("gemini-4-hydrogen") and an.quota.used("gemini-2.5-flash-lite") == 1
     assert "Limit 20/Tag" in an.fehler[0]
     # Nächster Lauf mit gespeichertem Kontingent: Hydrogen wird gar nicht erst gefragt.
-    cfg = dict(CFG, gemini=dict(CFG["gemini"], retry_seconds=0, web_search=False))
+    cfg = dict(CFG, gemini=dict(CFG["gemini"], web_search=False))
     fake2 = ChainModels({"gemini-2.5-flash-lite": [ok]})
     an2 = analyze.GeminiAnalyzer("k", ["gemini-4-hydrogen", "auto"], cfg, client=SimpleNamespace(models=fake2),
                                  quota=qmod.QuotaBook(an.quota.to_json()))
