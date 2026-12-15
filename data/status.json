@@ -1,26 +1,32 @@
 {
- "letzter_lauf": "2026-12-14T23:29:47+00:00",
- "ende": "2026-12-14T23:32:34+00:00",
+ "letzter_lauf": "2026-12-15T00:29:36+00:00",
+ "ende": "2026-12-15T00:32:08+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 20,
+ "neue_meldungen": 27,
  "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 20,
- "neue_bewertungen": 0,
+ "verarbeitet": 27,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std."
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-14",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
+   "gemini-4-hydrogen": 8,
    "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-15T01:31+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -28,15 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "20 neue Meldungen werden gesammelt und spätestens in 3 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 38,
-  "ohne_analyse": [
-   "perplexity",
-   "tae"
-  ],
-  "aelteste_analyse_stunden": 23.0,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,21 +59,21 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 13
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 10
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 12
+  "eintraege": 11
  },
- "analysen": 0,
+ "analysen": 7,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -112,7 +115,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 5,
+   "anzahl": 4,
    "fehler": ""
   },
   {
