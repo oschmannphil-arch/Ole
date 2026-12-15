@@ -6900,5 +6900,248 @@
   "veroeffentlicht": "2026-12-14T22:49:59+00:00",
   "bewertet_am": "2026-12-15T00:30:56+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "af743aa198d3c9e7",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Kara hat 8,2 Millionen US-Dollar eingeworben, um eine Kühltechnologie auf Basis von im Labor gezüchteten Diamanten für KI-Chips zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Abwärme von KI-Chips ist eines der größten Engpassprobleme in modernen Rechenzentren, weshalb spezialisierte Kühllösungen stark gefragt sind. Diamant-Kühlung ist technologisch anspruchsvoll, befindet sich bei einer Seed-Runde von 8,2 Millionen Dollar aber noch in einem sehr frühen Stadium.",
+  "risiken": "Technologische Skalierbarkeit und Produktionskosten von Labordiamanten im Vergleich zu etablierten Flüssigkühlsystemen sind unklar.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "VRT",
+   "SMCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "Kara Raises $8.2 Million to Bring Diamond Cooling Technology to AI Chips - Tekedia",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUkyb1NPLW42Q2l1RXlnOHBzNUFfWS1LLWpWX1Z2eTA0RC02WHQzSTl5Rlp0VkdpcTRDaEMwWVRSZTdETWpGbkRoLV94RDlHSWs2UEc2TURsQW5aZVNXMHBHSVBQQ09HYnJMRXI0UlVwZHdPRFBYdldmcDNXR1A5LVRXcDBveTNwWEN1Z0V1QlQ1Vms3QlhNRmVibmc?oc=5",
+  "veroeffentlicht": "2026-12-14T20:43:18+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4f6e71975e8994a0",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der Datenbank-Spezialist ClickHouse hat 500 Millionen US-Dollar bei einer Bewertung von 25 Milliarden US-Dollar aufgenommen, um KI-Datenwerkzeuge zu finanzieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Bewertung von 25 Milliarden Dollar und 500 Millionen Dollar frischem Kapital zählt ClickHouse zu den führenden privaten Infrastruktur-Softwarefirmen für Echtzeit-Datenanalysen und KI. Die Größe und Bewertung machen einen Börsengang in den nächsten Jahren sehr wahrscheinlich.",
+  "risiken": "Hoher Wettbewerbsdruck durch Cloud-Hyperscaler und börsennotierte Datenplattformen wie Snowflake sowie hohe Bewertungserwartungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MDB",
+   "DDOG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 25.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "ClickHouse raises $500 million at a $25 billion valuation to fund AI data tools - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOURVQ25ZQm5IaTdCWHBzbG9IOHJjR2VBTEppeld2V054QVBDVGpRVFZvQXoyVDBmbHNsQ3dyUTM4WWkyY2RkakFtaFk1T3ZyZjAxVTAwY1puRV9sTDY3Znd3c3BSaEdheVRCNkt4V0FCeC16c2o1WUozTVZNVDJxME5DOGJ1bFJsbmRDY2ZKQlNkMTl6cUlvaFB1c1h4bFpjWEg3LXhhVk9lM1o4aFJDQw?oc=5",
+  "veroeffentlicht": "2026-12-15T00:41:00+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e84a0b1051b14909",
+  "firma": "Ludwig",
+  "firma_key": "ludwig",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Startup Ludwig hat 16 Millionen US-Dollar für die Entwicklung von KI-Chips eingeworben, die deutlich weniger Arbeitsspeicher benötigen sollen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Speicherbandbreite und -bedarf sind zentrale Flaschenhälse bei KI-Beschleunigern, sodass speichereffiziente Chip-Architekturen großes Potenzial bieten. Die Finanzierung von 16 Millionen Dollar deutet jedoch auf ein frühes Entwicklungsstadium hin.",
+  "risiken": "Extrem kapitalintensive Chip-Entwicklung und dominante Marktstellung von Nvidia sowie großen Cloud-Anbietern mit eigenen Chips.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Ludwig Raises $16M for AI Chips That Use Far Less Memory - FourWeekMBA",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZ0tpWXVDNEhBUW82VlMxSUVIOGZia3YxZ2Y1ZXVNZk1ZenNjT081WElVd3dlV0p5c1JZMVpZY3EwQ2N3MHIxeWJoc21iZTRnOUFQOVFEOUFRMkJheFAtd2ZxUUFHSHNFenNBNWVSVTdWTjhEMlZpN05Ld0xKR05kNkh5TUtORjI0YUlZ?oc=5",
+  "veroeffentlicht": "2026-12-14T16:39:06+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "aba0d3ec017947c6",
+  "firma": "NetBox Labs",
+  "firma_key": "netbox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "NetBox Labs hat über 85 Millionen US-Dollar eingeworben, um Software zur Verwaltung von durch KI stark belasteten Netzwerken bereitzustellen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "KI-Rechenzentren stellen enorme Anforderungen an die Netzwerkinfrastruktur, wodurch Software für Netzwerk-Transparenz und -Automatisierung an Bedeutung gewinnt. Die Runde von über 85 Millionen Dollar mit Beteiligung von Tech-Konzernen unterstreicht die Relevanz.",
+  "risiken": "Wettbewerb durch etablierte Netzwerkausrüster und Cloud-Management-Plattformen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ANET",
+   "CSCO",
+   "DDOG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 85.0,
+  "quelle": "google_news",
+  "titel": "NetBox Labs raises over $85 million to help manage AI-strained networks - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWVLWEd0MjZQYU1FMmw2ZzNPZ1Q4bXY4YVJrVk9PTWxZM2NfTkxDZG1HZ1hwcndORkpUcXE4MVJ2dkNKUXNMNURUbEQ4WmpDZWdQcnhqYkw3NW5WWVZKOE4wa1p4MnZETVpWejJDSjc3N1NCdkozcjFLQ1ByYW1hOHVPTlFuVVJGcmE3empXR3NvMGtVWGplMmdaOC1RSGdsUFY4bXI0TQ?oc=5",
+  "veroeffentlicht": "2026-12-14T14:11:40+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0503acffa42f6b33",
+  "firma": "TAE Technologies",
+  "firma_key": "tae",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Aktionäre haben für die Fusion von Trump Media mit dem Kernfusionsunternehmen TAE Technologies gestimmt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "mittel",
+  "begruendung": "Durch den Zusammenschluss mit dem bereits börsennotierten Unternehmen Trump Media gelangt eines der bekanntesten privaten Kernfusionsunternehmen an die Börse. Kernfusion gilt langfristig als potenzielle Lösung für den enormen Strombedarf von Rechenzentren.",
+  "risiken": "Kommerzielle Kernfusion ist technologisch noch nicht bewiesen; zudem birgt die Verflechtung mit einem politisch polarisierenden Medienunternehmen erhebliche Governance- und Kursschwankungsrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Shareholders vote to merge Trump Media, parent company of Truth Social with nuclear fusion firm TAE Technologies - Livemint",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOE01U0FYc3J0azFtQnQ4QkV5QVEzTGkwc1FjMzdtZWg5OEFQU2xKcXhFSndRTTY5ZXUwdUlpdjUteDJweFNzaGdHOW5YbU1NSnVxdXc5R29HZmRUM2RqcFFHVXF0WHFuY3hXejZmSFFDZy13YzQ3ZWhBVDFEODRRQnktbEFrUDRQZFhzZS1kZ1lJOWpSUmFjdUJoeWNHR3RVRlZDQTE0N2dTZ09feldwbVdIRWpucHUyS0FxVzV6bnRnVHF1RVpSelFYbDZfckhmOWVycG1VWWtFMmlvNnJYVlpKdFJKd1VvR241OFJteVBMWVhpeF95UHB5aDBWVkZN0gGGAkFVX3lxTE5fSklYNi1VY1F0dFc3QWtDd0pKdjlsMW9adFdLRU5sNTQ5UUFBTTFuN2NjaVF2czY5N3dyTVBuZHBzMUVvZlRDMFl4VFIyUkxHbjdzcHUwNnJpcGktS2NDM2ZEU2FhUFNxQmxGaXJ2ZWNmbGxERjVDeHZoeDFFek1GUDNBSHV5cmYwbUdNVHljMW1hNGM1TWV4UVhQS0lWVWU1SVZDSS1ITVlxLWFWeXJFcTFlQ2lzMGczSkpicGdrckFHQ243X1pVSVA3cTQ5V2NULTZyRDJRNkhFdkF3NlNKLVVPVXR1bmNUdmY3djJSYUxWOVhxa1hJbWNWSW5GdmFtaDllY3c?oc=5",
+  "veroeffentlicht": "2026-12-15T01:28:47+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3b89ea3f89baf70a",
+  "firma": "Antares",
+  "firma_key": "antares",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das Nuklearunternehmen Antares hat in einer Finanzierungsrunde 465 Millionen US-Dollar eingesammelt und wird nun mit 4 Milliarden US-Dollar bewertet.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Kernenergie erlebt durch den Strombedarf von KI-Rechenzentren und staatliche Unterstützung einen starken Rückenwind. Eine Finanzierungsrunde von 465 Millionen Dollar bei einer Bewertung von 4 Milliarden Dollar positioniert Antares als bedeutenden Akteur im Sektor.",
+  "risiken": "Lange Genehmigungsprozesse der Atomaufsicht, hohe Kapitalkosten und technologische Ausführungsrisiken bei der Reaktorentwicklung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "BWXT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.0,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Nuclear Biz Antares Valued At $4B After $465M Fundraise - Law360",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbU5SdTNublFVZ0plU2czVlF2aDFsb0dZZUliczBHX0lPWnBMdkQ5V0lFU296eW05d2x5UU5Xb0hMYnEtTFpfa2NLTEhJVVdtWXNyLWY0Mk1iejJsT2VzSmgtdUVFZFJHNzN6bzM5eTlKTHAxRG1YdjhBMFBiVTBsVnhyRnpfekJiVDI5SzZrS2xtcTlnX2dKWFdZS3pEN1FUZFFqanBMdFdoOEnSAVZBVV95cUxQV3JtUUJNTjgxMmRHay16a05GRHh3U3VSd3p1REJGcF9iWE9QMEw5c1JtSnB1amZpUVdTZGtUUGpiUlhKN0pTQmZiVU5YVzFGOU11WmdHQQ?oc=5",
+  "veroeffentlicht": "2026-12-14T20:08:35+00:00",
+  "bewertet_am": "2026-12-15T03:32:20+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
