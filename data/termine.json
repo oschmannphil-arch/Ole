@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-15T23:29:40+00:00",
+ "aktualisiert": "2026-12-15T23:43:19+00:00",
  "eintraege": [
   {
    "datum": "2026-12-15",
@@ -110,6 +110,16 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-03-11",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (ORCL)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "oracle",
+   "firma": "Oracle",
+   "url": "https://finance.yahoo.com/quote/ORCL",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-03-18",
    "art": "Quartalszahlen",
    "titel": "Quartalszahlen (XE)",
@@ -173,23 +183,23 @@
  "quartalszahlen": {
   "ANT": {
    "datum": "",
-   "abgerufen_am": "2026-12-14T23:29:47+00:00"
+   "abgerufen_am": "2026-12-15T23:43:19+00:00"
   },
   "GFS": {
    "datum": "2027-02-10",
-   "abgerufen_am": "2026-12-14T23:29:47+00:00"
+   "abgerufen_am": "2026-12-15T23:43:19+00:00"
   },
   "ORCL": {
-   "datum": "2026-12-14",
-   "abgerufen_am": "2026-12-14T23:29:47+00:00"
+   "datum": "2027-03-11",
+   "abgerufen_am": "2026-12-15T23:43:19+00:00"
   },
   "INTC": {
    "datum": "2027-01-28",
-   "abgerufen_am": "2026-12-14T23:29:47+00:00"
+   "abgerufen_am": "2026-12-15T23:43:19+00:00"
   },
   "SMR": {
    "datum": "2027-02-25",
-   "abgerufen_am": "2026-12-14T23:29:47+00:00"
+   "abgerufen_am": "2026-12-15T23:43:19+00:00"
   },
   "AXM": {
    "datum": "",
