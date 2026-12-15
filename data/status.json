@@ -1,29 +1,27 @@
 {
- "letzter_lauf": "2026-12-15T14:29:35+00:00",
- "ende": "2026-12-15T14:33:24+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 210,
- "uebersprungen": 24,
- "verarbeitet": 210,
- "offen": 0,
- "neue_bewertungen": 25,
+ "letzter_lauf": "2026-12-15T15:29:40+00:00",
+ "ende": "2026-12-15T15:31:21+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 27,
+ "uebersprungen": 21,
+ "verarbeitet": 0,
+ "offen": 27,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 6,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 6
+   "gemini-4-hydrogen": 9,
+   "gemini-3.5-flash-lite": 7
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -38,13 +36,32 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "27 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 43,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.9,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 26.9,
+  "analysen_veraltet": [
+   "atom computing",
+   "auterion",
+   "coreweave",
+   "deepseek",
+   "disa uranium",
+   "exa",
+   "intel",
+   "iqm",
+   "langchain",
+   "marlowe",
+   "mtar",
+   "overland",
+   "plaid",
+   "rebellions",
+   "runlayer",
+   "zainar",
+   "zap energy",
+   "zutacore"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -63,13 +80,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 14
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "kuerzel": 11
  },
  "termine": {
@@ -77,13 +94,13 @@
   "fehler": "",
   "eintraege": 14
  },
- "analysen": 12,
+ "analysen": 0,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 11,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -101,7 +118,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 295,
+   "anzahl": 310,
    "fehler": ""
   },
   {
@@ -113,7 +130,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 32,
+   "anzahl": 36,
    "fehler": ""
   },
   {
