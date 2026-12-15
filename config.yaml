@@ -28,7 +28,7 @@ gemini:
   # Faktencheck und Analyse: Standard des Modells (leer). Lehnt ein Modell die Einstellung ab, geht es ohne.
   thinking:
     bewertung: low
-  retry_seconds: 20   # Wartezeit bei Überlastung (503), dann zweiter und dritter Versuch
+  retry_seconds: 20   # Wartezeit bei Überlastung (503), dann ein zweiter Versuch (Google zählt auch gescheiterte)
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
   pause_seconds: 4
   # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).
@@ -139,32 +139,6 @@ sources:
       - nuclear startup raises
       - AI chip startup raises
       - fusion energy funding
-
-  # Neue Staatsaufträge, Förderungen und Kredite (USAspending.gov, ohne Schlüssel). Nur NEUE Vergaben ab dem Mindestbetrag.
-  usaspending:
-    enabled: true
-    tage: 7                 # Vergaben mit Buchung in den letzten 7 Tagen ...
-    neu_tage: 30            # ... deren Laufzeit vor höchstens 30 Tagen begonnen hat (alte Großverträge ausblenden)
-    mindestbetrag: 10000000 # ab 10 Mio. $
-    arten: [Auftrag, Förderung]
-    begriffe:
-      - quantum
-      - artificial intelligence
-      - machine learning
-      - small modular reactor
-      - advanced reactor
-      - microreactor
-      - fusion energy
-      - HALEU
-      - uranium enrichment
-      - semiconductor
-      - supercomputer
-      - data center
-      - hydrogen
-      - critical minerals
-      - rare earth
-      - battery manufacturing
-      - grid modernization
 
   # Amtliche Bekanntmachungen (Federal Register, ohne Schlüssel): Energieministerium, Atomaufsicht, Handelsministerium.
   # Nur Dokumente mit einem der Begriffe. Fristen und Inkrafttreten landen im Termin-Kalender.

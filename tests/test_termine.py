@@ -1,4 +1,4 @@
-"""Neue Quellen (USAspending, Federal Register, Startup-News), SEC-Pflichtmeldungen und Termin-Kalender."""
+"""Neue Quellen (Federal Register, Startup-News, Bluesky), SEC-Pflichtmeldungen und Termin-Kalender."""
 
 import json
 from datetime import datetime, timezone
@@ -21,38 +21,6 @@ class Resp:
 
     def json(self):
         return self.data
-
-
-# ---------- USAspending ----------
-
-AWARDS = {"results": [
-    {"Award ID": "89243", "Recipient Name": "ATOMIC STARTUP INC", "Award Amount": 45_000_000, "Description": "HALEU fuel line",
-     "Awarding Agency": "Department of Energy", "Awarding Sub Agency": "Office of Nuclear Energy", "Start Date": "2026-12-03",
-     "generated_internal_id": "CONT_AWD_89243_8900"},
-    {"Award ID": "old", "Recipient Name": "UT-BATTELLE LLC", "Award Amount": 9_000_000_000, "Description": "ORNL M&O quantum",
-     "Awarding Agency": "Department of Energy", "Start Date": "2000-04-01", "generated_internal_id": "CONT_AWD_OLD"},
-    {"Award ID": "small", "Recipient Name": "Small Co", "Award Amount": 50_000, "Start Date": "2026-12-05", "generated_internal_id": "X"},
-]}
-
-
-def test_usaspending_keeps_only_new_large_awards_and_queries_each_group():
-    bodies = []
-
-    def post(url, body):
-        bodies.append(body)
-        return Resp(AWARDS if body["filters"]["award_type_codes"] == ["A", "B", "C", "D"] else {"results": []})
-
-    res = gov.fetch_usaspending({"begriffe": ["HALEU"], "mindestbetrag": 10_000_000}, NOW, post=post)
-    assert res.ok and res.count == 1
-    it = res.items[0]
-    assert it.source == "usaspending" and "Atomic Startup Inc" in it.title and "45 Mio. $" in it.title
-    assert it.url.endswith("/award/CONT_AWD_89243_8900")
-    assert len(bodies) == 2 and all(b["filters"]["keywords"] == ["HALEU"] for b in bodies)  # Auftrag, Förderung
-
-
-def test_usaspending_error_is_reported_not_raised():
-    res = gov.fetch_usaspending({"begriffe": ["x"]}, NOW, post=lambda url, body: Resp({}, 422))
-    assert not res.ok and "HTTP 422" in res.error
 
 
 # ---------- Federal Register ----------
@@ -239,5 +207,6 @@ def test_translated_press_releases_are_dropped():
               "Solidion Technology (NASDAQ: STI) übernimmt das Lithium-Eisenphosphat-Batteriegeschäft von Expion Energy",
               "AUTOMOBILITY LA 探討自動駕駛新紀元",
               "Uzbekistan unveils $33 billion package of new U.S. initiatives at Miami business forum as it makes G20 debut"]
-    res = sources.SourceResult("pressemitteilungen", True, 6, "", [Item(str(i), "pressemitteilungen", t, "", "") for i, t in enumerate(titles)])
-    assert [it.id for it in sources._english_only(res).items] == ["0", "5"] and res.count == 2
+    items = [Item(str(i), "pressemitteilungen", t, "", "", NOW.isoformat()) for i, t in enumerate(titles)]
+    keep, skipped = prefilter(items, {"nur_mit_thema": ["pressemitteilungen"], "themen": ["AI", "battery", "billion", "LA"]}, NOW)
+    assert [it.id for it in keep] == ["0", "5"] and len(skipped) == 4  # auch schon gesammelte Übersetzungen fallen raus

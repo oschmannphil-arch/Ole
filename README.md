@@ -18,7 +18,6 @@ und auf einem Dashboard (GitHub Pages) angezeigt.
 | Truth Social (Trump) | Trumps Posts | Archiv-RSS, sonst öffentliche Schnittstelle |
 | Google News | Nachrichten zu IPOs, Startups, Finanzierungen (Ersatz für X, dessen API nicht kostenlos ist) | RSS-Suche |
 | Startup-News | Finanzierungsrunden (TechCrunch Venture, Crunchbase News), nur mit Themenbezug | RSS |
-| USAspending.gov | neue Staatsaufträge, Förderungen und Kredite ab 10 Mio. $ zu KI, Quanten, Kernkraft, Chips … | offene API, ohne Schlüssel |
 | Federal Register | amtliche Bekanntmachungen von Energieministerium, Atomaufsicht (NRC), Handelsministerium (CHIPS, Exportkontrollen) | offene API, ohne Schlüssel |
 | Pressemitteilungen | PR Newswire, Business Wire: Firmen melden Finanzierungen, Aufträge, IPO-Preise selbst | RSS, nur mit Themenbezug |
 | Energieministerium | Pressemitteilungen des DOE (Pentagon-Aufträge und Atomaufsicht über Google News: deren Seiten sperren GitHub) | RSS, nur mit Themenbezug |
@@ -168,7 +167,7 @@ ole/market.py      Kursdaten, Kennzahlen, ähnliche Muster, Entwicklung nach Bö
 ole/research.py    begründete Analyse: Auswahl der Firmen, Daten sammeln, Gemini
 ole/entities.py    Firmen unter verschiedenen Namen zusammenführen
 ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schlüssel)
-ole/gov.py         USAspending (Staatsaufträge) und Federal Register (DOE, NRC, Handelsministerium)
+ole/gov.py         Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
 ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen)
 ole/quotes.py      Tageskerzen mit Volumen, Volumen-Ausreißer
