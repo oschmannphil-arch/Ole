@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-15T18:29:40+00:00",
- "ende": "2026-12-15T18:30:41+00:00",
+ "letzter_lauf": "2026-12-15T19:29:37+00:00",
+ "ende": "2026-12-15T19:30:18+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 100,
- "uebersprungen": 19,
+ "neue_meldungen": 121,
+ "uebersprungen": 22,
  "verarbeitet": 0,
- "offen": 100,
+ "offen": 121,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 13,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,7 +39,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 43,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 29.9,
+  "aelteste_analyse_stunden": 30.9,
   "analysen_veraltet": [
    "atom computing",
    "auterion",
@@ -116,7 +116,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 333,
+   "anzahl": 345,
    "fehler": ""
   },
   {
@@ -128,7 +128,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 38,
    "fehler": ""
   },
   {
