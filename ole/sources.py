@@ -170,6 +170,20 @@ def fetch_google_news(queries: list[str]) -> SourceResult:
     return _unique_titles(_fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5, max_text=500))
 
 
+_CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+_FOREIGN = re.compile(r"\b(?:le|la|les|des|du|pour|par|avec|el|los|las|para|por|con|del|su|como|und|der|die|das|für|mit|von|zum|zur|en)\b",
+                      re.I)
+
+
+def _english_only(result: SourceResult) -> SourceResult:
+    """Pressemitteilungen gibt es auch übersetzt (FR, ES, DE, ZH ...); jede Fassung zählte sonst als eigener Beleg.
+    shortcut: erkennt Fremdsprachen an kleinen Wörtern; englische Titel mit zwei davon ("Banco de la ...") fallen mit raus."""
+    result.items = [it for it in result.items
+                    if not _CJK.search(it.title) and len({w.lower() for w in _FOREIGN.findall(it.title)}) < 2]
+    result.count = len(result.items)
+    return result
+
+
 def _unique_titles(result: SourceResult) -> SourceResult:
     """Dieselbe Meldung steht oft in mehreren Feeds bzw. Suchen: nach Titel entdoppeln."""
     seen, unique = set(), []
@@ -344,7 +358,7 @@ def fetch_all(cfg: dict, now: datetime | None = None) -> list[SourceResult]:
     ]
     for name in ("startup_news", "pressemitteilungen", "behoerden_news"):  # einfache RSS-Listen aus config.yaml
         if src.get(name):
-            results.append(_unique_titles(_fetch_feeds(name, src[name], max_text=1200)))
+            results.append(_unique_titles(_english_only(_fetch_feeds(name, src[name], max_text=1200))))
     if (src.get("bluesky") or {}).get("suchen"):
         results.append(fetch_bluesky(src["bluesky"], now))
     if (src.get("usaspending") or {}).get("enabled", False):
