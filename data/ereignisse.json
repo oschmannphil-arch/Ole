@@ -3562,5 +3562,476 @@
     "signal": ""
    }
   ]
+ },
+ "energy fuels": {
+  "cik": 1385849,
+  "abgerufen_am": "2026-12-15T22:29:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Olsen Jeffrey (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000912282-26-001523",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000091228226001523/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Olsen Jeffrey",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001062993-26-006018",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006018/form8k.htm",
+    "dokument": "form8k.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: BENNETHUM DEBRA (VP Critical Minerals &) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000045",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000045/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "BENNETHUM DEBRA",
+     "rolle": "VP Critical Minerals &",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Bennett Nathan Reed (CFO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000044/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "Bennett Nathan Reed",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: KAPOSTASY DANIEL (SVP & Chief Technical Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000043/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "KAPOSTASY DANIEL",
+     "rolle": "SVP & Chief Technical Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Moore Curtis (SVP, Marketing & Corp. Develop) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000042",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000042/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "Moore Curtis",
+     "rolle": "SVP, Marketing & Corp. Develop",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: German Oscar Armando (EVP and CHRO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000041",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000041/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "German Oscar Armando",
+     "rolle": "EVP and CHRO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: VAN AKKOOI MICHIEL (EVP, Metals, Alloys & Magnets) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000040",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000040/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "VAN AKKOOI MICHIEL",
+     "rolle": "EVP, Metals, Alloys & Magnets",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Frydenlund David C. (EVP, Strategic Acquisitions) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000039/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "Frydenlund David C.",
+     "rolle": "EVP, Strategic Acquisitions",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Bhappu Ross R. (President and CEO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000038",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000038/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "Bhappu Ross R.",
+     "rolle": "President and CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0001062993-26-005841",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005841/form8k.htm",
+    "dokument": "form8k.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001385849-26-000037",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000037/efr-20260930.htm",
+    "dokument": "efr-20260930.htm"
+   },
+   {
+    "datum": "2026-10-14",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001062993-26-005311",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005311/form8k.htm",
+    "dokument": "form8k.htm"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001062993-26-005309",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005309/form424b5.htm",
+    "dokument": "form424b5.htm"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, sonstiges Ereignis",
+    "acc": "0001062993-26-005306",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326005306/form8k.htm",
+    "dokument": "form8k.htm"
+   }
+  ]
+ },
+ "lightpath": {
+  "cik": 889971,
+  "abgerufen_am": "2026-12-15T22:29:39+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Faris M. Scott (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-039708",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926039708/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Faris M. Scott",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Hauptversammlung",
+    "acc": "0001437749-26-039261",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926039261/lpth20261209_8k.htm",
+    "dokument": "lpth20261209_8k.htm"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Miranda Albert (CFO), 1.892 Aktien für 10.000 $",
+    "acc": "0001437749-26-038192",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926038192/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Miranda Albert",
+     "rolle": "CFO",
+     "kauf_stueck": 1892,
+     "kauf_usd": 10000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Miranda Albert (CFO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-038063",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926038063/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Miranda Albert",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Rubin Shmuel (President & CEO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-038061",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926038061/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Rubin Shmuel",
+     "rolle": "President & CEO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: ELLIS THOMAS B (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-037941",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037941/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "ELLIS THOMAS B",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: CREVISTON STEVEN E (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-037727",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037727/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "CREVISTON STEVEN E",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037724",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037724/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037720",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037720/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037718",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037718/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037387",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037387/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037384",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037384/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-037219",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926037219/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001437749-26-036178",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926036178/lpth20260922_10q.htm",
+    "dokument": "lpth20260922_10q.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001437749-26-036165",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926036165/lpth20260922_8k.htm",
+    "dokument": "lpth20260922_8k.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001437749-26-035272",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926035272/lpth20261104_8k.htm",
+    "dokument": "lpth20261104_8k.htm"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-032962",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032962/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-10-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-032959",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032959/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-10-09",
+    "form": "D",
+    "art": "kapital",
+    "titel": "Finanzierungsrunde gemeldet (Form D)",
+    "acc": "0001437749-26-032453",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032453/xslFormDX08/primary_doc.xml",
+    "dokument": "xslFormDX08/primary_doc.xml"
+   },
+   {
+    "datum": "2026-09-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-031251",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031251/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   },
+   {
+    "datum": "2026-09-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001437749-26-031249",
+    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031249/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml"
+   }
+  ]
  }
 }

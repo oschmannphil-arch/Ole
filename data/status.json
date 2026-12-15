@@ -1,53 +1,48 @@
 {
- "letzter_lauf": "2026-12-15T21:29:39+00:00",
- "ende": "2026-12-15T21:31:13+00:00",
+ "letzter_lauf": "2026-12-15T22:29:39+00:00",
+ "ende": "2026-12-15T22:37:02+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 22,
+ "neue_meldungen": 41,
  "uebersprungen": 20,
- "verarbeitet": 0,
- "offen": 22,
- "neue_bewertungen": 0,
+ "verarbeitet": 41,
+ "offen": 0,
+ "neue_bewertungen": 11,
  "anbieter": "gemini",
  "modell_fehler": [
   "Google-Suche: Minutenlimit, Pause 1 Std.",
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 18,
-   "gemini-3.5-flash-lite": 15
+   "gemini-4-hydrogen": 21,
+   "gemini-3.5-flash-lite": 16
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {
-   "google-suche": "2026-12-15T22:31+00:00"
+   "google-suche": "2026-12-15T23:31+00:00"
   },
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "22 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 46,
+  "firmen_mit_analyse_pflicht": 49,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 26.9,
-  "analysen_veraltet": [
-   "karman industries",
-   "sb energy"
-  ],
+  "aelteste_analyse_stunden": 16.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -66,27 +61,27 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
-  "firmen": 14
+  "abgerufen": 2,
+  "firmen": 16
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
-  "kuerzel": 11
+  "abgerufen": 2,
+  "kuerzel": 13
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 14
+  "eintraege": 16
  },
  "analysen": 12,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 15,
+   "anzahl": 18,
    "fehler": ""
   },
   {
@@ -104,7 +99,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 351,
+   "anzahl": 357,
    "fehler": ""
   },
   {
@@ -116,7 +111,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 34,
    "fehler": ""
   },
   {
