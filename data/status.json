@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-15T20:29:39+00:00",
- "ende": "2026-12-15T20:35:00+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 138,
- "uebersprungen": 23,
- "verarbeitet": 138,
- "offen": 0,
- "neue_bewertungen": 12,
+ "letzter_lauf": "2026-12-15T21:29:39+00:00",
+ "ende": "2026-12-15T21:31:13+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 22,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 22,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "Google-Suche: Minutenlimit, Pause 1 Std.",
@@ -14,22 +14,22 @@
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 5,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 17,
-   "gemini-3.5-flash-lite": 12
+   "gemini-4-hydrogen": 18,
+   "gemini-3.5-flash-lite": 15
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {
-   "google-suche": "2026-12-15T21:31+00:00"
+   "google-suche": "2026-12-15T22:31+00:00"
   },
   "nachholen": {
    "analyse": true,
@@ -38,23 +38,15 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "22 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 46,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 31.9,
+  "aelteste_analyse_stunden": 26.9,
   "analysen_veraltet": [
-   "coreweave",
-   "disa uranium",
-   "iqm",
-   "langchain",
-   "marlowe",
-   "mtar",
-   "overland",
-   "rebellions",
-   "runlayer",
-   "zainar"
+   "karman industries",
+   "sb energy"
   ],
   "grenze_stunden": 26
  },
@@ -74,13 +66,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
+  "abgerufen": 1,
   "firmen": 14
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 1,
   "kuerzel": 11
  },
  "termine": {
@@ -94,7 +86,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 15,
    "fehler": ""
   },
   {
@@ -112,7 +104,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 347,
+   "anzahl": 351,
    "fehler": ""
   },
   {
@@ -124,7 +116,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 36,
    "fehler": ""
   },
   {
