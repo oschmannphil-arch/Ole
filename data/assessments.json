@@ -6285,7 +6285,7 @@
  {
   "item_id": "bc916e533bfa1486",
   "firma": "Antares Nuclear",
-  "firma_key": "antares nuclear",
+  "firma_key": "antares",
   "ereignis": "Finanzierungsrunde",
   "sektoren": [
    "Energie"
@@ -6446,7 +6446,7 @@
  {
   "item_id": "160fdbed730e4f94",
   "firma": "Antares Nuclear",
-  "firma_key": "antares nuclear",
+  "firma_key": "antares",
   "ereignis": "Finanzierungsrunde",
   "sektoren": [
    "Energie",
@@ -8206,6 +8206,498 @@
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3UwOXc2NlhLb29kdnMtWGNVV3ZDM2wzQzVYZkNGcENuR1FORW5VNWhHb08xS1NFNGVQUWtIZEo1dFBESVkzanNBZ0g4cGxHZDQ5Nm9GWFI3dUxnX0ladGFLMjNYdWdaX2dhXzFGSUxMSGJTNV9abWctVS1kbWNVZzZ5VGVSc1FsUmlEYVY2c9IBlwFBVV95cUxQVTJWVkN1ZGMyWmxFVmVTWTBkbFlnWkY4a0VLeURaTUZsRkg3V2pfNDNwM2swWHhSZjllMUJkci1HTmljS0RRUzRsekJNRm1sN290LTVNTk1wNlhuZXB3MVhpVG94bzdjZmFJWFVpalhCVUV5dzk2Wk55TXNxbmhJbXU0dmxIbkY1MzVvOTB4eHN0UlJnaDVR?oc=5",
   "veroeffentlicht": "2026-12-15T01:08:46+00:00",
   "bewertet_am": "2026-12-15T14:31:28+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "24f8302c7d11e81e",
+  "firma": "TAE Technologies",
+  "firma_key": "tae",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die Aktionäre von Trump Media haben der Fusion mit dem Kernfusions-Entwickler TAE Technologies im Wert von 6 Milliarden US-Dollar zugestimmt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Durch die Zustimmung der Aktionäre rückt der Börsengang von TAE Technologies über den SPAC-ähnlichen Zusammenschluss mit Trump Media unmittelbar näher. Kernfusion gilt als langfristige Schlüsseltechnologie für den enormen Strombedarf von KI-Rechenzentren.",
+  "risiken": "Kernfusion ist kommerziell noch nicht erprobt und erfordert hohe Kapitalinvestitionen. Zudem zeigt die starke Volatilität der Trump-Media-Aktie erhebliche Marktrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "TAE"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 6.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Media shareholders approve merger with nuclear fusion developer TAE Technologies - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUHhIajFaTURWOU1KZXNQU0thb2R5RXp3eGpsSnlfOERlWXZOcElCNUoyVlQ5eFVZOVF5Z2tSOS1sU2V2OTlCTzdRbUctQnZmWWNlM3lhY1RCMkhKeXFnbjEyZnVkUnU1d280U3ZnczdObUhMcWJtVEhvSXMtTHlxcXpnR1V4cEFQSzJ0aHNTR3BVd3Jocm1BRG1wY3d0UENTbmgzdFZRcw?oc=5",
+  "veroeffentlicht": "2026-12-15T14:00:44+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2e8fff73b68c98ef",
+  "firma": "Antares",
+  "firma_key": "antares",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Mikroreaktor-Startup Antares hat in einer Series-D-Runde 465 Millionen US-Dollar bei einer Bewertung von 4 Milliarden US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Die enorme Finanzierungsrunde von 465 Millionen US-Dollar bei 4 Milliarden Bewertung unterstreicht das starke Investoreninteresse an kompakten Kernreaktoren für Rechenzentren und Verteidigung.",
+  "risiken": "Langwierige atomrechtliche Genehmigungsverfahren und hohe Entwicklungskosten können den kommerziellen Einsatz verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [
+   "Antares Nuclear"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.0,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Microreactor Startup Antares Raises $465M Series D at $4B Valuation - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DQ0ZfVDNOdGxiSllOUENQUC1SeUpGVTJ4Qkg3YVVOSnl2QkN6dGpXS1p5dWNJTEJqcVd4YklHVmRvYzBBazlqYUh0MVkxb2JSYlBj?oc=5",
+  "veroeffentlicht": "2026-12-15T19:17:23+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ad81df1f4a4e4e34",
+  "firma": "SHINE",
+  "firma_key": "shine",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das Kernfusions-Unternehmen SHINE hat in einer neuen Finanzierungsrunde über 300 Millionen US-Dollar von Investoren eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "SHINE hebt sich von anderen Fusions-Startups ab, da es bereits Umsätze durch medizinische Isotope generiert und gleichzeitig an Fusionstechnologie für das Stromnetz arbeitet.",
+  "risiken": "Der Übergang von Nischenanwendungen zur großskaligen Energieerzeugung mittels Fusion bleibt technisch und regulatorisch anspruchsvoll.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "SHINE Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 300.0,
+  "quelle": "google_news",
+  "titel": "SHINE raises more than $300 million from investors in latest funding round - BizTimes - Milwaukee Business News",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRjB3N0RXdzhhUmVVM181TExMYk1YdnFvcno0VHJWakdRSlhuMDV5T1FzZ1E1N1Qzc1RDamdaOVROOE5vVlFreDRNLXZtcHMwbEoxNFROWUpDUnBqcmIzemZxWGZGRXNFQXEwYjVydExQWXpXSURHTzBjcjZrTk51QVhPc0dpdzU3MXM5b2MwMkpMZXZrWGwyS0lDaw?oc=5",
+  "veroeffentlicht": "2026-12-15T17:27:43+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "82e1b66d54b5a7d8",
+  "firma": "Terra Quantum",
+  "firma_key": "terra quantum",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Terra Quantum steht kurz vor einem Börsengang bei einer Bewertung von 3,5 Milliarden US-Dollar und expandiert in die Bereiche Halbleiter und Wirkstoffforschung.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Mit der angestrebten Bewertung von 3,5 Milliarden US-Dollar gehört Terra Quantum zu den großen europäischen Quantencomputing-Akteuren, die den Kapitalmarkt suchen.",
+  "risiken": "Der Markt für Quantencomputing befindet sich noch in einem frühen kommerziellen Stadium, und die hohe Bewertung muss durch nachhaltiges Umsatzwachstum gerechtfertigt werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Terra Quantum Nears Public Listing with $3.5 Billion Valuation - ForkLog",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQkw4M3BCWmIwcGdpd19YS3JBSWVPUngwSUpVN3JCbjBQQ3RTa1lGLU9wRXprb0JQdGIzRWRFU3NIbVlneVhuQ0tzOXBtdUV0M2dWSVJ0V0RKWEZTdkFiOGFxMmZGQnVqdllGa29hTVE2X3pHZW1HSlVkWnI2SGZIQkdsaXl3RFlZV1FScTNB?oc=5",
+  "veroeffentlicht": "2026-12-15T15:47:00+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bb875f1d7f82590a",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "ClickHouse hat unter Führung von Goldman Sachs eine Series-E-Finanzierungsrunde über 500 Millionen US-Dollar bei einer Bewertung von 25 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Als führende Datenbank-Infrastruktur für Echtzeit-Analysen und agentische KI-Systeme zeigt ClickHouse mit dieser Mega-Runde von 500 Millionen US-Dollar eine klare Börsenreife.",
+  "risiken": "Starker Wettbewerb durch etablierte Cloud-Datenbankanbieter wie Snowflake und Databricks sowie hohe Bewertungserwartungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MDB",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 25.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "ClickHouse Raises $500M Series E at $25B Valuation as Agentic AI Strains Data Infrastructure - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91aUc0T09FamUycGs5ZkYxU1VLeG9OajMtakVPcUYyVDIzVUZmR01SeUF3SGg1QXBjU0N2TDNNYllsa3RhdGE0ajZHZzMzOTdkdFU0?oc=5",
+  "veroeffentlicht": "2026-12-15T19:14:30+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "20534335d98df520",
+  "firma": "Goodfire",
+  "firma_key": "goodfire",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Goodfire hat in einer von NEA angeführten Runde 200 Millionen US-Dollar bei einer Bewertung von 2,1 Milliarden US-Dollar eingesammelt, um große Sprachmodelle zu entschlüsseln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Interpretierbarkeit und Sicherheit von KI-Modellen gewinnen rasant an Bedeutung, was die hohe Bewertung von 2,1 Milliarden US-Dollar durch Top-Investoren wie NEA erklärt.",
+  "risiken": "Das Geschäftsmodell im Bereich KI-Interpretierbarkeit muss sich langfristig gegen interne Forschungsteams der großen Modellanbieter behaupten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.1,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Goodfire valued at $2.1 billion after $200 million NEA-led round - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYXR1VDZIZ3VPUmdjb21aUUdGeVhkcXplaDZzRnRYc25SUjRTQ0FWSmR1dUlwUGlXbnNGRGpBeS1iVGRMT0pSQU1aMUljb3VJd1JwMWxfWF9fbVhDV3ljTjVWZFAwMWRkMG5JSGwtS2JKRVkxSWxGaVd4RWREMHo1cm1RWjVUdTJqTmw1Tl92enR4TDN2YkR6anZSTHgxTjNBMl9jdUFtVEZCbnI3Zm95M1hZWTVnSjBa?oc=5",
+  "veroeffentlicht": "2026-12-15T17:48:45+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "cf017a273ea3e182",
+  "firma": "All Purpose",
+  "firma_key": "all purpose",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "All Purpose hat 180 Millionen US-Dollar in einer frühen Finanzierungsrunde erhalten, um Teams aus KI-Agenten und kollektive Intelligenz zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Frühphasen-Finanzierung von 180 Millionen US-Dollar signalisiert großes Vertrauen der Investoren in den Trend zu autonomen KI-Agenten.",
+  "risiken": "Sehr frühe Unternehmensphase mit hohem technologischem und kommerziellem Ausführungsrisiko in einem stark umkämpften Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRM",
+   "NOW",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 180.0,
+  "quelle": "google_news",
+  "titel": "All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0pPT005cVBmQl9ibENOUzBRTTBRNHBJbHlKZDNiUWRkNG5NN1J6VEQwWmRfVDl4QkdyMFI3akV5WUtoMmtiX2ZoVnlUdWdyRlBKR0hFX1Y2OEVYT2stTS1QSk14SEZScDkyaC1tOXBrQnVUTEpOZkdWSXA5NHF2RzJkQXEtSjlwS2xGbU9saWMzRWM?oc=5",
+  "veroeffentlicht": "2026-12-15T16:06:10+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6ca10538d387e8f1",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Giga Energy hat 465 Millionen US-Dollar eingesammelt, nachdem das Unternehmen eine Fertigungsanlage in Houston zur Unterstützung von Rechenzentren eröffnet hat.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Die Stromversorgung und elektrische Infrastruktur für KI-Rechenzentren ist einer der größten Engpässe der Branche. Die Finanzierung von 465 Millionen US-Dollar ermöglicht den schnellen Ausbau der Fertigung.",
+  "risiken": "Abhängigkeit von Lieferketten für elektrische Komponenten und potenziell zyklische Investitionen in Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "ETN",
+   "POWL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Giga Energy lands $465 million year after starting Houston manufacturing facility to support data centers - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRVV2WWRiQWpZSUlWN0hZZVdYcTFyWl9ZWGxqMFFsSUE4cVZ5VlNZSnotODNJWHhzYS1NcnZnYzdHOG4tQTJabUdzeDVYOVp3eV85dFV2eW83UWZsTmdpVkFJcFVwV0pzeHJXMFQ3TWJiS0hDREZVSEpTNXE1MVlQaFg4WUFCRWxISkJqT0E5eWxGZy12eERqZzhPcEFDdw?oc=5",
+  "veroeffentlicht": "2026-12-15T11:00:00+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a3455ca14fe6f8a6",
+  "firma": "Calcore",
+  "firma_key": "calcore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Calcore hat 36 Millionen US-Dollar eingesammelt, um KI-Rechenzentren direkt neben europäischen Kraftwerken zu errichten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Die direkte Anbindung von Rechenzentren an Kraftwerke umgeht Netzengpässe in Europa und adressiert den akuten Bedarf an KI-Rechenkapazität.",
+  "risiken": "Regulatorische Hürden in europäischen Energiemärkten und hoher Kapitalbedarf für den weiteren Ausbau.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 36.0,
+  "quelle": "google_news",
+  "titel": "Calcore Raises $36 Million to Build AI Data Centers Next to European Power Plants - Ventureburn",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTVotdGtPb3hjbEpRYW1qSUluTnhFdkI4dER1RWJHTzY1RjFmQUxpbjF4VnNWTmhCeS01WXdlN2MtaTJLd2NELTRmcTlUOTFoUG12YkhfWXluenl3TU1NQjBFMnF0RHRTX0dPSFNBVm9GazQyeFI1TFhGVTdXZzY3NFVsa0lZVTdDeEFUT3pMRndwd9IBkgFBVV95cUxNTVotdGtPb3hjbEpRYW1qSUluTnhFdkI4dER1RWJHTzY1RjFmQUxpbjF4VnNWTmhCeS01WXdlN2MtaTJLd2NELTRmcTlUOTFoUG12YkhfWXluenl3TU1NQjBFMnF0RHRTX0dPSFNBVm9GazQyeFI1TFhGVTdXZzY3NFVsa0lZVTdDeEFUT3pMRndwdw?oc=5",
+  "veroeffentlicht": "2026-12-15T13:17:45+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6e0dd89f9a3dc091",
+  "firma": "Perimeter Compute",
+  "firma_key": "perimeter compute",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Perimeter Compute hat 41 Millionen US-Dollar aufgenommen, um sein Netzwerk aus dezentralen Mini-Rechenzentren auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Dezentrale Edge-Rechenzentren bieten eine Alternative zu großen Hyperscale-Anlagen und profitieren vom steigenden Bedarf an lokaler KI-Verarbeitung.",
+  "risiken": "Skalierungskosten und Wettbewerb durch große Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "CRWV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 41.0,
+  "quelle": "google_news",
+  "titel": "Perimeter Compute raises $41 million to expand mini data centers - Traders Union",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdlFXX1ZJSzNCc1NOVjI3SG4wV0F3eENiWlNVMkNQcHRZOXcwaW5KRjU3d3pWMWRKRzhtODM1U3B5Rk0yUHYtcFU1bFRHaU5VVVVlU2M4ZEVQX0dsUmRyZ1haeENrZHFMSE5lWV85V2xLTUVWbmVMUHd3NVFFZVU3aFFLY0hUY2VjVXZkY3Jwby1YVm5fbGJlUWxnLTZESWdsRVE?oc=5",
+  "veroeffentlicht": "2026-12-15T13:26:35+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "410232280a4bf161",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das von Y Combinator unterstützte Startup Kara hat 8,2 Millionen US-Dollar in einer Seed-Runde erhalten, um diamantbasierte Chips zur Kühlung von KI-Prozessoren zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Die Wärmeabfuhr ist eines der größten physikalischen Probleme moderner KI-Chips. Diamant-Substrate bieten hier theoretisch enorme Vorteile gegenüber Silizium.",
+  "risiken": "Sehr frühe Entwicklungsphase; die industrielle Massenfertigung von Diamant-Halbleitern ist technologisch extrem anspruchsvoll.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "TSM",
+   "VRT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "YC-backed Kara raises $8.2 mn to develop diamond-based chips - The Times of India",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNcmN2RmdRZ2UyZW9faEFBZDJ2V1I1ZjZBbk5PM0NoWks5UFpkUHVZZlZ3TnlZSTZNd1dzRUtWZ192OFNEM1Z1bzBjdmpmZUtuWWUwdlM2T3BQa0xDYjBKcWZuSjhEbFVmbnRFQkhrNG81VXBMeGM4V0Jyd2stbV9fUzJqT2t3TmhDVW1kS1ZaT2ZHR3pNbzh5bTBEVVBCaTdfTGVJZ3BlZktxRkJQcURycUF6Qi1IYXJtN0wtM2VONGZja1pWMjlTR2NnQjRlT0pDUnZjcEpjZ0wyMVAtbmfSAeMBQVVfeXFMTmR5eG1hM1ViTWJVS0lERmhOMHd2SVNCdGZRbmVYNUZqNHJ1WGt3aFlGdndTWDlFVFF4a3dFcFlYNHNGQVRvdWlVQWNTYTJTY0liSDk1RlYwQWZmU2dUMS02b2NpSFZNOEFsZG1wOXUtOGJZMVhrV2swWFJOOXV2WXZXZXlob04tVlBmOEw3cnBzOHZqYmVPVU1yUFcyQnVMOXdSNWw5cm85aVU1NzhDTWZPYnpxS3hYWUVSTEhrQU1KUmFuVGxLSHlVeHMwb3M1dXN3YjlOQmpPWHBhQkM1TURKV2s?oc=5",
+  "veroeffentlicht": "2026-12-15T16:04:00+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c4566986fe4b67d5",
+  "firma": "Hermeus",
+  "firma_key": "hermeus",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Defense Innovation Unit (DIU) des US-Verteidigungsministeriums hat Hermeus einen Auftrag über 921 Millionen US-Dollar für die Entwicklung von Hochgeschwindigkeitsflugzeugen erteilt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Ein Auftrag über 921 Millionen US-Dollar vom Pentagon sichert Hermeus langfristige Einnahmen und validiert die Hyperschall-Technologie des Startups.",
+  "risiken": "Hohe technische Komplexität bei Hyperschallflugzeugen und Abhängigkeit von Verteidigungsbudgets.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "KTOS",
+   "LMT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DIU awards Hermeus $921 million for high-speed aircraft work - Breaking Defense",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZlBFMTltWndDblVZNENfZ0VRQ0FacU9NOTRlZjBYMzhJMm1HU0piaWhPRGdOMU9veDgxMGo1WHFnWDVWVkt5dG0tS0ZWTEk1ZTdiWnF1bGRHMGxJREI1cUFJbFRUUmNIdTFRR08xRjZsYUV2a2tnUFhsMWZkRWl1WnBsMWRETzBVajdpN3g1amVScnRuWVZtMVR2WEI?oc=5",
+  "veroeffentlicht": "2026-12-15T18:48:12+00:00",
+  "bewertet_am": "2026-12-15T20:31:08+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
