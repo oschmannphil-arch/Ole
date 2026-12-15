@@ -3493,5 +3493,74 @@
     "dokument": "djt20260930_8k.htm"
    }
   ]
+ },
+ "safe pro": {
+  "cik": 2011208,
+  "abgerufen_am": "2026-12-15T14:29:35+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001493152-26-056773",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226056773/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001493152-26-052559",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052559/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001493152-26-052406",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226052406/form10-q.htm",
+    "dokument": "form10-q.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001493152-26-050883",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000149315226050883/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-10-07",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001437749-26-032265",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000143774926032265/spai20261007_8k.htm",
+    "dokument": "spai20261007_8k.htm"
+   },
+   {
+    "datum": "2026-09-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Todd Christopher Michael (President Airborne Response Co) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-031270",
+    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000143774926031270/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Todd Christopher Michael",
+     "rolle": "President Airborne Response Co",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   }
+  ]
  }
 }
