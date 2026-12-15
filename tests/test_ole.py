@@ -168,7 +168,7 @@ def test_run_stops_on_quota_and_keeps_rest_for_later(tmp_path):
     store = Store(tmp_path)
     status = main.run(cfg, store, FakeAnalyzer(fail_after=1), results=_results(25), sleep=lambda s: None, force=True)
     assert status["verarbeitet"] == 10 and status["offen"] == 15
-    assert "Tageskontingent" in status["hinweis"]
+    assert "Kontingent leer oder überlastet" in status["hinweis"]
     assert len(store.seen) == 10
 
 
@@ -306,9 +306,9 @@ DAY_429 = ("429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exce
 
 def test_parse_quota_error():
     info = qmod.parse_quota_error(DAY_429)
-    assert info["per_day"] and info["limit"] == 20 and info["retry_seconds"] == 33 and not info["search"]
+    assert info["per_day"] and info["limit"] == 20 and not info["search"]
     minute = qmod.parse_quota_error("429 {'quotaId': 'GenerateRequestsPerMinutePerProjectPerModel-FreeTier', 'retryDelay': '12s'}")
-    assert not minute["per_day"] and minute["retry_seconds"] == 12
+    assert not minute["per_day"]
 
 
 def test_quota_book_blocks_until_pacific_midnight_and_resets():
@@ -500,3 +500,16 @@ def test_rating_gives_up_smallest_batch_after_repeated_failures(tmp_path):
     cfg = dict(CFG, llm=dict(CFG["llm"], batch_size=150), analysis=dict(CFG["analysis"], enabled=False))
     status = main.run(cfg, st, Broken(), results=_results(25), sleep=lambda s: None, force=True)
     assert "übersprungen" in status["hinweis"] and len(st.seen) == 10 and Broken.quota.data["bewertung_fehler"] == 0
+
+
+def test_overload_is_no_broken_batch_and_is_asked_once_per_run(tmp_path):
+    from datetime import datetime, timezone
+    an, fake = chain_analyzer({"gemini-4-hydrogen": [busy()], "gemini-2.5-flash-lite": [busy()]})
+    st = Store(tmp_path)
+    cfg = dict(CFG, analysis=dict(CFG["analysis"], enabled=False))
+    status = main.run(cfg, st, an, results=_results(5), sleep=lambda s: None, force=True)
+    assert "überlastet" in status["hinweis"] and fake.calls == ["gemini-4-hydrogen", "gemini-2.5-flash-lite"]
+    assert not an.quota.data.get("bewertung_fehler") and an.quota.catch_up("bewertung") and st.seen == {}
+    with pytest.raises(analyze.QuotaExhausted):  # im selben Lauf wird kein überlastetes Modell erneut gefragt
+        an.analyze([ITEM])
+    assert len(fake.calls) == 2

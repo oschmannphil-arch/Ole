@@ -207,7 +207,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             else:
                 results = [analyzer.analyze_company(group[0][-1])]
         except QuotaExhausted:
-            note = "Gemini-Tageskontingent aufgebraucht – Analysen folgen später"
+            note = "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde"
             break
         except Exception as exc:  # noqa: BLE001
             note = f"Analyse-Fehler: {exc}"[:300]

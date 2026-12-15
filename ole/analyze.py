@@ -590,8 +590,9 @@ class GeminiAnalyzer:
                     result = request(model)
                     self.model = model
                     return result
-                except errors.ServerError as exc:  # 500/503: überlastet
+                except errors.ServerError as exc:  # 500/503: überlastet – in diesem Lauf nicht noch einmal fragen
                     last = exc
+                    self.exhausted.add(model)
                     self.fehler.append(f"{model}: überlastet")
                     self.details.append(f"{model}: {error_summary(exc)}")
                 except errors.ClientError as exc:
