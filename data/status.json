@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-15T10:29:34+00:00",
- "ende": "2026-12-15T10:30:25+00:00",
+ "letzter_lauf": "2026-12-15T11:29:33+00:00",
+ "ende": "2026-12-15T11:30:39+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 117,
- "uebersprungen": 10,
+ "neue_meldungen": 133,
+ "uebersprungen": 20,
  "verarbeitet": 0,
- "offen": 117,
+ "offen": 133,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 1,
-   "gemini-3.5-flash-lite": 1
+   "gemini-4-hydrogen": 2,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -37,7 +37,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 38,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 21.9,
+  "aelteste_analyse_stunden": 22.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 13
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 10
  },
  "termine": {
@@ -95,7 +95,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 272,
+   "anzahl": 281,
    "fehler": ""
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 31,
+   "anzahl": 33,
    "fehler": ""
   },
   {
