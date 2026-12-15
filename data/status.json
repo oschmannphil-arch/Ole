@@ -1,9 +1,9 @@
 {
- "letzter_lauf": "2026-12-15T23:29:40+00:00",
- "ende": "2026-12-15T23:32:35+00:00",
+ "letzter_lauf": "2026-12-15T23:43:19+00:00",
+ "ende": "2026-12-15T23:45:45+00:00",
  "modell": "gemini-4-hydrogen",
  "neue_meldungen": 11,
- "uebersprungen": 16,
+ "uebersprungen": 3,
  "verarbeitet": 0,
  "offen": 11,
  "neue_bewertungen": 0,
@@ -20,9 +20,7 @@
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-15T23:31+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -35,7 +33,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 49,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.0,
+  "aelteste_analyse_stunden": 17.2,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,19 +53,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
+  "abgerufen": 0,
   "firmen": 16
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 13
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 16
+  "eintraege": 17
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -92,9 +90,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 358,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
