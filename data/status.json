@@ -1,32 +1,39 @@
 {
- "letzter_lauf": "2026-12-16T11:54:16+00:00",
- "ende": "2026-12-16T11:54:53+00:00",
+ "letzter_lauf": "2026-12-16T12:29:31+00:00",
+ "ende": "2026-12-16T12:30:53+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 22,
- "uebersprungen": 11,
+ "neue_meldungen": 37,
+ "uebersprungen": 22,
  "verarbeitet": 0,
- "offen": 22,
+ "offen": 37,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 2
+   "gemini-4-hydrogen": 3,
+   "gemini-3.5-flash-lite": 1
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
-   "bewertung": false
+   "analyse": true,
+   "bewertung": true
   },
   "bewertung_fehler": 0
  },
- "hinweis": "22 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 49,
@@ -34,7 +41,7 @@
    "discovery loop",
    "group14"
   ],
-  "aelteste_analyse_stunden": 21.4,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -104,7 +111,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 33,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -116,7 +123,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 10,
    "fehler": ""
   },
   {
