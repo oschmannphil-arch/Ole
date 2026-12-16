@@ -1,16 +1,6 @@
 {
- "aktualisiert": "2026-12-16T17:29:38+00:00",
+ "aktualisiert": "2026-12-16T18:29:35+00:00",
  "eintraege": [
-  {
-   "datum": "2026-12-16",
-   "art": "Börsengang",
-   "titel": "Erster Handelstag erwartet (Kürzel LIS, Spanne 6.00 $, NASDAQ Capital)",
-   "quelle": "Nasdaq-IPO-Kalender",
-   "firma_key": "lis",
-   "firma": "LIS Technologies",
-   "url": "https://www.nasdaq.com/market-activity/ipos",
-   "geschaetzt": false
-  },
   {
    "datum": "2026-12-31",
    "art": "Börsengang",
@@ -118,6 +108,26 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-02-28",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: Februar 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "openai",
+   "firma": "OpenAI",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-03-11",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (FRVO)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "fervo energy",
+   "firma": "Fervo Energy",
+   "url": "https://finance.yahoo.com/quote/FRVO",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-03-11",
    "art": "Quartalszahlen",
    "titel": "Quartalszahlen (ORCL)",
@@ -192,16 +202,6 @@
    "art": "Börsengang",
    "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "quelle": "Meldungen",
-   "firma_key": "openai",
-   "firma": "OpenAI",
-   "url": "",
-   "geschaetzt": true
-  },
-  {
-   "datum": "2027-12-31",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
    "firma_key": "terra quantum",
    "firma": "Terra Quantum",
    "url": "",
@@ -265,9 +265,13 @@
    "datum": "2027-03-22",
    "abgerufen_am": "2026-12-16T08:29:31+00:00"
   },
-  "LIS": {
+  "FRVO": {
+   "datum": "2027-03-11",
+   "abgerufen_am": "2026-12-16T18:29:35+00:00"
+  },
+  "NANO": {
    "datum": "",
-   "abgerufen_am": "2026-12-16T13:29:36+00:00"
+   "abgerufen_am": "2026-12-16T18:29:35+00:00"
   }
  },
  "behoerden": {
