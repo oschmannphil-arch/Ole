@@ -11515,5 +11515,209 @@
   "veroeffentlicht": "2026-12-16T19:29:08+00:00",
   "bewertet_am": "2026-12-16T20:31:02+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b04fd25c6b8c6243",
+  "firma": "Kepler",
+  "firma_key": "kepler",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Kepler hat eine Series-D-Finanzierungsrunde in Höhe von 430 Millionen US-Dollar abgeschlossen und damit den Status als Einhorn erreicht, um seine Echtzeit-Weltrauminfrastruktur zu skalieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 430 Mio. USD ist erfolgreich abgeschlossen und bringt das Unternehmen in den Einhorn-Status. Die weltraumgestützte Dateninfrastruktur gewinnt für Echtzeit-Kommunikation stark an Bedeutung.",
+  "risiken": "Hohe Kapitalintensität und technologische Risiken im Bereich Satelliteninfrastruktur und Orbit-Betrieb.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IRDM",
+   "ASTS",
+   "GSAT"
+  ],
+  "aliase": [
+   "Kepler Communications"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.0,
+  "finanzierung_mio_usd": 430.0,
+  "quelle": "google_news",
+  "titel": "Kepler Raises $430M Series D and Reaches Unicorn Status to Scale Real-Time Space Infrastructure - Techstars",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT0c1a09VMEZPbWV5cmlubTJTaVRRMF9VeDBtOEFGQVZMdlJKbUY1RmdVSlkzZV8yQlQ5X21PMERJNVJaZU9QbmpBUmtZYkw0Wi0xNjVDa19PUks0NjBWTmdqWmk4cURLenBld25ld19vbkhqRERaWUw0c2txVkpmb2VFWmxsNEJST2tvNUF0cm1MRTVVS2lfbk0zR0w0ZGtSR2xoZHdPa1VhSkhJY29jWk5BS182S3o5cVpqcDl1RUl5bGV1cFo2aS1haDYxYllDY1VQUnhRZkxzc3c?oc=5",
+  "veroeffentlicht": "2026-12-15T14:48:16+00:00",
+  "bewertet_am": "2026-12-16T22:31:32+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "94467a151e07ce54",
+  "firma": "Hyperlight",
+  "firma_key": "hyperlight",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das auf Laser- und Mikrowellen-Verteidigung beziehungsweise photonische Chips spezialisierte Startup Hyperlight wurde in einer aktuellen Runde mit 1,6 Milliarden US-Dollar bewertet und erhält unter anderem Unterstützung von Broadcom.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Mit einer Bewertung von 1,6 Mrd. USD und strategischen Investoren wie Broadcom ist das Unternehmen stark positioniert. Photonische Chips gelten als Schlüsseltechnologie für KI-Rechenzentren und Hochgeschwindigkeitsverbindungen.",
+  "risiken": "Starker Wettbewerb im Halbleiterbereich und hohe Anforderungen an die Skalierung der Fertigung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVGO",
+   "MRVL",
+   "NVDA"
+  ],
+  "aliase": [
+   "Hyperlight Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Exclusive: Laser and microwave defense startup valued at $1.6B - Axios",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWJSa2F5TFNsUmRmRGZIallybEFHbXVIeVRYWGt2TEZGb21pbXYtcDFGbEpTOHBPX0hMT2VEVlpoeUtTMTA2dXA4d1k3SElqTlo4bG9MYW1YM0plWkJsdXVHYVZ5WW5GVFF2WWhVdk4wMC1oUUl6S296NzhNNkFMNS1n?oc=5",
+  "veroeffentlicht": "2026-12-16T14:26:21+00:00",
+  "bewertet_am": "2026-12-16T22:31:32+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "184db14ef3149804",
+  "firma": "Folio Photonics",
+  "firma_key": "folio photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Folio Photonics hat weitere 16 Millionen US-Dollar im Rahmen einer Series A-2 eingeworben, um ein Hochvolumen-Fertigungszentrum für optische Speichermedien und Archive aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierung in Höhe von 16 Mio. USD ist offiziell gemeldet und dient dem Aufbau der kommerziellen Produktion von optischen Datenspeichern, die für den enormen Speicherbedarf von KI-Rechenzentren relevant sind.",
+  "risiken": "Kommerzieller Durchbruch bei neuen Speichermedien steht im harten Wettbewerb zu etabliertem Flash- und Festplattenspeicher.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PSTG",
+   "WDC",
+   "STX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Folio Photonics raises another $16M as it builds out a high-volume manufacturing hub - Crain's Cleveland Business",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaU5QR3dFYmV3Qk9DT1lKWVdJRkstNWpJWk9NbEpTQTllMUtPTkZZWWxUd3NFU2lwbDJFMzJQa0x6cFBjWlRqN2VTejY1cXZrandHZC1VUGs2cUwxeFhJZmlsWFZ4Ym9WeUstQ2lBb1ZCOV9RcG9KNExLQ1o4TXB4X2U3TkNKRVFra3VTNEhFOVZJLTRnRmpLOGdBbHhiZw?oc=5",
+  "veroeffentlicht": "2026-12-16T14:05:00+00:00",
+  "bewertet_am": "2026-12-16T22:31:32+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f1a4969f972e4768",
+  "firma": "SpaceRelays",
+  "firma_key": "spacerelays",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Raumfahrt- und Infrarot-Startup SpaceRelays hat in einer Pre-Seed-Runde unter Leitung von Campus Fund frisches Kapital eingeworben, um seine Technologie voranzutreiben.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Pre-Seed-Runde ist erfolgreich abgeschlossen. Das Unternehmen adressiert die wachsende Nachfrage nach weltraumgestützten Relais- und Kommunikationsnetzwerken.",
+  "risiken": "Sehr frühe Phase des Unternehmens mit entsprechenden technologischen und finanziellen Unwägbarkeiten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "IRDM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 0.1,
+  "quelle": "google_news",
+  "titel": "SpaceRelays Raises Rs 8.58 Crore In Pre-Seed Funding - Rediff.com",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbXF1ZGhuMnpqT1ZvdW9mMk1oLXp3Y3lqNGpnNjMtMGFPZHZiZmpiMzF0MG55d3hBUDVfWjBobXUteEtJT2tST2JHT3EyNnQ2dXlsaUgtXzhDV3RTR0tsNmprd0UydXlzNlJMVzJKRUpqNHpCT09VS2U1TllkN3Rqc3dFODZRcGxZTThLNWROQ3VvZkF6SE5rUXR5a2lzZ9IBoAFBVV95cUxQbjBKOGhnMEVhd2RmeGEtVTlXSTB3bDNfYzlqd2M2QW83NmYxcWtjcldlTmw2TmhuXy1tN1NGamhrLU4xcERxUE81RHdRTV9BX3czY3NSTHVGS3ZySms2bk5VT2JxUlZYNVlQUmVmWUVmNzRueHFTTHotNXpRVVZad1VjcEpLY3dDYmxLcUZKaTFESjRudHV4Vk5LTDF3NHlr?oc=5",
+  "veroeffentlicht": "2026-12-16T13:38:04+00:00",
+  "bewertet_am": "2026-12-16T22:31:32+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e8872959ccc53e1d",
+  "firma": "Freebuff",
+  "firma_key": "freebuff",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Freebuff hat 15 Millionen US-Dollar an Finanzierung eingesammelt, um werbefinanzierte, kostenlose KI-Werkzeuge anzubieten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 0
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Finanzierungsrunde über 15 Mio. USD ist erfolgt. Das Modell zielt darauf ab, KI-Tools durch Werbung für die breite Masse zu monetarisieren.",
+  "risiken": "Intrener Preisdruck im KI-Consumer-Segment und Abhängigkeit von Werbeeinnahmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Freebuff raises $15M as it bets ads can pay for free AI tools - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaDRGRXFWdHdBSVJlaG9laWZlMThiYUxWVU5vVnlUemlOdmJGUURmRkZFek0wU3FGWmhWU1FNZEp5MWVfRlV2emczOWRjYnlUcjctazhjUW5jNTF0ZWN5MVlJTFM2LXhDbGVkdVBMd3ZFM1IyTTNYeDRqdWhiU09ISUZjUU5qc1lqVnhkaHV5YWJHU3VfQWF1RUx5cnVGNVBMdzU1dDhiUUxlNkJveEpFOFNOb1c2Q3N3RjdidWVrOUU4T1k?oc=5",
+  "veroeffentlicht": "2026-12-15T14:30:03+00:00",
+  "bewertet_am": "2026-12-16T22:31:32+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

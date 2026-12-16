@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-16T21:29:31+00:00",
- "ende": "2026-12-16T21:30:28+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 35,
- "uebersprungen": 5,
- "verarbeitet": 0,
- "offen": 35,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-16T22:29:37+00:00",
+ "ende": "2026-12-16T22:31:38+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 48,
+ "uebersprungen": 16,
+ "verarbeitet": 48,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 12
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,14 +32,16 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "35 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 55,
+  "firmen_mit_analyse_pflicht": 57,
   "ohne_analyse": [
+   "hyperlight",
+   "kepler",
    "physical intelligence"
   ],
-  "aelteste_analyse_stunden": 24.0,
+  "aelteste_analyse_stunden": 25.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -49,25 +55,25 @@
   "nasdaq": {
    "ok": true,
    "fehler": "",
-   "anzahl": 49
+   "anzahl": 48
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 4,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 4,
   "kuerzel": 17
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 22
+  "eintraege": 21
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -75,7 +81,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 15,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -93,7 +99,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 389,
+   "anzahl": 392,
    "fehler": ""
   },
   {
@@ -117,7 +123,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 11,
+   "anzahl": 10,
    "fehler": ""
   },
   {

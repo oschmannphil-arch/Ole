@@ -3586,7 +3586,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-16T19:29:36+00:00",
+  "abgerufen_am": "2026-12-16T22:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -4216,7 +4216,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-16T19:29:36+00:00",
+  "abgerufen_am": "2026-12-16T22:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4606,8 +4606,26 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-16T18:29:35+00:00",
+  "abgerufen_am": "2026-12-16T22:29:37+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Gradl Christian (SVP, GeoBlock Factory), 27.767 Aktien für 358.194 $",
+    "acc": "0001628280-26-079719",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079719/xslF345X06/wk-form4_1797455206.xml",
+    "dokument": "xslF345X06/wk-form4_1797455206.xml",
+    "details": {
+     "insider": "Gradl Christian",
+     "rolle": "SVP, GeoBlock Factory",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 27767,
+     "verkauf_usd": 358194
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-16",
     "form": "8-K",
@@ -4765,7 +4783,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-16T18:29:35+00:00",
+  "abgerufen_am": "2026-12-16T22:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
