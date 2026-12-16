@@ -3586,7 +3586,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-16T15:29:38+00:00",
+  "abgerufen_am": "2026-12-16T19:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -4216,7 +4216,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-16T15:29:38+00:00",
+  "abgerufen_am": "2026-12-16T19:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4987,10 +4987,19 @@
     "datum": "2026-10-26",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Goggins David A. (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000950142-26-002854",
     "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002854/xslF345X06/es260847762_4-goggins.xml",
-    "dokument": "xslF345X06/es260847762_4-goggins.xml"
+    "dokument": "xslF345X06/es260847762_4-goggins.xml",
+    "details": {
+     "insider": "Goggins David A.",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-21",
