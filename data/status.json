@@ -1,28 +1,20 @@
 {
- "letzter_lauf": "2026-12-16T18:29:35+00:00",
- "ende": "2026-12-16T18:35:17+00:00",
+ "letzter_lauf": "2026-12-16T19:29:36+00:00",
+ "ende": "2026-12-16T19:35:28+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 26,
- "uebersprungen": 21,
- "verarbeitet": 26,
- "offen": 0,
- "neue_bewertungen": 7,
+ "neue_meldungen": 12,
+ "uebersprungen": 25,
+ "verarbeitet": 0,
+ "offen": 12,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
-  "gemini-3.5-flash-lite: überlastet",
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 4,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
+   "gemini-4-hydrogen": 14,
    "gemini-3.5-flash-lite": 11
   },
   "limits": {
@@ -32,40 +24,19 @@
    "google-suche": "2026-12-16T19:34+00:00"
   },
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 54,
-  "ohne_analyse": [
-   "anax power",
-   "cyera",
-   "discovery loop",
-   "fervo energy",
-   "group14",
-   "lis",
-   "qphox",
-   "rapidflare"
-  ],
-  "aelteste_analyse_stunden": 28.0,
-  "analysen_veraltet": [
-   "amca",
-   "anduril",
-   "carnegie robotics",
-   "d fend",
-   "globalfoundries",
-   "oracle",
-   "perplexity",
-   "psiquantum",
-   "shine",
-   "spacex",
-   "tsmc arizona"
-  ],
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 22.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -78,7 +49,7 @@
   "nasdaq": {
    "ok": true,
    "fehler": "",
-   "anzahl": 48
+   "anzahl": 49
   }
  },
  "sec_ereignisse": {
@@ -89,17 +60,17 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
   "abgerufen": 2,
-  "kuerzel": 16
+  "kuerzel": 17
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 20
+  "eintraege": 22
  },
- "analysen": 0,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analysen": 36,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -122,7 +93,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 402,
+   "anzahl": 401,
    "fehler": ""
   },
   {
@@ -134,7 +105,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 40,
    "fehler": ""
   },
   {

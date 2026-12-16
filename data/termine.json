@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-16T18:29:35+00:00",
+ "aktualisiert": "2026-12-16T19:29:36+00:00",
  "eintraege": [
+  {
+   "datum": "2026-12-16",
+   "art": "Börsengang",
+   "titel": "Erster Handelstag erwartet (Kürzel LIS, Spanne 6.00 $, NASDAQ Capital)",
+   "quelle": "Nasdaq-IPO-Kalender",
+   "firma_key": "lis",
+   "firma": "LIS Technologies",
+   "url": "https://www.nasdaq.com/market-activity/ipos",
+   "geschaetzt": false
+  },
   {
    "datum": "2026-12-31",
    "art": "Börsengang",
@@ -178,6 +188,16 @@
    "geschaetzt": true
   },
   {
+   "datum": "2027-06-14",
+   "art": "Lock-up-Ende",
+   "titel": "Haltefrist der Altaktionäre endet (üblich 180 Tage nach dem Börsengang am 2026-12-16) – oft Verkaufsdruck",
+   "quelle": "berechnet",
+   "firma_key": "lis",
+   "firma": "LIS Technologies",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
    "datum": "2027-12-31",
    "art": "Börsengang",
    "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
@@ -247,7 +267,7 @@
   },
   "USAR": {
    "datum": "2027-03-29",
-   "abgerufen_am": "2026-12-15T18:29:40+00:00"
+   "abgerufen_am": "2026-12-16T19:29:36+00:00"
   },
   "SPAI": {
    "datum": "",
@@ -272,6 +292,10 @@
   "NANO": {
    "datum": "",
    "abgerufen_am": "2026-12-16T18:29:35+00:00"
+  },
+  "LIS": {
+   "datum": "",
+   "abgerufen_am": "2026-12-16T19:29:36+00:00"
   }
  },
  "behoerden": {
