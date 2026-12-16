@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-16T15:29:38+00:00",
- "ende": "2026-12-16T15:30:54+00:00",
+ "letzter_lauf": "2026-12-16T16:29:30+00:00",
+ "ende": "2026-12-16T16:31:01+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 55,
- "uebersprungen": 19,
+ "neue_meldungen": 77,
+ "uebersprungen": 22,
  "verarbeitet": 0,
- "offen": 55,
+ "offen": 77,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
-   "gemini-3.5-flash-lite": 6
+   "gemini-4-hydrogen": 7,
+   "gemini-3.5-flash-lite": 7
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -43,7 +43,7 @@
    "group14",
    "qphox"
   ],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 26.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,13 +63,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "firmen": 18
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 15
  },
  "termine": {
@@ -83,7 +83,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 35,
    "fehler": ""
   },
   {
