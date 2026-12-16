@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-16T20:29:42+00:00",
- "ende": "2026-12-16T20:31:15+00:00",
+ "letzter_lauf": "2026-12-16T21:20:48+00:00",
+ "ende": "2026-12-16T21:21:28+00:00",
  "modell": "gemini-4-hydrogen",
  "neue_meldungen": 29,
- "uebersprungen": 18,
- "verarbeitet": 29,
- "offen": 0,
- "neue_bewertungen": 7,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 29,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
@@ -28,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "29 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 55,
   "ohne_analyse": [
    "physical intelligence"
   ],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 23.8,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -44,7 +44,7 @@
   "sec": {
    "ok": true,
    "fehler": "",
-   "anzahl": 7930
+   "anzahl": 7927
   },
   "nasdaq": {
    "ok": true,
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 16,
+  "abgerufen": 0,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 10,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -75,7 +75,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 15,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -93,7 +93,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 396,
+   "anzahl": 404,
    "fehler": ""
   },
   {
@@ -105,7 +105,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -117,7 +117,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 11,
    "fehler": ""
   },
   {
