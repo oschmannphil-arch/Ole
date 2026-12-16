@@ -1,30 +1,6 @@
 {
- "aktualisiert": "2026-12-15T23:43:19+00:00",
+ "aktualisiert": "2026-12-16T00:29:40+00:00",
  "eintraege": [
-  {
-   "datum": "2026-12-15",
-   "art": "Behördenfrist",
-   "unterart": "Kommentarfrist",
-   "titel": "Kommentarfrist: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
-   "firma_key": "",
-   "firma": "Commerce Department, Industry and Security Bureau",
-   "quelle": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
-   "dokument": "2026-25491",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2026-12-15",
-   "art": "Behördenfrist",
-   "unterart": "Inkrafttreten",
-   "titel": "Inkrafttreten: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-   "firma_key": "",
-   "firma": "Commerce Department, Industry and Security Bureau",
-   "quelle": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-   "dokument": "2026-25447",
-   "geschaetzt": false
-  },
   {
    "datum": "2027-01-28",
    "art": "Behördenfrist",
@@ -178,6 +154,16 @@
    "firma": "OpenAI",
    "url": "",
    "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "terra quantum",
+   "firma": "Terra Quantum",
+   "url": "",
+   "geschaetzt": true
   }
  ],
  "quartalszahlen": {
@@ -245,30 +231,6 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25366/virginia-electric-and-power-company-doing-business-as-dominion-energy-virginia-north-anna-site-early",
    "dokument": "2026-25366",
-   "geschaetzt": false
-  },
-  "2026-25491|Kommentarfrist": {
-   "datum": "2026-12-15",
-   "art": "Behördenfrist",
-   "unterart": "Kommentarfrist",
-   "titel": "Kommentarfrist: Procedures To Apply for Company-Specific Onshoring Agreements To Obtain Tariff Adjustments for UAS Under Proclamation 11055",
-   "firma_key": "",
-   "firma": "Commerce Department, Industry and Security Bureau",
-   "quelle": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25491/procedures-to-apply-for-company-specific-onshoring-agreements-to-obtain-tariff-adjustments-for-uas",
-   "dokument": "2026-25491",
-   "geschaetzt": false
-  },
-  "2026-25447|Inkrafttreten": {
-   "datum": "2026-12-15",
-   "art": "Behördenfrist",
-   "unterart": "Inkrafttreten",
-   "titel": "Inkrafttreten: Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-   "firma_key": "",
-   "firma": "Commerce Department, Industry and Security Bureau",
-   "quelle": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-   "dokument": "2026-25447",
    "geschaetzt": false
   },
   "2026-25447|Kommentarfrist": {
