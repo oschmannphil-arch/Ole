@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-16T22:29:37+00:00",
- "ende": "2026-12-16T22:31:38+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 48,
+ "letzter_lauf": "2026-12-16T23:29:37+00:00",
+ "ende": "2026-12-16T23:30:51+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 14,
  "uebersprungen": 16,
- "verarbeitet": 48,
- "offen": 0,
- "neue_bewertungen": 5,
+ "verarbeitet": 0,
+ "offen": 14,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 57,
@@ -41,7 +37,7 @@
    "kepler",
    "physical intelligence"
   ],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 26.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -61,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 0,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 4,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -99,7 +95,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 392,
+   "anzahl": 380,
    "fehler": ""
   },
   {
@@ -111,7 +107,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 37,
    "fehler": ""
   },
   {
