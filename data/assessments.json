@@ -11226,5 +11226,294 @@
   "veroeffentlicht": "2026-12-16T18:09:17+00:00",
   "bewertet_am": "2026-12-16T18:34:04+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9365263f65f9da65",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Einem Medienbericht von Yahoo Finance zufolge peilt OpenAI einen Börsengang im kommenden Frühjahr an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist eines der führenden KI-Unternehmen weltweit mit enormem Marktrückenwind und breiter Integration in die Software-Wertschöpfungskette. Ein konkreter Bericht über einen anvisierten IPO-Termin im Frühjahr unterstreicht die Börsenpläne, auch wenn es sich noch um keine offizielle Einreichung handelt.",
+  "risiken": "Hoher Kapitalbedarf für Rechenzentren und Training, intensiver Wettbewerb durch andere KI-Labore sowie regulatorische und rechtliche Hürden könnten den Zeitplan verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Frühjahr 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI targeting spring IPO date: Report - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQejhaX3FNaWQ3Nm5WWS1NMU9xczRuSWo5TG4tdXk3U2FBSkdqV00ycF9qQkxLNWRHUDZuaHE0MlVLeDNETXhTUmFTb3F5UFdjbkc3aVhhcVhuWmkxVVJ2UC0tMUxlSlFYSG1vdnVlSGMybFdWNUx2aGNMWTY1QTVJRlRhOEt2MU9sczlTREhpSkI2YktXNVlyVnpNdzJ0MDE3?oc=5",
+  "veroeffentlicht": "2026-12-16T18:05:20+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3c827b6d043fc132",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Der Entwickler von laserbasierter Urananreicherung LIS Technologies hat den Ausgabepreis für seinen Börsengang auf 6 US-Dollar festgelegt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Preisfestsetzung des Börsengangs in der Mitte der Spanne markiert den erfolgten Schritt an die Börse. Laserbasierte Urananreicherung ist eine Schlüsseltechnologie für die Kernenergieversorgung, die durch den steigenden Strombedarf von Rechenzentren starken Rückenwind erhält.",
+  "risiken": "Strenge nukleare Regulierung, lange Entwicklungs- und Genehmigungszyklen sowie technologische Skalierungsrisiken bei der kommerziellen Anreicherung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Laser-based uranium enrichment developer LIS Technologies prices IPO at $6, the midpoint of the range - Renaissance Capital",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRHFxSGdPVWdFYjUwM2hxQU9kV0lWaWtQTVBZbmh3TkNqWXVvSkR0Q3V2eUNqaVFOWjViU042X1gyTG1GZGhjN05MMVltcWRFdUtteEVZRy1NVnF5ZmVXQU5jOHBfd2p4a2V3cFM1ajh5R0F4bTZJcHZucHpHd0ZrRXFSSmw0WXZxNEF5VkRza2JXUDUxTjRQNEdqZV8zZ3BmTUREVTNCN3VrMGFBRHJ1LTBMV3dDSEh2bi16bF9nUVBGVkpQN1FvcU5TQQ?oc=5",
+  "veroeffentlicht": "2026-12-16T13:36:00+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d7d0bf58f543002a",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Robotik-KI-Unternehmen Physical Intelligence hat laut Forbes eine Finanzierungsrunde über 1,5 Milliarden US-Dollar bei einer Bewertung von 20,6 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die enorme Finanzierungsrunde unter Führung namhafter Investoren wie Avenir und Lux Capital zeigt das große Vertrauen in Foundation-Modelle für die Robotik. Mit einer Bewertung von über 20 Milliarden US-Dollar gehört das Unternehmen zu den wichtigsten privaten Akteuren an der Schnittstelle von KI und physischer Automatisierung.",
+  "risiken": "Die Bewertung ist bereits sehr ambitioniert, und die breite kommerzielle Skalierung von Allzweck-Robotik erfordert noch erhebliche Hardware- und Software-Fortschritte.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "NVDA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence raises $1.5B at $20.6B valuation led by Avenir and Lux Capital, Forbes reports - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcXRwMk9IVlhPUkc5aUNRVmJ4OVp0UUt4VVpNa2FUTlNzUWpjUVEwdWgybmVhNW1Uc1A0Szhvd3FFT2JhRlAyU0dCM1RCd3lQUzlCMWZtZlpLYlNFVlU0RmFlUDhsbmF2TFJXcHlKT2MyVHE1V0gzQ2RJM1hhYWExSFg0aXpBUmlZdTB0OEdKNXk1UVM2LU1sTThYOTZsOUFEVFd4bGd4TmpqOXZHVmVqUmNEU1pjWVU?oc=5",
+  "veroeffentlicht": "2026-12-16T20:09:16+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8c790db67531b7ff",
+  "firma": "EasyPost",
+  "firma_key": "easypost",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Logistik-Softwareunternehmen EasyPost hat im Vorfeld einer geplanten SPAC-Fusion einen neuen Chefjustiziar ernannt.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 49,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Die Besetzung der Rechtsabteilung im Vorfeld eines SPAC-Mergers ist ein konkretes Vorbereitungssignal für den bevorstehenden Börsengang. EasyPost bietet Versand-APIs für den E-Commerce, bewegt sich jedoch außerhalb der dynamischsten Kernsektoren wie KI oder Energie.",
+  "risiken": "SPAC-Transaktionen unterliegen häufig Verzögerungen, hohen Rückgabequoten und anschließender Kursvolatilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SHOP",
+   "SPS",
+   "MANH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EasyPost Names Legal Chief Ahead of SPAC Merger - Law.com",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTkpCcmx3T3RkWXcyU2lrdnI5MzFxS0xTNkZuZGYwaDZZN1RaeTNWVk10Q090S25XRzdRUUV5X3NrMXFpbnVKNV9FMWxYcUVyclRjQlg1UVBrdHNvaVNHQTFVZnQ1dGtHRkoyb2xzUHg2aW5XMkpnbEhyQ0Y3VFZ3Y3FBWWRLbXZ2THNBRUhCc3pLV2ZGRVl3?oc=5",
+  "veroeffentlicht": "2026-12-16T18:35:10+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7baea37f348ae591",
+  "firma": "Folio Photonics",
+  "firma_key": "folio photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Startup Folio Photonics hat 16 Millionen US-Dollar eingesammelt, um optische Speicherlösungen gegen Datenengpässe in KI-Rechenzentren zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an energieeffizienten und hochkapazitiven Speichern für KI-Trainingsdaten wächst rasant. Optische Speicher könnten eine Lücke in der Rechenzentrums-Infrastruktur schließen, auch wenn sich das Unternehmen noch in einer frühen Wachstumsphase befindet.",
+  "risiken": "Starke Konkurrenz durch etablierte Speichertechnologien (SSD, HDD, Tape) sowie hohe Hürden bei der Integration in bestehende Rechenzentrums-Architekturen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "WDC",
+   "STX",
+   "MU",
+   "PSTG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Optical storage startup Folio Photonics raises $16M to break AI's data storage bottleneck - Ohio Tech News",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZUxGWTZ1VDdxdk5qMS1mZmVkUk9qX2FzMDgyMW1DbUlGb09IVklyVDcwS3FrdUVPcWpTV3p0SHNJcE1EY3ZENEVyd1YxVkE1WE50R0FHM2FHQUlSbF8zNm5ERmpuZlNFeGFBSUZvVnl6aV9Dc1hzY013blRkdFI0ZUN3clYtMi1LekNzTkFRbw?oc=5",
+  "veroeffentlicht": "2026-12-16T14:03:33+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "80732caa9e009e78",
+  "firma": "C12",
+  "firma_key": "c12",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen C12 hat eine Förderung im Rahmen des französischen Programms France 2030 Innov'up für automatisiertes kryogenes Chip-Screening erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "mittel",
+  "begruendung": "Die staatliche Förderung durch France 2030 stärkt die Entwicklung von kryogener Testinfrastruktur für Quantenchips. Kryotechnik und Chip-Screening sind zentrale Engpässe bei der Skalierung von Quantencomputern.",
+  "risiken": "Quantencomputing befindet sich noch in der Grundlagen- und frühen Entwicklungsphase; ein Börsengang in den nächsten drei Jahren ist noch unsicher.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "C12 Secures France 2030 Innov’up Grant for Automated Cryogenic Chip Screening and Advances Open HPC Integration with MQSC - Quantum Computing Report",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNak8zVFZNUWMyTVFINkIyT2w2SEk4WEZIV29Fb0MyV1JmcnZiZkFUdUtXTlJ1X0hraUttaFRtc1BLaGw3UVJpSTNWM2hCOUJzZ2RWNGJ0SC1RWjRfTEM0VDFpN01aMnlBMjlPeHlaTVg0YjAwMXVGSV9IUHl2OWVQa2Z6YzFZbTBwMGpKTnpnQlc5WU40NWFjdUdxSWc4bGNLN2lXeWprVDlWaGxybEdjbmJKemdOVWt6VmhyQ3BWMjU2ZjZvRUFVNDNmeWFzTGF0N1BXZmxWLU1PbW9rTnVobDBUTjNNLTJCMG9IMdIB8gFBVV95cUxOcTVaTVZNVVpuRV9pVXFhZ2NpMXBDNGZsTnZKTENKNVFVZThEYWR5dGp1aDJ2Vy1iejNUNUd3ZWtFY3htc0dTcFN2WnMtR0pQR0VlWVFET19CY2d0UHZTcmVSbWw2M3FJU1ZYVTdOWExYU3BpOXM2S1lzcFc2Mi1Ga3czak9YNlAwcVNPUkF2cWtLbTBJUFpZcmRtTzVLd01mQ2YyX1lHOUN5ekE2NndZXzltTEt1QVhlYmF0ZVRFR0hGaEhfbzMxYllKS1E4eFNoVzVtV21EalVkdjl2NG5acTJIQS1leEplSC1ibkN1WWtkdw?oc=5",
+  "veroeffentlicht": "2026-12-15T04:42:14+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "806baa285e41433f",
+  "firma": "MemStera",
+  "firma_key": "memstera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MemStera hat 2,5 Millionen Euro eingeworben, um photonische Speicherchips für KI-Anwendungen zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Photonische Speicher adressieren den enormen Energie- und Bandbreitenbedarf moderner KI-Hardware. Die Finanzierung von 2,5 Millionen Euro ist jedoch noch eine sehr frühe Seed-Phase mit begrenzter Aussagekraft über die spätere Marktreife.",
+  "risiken": "Hohes technologisches Entwicklungsrisiko, langer Weg bis zur Serienfertigung und starker Wettbewerb in der Halbleiterindustrie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MU",
+   "NVDA",
+   "AVGO",
+   "LITE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "MemStera secures €2.5 million to build photonic memory for AI - n24.com.tr",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGVsam1mS1pacjd5dXFFN2ZRVWxIcDFtTTJsY3NLSXN4REhzRW9KajhIZHYxSGNYR0tWYkUzbVg0empaTXdzNWVzUk9rSFZQOEpkWEstX3B5bWFRVFY4VzJxMEUxbk4zTXgtN0tQcVVLQjQ0NnFGclRIQi1tUUFFS05jdThQd2VfSUp4dVlLWWg5MUZDV2VEVVFhZHI?oc=5",
+  "veroeffentlicht": "2026-12-16T19:29:08+00:00",
+  "bewertet_am": "2026-12-16T20:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
