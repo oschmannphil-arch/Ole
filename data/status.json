@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-16T03:29:36+00:00",
- "ende": "2026-12-16T03:30:42+00:00",
+ "letzter_lauf": "2026-12-16T04:29:34+00:00",
+ "ende": "2026-12-16T04:31:23+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 9,
- "uebersprungen": 3,
- "verarbeitet": 0,
- "offen": 9,
- "neue_bewertungen": 0,
+ "neue_meldungen": 16,
+ "uebersprungen": 8,
+ "verarbeitet": 16,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 23,
+   "gemini-4-hydrogen": 24,
    "gemini-3.5-flash-lite": 16
   },
   "limits": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 48,
+  "firmen_mit_analyse_pflicht": 47,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
+  "abgerufen": 1,
   "firmen": 16
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 8,
+  "fehler": "",
+  "abgerufen": 1,
   "kuerzel": 13
  },
  "termine": {
@@ -73,7 +73,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -91,7 +91,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 363,
+   "anzahl": 365,
    "fehler": ""
   },
   {
@@ -115,7 +115,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 8,
+   "anzahl": 9,
    "fehler": ""
   },
   {
