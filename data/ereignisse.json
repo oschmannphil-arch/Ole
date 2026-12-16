@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1546,7 +1546,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2119,7 +2119,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2179,7 +2179,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2275,7 +2275,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -2299,7 +2299,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2422,7 +2422,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2470,8 +2470,62 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: WHITMAN MARGARET C (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001769628-26-000502",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000502/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "WHITMAN MARGARET C",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: McVeety Kristen J (GC and Secretary) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001769628-26-000500",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000500/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "McVeety Kristen J",
+     "rolle": "GC and Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 64.857 Aktien für 2,7 Mio, $",
+    "acc": "0001769628-26-000498",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000498/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 64857,
+     "verkauf_usd": 2741272
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-14",
     "form": "8-K",
@@ -3092,57 +3146,12 @@
     "acc": "0001769628-26-000432",
     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/crwv-20260917.htm",
     "dokument": "crwv-20260917.htm"
-   },
-   {
-    "datum": "2026-09-18",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Magnetar Financial LLC (Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001104659-26-109005",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926109005/xslF345X06/tm2625774-1_4seq1.xml",
-    "dokument": "xslF345X06/tm2625774-1_4seq1.xml",
-    "details": {
-     "insider": "Magnetar Financial LLC",
-     "rolle": "Großaktionär >10 %",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 307.692 Aktien für 25,2 Mio, $",
-    "acc": "0001769628-26-000430",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000430/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Intrator Michael N",
-     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 307692,
-     "verkauf_usd": 25204098
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren, sonstiges Ereignis",
-    "acc": "0001769628-26-000429",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000429/crwv-20260917.htm",
-    "dokument": "crwv-20260917.htm"
    }
   ]
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3400,7 +3409,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-15T23:29:40+00:00",
+  "abgerufen_am": "2026-12-16T03:29:36+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
