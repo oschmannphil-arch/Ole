@@ -10477,5 +10477,210 @@
   "veroeffentlicht": "2026-12-16T09:09:11+00:00",
   "bewertet_am": "2026-12-16T10:30:42+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "16f5a0a89237a745",
+  "firma": "MemStera",
+  "firma_key": "memstera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MemStera hat in einer Finanzierungsrunde 2,5 Millionen Euro eingesammelt, um photonische Speichertechnologie zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 2,5 Mio. Euro ist offiziell belegt. Die Technologie nutzt Licht statt Elektronik für Speicher, was für zukünftige KI-Prozessoren hohes Potenzial hat.",
+  "risiken": "Sehr frühe Phase, hoher Kapitalbedarf für die Skalierung der Photonik-Fertigung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AVGO",
+   "INTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.7,
+  "quelle": "google_news",
+  "titel": "MemStera Raises €2.5 Million to Build Photonic Memory Technology - The Quantum Insider",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEpodU00cWQwR2laZHZvYjU3MUdXSnFZUl9KeWJtV1I2MGc3RFpaVmptVFAzeE1WTnpaYmU4TVozQmJqTWpPS3ctdDRMblJPU1dCdjJzS29naFlOcl9JanIxWnphR1hlcmJQTENlbzZSRFFianVIRUxTVk9qZmZ6eTNGMXFva01jRHl4RkF4Qmdtbm0wUWh0QXVhVnI0U2JsaEYzUmVFWnRJQQ?oc=5",
+  "veroeffentlicht": "2026-12-16T12:59:29+00:00",
+  "bewertet_am": "2026-12-16T13:30:47+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "874c3038fc84f71c",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "QphoX hat in einer Serie-A-Runde 25 Millionen Euro eingeworben, um Quantencomputer über Netzwerke zu verbinden.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die erfolgreiche Serie-A-Finanzierung über 25 Millionen Euro ist gut dokumentiert. Die Technologie zur Vernetzung von Quantenprozessoren mittels Mikrowellen-Optik-Wandlern ist ein wichtiger Baustein für skalierbare Quantencomputer.",
+  "risiken": "Der Markt für Quantennetzwerke steckt noch in den Anfängen und die Kommerzialisierung dauert an.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 27.0,
+  "quelle": "google_news",
+  "titel": "QphoX raises €25M Series A to network quantum computers - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSW5TOXIxQXBCcElOdEU1WkxZN1REeEFlTFYzc2FEM0dhX29kRm83RnhQU2tHQmFQZFozUGN6di02YXZIdGJ2ZENtSlh1RW91d2tyb2pROGhhTkJKaVQwOGg2RFQwWloxX1RQYkN6QjBCb041amJKLWtBYTBvajVJTUhYLXp6QWh2YkxxdnpqaVN3dw?oc=5",
+  "veroeffentlicht": "2026-12-16T13:26:20+00:00",
+  "bewertet_am": "2026-12-16T13:30:47+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "02819af1d3373505",
+  "firma": "Perplexity",
+  "firma_key": "perplexity",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Perplexity hat eine neue Finanzierungsrunde bei einer Bewertung von 35 Milliarden US-Dollar mit Unterstützung von Nvidia abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 2
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde und die prominente Beteiligung von Nvidia sind stark belegt. Das Unternehmen hat sich als führende KI-Suchplattform etabliert.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Suchmaschinenriesen wie Google und Microsoft.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [
+   "Perplexity AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 35.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Perplexity Raises Funding At $35 Billion Valuation With Nvidia Backing - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYVFmNElma3RmNGxfX2VOdkpPUFBza0Y4UE92bWpEOXR2aGxsZ3YycVJRc3hGTXlyWEg2YUxxeDlpN0Y2R204Mi1fMnR6ckpHRlRkcFgwV3lSQ0hEQU5TT05QQkhCeVdZZVVDNjhqS0F4ZjNfZXQzeU1XN0ExM1ZiUkxkNWEzaFNGakRYVlAyZTVpQTZsc01TWk04NUhfa3lMam9CWnNNRzNleGd0NVdJWENpUk9vRlpEa0x5Xzl6M2lLMWx0dVU4?oc=5",
+  "veroeffentlicht": "2026-12-16T11:25:20+00:00",
+  "bewertet_am": "2026-12-16T13:30:47+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "49054781b948451c",
+  "firma": "Hyperlight",
+  "firma_key": "hyperlight",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Broadcom hat 5 Millionen US-Dollar in den Startup für photonische Chips, Hyperlight, investiert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die strategische Investition von Broadcom unterstreicht die Relevanz der photonischen Technologie für die Bewältigung des Datenverkehrs in KI-Rechenzentren.",
+  "risiken": "Abhängigkeit von großen Halbleiterpartnern und hoher technischer Entwicklungsaufwand.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVGO",
+   "MRVL",
+   "NVDA"
+  ],
+  "aliase": [
+   "Hyperlight Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 5.0,
+  "quelle": "google_news",
+  "titel": "Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight - marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUdGUTk3MEFxeEZ2SGVqc1VCYmd2UEh0VWhKeXZoQnBpQ1JSRnRNR3JhWHFhX1Y3YVJ4MllJWEJSaG1SQks5MlZlbEJta2NRZ1ByVGZOYTRsczdOVmg0b3kxc0ZJcFVWb2VRMDNxclhzQnpvcHpUSmFXbDlGX21fOGM4VFVoZ21zckcyVzlJaGtEYzFGMXhnVHhDS1JCSVRCOWdFc3oxS2UxTlBLMEE3dU5tZ2RYUQ?oc=5",
+  "veroeffentlicht": "2026-12-16T10:35:41+00:00",
+  "bewertet_am": "2026-12-16T13:30:47+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8f457b023ec56c36",
+  "firma": "Anyo Robotics",
+  "firma_key": "anyo robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Anyo Robotics hat ein SEC-Formular D eingereicht und damit eine neue Finanzierungsrunde formal gestartet beziehungsweise gemeldet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Formular D ist direkt aus den SEC-Edgar-Daten belegt, genaue Summen sind jedoch im Auszug nicht beziffert.",
+  "risiken": "Frühe Entwicklungsphase im hart umkämpften Robotikmarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Anyo Robotics Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/0002170372-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-16T02:26:45+00:00",
+  "bewertet_am": "2026-12-16T13:30:47+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

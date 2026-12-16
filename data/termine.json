@@ -1,6 +1,16 @@
 {
- "aktualisiert": "2026-12-16T12:29:31+00:00",
+ "aktualisiert": "2026-12-16T13:29:36+00:00",
  "eintraege": [
+  {
+   "datum": "2026-12-16",
+   "art": "Börsengang",
+   "titel": "Erster Handelstag erwartet (Kürzel LIS, Spanne 6.00 $, NASDAQ Capital)",
+   "quelle": "Nasdaq-IPO-Kalender",
+   "firma_key": "lis",
+   "firma": "LIS Technologies",
+   "url": "https://www.nasdaq.com/market-activity/ipos",
+   "geschaetzt": false
+  },
   {
    "datum": "2026-12-31",
    "art": "Börsengang",
@@ -233,7 +243,7 @@
   },
   "CRWV": {
    "datum": "2027-02-25",
-   "abgerufen_am": "2026-12-15T13:29:34+00:00"
+   "abgerufen_am": "2026-12-16T13:29:36+00:00"
   },
   "USAR": {
    "datum": "2027-03-29",
@@ -254,6 +264,10 @@
   "LAES": {
    "datum": "2027-03-22",
    "abgerufen_am": "2026-12-16T08:29:31+00:00"
+  },
+  "LIS": {
+   "datum": "",
+   "abgerufen_am": "2026-12-16T13:29:36+00:00"
   }
  },
  "behoerden": {
