@@ -1,26 +1,34 @@
 {
- "letzter_lauf": "2026-12-16T05:29:29+00:00",
- "ende": "2026-12-16T05:30:10+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
- "uebersprungen": 9,
- "verarbeitet": 0,
- "offen": 10,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-16T06:29:43+00:00",
+ "ende": "2026-12-16T06:33:09+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 17,
+ "uebersprungen": 11,
+ "verarbeitet": 17,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-15",
   "anfragen": {
-   "gemini-4-hydrogen": 24,
-   "gemini-3.5-flash-lite": 16
+   "gemini-4-hydrogen": 25,
+   "gemini-3.5-flash-lite": 19
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-16T07:30+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -28,12 +36,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 47,
+  "firmen_mit_analyse_pflicht": 48,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 16.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +61,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 15,
   "firmen": 16
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
+  "abgerufen": 10,
   "kuerzel": 13
  },
  "termine": {
@@ -67,7 +75,7 @@
   "fehler": "",
   "eintraege": 16
  },
- "analysen": 0,
+ "analysen": 5,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -91,7 +99,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 366,
+   "anzahl": 368,
    "fehler": ""
   },
   {
@@ -103,7 +111,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 36,
    "fehler": ""
   },
   {

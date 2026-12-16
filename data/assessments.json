@@ -9740,5 +9740,210 @@
   "veroeffentlicht": "2026-12-16T00:51:04+00:00",
   "bewertet_am": "2026-12-16T04:31:21+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "75c65b9cf3b0df25",
+  "firma": "Lightspeed Studios",
+  "firma_key": "lightspeed studios",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Lightspeed Studios hat Kubee gestartet, eine KI-gestützte Plattform zum Erstellen, Veröffentlichen und Remixen von Spielen mithilfe des ForgeAX-Engines.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Produkteinführung ist offiziell erfolgt und durch Pressemitteilungen gut dokumentiert. Die Technologie verbindet generative KI mit Spieleentwicklung.",
+  "risiken": "Starke Konkurrenz im Bereich generativer KI-Anwendungen und Gaming-Tools.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RBLX",
+   "U",
+   "MSFT"
+  ],
+  "aliase": [
+   "LightSpeed Studios"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "LightSpeed Studios Launches Kubee, an AI-Powered Platform to Build, Publish, and Remix Games",
+  "url": "https://www.prnewswire.com/news-releases/lightspeed-studios-launches-kubee-an-ai-powered-platform-to-build-publish-and-remix-games-302968787.html",
+  "veroeffentlicht": "2026-12-16T05:11:00+00:00",
+  "bewertet_am": "2026-12-16T06:30:31+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "cdade4654f1a6be4",
+  "firma": "Fireworks AI",
+  "firma_key": "fireworks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fireworks AI befindet sich in Gesprächen über eine neue Finanzierungsrunde bei einer Bewertung von rund 32 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 0
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Berichte von Fachmedien deuten auf fortgeschrittene Verhandlungen hin, die Bewertung ist jedoch noch nicht offiziell finalisiert.",
+  "risiken": "Hohe Erwartungen und starke Konkurrenz im Markt für KI-Infrastruktur und Modellinferenz.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 32.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Fireworks AI in talks for new financing near $32B valuation, nearly double July Series D - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2I5TThUOFpsczNqdWtUc1RFa3ZGRFp3RTh3U2Z6UENWaE12YUw2Y0prZzZZbHA2bnpJUE1zaVdjeFNkbVlfV3F6V3pmSi1vdkluVHJrcXpTbjI5eXJ1YlFjUTVfWU9FdkZ6X0ZMcGV6cFhOakJXZDBkVnJ5NFVaa1B0TDBFVS1XajZnc0NmQnNZMWpJVEttNWRTd29pT0pFUjEzNmZVTVlKcjQ?oc=5",
+  "veroeffentlicht": "2026-12-16T05:19:16+00:00",
+  "bewertet_am": "2026-12-16T06:30:31+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f7d6b2b9fd94dac3",
+  "firma": "Mistral AI",
+  "firma_key": "mistral",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das französische KI-Start-up Mistral hat eine staatliche Garantie für einen Infrastrukturkredit in Höhe von 229 Millionen Euro erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Die finanzielle Unterstützung durch die französische Regierung ist offiziell bestätigt und stärkt die europäische KI-Infrastruktur.",
+  "risiken": "Abhängigkeit von politischer Unterstützung und hohem Kapitalbedarf für Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Mistral"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 250.0,
+  "quelle": "google_news",
+  "titel": "AI startup Mistral receives France guarantee for €229 million infrastructure loan - The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOay1GSjBZZTFsLVJra3FWUUFOQ1BQRXhwR1NDdUNpU3RrT2xKQ1FvMXE2TXp3ajhQVkZaTGZuRGdLS09QNWtFRXJTWEhfcG01ZXNFZnBQQzVJZWlOT3hsa0h3OHVmUFc0X2xZV3FKSUZpQnAxRWZRSUpUT2t6RkJfTGVHLVFJWWRBWFQyTWVHcklNb2pmZjd0ZXZhb1lpTDdxbHpaM184T0NEMHVncHJFQV9kczU5dnVLclozOVdRUzk4aW15NTJhNDZMYjhBeG1yall3dXdzTzBUWUJVN1lvZWI0Y3V3bDdCSzM4clQzSkZYbUNWZ2fSAfsBQVVfeXFMUFh0Y0I4N3lrcXBtLW9rXy1udWgzRW5rdzVKc0NSWlFfOVpFc2ExSnJwN2R3cF9mYXVsS1J1LTM4cEN3bGV4aDlwSG5JS2F3d2VzU0F6cVZuUDc2b1dTMlYwN0JXRWJJOTV3U3JybWR2S191WW52cjUzQmlld05PQzRsbkdjQmw2ZjdwV0RYOU5OcUdvZVEybGpocW1ic1J5MHVKTm5aVk9USGIwcFgyMVBIYmIyclJWNjlmQWwwMnN6Uk5nZGJyTnBWOHZFNXkzVGlIV05Pa1FfMjlLR3NLOTVGOFpJUVBxNkFkb1VnbW9yYmFIVEs5RVdUTXM?oc=5",
+  "veroeffentlicht": "2026-12-15T17:29:58+00:00",
+  "bewertet_am": "2026-12-16T06:30:31+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "638c5b9f26915bbf",
+  "firma": "TAE Technologies",
+  "firma_key": "tae",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Trump Media fusioniert mit dem Kernfusion-Unternehmen TAE Technologies, wodurch das Fusionsunternehmen börsennotiert wird.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 81,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Aktionäre haben zugestimmt, und die Verbindung bringt das Kernfusions-Start-up direkt an die Börse über ein bestehendes Vehikel.",
+  "risiken": "Technologische Hürden bei der kommerziellen Kernfusion und hohe regulatorische Anforderungen.",
+  "boersenkuerzel": "DJT",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Media merges with nuclear fusion firm TAE Technologies - The Mary Sue",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVkxYZWl6VnlxcVh2cWVTQjAyOHVuNFdPMERSdWRyWnFLS0R3R2RzTWV1bkFnNm9kRFl4MkNRWlZHWl9wQlNya2lzamJDTzVyVmlWRlYyUmxuRDRPaXJxZVlkVVVMNjVmUmx1UERLaGlsMVBaSGZnYzlOU3BrNnJlTVNTbXBjbG9iRXFOVU1YTUtfdzhPeGNEMmhFOTZxemR0RzdCTlM3dnRRVnRZdkVvaEswN3VReTBKU1hYd1VQdjYwazhVakdhR2MwOW02QTFtTmpndFhGdzV6YktvQjl5Ty1ldlppdTgtX0lCeDdVUVQtZlY2?oc=5",
+  "veroeffentlicht": "2026-12-16T05:30:00+00:00",
+  "bewertet_am": "2026-12-16T06:30:31+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "bb6cb9605783d0f0",
+  "firma": "Neuralwatt",
+  "firma_key": "neuralwatt",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Neuralwatt hat eine Energiemanagement-Software auf den Markt gebracht, die darauf abzielt, die KI-Inferenzkapazität zu verdoppeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Produkt wurde offiziell eingeführt und adressiert das akute Energie- und Effizienzproblem von Rechenzentren.",
+  "risiken": "Marktdurchsetzung gegen etablierte Infrastrukturanbieter und Energie-Management-Systeme.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ETN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Neuralwatt launches power-management software to double AI inference capacity - TechGig",
+  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX3Vha2F0WWY2MlFFS096aTI0d3NGMDZsQzQtX19JUDh0cHdfYTFzZE95QXc1eUNoRjl1aHdMdVAycWFCYk9XTnQxWnJseTB3bUttWXctYVpGSm4zUE00Q1NrbUtHVi1rSVRtNkdJcmludFdnYWxwVnN4NDRaSko1bjBtOWZkU2V2LW1jQUVzWFo5OE5fVkQ0X3cyQmd1cE5sOXZPZGZJTHd4TkpGekpqNVh0OG9ELXlHNFhWTVpEdUl4X0NuZHlxcDRWS0FzckFyRG1QTThsUW1PbE9zTTQ5TjNuTdIB0wFBVV95cUxPdUhJVDF2OFhjbVZuNThrOWRHeWlGUjlJMVE4UGNzVjRGVzdzdFZHN3N0Um0za1BVM1dLNTd1UFR5TmxiZ3dVQVFVXzZsMjJJT0R5eDNJeUtVY0hLSUw4bzlRSFB0cThhbEZRQnIzWHo3eUJUMEFiTGZrV0JkSnNKdWV5NE5XZmVERnRWOS1UR01pcEVRanExTjdoT1haaDRUSE1tZ2h3ZmlxbTdoazRLMnJhdDd4OUNZV3h1S3h3cFNQbHlOX0F6NnVhVjJ4NXlRRWhB?oc=5",
+  "veroeffentlicht": "2026-12-16T02:51:38+00:00",
+  "bewertet_am": "2026-12-16T06:30:31+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
