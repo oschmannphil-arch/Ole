@@ -10149,5 +10149,333 @@
   "veroeffentlicht": "2026-12-16T08:00:20+00:00",
   "bewertet_am": "2026-12-16T08:30:51+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "28479445f2f7f1f8",
+  "firma": "Section 232 Untersuchung Batterieimporte",
+  "firma_key": "section 232 untersuchung batterieimporte",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das US-Handelsministerium (BIS) hat eine Section-232-Untersuchung zur nationalen Sicherheit bei Importen von Batterien, Energiespeichersystemen und zugehörigen Netzkomponenten eingeleitet und bittet um öffentliche Stellungnahmen bis Januar 2027.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Eine Section-232-Untersuchung kann zu Zöllen oder Importbeschränkungen führen, was US-amerikanischen Batterie- und Energiespeicherherstellern starken politischen Rückenwind verleiht. Dies stärkt die heimische Lieferkette für Netzspeicher und Energiewende-Infrastruktur.",
+  "risiken": "Mögliche Handelskonflikte oder höhere Kosten für importierte Komponenten könnten kurzfristig den Ausbau von Energiespeicherprojekten in den USA verteuern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FLNC",
+   "QS",
+   "EOSE",
+   "ENVX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "federal_register",
+  "titel": "Commerce Department, Industry and Security Bureau: Notice of Request for Public Comments on Section 232 National Security Investigation of Imports of Batteries and Their Derivatives",
+  "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
+  "veroeffentlicht": "2026-12-16T00:00:00+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f22d856a6d740967",
+  "firma": "Dabeeo",
+  "firma_key": "dabeeo",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen Dabeeo hat den Ausgabepreis für seinen Börsengang an der südkoreanischen Technologiebörse KOSDAQ aufgrund einer abgeschwächten Nachfrage unterhalb der ursprünglichen Preisspanne festgelegt.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "Die Preisfestlegung für das KOSDAQ-Listing zeigt, dass der Börsengang unmittelbar bevorsteht. Die schwächere Nachfrage deutet jedoch auf eine zurückhaltende Bewertung durch institutionelle Investoren hin.",
+  "risiken": "Eine geringe Nachfrage beim Börsengang kann zu einem schwachen Handelsstart und begrenztem Kapitalzufluss führen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "BBAI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "noch 2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Dabeeo prices KOSDAQ IPO below range as demand softens - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdEFncmF0MWNWUlEyVU5SWlVCNGJ6N1ZvVzRoRXNUbmRmUURsM2RZWklvaTJScG5OV3Utb211NVFOaVpRS2dlRVNwWXllemYyV0RyWUpJZmZ5V2FHVElrV0FCSXVSTElKTGFianAtcmdFZE9Za1lWbE5xc1o0UUhWSlhHa0lfdjlZbjR2M05NcTlkZw?oc=5",
+  "veroeffentlicht": "2026-12-16T09:12:42+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c7a3d966b6497059",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das von Y Combinator unterstützte Startup Kara hat 8,2 Millionen US-Dollar eingesammelt, um KI-Chips mithilfe von im Labor gezüchteten Diamanten zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Die Abwärme von Hochleistungs-KI-Chips ist eines der größten Engpässe in modernen Rechenzentren. Der Einsatz von synthetischen Diamanten als Wärmeleiter adressiert dieses Problem mit einem potenziell starken technologischen Burggraben.",
+  "risiken": "Die Skalierbarkeit und Kosteneffizienz von Labordiamanten für die Massenproduktion in Rechenzentren muss noch bewiesen werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "YC-backed Kara raises $8.2 million to cool AI chips with lab-grown diamond - Indian Startup News",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlhjWHFCQVVReURsdzU4UTEwN1RhMmpOQXJVcHB1Q2xUTlpwMFExSGFPU3VrV0RBN2MxaFNaRzlvNzZHNjNXb193OXRwaV9peEc0Nm4wWlVJQTBwbXJ2LWRGWW1YTGk5bmI1N3NNUmtobDNkZ1A0cExqZTEtUU9vUjZORlVTSWdxWE1mNkhhOGtodXpDUkFDZ0E4YXpVbjRBbnlHMmNMTU10d0VJdVRJeER4TTd4akVtNmNn0gG7AUFVX3lxTFBKWGNYcUJBVVF5RGx3NThRMTA3VGEyak5BclVwcHVDbFROWnAwUTFIYU9TdWtXREE3YzFoU1pHOW83Nkc2M1dvX3c5dHBpX2l4RzQ2bjBaVUlBMHBtcnYtZEZZbVhMaTluYjU3c01Sa2hsM2RnUDRwTGplMS1RT29SNk5GVVNJZ3FYTWY2SGE4a2h1ekNSQUNnQThhelVuNEFueUcyY0xNTXR3RUl1VEl4RHhNN3hqRW02Y2c?oc=5",
+  "veroeffentlicht": "2026-12-16T08:41:04+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "43f71b0d5d8c1023",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der Datenbank- und Analyse-Softwareanbieter ClickHouse hat eine Finanzierungsrunde über 500 Millionen US-Dollar bei einer Bewertung von 25 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 3
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Mit einer Bewertung von 25 Milliarden US-Dollar und einem Kapitalzufluss von 500 Millionen US-Dollar gehört ClickHouse zu den führenden privaten Infrastruktur-Softwareunternehmen für Echtzeit-Datenanalysen und KI-Anwendungen. Die Größe der Runde macht einen Börsengang in den nächsten Jahren sehr wahrscheinlich.",
+  "risiken": "Starker Wettbewerb durch etablierte Cloud-Datenplattformen wie Snowflake und Databricks sowie hohe Bewertungserwartungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MDB",
+   "CFLT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 25.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "ClickHouse Raises $500 Million At $25 Billion Valuation - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNb21oNVl1Y3dUeDlHZ3RjLXZrRWJyRlZFcHR4Qm8yX3J0VzBlWWhqanNlRTdoYVBFWnlxQlRkSEhHYV9fbUt5WmliUUZWWXJDOThIUmFGbmFNQi1BampERWhsQTNuOENmRVhXRWUzNVZwV2x2MndkWTJFdDBFY2hiMG9lcjhzdm5iajV0Ymh0UWVncWhGa09EYTRvTXI4bWVRdjRoUGFBemdrc2VWNkpHOG9R?oc=5",
+  "veroeffentlicht": "2026-12-16T08:26:27+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f381c19cdc304c18",
+  "firma": "Neuralwatt",
+  "firma_key": "neuralwatt",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Neuralwatt hat 7 Millionen US-Dollar eingesammelt, um seine Software zur Leistungsoptimierung in Rechenzentren auszubauen und die KI-Inferenzkapazität zu erhöhen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Stromversorgung und Energieeffizienz sind zentrale Engpässe beim Betrieb von KI-Rechenzentren. Softwarelösungen, die mehr Inferenzleistung aus bestehender Strominfrastruktur herausholen, treffen auf hohe Nachfrage.",
+  "risiken": "Frühe Unternehmensphase mit begrenzter Kapitalausstattung; mögliche Konkurrenz durch eigene Optimierungstools der großen Chip- und Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "SMCI",
+   "ANET"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 7.0,
+  "quelle": "google_news",
+  "titel": "Neuralwatt Expands Its Technology with $7 Million - Brief IA",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRnB1VGFucUMxWV9JTENpZ3I3SVMtLWo3MjBuR3J0eFdoaVpqaE51UGRWSGlRSUtCMU9IR3I2Wi1WMTUzZE1DUTBwTEMyQkc4TnRBR1R5SXZERHA4WEFhU19GMTdNR25DOW5DODFkbkxkWDZEVHFab0NoVWpKN0F1eC0zRGtjZkhhWWc?oc=5",
+  "veroeffentlicht": "2026-12-15T13:11:35+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "154422cd87889cfc",
+  "firma": "Group14",
+  "firma_key": "group14",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Group14 hat 169 Millionen US-Dollar für den Bau einer 10-GWh-Produktionsanlage für Batteriematerialien in Spanien aufgenommen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Group14 entwickelt Silizium-Kohlenstoff-Anodenmaterialien, die die Energiedichte und Ladegeschwindigkeit von Lithium-Ionen-Batterien deutlich verbessern. Die hohe Finanzierung für den Ausbau in Europa unterstreicht die industrielle Skalierung.",
+  "risiken": "Hoher Kapitalbedarf für den Aufbau von Produktionskapazitäten sowie Preisdruck und Wettbewerb aus Asien im Batteriesektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ENVX",
+   "QS",
+   "ALB"
+  ],
+  "aliase": [
+   "Group14 Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 169.0,
+  "quelle": "google_news",
+  "titel": "Group14 Raises $169M for 10 GWh Spain Plant [2026] - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zcGVib2l3ZUJxMnRfTUFRRDUzVWlLZTFOcURNR1VRLWFVX2xnWlhBYnlfUEJyZ1pUWHY0RkQtOGZRZmJDd3g0WnA0MkhoeUFHeEdLQ2RuRkNMY0Q3OC1oVmxOXzdXSGdCRkdfTVRxWUhiLVN2clFTS2ZqZ3Awdw?oc=5",
+  "veroeffentlicht": "2026-12-14T12:01:06+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3f5ab13fc7108d7b",
+  "firma": "SpaceRelays",
+  "firma_key": "spacerelays",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Raumfahrt-Startup SpaceRelays hat eine Pre-Seed-Finanzierungsrunde über 8,58 Crore INR (rund 1 Million US-Dollar) unter Führung von Campus Fund erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 10,
+  "sicherheit": "niedrig",
+  "begruendung": "SpaceRelays befindet sich in einer sehr frühen Phase im wachsenden Raumfahrtsektor. Die Pre-Seed-Runde ermöglicht erste Entwicklungsschritte, ist aber für einen absehbaren Börsengang noch weit entfernt.",
+  "risiken": "Sehr frühes Entwicklungsstadium mit hohem technologischem und finanziellem Ausfallrisiko.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "PL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1.0,
+  "quelle": "google_news",
+  "titel": "SpaceRelays raises ₹8.58 Cr pre-seed funding led by Campus Fund - ET Entrepreneur",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUxRX2s5SUF5T1M5ZEhNYU4zZnlFY0JldjRaTEtyZjlQeFhWRHRDbHpET3U4TzZDaTNkZUVRMUVlWmszQTBENzZNemxxeVp3Z2MzOFpFdjZRSDZZVWVIdk94bl9aSzhmdG5SZDIydUNpSzM5bDBPdUpWdUxyWFFpb244V1NtaWQ5cHNMNzB6WEdnT3lmN3hKWnZnMWlPaTYtVUZZNXU4WlZQcDNXLVdadHBzZ2drR2pubnRocmRwNW1BVF9YamlYUnFqWW5CNS1I0gHWAUFVX3lxTE5ERTU0bUVQVGJqdGVBeV8xcHFhX3BSdTltYXdMMXdSdG5HYnVmWGhGRDB1czc3Skx2dlhKVUI5bEFRa3k5LUtYcm5ZY2pIMU9MdHNCSUs5eTcwRzBHT29pdjA0SmU3aUhkQzNpODJVTk03QWtnRV9ELU11ejFMcWtiTTFCa2dxbjcyM3RfVFpNYjBIV2JlbldCUEFuRTFYU0hvNnZxcXp4ZkJVYkdMenVCeFN5TExsajFkZXdnakZ3NGpMaUZsUWNRTFFWdlFqR2Z2bF9OX2c?oc=5",
+  "veroeffentlicht": "2026-12-16T08:15:03+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dc55f10d80d169b0",
+  "firma": "Hermeus",
+  "firma_key": "hermeus",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Vertrag der US-Verteidigungsbehörde DIU mit dem Hyperschall-Startup Hermeus für das Quarterhorse-Programm wurde auf 1,15 Milliarden US-Dollar ausgeweitet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "hoch",
+  "begruendung": "Ein Auftragsvolumen von über einer Milliarde US-Dollar durch die Defense Innovation Unit (DIU) ist ein massiver Vertrauensbeweis für die Hyperschalltechnologie von Hermeus. Dies sichert langfristige Umsätze und stärkt die Position für einen späteren Börsengang erheblich.",
+  "risiken": "Hohe technische Komplexität bei Hyperschallflugzeugen sowie Abhängigkeit von staatlichen Verteidigungsbudgets und Meilenstein-Erreichungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "AVAV",
+   "RKLB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Hermeus DIU Contract: Quarterhorse Deal Grows to $1.15 Billion - MiGFlug",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlFyeF9MX0M3WlFCNndmZTdXbDgtQkZZVE1LY3IwR3FObVFQa0tuTU8zdXllcXhPWW9EY01xQXVJZXA3MmlxdUFzU25uSktEWTg4QTNINURtX19zUjExemdEQ3V3S2kta0FMRG9GS0dRY29kaG4zUk81YzBHelpNMHlNV2MwaVpseHdCTEFHRXhZVkhiS3FkcQ?oc=5",
+  "veroeffentlicht": "2026-12-16T09:09:11+00:00",
+  "bewertet_am": "2026-12-16T10:30:42+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
