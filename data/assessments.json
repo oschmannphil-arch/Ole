@@ -9619,5 +9619,126 @@
   "veroeffentlicht": "2026-12-16T01:16:01+00:00",
   "bewertet_am": "2026-12-16T02:30:29+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7f422465ad881db0",
+  "firma": "Stag",
+  "firma_key": "stag",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Startup Stag hat 10,2 Millionen US-Dollar eingesammelt, um eine Software zur Simulation von Infrastrukturänderungen vor deren Bereitstellung zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Simulation von Infrastrukturänderungen ist für Rechenzentren und komplexe Cloud-Systeme nützlich, um Ausfälle zu vermeiden. Mit 10,2 Millionen US-Dollar handelt es sich jedoch um eine frühe Finanzierungsrunde ohne weitere Details zu Investoren oder Umsatz.",
+  "risiken": "Starker Wettbewerb durch etablierte DevOps- und Observability-Anbieter. Über die technologische Tiefe und Kundenbasis ist bisher wenig bekannt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DDOG",
+   "DT",
+   "ESTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.2,
+  "quelle": "google_news",
+  "titel": "Stag Raises $10.2M to Simulate Infrastructure Changes Before Deployment - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuWjBzSlBxdDRxbUFJOFN5ckRNeHczRUVSZVMyZlFqSTdDNU5nT2NWUWMzWlFXbV9ZZEctYU95VlBldTA0QlhVUUJmQ1FfQVhJN3V2RVI0VTY4Vnk2T21POGlyQk14cGl4aW5OLXpQZkN5ZW9ISnhXUzJ5Nk4?oc=5",
+  "veroeffentlicht": "2026-12-14T14:30:00+00:00",
+  "bewertet_am": "2026-12-16T04:31:21+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "993e0ec9f2d9344a",
+  "firma": "All Purpose",
+  "firma_key": "all purpose",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Multi-Agenten-KI-Startup All Purpose startet mit einer Finanzierungsrunde über 180 Millionen US-Dollar unter Führung von NEA.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Startfinanzierung von 180 Millionen US-Dollar unter Führung eines Top-Investors wie NEA signalisiert hohe Erwartungen im wachsenden Markt für Multi-Agenten-KI-Systeme. Die Kapitalausstattung verschafft dem Unternehmen einen erheblichen Vorsprung beim Aufbau der Plattform.",
+  "risiken": "Der Markt für KI-Agenten ist extrem umkämpft und zieht massives Kapital an. Konkrete Umsatzzahlen oder Differenzierungsmerkmale der Technologie sind aus der Meldung nicht ersichtlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "SNOW",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 180.0,
+  "quelle": "google_news",
+  "titel": "Multi-Agent AI Startup All Purpose Launches With $180M in Funding Led by NEA - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxNXRyU3p0UGZFcnZwQ25CYkxNZzJNQ2hZcC1CZ1pSVzhfdThZclNMYmVvbExPQkZDVWFZbGk2T1ZHd3BXSFVqc0U4SW9SLTJHNllr?oc=5",
+  "veroeffentlicht": "2026-12-15T20:48:56+00:00",
+  "bewertet_am": "2026-12-16T04:31:21+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4a69b1dab9ae450d",
+  "firma": "Irregular",
+  "firma_key": "irregular",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Unternehmen Irregular hat 200 Millionen US-Dollar eingesammelt, um Lösungen zur Kontrolle und Absicherung von KI-Agenten zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der zunehmenden Verbreitung autonomer KI-Agenten wächst der Bedarf an Sicherheits- und Kontrollmechanismen stark an. Die Finanzierungsrunde von 200 Millionen US-Dollar unterstreicht die wirtschaftliche Relevanz dieser Infrastrukturschicht.",
+  "risiken": "Details zu den Investoren, der Bewertung und der konkreten technischen Umsetzung fehlen in der Meldung. Zudem könnten große KI-Modell-Anbieter ähnliche Sicherheitsfunktionen direkt integrieren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "ZS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Irregular raises $200 million to help keep AI agents in bounds - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ORzNKSDdLTFJwdEtGSk53S3JIM2UtVFh4c0g4Z09YZk1nZHdpTml6ekZhVHV6T2ExbWhRRjJ3SnpjakxV?oc=5",
+  "veroeffentlicht": "2026-12-16T00:51:04+00:00",
+  "bewertet_am": "2026-12-16T04:31:21+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
