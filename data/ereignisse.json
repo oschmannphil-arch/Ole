@@ -4483,37 +4483,73 @@
     "datum": "2026-10-07",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Enguent Jean-Pierre (Vice President, R&DSS), 35.000 Aktien für 85.936 $",
     "acc": "0002114888-26-000017",
     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000017/xslF345X06/form4-10072026_041007.xml",
-    "dokument": "xslF345X06/form4-10072026_041007.xml"
+    "dokument": "xslF345X06/form4-10072026_041007.xml",
+    "details": {
+     "insider": "Enguent Jean-Pierre",
+     "rolle": "Vice President, R&DSS",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 35000,
+     "verkauf_usd": 85936
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Ward Peter (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001896009-26-000008",
     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000189600926000008/xslF345X06/form4-10062026_041001.xml",
-    "dokument": "xslF345X06/form4-10062026_041001.xml"
+    "dokument": "xslF345X06/form4-10062026_041001.xml",
+    "details": {
+     "insider": "Ward Peter",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Fergusson David Alexander (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002114937-26-000003",
     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211493726000003/xslF345X06/form4-10062026_081003.xml",
-    "dokument": "xslF345X06/form4-10062026_081003.xml"
+    "dokument": "xslF345X06/form4-10062026_081003.xml",
+    "details": {
+     "insider": "Fergusson David Alexander",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Pellaton Eric Adrien (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002114109-26-000003",
     "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211410926000003/xslF345X06/form4-10062026_081001.xml",
-    "dokument": "xslF345X06/form4-10062026_081001.xml"
+    "dokument": "xslF345X06/form4-10062026_081001.xml",
+    "details": {
+     "insider": "Pellaton Eric Adrien",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  }
