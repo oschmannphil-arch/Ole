@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T19:29:36+00:00",
+ "aktualisiert": "2026-12-16T20:29:42+00:00",
  "eintraege": [
   {
    "datum": "2026-12-16",
@@ -118,16 +118,6 @@
    "geschaetzt": false
   },
   {
-   "datum": "2027-02-28",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: Februar 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
-   "firma_key": "openai",
-   "firma": "OpenAI",
-   "url": "",
-   "geschaetzt": true
-  },
-  {
    "datum": "2027-03-11",
    "art": "Quartalszahlen",
    "titel": "Quartalszahlen (FRVO)",
@@ -214,6 +204,16 @@
    "quelle": "Meldungen",
    "firma_key": "momentive",
    "firma": "Momentive",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: Frühjahr 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "openai",
+   "firma": "OpenAI",
    "url": "",
    "geschaetzt": true
   },
