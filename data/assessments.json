@@ -9171,5 +9171,249 @@
   "veroeffentlicht": "2026-12-15T20:58:16+00:00",
   "bewertet_am": "2026-12-15T22:31:30+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "366edafa25f7260d",
+  "firma": "ClickHouse",
+  "firma_key": "clickhouse",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Goldman Sachs beteiligt sich an dem Datenbank- und Analytics-Unternehmen ClickHouse bei einer Bewertung von 25 Milliarden US-Dollar im Vorfeld eines möglichen Börsengangs im Jahr 2028.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "ClickHouse liefert hochperformante Echtzeit-Datenbankinfrastruktur, die für KI-Anwendungen und große Datenmengen zentral ist. Die hohe Bewertung von 25 Milliarden US-Dollar und das Engagement von Goldman Sachs unterstreichen die starke Marktposition und die klare IPO-Perspektive bis 2028.",
+  "risiken": "Die extrem hohe Bewertung setzt voraus, dass das Umsatzwachstum dauerhaft sehr hoch bleibt. Zudem herrscht im Datenbank- und Cloud-Analytics-Markt starker Wettbewerb durch etablierte Hyperscaler und Konkurrenten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MDB",
+   "DDOG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2028",
+  "bewertung_mrd_usd": 25.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Goldman Sachs Backs $25 Billion ClickHouse Ahead of Potential 2028 IPO - Coinpaper",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaEhISFJDUXZpdGlVVWNGWktUa0ZXbEUzcnFMY3dWb0M3aXdQQ04tMWdPRGMyVmRlVEFCazlDRGJJRWhGSHFJSTF0akI5X19DR0dodXFURXUwOTBUM3JxUEFxZGY4ODlOYzRPYjd4TFZEbUtxbXZvbzdxaEhndlZaWkxidkdnbkNaS1duVnUtbjgwQW1WLTFIb0J6blk5RDQ?oc=5",
+  "veroeffentlicht": "2026-12-15T22:56:24+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "74ecb1515c056f23",
+  "firma": "Irregular",
+  "firma_key": "irregular",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Sicherheitsunternehmen Irregular hat 200 Millionen US-Dollar eingesammelt, um sein Geschäft für KI-Sicherheitstests auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der zunehmenden Verbreitung von KI-Systemen steigt der Bedarf an spezialisierten Sicherheits- und Testlösungen stark an. Eine Finanzierungsrunde über 200 Millionen US-Dollar signalisiert erhebliches Investorenvertrauen und Skalierungspotenzial.",
+  "risiken": "Über die genaue Umsatzbasis, Kundenstruktur und technologische Differenzierung gegenüber etablierten Cybersicherheitsanbietern ist aus der Meldung wenig bekannt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "S"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Irregular raises $200 million to grow its AI security testing business - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNGJzTVZMdldITEE2Vk9YTU04NHRrOFEwMHRGUFUwaXZQam5NSWhjSXl3VkJwWFJLRW85NXVvTWRtV183aUQ2N0tSV3kydkw1TV9mYUIwTnMxM0ZwZWYtY0dxdXd2T2dvWHhkT2Nrb2tSd3h4LU9EY05BVlZxRXBKWjZ0RUV4alk2MlBfR2xZM1RuTEZLaGQxYWJmQUJrWWpwWUdKY09B?oc=5",
+  "veroeffentlicht": "2026-12-15T23:59:06+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1c755fdc8e8300e9",
+  "firma": "Terra Quantum",
+  "firma_key": "terra quantum",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen Terra Quantum verschiebt seinen geplanten US-Börsengang bei einer Bewertung von 3,5 Milliarden US-Dollar auf das Jahr 2027.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Terra Quantum ist im zukunftsträchtigen Bereich Quantencomputing und hybride Quanten-KI-Algorithmen aktiv. Die Verschiebung des US-Listings auf 2027 zeigt jedoch, dass das Unternehmen ein schwierigeres Marktumfeld abwartet.",
+  "risiken": "Die angestrebte Bewertung von 3,5 Milliarden US-Dollar ist für ein Quantencomputing-Unternehmen ambitioniert, und eine weitere Verschlechterung des Kapitalmarktumfelds könnte den Börsengang weiter verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 3.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Terra Quantum Delays $3.5 Billion U.S. Listing to 2027, Says AI Bubble Has Partly Burst - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tUzhIbTNBQlc4TnYzRG5sZVJZWVlRVWhTekVXTUhDMGVVM2lBSXF4TVN3bmtrbU1OajJtSnVKNXVVOEpmMFU1WGtQa085TVRTRjZJeU5OOHBRakN6cFcyaEVCc0FnRS1qa1F5c3dicDAyczlNMkE?oc=5",
+  "veroeffentlicht": "2026-12-15T23:05:00+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4b1eeb9d339c3bfc",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LIS Technologies hat den Preis für seinen Börsengang an der Nasdaq auf 6 US-Dollar je Aktie festgelegt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Mit der Preisfestsetzung für das Nasdaq-Listing ist der Börsengang von LIS Technologies faktisch vollzogen. Das Unternehmen bewegt sich im Bereich Laser-Isotopentrennung, was angesichts des steigenden Energie- und Kernbrennstoffbedarfs strategisch relevant ist.",
+  "risiken": "Die Kommerzialisierung von Laser-Anreicherungstechnologien ist kapitalintensiv und unterliegt strengen regulatorischen Genehmigungsprozessen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies prices IPO at $6 per share on Nasdaq By Investing.com - Investing.com India",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0pQVjk0VkNMaHhDejAxbTZaV0dDZUhOWTlMdHd0c3ZUajRNb3o0VnNral9PeDlaSlEtZUI5WG5QWHpUazA1cURKejlPMWpuRjNFbklqQV82N1hEbDJvSUx4Z3FuamE1dWVQUWtudTAydEg3S0lLNGpyd1puVG9nN25hR25haUp3R2dJSVB0WVpfd0NubWVLVV9XcHlLeVE0QVpRbzJLLVRoUzZqX05laWdDWQ?oc=5",
+  "veroeffentlicht": "2026-12-16T00:27:58+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "cbdfe78c1ac47bc4",
+  "firma": "Freebuff",
+  "firma_key": "freebuff",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Freebuff hat 15 Millionen US-Dollar eingesammelt, um kostenlose, werbefinanzierte KI-Programmierwerkzeuge anzubieten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 1
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Coding-Tools gehören zu den am schnellsten wachsenden Software-Kategorien, und ein werbefinanziertes Modell könnte eine breite Entwicklerbasis ansprechen. Die Finanzierungsrunde von 15 Millionen US-Dollar ermöglicht den weiteren Ausbau des Produkts.",
+  "risiken": "Der Markt für KI-Entwicklerwerkzeuge ist extrem umkämpft, und es ist unklar, ob sich ein werbefinanziertes Modell gegen etablierte Abonnement-Anbieter durchsetzen kann.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GTLB",
+   "TEAM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Freebuff Secures $15M to Fund Free AI Coding Tools With Ads - Dosya Haber",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYnJkZXBFUVM4Z3g1S3lBRHF6ZU1rMWVrSmI1UWdWc09RTkFtdlBkb1RyVGdaZzBOR1BWMUxqQTVWcVI0dUJHcFozSEkwWGVTLTQ3TXJTa2FadllkOWM0aU84c09EeW8xN215ZDFEU2dsaXZ5VUpNUE5FSjMzb21lc2o0Q2Z2OGM5TnRIQ0p1dFRUZFVkdFBfc1gwS2c1R1JncGNn?oc=5",
+  "veroeffentlicht": "2026-12-15T15:44:19+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e1bb0fbf0e0a5ff9",
+  "firma": "Pentagon Drone Dominance Effort",
+  "firma_key": "pentagon drone dominance effort",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das US-Verteidigungsministerium kündigt eine umfassende Ausweitung seiner Initiative zur Drohnen-Dominanz an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 10
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die Ausweitung des Pentagon-Drohnenprogramms signalisiert erhebliche staatliche Investitionen und Beschaffungsaufträge für autonome Systeme und Robotik. Junge Technologieunternehmen in den Bereichen Drohnenhardware, Sensorik und KI-Steuerung erhalten dadurch starken Rückenwind.",
+  "risiken": "Verteidigungsprogramme unterliegen langen Beschaffungszyklen und politischen Budgetentscheidungen des US-Kongresses.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Hegseth Announces Sweeping Expansion of Pentagon’s Drone Dominance Effort - Air & Space Forces Magazine",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMlBKTDBSRUxGclk1YWVLa1VhbXRvbHkxeG5OTlEwckI5YWdrdFlMZmVZZWctdmxnUzJ5a2JJSUhkckEyXzBINWU2ZDF4bnJTc25XY2pLelBMRjhyWUFLSnIwODByN1BtVmNFNFV6Q2VUUVZsMjZmSXVCZlVfbkhnRjgyeUVQdE92ZThBekhUWHJaVEtYX3k3eHh5NWFCcnNZQzhmQlMzcw?oc=5",
+  "veroeffentlicht": "2026-12-16T00:28:33+00:00",
+  "bewertet_am": "2026-12-16T00:31:06+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
