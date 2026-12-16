@@ -9945,5 +9945,209 @@
   "veroeffentlicht": "2026-12-16T02:51:38+00:00",
   "bewertet_am": "2026-12-16T06:30:31+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9e7f210383677ae3",
+  "firma": "QIZ",
+  "firma_key": "qiz",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "QIZ hat laut einem Bericht von Axios 19 Millionen US-Dollar für Post-Quanten-Sicherheit eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Post-Quanten-Kryptografie gewinnt mit den Fortschritten im Quantencomputing stark an Bedeutung für Unternehmen und Behörden. Die Meldung liefert jedoch nur die Rundensumme von 19 Mio. USD ohne Details zu Investoren, Umsatz oder Technologie.",
+  "risiken": "Frühe Entwicklungsphase mit hohem Wettbewerbsdruck durch etablierte Cybersicherheitsanbieter und große Tech-Konzerne. Ein Börsengang liegt noch in weiter Ferne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "LAES"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 19.0,
+  "quelle": "google_news",
+  "titel": "QIZ raises $19 million for post-quantum security, Axios reports - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9tLXUtY29rR29MQU51NV9uSEVocWdvX1lwVWhZWFVfVkFNQzZ0Zktpbkt4Wks2Z0RTdFN4Z1ozTHRUS2Fa?oc=5",
+  "veroeffentlicht": "2026-12-15T21:39:26+00:00",
+  "bewertet_am": "2026-12-16T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e147be9246804b41",
+  "firma": "SEALSQ",
+  "firma_key": "sealsq",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Halbleiter- und Sicherheitsunternehmen SEALSQ hat 150 Millionen US-Dollar eingesammelt, um seine Post-Quanten-Strategie und Übernahmen zu finanzieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "SEALSQ entwickelt sichere Mikrocontroller und Post-Quanten-Chips, die für künftige Sicherheitsstandards in kritischer Infrastruktur benötigt werden. Die frische Kapitalaufnahme von 150 Mio. USD stärkt die Bilanz erheblich für Expansion und Zukäufe.",
+  "risiken": "Hohe Kapitalintensität in der Halbleiterentwicklung sowie starke Konkurrenz durch große Chiphersteller. Die Integration geplanter Übernahmen birgt operative Risiken.",
+  "boersenkuerzel": "LAES",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QUBT",
+   "NXPI"
+  ],
+  "aliase": [
+   "SEALSQ Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "SEALSQ raises $150M to fund post-quantum push and acquisitions - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmJfaXhYay1TX2t6T2hqaXdZYVpIQlFUblRWaGpFU0hRTjFEcXdwZmhhWGxUNkVQSHdpZWZOS0puNjNtOTBkSGYySW1leGVsdGQ0WUFtMklnenZyOW5OZDVIb05JdzUxSlFFbExNSVlJNDg5Z19ZQ1JpemtNd210TmIzSVktSGJoNUNkQ0o2eXpLamx1eWdZcnlDUQ?oc=5",
+  "veroeffentlicht": "2026-12-16T05:46:07+00:00",
+  "bewertet_am": "2026-12-16T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6526c3334a9737e1",
+  "firma": "Discovery Loop",
+  "firma_key": "discovery loop",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das von Jeff Dean gegründete KI-Startup Discovery Loop strebt Berichten zufolge eine Bewertung von 22 Milliarden US-Dollar an.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 10,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit Jeff Dean steht einer der einflussreichsten KI-Pioniere hinter dem Unternehmen, was Top-Talente und Kapital anzieht. Eine angestrebte Bewertung von 22 Mrd. USD signalisiert enorme Erwartungen an die zugrundeliegende KI-Technologie.",
+  "risiken": "Extrem hohe Bewertungsziele bereits in einer frühen Phase bergen erhebliches Rückschlagpotenzial, falls die Kommerzialisierung länger dauert. Details zu Produkten und Umsätzen sind aus der Meldung nicht ersichtlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 22.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jeff Dean's Discovery Loop reportedly targets a $22 billion valuation - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2NXVFRldEhPVDNwdmxsbzVScWRzMkM1eUtGT1ZfMHp3OWZtU0tIVWU1aXNvR2VTRXlPa1l3dG9ZWjY0NTFucmh1VEY3elF1NDlQUTQ1VzJ2S01mdU1ScmNkWjN5WGZfUWRma3J4ek5QUmZ4Q295b2ZjUzlZVThpMW9zano0R0RLLWlWczRHVWVjZw?oc=5",
+  "veroeffentlicht": "2026-12-16T08:24:14+00:00",
+  "bewertet_am": "2026-12-16T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "64babb838274e3ec",
+  "firma": "Irregular",
+  "firma_key": "irregular",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das auf KI-Sicherheitstests spezialisierte Unternehmen Irregular hat 200 Millionen US-Dollar bei einer Bewertung von 1,5 Milliarden US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Sicherheitstests für KI-Modelle und -Systeme werden mit der zunehmenden Verbreitung generativer KI zu einer unverzichtbaren Infrastruktur-Komponente. Die große Finanzierungsrunde über 200 Mio. USD und der Unicorn-Status unterstreichen die hohe Nachfrage.",
+  "risiken": "Der Markt für KI-Sicherheit ist noch jung und zieht viele neue Wettbewerber sowie etablierte Cloud-Anbieter an. Angaben zu konkreten Umsätzen fehlen in der Kurzmeldung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "S",
+   "DDOG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.5,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "AI Security Testing: Irregular Raises $200 Million at $1.5 Billion Valuation - Electronics Media",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1EejZ2OEx1bFJtVzd6bzREQzBta05JWG1NQkFWenpmdjVlakdqaXFUQk9Db2ttMGotQTkwSlpUb2lscjNja1ZaMl9BanlrZmp6RnNRbm5GV3VDVEIta3cwd3hTZkgtYW9Nb0llQkpSRnltRUE?oc=5",
+  "veroeffentlicht": "2026-12-16T06:15:14+00:00",
+  "bewertet_am": "2026-12-16T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "78b7a55ea3f7da72",
+  "firma": "nGrid",
+  "firma_key": "ngrid",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "nGrid hat 14 Millionen US-Dollar eingesammelt, um ein virtuelles Kraftwerk (Virtual Power Plant) aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Virtuelle Kraftwerke sind ein zentraler Baustein für die Netzstabilität angesichts steigender Stromnachfrage durch Rechenzentren und erneuerbare Energien. Die 14-Mio.-USD-Runde ermöglicht den weiteren Aufbau der Infrastruktur.",
+  "risiken": "Stark regulierter Energiemarkt mit langen Verkaufszyklen bei Versorgern. Zudem ist das Unternehmen noch klein, sodass ein Börsengang in den nächsten drei Jahren unsicher ist.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "STEM",
+   "FLNC",
+   "ENPH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 14.0,
+  "quelle": "google_news",
+  "titel": "nGrid Raises $14 Million to Build Virtual Power Plant - Israel Defense",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NTHpPWkwtY2J4U1VFWG9GaUtGdnVIQ3FHdEs2bk5aVUJqLVQ1QXlZSG5BbGZsOWtfdHVCRUlJT1dHYzZJOHlYeDhLMjFwZVJlUXRDMTBaN0k?oc=5",
+  "veroeffentlicht": "2026-12-16T08:00:20+00:00",
+  "bewertet_am": "2026-12-16T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

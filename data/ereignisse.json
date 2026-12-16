@@ -4204,5 +4204,317 @@
     "signal": ""
    }
   ]
+ },
+ "sealsq": {
+  "cik": 1951222,
+  "abgerufen_am": "2026-12-16T08:29:31+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Enguent Jean-Pierre (Vice President, R&DSS), 30.000 Aktien für 99.777 $",
+    "acc": "0002114888-26-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000023/xslF345X06/form4-12142026_041207.xml",
+    "dokument": "xslF345X06/form4-12142026_041207.xml",
+    "details": {
+     "insider": "Enguent Jean-Pierre",
+     "rolle": "Vice President, R&DSS",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 30000,
+     "verkauf_usd": 99777
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Fergusson David Alexander (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002114937-26-000009",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211493726000009/xslF345X06/form4-12092026_041228.xml",
+    "dokument": "xslF345X06/form4-12092026_041228.xml",
+    "details": {
+     "insider": "Fergusson David Alexander",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Ward Peter (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001896009-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000189600926000012/xslF345X06/form4-12092026_041226.xml",
+    "dokument": "xslF345X06/form4-12092026_041226.xml",
+    "details": {
+     "insider": "Ward Peter",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Pellaton Eric Adrien (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002114109-26-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211410926000007/xslF345X06/form4-12092026_041223.xml",
+    "dokument": "xslF345X06/form4-12092026_041223.xml",
+    "details": {
+     "insider": "Pellaton Eric Adrien",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Dolan Cristina (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001911593-26-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000191159326000007/xslF345X06/form4-12092026_041220.xml",
+    "dokument": "xslF345X06/form4-12092026_041220.xml",
+    "details": {
+     "insider": "Dolan Cristina",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Dolan Cristina (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001911593-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000191159326000005/xslF345X06/form4-12042026_101232.xml",
+    "dokument": "xslF345X06/form4-12042026_101232.xml",
+    "details": {
+     "insider": "Dolan Cristina",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Pellaton Eric Adrien (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002114109-26-000005",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211410926000005/xslF345X06/form4-12042026_101234.xml",
+    "dokument": "xslF345X06/form4-12042026_101234.xml",
+    "details": {
+     "insider": "Pellaton Eric Adrien",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Buonanno Franck Jean (Vice-President, Global Sales) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002115431-26-000013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211543126000013/xslF345X06/form4-12032026_101239.xml",
+    "dokument": "xslF345X06/form4-12032026_101239.xml",
+    "details": {
+     "insider": "Buonanno Franck Jean",
+     "rolle": "Vice-President, Global Sales",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Enguent Jean-Pierre (Vice President, R&DSS) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002114888-26-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000021/xslF345X06/form4-12032026_091222.xml",
+    "dokument": "xslF345X06/form4-12032026_091222.xml",
+    "details": {
+     "insider": "Enguent Jean-Pierre",
+     "rolle": "Vice President, R&DSS",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Verjus Nathalie Claude Odile (Company Secretary) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002111395-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211139526000008/xslF345X06/form4-11192026_101158.xml",
+    "dokument": "xslF345X06/form4-11192026_101158.xml",
+    "details": {
+     "insider": "Verjus Nathalie Claude Odile",
+     "rolle": "Company Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Buonanno Franck Jean (Vice-President, Global Sales) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002115431-26-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211543126000011/xslF345X06/form4-11192026_051101.xml",
+    "dokument": "xslF345X06/form4-11192026_051101.xml",
+    "details": {
+     "insider": "Buonanno Franck Jean",
+     "rolle": "Vice-President, Global Sales",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Feuardent Moreira Andreas (Chief Innovation Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002115483-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211548326000012/xslF345X06/form4-11182026_041113.xml",
+    "dokument": "xslF345X06/form4-11182026_041113.xml",
+    "details": {
+     "insider": "Feuardent Moreira Andreas",
+     "rolle": "Chief Innovation Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: O'Hara John Charles (Chief Financial Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002110281-26-000031",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211028126000031/xslF345X06/form4-11182026_041110.xml",
+    "dokument": "xslF345X06/form4-11182026_041110.xml",
+    "details": {
+     "insider": "O'Hara John Charles",
+     "rolle": "Chief Financial Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Moreira Carlos (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001801038-26-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000180103826000019/xslF345X06/form4-11172026_091103.xml",
+    "dokument": "xslF345X06/form4-11172026_091103.xml",
+    "details": {
+     "insider": "Moreira Carlos",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Enguent Jean-Pierre (Vice President, R&DSS), 35.000 Aktien für 48.328 $",
+    "acc": "0002114888-26-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000019/xslF345X06/form4-11032026_101105.xml",
+    "dokument": "xslF345X06/form4-11032026_101105.xml",
+    "details": {
+     "insider": "Enguent Jean-Pierre",
+     "rolle": "Vice President, R&DSS",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 35000,
+     "verkauf_usd": 48328
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002114888-26-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211488826000017/xslF345X06/form4-10072026_041007.xml",
+    "dokument": "xslF345X06/form4-10072026_041007.xml"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001896009-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000189600926000008/xslF345X06/form4-10062026_041001.xml",
+    "dokument": "xslF345X06/form4-10062026_041001.xml"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002114937-26-000003",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211493726000003/xslF345X06/form4-10062026_081003.xml",
+    "dokument": "xslF345X06/form4-10062026_081003.xml"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002114109-26-000003",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000211410926000003/xslF345X06/form4-10062026_081001.xml",
+    "dokument": "xslF345X06/form4-10062026_081001.xml"
+   }
+  ]
  }
 }
