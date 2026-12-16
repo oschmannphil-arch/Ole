@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-16T07:29:41+00:00",
+ "aktualisiert": "2026-12-16T08:29:31+00:00",
  "eintraege": [
   {
    "datum": "2027-01-28",
@@ -103,6 +103,16 @@
    "firma_key": "x energy",
    "firma": "X-energy",
    "url": "https://finance.yahoo.com/quote/XE",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-03-22",
+   "art": "Quartalszahlen",
+   "titel": "Quartalszahlen (LAES)",
+   "quelle": "Yahoo Finance",
+   "firma_key": "sealsq",
+   "firma": "SEALSQ",
+   "url": "https://finance.yahoo.com/quote/LAES",
    "geschaetzt": false
   },
   {
@@ -218,6 +228,10 @@
   "LPTH": {
    "datum": "2027-02-11",
    "abgerufen_am": "2026-12-15T22:29:39+00:00"
+  },
+  "LAES": {
+   "datum": "2027-03-22",
+   "abgerufen_am": "2026-12-16T08:29:31+00:00"
   }
  },
  "behoerden": {
