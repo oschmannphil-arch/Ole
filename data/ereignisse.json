@@ -4603,5 +4603,413 @@
     "dokument": "ex107.htm"
    }
   ]
+ },
+ "fervo energy": {
+  "cik": 1853868,
+  "abgerufen_am": "2026-12-16T18:29:35+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001628280-26-079475",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026079475/frvo-20261216.htm",
+    "dokument": "frvo-20261216.htm"
+   },
+   {
+    "datum": "2026-12-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Norbeck Jack Hunter (Chief Technology Officer), 191.000 Aktien für 2,4 Mio, $",
+    "acc": "0001628280-26-077740",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026077740/xslF345X06/wk-form4_1796680850.xml",
+    "dokument": "xslF345X06/wk-form4_1796680850.xml",
+    "details": {
+     "insider": "Norbeck Jack Hunter",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 191000,
+     "verkauf_usd": 2432616
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Latimer Timothy Michael (CHIEF EXECUTIVE OFFICER, Aufsichtsrat), 314.897 Aktien für 3,6 Mio, $",
+    "acc": "0001493152-26-055307",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000149315226055307/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Latimer Timothy Michael",
+     "rolle": "CHIEF EXECUTIVE OFFICER, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 314897,
+     "verkauf_usd": 3645154
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001628280-26-072482",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026072482/frvo-20260930.htm",
+    "dokument": "frvo-20260930.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001628280-26-071911",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026071911/frvo-20261109.htm",
+    "dokument": "frvo-20261109.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Latimer Timothy Michael (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-050001",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000149315226050001/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Latimer Timothy Michael",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Latimer Timothy Michael (Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-049664",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000149315226049664/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Latimer Timothy Michael",
+     "rolle": "Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Torres Gustavo Jr. (Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-049131",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000149315226049131/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Torres Gustavo Jr.",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001011438-26-000617",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000101143826000617/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-10-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Jewett Sarah Allison (Chief Operating Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-048153",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000149315226048153/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Jewett Sarah Allison",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-01",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001628280-26-064103",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/frvo-20261001.htm",
+    "dokument": "frvo-20261001.htm"
+   }
+  ]
+ },
+ "forge nano": {
+  "cik": 2101833,
+  "abgerufen_am": "2026-12-16T18:29:35+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Smith Shane (Pres. of Forge Battery, Inc.), 81.580 Aktien für 250.647 $",
+    "acc": "0000950142-26-003161",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226003161/xslF345X06/es260859973_4-smiths.xml",
+    "dokument": "xslF345X06/es260859973_4-smiths.xml",
+    "details": {
+     "insider": "Smith Shane",
+     "rolle": "Pres. of Forge Battery, Inc.",
+     "kauf_stueck": 81580,
+     "kauf_usd": 250647,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Lichty Paul Robert (Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %), 9.200 Aktien für 24.012 $",
+    "acc": "0000950142-26-003143",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226003143/xslF345X06/es260859055_4-lichty.xml",
+    "dokument": "xslF345X06/es260859055_4-lichty.xml",
+    "details": {
+     "insider": "Lichty Paul Robert",
+     "rolle": "Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 9200,
+     "kauf_usd": 24012,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001104659-26-130613",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926130613/tmb-20260930xs1.htm",
+    "dokument": "tmb-20260930xs1.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001104659-26-127077",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926127077/tmb-20260930x10q.htm",
+    "dokument": "tmb-20260930x10q.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Kauf/Verkauf abgeschlossen, Aktien ohne Registrierung verkauft",
+    "acc": "0001104659-26-124550",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926124550/tm2629273d1_8k.htm",
+    "dokument": "tm2629273d1_8k.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0000950142-26-002954",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002954/eh260851461_8k.htm",
+    "dokument": "eh260851461_8k.htm"
+   },
+   {
+    "datum": "2026-10-29",
+    "form": "SCHEDULE 13D",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, aktiv (13D)",
+    "acc": "0000950142-26-002899",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002899/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13D_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-10-27",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Kauf/Verkauf abgeschlossen, Börsen-Hinweis (Delisting-Risiko), Aktien ohne Registrierung verkauft, Kontrollwechsel, Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung",
+    "acc": "0001104659-26-119178",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926119178/tm2628316d1_8k.htm",
+    "dokument": "tm2628316d1_8k.htm"
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Zimmermann Curtis J. (Chief Legal Counsel) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002861",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002861/xslF345X06/es260847771_4-zimmermann.xml",
+    "dokument": "xslF345X06/es260847771_4-zimmermann.xml",
+    "details": {
+     "insider": "Zimmermann Curtis J.",
+     "rolle": "Chief Legal Counsel",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Smith Shane (Pres. of Forge Battery, Inc.) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002860",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002860/xslF345X06/es260847770_4-smiths.xml",
+    "dokument": "xslF345X06/es260847770_4-smiths.xml",
+    "details": {
+     "insider": "Smith Shane",
+     "rolle": "Pres. of Forge Battery, Inc.",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Smith Jimmy D. (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002859",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002859/xslF345X06/es260847769_4-smithj.xml",
+    "dokument": "xslF345X06/es260847769_4-smithj.xml",
+    "details": {
+     "insider": "Smith Jimmy D.",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: PITTS MILLICENT W (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002858",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002858/xslF345X06/es260847768_4-pitts.xml",
+    "dokument": "xslF345X06/es260847768_4-pitts.xml",
+    "details": {
+     "insider": "PITTS MILLICENT W",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Lichty Paul Robert (Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002857",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002857/xslF345X06/es260847767_4-lichty.xml",
+    "dokument": "xslF345X06/es260847767_4-lichty.xml",
+    "details": {
+     "insider": "Lichty Paul Robert",
+     "rolle": "Chief Executive Officer, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Landen Ben (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002856",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002856/xslF345X06/es260847766_4-landen.xml",
+    "dokument": "xslF345X06/es260847766_4-landen.xml",
+    "details": {
+     "insider": "Landen Ben",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Kleinberg Michael A. (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000950142-26-002855",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002855/xslF345X06/es260847763_4-kleinberg.xml",
+    "dokument": "xslF345X06/es260847763_4-kleinberg.xml",
+    "details": {
+     "insider": "Kleinberg Michael A.",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0000950142-26-002854",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000095014226002854/xslF345X06/es260847762_4-goggins.xml",
+    "dokument": "xslF345X06/es260847762_4-goggins.xml"
+   },
+   {
+    "datum": "2026-10-21",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001104659-26-117880",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926117880/tm2628070d1_8k.htm",
+    "dokument": "tm2628070d1_8k.htm"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft",
+    "acc": "0001104659-26-115500",
+    "url": "https://www.sec.gov/Archives/edgar/data/2101833/000110465926115500/tm2627487d1_8k.htm",
+    "dokument": "tm2627487d1_8k.htm"
+   }
+  ]
  }
 }

@@ -10930,5 +10930,301 @@
   "veroeffentlicht": "2026-12-16T15:20:25+00:00",
   "bewertet_am": "2026-12-16T17:30:30+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a3bb252f93690088",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Anthropic ist an der Nasdaq unter dem Kürzel ANT an die Börse gegangen, nachdem der Börsengang am 20. November abgeschlossen wurde.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 6
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Anthropic gehört zu den führenden Entwicklern von Basis-KI-Modellen (Claude) und hat mit dem Nasdaq-Debüt einen der bedeutendsten Tech-Börsengänge vollzogen. Die enge Verzahnung mit großen Chip-Partnern unterstreicht die zentrale Rolle in der KI-Wertschöpfungskette.",
+  "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training sowie intensiver Wettbewerb durch OpenAI, Google und Open-Source-Modelle. Zudem bestehen regulatorische Risiken im KI-Sektor.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "A $26 Billion Placement Puts Five Chip Names Inside the Claude Developer's Nasdaq Debut",
+  "url": "https://www.prnewswire.com/news-releases/a-26-billion-placement-puts-five-chip-names-inside-the-claude-developers-nasdaq-debut-302969657.html",
+  "veroeffentlicht": "2026-12-16T18:14:00+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e5a84e4587c4349c",
+  "firma": "Fervo Energy",
+  "firma_key": "fervo energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das US-Energieministerium hat Fervo Energy eine bedingte Darlehenszusage über bis zu 4,3 Milliarden US-Dollar für das Geothermie-Projekt Cape Expansion in Utah (1 Gigawatt) erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "hoch",
+  "begruendung": "Die Zusage über 4,3 Mrd. USD durch das Energieministerium ist ein massiver Vertrauensbeweis für die Enhanced-Geothermal-Technologie von Fervo Energy. Grundlastfähige, saubere Energie wird durch den steigenden Strombedarf von Rechenzentren stark nachgefragt.",
+  "risiken": "Es handelt sich zunächst um eine bedingte Darlehenszusage (conditional loan commitment), die noch finale Prüfungen erfordert. Großprojekte im Geothermiebereich bergen zudem geologische und Bauzeit-Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ORA",
+   "CEG",
+   "VST",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "behoerden_news",
+  "titel": "Energy Department Announces $4.3 Billion Loan to Fervo Energy for the World’s Largest Enhanced Geothermal Project",
+  "url": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
+  "veroeffentlicht": "2026-12-16T14:02:29+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0e71e893dfa70c2b",
+  "firma": "Cyera",
+  "firma_key": "cyera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das israelische Startup Cyera hat eine Finanzierungsrunde über 1 Milliarde US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Einzelrunde von 1 Milliarde US-Dollar steigt Cyera in die Liga der höchstbewerteten Cybersicherheits- und KI-Datensicherheitsfirmen auf. Die Absicherung von Unternehmensdaten für KI-Anwendungen ist ein stark wachsender Markt.",
+  "risiken": "Hoher Wettbewerbsdruck durch etablierte Cloud-Sicherheitsanbieter und Hyperscaler. Die hohe Kapitalaufnahme erhöht zudem den Druck, langfristig profitabel zu wachsen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "ZS",
+   "S"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1000.0,
+  "quelle": "google_news",
+  "titel": "Cyera joins Wiz and Vast Data in exclusive club of Israeli startups to raise $1 billion in a single round - www.calcalistech.com",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Zc2VCSHB0M09KeXUxWDhfTWk2MXBJWHFBTmlXNTgzeWd3TUl1enU5bTZfdGtRX1lDNHZCLVdzM1Nhd2dJNEk4eUlzb2RCMlNmdm5PZklDeXpSSzl3WWZlMUxSNXNlcmx6?oc=5",
+  "veroeffentlicht": "2026-12-16T18:17:00+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "28d2dd98e118555a",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI erwägt Berichten zufolge, seinen Börsenzulassungsantrag (IPO-Filing) bis Ende Februar öffentlich zu machen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 6
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Als führender Entwickler von generativer KI wäre ein Börsengang von OpenAI ein prägendes Ereignis für den gesamten Technologiesektor. Die gemeldeten Pläne zur Veröffentlichung des Filings bis Ende Februar deuten auf konkrete Vorbereitungen hin.",
+  "risiken": "Es handelt sich bislang um Medienberichte über interne Erwägungen, nicht um eine offizielle Ankündigung. Komplexe Unternehmensstrukturen, hohe Verluste und regulatorische Fragen könnten den Zeitplan verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA",
+   "ANT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Februar 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI reportedly weighs making its IPO filing public by late February - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRU5GMHNlYW51N3J5TF9XSi1XdjhENHlXZGx6NmJ2c3Y0NkhENXN4VlphT3l4Wk9nZTRIZHE3NVJQOE5PUms4UGRwWF9BZ2NIeTB2VzlZVWo5R2FlUFJiUmozTUZ0MWdoM1A4SEx0TzVFaHhYM1JROUpLcENER3VHN0lfSFpRY0xlMk1JQmllaDhLa3RxUUE?oc=5",
+  "veroeffentlicht": "2026-12-16T18:04:19+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fe6d919fd6817f50",
+  "firma": "Forge Nano",
+  "firma_key": "forge nano",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Forge Nano plant einen Börsengang über einen SPAC-Zusammenschluss mit Archimedes II (NASDAQ: ATII) bei einer Bewertung von 1,6 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Forge Nano entwickelt Nanobeschichtungstechnologien (Atomic Layer Deposition), die unter anderem die Leistung und Lebensdauer von Batterien verbessern. Der geplante SPAC-Deal mit 1,6 Mrd. USD Bewertung bringt das Unternehmen an die Nasdaq.",
+  "risiken": "SPAC-Transaktionen unterliegen häufig hohen Rückgabequoten der Aktionäre und starken Kursschwankungen nach Vollzug. Der kommerzielle Hochlauf in der Batteriefertigung ist kapitalintensiv.",
+  "boersenkuerzel": "NANO",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "SLDP",
+   "ALB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Forge Nano, Archimedes II (NASDAQ: ATII) plan $1.6B SPAC deal - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjJXVUJ2NzZjMnNfUV9qQXA5OFhUa3RKVkszSjJ5NVNwUHoxSUpRN3lvREVkMDd0dWZ6dkhJZkNFZEQwaUV5bHJIM0llUTRjN0xTazJBdW1LYXdPRnJfbkRBc0VEbFJFOHE0SGRReWk4UXFvX1JmMTZMNVQ3T2p3NlAySlFjREl1NUtCSGw2VldQUGtzN1ZNbTctbTJBcFFPLTVVX1E2RUhkaHJJS3dGYzVUWVBGYWFnMDJHVUlRNkw3dw?oc=5",
+  "veroeffentlicht": "2026-12-16T09:44:29+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 65,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "e1115b5e7f253a43",
+  "firma": "Folio Photonics",
+  "firma_key": "folio photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Folio Photonics hat 16 Millionen US-Dollar eingesammelt, um Engpässe bei der Datenspeicherung für KI-Anwendungen zu beheben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Das explodierende Datenvolumen durch KI-Training und -Inferenz schafft großen Bedarf an effizienteren Speicherlösungen in Rechenzentren. Die Finanzierungsrunde von 16 Mio. USD ermöglicht die Weiterentwicklung der optischen Speichertechnologie.",
+  "risiken": "Die Technologie muss sich gegen etablierte Speicheranbieter (HDD, SSD, Tape) in Großrechenzentren durchsetzen. Mit 16 Mio. USD befindet sich das Unternehmen noch in einer früheren Wachstumsphase.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "STX",
+   "WDC",
+   "MU",
+   "PSTG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck - Morningstar",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNkNwamhRTVlNTXYzMjdPMFZpTkVEOGVmMkVMbEpiSDE3RGNhZm5sNzhZenlnRHRFemx5MGJWMlBJLTJzUTdDRy1jcUVIV3hQLUFidUU2b0VJNGZkX092R2k1TVBMbF9ZX0FsbDN2R21rOXJRMHZrSkRqR2oyNEo2QnJVYWRyaktxQ3hHejlPcEpXcVcwTVJzSGRRSGN1MnptaTVkWjFvSm1XMFJMNDRKMVBYRGNMOTFzSGxqNW40eVBzNTQ?oc=5",
+  "veroeffentlicht": "2026-12-16T15:00:00+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5f5cd167dda00345",
+  "firma": "Overland AI",
+  "firma_key": "overland",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Overland AI hat bei der US-Börsenaufsicht SEC ein Formular D über eine abgeschlossene Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Die SEC-Einreichung bestätigt frisches Kapital für Overland AI im Bereich autonomer Systeme und Robotik. Konkrete Angaben zur Höhe der Runde oder zu Investoren liegen in der Meldung jedoch nicht vor.",
+  "risiken": "Wenig öffentliche Details zur genauen Finanzierungssumme, Bewertung und Umsatzentwicklung. Autonome Bodenrobotik erfordert hohe Entwicklungsbudgets und lange Zulassungszyklen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "SYM",
+   "ISRG"
+  ],
+  "aliase": [
+   "OVERLAND AI INC."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): OVERLAND AI INC.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2001954/000200195426000006/0002001954-26-000006-index.htm",
+  "veroeffentlicht": "2026-12-16T18:09:17+00:00",
+  "bewertet_am": "2026-12-16T18:34:04+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
