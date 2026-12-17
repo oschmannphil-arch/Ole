@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-17T19:29:43+00:00",
- "ende": "2026-12-17T19:31:30+00:00",
+ "letzter_lauf": "2026-12-17T20:29:34+00:00",
+ "ende": "2026-12-17T20:33:28+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 72,
- "uebersprungen": 19,
- "verarbeitet": 0,
- "offen": 72,
- "neue_bewertungen": 0,
+ "neue_meldungen": 103,
+ "uebersprungen": 18,
+ "verarbeitet": 103,
+ "offen": 0,
+ "neue_bewertungen": 13,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 9,
+   "gemini-4-hydrogen": 10,
    "gemini-3.5-flash-lite": 9
   },
   "limits": {
@@ -28,12 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "72 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 58,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 24.0,
+  "ohne_analyse": [
+   "crux"
+  ],
+  "aelteste_analyse_stunden": 25.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 13,
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 1,
   "kuerzel": 17
  },
  "termine": {
@@ -75,7 +77,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -93,7 +95,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 362,
+   "anzahl": 370,
    "fehler": ""
   },
   {
@@ -105,7 +107,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -117,7 +119,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 8,
    "fehler": ""
   },
   {
