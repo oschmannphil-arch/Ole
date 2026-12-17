@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-17T02:29:51+00:00",
- "ende": "2026-12-17T02:31:08+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 16,
- "uebersprungen": 8,
- "verarbeitet": 0,
- "offen": 16,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-17T03:29:39+00:00",
+ "ende": "2026-12-17T03:30:55+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 24,
+ "uebersprungen": 3,
+ "verarbeitet": 24,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 20,
-   "gemini-3.5-flash-lite": 15
+   "gemini-4-hydrogen": 21,
+   "gemini-3.5-flash-lite": 16
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -29,17 +27,20 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 55,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.0,
+  "firmen_mit_analyse_pflicht": 57,
+  "ohne_analyse": [
+   "databricks",
+   "xeonova"
+  ],
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -121,7 +122,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 10,
    "fehler": ""
   },
   {

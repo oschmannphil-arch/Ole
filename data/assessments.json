@@ -11929,5 +11929,255 @@
   "veroeffentlicht": "2026-12-16T06:56:36+00:00",
   "bewertet_am": "2026-12-17T00:31:22+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d964a23a4857cc2e",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI plant Berichten zufolge einen Börsengang im kommenden Frühjahr.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 90,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist der globale Marktführer im Bereich generative KI mit enormer Marktdurchdringung. Medienberichte über einen geplanten Börsengang im Frühjahr verdichten sich. Die Finanzkennzahlen sind stark, allerdings stehen enormen Einnahmen auch gigantische Rechenzentrumskosten gegenüber.",
+  "risiken": "Hoher Kapitalbedarf, starker Wettbewerb durch Google und Anthropic sowie regulatorische Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "AMZN"
+  ],
+  "aliase": [
+   "OpenAI Inc."
+  ],
+  "ipo_zeitraum": "Frühjahr 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Reportedly Plans IPO in Spring Next Yr - AAstocks",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdGVRXzRhY0dPSk5rX2ZvM1VnVkY3TlpVTWNnMUp4NTJkd2h2dHVqN3hkMzlfeFN5a2hHTC03emhxQmV2UXpKVjFuYzN6SDJhS1pXWXRRLU9ENEpCWGF4X2xoYzhPbTRyVG12YXZGQnZfU3RLT1VFWndqQnZBQ1lVNDBCVHlwOWVqY3QxV0RFSU03RGhQdUJJMnJCTGl4XzF6a3c?oc=5",
+  "veroeffentlicht": "2026-12-17T00:57:00+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3a5206aaeffe2d7d",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "QphoX hat eine Serie-A-Finanzierungsrunde über 25 Millionen Euro eingeworben, um Quantencomputer zu vernetzen und zu skalieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "QphoX liefert entscheidende Hardware zur Skalierung und Vernetzung von Quantencomputern mittels Mikrowellen-Optik-Konvertern. Die Serie-A-Runde ist erfolgreich abgeschlossen. Das Unternehmen besetzt eine technologische Nische mit hohem Wertschöpfungspotenzial.",
+  "risiken": "Frühe Phase der Kommerzialisierung von Quantentechnologien, hoher Forschungsaufwand.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "IBM"
+  ],
+  "aliase": [
+   "QphoX B.V."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 27.0,
+  "quelle": "google_news",
+  "titel": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers - The Quantum Insider",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQXJfcUM3X1k3MlpIWnZURTF3NlBiWmVyMzZXT3J0YUxHY3R3ZlRJN2xGdXpIdEkxeHBKSkVZZGM4dUhEVkc5MTFGSVg0UWJ0Vl9oS182LTdWT1RJMVJsbjQ1NUFMT25MOTNLaDBNVmpIWTBjX2tnMWdXUG5SQnhUUGRMOWhFTUp2QVpITlBCbURRMHZaSzRjZTRJeFJPU3IxSFFibnNkX3RaMHA2M3YxSkhJcWFBVVp5?oc=5",
+  "veroeffentlicht": "2026-12-16T13:18:55+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1a133295e9f2e91e",
+  "firma": "Databricks",
+  "firma_key": "databricks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Databricks erreicht nach einer von TPG angeführten 4-Milliarden-Dollar-Finanzierungsrunde eine Bewertung von 236 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 4
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Databricks ist ein Gigant im Bereich Daten- und KI-Infrastruktur. Die extrem hohe Bewertung von 236 Milliarden Dollar unterstreicht die fundamentale Bedeutung der Plattform für Unternehmens-KI. Ein späterer Börsengang gilt als hochwahrscheinlich.",
+  "risiken": "Sehr hohe Bewertung setzt anhaltendes, aggressives Wachstum voraus; starker Konkurrenzdruck durch Snowflake und Hyperscaler.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Databricks Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 236.0,
+  "finanzierung_mio_usd": 4000.0,
+  "quelle": "google_news",
+  "titel": "Databricks Hits $236B Valuation After $4B TPG-Led Round - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbnAwRExwenFwSTZ6Z1FNLXgzeXJiY2Z3a3czc3A5bUJyWk5WXzFQaUlqVkxFSWJHTXl2VkJSeEF1VEZ1LXNneGxrMExQLTI4OE9GQm1tTlMtQnQzTDRKVFRIVGR6c1RwaUdwU081LUp2cjhJaFhOeVIxN0c5ZlRCRE9PQzlQcHhk?oc=5",
+  "veroeffentlicht": "2026-12-17T03:16:59+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a6772f2f05c63a37",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence (Pi) hat eine Finanzierungsrunde über 1,5 Milliarden US-Dollar bei einer Bewertung von 20,6 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 10,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen entwickelt universelle KI-Grundlagenmodelle für Robotik und physische Aufgaben. Die Kombination aus hochkarätigem Team und enormem Kapitalzufluss macht das Startup zu einem Schlüsselakteur an der Schnittstelle von KI und Robotik.",
+  "risiken": "Hohe Verbrennungsrate, hardwarenahe Softwareentwicklung ist komplex und kapitalintensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM",
+   "TSLA"
+  ],
+  "aliase": [
+   "Pi",
+   "Physical Intelligence Pi"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence Pi 1: $1.5B Round, $20.6B Value - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa0Q1VEVER1pfZ2RJdWY1aWU1Y1FDUUpZd3Flam13b1dRVmdHVUlFZ0F1aVliajZmbjBLMkxDVWY3NXdCSnJwd1NJcXRQaHFhMDVENklfbHlBTnExTGMzZWFPMDJic0JleEFSM3lYalRlemRFTGZZUTJFYXQtOFJ2bkxoa2RETUhSVnc2NF9QZHJ0QS0wNThiUHpzbGw?oc=5",
+  "veroeffentlicht": "2026-12-17T03:21:59+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0e481753a4ca4870",
+  "firma": "Xeonova",
+  "firma_key": "xeonova",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das chinesische Startup Xeonova hat in einer Serie-A-Runde 149 Millionen US-Dollar für die Entwicklung von Kernfusionstechnologie eingeworben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 10,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Kernfusion gilt als der heilige Gral der zukünftigen Energieversorgung für energieintensive KI-Rechenzentren. Mit 149 Millionen US-Dollar in der Serie A ist Xeonova stark finanziert, operiert jedoch in einem technologisch extrem anspruchsvollen Bereich.",
+  "risiken": "Technologisches Risiko der Fusionsreaktoren, lange Entwicklungszeiten bis zur kommerziellen Marktreife.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "NSSC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 149.0,
+  "quelle": "google_news",
+  "titel": "China's Xeonova raises $149M Series A for fusion push - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjZKaHQ1dzRNY00taU80bHR0VFFCLWxySGVGWnRfMEJ4SndudklFbDBJQ3V4Qk9taGFmaTJLZjIyTFlwRWM1Y09XbEotRWExMVNZVWFEWW0wNkpaZHAwRVVBVjRWWEc1NW9WMXN3UFJNZjFqNjB4YnZyZlVPMTlMS0hPMzBJWUk2ODh3Zzdtaw?oc=5",
+  "veroeffentlicht": "2026-12-17T01:45:31+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "cd6e69e158b49829",
+  "firma": "MemStera",
+  "firma_key": "memstera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MemStera hat 2,5 Millionen Euro eingeworben, um den Speicherengpass von KI durch photonische Speichertechnologie zu bekämpfen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Photonischer Speicher adressiert einen der kritischsten Flaschenhälse moderner KI-Hardware (Speicherbandbreite und Energieeffizienz). Die Technologie bietet einen starken Burggraben, auch wenn sich das Unternehmen in einer frühen Phase befindet.",
+  "risiken": "Sehr frühe Phase (Seed/Frühphasenfinanzierung), Skalierung der Halbleiterfertigung ist extrem teuer.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "MRVL",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.7,
+  "quelle": "google_news",
+  "titel": "MemStera raises €2.5M to tackle AI’s memory bottleneck with photonic memory - Tech.eu",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGZNakZiOWZoeDl6N1d2a182TFp2ZjQ3dTVENXZaVlZkWGxGeTIyeWJ6VzA4VmpfWVRvWm11WENzX20waGdWOXNKWGJ0bTBZLXBYNkVYZ3N6c1M5LXA4c1NHa2ZRZHhRRUtENTgxeUpaZDN3bldCX0wxelhDbzZPYl83SUNwQ08wTXdzU3BUMXpuM2J6TzYtRlNxT2ZXbjhYdDAzaDRn?oc=5",
+  "veroeffentlicht": "2026-12-16T12:31:33+00:00",
+  "bewertet_am": "2026-12-17T03:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
