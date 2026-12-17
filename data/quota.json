@@ -1,15 +1,19 @@
 {
  "tag": "2026-12-17",
  "anfragen": {
-  "gemini-4-hydrogen": 5,
-  "gemini-3.5-flash-lite": 5
+  "gemini-4-hydrogen": 6,
+  "gemini-3.5-flash-lite": 8
  },
  "limits": {
   "gemini-4-hydrogen": 20
  },
- "gesperrt": {},
+ "gesperrt": {
+  "google-suche": "2026-12-17T13:31+00:00"
+ },
  "nachholen": {
   "analyse": false,
-  "bewertung": true
- }
+  "bewertung": false
+ },
+ "bewertung_fehler": 0,
+ "analyse_pause": {}
 }
