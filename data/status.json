@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-17T04:29:41+00:00",
- "ende": "2026-12-17T04:31:10+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 8,
- "uebersprungen": 5,
- "verarbeitet": 8,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2026-12-17T05:29:38+00:00",
+ "ende": "2026-12-17T05:30:41+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 10,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 57,
@@ -40,7 +36,7 @@
    "databricks",
    "xeonova"
   ],
-  "aelteste_analyse_stunden": 22.0,
+  "aelteste_analyse_stunden": 23.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -60,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 12,
+  "fehler": "",
+  "abgerufen": 2,
   "kuerzel": 17
  },
  "termine": {
@@ -98,7 +94,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 388,
+   "anzahl": 389,
    "fehler": ""
   },
   {
@@ -110,7 +106,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
