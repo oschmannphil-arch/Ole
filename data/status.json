@@ -1,26 +1,20 @@
 {
- "letzter_lauf": "2026-12-17T14:29:39+00:00",
- "ende": "2026-12-17T14:30:59+00:00",
+ "letzter_lauf": "2026-12-17T15:29:41+00:00",
+ "ende": "2026-12-17T15:33:06+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 41,
- "uebersprungen": 23,
- "verarbeitet": 0,
- "offen": 41,
- "neue_bewertungen": 0,
+ "neue_meldungen": 61,
+ "uebersprungen": 21,
+ "verarbeitet": 61,
+ "offen": 0,
+ "neue_bewertungen": 15,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
+   "gemini-4-hydrogen": 8,
    "gemini-3.5-flash-lite": 9
   },
   "limits": {
@@ -29,17 +23,17 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 60,
+  "firmen_mit_analyse_pflicht": 59,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -51,21 +45,21 @@
    "anzahl": 7927
   },
   "nasdaq": {
-   "ok": true,
-   "fehler": "",
-   "anzahl": 50
+   "ok": false,
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+   "anzahl": 0
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 13,
   "kuerzel": 17
  },
  "termine": {
@@ -132,9 +126,9 @@
   },
   {
    "name": "nasdaq_ipo",
-   "ok": true,
+   "ok": false,
    "anzahl": 0,
-   "fehler": ""
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
   }
  ]
 }

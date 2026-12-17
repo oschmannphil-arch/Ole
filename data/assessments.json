@@ -12595,5 +12595,613 @@
   "veroeffentlicht": "2026-12-15T11:00:00+00:00",
   "bewertet_am": "2026-12-17T12:31:43+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "931e6ae5bf53431a",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI könnte laut Medienberichten bereits im Februar seinen Börsenzulassungsantrag (IPO Filing) öffentlich machen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist eines der weltweit führenden KI-Unternehmen mit enormem Markteinfluss und starker technologischer Basis. Ein Börsengang im Jahr 2027 wäre eines der bedeutendsten Tech-Ereignisse, allerdings handelt es sich bislang um einen Medienbericht ohne offizielle Bestätigung.",
+  "risiken": "Hoher Kapitalbedarf für Rechenleistung, intensiver Wettbewerb durch andere KI-Labore sowie regulatorische und rechtliche Herausforderungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Could Make Its IPO Filing Public as Soon as February - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMUlaNkZVM3gxSFo0YVMzMFFTbnQtcHVzTXJYSDgwd0J3czBKSTV3RzM3T256SmZDdEcyZS0yN19ETk1YWjdpWnFlSUtEbmdFdTZyblpUck8zLVlOTk5qdERXQktlVVFxd1VPMnJ1a3YtbWlTTnpCRjdYRjh2Mll4TDhFNXZGTU1JaFhZN3loMlZIVzNzWkYzQUE1aw?oc=5",
+  "veroeffentlicht": "2026-12-17T12:32:39+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e187c2003c61a426",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das Startup für Laser-Urananreicherung LIS Technologies hat den Ausgabepreis für seinen Börsengang auf 6 US-Dollar festgelegt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Preisfestsetzung des IPOs deutet auf einen unmittelbar bevorstehenden Handelsstart hin. Die Nachfrage nach heimischer Urananreicherung in den USA wächst durch den Ausbau von Kernenergie für Rechenzentren stark.",
+  "risiken": "Technologische Skalierungsrisiken bei der Laseranreicherung sowie strenge nukleare Genehmigungs- und Regulierungsprozesse.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "UEC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "noch 2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Laser uranium enrichment startup LIS Technologies prices IPO at $6 - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFRXc19QNFNPaHUtOXoyMFlSUjV6dVk0VnZuUmRkRU5IcW9pUzV3SUZKSVhBVXdZWllUVUdOT3NncmhJYmlDX0xHczh6dl83dXhaRUJyLXVKOUNXZGlMd0xmMTJqNU1CbDVMNVl3Y3B5XzF4SFdzeDhNNTVjc3hCTTNSanZzVTZ6Rm5jUVdIMA?oc=5",
+  "veroeffentlicht": "2026-12-17T15:14:57+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 95,
+  "status_quelle": "nasdaq_ipo_kalender",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "be8e28f348be9a7e",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence, ein Startup für KI-Steuerungsmodelle für reale Roboter, hat eine Finanzierungsrunde über 1,5 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die enorme Finanzierungsrunde von 1,5 Milliarden US-Dollar unterstreicht das große Investorenvertrauen in universelle KI-Modelle für Robotik. Das Unternehmen positioniert sich als zentraler Software-Lieferant für physische KI.",
+  "risiken": "Lange Entwicklungszyklen in der Robotik, hohe Kapitalverbrennung und unklare kurzfristige Kommerzialisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "TSLA",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B - SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5",
+  "veroeffentlicht": "2026-12-16T23:42:00+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "34ea3db961e5d25b",
+  "firma": "Goodfire",
+  "firma_key": "goodfire",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Goodfire hat eine Series-C-Finanzierungsrunde über 200 Millionen US-Dollar eingesammelt, um Lösungen für die Interpretierbarkeit von KI-Modellen zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "KI-Interpretierbarkeit und -Sicherheit werden mit zunehmender Verbreitung komplexer Modelle zu einem kritischen Infrastrukturthema. Eine Series C über 200 Millionen US-Dollar signalisiert erhebliche Reife und starkes Investoreninteresse.",
+  "risiken": "Abhängigkeit von der Akzeptanz durch große KI-Modellentwickler sowie möglicher Wettbewerb durch interne Forschungsteams der Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "DDOG",
+   "CRWD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Goodfire Raises $200M Series C to Solve AI Interpretability - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1VhcEcyMjl3dkNOb2txRDQwX0h4SkM4aFFEbEJMNnRjbTZ1bXZLaS1qREo2X2ZRa1Z6N01yM0x0YmlJYlpNYlIxVjd3UnlIRWNmeW5Mb1BqRXVUaU5lTG5QcEVDWlN1cWU0ODVlendKYmR3eXF0aVpaSEt1YXhlWnEyT0ZUOTA?oc=5",
+  "veroeffentlicht": "2026-12-15T17:32:05+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e0de54011c48c492",
+  "firma": "Orca Computing",
+  "firma_key": "orca computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen Orca Computing hat 32 Millionen britische Pfund in einer Series-B-Runde eingesammelt und einen neuen CTO ernannt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Orca Computing entwickelt photonische Quantencomputer, die bei Raumtemperatur arbeiten und sich in bestehende Rechenzentren integrieren lassen. Die Series-B-Finanzierung stärkt die Weiterentwicklung und Kommerzialisierung.",
+  "risiken": "Hoher technologischer Wettbewerb im Quantencomputing und lange Zeiträume bis zur breiten wirtschaftlichen Nutzbarkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Quantum firm Orca Computing raises £32m in Series B round, appoints new CTO - Data Center Dynamics",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNDJSVFdaRk93bTNvaFJqemdfdktIR2UzTzdEQ29wck9sRjVxZ1ExeFJhT2wteTBGLWE5QVdNaDVzMG9jMEZCZVRrbU1jQUNaLWEwMnJVV3NJcVZlakhqMWg1Z0FJaGpHR1ZGanJNSmFaWHdHSmZtZzNHUVhTOGNvNkdoRTBWQXQwZWFKMzRpWFJIeTRNaVk2NHZmTnNlc3lwc2piVFJUVG9xQ1EyeXk3MTVSNER4SHA4?oc=5",
+  "veroeffentlicht": "2026-12-17T12:43:55+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ef76272cb87c1196",
+  "firma": "UK KI-Infrastruktur als Sicherheitsausgabe",
+  "firma_key": "uk ki infrastruktur als sicherheitsausgabe",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der britische Premierminister Burnham erklärte, dass Investitionen in KI-Infrastruktur künftig als Ausgaben für die nationale Sicherheit gewertet werden könnten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Einstufung von KI-Infrastruktur als nationale Sicherheitsausgabe würde erhebliche staatliche Budgets und regulatorische Erleichterungen für Rechenzentren und Energieversorgung in Großbritannien freisetzen.",
+  "risiken": "Es handelt sich zunächst um eine politische Absichtserklärung, deren konkrete gesetzliche und budgetäre Umsetzung noch aussteht.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "UK PM Burnham says AI infrastructure could count as national security spending - Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHpDdzdUR09NTmt6TzNoQWcxaUtRTTl4NTEyRUZPb1V6QU9mOHdCRVVLaW5zWlRIZEVMVFFjSlpSMjNQQk14Y2pXcG8tVFZfU3R1ME9LLXBBNlJ0ZEQ4QTBlMHFjT3o4Nkt3amkzbkYydzJGUEdLOWk5aWxfWU1EZTk4M2g0dEMwN3NN?oc=5",
+  "veroeffentlicht": "2026-12-17T12:33:32+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b178628d7aba84c9",
+  "firma": "Space-Eyes",
+  "firma_key": "space eyes",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Space-Eyes hat eine Wandelanleihen-Brückenfinanzierung über 19,4 Millionen US-Dollar gesichert, um seinen SPAC-Börsengang abzuschließen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Die gesicherte Brückenfinanzierung deutet darauf hin, dass der geplante SPAC-Zusammenschluss unmittelbar vor dem Abschluss steht.",
+  "risiken": "SPAC-Deals unterliegen häufig hohen Rückgabequoten der Aktionäre und anschließender Kursvolatilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PL",
+   "BKSY",
+   "SPIR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 19.4,
+  "quelle": "google_news",
+  "titel": "Space-Eyes lines up $19.4M convertible bridge to close its SPAC deal - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTmJaSTBhd1RweC1mZmJsamZiLUtBXzZFcUtFc3lqSVprZEpSNEJmeDVnNGZxMENlbWlPYXhPM1JQWEl2amxPS21uV2FPSFloWktRWU5idzhKZHphaEhmTWtSaHo2bXFiVXd5ZU9Ua012d1d0R1NuTkhzZWR0RjNKbDQ1YmZPUV83MTFYQ29KTjMwRWRQcXlBYVBJTmFhN3N2cmlF?oc=5",
+  "veroeffentlicht": "2026-12-17T13:17:08+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ef0c033f6384804f",
+  "firma": "Kira",
+  "firma_key": "kira",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das von Andrew Ng geleitete Unternehmen Kira hat 35 Millionen US-Dollar in einer Series-B-Runde für seine KI-Schulplattform eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Mit Andrew Ng als Chairman verfügt Kira über ein prominentes Führungsteam im KI-Bereich. Die Series B über 35 Millionen US-Dollar ermöglicht den weiteren Ausbau im Bildungssektor.",
+  "risiken": "Starker Wettbewerb im EdTech-Markt und langsame Beschaffungszyklen öffentlicher Bildungseinrichtungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DUOL",
+   "COUR",
+   "CHGG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 35.0,
+  "quelle": "google_news",
+  "titel": "Andrew Ng-chaired Kira raises $35M Series B for its AI school platform - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRXYzdmdXVkppN3ppV0NoOWNBVXdzcHZoVXJxaGtocjlOOGhHdktKMS1PMGFzXzRXb1pHdl82azBlb3E1b0pXQ2N0V1NjdDJOTDdOUF9RbnV0c0hVSlhETlZaaFFMWlZOb0twd2twMml0T2diQzJIdUl4bV8xZG5sZXU3MnpER2NnWkpYeG9iX2VzWlZT?oc=5",
+  "veroeffentlicht": "2026-12-17T14:48:45+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d0a1031b077184b2",
+  "firma": "SANGRIX",
+  "firma_key": "sangrix",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SANGRIX hat Aktienverkaufsvereinbarungen über 36,36 Millionen US-Dollar unterzeichnet, um den Ausbau von KI-Infrastruktur zu finanzieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Finanzierung über 36,36 Millionen US-Dollar fließt direkt in den Aufbau von KI-Infrastruktur, einem stark wachsenden Marktsegment.",
+  "risiken": "Wenig öffentlich bekannte Details zur Technologie, Kundenbasis und Rentabilität von SANGRIX.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NBIS",
+   "APLD",
+   "IREN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 36.36,
+  "quelle": "google_news",
+  "titel": "SANGRIX signs US$36.36 million share-sale agreements to fund AI infrastructure - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN2pNczlybzNSVW9MUE1mclpPQnEzb1U3aWxUclVCMFFNOS1JSTRTbXBDZGxBNHhMNXpIMURBQVZxNDNiMUZ3aUtha0QyRmRYaWFpWHlzV1VuU0FGOXRpa1JuLWhHd29XbEZfcjhOaWlDcVY1dGlobVdNQ3J6djZwWVZZWVhYSlJWcjc1SzBnOXFEdEt2NW1Sdkx6dDRDWktCMDhHTHRvUjBjM0c3Tk53MVl3?oc=5",
+  "veroeffentlicht": "2026-12-17T14:37:53+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d741510e5e1f4ce1",
+  "firma": "E-On",
+  "firma_key": "e on",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der 1-Billion-Won-Fonds von Stic Investments hat das Rechenzentrumsunternehmen E-On als erstes Investment ausgewählt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Auswahl als erstes Ziel eines großen südkoreanischen Infrastrukturfonds unterstreicht die strategische Bedeutung von Rechenzentrumskapazitäten in Asien.",
+  "risiken": "Genaue Investitionssumme und Wachstumspläne von E-On sind in der Meldung nicht näher beziffert.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "GDS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Stic Investments' 1 Trillion Won Fund Picks Data Center Firm E-On as First Deal - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU05fZFNwVnp3Zm83SmRRbDE3alVaa2I4emJRM0o5YnBETGVMTl9MUzNiQ1VNNTVvbFVsNEVQd3NWaElUS1A4Y0Z3LTEtY2w4TzdNcWdlNHpueUtlLXgzRWJpZ1hFVi1tR3lZNjItVU9oU0V2ZmZrUDNLcUVVSmZJYTRta1NJSEdpU1Vtd05HNl95aG5iZDNTYW1lUkNGQW0zbHc?oc=5",
+  "veroeffentlicht": "2026-12-17T06:06:59+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3cd4e877c1838d61",
+  "firma": "Freebuff",
+  "firma_key": "freebuff",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Freebuff hat 15 Millionen US-Dollar in einer Series-A-Runde eingesammelt, um kostenlose, werbefinanzierte KI-Programmierwerkzeuge anzubieten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Coding-Tools verzeichnen starkes Wachstum, und ein werbefinanziertes Modell könnte neue Nutzergruppen erschließen.",
+  "risiken": "Extrem hoher Wettbewerb durch etablierte Anbieter wie GitHub Copilot oder Cursor sowie fragliche Monetarisierbarkeit über Werbung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GTLB",
+   "TEAM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Freebuff Raises $15 Million To Offer Free AI Coding Tools Through Advertising - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnVKSmNtdW5oSC11aEVnVFRvZVZlVFltQW44YjZXWWs2V2Y3ZDU4dUVobC1tNF9IY19SOGlqZ25ndk55U1NNYy1GV3NRRXN4UGJXUDd0NVNxNzBlVVdNb2h4bk9WQTNMbXRQWkF0ZEVwU3pfWHRhYnhjRGZZWlNWZ0RicGxYcXRzX0VKcmNSdWtBZkRYeWhVVGRHMHRudjkzYnRkVDA4SkY1cTh0dnZ0RWVLM2Y3b01VSDJ4dndVc01TR1l4Z1dpbV96VFVhUUFm?oc=5",
+  "veroeffentlicht": "2026-12-17T06:15:24+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1b2de843699fe729",
+  "firma": "Solid",
+  "firma_key": "solid",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Startup für Geschäftsautomatisierung Solid hat 6 Millionen US-Dollar für die Entwicklung autonomer KI-Agenten eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Autonome KI-Agenten für Unternehmensprozesse sind ein stark wachsender Trend, allerdings befindet sich Solid mit 6 Millionen US-Dollar noch in einer frühen Phase.",
+  "risiken": "Sehr frühe Unternehmensphase und starker Wettbewerb im Bereich Enterprise-KI-Agenten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRM",
+   "NOW",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 6.0,
+  "quelle": "google_news",
+  "titel": "Business automation startup Solid raises $6M for autonomous AI agents - SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMGVFNEpfQXVneW9qanpVRDVBdVBFR1UzdnFRTHZ6M0ptNU9DWjVORVpYSWgzZ1JCQ1dqcDdIMGZlSDB3V3lFX1Z2Q1BxWXlUazhzRXR2Nm1haHJTME1PSlcwMkJyaENKTk5sSWlpaHRVTHF5TXlYRUw2YUY0ZGs4bnF2SVAxcjFhTGY1YWktdm9TSVQzRzlGVF9MeWRsOFVVVFpXNUJZQ0o?oc=5",
+  "veroeffentlicht": "2026-12-17T12:00:00+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "720a6c78560fb3f3",
+  "firma": "Rapidflare",
+  "firma_key": "rapidflare",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Rapidflare hat eine Seed-Finanzierungsrunde über 5,7 Millionen US-Dollar abgeschlossen, um KI-Agenten in der Elektronikbranche auszubauen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Spezialisierte KI-Agenten für die Elektronik- und Halbleiterindustrie adressieren eine attraktive Nische.",
+  "risiken": "Sehr frühes Seed-Stadium mit entsprechend hohem Ausführungsrisiko.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNPS",
+   "CDNS",
+   "ANSS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 5.7,
+  "quelle": "google_news",
+  "titel": "Rapidflare Raises $5.7M Seed to Expand AI Agents in Electronics - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFVKWTFXMkJTMmxGTFZOQ1pkNjhJdGs0ZE5CeU5JcTMwaVJqckI0MjFrZTNvWml4bmV6SG9YcnNxWThVcTV2ZXM4dklKV3MwY0hsblQxNGxkaGNQY25OaVNvejhQSWlKRFdEQ3o1TU1wUzFFc055cHN1TWthcnJXYmgxa3BiSjZrdVhKWA?oc=5",
+  "veroeffentlicht": "2026-12-15T20:02:08+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "07d003b8e4e49dfb",
+  "firma": "Fieldstone Bio",
+  "firma_key": "fieldstone bio",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Fieldstone Bio hat einen SBIR-Vertrag des US-Verteidigungsministeriums zur Entwicklung von Biosensoren für die Erkennung chemischer Bedrohungen erhalten.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Ein SBIR-Auftrag des US-Verteidigungsministeriums validiert die Sensortechnologie und eröffnet Zugang zu staatlichen Verteidigungsbudgets.",
+  "risiken": "SBIR-Verträge sind meist kleinvolumige Forschungsaufträge ohne Garantie auf spätere Großserienaufträge.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "TMO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Fieldstone Bio Awarded Defense SBIR to Develop Biosensors for Chemical Threat Detection - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcWYtaWVXTGREenFwMVQ2WEphSzE2LUJLODByZWxHd3pqVGRTTU5JQVlZYklabk9JMkJRZGZrRk5XVmpGLUc0U3ZyVktqMEdGQ3l2X3dtc1pEQ1VtSjNTdWJkYTNzUUswZ0xqbGpaallnZTdKeFJFVTNYVjBJdDhQUWhpemZkbTMzU2ZVamdVOGU5c1RFWUFkWkIzQ2c?oc=5",
+  "veroeffentlicht": "2026-12-16T14:00:00+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a2b375eeae30bd17",
+  "firma": "Nowcasting.ai",
+  "firma_key": "nowcasting",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Nowcasting.ai hat laut SEC-Formular D eine Finanzierungsrunde gemeldet.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Einreichung eines Formulars D belegt eine erfolgte Kapitalaufnahme, es liegen jedoch keine weiteren Details zu Volumen, Investoren oder Geschäftsmodell vor.",
+  "risiken": "Fehlende Informationen zu Umsatz, Technologievorsprung und Marktposition.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Nowcasting.ai Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2075652/000207565226000001/0002075652-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-17T13:31:29+00:00",
+  "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
