@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-17T01:29:41+00:00",
- "ende": "2026-12-17T01:30:54+00:00",
+ "letzter_lauf": "2026-12-17T01:53:39+00:00",
+ "ende": "2026-12-17T01:54:37+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 12,
+ "neue_meldungen": 14,
+ "uebersprungen": 3,
  "verarbeitet": 0,
- "offen": 7,
+ "offen": 14,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -20,9 +20,7 @@
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-17T01:31+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -30,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 55,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "aelteste_analyse_stunden": 19.4,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 0,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 4,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -93,7 +91,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 381,
+   "anzahl": 386,
    "fehler": ""
   },
   {
@@ -105,7 +103,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 39,
+   "anzahl": 38,
    "fehler": ""
   },
   {
@@ -117,7 +115,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": ""
   },
   {
