@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-17T20:29:34+00:00",
- "ende": "2026-12-17T20:33:28+00:00",
+ "letzter_lauf": "2026-12-17T20:42:57+00:00",
+ "ende": "2026-12-17T20:46:52+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 103,
- "uebersprungen": 18,
- "verarbeitet": 103,
+ "neue_meldungen": 1,
+ "uebersprungen": 11,
+ "verarbeitet": 1,
  "offen": 0,
- "neue_bewertungen": 13,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
@@ -14,7 +14,7 @@
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
+   "gemini-4-hydrogen": 11,
    "gemini-3.5-flash-lite": 9
   },
   "limits": {
@@ -35,7 +35,7 @@
   "ohne_analyse": [
    "crux"
   ],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 25.2,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -62,8 +62,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 1,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -77,7 +77,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 13,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -95,7 +95,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 370,
+   "anzahl": 360,
    "fehler": ""
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 38,
    "fehler": ""
   },
   {
