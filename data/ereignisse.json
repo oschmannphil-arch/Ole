@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1528,7 +1528,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1993,7 +1993,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2053,7 +2053,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2149,7 +2149,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -2182,7 +2182,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2305,7 +2305,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2353,7 +2353,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3034,8 +3034,26 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: BLITZER MICHAEL (Aufsichtsrat), 600.000 Aktien für 2,8 Mio, $",
+    "acc": "0001458423-26-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000145842326000014/xslF345X06/wk-form4_1797505660.xml",
+    "dokument": "xslF345X06/wk-form4_1797505660.xml",
+    "details": {
+     "insider": "BLITZER MICHAEL",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 600000,
+     "kauf_usd": 2796000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": "kauf"
+   },
    {
     "datum": "2026-12-14",
     "form": "8-K",
@@ -3292,8 +3310,17 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Kauf/Verkauf abgeschlossen, Kontrollwechsel, Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung, Mitteilung an Investoren",
+    "acc": "0001437749-26-040069",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040069/djt20261215_8k.htm",
+    "dokument": "djt20261215_8k.htm"
+   },
    {
     "datum": "2026-12-14",
     "form": "8-K",
@@ -3460,7 +3487,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3529,7 +3556,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3778,7 +3805,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4117,7 +4144,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4465,7 +4492,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-20",
@@ -4507,7 +4534,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -4684,7 +4711,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-17T08:29:31+00:00",
+  "abgerufen_am": "2026-12-17T11:29:52+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
