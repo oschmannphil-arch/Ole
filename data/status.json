@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-17T21:29:49+00:00",
- "ende": "2026-12-17T21:31:02+00:00",
+ "letzter_lauf": "2026-12-17T22:29:44+00:00",
+ "ende": "2026-12-17T22:36:42+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 42,
- "uebersprungen": 21,
- "verarbeitet": 0,
- "offen": 42,
- "neue_bewertungen": 0,
+ "neue_meldungen": 55,
+ "uebersprungen": 20,
+ "verarbeitet": 55,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
+   "gemini-4-hydrogen": 12,
    "gemini-3.5-flash-lite": 9
   },
   "limits": {
@@ -28,15 +28,48 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "42 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 58,
   "ohne_analyse": [
    "crux"
   ],
-  "aelteste_analyse_stunden": 26.0,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 27.0,
+  "analysen_veraltet": [
+   "amca",
+   "anax power",
+   "anduril",
+   "atom computing",
+   "auterion",
+   "carnegie robotics",
+   "coreweave",
+   "cyera",
+   "d fend",
+   "deepseek",
+   "discovery loop",
+   "exa",
+   "fervo energy",
+   "giga energy",
+   "globalfoundries",
+   "group14",
+   "hermeus",
+   "intel",
+   "iqm",
+   "langchain",
+   "marlowe",
+   "oracle",
+   "perplexity",
+   "plaid",
+   "psiquantum",
+   "qphox",
+   "rebellions",
+   "rolls royce",
+   "spacex",
+   "tsmc arizona",
+   "zap energy",
+   "zutacore"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [
@@ -57,14 +90,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 20
+  "abgerufen": 19,
+  "firmen": 19
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 17
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
+  "abgerufen": 13,
+  "kuerzel": 16
  },
  "termine": {
   "ok": true,
@@ -95,7 +128,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 369,
+   "anzahl": 356,
    "fehler": ""
   },
   {
@@ -107,7 +140,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 38,
    "fehler": ""
   },
   {
