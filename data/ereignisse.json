@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1528,7 +1528,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1993,7 +1993,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2053,7 +2053,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2149,7 +2149,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -2182,7 +2182,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2305,7 +2305,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2353,7 +2353,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3034,8 +3034,26 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Steele William Robert Jr (Chief Financial Officer), 5.000 Aktien für 22.000 $",
+    "acc": "0002060188-26-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000206018826000011/xslF345X06/wk-form4_1797516992.xml",
+    "dokument": "xslF345X06/wk-form4_1797516992.xml",
+    "details": {
+     "insider": "Steele William Robert Jr",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 5000,
+     "kauf_usd": 22000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-17",
     "form": "4",
@@ -3310,7 +3328,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -3487,7 +3505,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3556,7 +3574,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3805,7 +3823,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4144,8 +4162,17 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001213900-26-130325",
+    "url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130325/ea0315689-424b5_sealsq.htm",
+    "dokument": "ea0315689-424b5_sealsq.htm"
+   },
    {
     "datum": "2026-12-14",
     "form": "4",
@@ -4492,8 +4519,17 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "424B4",
+    "art": "ipo",
+    "titel": "Börsengang: endgültiger Prospekt, Preis festgelegt (424B4)",
+    "acc": "0001493152-26-057152",
+    "url": "https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm",
+    "dokument": "form424b4.htm"
+   },
    {
     "datum": "2026-11-20",
     "form": "S-1/A",
@@ -4534,7 +4570,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -4711,7 +4747,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-17T11:29:52+00:00",
+  "abgerufen_am": "2026-12-17T15:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
