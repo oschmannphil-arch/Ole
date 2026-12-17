@@ -12640,7 +12640,7 @@
   "item_id": "e187c2003c61a426",
   "firma": "LIS Technologies",
   "firma_key": "lis",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -12655,11 +12655,11 @@
    "staat": 7
   },
   "score": 71,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 95,
   "sicherheit": "mittel",
   "begruendung": "Die Preisfestsetzung des IPOs deutet auf einen unmittelbar bevorstehenden Handelsstart hin. Die Nachfrage nach heimischer Urananreicherung in den USA wächst durch den Ausbau von Kernenergie für Rechenzentren stark.",
   "risiken": "Technologische Skalierungsrisiken bei der Laseranreicherung sowie strenge nukleare Genehmigungs- und Regulierungsprozesse.",
-  "boersenkuerzel": "LIST",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "LEU",
    "CCJ",
@@ -12674,11 +12674,7 @@
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeFRXc19QNFNPaHUtOXoyMFlSUjV6dVk0VnZuUmRkRU5IcW9pUzV3SUZKSVhBVXdZWllUVUdOT3NncmhJYmlDX0xHczh6dl83dXhaRUJyLXVKOUNXZGlMd0xmMTJqNU1CbDVMNVl3Y3B5XzF4SFdzeDhNNTVjc3hCTTNSanZzVTZ6Rm5jUVdIMA?oc=5",
   "veroeffentlicht": "2026-12-17T15:14:57+00:00",
   "bewertet_am": "2026-12-17T15:32:51+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 95,
-  "status_quelle": "nasdaq_ipo_kalender",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "be8e28f348be9a7e",
@@ -13202,6 +13198,248 @@
   "url": "https://www.sec.gov/Archives/edgar/data/2075652/000207565226000001/0002075652-26-000001-index.htm",
   "veroeffentlicht": "2026-12-17T13:31:29+00:00",
   "bewertet_am": "2026-12-17T15:32:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1751a73ec2dbc900",
+  "firma": "TAE Technologies",
+  "firma_key": "tae",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Trump Media hat die Fusion mit dem Kernfusionsentwickler TAE Technologies abgeschlossen. TAE Technologies hat zuvor bereits Fördermittel des US-Energieministeriums erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Durch den Zusammenschluss mit der börsennotierten Trump Media erhält TAE Technologies direkten Zugang zum Kapitalmarkt. Kernfusion gilt als potenzieller Gamechanger für die Energieversorgung von Rechenzentren und Industrie, auch wenn die Kommerzialisierung noch Jahre dauert.",
+  "risiken": "Die Kernfusionstechnologie ist noch nicht kommerziell erprobt und erfordert extrem hohe Kapitalinvestitionen bis zur Marktreife. Zudem birgt die enge politische Verflechtung erhebliche Reputations- und Regulierungsrisiken.",
+  "boersenkuerzel": "DJT",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "bluesky",
+  "titel": "@zacheverson.com: New: Trump Media closed its merger with TAE Technologies yesterday. \n\nNow the president's company owns a nuclear-fusion ",
+  "url": "https://bsky.app/profile/zacheverson.com/post/3n4uv2pss52ns",
+  "veroeffentlicht": "2026-12-17T16:19:26+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "433d072ce74edc75",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Medienberichten zufolge plant OpenAI einen Börsengang für das Frühjahr 2027.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "OpenAI ist das führende Unternehmen im Bereich generativer KI und würde bei einem Börsengang eine enorme wirtschaftliche Bedeutung entfalten. Da es sich lediglich um einen Medienbericht ohne offizielle Bestätigung handelt, bleibt der genaue Zeitplan unsicher.",
+  "risiken": "Hohe Verluste durch enorme Rechenzentrums- und Trainingskosten sowie zunehmender Wettbewerb durch andere KI-Anbieter. Zudem könnten rechtliche und regulatorische Hürden einen Börsengang verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Frühjahr 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Reportedly Plans IPO in Spring Next Yr - AAstocks",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZVFyX1A5LVdETk5FWGlqaHp0Y1AzWHRnX2RNT3NGdDJ6OUxmOFhaVjRFbTdGb19ER2tybEJsTUFEcU92R2c1cFBEZVpMTnIxVDBJTUNtbXJrdFNFZWFJU0o2TkZXMDB0YU1vdS1QQ1FNR2UyZkFZeXFDclI3eUF5dkVVcEg?oc=5",
+  "veroeffentlicht": "2026-12-17T00:57:00+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3b609cdca9f1f7d4",
+  "firma": "Quantum Logic",
+  "firma_key": "quantum logic",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Quantum Logic hat eine Finanzierungsrunde über 1,1 Millionen Euro abgeschlossen, um Chips mit geringerer Wärmeentwicklung und weniger Verkabelung zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 10,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Reduzierung von Verkabelung und Wärmeentwicklung ist ein zentrales technisches Problem bei der Skalierung von Quantencomputern. Die Finanzierungsrunde ist jedoch noch sehr klein und befindet sich in einem frühen Stadium.",
+  "risiken": "Sehr frühes Entwicklungsstadium mit hohem technologischem Risiko. Bis zu einer möglichen Kommerzialisierung oder einem Börsengang sind noch viele weitere Finanzierungsrunden nötig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1.2,
+  "quelle": "google_news",
+  "titel": "Cool chips, fewer cables: Quantum Logic lands €1.1M - IO+",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE94T1N4YkxsMFBlMDVyNnFCdzlwZ1RtMzh0TlFtbWo2TURRVTNmckF6NUhzU3Jra0Nmc01Bczdpem9ReEZyV2dKcGpQOVpSNEhsNjZ1WnhUWFR3cDk5NG9QTUhaaTJDbnJ1ZWxyOUt1cFQ0R2EwQXVPZGl3bnNuSTQ?oc=5",
+  "veroeffentlicht": "2026-12-17T14:16:24+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "153dfa91022aee06",
+  "firma": "Converge",
+  "firma_key": "converge",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Converge hat eine Series-B-Finanzierungsrunde über 25 Millionen US-Dollar aufgenommen, um seine KI-gestützten Cyber-Risikomodelle auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit einer Series-B-Runde über 25 Millionen US-Dollar zeigt Converge solides Wachstum im Bereich KI-gestützter Cybersicherheit und Risikobewertung. Der Bedarf an automatisierten Sicherheitslösungen wächst stetig.",
+  "risiken": "Starker Wettbewerb im Markt für Cybersicherheit und KI-Risikomodelle durch etablierte Großkonzerne. Ein Börsengang innerhalb von drei Jahren ist angesichts der Rundengröße noch ungewiss.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "S"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 25.0,
+  "quelle": "google_news",
+  "titel": "Converge Raises $25M Series B to Expand AI Cyber Risk Models - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnlORWl6T3c3aU9ZLUZqTENjMjZWMDR6OUhvb0FUSVpqTHNrZkNCUEJkWXMzQlpZRUtDU21ya1BXWV90dkhBcnZDT1V2U1dPUThaVkhJQU5VR3ZCSC14ajFJU0p6VWIyMGstdV83UGFmSjNzUXo2V2NaNWZ2UENseEFOS0RONTN6?oc=5",
+  "veroeffentlicht": "2026-12-15T20:44:01+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2397b3e2d4a9696b",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LIS Technologies hat die Preisfestsetzung für seinen Börsengang (IPO) bekannt gegeben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Durch die Preisfestsetzung ist der Börsengang unmittelbar vollzogen. LIS Technologies ist im Bereich der Laser-Isotopentrennung tätig, was für die Urananreicherung und damit die Kernenergieversorgung von Rechenzentren strategisch relevant ist.",
+  "risiken": "Strenge regulatorische Anforderungen in der Nuklear- und Laserbranche sowie hoher Kapitalbedarf für den kommerziellen Ausbau.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Announces Pricing of its Initial Public Offering - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYXRnbnVEMVhoZzAwaHlLTDlZQUx4bEFJcHZyQUxxRXUyUXIyRUx4MGw0ZFhCV00tTDZiejF3S2VQNE00MjJ3Mm9qUEgwVk5FMFYwUGI5SFQ4Zm5tNDJySjhjYjlvc2I1UDVEdEhhNURJamg3LUFrS1VwZkdGcF84WDVKRWY1QTdFN282MmF3bDMza3FaV0M3dmp5QWhxcmpGN0V5TTFkaTBrRmM?oc=5",
+  "veroeffentlicht": "2026-12-16T00:20:00+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "873ba3c17c5fead6",
+  "firma": "humanizetech.ai",
+  "firma_key": "humanizetech",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Enterprise-KI-Startup humanizetech.ai hat eine Finanzierungsrunde über 25 Crore Rupien (ca. 3 Millionen US-Dollar) unter Führung des IAN Alpha Fund erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 10,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Investition ermöglicht den weiteren Ausbau der Unternehmens-KI-Lösungen in einem wachsenden Markt. Aufgrund der geringen Rundengröße handelt es sich jedoch um ein sehr frühes Stadium.",
+  "risiken": "Sehr früher Reifegrad des Unternehmens und intensiver Wettbewerb im Bereich Enterprise-KI.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "PLTR",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 3.0,
+  "quelle": "google_news",
+  "titel": "IAN Alpha Fund Leads Rs 25 Crore Investment in Enterprise AI Startup humanizetech.ai - SiliconIndia",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcmFPdTF5ZHhGNzVNeDl3OFZNS29aT0s4cE1zNExQRF8tYmZCa2JOVHBod1JjMUM2ZDAzZDZ5OFYtWm5mLTRlSng1dUhmRzBqMHZyTjd2M3JwWTAxM1V0QzZldFBFRjhNTmlIQjlac2dJakV1Ul8yblpQZHgtWnMteTZIQ3p6alR5ZTNfUEFvQ3pId2J0ZnQtcno3d1AtQUNHSC1Ebksta25BM1JMcVlCSUwtVTY2ckgwT09Vek5pTTVrVHpXZ01LZjhOM1ZyeHcyX2w0dWtTNk9qdHVXaXY2UkFhVzdFOEE?oc=5",
+  "veroeffentlicht": "2026-12-16T02:54:24+00:00",
+  "bewertet_am": "2026-12-17T16:34:54+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]

@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-17T15:59:14+00:00",
- "ende": "2026-12-17T16:00:42+00:00",
+ "letzter_lauf": "2026-12-17T16:29:41+00:00",
+ "ende": "2026-12-17T16:34:56+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 15,
- "verarbeitet": 0,
- "offen": 13,
- "neue_bewertungen": 0,
+ "neue_meldungen": 23,
+ "uebersprungen": 19,
+ "verarbeitet": 23,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
+   "gemini-4-hydrogen": 9,
    "gemini-3.5-flash-lite": 9
   },
   "limits": {
@@ -28,16 +28,18 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 59,
+  "firmen_mit_analyse_pflicht": 58,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.5,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
- "quellen_ausfall": [],
+ "quellen_ausfall": [
+  "nasdaq_ipo"
+ ],
  "listen": {
   "sec": {
    "ok": true,
@@ -57,9 +59,9 @@
   "firmen": 20
  },
  "kurse": {
-  "ok": true,
-  "fehler": "",
-  "abgerufen": 1,
+  "ok": false,
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -73,7 +75,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 11,
+   "anzahl": 10,
    "fehler": ""
   },
   {
@@ -91,7 +93,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 366,
+   "anzahl": 363,
    "fehler": ""
   },
   {
@@ -103,7 +105,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -115,7 +117,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 10,
    "fehler": ""
   },
   {
