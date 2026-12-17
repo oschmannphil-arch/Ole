@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,8 +1207,44 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Su Lisa T (Chair, President & CEO, Aufsichtsrat), 40.000 Aktien für 16,4 Mio, $",
+    "acc": "0000002488-26-000231",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000231/xslF345X06/wk-form4_1797542491.xml",
+    "dokument": "xslF345X06/wk-form4_1797542491.xml",
+    "details": {
+     "insider": "Su Lisa T",
+     "rolle": "Chair, President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 40000,
+     "verkauf_usd": 16435042
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Norrod Forrest Eugene (EVP,Networking & Systems Strat), 10.000 Aktien für 4,2 Mio, $",
+    "acc": "0000002488-26-000229",
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000229/xslF345X06/wk-form4_1797542349.xml",
+    "dokument": "xslF345X06/wk-form4_1797542349.xml",
+    "details": {
+     "insider": "Norrod Forrest Eugene",
+     "rolle": "EVP,Networking & Systems Strat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 10000,
+     "verkauf_usd": 4165304
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-15",
     "form": "4",
@@ -1528,7 +1564,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1993,7 +2029,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2053,7 +2089,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2149,7 +2185,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -2182,7 +2218,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2305,7 +2341,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2353,7 +2389,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3034,7 +3070,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -3328,7 +3364,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -3505,7 +3541,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3574,7 +3610,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3823,7 +3859,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4162,7 +4198,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -4570,7 +4606,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -4747,7 +4783,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-17T19:29:43+00:00",
+  "abgerufen_am": "2026-12-17T22:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
