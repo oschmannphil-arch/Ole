@@ -13441,5 +13441,535 @@
   "veroeffentlicht": "2026-12-16T02:54:24+00:00",
   "bewertet_am": "2026-12-17T16:34:54+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0c0816e30fc804a5",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence hat nach einer Finanzierungsrunde über 1,5 Milliarden US-Dollar das neue Robotik-KI-Modell π1 vorgestellt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Mit 1,5 Milliarden US-Dollar frischem Kapital zählt Physical Intelligence zu den am besten finanzierten Robotik-KI-Startups weltweit. Das neue Modell π1 zeigt deutliche Fortschritte bei der Steuerung komplexer Roboteraufgaben über längere Zeiträume.",
+  "risiken": "Hoher Kapitalbedarf für Training und Hardware-Integration sowie starker Wettbewerb durch Tech-Konzerne und andere Robotik-Firmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "TSLA",
+   "SYM"
+  ],
+  "aliase": [
+   "Pi"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence Unveils π1 Robot Model After Raising $1.5 Billion - Technology Org",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkN0QXFkWU9RV3dTYWpHQVA1eXNjVXVySWpfS29vNDlyU2V0bHdpQlN2V0RRc3JZTlhSTlptZXZpaGNDNVVZUHBoRnN4dkFKenV0bUw0T1BrTE5PMzN4ZW5tMlpkU3otUVoxTEhvZ3llbGpmTzlSOVN4VElYSmFiRklIU3lSbFBVX3JBRlV5Q2VxVDBpaFRaNlQ5TFZCU1BmbDNvVURzdjVIMzlvSks0Yg?oc=5",
+  "veroeffentlicht": "2026-12-17T12:31:00+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0ab51f9ec5914d06",
+  "firma": "Exa",
+  "firma_key": "exa",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Exa hat eine Series-D-Finanzierungsrunde über 500 Millionen US-Dollar bei einer Bewertung von 7 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 1
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Die Verdreifachung der Bewertung innerhalb von sieben Monaten auf 7 Milliarden US-Dollar unterstreicht die enorme Nachfrage nach spezialisierter Suchinfrastruktur für KI-Agenten. Exa liefert eine wichtige Basiskomponente für autonome KI-Systeme.",
+  "risiken": "Abhängigkeit vom Wachstum des KI-Agenten-Ökosystems und möglicher Konkurrenzdruck durch etablierte Suchmaschinen- und Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "PLTR",
+   "SNOW"
+  ],
+  "aliase": [
+   "Exa Labs"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 7.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "Exa Raises $500M Series D at $7B, 3x Valuation in 7 Months - AI Weekly",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORUV4Z2l2Ui1Wc3ktaS1lSy00Zkp3aXY0RE5vMlJQVzd5VHA4LWkxU3pMVUVSYzhSZnJRRU5JSkR0ZmFwYUtwY2JDNE1VSG5FanotUmptcU5YWUxLRm1jdENSbl93N09IRWRubFFkOEktUHJjeC0xclhlVnZ6TWh1NzNwTDZzWVJNYXc?oc=5",
+  "veroeffentlicht": "2026-12-16T22:59:44+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b58803e1b6667d55",
+  "firma": "Goodfire",
+  "firma_key": "goodfire",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Goodfire hat 200 Millionen US-Dollar bei einer Bewertung von 2,1 Milliarden US-Dollar eingesammelt, um KI-Modelle zu analysieren und interpretierbar zu machen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "KI-Interpretierbarkeit und -Sicherheit werden mit zunehmender Verbreitung komplexer Modelle zu einem zentralen Thema für Unternehmen und Regulierungsbehörden. Die hohe Bewertung zeigt starkes Investorenvertrauen in diesen Nischenmarkt.",
+  "risiken": "Das Geschäftsmodell für reine Interpretierbarkeits-Tools muss sich langfristig gegen interne Sicherheitsteams der großen KI-Labore behaupten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "MSFT",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.1,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Goodfire Raises $200 Million at $2.1 Billion Valuation to Reverse-Engineer Qwen: 8 outlets compared - NewsCord",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOU0RXQldhNUVjVW9ndEZycFZjMl9XM3VLVUpqNnBRQXJkMTBSTk5MRmhoX1FvYWhELWZBaDJERWN5bWRHdXFjV0I0UlFMbU9ZdXZpXzJtOE9JM2liNWVQSHhiLWlrQ3A2QW9odHd2aHNrTW9rMTR4X1hrM2F4SjdqRDQ0RjBvZkE4SEd4NnBucXBYNXlYQ0p5MFZCU3BfNkRBYmpvdFhBdEgyTm1FR3EwZzh4SWdxZ2tnbHFfcThMWWFSRW5HdHRXbldkNXBCTEVvVFJ6cEhsaHF4RUxxdHpHOGl0RFk?oc=5",
+  "veroeffentlicht": "2026-12-16T08:59:42+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5053f098992a391c",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Anthropic erwägt laut Medienberichten die Aufnahme von 17 Milliarden US-Dollar Fremdkapital für den Kauf von Nvidia-KI-Chips.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Die geplante Kreditaufnahme über 17 Milliarden US-Dollar verdeutlicht den massiven Infrastruktur- und Rechenleistungsbedarf führender KI-Labore. Anthropic gehört neben OpenAI zu den wichtigsten Akteuren im Bereich der Foundation Models.",
+  "risiken": "Enorme Verschuldung bei gleichzeitig noch ungewisser langfristiger Profitabilität und starker Abhängigkeit von Nvidia-Hardware.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 17000.0,
+  "quelle": "google_news",
+  "titel": "Anthropic may borrow $17 billion to buy Nvidia AI chips - YourStory.com",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPejhsUDdjWm9ZSUdCS3ctNTVzWDhaSnptaDZyQjVjT3lxeFpQMUdVVWNpaHR3a1RnZnN3LVpHTjJVcnN3S2pyOTl0dEpYR2JGNzhTT3pVNmVnTGRhNXRyU3hDUjh3dUlybmZmT2tfVFlNVGpFallQXzJhMEk4NC1rWmYyWTIxNHlKelJ3bUNR?oc=5",
+  "veroeffentlicht": "2026-12-17T12:20:09+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "466e08710d8f87cd",
+  "firma": "Databricks",
+  "firma_key": "databricks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Databricks hat in einer neuen Finanzierungsrunde 4 Milliarden US-Dollar bei einer Bewertung von 236 Milliarden US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Databricks ist einer der dominierenden Anbieter für Daten- und KI-Infrastruktur in Unternehmen. Die gigantische Finanzierungsrunde und Bewertung von 236 Milliarden US-Dollar festigen die Position als Top-IPO-Kandidat.",
+  "risiken": "Die extrem hohe Bewertung setzt voraus, dass das Wachstumstempo im KI-Segment dauerhaft hoch bleibt und ein Börsengang entsprechende Liquidität findet.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PLTR",
+   "ORCL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 236.0,
+  "finanzierung_mio_usd": 4000.0,
+  "quelle": "google_news",
+  "titel": "Databricks Raises $4B at a $236B Valuation in New Round - TechnoSports Media Group",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGTjdJcVdzSjZnVFVpWHFGaEdBSlVwVldRQTdIVUZHaFc3WEtYS1Y2QTl6cXdUcXFaVFdxN3otbU10NVZzVjFyelQtX28yem5WakY2aTU5NUxMc2xtNnNSaF9COUZlYkk?oc=5",
+  "veroeffentlicht": "2026-12-17T13:39:45+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7d85403fc82dbbc2",
+  "firma": "Crux",
+  "firma_key": "crux",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Crux hat eine Series-C-Finanzierungsrunde über 100 Millionen US-Dollar abgeschlossen, um die Finanzierung von Energieprojekten für den KI-Ausbau zu skalieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Der enorme Strombedarf von KI-Rechenzentren erfordert neue Finanzierungswege für Energieprojekte. Crux bedient genau diesen Engpass mit einer spezialisierten Plattform für Energiefinanzierung und Steuergutschriften.",
+  "risiken": "Abhängigkeit von energiepolitischen Rahmenbedingungen und Steuergutschriften in den USA.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "CEG",
+   "VST"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Exclusive: Crux raises $100M Series C to help finance energy for the AI buildout - TechCrunch",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa25hbXUzZFY1bEhBVjlOSDhVVmVqS09YU3pCT2ZTSV80RkVPQ09XaFVjNWlmUF9uYWJOSEw4Yzg3OGhkN2lFdFI3bXktcHBudXZlbmszRENwelAzazhKNmQ4NmxKcDd2X2ZZRU5Jc1h1WXBmY1pCQU9MVHQySXlYdWdrUVpfd0FlWTMtNi1wTjZvM2ZPOTE0alY3OFoxT2FZeWV6bnR3?oc=5",
+  "veroeffentlicht": "2026-12-17T15:00:00+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9040458b6d4dfe27",
+  "firma": "Lore Space",
+  "firma_key": "lore space",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Lore Space hat 10 Millionen US-Dollar eingesammelt, um kostengünstige und häufigere Mars-Missionen zu ermöglichen.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Startup adressiert den wachsenden Raumfahrtsektor mit Fokus auf interplanetare Logistik. Die Finanzierungsrunde ist jedoch noch sehr frühphasig.",
+  "risiken": "Extrem lange Entwicklungszyklen, hohe technische Risiken und starke Konkurrenz durch etablierte Raumfahrtunternehmen wie SpaceX.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LUNR",
+   "PL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.0,
+  "quelle": "google_news",
+  "titel": "Lore Space raises $10M to make Mars missions cheap and frequent - LinkedIn",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGxHVmEzN0JiNl9zTDFvNEM0bGh3OHl2ajVoZHJLcUo0ZmFMcWt0eEF4clNYS3lubmY0NFB6QnMtQXhjVHFpcVdkLWRVdFNsMmVaSFJHbW5jNXBNeV9sc2Y5Y3ptR1B5cUFkLXVpQTNEVFpZU1A0RzdUWmdlWUs2VzJ6NFFxdVF4d0VLLUtzdDlWdTdfeTdBQXZDMl9uamFNVFJZ?oc=5",
+  "veroeffentlicht": "2026-12-17T19:41:16+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fceb1bb36080b933",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichten zufolge könnte OpenAI seinen Börsenprospekt bereits im Februar veröffentlichen, während das Unternehmen sich auf einen erwarteten Börsengang im Jahr 2027 vorbereitet.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI treibt die Vorbereitungen für einen möglichen Börsengang 2027 voran und sucht bereits gezielt Personal für Privatanleger-Beziehungen. Als weltweit führendes KI-Unternehmen wäre der Börsengang ein historisches Marktereignis.",
+  "risiken": "Hohe Kapitalverbrennung, wachsende Skepsis einiger Kreditgeber bezüglich der Profitabilität sowie starker Wettbewerb.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Could Make Its IPO Filing Public as Soon as February - 24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUJvMjdBTGM1WjlfQ3Y0OTVBSXlERnEyN3JEUDU2Ym8xR2c0SWtQTjcxdWlabnZvVHAyWU5HR3R3cEt2SURfWk1pN3ZGQW9nMTVyZVRSLWoydHZMTXVVNTIyM3NyRUdMY1BMUTY2UGlqbGZXeWJfZDhWY0UtWFdRM1hHVU1YXzF5RFFycmdOQUVCdG5YZ2dYR0ZzWWdINjFmVDVBaVlR?oc=5",
+  "veroeffentlicht": "2026-12-17T12:32:00+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f0e4baf9c1870b93",
+  "firma": "Orca Computing",
+  "firma_key": "orca computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen Orca Computing hat 32 Millionen britische Pfund in einer Series-B-Runde eingesammelt und einen neuen CTO ernannt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Orca Computing entwickelt photonische Quantencomputer, die bei Raumtemperatur arbeiten und sich in bestehende Rechenzentren integrieren lassen. Die Series-B-Finanzierung stärkt die Kommerzialisierung dieser Technologie.",
+  "risiken": "Quantencomputing befindet sich noch in einer frühen kommerziellen Phase, und der Wettbewerb zwischen verschiedenen Qubit-Architekturen ist intensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 40.0,
+  "quelle": "google_news",
+  "titel": "Quantum firm Orca Computing raises £32m in Series B round, appoints new CTO - BeBeez International",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaXF5UU1JcFhGbTZmNWZOTU9DdVRYQ1pzLWQyWGh0WHdHQ2VfcDIzQi1malJKUXhCdkllMWFNV1VBRXFSWW9PbWd1OXN3R0ItLTc5WDdBZ0pmYUl6cDB3Qjd5dy1LUTJ2Zm1na0JDaHhoS0NyVTNORENiWjFCbzFaTnFfLVhBX1dZRlMwZm9IdThFWDJ4WGJxUVY1d3VZS1JaVm5vYjl2Slp3YVk?oc=5",
+  "veroeffentlicht": "2026-12-17T13:14:38+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "32a4dbdd5c87c7ce",
+  "firma": "InCore Semiconductors",
+  "firma_key": "incore semiconductors",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das indische Startup InCore Semiconductors hat eine Finanzierungsrunde abgeschlossen, um Full-Stack-RISC-V- und KI-Chip-IP zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "RISC-V gewinnt als offene Chip-Architektur für KI-Beschleuniger und spezialisierte Prozessoren stark an Bedeutung. InCore positioniert sich hier als Zulieferer von Chip-Design-IP.",
+  "risiken": "Starke Konkurrenz durch etablierte IP-Anbieter wie ARM und große Halbleiterkonzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ARM",
+   "SNPS",
+   "CDNS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Chennai-based InCore Semiconductors raises funding to build full-stack RISC-V and AI chip IP - Indian Startup News",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk1ETjlWekU3UkF1TUZXV1NyN2doaVd5ektZc0dsSlVsRzl3Z3F5T2Z5MVZYTWF2M3p3M1B4YVBiSW00ZW5Rb1M2OVV3TlZfeUUxMUk3MjZ0S3Q1c19qLTBBd21oN05XMzRncXJfTWpFNjhOSUlzZWtYUklINEJwZWJnTUo5X2FoRTdUX3pSMEsyNkRPdU1RazV0Qk8tSlZES2s3UGxhQlNfdGJ2Zk1QdExuRU51cnB5UW9aZmxKTjJ5djlvMUlHSkhkT0diTmI1NGE2WVZR0gHWAUFVX3lxTE1GTUROOVZ6RTdSQXVNRldXU3I3Z2hpV3l6S1lzR2xKVWxHOXdncXlPZnkxVlhNYXYzenczUHhhUGJJbTRlblFvUzY5VXdOVl95RTExSTcyNnRLdDVzX2otMEF3bWg3TlczNGdxcl9NakU2OE5JSXNla1hSSUg0QnBlYmdNSjlfYWhFN1RfelIwSzI2RE91TVFrNXRCTy1KVkRLazdQbGFCU190YnZmTVB0TG5FTnVycHlRb1pmbEpOMnl2OW8xSUdKSGRPR2JOYjU0YTZZVlE?oc=5",
+  "veroeffentlicht": "2026-12-17T11:31:28+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1760d0d235ad8361",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "X-energy und Tract prüfen den Einsatz von kleinen modularen Kernreaktoren (SMR) mit einer Leistung von bis zu 1,92 GW für Rechenzentren im Westen der USA.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Die geplante Bereitstellung von bis zu 1,92 GW Kernkraft für Rechenzentren unterstreicht die Schlüsselrolle von SMRs für die Energieversorgung der KI-Infrastruktur. X-energy gehört zu den führenden Entwicklern dieser Technologie.",
+  "risiken": "Lange Genehmigungsverfahren durch die Atomaufsichtsbehörde NRC und mögliche Bauverzögerungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-energy and Tract Weigh Deploying Up to 1.92 GW of Small Nuclear Reactors for Western U.S. Data Centers - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40X1VfZnRGSUhYcmR5RU1hd3lHdk83OEoyNVp5YnIxSl8takF4Q0FMQS00VXFsaHFvRGVibmNuMTlubEd1Ml9xekp4RXhqNTVRNExwdWZXQi1KOFhDYnAyQW1BSXJ3RjRKLXVLOFNuZ05WVHJwUnc?oc=5",
+  "veroeffentlicht": "2026-12-17T03:35:00+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e7ef2cdb25d63277",
+  "firma": "TYLsemi",
+  "firma_key": "tylsemi",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MediaTek unterstützt die Chiplet-Plattform von TYLsemi zur Entwicklung maßgeschneiderter KI-Siliziumlösungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Chiplets sind eine zentrale Schlüsseltechnologie für moderne, skalierbare KI-Prozessoren. Die strategische Unterstützung durch den Halbleiterkonzern MediaTek validiert den Ansatz von TYLsemi.",
+  "risiken": "Hoher Wettbewerb im Bereich Custom AI Silicon durch große Design-Häuser wie Broadcom und Marvell.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVGO",
+   "MRVL",
+   "AMD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "MediaTek Backs TYLsemi’s Chiplet Platform for Custom AI Silicon - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk51UzQwaks4bUNZM1NKYW5pcHpwa3VtbzIwbW9nZVNSUTVjanV3WXZRUjJER2RIV18wTlUzM1ExS2tUUFIyVzI1Yk9MS2NLVmVrVzM1TE84Xy1yS3JqUDVxVUFibTJDb1FZZi1xX2JIeWhSRDRLekhrTlRwQ29KSDVhakx1VkF5T2hOTw?oc=5",
+  "veroeffentlicht": "2026-12-17T15:06:03+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c0fbc9619499dc90",
+  "firma": "Folio Photonics",
+  "firma_key": "folio photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Folio Photonics hat 16 Millionen US-Dollar eingesammelt, um Engpässe bei der Datenspeicherung für KI-Anwendungen zu lösen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Mit dem Wachstum von KI-Modellen steigt der Bedarf an energieeffizienten und hochdichten Speicherlösungen in Rechenzentren. Folio Photonics entwickelt hierfür optische Speichertechnologie.",
+  "risiken": "Markteintritt gegen etablierte Speichertechnologien (NAND, HDD, Tape) erfordert hohe Zuverlässigkeit und Skalierbarkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MU",
+   "WDC",
+   "STX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Folio Photonics Raises $16M to Break AI’s Data Storage Bottleneck - HPCwire",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQME5GSTE2UXB6UnVyaDNQS2Nma0dQY2hvMEU1ZXZCMGJIMjdzTEdDUHg4ODljRzh2UjZwUGRHY2FVREY3YzJYM0syNHJ4N1UwMmUwcm9IeHlEUWRUYXlZcE82UGFGOGpIY2pWbFptWEU2OWNQTGxZa0gxcUMyenVKNnV2ajVfek1kWVdxQkxxWGIzbXRrcXV2d1ZNcE9tT2RZR1VJ?oc=5",
+  "veroeffentlicht": "2026-12-16T18:35:36+00:00",
+  "bewertet_am": "2026-12-17T20:33:24+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
