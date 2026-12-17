@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1523,30 +1523,12 @@
     "acc": "0000002488-26-000182",
     "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
     "dokument": "amd-20260926.htm"
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Norrod Forrest Eugene (EVP & GM DSG), 17.261 Aktien für 8,7 Mio, $",
-    "acc": "0000002488-26-000180",
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000180/xslF345X06/wk-form4_1789676486.xml",
-    "dokument": "xslF345X06/wk-form4_1789676486.xml",
-    "details": {
-     "insider": "Norrod Forrest Eugene",
-     "rolle": "EVP & GM DSG",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 17261,
-     "verkauf_usd": 8683156
-    },
-    "signal": "verkauf"
    }
   ]
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2006,120 +1988,12 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Smith Maria (EVP, Chief  Accounting Officer) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000084",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000084/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Smith Maria",
-     "rolle": "EVP, Chief  Accounting Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Sicilia Michael D. (Chief Executive Officer), 10.882 Aktien für 1,5 Mio, $",
-    "acc": "0001341439-26-000083",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000083/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Sicilia Michael D.",
-     "rolle": "Chief Executive Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 10882,
-     "verkauf_usd": 1522827
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Magouyrk Clayton M. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000082",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000082/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Magouyrk Clayton M.",
-     "rolle": "Chief Executive Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000081",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000081/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Levey Stuart",
-     "rolle": "EVP, Chief Legal Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Hura Mark (Pres., Global Field Operations) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000080",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000080/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Hura Mark",
-     "rolle": "Pres., Global Field Operations",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-17",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000079",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000079/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "HENLEY JEFFREY",
-     "rolle": "Vice Chairman, Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2179,7 +2053,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2275,7 +2149,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -2308,7 +2182,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2431,7 +2305,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2479,7 +2353,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3160,7 +3034,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3418,7 +3292,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3655,8 +3529,35 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: LONGENECKER NATHAN (CLO & EVP, Global Gov Relation) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001385849-26-000046",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000138584926000046/xslF345X06/primary_doc.xml",
+    "dokument": "xslF345X06/primary_doc.xml",
+    "details": {
+     "insider": "LONGENECKER NATHAN",
+     "rolle": "CLO & EVP, Global Gov Relation",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001062993-26-006578",
+    "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299326006578/form8k.htm",
+    "dokument": "form8k.htm"
+   },
    {
     "datum": "2026-11-17",
     "form": "4",
@@ -3877,7 +3778,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4564,7 +4465,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-16T20:29:42+00:00",
+  "abgerufen_am": "2026-12-17T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-20",
