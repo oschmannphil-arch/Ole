@@ -12179,5 +12179,90 @@
   "veroeffentlicht": "2026-12-16T12:31:33+00:00",
   "bewertet_am": "2026-12-17T03:30:55+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7d42708bfdf41838",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI plant Medienberichten zufolge einen Börsengang im Frühjahr des kommenden Jahres.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist der unbestrittene Marktführer im Bereich generativer KI mit immensem globalen Interesse. Ein geplanter Börsengang im Frühjahr wird in Medienberichten thematisiert, wobei konkrete offizielle S-1-Einreichungen noch ausstehen.",
+  "risiken": "Hohe Kapitalkosten, intensiver Wettbewerb durch Tech-Giganten sowie regulatorische Hürden könnten den Zeitplan verschieben.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [
+   "OpenAI Inc."
+  ],
+  "ipo_zeitraum": "Frühjahr 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Reportedly Plans IPO in Spring Next Yr - AAstocks",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVEp5SFpUYjFBUFVmdmNRWHI1QVhYckk2a1dkcXpfR0FRcUtwbW1xS2tuSDJXZXpoOTZvcEJxb2Z3ZEtXWjBZVlFya2Z3aFhCWHVvQ3Q2ODJkbXFFNFU0RGpMNGYtMG5HZS1GeHV6bUtqN2pKMEFBTUJ0YTJoa2lRYWZxUDlONlBSdTJN?oc=5",
+  "veroeffentlicht": "2026-12-17T00:57:00+00:00",
+  "bewertet_am": "2026-12-17T04:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "711e417ea727e7a9",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Anthropic verhandelt über eine Finanzierung in Höhe von 17 Milliarden US-Dollar speziell für den Kauf von Nvidia-Chips.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen treibt seine Infrastrukturmassiv voran, um mit großen KI-Modellen zu skalieren. Die enormen Summen unterstreichen den unersättlichen Bedarf an spezialisierter Hardware.",
+  "risiken": "Sehr hoher Kapitalbedarf und Abhängigkeit von der Verfügbarkeit von Nvidia-Grafikprozessoren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Anthropic PBC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 17000.0,
+  "quelle": "google_news",
+  "titel": "Anthropic Negotiates $17 Billion for Nvidia Chips - Brief IA",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSm5ocm9obzI4MW9HQkpXVHVTSF8yRk82VUtRSkhnZkEwQ1dsejZjYjdkTjlzVVY1TEIzS3hDS21ZU0I0bG9uOG1NZjJ1SWx1Uk8xNTZYLUVHVXNDSnpsb1FQMkZ4djlkaHNUYWdTS1BZcHpoa3lCcE9HTThFbnJhU3FCbE8xOXUxMFE?oc=5",
+  "veroeffentlicht": "2026-12-16T17:21:33+00:00",
+  "bewertet_am": "2026-12-17T04:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

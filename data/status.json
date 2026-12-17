@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-17T03:29:39+00:00",
- "ende": "2026-12-17T03:30:55+00:00",
+ "letzter_lauf": "2026-12-17T04:29:41+00:00",
+ "ende": "2026-12-17T04:31:10+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 24,
- "uebersprungen": 3,
- "verarbeitet": 24,
+ "neue_meldungen": 8,
+ "uebersprungen": 5,
+ "verarbeitet": 8,
  "offen": 0,
- "neue_bewertungen": 6,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-4-hydrogen: überlastet"
@@ -18,8 +18,8 @@
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 21,
-   "gemini-3.5-flash-lite": 16
+   "gemini-4-hydrogen": 22,
+   "gemini-3.5-flash-lite": 17
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -40,7 +40,7 @@
    "databricks",
    "xeonova"
   ],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -60,13 +60,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 20
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 12,
   "kuerzel": 17
  },
  "termine": {
@@ -80,7 +80,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 13,
+   "anzahl": 8,
    "fehler": ""
   },
   {
@@ -98,7 +98,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 383,
+   "anzahl": 388,
    "fehler": ""
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 39,
+   "anzahl": 38,
    "fehler": ""
   },
   {
