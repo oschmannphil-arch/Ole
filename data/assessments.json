@@ -11719,5 +11719,215 @@
   "veroeffentlicht": "2026-12-15T14:30:03+00:00",
   "bewertet_am": "2026-12-16T22:31:32+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "425b36d9906540a8",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar eingesammelt, um KI-Rechenzentren mithilfe von CO2-basierter Technologie zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Der enorme Energie- und Kühlbedarf von KI-Rechenzentren schafft einen stark wachsenden Markt für spezialisierte Kühllösungen. Eine Finanzierungsrunde über 320 Millionen US-Dollar unterstreicht das starke Investoreninteresse an alternativen, effizienten Kühltechnologien wie CO2-Kühlung.",
+  "risiken": "Starker Wettbewerb durch etablierte Anbieter von Flüssig- und Immersionskühlung sowie hohe Kapitalkosten für den Ausbau der Infrastruktur.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "NVT"
+  ],
+  "aliase": [
+   "Karman HPU"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries raises $320 million to cool AI data centers with CO2 - TechRadar",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRXJyYk5Wa1BFU3JfUHIzb0xTRFpCZ3BCWUpsdk9DcXpGNzltTUxtRlREeGpxbFJ3X1JyZDJzdEdYbjl4cUZzcXZwYW1uaU02d29QXzJBQTNLR3Q4SEVyWkd2Vk1HcThGS05fYjVMVFdHc0xiaFlCV00yNmREc2c4dGw5VkNXQkVLVGUwU0cxNXdPY2c3S0s1V1o3QVktNkZ0MGpXUTFrZHBKMy03elQ0bTllS2RKeXRPT2liN0pFa09WdHdBekRyekRjRzk?oc=5",
+  "veroeffentlicht": "2026-12-16T23:50:00+00:00",
+  "bewertet_am": "2026-12-17T00:31:22+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ca6263b094a24813",
+  "firma": "Shine",
+  "firma_key": "shine",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Shine hat 310 Millionen US-Dollar eingesammelt, um Fusionstechnologie für die Herstellung von Isotopen weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Shine nutzt Fusionsprozesse zunächst kommerziell für die lukrative Isotopenproduktion, was als pragmatischer Zwischenschritt zur langfristigen Fusionsenergie gilt. Die große Finanzierungsrunde über 310 Millionen US-Dollar sichert die weitere Skalierung.",
+  "risiken": "Technologische Komplexität der Fusion, strenge nukleare Regulierung und lange Entwicklungszeiten bis zur Profitabilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [
+   "SHINE Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 310.0,
+  "quelle": "google_news",
+  "titel": "Shine raises $310M to bet on fusion tech for isotope manufacturing - Endpoints News",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkZfTXlqX3JGLXY2ZUgtQ1ROT0Y2bVJuaGFJNlR1UHZoSlZzTUZHNjFfcENlZGxZR3pkNlFEVlpMNXoyM2lXR2JkVDJTVDUtWHlYcUM1VGdGeDV3RHV1N3ZFcERuU3NUX1cwSS15T0lmRUJoXzlyUHdyZ05EM0JtQXNfVVBwX2ZSWkxZN1FOWlE1dWZQOHRPaGQ3eEc?oc=5",
+  "veroeffentlicht": "2026-12-15T18:01:00+00:00",
+  "bewertet_am": "2026-12-17T00:31:22+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ab6a8ecd49dd6c4c",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI hat mit Skydive eine sprachgesteuerte Schnittstelle vorgestellt, während Berichte über einen möglichen Börsengang im Jahr 2027 kursieren.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Als führendes Unternehmen im Bereich generativer KI erweitert OpenAI kontinuierlich sein Produktportfolio, hier durch sprachgesteuerte Aktionsschnittstellen. Ein möglicher Börsengang im Jahr 2027 wäre eines der größten Tech-IPOs der Geschichte.",
+  "risiken": "Enormer Kapitalbedarf für Rechenleistung, intensiver Wettbewerb durch Tech-Konzerne sowie rechtliche und regulatorische Hürden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI's Launches Skydive, A Voice-Controlled Interface That Turns Words Into Actions, Ahead Of A Potential 2027 IPO - AfroTech",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pLUd2UGZaOGJnN1FFV1ZtSmk2UUZDcnkzUXd3N3lMOHFwTEVpZ2NRd0tNNnlnSEpKYzBXc2ZNeVVJcHdMc1NwNG5GNGJzdHR6dXU1cjRyYm1wYzBKVXV0VE9qY0dwQQ?oc=5",
+  "veroeffentlicht": "2026-12-16T22:17:16+00:00",
+  "bewertet_am": "2026-12-17T00:31:22+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b2c6a9d50d6f8bc5",
+  "firma": "Fervo Energy",
+  "firma_key": "fervo energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Fervo Energy erhält ein Darlehen des US-Energieministeriums (DOE) über 4,8 Milliarden US-Dollar, um sein Geothermie-Kraftwerk für Google auszubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Ein staatliches Darlehen über 4,8 Milliarden US-Dollar in Kombination mit einem Großkunden wie Google validiert die Geothermie-Technologie von Fervo Energy massiv. Grundlastfähige, saubere Energie ist für den Ausbau von KI-Rechenzentren entscheidend.",
+  "risiken": "Hohe Bau- und Projektumsetzungsrisiken bei der Skalierung von Geothermie-Anlagen sowie Abhängigkeit von staatlichen Genehmigungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ORA",
+   "CEG",
+   "VST"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 4800.0,
+  "quelle": "google_news",
+  "titel": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google - TechCrunch",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhZallTMW8wVnVDWXQ1ZWl5ZGtYRmZ3Wks1U0tNYWVNb3VSaWtnRHV3a2k5eXVZbHJPeEtOTGV1alFxY3VYN1hCNXdGT2hoVjRTU3ZyU0VxeUxWVzcxRGdoeTQ4cjU2NEl2bk90T2pobVZPVHZDejJ1WG14VGRiV29KNGhPWEtQczBNbHJxTGRhb3NUd0VraG5LMEdNMmxGYUYtMW9ZRWg5emh6cE1UM3dTa08?oc=5",
+  "veroeffentlicht": "2026-12-16T17:17:57+00:00",
+  "bewertet_am": "2026-12-17T00:31:22+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ec88e6242e9cd03d",
+  "firma": "Pentagon KI-Rechenleistung",
+  "firma_key": "pentagon ki rechenleistung",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Halbleiter"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das US-Verteidigungsministerium (Pentagon) beantragt 50 Milliarden US-Dollar für Rechenleistung, um seine KI-Kapazitäten massiv auszubauen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Budgetanfrage von 50 Milliarden US-Dollar für KI-Rechenleistung durch das Pentagon ist ein starkes politisches Signal für den gesamten Sektor. Davon profitieren langfristig Anbieter von KI-Chips, Rechenzentrums-Infrastruktur und Energieversorgung.",
+  "risiken": "Die Haushaltsmittel müssen noch vom US-Kongress genehmigt werden und könnten im politischen Prozess gekürzt oder verzögert werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "PLTR",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "To boost AI capacity, Pentagon requests $50 billion for computing power - The Washington Post",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNThyLXN3WndhZDMwX3NVLTBKaUhreGpvNDYwWUpiQ3pLX2o1V2w0R01OclFueVI0akVFNFQzR19wY3Foa294YmRmUnp6MkxiMk5wb0ZGMEZKREcwYVUwekdXYktSMHdBQzlIbk9fNzFwckdSMm5GUERpTDdWWEsxQXZxR0NGc1NuYkRNTzF3SXh4WlF0d1F0WGQ1WnQtM28xVXdnU3U1aU9udHJ0bnBxUm42Ti1IaTA0aElPb1FEYXE?oc=5",
+  "veroeffentlicht": "2026-12-16T06:56:36+00:00",
+  "bewertet_am": "2026-12-17T00:31:22+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
