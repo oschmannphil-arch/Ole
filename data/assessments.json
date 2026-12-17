@@ -12264,5 +12264,172 @@
   "veroeffentlicht": "2026-12-16T17:21:33+00:00",
   "bewertet_am": "2026-12-17T04:30:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1bb21f6ec020bd38",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "OpenAI erwägt ein Börsendebüt im Frühjahr und bereitet Berichten zufolge einen IPO-Antrag für Februar vor.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 90,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist der führende Akteur im Bereich generativer KI mit enormer Marktnachfrage und starkem institutionellem Backing. Berichte über Vorbereitungen für einen Frühjahrs-IPO deuten auf konkrete Pläne hin, auch wenn offizielle Einreichungen noch ausstehen.",
+  "risiken": "Sehr hohe Kapitalverbrennungsrate, intensiver Wettbewerb durch etablierte Tech-Giganten und regulatorischer Druck.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [
+   "OpenAI Inc."
+  ],
+  "ipo_zeitraum": "Frühjahr 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Weighs Spring Debut As Executives Reportedly Eye February IPO Filing - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ19QVzdWMFFWbVY0M1Uyc3QtUlZjYVk5Z0FGcUl1dlY5M2FDYUswS3RHUzdLZVZBQ2JIUUE5dk0zT1QzX3h2S0pGSURBa0VyckliVmQ5LUpQWEU3OHRoendmVm5kYmV1eFNzUGtWVU5VT1ptdF9NbmZ4Z29ZY3Y5T2dEWGhfd1VkMzF5bzV5TWRjTno0SUNDaTNtMUtGYVJZZEJpSQ?oc=5",
+  "veroeffentlicht": "2026-12-16T21:26:59+00:00",
+  "bewertet_am": "2026-12-17T07:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "55901695ec45adc7",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "QphoX hat eine Serie-A-Finanzierungsrunde über 25 Millionen US-Dollar für optische Quanten-Interconnects eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "QphoX entwickelt kritische Hardwarekomponenten (optische Wandler und Interconnects), die für die Skalierung von Quantencomputern unerlässlich sind. Die erfolgreiche Serie-A-Runde ist abgeschlossen.",
+  "risiken": "Quantencomputing ist eine langfristige Technologie; kommerzielle Erträge können noch Jahre entfernt sein.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 25.0,
+  "quelle": "google_news",
+  "titel": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects - Quantum Computing Report",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2FjSmRNTWIwb3BIempOak5tbGxEbnNkNUZHbVAwQ3B4TnFhYnJhSDczamRibkhJY2lvdVhBMmtDUGwyWml0MWtrVzRUZmVLbWMwNXR0LUhMal9zSFZhMENfZXdYaWNZODRPRjd2c2FqYUtvcEVuTk9iaDAzamVRdmtrbTF6Q2dDVGJWMmd1ejNfdXpDVU85N09leFhrVUxMX0oxdFVQdUJ2UmY2YTQ1VdIBtgFBVV95cUxNRGs5R0IwUmJmNzMxQVVoNU5lMk1McE9MVWpFZlJMZDY1V0Z3bnE2dFRtVndEWW5rUWNsaHlNMERjd3F5X0h3Nko4ZzFfZU1HUHZvNV90eG1vQlF5WHBZU2RXZlJOeWVzSHlTeVdxVTh6SEkyRkZYQXZHS21idE5veHV3OENOektaZ0FydjQ0TE1iTHVvY1p1eGoxVUktWjhOUFlwZE5UejBPOWlIejhxX08xaW03Zw?oc=5",
+  "veroeffentlicht": "2026-12-17T04:30:09+00:00",
+  "bewertet_am": "2026-12-17T07:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a91e926d143d8d45",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LIS Technologies hat sein Börsendebüt an der Nasdaq gefeiert und die Aktien schlossen 17 % über dem IPO-Preis.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das erfolgreiche Nasdaq-Debüt zeigt das Interesse der Anleger an innovativen Nuklear- und Brennstofftechnologien (Laser-Isotopentrennung).",
+  "risiken": "Hohe regulatorische Hürden in der Nuklearindustrie und Abhängigkeit von staatlichen Genehmigungen.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [
+   "LIST",
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Shares Close 17% Above IPO Price in Nasdaq Debut - www.tokenpost.com",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XNkJualFwbXhxMmlaa2Y3a1l4VmFMRXE3d3ZNZ1JlNV8yRExvSEJDRzRiVDc4SVNXWkk1WTBDeUlLbFlVTVRSN3g5V0NhZk9PelZtN1JuYVc?oc=5",
+  "veroeffentlicht": "2026-12-17T04:13:00+00:00",
+  "bewertet_am": "2026-12-17T07:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6ed3c735e8dd36b3",
+  "firma": "HyperAccel",
+  "firma_key": "hyperaccel",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der CTO von HyperAccel wurde für die Entwicklung der weltweit ersten LPU geehrt, was eine laufende Fundraising-Runde über 200 Milliarden KRW unterstützt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "HyperAccel entwickelt spezialisierte Prozessoren (LPU) für KI-Workloads als Alternative zu GPUs, was in Zeiten von Chipknappheit extrem wertvoll ist.",
+  "risiken": "Sehr starke Konkurrenz durch etablierte Halbleiterriesen wie Nvidia.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "INTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "HyperAccel CTO Honored by Deputy Prime Minister for World’s First LPU, Boosting ₩200 Billion Fundraising Effort - 코리아스타트업포스트",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94RHJWcUsyTEZYVWNZWnFLR1NGSzlpYW91TktST3k3M1V1cF91WE1kR29zV0MxTnN4Tl9veGNpekdWR2xuUzZKSGsyRHI1UWtLajgwdg?oc=5",
+  "veroeffentlicht": "2026-12-17T07:15:52+00:00",
+  "bewertet_am": "2026-12-17T07:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
