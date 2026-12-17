@@ -1,34 +1,40 @@
 {
- "letzter_lauf": "2026-12-17T05:29:38+00:00",
- "ende": "2026-12-17T05:30:41+00:00",
+ "letzter_lauf": "2026-12-17T06:29:30+00:00",
+ "ende": "2026-12-17T06:30:29+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
- "uebersprungen": 2,
+ "neue_meldungen": 17,
+ "uebersprungen": 13,
  "verarbeitet": 0,
- "offen": 10,
+ "offen": 17,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-16",
   "anfragen": {
-   "gemini-4-hydrogen": 22,
-   "gemini-3.5-flash-lite": 17
+   "gemini-4-hydrogen": 23,
+   "gemini-3.5-flash-lite": 18
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
-   "bewertung": false
+   "analyse": true,
+   "bewertung": true
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 57,
@@ -36,7 +42,7 @@
    "databricks",
    "xeonova"
   ],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 24.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -62,7 +68,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -94,7 +100,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 389,
+   "anzahl": 382,
    "fehler": ""
   },
   {
@@ -106,7 +112,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 32,
    "fehler": ""
   },
   {
@@ -118,7 +124,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": ""
   },
   {
