@@ -15291,5 +15291,127 @@
   "veroeffentlicht": "2026-12-16T17:43:46+00:00",
   "bewertet_am": "2026-12-18T14:20:49+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "73c3a4e262ac39fe",
+  "firma": "PhiWorks",
+  "firma_key": "phiworks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "PhiWorks hat eine Pre-Seed-Finanzierungsrunde über 2 Millionen US-Dollar abgeschlossen, um das sogenannte 'Linux des Quantencomputings' zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "PhiWorks adressiert mit einer standardisierten Software-Schicht für Quantencomputer ein wichtiges Infrastrukturproblem in einem stark wachsenden Zukunftsmarkt. Da es sich um eine sehr frühe Pre-Seed-Runde handelt und kaum Details zu Team oder Technologie vorliegen, ist ein Börsengang in den nächsten drei Jahren noch unwahrscheinlich.",
+  "risiken": "Sehr frühe Unternehmensphase mit hohem technologischem und kommerziellem Risiko. Zudem besteht starker Wettbewerb durch etablierte Quanten-Software-Plattformen großer Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.0,
+  "quelle": "google_news",
+  "titel": "PhiWorks raises $2M pre-seed to build the \"Linux of quantum computing - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0xCXy1ab1NtSGtTV01FV0M5d1A1a1M1b2ZrMER2bjNlU1NwdDllZllDQURmanlHcG05SE9RN1NxdTFpV25iMnFTNWxqRzZvbGRSWmx2dnlaaVBaYURPVFZvb2Z5OERNRHFOU2gxLTI5OXBZWmV1QVVPVVBBUHYzWFNON1pjRldvUjdMZWNTb2h4aS1XVWdjdUpkUFpmZklnV0pz?oc=5",
+  "veroeffentlicht": "2026-12-18T15:12:20+00:00",
+  "bewertet_am": "2026-12-18T15:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a4aadadef510ae98",
+  "firma": "Crux",
+  "firma_key": "crux",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Crux hat eine Series-C-Finanzierungsrunde über 100 Millionen US-Dollar abgeschlossen, um seine Plattform für Energiefinanzierung auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Series-C-Runde über 100 Millionen US-Dollar erreicht Crux eine Größe, die eine solide Marktakzeptanz im Bereich der Energiefinanzierung zeigt. Die Plattform bedient den enormen Kapitalbedarf der Energiewende und neuer Strominfrastruktur, was langfristig ein attraktives Profil für einen Börsengang bietet.",
+  "risiken": "Abhängigkeit von regulatorischen Rahmenbedingungen, Steuergutschriften und dem allgemeinen Zinsumfeld im Energiesektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FSLR",
+   "NEE",
+   "ENPH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Crux Raises $100 Million Series C to Expand Energy Financing Platform - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHNaeEJUejRFdzRCdFZ3enVxbllHM2pkcGRDaEx2eU1hcWtqZENGcmRSajFFVE9KdGljaDdKcUtYSEJNMHhVeDhzQW5zb196czUtWHlURFNYQ2twTDRBaXdrangzM0JZUmZ5S3dkS1kxTkluUzNlcUdrNFNfVTlOdnozMXFTbHFUUzJmZGRGMDdKSk1WMGx1aUo3Rm91enk2dDdiUjU2dC1TNEEtSzc0WVVFUHR0S2EtbWFkWjQtMUNGVkZ0bFE?oc=5",
+  "veroeffentlicht": "2026-12-18T12:52:06+00:00",
+  "bewertet_am": "2026-12-18T15:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "055ccf2625297920",
+  "firma": "Thailand Industriezonen für KI, Rechenzentren und Halbleiter",
+  "firma_key": "thailand industriezonen für ki rechenzentren und halbleiter",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Thailand reserviert 647 Hektar Fläche in drei Industriegebieten speziell für Investitionen in Künstliche Intelligenz, Rechenzentren und Halbleiter.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 4,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Die gezielte Bereitstellung von Industrieflächen durch die thailändische Regierung schafft konkreten Rückenwind für den Ausbau von Rechenzentren und Halbleiterkapazitäten in Südostasien. Dies erleichtert Infrastruktur- und Chip-Unternehmen die Ansiedlung und Expansion in der Region.",
+  "risiken": "Lange Genehmigungs- und Bauzeiten sowie die Notwendigkeit, ausreichend stabile Strom- und Wasserversorgung für Rechenzentren und Halbleiterfabriken bereitzustellen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DLR",
+   "EQIX",
+   "TSM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Thailand reserves 647 hectares across three industrial estates for AI, data centres and semiconductor investment - Thailand Business News",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVGdDTloyY0NPR2xVdk8zTy1aYXBDanZBeW82RFB1WFB0MFZkOThyU0RNVnA0ejBkT19aSVpTWWM2aUNQUXpxUzl3MjZicXpnS0ZEa2kxMUZzWGo1UlcwR2FjRS1kTnhNaEVOYWpoMmxMNV90cmVNYVQyZHByWGk1RWlXb3ZqMnA1SHhPLVhHSHBid3dEX1BXdTZwLVdwa2U0SXVMYjBtUXdlaF9nNndzN0g0MEduSFhIdlJVNnF6QlpHMl9RZDkwTDMtTkQxMmt4NkRCTzBBZkprMXhrUzdSd3pHXzd6ZnpES2hSSktnQUVCVUdObE9tVmg4azA?oc=5",
+  "veroeffentlicht": "2026-12-18T10:09:10+00:00",
+  "bewertet_am": "2026-12-18T15:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

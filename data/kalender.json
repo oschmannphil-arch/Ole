@@ -59,9 +59,13 @@
   "2317.TW": "2026-12-18T14:29:48+00:00",
   "3231.TW": "2026-12-18T14:29:48+00:00",
   "FN": "2026-12-18T14:29:48+00:00",
-  "034020.KS": "2026-12-18T14:29:48+00:00"
+  "034020.KS": "2026-12-18T14:29:48+00:00",
+  "FLR": "2026-12-18T15:29:43+00:00",
+  "MP": "2026-12-18T15:29:43+00:00",
+  "DOW": "2026-12-18T15:29:43+00:00",
+  "CNA.L": "2026-12-18T15:29:43+00:00"
  },
- "aktualisiert": "2026-12-18T14:29:48+00:00",
+ "aktualisiert": "2026-12-18T15:29:43+00:00",
  "events": [
   {
    "id": "401cf8b25be2",
@@ -3061,6 +3065,61 @@
    ]
   },
   {
+   "id": "50376088957c",
+   "dedupe_key": "yahoo||2026-10-21|quartalszahlen dow",
+   "key": "earnings|DOW|2026-10-21",
+   "serie": "earnings|DOW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen DOW",
+   "description": "",
+   "start": "2026-10-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Kunde (erstes Kraftwerk Seadrift): Dow (DOW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/DOW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/DOW"
+    }
+   ],
+   "outcome": "EPS 0,71 $ (Konsens 0,64 $, Überraschung +11,49 %) · Umsatz 11,27 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "DOW",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.64,
+    "eps_ist": 0.71,
+    "ueberraschung": 11.49,
+    "umsatz_ist": 11267000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|DOW|2026-10-21"
+   ]
+  },
+  {
    "id": "7f1755bdba88",
    "dedupe_key": "yahoo||2026-10-21|quartalszahlen tsla",
    "key": "earnings|TSLA|2026-10-21",
@@ -4574,6 +4633,69 @@
    ]
   },
   {
+   "id": "edf798128220",
+   "dedupe_key": "yahoo||2026-11-05|quartalszahlen mp",
+   "key": "earnings|MP|2026-11-05",
+   "serie": "earnings|MP",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MP",
+   "description": "",
+   "start": "2026-11-05",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Wettbewerber (Seltene Erden): MP Materials (MP)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 40,
+     "relevance_reason": "UUUU – Wettbewerber (Seltene Erden): MP Materials (MP)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MP",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MP"
+    }
+   ],
+   "outcome": "EPS 0,04 $ (Konsens -0,01 $, Überraschung +515,80 %) · Umsatz 0,15 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "MP",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.01,
+    "eps_ist": 0.04,
+    "ueberraschung": 515.8,
+    "umsatz_ist": 147655000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MP|2026-11-05"
+   ]
+  },
+  {
    "id": "819cdcdcfd03",
    "dedupe_key": "yahoo||2026-11-05|quartalszahlen nuscale power smr",
    "key": "earnings|SMR|2026-11-05",
@@ -4697,6 +4819,61 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMR|2026-11-05"
+   ]
+  },
+  {
+   "id": "4801ddabb750",
+   "dedupe_key": "yahoo||2026-11-06|quartalszahlen flr",
+   "key": "earnings|FLR|2026-11-06",
+   "serie": "earnings|FLR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen FLR",
+   "description": "",
+   "start": "2026-11-06",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 40,
+     "relevance_reason": "SMR – Großaktionär: Fluor (FLR)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/FLR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/FLR"
+    }
+   ],
+   "outcome": "EPS 0,77 $ (Konsens 0,80 $, Überraschung -3,27 %) · Umsatz 3,72 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "FLR",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.8,
+    "eps_ist": 0.77,
+    "ueberraschung": -3.27,
+    "umsatz_ist": 3720000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|FLR|2026-11-06"
    ]
   },
   {
@@ -7734,6 +7911,47 @@
    ]
   },
   {
+   "id": "5b9f403b8aad",
+   "dedupe_key": "yahoo||2026-11-30|ex dividende dow dow",
+   "key": "exdiv|DOW|2026-11-30",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende DOW (DOW)",
+   "description": "",
+   "start": "2026-11-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/DOW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/DOW"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "DOW"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|DOW|2026-11-30"
+   ]
+  },
+  {
    "id": "9bd81a4d8366",
    "dedupe_key": "yahoo||2026-11-30|quartalszahlen nne",
    "key": "earnings|NNE|2026-11-30",
@@ -7949,7 +8167,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8779,7 +8997,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9333,7 +9551,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10971,7 +11189,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16325,7 +16543,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16531,7 +16749,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16915,7 +17133,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20257,6 +20475,59 @@
    ]
   },
   {
+   "id": "3c1033643b72",
+   "dedupe_key": "yahoo||2027-01-28|quartalszahlen dow",
+   "key": "earnings|DOW|2027-01-28",
+   "serie": "earnings|DOW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen DOW",
+   "description": "Konsens: EPS 0,55 $, Umsatz 10,93 Mrd. $ · vor Börsenbeginn",
+   "start": "2027-01-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Kunde (erstes Kraftwerk Seadrift): Dow (DOW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/DOW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/DOW"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "DOW",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.54986,
+    "umsatz_konsens": 10928749500.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|DOW|2027-01-28"
+   ]
+  },
+  {
    "id": "5bcf2ed67cb6",
    "dedupe_key": "yahoo||2027-01-28|quartalszahlen intel intc",
    "key": "earnings|INTC|2027-01-28",
@@ -22929,6 +23200,112 @@
    ]
   },
   {
+   "id": "53a4ce3aba9c",
+   "dedupe_key": "yahoo||2027-02-18|quartalszahlen cna l",
+   "key": "earnings|CNA.L|2027-02-18",
+   "serie": "earnings|CNA.L",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen CNA.L",
+   "description": "vor Börsenbeginn",
+   "start": "2027-02-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Kunde (Großbritannien): Centrica (CNA.L)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/CNA.L",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/CNA.L"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "CNA.L",
+    "zeitpunkt": "BMO",
+    "eps_konsens": null,
+    "umsatz_konsens": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|CNA.L|2027-02-18"
+   ]
+  },
+  {
+   "id": "3380a545293b",
+   "dedupe_key": "yahoo||2027-02-19|quartalszahlen flr",
+   "key": "earnings|FLR|2027-02-19",
+   "serie": "earnings|FLR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen FLR",
+   "description": "Konsens: EPS 0,90 $, Umsatz 4,18 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-19",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 32,
+     "relevance_reason": "SMR – Großaktionär: Fluor (FLR)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/FLR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/FLR"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "FLR",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.90199,
+    "umsatz_konsens": 4182649460.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|FLR|2027-02-19"
+   ]
+  },
+  {
    "id": "ba8da0d69a90",
    "dedupe_key": "makro_liste|ministry economic affairs moea|2027-02-22|taiwan exportaufträge",
    "key": "makro|tw_exportauftraege|2027-02-22",
@@ -23342,6 +23719,67 @@
    "aenderungen": [],
    "keys": [
     "earnings|UUUU|2027-02-25"
+   ]
+  },
+  {
+   "id": "de1b35c3de10",
+   "dedupe_key": "yahoo||2027-02-25|quartalszahlen mp",
+   "key": "earnings|MP|2027-02-25",
+   "serie": "earnings|MP",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MP",
+   "description": "Konsens: EPS -0,06 $, Umsatz 0,12 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-25",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 32,
+     "relevance_reason": "USAR – Wettbewerber (Seltene Erden): MP Materials (MP)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 32,
+     "relevance_reason": "UUUU – Wettbewerber (Seltene Erden): MP Materials (MP)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MP",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MP"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MP",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.06119,
+    "umsatz_konsens": 120267440.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T15:29:43Z",
+   "last_changed": "2026-12-18T15:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MP|2027-02-25"
    ]
   },
   {
@@ -24768,7 +25206,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -25938,7 +26376,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27589,7 +28027,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27815,7 +28253,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28775,7 +29213,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34665,7 +35103,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34713,7 +35151,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34760,7 +35198,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34808,7 +35246,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34864,7 +35302,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:29:48Z",
+   "retrieved_at": "2026-12-18T15:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35727,14 +36165,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 8,
-   "abgerufen_am": "2026-12-18T14:29:48+00:00"
+   "abgerufen_am": "2026-12-18T15:29:43+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 34,
-   "abgerufen_am": "2026-12-18T14:29:48+00:00"
+   "anzahl": 9,
+   "abgerufen_am": "2026-12-18T15:29:43+00:00"
   },
   "house": {
    "ok": true,

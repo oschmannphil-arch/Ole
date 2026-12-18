@@ -1,42 +1,44 @@
 {
- "letzter_lauf": "2026-12-18T14:29:48+00:00",
- "ende": "2026-12-18T14:32:26+00:00",
+ "letzter_lauf": "2026-12-18T15:29:43+00:00",
+ "ende": "2026-12-18T15:36:57+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 20,
- "uebersprungen": 6,
- "verarbeitet": 0,
- "offen": 20,
- "neue_bewertungen": 0,
+ "neue_meldungen": 37,
+ "uebersprungen": 17,
+ "verarbeitet": 37,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 11,
+   "gemini-3.5-flash-lite": 9
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {
-   "google-suche": "2026-12-18T15:21+00:00"
+   "google-suche": "2026-12-18T16:31+00:00"
   },
   "nachholen": {
    "analyse": true,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
@@ -45,7 +47,7 @@
    "lucidean",
    "orca computing"
   ],
-  "aelteste_analyse_stunden": 43.0,
+  "aelteste_analyse_stunden": 44.0,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -68,8 +70,10 @@
    "openai",
    "physical intelligence",
    "rebellions",
+   "riverlane",
    "runlayer",
    "sb energy",
+   "shine",
    "tae",
    "x energy",
    "xeonova",
@@ -112,16 +116,16 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 375,
-  "neu": 34
+  "eintraege": 383,
+  "neu": 9
  },
  "analysen": 0,
- "analyse_hinweis": "",
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 8,
    "fehler": ""
   },
   {
@@ -139,7 +143,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 372,
+   "anzahl": 348,
    "fehler": ""
   },
   {
@@ -151,7 +155,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 38,
    "fehler": ""
   },
   {
