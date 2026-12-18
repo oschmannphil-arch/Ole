@@ -116,12 +116,14 @@ def test_earnings_from_yahoo_data():
     d = {"termine": ["2027-02-24"], "geschaetzt": True, "eps_konsens": 2.86706, "umsatz_konsens": 130265250480,
          "ex_dividende": "2026-12-02", "quartale": [
              {"zeit": "2027-02-24T16:00:00-05:00", "eps_konsens": 2.87, "eps_ist": None, "ueberraschung": None},
-             {"zeit": "2026-11-17T16:00:00-05:00", "eps_konsens": 2.48, "eps_ist": 2.68, "ueberraschung": 8.28}]}
+             {"zeit": "2026-11-17T16:00:00-05:00", "eps_konsens": 2.48, "eps_ist": 2.68, "ueberraschung": 8.28}],
+         "umsatz": [("2026-10-31", 115844000000.0), ("2026-07-31", 96221000000.0)]}
     evs = kq.earnings_events("NVDA", "NVIDIA", d, NOW)
     nxt = next(e for e in evs if e["start"] == "2027-02-24")
     assert nxt["status"] == "tentative" and nxt["extra"]["zeitpunkt"] == "AMC" and "130,27 Mrd. $" in nxt["description"]
     past = next(e for e in evs if e["start"] == "2026-11-17")
     assert past["status"] == "done" and "2,68 $" in past["outcome"] and "+8,28 %" in past["outcome"]
+    assert "Umsatz 115,84 Mrd. $" in past["outcome"] and past["extra"]["umsatz_ist"] == 115844000000.0
     assert any(e["subtype"] == "ex_dividend" for e in evs)
 
 

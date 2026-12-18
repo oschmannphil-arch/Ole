@@ -657,11 +657,18 @@ def yahoo_details(ticker: str) -> dict:
                          "eps_ist": _nan(r.get("Reported EPS")), "ueberraschung": _nan(r.get("Surprise(%)"))})
     except Exception:  # noqa: BLE001 – ältere/neuere yfinance-Versionen: dann nur der Kalender
         pass
+    revenue = []
+    try:  # Ist-Umsatz je Quartal (Quartalsende -> Umsatz); Yahoo liefert keinen historischen Umsatz-Konsens
+        q = t.quarterly_income_stmt
+        if q is not None and "Total Revenue" in q.index:
+            revenue = [(c.strftime("%Y-%m-%d"), _nan(v)) for c, v in q.loc["Total Revenue"].items() if _nan(v) is not None]
+    except Exception:  # noqa: BLE001
+        pass
     dates = cal.get("Earnings Date") or []
     dates = dates if isinstance(dates, (list, tuple)) else [dates]
     return {"termine": [str(d)[:10] for d in dates if d], "geschaetzt": bool(cal.get("Is Earnings Date Estimate", False)),
             "eps_konsens": _nan(cal.get("Earnings Average")), "umsatz_konsens": _nan(cal.get("Revenue Average")),
-            "ex_dividende": str(cal.get("Ex-Dividend Date") or "")[:10], "quartale": rows}
+            "ex_dividende": str(cal.get("Ex-Dividend Date") or "")[:10], "quartale": rows, "umsatz": revenue}
 
 
 def _when(iso: str) -> str:
@@ -707,13 +714,17 @@ def earnings_events(ticker: str, name: str, d: dict, now: datetime, keep_days: i
         if not (cutoff <= day < today) or r.get("eps_ist") is None:
             continue
         surprise = r.get("ueberraschung")
+        # Umsatz des Quartals, das höchstens 100 Tage vor dem Termin endete
+        rev = max(((end, v) for end, v in d.get("umsatz") or [] if 0 < (date.fromisoformat(day) - date.fromisoformat(end)).days <= 100),
+                  default=(None, None))[1]
         outcome = (f"EPS {_fmt(r['eps_ist'], ' $')} (Konsens {_fmt(r.get('eps_konsens'), ' $')}"
-                   + (f", Überraschung {'+' if surprise >= 0 else ''}{_fmt(surprise, ' %')}" if surprise is not None else "") + ")")
+                   + (f", Überraschung {'+' if surprise >= 0 else ''}{_fmt(surprise, ' %')}" if surprise is not None else "") + ")"
+                   + (f" · Umsatz {_fmt(rev / 1e9, ' Mrd. $')}" if rev else ""))
         out.append(event(
             "yahoo", title, day, category="earnings", subtype="earnings", time_known=False, status="done", outcome=outcome,
             importance=3, source_url=url, key=f"earnings|{ticker}|{day}", serie=f"earnings|{ticker}", fenster_tage=30,
             extra={"ticker": ticker, "zeitpunkt": _when(r["zeit"]), "eps_konsens": r.get("eps_konsens"),
-                   "eps_ist": r["eps_ist"], "ueberraschung": surprise}))
+                   "eps_ist": r["eps_ist"], "ueberraschung": surprise, "umsatz_ist": rev}))
     ex = d.get("ex_dividende") or ""
     if ex and ex >= cutoff:
         out.append(event("yahoo", f"Ex-Dividende {name or ticker} ({ticker})", ex, category="corporate", subtype="ex_dividend",

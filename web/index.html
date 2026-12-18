@@ -1177,7 +1177,7 @@ function openEvent(id) {
   const e = EVENTS().find((x) => x.id === id);
   if (!e) return;
   const x = e.extra || {}, num = (v, u = "") => (typeof v === "number" ? v.toLocaleString("de-DE", {maximumFractionDigits: 2}) + u : "");
-  const facts = [["Konsens EPS", num(x.eps_konsens, " $")], ["Konsens Umsatz", typeof x.umsatz_konsens === "number" ? num(x.umsatz_konsens / 1e9, " Mrd. $") : ""], ["EPS Ist", num(x.eps_ist, " $")],
+  const facts = [["Konsens EPS", num(x.eps_konsens, " $")], ["Konsens Umsatz", typeof x.umsatz_konsens === "number" ? num(x.umsatz_konsens / 1e9, " Mrd. $") : ""], ["EPS Ist", num(x.eps_ist, " $")], ["Umsatz Ist", typeof x.umsatz_ist === "number" ? num(x.umsatz_ist / 1e9, " Mrd. $") : ""],
     ["Überraschung", num(x.ueberraschung, " %")], ["Vorwert", num(x.vorwert)], ["Ist-Wert", num(x.ist)], ["Einheit", x.einheit && (x.vorwert != null || x.ist != null) ? String(x.einheit) : ""],
     ["Prognose", x.prognose != null ? String(x.prognose) : ""]].filter(([, v]) => v);
   const sources = (e.sources || []).map((s) => { const u = safeUrl(s.url); return `<li>${esc(s.source)}${u ? `: <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\//, "").slice(0, 80))}</a>` : ""}</li>`; }).join("");
