@@ -69,7 +69,7 @@ def build_profiles(store, cfg: dict, detailed: list[dict] | None = None) -> dict
     for key, f in firms.items():
         ticker = _clean_ticker(f.get("boersenkuerzel")) if f.get("boersennotiert") else ""
         secs = sectors.get(key, [])
-        p = {"id": ticker or key, "ticker": ticker, "firma_key": key, "name": f.get("name") or key, "detailliert": False,
+        p = {"id": ticker or key, "ticker": ticker, "firma_key": key, "name": f.get("name") or key, "detailliert": False, "cik": f.get("cik"),
              "boersennotiert": bool(f.get("boersennotiert")), "sektoren": secs,
              "namen": [f.get("name") or key] + list(f.get("aliase") or []), "personen": [], "stichwoerter": [],
              "behoerden": [], "gremien": [], "produktion": [], "absatz": [], "partner": []}
@@ -96,7 +96,7 @@ def build_profiles(store, cfg: dict, detailed: list[dict] | None = None) -> dict
              "produktion": [x for x in d.get("produktion") or [] if not _todo(x.get("land")) and _num(x.get("gewicht")) is not None],
              "absatz": [x for x in d.get("absatz") or [] if not _todo(x.get("land")) and _num(x.get("anteil")) is not None],
              "partner": [x for x in d.get("partner") or [] if _clean_ticker(x.get("ticker"))] + [x for x in base.get("partner", [])],
-             "quelle": d.get("quelle", ""), "news_suchen": d.get("news_suchen") or []}
+             "quelle": d.get("quelle", ""), "news_suchen": d.get("news_suchen") or [], "cik": d.get("cik") or base.get("cik")}
         out[p["id"]] = p
     return out
 

@@ -291,3 +291,20 @@ def test_ics_feed_per_company(tmp_path):
     assert "Anhörung\\, mit\\; Sonderzeichen" in text and "AMD – Sektor" not in text and text.count("TRIGGER:-PT60M") == 2
     assert all(len(line.encode()) <= 75 for line in text.split("\r\n"))
     assert (tmp_path / "kalender" / "amd.ics").exists() and (tmp_path / "kalender.ics").exists()
+
+
+def test_nbs_china_calendar_with_beijing_times():
+    page = (FIX / "nbs_kalender_2026.html").read_text(encoding="utf-8")
+    evs = kq.parse_nbs_calendar(page, 2026, KCFG["makro"], "2026-12-18")
+    pmi = [e for e in evs if e["extra"]["makro_key"] == "cn_pmi"]
+    assert [e["start"] for e in pmi] == ["2026-12-31T01:30:00Z"]           # 9:30 Peking
+    assert all(e["jurisdiction"] == "CN" for e in evs) and not any(e["start"] < "2026-12-18" for e in evs)
+    links = kq.nbs_calendar_links('<a href="./202512/t1.html">1.Regular Press Release Calendar of NBS in 2026</a>')
+    assert links == {2026: kq.NBS + "202512/t1.html"}
+
+
+def test_sec_proxy_gives_annual_meeting_date():
+    sub = json.loads((FIX / "sec_submissions_nvda.json").read_text())
+    (ev,) = kq.parse_sec_meetings(sub, "NVDA", "NVIDIA", "2026-01-01")
+    assert ev["start"] == "2026-06-24" and ev["subtype"] == "agm" and ev["source_url"].startswith("https://www.sec.gov/Archives/")
+    assert kq.parse_sec_meetings(sub, "NVDA", "NVIDIA", "2026-12-18") == []   # vorbei: nichts Neues
