@@ -14,10 +14,80 @@
   "SMCI": "2026-12-18T12:29:49+00:00",
   "SMR": "2026-12-18T12:29:49+00:00",
   "TSM": "2026-12-18T12:29:49+00:00",
-  "USAR": "2026-12-18T12:29:49+00:00"
+  "USAR": "2026-12-18T12:29:49+00:00",
+  "UUUU": "2026-12-18T13:29:34+00:00",
+  "XE": "2026-12-18T13:29:34+00:00",
+  "NSCL": "2026-12-18T13:29:34+00:00",
+  "AXM": "2026-12-18T13:29:34+00:00",
+  "SBE": "2026-12-18T13:29:34+00:00",
+  "GRRR": "2026-12-18T13:29:34+00:00",
+  "DJT": "2026-12-18T13:29:34+00:00",
+  "SPAI": "2026-12-18T13:29:34+00:00",
+  "OBAI": "2026-12-18T13:29:34+00:00",
+  "PRZO": "2026-12-18T13:29:34+00:00",
+  "LIST": "2026-12-18T13:29:34+00:00",
+  "NANO": "2026-12-18T13:29:34+00:00",
+  "SGRX": "2026-12-18T13:29:34+00:00",
+  "VRT": "2026-12-18T13:29:34+00:00",
+  "EQIX": "2026-12-18T13:29:34+00:00"
  },
- "aktualisiert": "2026-12-18T12:29:49+00:00",
+ "aktualisiert": "2026-12-18T13:29:34+00:00",
  "events": [
+  {
+   "id": "401cf8b25be2",
+   "dedupe_key": "yahoo||2026-08-24|quartalszahlen gorilla technology grrr",
+   "key": "earnings|GRRR|2026-08-24",
+   "serie": "earnings|GRRR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Gorilla Technology (GRRR)",
+   "description": "",
+   "start": "2026-08-24",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 100,
+     "relevance_reason": "GRRR – eigene Quartalszahlen · direkt genannt: Gorilla Technology",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GRRR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GRRR"
+    }
+   ],
+   "outcome": "EPS -0,40 $ (Konsens 0,27 $, Überraschung -250,94 %) · Umsatz 0,05 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "GRRR",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.27,
+    "eps_ist": -0.4,
+    "ueberraschung": -250.94,
+    "umsatz_ist": 50131203.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|GRRR|2026-08-24"
+   ]
+  },
   {
    "id": "a5fe999e1731",
    "dedupe_key": "yahoo||2026-08-26|quartalszahlen nvidia nvda",
@@ -2753,6 +2823,244 @@
    ]
   },
   {
+   "id": "4c1abea34d3f",
+   "dedupe_key": "yahoo||2026-10-28|quartalszahlen eqix",
+   "key": "earnings|EQIX|2026-10-28",
+   "serie": "earnings|EQIX",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen EQIX",
+   "description": "",
+   "start": "2026-10-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NSCL",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 30,
+     "relevance_reason": "NSCL – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 30,
+     "relevance_reason": "GRRR – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 30,
+     "relevance_reason": "SGRX – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 30,
+     "relevance_reason": "CRWV – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 30,
+     "relevance_reason": "ORCL – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/EQIX",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/EQIX"
+    }
+   ],
+   "outcome": "EPS 5,22 $ (Konsens 3,96 $, Überraschung +31,85 %) · Umsatz 2,57 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "EQIX",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 3.96,
+    "eps_ist": 5.22,
+    "ueberraschung": 31.85,
+    "umsatz_ist": 2571000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|EQIX|2026-10-28"
+   ]
+  },
+  {
+   "id": "440a34cee655",
+   "dedupe_key": "yahoo||2026-10-28|quartalszahlen vrt",
+   "key": "earnings|VRT|2026-10-28",
+   "serie": "earnings|VRT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen VRT",
+   "description": "",
+   "start": "2026-10-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NSCL",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 30,
+     "relevance_reason": "NSCL – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 30,
+     "relevance_reason": "GRRR – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 30,
+     "relevance_reason": "SGRX – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 30,
+     "relevance_reason": "CRWV – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 30,
+     "relevance_reason": "ORCL – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VRT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VRT"
+    }
+   ],
+   "outcome": "EPS 2,21 $ (Konsens 1,82 $, Überraschung +21,18 %) · Umsatz 4,31 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "VRT",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 1.82,
+    "eps_ist": 2.21,
+    "ueberraschung": 21.18,
+    "umsatz_ist": 4312800000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|VRT|2026-10-28"
+   ]
+  },
+  {
    "id": "44773d9f57d3",
    "dedupe_key": "yahoo||2026-10-29|quartalszahlen intel intc",
    "key": "earnings|INTC|2026-10-29",
@@ -3056,6 +3364,69 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMCI|2026-11-03"
+   ]
+  },
+  {
+   "id": "461c7a4f76f2",
+   "dedupe_key": "yahoo||2026-11-04|quartalszahlen energy fuels uuuu",
+   "key": "earnings|UUUU|2026-11-04",
+   "serie": "earnings|UUUU",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Energy Fuels (UUUU)",
+   "description": "",
+   "start": "2026-11-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 100,
+     "relevance_reason": "UUUU – eigene Quartalszahlen · direkt genannt: Energy Fuels",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Wettbewerber (Seltene Erden): Energy Fuels (UUUU)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/UUUU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/UUUU"
+    }
+   ],
+   "outcome": "EPS -0,20 $ (Konsens -0,06 $, Überraschung -233,33 %) · Umsatz 0,03 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "UUUU",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.06,
+    "eps_ist": -0.2,
+    "ueberraschung": -233.33,
+    "umsatz_ist": 29180000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|UUUU|2026-11-04"
    ]
   },
   {
@@ -4189,6 +4560,61 @@
    ]
   },
   {
+   "id": "1506eef1d0e2",
+   "dedupe_key": "yahoo||2026-11-12|quartalszahlen x energy xe",
+   "key": "earnings|XE|2026-11-12",
+   "serie": "earnings|XE",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen X-Energy (XE)",
+   "description": "",
+   "start": "2026-11-12",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 100,
+     "relevance_reason": "XE – eigene Quartalszahlen · direkt genannt: X-Energy",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/XE",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/XE"
+    }
+   ],
+   "outcome": "EPS -0,21 $ (Konsens -0,12 $, Überraschung -69,20 %) · Umsatz 0,05 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "XE",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.12,
+    "eps_ist": -0.21,
+    "ueberraschung": -69.2,
+    "umsatz_ist": 51565000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|XE|2026-11-12"
+   ]
+  },
+  {
    "id": "bfacb7a3b67c",
    "dedupe_key": "house|house committee foreign affairs africa subcommittee|2026-11-12|one year later assessing nigeria s efforts protect christians secure middle belt",
    "key": "house|119592",
@@ -4228,6 +4654,116 @@
    "aenderungen": [],
    "keys": [
     "house|119592"
+   ]
+  },
+  {
+   "id": "849157ba0f32",
+   "dedupe_key": "yahoo||2026-11-13|quartalszahlen our bond obai",
+   "key": "earnings|OBAI|2026-11-13",
+   "serie": "earnings|OBAI",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Our Bond (OBAI)",
+   "description": "",
+   "start": "2026-11-13",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 100,
+     "relevance_reason": "OBAI – eigene Quartalszahlen · direkt genannt: Our Bond",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/OBAI",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/OBAI"
+    }
+   ],
+   "outcome": "EPS -3,12 $ (Konsens -3,40 $, Überraschung +8,24 %) · Umsatz 0,00 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "OBAI",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -3.4,
+    "eps_ist": -3.12,
+    "ueberraschung": 8.24,
+    "umsatz_ist": 2514000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|OBAI|2026-11-13"
+   ]
+  },
+  {
+   "id": "e7496e8987ba",
+   "dedupe_key": "yahoo||2026-11-16|quartalszahlen safe pro spai",
+   "key": "earnings|SPAI|2026-11-16",
+   "serie": "earnings|SPAI",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Safe Pro (SPAI)",
+   "description": "",
+   "start": "2026-11-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 100,
+     "relevance_reason": "SPAI – eigene Quartalszahlen · direkt genannt: Safe Pro",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/SPAI",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/SPAI"
+    }
+   ],
+   "outcome": "EPS -0,08 $ (Konsens -0,14 $, Überraschung +44,83 %)",
+   "notes": "",
+   "extra": {
+    "ticker": "SPAI",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.14,
+    "eps_ist": -0.08,
+    "ueberraschung": 44.83,
+    "umsatz_ist": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|SPAI|2026-11-16"
    ]
   },
   {
@@ -4721,6 +5257,47 @@
    ]
   },
   {
+   "id": "850da2a7527f",
+   "dedupe_key": "yahoo||2026-11-18|ex dividende eqix eqix",
+   "key": "exdiv|EQIX|2026-11-18",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende EQIX (EQIX)",
+   "description": "",
+   "start": "2026-11-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/EQIX",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/EQIX"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "EQIX"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|EQIX|2026-11-18"
+   ]
+  },
+  {
    "id": "95ea1e3a0ff9",
    "dedupe_key": "house|house committee homeland security|2026-11-18|worldwide threats homeland 25 years after 9 11",
    "key": "house|119589",
@@ -4760,6 +5337,61 @@
    "aenderungen": [],
    "keys": [
     "house|119589"
+   ]
+  },
+  {
+   "id": "e6a0256bc4c2",
+   "dedupe_key": "yahoo||2026-11-19|quartalszahlen gorilla technology grrr",
+   "key": "earnings|GRRR|2026-11-19",
+   "serie": "earnings|GRRR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Gorilla Technology (GRRR)",
+   "description": "",
+   "start": "2026-11-19",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 100,
+     "relevance_reason": "GRRR – eigene Quartalszahlen · direkt genannt: Gorilla Technology",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GRRR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GRRR"
+    }
+   ],
+   "outcome": "EPS -0,41 $ (Konsens -0,21 $, Überraschung -90,70 %) · Umsatz 0,07 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "GRRR",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.21,
+    "eps_ist": -0.41,
+    "ueberraschung": -90.7,
+    "umsatz_ist": 69520548.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|GRRR|2026-11-19"
    ]
   },
   {
@@ -4973,6 +5605,47 @@
    ]
   },
   {
+   "id": "70c41eb6fecb",
+   "dedupe_key": "yahoo||2026-11-24|ex dividende vrt vrt",
+   "key": "exdiv|VRT|2026-11-24",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende VRT (VRT)",
+   "description": "",
+   "start": "2026-11-24",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VRT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VRT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "VRT"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|VRT|2026-11-24"
+   ]
+  },
+  {
    "id": "d7aa545d45ee",
    "dedupe_key": "congress|house rules|2026-11-30|senate amendment h r 2347 bipartisan american affordability jobs act 2026 h r 11142 stop insider trading act h r 3495 direct seller real estate agent harmonization act h r 5267 american franchise act",
    "key": "house|118863",
@@ -5061,7 +5734,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5891,7 +6564,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6404,7 +7077,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7898,7 +8571,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7957,6 +8630,286 @@
    "aenderungen": [],
    "keys": [
     "house|119636"
+   ]
+  },
+  {
+   "id": "c9d3594fdc37",
+   "dedupe_key": "politik_news|mofcom china handelsministerium|2026-12-14|china drops germany s sindlhauser materials from export control list expert cites transparent policy",
+   "key": "politik|mofcom china handelsministerium|2026-12-14|china drops germany s sindlhauser materials from export cont",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "China drops Germany’s Sindlhauser Materials from export control list, expert cites transparent policy",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-14",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "CN",
+   "body": "MOFCOM (China, Handelsministerium)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 61,
+     "relevance_reason": "NVDA – zuständige Behörde: Chinesische Regierung (Marktzugang China) – 10-K: Produkte für China brauchen Zustimmung von USG und chinesischer Regierung; zuständige Stelle: TODO: prüfen · Branchenbegriff: export control · Absatzmarkt China (9,1 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 58,
+     "relevance_reason": "INTC – Branchenbegriff: export control · Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 57,
+     "relevance_reason": "AMD – Branchenbegriff: export control · Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 47,
+     "relevance_reason": "TSM – Branchenbegriff: export control · Absatzmarkt China (9,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 45,
+     "relevance_reason": "LPTH – Branchenbegriff: export control · Absatzmarkt China (6,3 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 40,
+     "relevance_reason": "LAES – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 40,
+     "relevance_reason": "ORCL – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 40,
+     "relevance_reason": "SMCI – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NSCL",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "NSCL – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "atomcrest",
+     "name": "AtomCrest",
+     "score": 32,
+     "relevance_reason": "AtomCrest – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "momentive",
+     "name": "Momentive",
+     "score": 32,
+     "relevance_reason": "Momentive – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JMmJJcHVxTUpId2dtVjVtbGVFNll3TlFXSEdsNnZmdkdpOExGQnAxUzJ1bjFRTHUteUdzRGV0S192M1U0NFpMdDltRmN4NE5BWUFSREJCX0c3bkhYVUFxUDJB?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JMmJJcHVxTUpId2dtVjVtbGVFNll3TlFXSEdsNnZmdkdpOExGQnAxUzJ1bjFRTHUteUdzRGV0S192M1U0NFpMdDltRmN4NE5BWUFSREJCX0c3bkhYVUFxUDJB?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|mofcom china handelsministerium|2026-12-14|china drops germany s sindlhauser materials from export cont"
    ]
   },
   {
@@ -8194,6 +9147,118 @@
    ]
   },
   {
+   "id": "edae42bd4734",
+   "dedupe_key": "politik_news|eu kommission dg comp|2026-12-16|eu court annuls decision probe nvidia s run ai takeover",
+   "key": "politik|eu kommission dg comp|2026-12-16|eu court annuls decision probe nvidia s run ai takeover",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "EU Court Annuls Decision to Probe Nvidia’s Run:ai Takeover",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "EU",
+   "body": "EU-Kommission DG COMP",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 81,
+     "relevance_reason": "NVDA – direkt genannt: Nvidia · zuständige Behörde: EU-Kommission (KI-Regulierung) – 10-K nennt den EU Code of Practice for General Purpose AI",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFFRT19WOUMybW50cGtTTkpYZzRTWkpDcXhlSi1RUDR4cGNMYWgzVHFkV2hFdlBXMnVUdFM5UzB1cG5pVFVfYWNRRk9XTDlFSUpKeHIwdkRkY3ZvNVd0UlNqSHRHRmlHeFA2SGxwaVdFSTBOdW9TWXRybDdYSGhyWXFKWmxpV2huQnViOU9oRHFqeTFPNEh3X1Y2ZUlCVGF5?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNFFRT19WOUMybW50cGtTTkpYZzRTWkpDcXhlSi1RUDR4cGNMYWgzVHFkV2hFdlBXMnVUdFM5UzB1cG5pVFVfYWNRRk9XTDlFSUpKeHIwdkRkY3ZvNVd0UlNqSHRHRmlHeFA2SGxwaVdFSTBOdW9TWXRybDdYSGhyWXFKWmxpV2huQnViOU9oRHFqeTFPNEh3X1Y2ZUlCVGF5?oc=5"
+    },
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHNreF9pMEhHTktIM0ZSS3dqUlUyUmZHRnNnX2hyME5IUWdrZTh0RWVZMDJlUE9TczVKS1d5ZGRRNnduamNWMC1QaUJrd1lwQUFWVW83RGdseXRyeHJCRnhyRG9VYk1uZlNhWWo0Nm5zSERMNjlReGpoZ2VjVmRweGJ2WjZoa0RhLWJRbmFYUENjQVNibkZPbzJNNnlzb096RDdsV2JHUmwwT1htWnhDV2ViY2dsbEdBc3ppTjU0T2c?oc=5"
+    },
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNnk0cXd6M21SLTAzR0F6aU1hTE12YnpUaXJEM2t5aGVBVGxtdjNQaFYyV0w0MkpHSHlfemZPd2J3Z2VlWUlUa0sxTGxzZjh2cW9TaHRxclc3c1dPR3RyVm45MXU4MnFmWWs4OXRUNE93Xzh6NEppTWpmWndPOWh6U1VnU0RYTWYzZlhJNjJtVFhrcVNJMUVKcDgxWFg?oc=5"
+    },
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWHpMeGh0SEV5MlltMW9VbjlRcUc5LVpINUFPSWRNRjlmbjRkd0FwN09ueFJWUks2a3dJSnVzSVF1dk5qb0RSakM5bGszcEstck5wUGlwMjkwbGJvaUdIVUpEcXV1WVFOM1IzaDhNMmt2dG43b2xMejJoSEI2LS1sOXJzMi14eWZIWDlHQzlsRDZSbkNldlItNmZtTklmV1pTZ0VCMUJURXFQV3JfMkxjMFd0TDI?oc=5"
+    },
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXZIS01qeDlzT1NONGVWc0VTRWgtZXZsU2RZUzNpbEFGN2RJZ0FfNUxUcmRMUFpkMlJvbnZFWXFLUUl4NWxpd3FfRzZ1cTl2TUFId1lOelZCc3BZajcyUUdhd29IdkotU1ZILUFvOXozczQ4eG5NLXJlUUR2UVJIVm1kNm9teDcyQmZ5SXZFZGlkY1czemZpNGx4anlqS2hKR3g0WXc3SWdBWV9TYVE?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|eu kommission dg comp|2026-12-16|eu court annuls decision probe nvidia s run ai takeover"
+   ]
+  },
+  {
+   "id": "bac06c34a977",
+   "dedupe_key": "politik_news|eu kommission dg comp|2026-12-16|nvidia wins eu court challenge over run ai scrutiny leaving approved deal unchanged",
+   "key": "politik|eu kommission dg comp|2026-12-16|nvidia wins eu court challenge over run ai scrutiny leaving ",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Nvidia wins EU court challenge over Run:ai scrutiny, leaving approved deal unchanged",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "EU",
+   "body": "EU-Kommission DG COMP",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 81,
+     "relevance_reason": "NVDA – direkt genannt: Nvidia · zuständige Behörde: EU-Kommission (KI-Regulierung) – 10-K nennt den EU Code of Practice for General Purpose AI",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHA5TE1EQXA1SHNWcmJleU5zMEdnV0dFS2VlLW1qd0F4WWh4VW1mSWNiaXFmYWhHbWtQWWFxSkJrdEdvd1I1ektHeWJkYi1CNmdxejBxcFNJRWV6R0Z5T1lib05sRXZYOWFzMU9oNlVibjg0ZmptckRFUG5nS2p6czhXbkxaQ1FMOS01eWc4OGRiYkoyU2o0VzFPdEx1VFdmLV9MVFZYbEI0NlE2b1RZQXpzV25XaTZI?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHA5TE1EQXA1SHNWcmJleU5zMEdnV0dFS2VlLW1qd0F4WWh4VW1mSWNiaXFmYWhHbWtQWWFxSkJrdEdvd1I1ektHeWJkYi1CNmdxejBxcFNJRWV6R0Z5T1lib05sRXZYOWFzMU9oNlVibjg0ZmptckRFUG5nS2p6czhXbkxaQ1FMOS01eWc4OGRiYkoyU2o0VzFPdEx1VFdmLV9MVFZYbEI0NlE2b1RZQXpzV25XaTZI?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|eu kommission dg comp|2026-12-16|nvidia wins eu court challenge over run ai scrutiny leaving "
+   ]
+  },
+  {
    "id": "e4494e231bd1",
    "dedupe_key": "house|house select committee strategic competition between united states chinese communist party select committee strategic competition between united states chinese communist pa|2026-12-16|american strength our enduring competition ccp",
    "key": "house|119640",
@@ -8379,6 +9444,250 @@
    "aenderungen": [],
    "keys": [
     "house|119642"
+   ]
+  },
+  {
+   "id": "a949264c13fc",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-17|taiwan studies new export controls advanced chips other goods",
+   "key": "politik|moea taiwan|2026-12-17|taiwan studies new export controls advanced chips other good",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan Studies New Export Controls for Advanced Chips and Other Goods",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-17",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: Export Controls · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: Export Controls · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 58,
+     "relevance_reason": "TSM – Branchenbegriff: Export Controls · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: Export Controls · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: Export Controls · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: Export Controls",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: Export Controls",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pblRoWkxoNkREVk1WUkVHNmhSaVZuX1d6cS1kNERZZXRQWVJlSzlNTkgyWExUNy1UV1h6MDRnTElFaFRXTXNsZW1PTWxjYVFHc3RTZDM3b1hjVWM?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pblRoWkxoNkREVk1WUkVHNmhSaVZuX1d6cS1kNERZZXRQWVJlSzlNTkgyWExUNy1UV1h6MDRnTElFaFRXTXNsZW1PTWxjYVFHc3RTZDM3b1hjVWM?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-17|taiwan studies new export controls advanced chips other good"
+   ]
+  },
+  {
+   "id": "1527ba52e558",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-17|taiwan weighs broader export controls high end chips servers",
+   "key": "politik|moea taiwan|2026-12-17|taiwan weighs broader export controls high end chips servers",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan weighs broader export controls on high-end chips and servers",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-17",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: export controls · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: export controls · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 58,
+     "relevance_reason": "TSM – Branchenbegriff: export controls · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: export controls · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: export controls · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: export controls",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: export controls",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44b0lWOExmVkNuT3YzbmZPTXVOUEVLNTV3bmlJZGxxMWlQQjdWcllMbjN3WEZVa1l0Ui1xMnFlYkpEUVJhRjNUUS1ZUU9UZW92NHUzcWJTYWVtQ2ZfYmc4ZVdjRjhyVzBGR0RKdGJtZHNYSTRQU1BuSVhB?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44b0lWOExmVkNuT3YzbmZPTXVOUEVLNTV3bmlJZGxxMWlQQjdWcllMbjN3WEZVa1l0Ui1xMnFlYkpEUVJhRjNUUS1ZUU9UZW92NHUzcWJTYWVtQ2ZfYmc4ZVdjRjhyVzBGR0RKdGJtZHNYSTRQU1BuSVhB?oc=5"
+    },
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVFctcGxYM09iOWR1bF9iSjNpWGpBQ1NBRjByR3VGOXoxMzFaTkNRMEtiRzk3c2lwREdnV1BCdDIxczl4cmVWRXp0ZEZXRzJlRVI4SjJJWEJ5aFpDT0Q2VU16aS1ybXBkSGxVWFlsN2haY29HTEpNNTFCZG9ZQ2dKdXBR?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-17|taiwan weighs broader export controls high end chips servers"
+   ]
+  },
+  {
+   "id": "4a1b3b7e6bc5",
+   "dedupe_key": "politik_news|eu kommission dg comp|2026-12-18|eu general court annuls eu commission s decision review nvidia s run ai acquisition",
+   "key": "politik|eu kommission dg comp|2026-12-18|eu general court annuls eu commission s decision review nvid",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "EU General Court annuls EU Commission’s decision to review Nvidia’s Run:ai acquisition",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "EU",
+   "body": "EU-Kommission DG COMP",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 81,
+     "relevance_reason": "NVDA – direkt genannt: Nvidia · zuständige Behörde: EU-Kommission (KI-Regulierung) – 10-K nennt den EU Code of Practice for General Purpose AI",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkNRNUdkdlBQU2EzSXMwZXNWVnptazczYmFUMkhpLTBKc0lqRG1EWm1Nc0tDOWFGT3dtdzVZT016d3lfdVk0YkpveU5jZEJGdjN6WURxMFpFVER5R2dQbHJMeWZITUNtdVlWeHFhOXlGVjFCcFVRUm5Id2pkdjlFc3hJMl85U21IMjRLa2pTOFMwaGVWNnR4aDB6bEIzbVpOU0N2cUNGWGJaRldLZ05lZHJFQzB4OEtBRzU3cmhoYzN4YnFBUlhmLXVkR0IyOEYzWERSX3FWbXc1ZERsS2xReUpuOFc?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORkNRNUdkdlBQU2EzSXMwZXNWVnptazczYmFUMkhpLTBKc0lqRG1EWm1Nc0tDOWFGT3dtdzVZT016d3lfdVk0YkpveU5jZEJGdjN6WURxMFpFVER5R2dQbHJMeWZITUNtdVlWeHFhOXlGVjFCcFVRUm5Id2pkdjlFc3hJMl85U21IMjRLa2pTOFMwaGVWNnR4aDB6bEIzbVpOU0N2cUNGWGJaRldLZ05lZHJFQzB4OEtBRzU3cmhoYzN4YnFBUlhmLXVkR0IyOEYzWERSX3FWbXc1ZERsS2xReUpuOFc?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|eu kommission dg comp|2026-12-18|eu general court annuls eu commission s decision review nvid"
    ]
   },
   {
@@ -12471,7 +13780,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12677,7 +13986,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13061,7 +14370,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -17550,6 +18859,50 @@
    ]
   },
   {
+   "id": "e46ff152fca4",
+   "dedupe_key": "yahoo||2027-02-10|quartalszahlen eqix",
+   "key": "earnings|EQIX|2027-02-10",
+   "serie": "earnings|EQIX",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen EQIX",
+   "description": "Konsens: EPS 4,28 $, Umsatz 2,70 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/EQIX",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/EQIX"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "EQIX",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 4.276,
+    "umsatz_konsens": 2702738680.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|EQIX|2027-02-10"
+   ]
+  },
+  {
    "id": "3a304b2166af",
    "dedupe_key": "yahoo||2027-02-10|quartalszahlen globalfoundries gfs",
    "key": "earnings|GFS|2027-02-10",
@@ -17608,6 +18961,50 @@
    "aenderungen": [],
    "keys": [
     "earnings|GFS|2027-02-10"
+   ]
+  },
+  {
+   "id": "4a24838a8040",
+   "dedupe_key": "yahoo||2027-02-10|quartalszahlen vrt",
+   "key": "earnings|VRT|2027-02-10",
+   "serie": "earnings|VRT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen VRT",
+   "description": "Konsens: EPS 2,29 $, Umsatz 4,49 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VRT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VRT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "VRT",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.28833,
+    "umsatz_konsens": 4488760850.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|VRT|2027-02-10"
    ]
   },
   {
@@ -18307,6 +19704,67 @@
    ]
   },
   {
+   "id": "4cdd75d737d3",
+   "dedupe_key": "yahoo||2027-02-25|quartalszahlen energy fuels uuuu",
+   "key": "earnings|UUUU|2027-02-25",
+   "serie": "earnings|UUUU",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Energy Fuels (UUUU)",
+   "description": "Konsens: EPS -0,05 $, Umsatz 0,06 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-25",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 80,
+     "relevance_reason": "UUUU – eigene Quartalszahlen · direkt genannt: Energy Fuels",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 32,
+     "relevance_reason": "USAR – Wettbewerber (Seltene Erden): Energy Fuels (UUUU)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/UUUU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/UUUU"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "UUUU",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.05,
+    "umsatz_konsens": 57448000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|UUUU|2027-02-25"
+   ]
+  },
+  {
    "id": "99ca455422a3",
    "dedupe_key": "yahoo||2027-02-25|quartalszahlen nuscale power smr",
    "key": "earnings|SMR|2027-02-25",
@@ -18357,6 +19815,59 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMR|2027-02-25"
+   ]
+  },
+  {
+   "id": "1b33af236fb1",
+   "dedupe_key": "yahoo||2027-02-26|quartalszahlen trump media djt",
+   "key": "earnings|DJT|2027-02-26",
+   "serie": "earnings|DJT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Trump Media (DJT)",
+   "description": "nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-26",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 80,
+     "relevance_reason": "DJT – eigene Quartalszahlen · direkt genannt: Trump Media",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/DJT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/DJT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "DJT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": null,
+    "umsatz_konsens": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|DJT|2027-02-26"
    ]
   },
   {
@@ -18640,6 +20151,59 @@
    "aenderungen": [],
    "keys": [
     "fr|2026-25369|rule_effective"
+   ]
+  },
+  {
+   "id": "ee8ac6099b1b",
+   "dedupe_key": "yahoo||2027-03-01|quartalszahlen gorilla technology grrr",
+   "key": "earnings|GRRR|2027-03-01",
+   "serie": "earnings|GRRR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Gorilla Technology (GRRR)",
+   "description": "Konsens: EPS -0,43 $, Umsatz 0,06 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 80,
+     "relevance_reason": "GRRR – eigene Quartalszahlen · direkt genannt: Gorilla Technology",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GRRR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GRRR"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "GRRR",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.43,
+    "umsatz_konsens": 57205000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|GRRR|2027-03-01"
    ]
   },
   {
@@ -19294,7 +20858,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -19972,6 +21536,59 @@
    ]
   },
   {
+   "id": "63d77cdf887c",
+   "dedupe_key": "yahoo||2027-03-18|quartalszahlen x energy xe",
+   "key": "earnings|XE|2027-03-18",
+   "serie": "earnings|XE",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen X-Energy (XE)",
+   "description": "Konsens: EPS -0,15 $, Umsatz 0,05 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 80,
+     "relevance_reason": "XE – eigene Quartalszahlen · direkt genannt: X-Energy",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/XE",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/XE"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "XE",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.14708,
+    "umsatz_konsens": 51572180.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T13:29:34Z",
+   "last_changed": "2026-12-18T13:29:34Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|XE|2027-03-18"
+   ]
+  },
+  {
    "id": "bce21c736c28",
    "dedupe_key": "yahoo||2027-03-22|quartalszahlen sealsq laes",
    "key": "earnings|LAES|2027-03-22",
@@ -20253,7 +21870,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21904,7 +23521,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22130,7 +23747,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23090,7 +24707,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28980,7 +30597,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29028,7 +30645,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29075,7 +30692,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29123,7 +30740,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29179,7 +30796,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-18T13:29:34Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30042,14 +31659,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 8,
-   "abgerufen_am": "2026-12-18T12:29:49+00:00"
+   "abgerufen_am": "2026-12-18T13:29:34+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 32,
-   "abgerufen_am": "2026-12-18T12:29:49+00:00"
+   "anzahl": 16,
+   "abgerufen_am": "2026-12-18T13:29:34+00:00"
   },
   "house": {
    "ok": true,
@@ -30139,6 +31756,13 @@
    "fehler": "",
    "anzahl": 0,
    "abgerufen_am": "2026-12-18T12:29:49+00:00"
+  },
+  "politik_news": {
+   "ok": true,
+   "inaktiv": false,
+   "fehler": "",
+   "anzahl": 6,
+   "abgerufen_am": "2026-12-18T13:29:34+00:00"
   }
  },
  "log": [

@@ -1,29 +1,27 @@
 {
- "letzter_lauf": "2026-12-18T12:29:49+00:00",
- "ende": "2026-12-18T12:54:16+00:00",
+ "letzter_lauf": "2026-12-18T13:29:34+00:00",
+ "ende": "2026-12-18T13:53:04+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 21,
- "verarbeitet": 13,
- "offen": 0,
- "neue_bewertungen": 2,
+ "neue_meldungen": 54,
+ "uebersprungen": 17,
+ "verarbeitet": 0,
+ "offen": 54,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 4,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 5,
-   "gemini-3.5-flash-lite": 3
+   "gemini-4-hydrogen": 6,
+   "gemini-3.5-flash-lite": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -38,7 +36,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "54 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
@@ -47,7 +45,7 @@
    "lucidean",
    "orca computing"
   ],
-  "aelteste_analyse_stunden": 41.0,
+  "aelteste_analyse_stunden": 42.0,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -97,13 +95,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 22
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 12,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -112,10 +110,10 @@
   "eintraege": 23
  },
  "kalender": {
-  "ok": false,
-  "fehler": "bls: Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\n***@***; sec: Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\n***@***",
-  "eintraege": 288,
-  "neu": 292
+  "ok": true,
+  "fehler": "",
+  "eintraege": 310,
+  "neu": 22
  },
  "analysen": 0,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
@@ -140,9 +138,9 @@
   },
   {
    "name": "google_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
+   "ok": true,
+   "anzahl": 392,
+   "fehler": ""
   },
   {
    "name": "startup_news",
@@ -153,7 +151,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -165,7 +163,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 5,
    "fehler": ""
   },
   {
