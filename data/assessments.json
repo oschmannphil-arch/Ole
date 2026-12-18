@@ -14135,5 +14135,300 @@
   "veroeffentlicht": "2026-12-16T20:56:18+00:00",
   "bewertet_am": "2026-12-17T22:34:27+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f8eb6b451a9b6b1d",
+  "firma": "Supermicro",
+  "firma_key": "supermicro",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Supermicro hat eine neue Petascale All-Flash-Speicherserver mit einer Kapazität von 20 PB für KI-Rechenzentren vorgestellt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Supermicro ist ein etablierter Marktführer bei Servern und Speicherlösungen für KI-Infrastrukturen. Das neue 20 PB All-Flash-System adressiert den enormen Bedarf an hoher Speicherdichte und Energieeffizienz in modernen Rechenzentren.",
+  "risiken": "Intensiver Wettbewerb durch andere Serverhersteller und mögliche Lieferkettenengpässe bei speziellen NVMe-Komponenten.",
+  "boersenkuerzel": "SMCI",
+  "vergleichsfirmen": [
+   "DELL",
+   "HPE",
+   "NVDA"
+  ],
+  "aliase": [
+   "Super Micro Computer"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Supermicro introduceert baanbrekende Petascale all-flash-opslagserver met een ultrahoge capaciteit van 20 PB voor AI-datacenters",
+  "url": "https://www.prnewswire.com/news-releases/supermicro-introduceert-baanbrekende-petascale-all-flash-opslagserver-met-een-ultrahoge-capaciteit-van-20-pb-voor-ai-datacenters-302971376.html",
+  "veroeffentlicht": "2026-12-18T01:39:00+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "fa5258327f2a006c",
+  "firma": "Colovore",
+  "firma_key": "colovore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Colovore hat eine Vorzugskapitalinvestition von bis zu 600 Millionen US-Dollar für die Expansion seiner Rechenzentren erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Colovore ist spezialisiert auf hochdichte Rechenzentren, die gezielt für Enterprise-KI aufgebaut werden. Die deutliche Finanzspritze von bis zu 600 Millionen Dollar unterstreicht den enormen Infrastrukturbedarf im KI-Sektor.",
+  "risiken": "Hoher Kapitalbedarf und steigende Energiekosten für den Betrieb von Hochleistungs-Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [
+   "Colovore Parent Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 600.0,
+  "quelle": "pressemitteilungen",
+  "titel": "Greenberg Traurig Advises Colovore on Preferred Equity Investment of Up to $600M for Data Center Expansion",
+  "url": "https://www.prnewswire.com/news-releases/greenberg-traurig-advises-colovore-on-preferred-equity-investment-of-up-to-600m-for-data-center-expansion-302971321.html",
+  "veroeffentlicht": "2026-12-18T00:10:00+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2f4ecf484365339f",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das Laser-Uran-Startup LIS Technologies ist an der Nasdaq debütiert und sprang zum Start um 17 % nach oben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "LIS Technologies nutzt Lasertechnologie für die Urananreicherung, was in Zeiten der Kernenergie-Renaissance ein hochgefragtes und strategisches Geschäftsfeld darstellt. Der erfolgreiche Börsengang verschafft dem Unternehmen frisches Kapital.",
+  "risiken": "Regulatorische Hürden im Nuklearbereich und technologische Skalierungsrisiken.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "CCJ",
+   "LEU",
+   "UEC"
+  ],
+  "aliase": [
+   "LIS",
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Laser Uranium Startup LIS Jumps 17% in Nasdaq Debut - Dosya Haber",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSzhKaVROcHF5cXozVnNNTl94WG1LSGM3TVh4UUFCX1hnTFlzbVFUdUJLZWQzNVEyczFYeGR0cDg4M0FUajhKZkU0a0JDYmZ2WjhacjBHMVd2VUJTRURPVzlJeTZoWUNtSjVmWFlac3B1bnlDTGRKZG5ha0RTUVNIR2pZQWhSSHlxN2QzU1hpT0FPdnA2NmFmZw?oc=5",
+  "veroeffentlicht": "2026-12-17T17:25:46+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "98a801a8af46c7ba",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence hat in einer neuen Finanzierungsrunde 1,5 Milliarden US-Dollar bei einer Bewertung von über 20 Milliarden Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 10,
+   "finanzen": 9,
+   "staat": 3
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen entwickelt universelle KI-Modelle für Roboter und gehört zu den absoluten Hoffnungsträgern im Bereich physische KI. Die Bewertung von über 20 Milliarden Dollar und das enorme Investment spiegeln das enorme Potenzial wider.",
+  "risiken": "Sehr hohe Erwartungen der Investoren und langer Weg bis zur flächendeckenden kommerziellen Monetarisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "TSLA",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence Raises $1.5 Billion on Robot AI Prowess - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUlZejk1X3g3QkRUSXBZUEhKeXJib1BVNVE0dERvdkJDOUJPNEJUTWk0XzhGYlY4c3FkaG1iZHRnR0tzNlRzNDYtbUtPdW1MRmh3X1BobVdqQ01mUEx3VXJnd2tkRW1hcDM4VWNNWTFSLTBJcnE0bXFhNV9SdHBNNk1DSXRud0x5YlFqMVBubWQ3ZkhObHdPcWg5SmlGTnZiZ05N?oc=5",
+  "veroeffentlicht": "2026-12-18T00:56:23+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e5ec22b9e01a6b5d",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "6K plant den Gang an die Börse über eine SPAC-Merger-Transaktion bei einer Bewertung von 550 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "6K liefert fortschrittliche Materialien für Batterien und additive Fertigung, was für die heimische Lieferkette in den USA von strategischer Bedeutung ist. Der geplante SPAC-Merger soll das Wachstum beschleunigen.",
+  "risiken": "Risiken im Zusammenhang mit SPAC-Transaktionen und Volatilität bei sauberen Energietechnologien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "LTHM"
+  ],
+  "aliase": [
+   "6K Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.55,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "6K Inc. to go public via SPAC merger at $550M valuation - Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTGRmeUZDZk40ZUlhUTl6d1FaQXlnTVFBUGdOdkhVUnhRTEd5RzBFM1NrLXZQbE9kWFNwSlN2bjdlRHNDY0RKWm9vNmhSQUZVd2V3bnZRbG5WcDFpUV8zSmI4OHJtRkhSNnRBTHlYM2FhY0REYWV5ejVXSG9YNnhVSi1MVEJUV1Y1RExzMktiX0tKS3BzdGtfZ1hDaWFPM3R1TFFZaHRQbU1SeFB2SXFV?oc=5",
+  "veroeffentlicht": "2026-12-17T23:12:34+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b2c698e7fc27233d",
+  "firma": "Hyundai Motor Group",
+  "firma_key": "hyundai motor",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die Hyundai Motor Group hat ihre Investitionen in das Saemangeum AI-Rechenzentrumsprojekt in Südkorea auf rund 7,5 Milliarden US-Dollar (10 Billionen Won) erhöht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 8
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Das Großprojekt wird stark von der südkoreanischen Regierung unterstützt und treibt die Infrastruktur für Künstliche Intelligenz massiv voran. Die Aufstockung des Budgets zeigt die strategische Bedeutung für Hyundais Zukunft.",
+  "risiken": "Sehr hohe Anfangsinvestitionen und makroökonomische Risiken in der Region.",
+  "boersenkuerzel": "HYMTF",
+  "vergleichsfirmen": [
+   "NVDA",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Hyundai Motor"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 7500.0,
+  "quelle": "google_news",
+  "titel": "Hyundai Motor Group raises Saemangeum AI data center investment to 10 trillion won - Chosunbiz",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ0lwQ2lBX3FCZVd3OS13UVlGeDFGdWw2Rk5WVFl3MHdXZWoxOXRVU2NtMzRFNXAxZDd3UkVCYjcwc3NqN1RSYzFOWC1pWjIydDBRMi1VRmJ4WldCSTNSamZ3bjF0a3htMzZlS3hHOWJTS3I4dHU0WnpYX1RncjhBSW5n0gGWAUFVX3lxTE84VG5ISWI0UE4yXzdFNHFtV3ZHdFRnaGtnZkhabzZWODJJNHZob3pnT3RVdXdVbW53T0xIejFXQmJmNUF3RjNKcjZ1VHdpNUlzVExPdWtabVFHank4QjhQRHJxNkhjMkg3VFllcUVvNjhubDZkTzVVbHJYOGZjZlNJNWx5ZDFDdTIxYlFhMURlNUwtQXdhZw?oc=5",
+  "veroeffentlicht": "2026-12-18T01:35:00+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d6f3a3e9a69750e0",
+  "firma": "Radiant",
+  "firma_key": "radiant",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Radiant hat bekannt gegeben, dass sein transportabler Mikroreaktor Kaleidos die Kritikalität erreicht hat.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Radiant entwickelt tragbare Kernkraft-Mikroreaktoren, die insbesondere für abgelegene Regionen, militärische Stützpunkte und künftig auch energieintensive Rechenzentren extrem wertvoll sein können. Das Erreichen der Kritikalität ist ein wichtiger Meilenstein.",
+  "risiken": "Strenge nukleare Regulierung und lange Zulassungsverfahren für kommerzielle Einsätze.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Radiant Says Kaleidos Microreactor Reached Criticality - The Defiant",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkFwSXRSWk1udC0xWmV0aDlyWllpZ2JBZFA2THJHZjhzYnlGVUFJQWEyaWZRVjNOb2hOT3pLb1VkMHNiQXZQZkxoYnRRMXZyQmF5QktjbGZiRmZuSmdsUXFaVFJ6MTh5dmk4UXU4NUlTYzZZNHVOZG43Q19NUkZkRWZOU2NqOE9xZWt6d1NXMms4UkhseFJDelpaTTg?oc=5",
+  "veroeffentlicht": "2026-12-16T19:24:31+00:00",
+  "bewertet_am": "2026-12-18T02:30:56+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-18T01:29:40+00:00",
- "ende": "2026-12-18T01:30:47+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 38,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 38,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-18T02:29:30+00:00",
+ "ende": "2026-12-18T02:31:15+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 53,
+ "uebersprungen": 1,
+ "verarbeitet": 53,
+ "offen": 0,
+ "neue_bewertungen": 7,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 9
+   "gemini-4-hydrogen": 13,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,14 +32,18 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "38 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 58,
+  "firmen_mit_analyse_pflicht": 63,
   "ohne_analyse": [
-   "crux"
+   "6k",
+   "crux",
+   "hyundai motor",
+   "radiant",
+   "supermicro"
   ],
-  "aelteste_analyse_stunden": 30.0,
+  "aelteste_analyse_stunden": 31.0,
   "analysen_veraltet": [
    "amca",
    "anax power",
@@ -90,19 +98,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 19
+  "abgerufen": 20,
+  "firmen": 21
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 16
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 12,
+  "kuerzel": 17
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 22
+  "eintraege": 23
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -128,7 +136,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 352,
+   "anzahl": 354,
    "fehler": ""
   },
   {
@@ -152,7 +160,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 7,
+   "anzahl": 6,
    "fehler": ""
   },
   {
