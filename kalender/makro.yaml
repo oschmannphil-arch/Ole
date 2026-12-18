@@ -133,3 +133,38 @@ termine:
   stand: 2026-12-18
   hinweis: "Regel der Fed: Protokoll drei Wochen nach dem Entscheid, 14:00 Uhr Washington – vorläufig bis zur Bestätigung"
   daten: [2027-02-17, 2027-04-07, 2027-05-19, 2027-06-30, 2027-08-18, 2027-10-06, 2027-11-17, 2027-12-08]
+# --- Politische Termine (Gipfel, Haushaltsfristen) ---
+- key: euco
+  titel: Gipfel des Europäischen Rats
+  gremium: Europäischer Rat
+  land: EU
+  kategorie: policy
+  art: summit
+  wichtigkeit: 2
+  dauer_tage: 2
+  quelle: https://www.consilium.europa.eu/en/meetings/calendar/
+  stand: 2026-12-18
+  hinweis: "21./22.01. ist ein Sondergipfel (Haushalt)"
+  daten: [2027-01-21, 2027-03-18, 2027-06-17, 2027-10-21, 2027-12-16]
+- key: us_haushalt
+  titel: "USA: Übergangshaushalt läuft aus (Shutdown-Risiko)"
+  gremium: US-Kongress
+  land: US
+  kategorie: policy
+  art: budget_deadline
+  wichtigkeit: 3
+  quelle: https://www.congress.gov/crs-product/R49353
+  stand: 2026-12-18
+  hinweis: "Continuing Resolution (P.L. 119-103) finanziert die Bundesbehörden bis 19.03.2027"
+  daten: [2027-03-19]
+- key: us_kongress
+  titel: "USA: Neuer Kongress (120.) tritt zusammen"
+  gremium: US-Kongress
+  land: US
+  kategorie: policy
+  art: legislative_session
+  wichtigkeit: 2
+  quelle: https://www.congress.gov/
+  stand: 2026-12-18
+  hinweis: Neue Mehrheiten bestimmen Ausschussvorsitze (Anhörungen, Exportkontroll-Gesetze)
+  daten: [2027-01-03]
