@@ -1,0 +1,72 @@
+# Manuelle Termine für den Ereigniskalender. Bearbeiten direkt hier (auch auf github.com) oder mit
+#   python -m ole.kalender_cli neu|aendern|loeschen|status|bestaetigen|verwerfen|liste
+# Uhrzeiten in der Ortszeit von "zeitzone" (Standard America/New_York); ohne Uhrzeit = ganztägig.
+# Manuelle Einträge haben Vorrang vor allen anderen Quellen und werden mit gleichen Terminen aus Feeds zusammengeführt.
+termine:
+- id: nvda-2026-12-01-huang
+  titel: 'Transcribed Interview: Jensen Huang (NVIDIA) vor House Foreign Affairs Committee und House Select Committee on China'
+  datum: '2026-12-01'
+  kategorie: hearing
+  art: closed_door_interview
+  gremium: House Committee on Foreign Affairs / House Select Committee on the CCP
+  land: US
+  akteure: ['Jensen Huang (CEO, NVIDIA)']
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 100, grund: 'NVDA – CEO Jensen Huang befragt (nicht öffentlich, unter Eid)'}
+  wichtigkeit: 3
+  quellen:
+  - https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview
+  - https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview
+  ergebnis: Transkript am 04.12.2026 von beiden Ausschüssen veröffentlicht (laut NPR 253 Seiten)
+- id: nvda-2026-12-02-teter
+  titel: 'Transcribed Interview: General Counsel Tim Teter (NVIDIA) vor House Foreign Affairs Committee und House Select Committee on China'
+  datum: '2026-12-02'
+  kategorie: hearing
+  art: closed_door_interview
+  gremium: House Committee on Foreign Affairs / House Select Committee on the CCP
+  land: US
+  akteure: ['Tim Teter (General Counsel, NVIDIA)']
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 100, grund: 'NVDA – General Counsel Tim Teter befragt (nicht öffentlich)'}
+  wichtigkeit: 3
+  quellen:
+  - https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview
+  - https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html
+  ergebnis: Transkript am 07.12.2026 veröffentlicht
+- id: nvda-2026-12-03-senate-banking
+  titel: "Öffentliche Anhörung: Protecting America's AI Advantage: Oversight of U.S. Export Controls (Zeuge: Jensen Huang)"
+  datum: '2026-12-03'
+  uhrzeit: '10:00'
+  kategorie: hearing
+  art: public_hearing
+  gremium: Senate Banking, Housing, and Urban Affairs
+  land: US
+  akteure: ['Jensen Huang (CEO, NVIDIA)']
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 100, grund: 'NVDA – CEO Jensen Huang einziger Zeuge, Thema Exportkontrollen'}
+  wichtigkeit: 3
+  quellen:
+  - https://www.congress.gov/event/119th-Congress/senate-event/338900
+  - https://www.banks.senate.gov/news/press-releases/sen-banks-presses-nvidia-ceo-jensen-huang-at-senate-banking-committee-hearing-on-ai-export-controls/
+  - https://www.techpolicy.press/transcript-of-nvidia-ceo-jensen-huangs-testimony-before-the-senate-banking-committee/
+  ergebnis: Mitschrift bei Tech Policy Press
+- id: nvda-2026-12-10-hpsci
+  titel: 'Klassifizierte Befragung: Jensen Huang vor dem House Permanent Select Committee on Intelligence (Foreign CI Threats to Advanced U.S. Technology Companies)'
+  datum: '2026-12-10'
+  uhrzeit: '14:00'
+  kategorie: hearing
+  art: classified_briefing
+  gremium: House Permanent Select Committee on Intelligence
+  land: US
+  akteure: ['Jensen Huang (CEO, NVIDIA)']
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 100, grund: 'NVDA – CEO Jensen Huang befragt (klassifiziert)'}
+  wichtigkeit: 3
+  quellen:
+  - https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/
+  - https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventID=119632
+  - https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
+  notiz: Vom 09.12. 10:00 auf 10.12. 14:00 verlegt (docs.house.gov)
+  ergebnis: Kein Transkript und keine Zusammenfassung (Ausschuss laut CNBC)
+vorschlaege: {}
+ausgeblendet: []

@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from . import agenda, entities, events, listing, quotes, registry
+from . import agenda, entities, events, kalender, listing, quotes, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
@@ -23,6 +23,15 @@ from .sources import Item, SourceResult, dedupe_similar, fetch_all, prefilter, p
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def load_dotenv(path: Path = ROOT / ".env") -> None:
+    """Lokal: Schlüssel aus .env (KEY=wert), ohne bereits gesetzte Umgebungsvariablen zu überschreiben."""
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.lstrip().startswith("#"):
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip("'\""))
 
 
 def load_config(path: str | Path = ROOT / "config.yaml") -> dict:
@@ -64,6 +73,10 @@ def sec_events(store, cfg: dict, listings: dict, now: datetime) -> dict:
 
 def build_agenda(store, cfg: dict, listings: dict, now: datetime, results) -> dict:
     return agenda.build(store, cfg, listings, now, results)
+
+
+def update_kalender(store, cfg: dict, now: datetime) -> dict:
+    return kalender.update(store, cfg, now)
 
 
 def update_quotes(store, cfg: dict, now: datetime) -> dict:
@@ -215,6 +228,11 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             extras["termine"] = build_agenda(store, cfg, listings, now, results)
         except Exception as exc:  # noqa: BLE001
             extras["termine"] = {"ok": False, "fehler": str(exc)[:200]}
+        # Ereigniskalender je Firma (Quellen einmal am Tag, manuelle Einträge jeden Lauf)
+        try:
+            extras["kalender"] = update_kalender(store, cfg, now)
+        except Exception as exc:  # noqa: BLE001
+            extras["kalender"] = {"ok": False, "fehler": str(exc)[:200]}
 
     status = {
         "letzter_lauf": started,
@@ -254,6 +272,7 @@ def main(argv=None) -> int:
     parser.add_argument("--dry-run", action="store_true", help="nur Quellen abrufen, nichts speichern")
     parser.add_argument("--data-dir", default=str(ROOT / "data"))
     args = parser.parse_args(argv)
+    load_dotenv()
 
     cfg = load_config()
     store = Store(args.data_dir)

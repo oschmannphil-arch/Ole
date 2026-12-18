@@ -1,0 +1,36 @@
+# Gepflegte Termine ohne offene Schnittstelle (Zentralbanken). Nur offizielle Daten, jeweils mit Quelle und Stand.
+# Einmal im Jahr ergänzen, wenn die Notenbank den Kalender fürs Folgejahr veröffentlicht.
+# Länder außer USA/EU zählen nur, wenn ein Profil dort Fertigung oder Absatz hat (siehe profile/*.yaml).
+termine:
+- key: fomc
+  titel: FOMC-Zinsentscheid (Fed)
+  gremium: US Federal Reserve (FOMC)
+  land: US
+  global: true
+  art: central_bank_decision
+  wichtigkeit: 3
+  status: tentative   # laut Fed vorläufig, bis die jeweils vorherige Sitzung sie bestätigt
+  quelle: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+  stand: 2026-12-18
+  hinweis: Zweitägige Sitzung, eingetragen ist der Entscheidungstag (2. Tag)
+  daten: [2027-01-27, 2027-03-17, 2027-04-28, 2027-06-09, 2027-07-28, 2027-09-15, 2027-10-27, 2027-11-17]
+- key: ezb
+  titel: EZB-Zinsentscheid mit Pressekonferenz
+  gremium: EZB-Rat
+  land: EU
+  global: true
+  art: central_bank_decision
+  wichtigkeit: 3
+  quelle: https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+  stand: 2026-12-18
+  daten: [2027-02-04, 2027-03-18, 2027-04-29, 2027-06-10, 2027-07-22, 2027-09-09, 2027-10-28, 2027-12-16]
+- key: boj
+  titel: BoJ-Zinsentscheid
+  gremium: Bank of Japan
+  land: JP
+  art: central_bank_decision
+  wichtigkeit: 2
+  quelle: https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
+  stand: 2026-12-18
+  hinweis: "TODO: prüfen – nur Januar und Juli belegt; die übrigen 6 Sitzungen 2027 stehen im BoJ-PDF vom 31.07.2026"
+  daten: [2027-01-22, 2027-07-22]

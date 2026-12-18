@@ -77,8 +77,9 @@ def build_profiles(store, cfg: dict, detailed: list[dict] | None = None) -> dict
             sc = sector_cfg.get(s) or {}
             p["stichwoerter"] += [{"wort": w, "sektor": s} for w in sc.get("stichwoerter") or []]
             p["behoerden"] += [{"name": b, "match": [b], "grund": f"Sektor {s}", "sektor": True} for b in sc.get("behoerden") or []]
-            p["partner"] += [{"ticker": t, "name": t, "rolle": f"Vergleichsfirma im Sektor {s}", "sektor": True}
-                             for t in peers_by_sector.get(s) or [] if t != ticker]
+            if ticker:  # Quartalszahlen der Sektor-Vergleichsfirmen nur für börsennotierte Firmen
+                p["partner"] += [{"ticker": t, "name": t, "rolle": f"Vergleichsfirma im Sektor {s}", "sektor": True}
+                                 for t in peers_by_sector.get(s) or [] if t != ticker]
         out[p["id"]] = p
     for d in detailed if detailed is not None else load_detailed():
         ticker = _clean_ticker(d.get("ticker"))
@@ -115,7 +116,7 @@ def earnings_tickers(profiles: dict) -> list[str]:
 # ---------- Scoring ----------
 
 DEFAULT = {"eigener_termin": 100, "direkt": 90, "behoerde": 60, "gremium_zuschlag": 15, "stichwort": 45,
-           "sektor_behoerde": 45, "sektor_stichwort": 35, "partner": 40, "sektor_partner": 30, "makro_global": 45,
+           "sektor_behoerde": 25, "sektor_stichwort": 35, "partner": 40, "sektor_partner": 30, "makro_global": 50,
            "makro_land": 60, "land": 50, "land_zuschlag": 20}
 
 

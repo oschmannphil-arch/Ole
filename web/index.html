@@ -194,6 +194,13 @@
   .agbody { flex: 1; min-width: 0; line-height: 1.5; }
   .agart { background: transparent; border: 1px solid; }
   .filters.agmode > :not(#q):not(#sektor) { display: none; }
+  .agitem { cursor: pointer; } .agitem:hover { background: var(--panel); }
+  .agitem.tent .agdate { border-style: dashed; }
+  .agbar select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 5px; min-height: 36px; max-width: 220px; }
+  .chip.imp { color: var(--amber); border-color: #5c4a1f; }
+  .chip.st-tentative { border-style: dashed; color: var(--muted); } .chip.st-postponed { color: var(--amber); border-color: #5c4a1f; }
+  .chip.st-cancelled { color: var(--red); border-color: #5c2a2a; } .chip.st-done { color: var(--muted); }
+  .src.off::before { color: var(--muted); }
   a.pos { color: #4cc38a; } a.neg { color: #f07272; }
   .points { margin: 4px 0; padding-left: 18px; } .points li { margin: 2px 0; }
   .news li { margin: 4px 0; }
@@ -469,7 +476,7 @@ function renderHeader() {
     if (nNew || nUp || nWatch) html += `<div class="note info"><span>Seit deinem letzten Besuch (${ago(new Date(prevVisit).toISOString())}): <b>${nNew}</b> neue Firmen, <b>${nUp}</b> mit gestiegenem Score${watch.size ? `, <b>${nWatch}</b> ${nWatch === 1 ? "Watchlist-Firma" : "Watchlist-Firmen"} mit neuer Meldung` : ""}.</span>
       <button id="shownew">Nur Neues zeigen</button></div>`;
   }
-  $("#note").innerHTML = html;
+  $("#note").innerHTML = html + remindersHtml();
   const sn = $("#shownew");
   if (sn) sn.onclick = () => { $("#onlynew").checked = true; setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"}); };
   $("#newlabel").hidden = prevVisit <= 0;
@@ -593,9 +600,12 @@ function fillFilters() {
   $("#matrix").addEventListener("keydown", (e) => { const p = e.target.closest("[data-key]"); if (p && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCompany(p.dataset.key); } });
   $("#topcards").addEventListener("click", (e) => { const p = e.target.closest("[data-key]"); if (p) openCompany(p.dataset.key); });
   $("#list").addEventListener("click", onListClick);
+  $("#list").addEventListener("change", onAgendaChange);
+  $("#note").addEventListener("click", (e) => { const b = e.target.closest("[data-ev]"); if (b) openEvent(b.dataset.ev); });
+  $("#detail").addEventListener("click", (e) => { const b = e.target.closest("[data-ev]"); if (b && !e.target.closest("a")) openEvent(b.dataset.ev); });
   wireWatchTools();
   $("#list").addEventListener("keydown", (e) => {
-    const th = e.target.closest("th[data-sort]");
+    const th = e.target.closest("th[data-sort]") || e.target.closest("[data-ev]");
     if (th && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); th.click(); }
   });
   document.addEventListener("visibilitychange", async () => {
@@ -696,11 +706,13 @@ function renderList() {
 function onListClick(e) {
   if (e.target.closest("#more")) { shown += PAGE; return renderList(); }
   const artBtn = e.target.closest("[data-agart]");
-  if (artBtn) { agendaArt = artBtn.dataset.agart; return renderAgenda(); }
-  if (e.target.closest("#agwatch")) { agendaWatch = e.target.closest("#agwatch").checked; return renderAgenda(); }
-  if (e.target.closest("#agics")) return downloadIcs(agendaRows());
-  const ag = e.target.closest("[data-agopen]");
-  if (ag) return openCompany(ag.dataset.agopen);
+  if (artBtn) { ag.kat = artBtn.dataset.agart; return renderAgenda(); }
+  const rangeBtn = e.target.closest("[data-agrange]");
+  if (rangeBtn) { ag.range = rangeBtn.dataset.agrange; return renderAgenda(); }
+  const evItem = e.target.closest("[data-ev]");
+  if (evItem && !e.target.closest("a")) return openEvent(evItem.dataset.ev);
+  const open = e.target.closest("[data-agopen]");
+  if (open) return openCompany(open.dataset.agopen);
   const th = e.target.closest("th[data-sort]");
   if (th) { const k = th.dataset.sort; sortDir = sortKey === k ? -sortDir : (k === "name" ? 1 : -1); sortKey = k; shown = PAGE; return renderList(); }
   const star = e.target.closest("[data-star]");
@@ -1041,64 +1053,158 @@ function candleHover(el, clientX, c) {
   tip.style.left = Math.max(0, Math.min(r.width - tw, left + (left > r.width / 2 ? -tw - 10 : 10))) + "px";
 }
 
-// ---------- Termine (Kalender) und SEC-Pflichtmeldungen ----------
-const AG_ARTEN = ["Börsengang", "Lock-up-Ende", "Quartalszahlen", "Behördenfrist"];
-const AG_COLOR = {"Börsengang": "#e0a63a", "Lock-up-Ende": "#f07272", "Quartalszahlen": "#6aa8ff", "Behördenfrist": "#c792ea"};
-const AG_HINT = {"Börsengang": "Erster Handelstag bzw. erwarteter Zeitraum des Börsengangs",
-  "Lock-up-Ende": "Ende der Haltefrist: Altaktionäre dürfen verkaufen, oft Verkaufsdruck",
-  "Quartalszahlen": "Termin für Quartalszahlen laut Yahoo Finance (kann sich verschieben)",
-  "Behördenfrist": "Inkrafttreten oder Ende der Kommentarfrist laut Federal Register"};
-let agendaArt = "", agendaWatch = false;
-const todayIso = () => new Date().toLocaleDateString("sv-SE");  // lokales Datum als JJJJ-MM-TT (UTC wäre nachts ein Tag zurück)
-const dayDiff = (iso) => Math.round((new Date(iso + "T12:00:00") - new Date(todayIso() + "T12:00:00")) / 864e5);
-const inDays = (n) => n === 0 ? "heute" : n === 1 ? "morgen" : n < 0 ? `vor ${-n} Tg.` : `in ${n} Tagen`;
+// ---------- Ereigniskalender (data.kalender) und SEC-Pflichtmeldungen ----------
+const KAT = {earnings: ["Quartalszahlen", "#6aa8ff"], macro: ["Wirtschaftsdaten", "#4cc38a"], hearing: ["Anhörungen", "#e0a63a"],
+  policy: ["Politik & Regulierung", "#c792ea"], corporate: ["Unternehmen", "#f07272"]};
+const ST = {tentative: "vorläufig", confirmed: "bestätigt", postponed: "verschoben", cancelled: "abgesagt", done: "erledigt"};
+const SUB = {public_hearing: "öffentliche Anhörung", closed_door_interview: "nicht öffentliche Befragung", classified_briefing: "klassifiziert",
+  closed_hearing: "geschlossene Sitzung", markup: "Ausschusssitzung", comment_deadline: "Ende der Kommentarfrist", rule_effective: "Inkrafttreten",
+  publication: "Veröffentlichung", central_bank_decision: "Zinsentscheid", ex_dividend: "Ex-Dividende", ipo: "Börsengang", lockup_end: "Lock-up-Ende"};
+const RANGES_AG = {heute: ["Heute", 0, 0], woche: ["Woche", 0, 6], monat: ["Monat", 0, 30], alle: ["Alle kommenden", 0, 1e5], vergangen: ["Vergangen", -1e5, -1]};
+const BERLIN = "Europe/Berlin";
 const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+let ag = {kat: "", range: "monat", firma: "", land: "", gremium: "", wichtig: 0, best: false, watch: false, bezug: true};
+const EVENTS = () => (DATA && Array.isArray(DATA.kalender) ? DATA.kalender : []);
+const evDate = (e) => new Date(/^\d{4}-\d{2}-\d{2}$/.test(e.start || "") ? e.start + "T12:00:00" : e.start);
+const evDay = (e) => { const d = evDate(e); return isNaN(d) ? "" : d.toLocaleDateString("sv-SE", {timeZone: BERLIN}); };
+const todayIso = () => new Date().toLocaleDateString("sv-SE", {timeZone: BERLIN});
+const dayDiff = (iso) => Math.round((new Date(iso + "T12:00:00") - new Date(todayIso() + "T12:00:00")) / 864e5);
+const icsPath = (id) => "kalender/" + String(id).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".ics";
+const firmId = (a) => a.ticker || a.firma_key;
+function countdown(e) {
+  const d = evDate(e); if (isNaN(d)) return "";
+  if (e.all_day || !e.time_known) { const n = dayDiff(evDay(e)); return n === 0 ? "heute" : n === 1 ? "morgen" : n < 0 ? `vor ${-n} Tg.` : `in ${n} Tagen`; }
+  const ms = d - Date.now();
+  if (ms < 0) return ms > -3 * 36e5 ? "gerade" : `vor ${Math.max(1, Math.round(-ms / 864e5))} Tg.`;
+  return ms < 36e5 ? `in ${Math.round(ms / 6e4)} Min.` : ms < 864e5 ? `in ${Math.round(ms / 36e5)} Std.` : `in ${Math.round(ms / 864e5)} Tagen`;
+}
+function evTime(e) {
+  if (e.all_day || !e.time_known) { const z = (e.extra || {}).zeitpunkt; return z ? ({AMC: "nach Börsenschluss", BMO: "vor Börsenbeginn"}[z] || String(z)) : "ganztägig"; }
+  const d = evDate(e); return isNaN(d) ? "" : d.toLocaleTimeString("de-DE", {timeZone: BERLIN, hour: "2-digit", minute: "2-digit"}) + " Uhr";
+}
 function agendaUpcoming(days) {
   const t = todayIso();
-  return (DATA.termine || []).filter((e) => ISO_DAY.test(e.datum || "") && e.datum >= t && (days == null || dayDiff(e.datum) <= days));
+  return EVENTS().filter((e) => (e.affected || []).length && e.status !== "cancelled" && evDay(e) >= t && (days == null || dayDiff(evDay(e)) <= days));
 }
 function agendaRows() {
-  const q = $("#q").value.trim().toLowerCase(), sek = $("#sektor").value;
-  return agendaUpcoming(null).filter((e) => {
-    if (agendaArt && e.art !== agendaArt) return false;
-    if (agendaWatch && !watch.has(e.firma_key)) return false;
-    if (q && !`${e.firma} ${e.titel} ${e.art}`.toLowerCase().includes(q)) return false;
-    if (sek) { const c = COMPANIES.find((x) => x.key === e.firma_key); if (!c || !c.sectors.includes(sek)) return false; }
+  const q = $("#q").value.trim().toLowerCase(), sek = $("#sektor").value, [, lo, hi] = RANGES_AG[ag.range];
+  return EVENTS().filter((e) => {
+    const day = evDay(e), aff = e.affected || [];
+    if (!day || dayDiff(day) < lo || dayDiff(day) > hi) return false;
+    if ((ag.kat && e.category !== ag.kat) || (ag.bezug && !aff.length) || (ag.firma && !aff.some((a) => firmId(a) === ag.firma))) return false;
+    if ((ag.land && e.jurisdiction !== ag.land) || (ag.gremium && e.body !== ag.gremium) || (ag.wichtig && !(e.importance >= ag.wichtig))) return false;
+    if (ag.best && !["confirmed", "done"].includes(e.status)) return false;
+    if (ag.watch && !aff.some((a) => watch.has(a.firma_key) || watch.has(a.ticker))) return false;
+    if (q && !`${e.title} ${e.body} ${aff.map((a) => `${a.name} ${a.ticker}`).join(" ")}`.toLowerCase().includes(q)) return false;
+    if (sek && !aff.some((a) => { const c = COMPANIES.find((x) => x.key === a.firma_key); return c && c.sectors.includes(sek); })) return false;
     return true;
-  });
+  }).sort((a, b) => (ag.range === "vergangen" ? -1 : 1) * String(a.start).localeCompare(String(b.start)));
 }
-function agendaItemHtml(e, withFirm = true) {
-  const d = new Date(e.datum + "T12:00:00"), n = dayDiff(e.datum), u = safeUrl(e.url);
-  const firm = !withFirm ? "" : e.firma_key && COMPANIES.some((c) => c.key === e.firma_key)
-    ? `<button class="namebtn" data-agopen="${esc(e.firma_key)}">${esc(e.firma)}</button>` : `<b>${esc(e.firma)}</b>`;
-  return `<div class="agitem">
-    <div class="agdate"><b>${d.toLocaleDateString("de-DE", {day: "2-digit"})}</b><span>${esc(d.toLocaleDateString("de-DE", {weekday: "short", month: "short"}))}</span></div>
+// Hinweis auf Änderungen (verschoben, Status) der letzten 14 Tage
+function changed(e) {
+  const ch = (e.aenderungen || []).filter((c) => c.feld === "start" || c.feld === "status"), last = ch[ch.length - 1];
+  return last && Date.now() - new Date(last.zeit) < 14 * 864e5 ? last : null;
+}
+function agendaItemHtml(e, only = null) {
+  const [kat, col] = KAT[e.category] || [e.category, "#8b95a3"], d = new Date(evDay(e) + "T12:00:00"), ch = changed(e), aff = e.affected || [];
+  const shown = only ? aff.filter((a) => only.has(a.firma_key) || only.has(a.ticker)) : aff.slice(0, 3);
+  return `<div class="agitem${e.status === "tentative" ? " tent" : ""}" data-ev="${esc(e.id)}" tabindex="0" role="button">
+    <div class="agdate"><b>${isNaN(d) ? "?" : d.getDate()}</b><span>${isNaN(d) ? "" : esc(d.toLocaleDateString("de-DE", {weekday: "short", month: "short"}))}</span></div>
     <div class="agbody">
-      <span class="chip agart" style="border-color:${AG_COLOR[e.art] || "#8b95a3"};color:${AG_COLOR[e.art] || "#8b95a3"}" title="${esc(AG_HINT[e.art] || "")}">${esc(e.art)}</span>
-      ${e.geschaetzt ? `<span class="chip" title="Datum berechnet oder aus einem genannten Zeitraum abgeleitet">geschätzt</span>` : ""}
-      <span class="muted small">${esc(inDays(n))}</span><br>
-      ${firm}${firm ? " · " : ""}${esc(e.titel)}
-      <div class="muted small">Quelle: ${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(e.quelle)}</a>` : esc(e.quelle)}</div>
+      <span class="chip agart" style="border-color:${col};color:${col}">${esc(kat)}</span>
+      ${e.importance >= 3 ? `<span class="chip imp" title="hohe Wichtigkeit">★ wichtig</span>` : ""}
+      ${e.status !== "confirmed" ? `<span class="chip st-${esc(e.status)}">${esc(ST[e.status] || e.status)}</span>` : ""}
+      ${e.vorschlag ? `<span class="chip st-tentative" title="Aus Nachrichten erkannt, unbestätigt">Vorschlag</span>` : ""}
+      ${ch ? `<span class="chip st-postponed" title="${esc(`${ch.feld}: ${ch.alt} → ${ch.neu}`)}">${ch.feld === "start" ? "verschoben" : "geändert"}</span>` : ""}
+      <span class="muted small">${esc(evTime(e))} · ${esc(countdown(e))}</span><br>
+      <b>${esc(e.title)}</b>${e.body ? ` <span class="muted small">· ${esc(e.body)}</span>` : ""}
+      ${shown.map((a) => `<div class="small"><span class="score ${scoreClass(a.score)}">${esc(a.score)}</span> ${esc(a.relevance_reason)}</div>`).join("")}
+      ${!only && aff.length > 3 ? `<div class="muted small">+ ${aff.length - 3} weitere Firmen</div>` : ""}
+      ${e.outcome ? `<div class="small">Ergebnis: ${esc(e.outcome)}</div>` : ""}
     </div></div>`;
 }
+const optList = (pairs, cur, label) => `<option value="">${esc(label)}</option>` +
+  pairs.map(([v, l]) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(l)}</option>`).join("");
 function renderAgenda() {
-  const rows = agendaRows();
-  const counts = Object.fromEntries(AG_ARTEN.map((a) => [a, agendaUpcoming(null).filter((e) => e.art === a).length]));
-  const head = `<div class="agbar">
-    <button class="preset" data-agart="" aria-pressed="${!agendaArt}">Alle</button>
-    ${AG_ARTEN.map((a) => `<button class="preset" data-agart="${esc(a)}" aria-pressed="${agendaArt === a}" title="${esc(AG_HINT[a])}">${esc(a)} (${counts[a]})</button>`).join("")}
-    <label class="small"><input type="checkbox" id="agwatch" ${agendaWatch ? "checked" : ""}> nur Watchlist</label>
-    <button class="btn" id="agics" ${rows.length ? "" : "disabled"} title="Die angezeigten Termine als Kalenderdatei (.ics) für Google, Apple oder Outlook">In Kalender exportieren</button>
-  </div>`;
-  let body = "";
-  if (!rows.length) body = `<div class="empty">${(DATA.termine || []).length ? "Keine Termine für diese Auswahl." : "Noch keine Termine. Sie entstehen beim nächsten stündlichen Lauf."}</div>`;
-  let month = "";
+  const all = EVENTS(), rows = agendaRows();
+  const firms = [...new Map(all.flatMap((e) => e.affected || []).map((a) => [firmId(a), `${a.name}${a.ticker ? ` (${a.ticker})` : ""}`])).entries()]
+    .sort((a, b) => String(a[1]).localeCompare(String(b[1])));
+  const uniq = (f) => [...new Set(all.map(f).filter(Boolean))].sort().map((v) => [v, v]);
+  const src = Object.entries(DATA.kalender_quellen || {}).map(([n, q]) =>
+    `<span class="src ${q.ok ? "" : q.inaktiv ? "off" : "err"}" title="${esc(q.fehler || `${q.anzahl ?? 0} Termine, abgerufen ${fmtDate(q.abgerufen_am)}`)}">${esc(n)}</span>`).join("");
+  const head = `<div class="agbar">${Object.entries(RANGES_AG).map(([k, [n]]) => `<button class="preset" data-agrange="${k}" aria-pressed="${ag.range === k}">${n}</button>`).join("")}</div>
+    <div class="agbar"><button class="preset" data-agart="" aria-pressed="${!ag.kat}">Alle</button>
+      ${Object.entries(KAT).map(([k, [n, c]]) => `<button class="preset" data-agart="${k}" aria-pressed="${ag.kat === k}" style="border-color:${c}">${n}</button>`).join("")}</div>
+    <div class="agbar">
+      <select id="agfirma" aria-label="Firma">${optList(firms, ag.firma, "Alle Firmen")}</select>
+      <select id="agland" aria-label="Land">${optList(uniq((e) => e.jurisdiction), ag.land, "Alle Länder")}</select>
+      <select id="aggremium" aria-label="Gremium">${optList(uniq((e) => e.body), ag.gremium, "Alle Gremien")}</select>
+      <select id="agwichtig" aria-label="Wichtigkeit">${optList([["2", "ab mittel"], ["3", "nur wichtig"]], String(ag.wichtig || ""), "jede Wichtigkeit")}</select>
+      <label class="small"><input type="checkbox" id="agbest" ${ag.best ? "checked" : ""}> nur bestätigte</label>
+      <label class="small"><input type="checkbox" id="agwatch" ${ag.watch ? "checked" : ""}> nur Watchlist</label>
+      <label class="small"><input type="checkbox" id="agbezug" ${ag.bezug ? "checked" : ""}> nur mit Firmenbezug</label>
+      <a class="btn" id="agics" href="${esc(ag.firma ? icsPath(ag.firma) : "kalender.ics")}" download title="Kalenderdatei für Google, Apple oder Outlook. Als Abo-Adresse eingetragen, aktualisiert sie sich täglich.">${ag.firma ? "Kalender dieser Firma" : "Kalender"} abonnieren (.ics)</a>
+    </div>
+    <div class="sources small" style="margin:0 0 8px">Quellen: ${src || "noch kein Lauf"}</div>`;
+  let body = rows.length ? "" : `<div class="empty">${all.length ? "Keine Termine für diese Auswahl." : "Noch keine Termine. Sie entstehen beim nächsten stündlichen Lauf."}</div>`;
+  let day = "";
   for (const e of rows) {
-    const m = new Date(e.datum + "T12:00:00").toLocaleDateString("de-DE", {month: "long", year: "numeric"});
-    if (m !== month) { body += `<h3 class="agmonth">${esc(m)}</h3>`; month = m; }
-    body += agendaItemHtml(e);
+    const d = evDay(e);
+    if (d !== day) { body += `<h3 class="agmonth">${esc(new Date(d + "T12:00:00").toLocaleDateString("de-DE", {weekday: "long", day: "numeric", month: "long", year: "numeric"}))}</h3>`; day = d; }
+    body += agendaItemHtml(e, ag.firma ? new Set([ag.firma]) : null);
   }
   $("#list").innerHTML = head + body + recentFilingsHtml();
+}
+function onAgendaChange(e) {
+  const t = e.target, map = {agfirma: "firma", agland: "land", aggremium: "gremium"};
+  if (map[t.id]) ag[map[t.id]] = t.value;
+  else if (t.id === "agwichtig") ag.wichtig = +t.value || 0;
+  else if (["agbest", "agwatch", "agbezug"].includes(t.id)) ag[t.id.slice(2)] = t.checked;
+  else return;
+  renderAgenda();
+}
+// Erinnerungen: Termine mit hoher Wichtigkeit oder Watchlist-Firmen, die innerhalb der Erinnerungsfrist beginnen
+function remindersHtml() {
+  const mins = Math.max(60, ...(DATA.kalender_erinnerungen || [1440]).map(Number).filter((x) => x > 0));
+  const rows = EVENTS().filter((e) => {
+    if (["cancelled", "done"].includes(e.status) || !(e.affected || []).length) return false;
+    const ms = e.all_day || !e.time_known ? (dayDiff(evDay(e)) <= 1 && dayDiff(evDay(e)) >= 0 ? 0 : -1) : evDate(e) - Date.now();
+    return ms >= 0 && ms <= mins * 6e4 && (e.importance >= 3 || e.affected.some((a) => watch.has(a.firma_key) || watch.has(a.ticker)));
+  }).slice(0, 5);
+  return rows.length ? `<div class="note info"><span>Erinnerung: ${rows.map((e) => `<button class="namebtn" data-ev="${esc(e.id)}">${esc(e.title)}</button> (${esc(countdown(e))})`).join(" · ")}</span></div>` : "";
+}
+function openEvent(id) {
+  const e = EVENTS().find((x) => x.id === id);
+  if (!e) return;
+  const x = e.extra || {}, num = (v, u = "") => (typeof v === "number" ? v.toLocaleString("de-DE", {maximumFractionDigits: 2}) + u : "");
+  const facts = [["Konsens EPS", num(x.eps_konsens, " $")], ["Konsens Umsatz", typeof x.umsatz_konsens === "number" ? num(x.umsatz_konsens / 1e9, " Mrd. $") : ""], ["EPS Ist", num(x.eps_ist, " $")],
+    ["Überraschung", num(x.ueberraschung, " %")], ["Vorwert", num(x.vorwert)], ["Ist-Wert", num(x.ist)], ["Einheit", x.einheit && (x.vorwert != null || x.ist != null) ? String(x.einheit) : ""],
+    ["Prognose", x.prognose != null ? String(x.prognose) : ""]].filter(([, v]) => v);
+  const sources = (e.sources || []).map((s) => { const u = safeUrl(s.url); return `<li>${esc(s.source)}${u ? `: <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\//, "").slice(0, 80))}</a>` : ""}</li>`; }).join("");
+  const aff = (e.affected || []).map((a) => `<div class="small" style="margin:3px 0"><span class="score ${scoreClass(a.score)}">${esc(a.score)}</span>
+    ${a.firma_key && COMPANIES.some((c) => c.key === a.firma_key) ? `<button class="namebtn" data-agopen="${esc(a.firma_key)}">${esc(a.name)}</button>` : `<b>${esc(a.name)}</b>`}
+    · ${esc(a.relevance_reason)}${a.zusatz ? `<br><span class="muted">${esc(a.zusatz)}</span>` : ""}</div>`).join("");
+  if (!$("#detail").classList.contains("open")) lastFocus = document.activeElement;
+  $("#detail").innerHTML = `<button class="close" aria-label="Schließen">×</button>
+    <h3>${esc(e.title)}</h3>
+    <div>${chips([(KAT[e.category] || [e.category])[0], SUB[e.subtype] || e.subtype, ST[e.status] || e.status, e.jurisdiction].filter(Boolean))}</div>
+    <p><b>${esc(fmtDay(evDay(e)))}</b> · ${esc(evTime(e))}${e.time_known && !e.all_day ? " (Berlin)" : ""} · ${esc(countdown(e))}${e.body ? `<br>${esc(e.body)}` : ""}</p>
+    ${e.description ? `<p>${esc(e.description)}</p>` : ""}
+    ${(e.actors || []).length ? `<h4>Akteure</h4><ul class="points">${e.actors.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}
+    ${facts.length ? `<h4>Zahlen</h4><table class="mini">${facts.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>
+      ${x.werte_quelle ? `<p class="muted small">Werte: ${esc(x.werte_quelle)}, Stand ${esc(x.werte_stand)}</p>` : ""}` : ""}
+    ${e.outcome ? `<h4>Ergebnis</h4><p>${esc(e.outcome)}</p>` : ""}
+    ${e.notes ? `<h4>Hinweis</h4><p>${esc(e.notes)}</p>` : ""}
+    <h4>Betroffene Firmen (${(e.affected || []).length})</h4>${aff || `<p class="muted">keine</p>`}
+    <h4>Quellen</h4><ul class="news">${sources}</ul>
+    ${(e.aenderungen || []).length ? `<h4>Änderungen</h4><table class="hist">${[...e.aenderungen].reverse().map((c) =>
+      `<tr><td class="muted">${esc(fmtDate(c.zeit))}</td><td>${esc(c.feld)}: ${esc(c.alt)} → ${esc(c.neu)} <span class="muted">(${esc(c.quelle)})</span></td></tr>`).join("")}</table>` : ""}
+    <p class="muted small">ID für python -m ole.kalender_cli: ${esc(e.id)}${e.vorschlag ? " · Vorschlag: mit bestaetigen oder verwerfen entscheiden" : ""}</p>`;
+  $("#detail").classList.add("open"); $("#overlay").classList.add("open");
+  $("#detail").removeAttribute("inert"); $("#detail").setAttribute("aria-hidden", "false"); $("#detail").setAttribute("aria-label", String(e.title));
+  document.body.classList.add("lock"); $("#detail").scrollTop = 0;
+  $("#detail .close").onclick = closeDetail; $("#detail .close").focus({preventScroll: true});
+  document.querySelectorAll("#detail [data-agopen]").forEach((b) => b.onclick = () => openCompany(b.dataset.agopen));
 }
 // Neue SEC-Pflichtmeldungen aller beobachteten Firmen (letzte 7 Tage), Insiderkäufe hervorgehoben
 function recentFilingsHtml() {
@@ -1122,8 +1228,13 @@ function filingRow(e, withFirm) {
     <span class="muted small">${/^\d/.test(e.form || "") ? "Form " : ""}${esc(e.form)}</span></td></tr>`;
 }
 function firmAgendaHtml(key) {
-  const list = agendaUpcoming(null).filter((e) => e.firma_key === key);
-  return list.length ? `<h4>Termine</h4>${list.map((e) => agendaItemHtml(e, false)).join("")}` : "";
+  const r = (DATA.register || {})[key] || {}, ids = new Set([key, r.boersennotiert && r.boersenkuerzel].filter(Boolean));
+  const t = todayIso(), list = EVENTS().filter((e) => evDay(e) >= t && (e.affected || []).some((a) => ids.has(a.firma_key) || ids.has(a.ticker)))
+    .sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  if (!list.length) return "";
+  const own = (list[0].affected || []).find((a) => ids.has(a.firma_key) || ids.has(a.ticker));
+  return `<h4>Kalender (${list.length} Termine)</h4>${list.slice(0, 15).map((e) => agendaItemHtml(e, ids)).join("")}
+    <p><a class="btn" href="${esc(icsPath(firmId(own)))}" download>Kalender dieser Firma abonnieren (.ics)</a></p>`;
 }
 function firmFilingsHtml(key) {
   const list = (DATA.sec_ereignisse || {})[key] || [];
@@ -1131,32 +1242,6 @@ function firmFilingsHtml(key) {
   return `<h4>SEC-Pflichtmeldungen (${list.length})</h4><table class="hist">${list.slice(0, 15).map((e) => filingRow(e, false)).join("")}</table>
     ${list.length > 15 ? `<p class="muted small">… und ${list.length - 15} ältere (90 Tage)</p>` : ""}`;
 }
-// Kalenderdatei (.ics) für Google, Apple, Outlook: ganztägige Termine
-function icsText(s) { return String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); }
-function icsFold(line) { const out = []; while (line.length > 73) { out.push(line.slice(0, 73)); line = " " + line.slice(73); } out.push(line); return out.join("\r\n"); }
-function icsUid(e) { let h = 5381; for (const ch of `${e.datum}|${e.art}|${e.firma_key}|${e.titel}`) h = ((h * 33) ^ ch.charCodeAt(0)) >>> 0; return `${h.toString(36)}-${e.datum}@ole-radar`; }
-function buildIcs(rows) {
-  const stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z");
-  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ole Zukunftsfirmen-Radar//Termine//DE", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Ole Termine"];
-  for (const e of rows) {
-    const start = e.datum.replace(/-/g, "");
-    const next = new Date(e.datum + "T12:00:00Z"); next.setUTCDate(next.getUTCDate() + 1);
-    lines.push("BEGIN:VEVENT", `UID:${icsUid(e)}`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${start}`,
-      `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, "")}`,
-      icsFold(`SUMMARY:${icsText(`${e.art}: ${e.firma}${e.geschaetzt ? " (geschätzt)" : ""}`)}`),
-      icsFold(`DESCRIPTION:${icsText(`${e.titel}\nQuelle: ${e.quelle}`)}`));
-    if (safeUrl(e.url)) lines.push(icsFold(`URL:${safeUrl(e.url)}`));
-    lines.push("END:VEVENT");
-  }
-  lines.push("END:VCALENDAR");
-  return lines.join("\r\n") + "\r\n";
-}
-function downloadIcs(rows) {
-  const blob = new Blob([buildIcs(rows)], {type: "text/calendar;charset=utf-8"});
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ole-termine.ics";
-  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-}
-
 // ---------- Vergleich ----------
 let cmpSet = [];
 function renderTray() {

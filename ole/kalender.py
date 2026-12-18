@@ -141,7 +141,7 @@ def _match(events: dict, ev: dict) -> dict | None:
     """Gleiches Ereignis schon bekannt? 1. gleicher Quellen-Schlüssel, 2. gleiche Serie im Zeitfenster (Quartalszahlen),
     3. quellenübergreifend: gleicher Tag, gleiches Gremium und gleiche Uhrzeit oder ähnlicher Titel."""
     for old in events.values():
-        if old["id"] == ev["id"] or old["dedupe_key"] == ev["dedupe_key"]:
+        if old["id"] == ev["id"] or old["dedupe_key"] == ev["dedupe_key"] or (ev.get("key") and ev["key"] in old.get("keys", ())):
             return old
     if ev.get("serie"):
         for old in events.values():
@@ -176,21 +176,28 @@ def merge(events: dict, incoming: list[dict], prio: dict, now: datetime, log: li
     for ev in incoming:
         old = _match(events, ev)
         if old is None:
-            ev = dict(ev, retrieved_at=stamp, last_changed=stamp, aenderungen=[])
+            ev = dict(ev, retrieved_at=stamp, last_changed=stamp, aenderungen=[], keys=[ev["key"]] if ev.get("key") else [])
             events[ev["id"]] = ev
             added += 1
             continue
         old["retrieved_at"] = stamp
+        if ev.get("key") and ev["key"] not in old.setdefault("keys", []):
+            old["keys"].append(ev["key"])  # Schlüssel aller zusammengeführten Quellen: nächster Lauf findet das Event wieder
         if ev.get("manuell_id"):
             old["manuell_id"] = ev["manuell_id"]
         known = {(s["source"], s["url"]) for s in old.get("sources", [])}
         old["sources"] = old.get("sources", []) + [s for s in ev["sources"] if (s["source"], s["url"]) not in known]
         if rank(ev["source"]) <= rank(old["source"]):
+            takeover = ev["source"] != old["source"]
             for f in TRACKED:
                 if ev[f] != old[f] and not (f == "status" and old[f] == "done"):
-                    _log(old, f, old[f], ev[f], ev["source"], stamp, log)
+                    if not (takeover and f in ("title", "body")):  # andere Quelle benennt nur um: keine Änderung am Termin
+                        _log(old, f, old[f], ev[f], ev["source"], stamp, log)
+                        old["last_changed"] = stamp
                     old[f] = ev[f]
-                    old["last_changed"] = stamp
+            for f in FILL + ("notes",):
+                if ev.get(f):
+                    old[f] = ev[f]
             if rank(ev["source"]) < rank(old["source"]):
                 old["source"] = ev["source"]
             for f in ("category", "subtype", "importance", "vorschlag", "serie", "fenster_tage"):

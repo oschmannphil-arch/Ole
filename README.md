@@ -148,14 +148,67 @@ python -m pytest                      # Tests
 - **Volumen-Ausreißer:** Tage mit mindestens dreifachem Volumen (gegenüber dem Median der 50 Tage davor) sind im Chart
   markiert; ein frischer Ausreißer zeigt in der Liste „Vol ×N“. Die Analyse bekommt Volumen-Faktor und Ausreißer als Kontext.
 
-## Termin-Kalender (Tab „Termine“, ohne KI-Anfragen)
+## Ereigniskalender (Tab „Termine“, ohne KI-Anfragen)
 
-- **Börsengänge:** erster Handelstag laut Nasdaq-IPO-Kalender; sonst das Ende des gemeldeten Zeitraums („Q2 2027“, geschätzt).
-- **Ende der Haltefrist (Lock-up):** üblich 180 Tage nach dem Börsengang (geschätzt; die genaue Frist steht im Prospekt).
-- **Quartalszahlen** der börsennotierten Firmen (Yahoo Finance, einmal am Tag abgefragt).
-- **Behördenfristen:** Inkrafttreten und Ende der Kommentarfrist aus dem Federal Register.
-- Filter nach Art, nur Watchlist, Export als `.ics` für Google, Apple oder Outlook. Jede Firma zeigt ihre Termine und
-  SEC-Meldungen auch in der Detailansicht; die Analyse bekommt beides als Kontext.
+Für jede Firma im Radar (und jede mit eigenem Profil, z. B. NVIDIA) zeigt der Kalender die kursrelevanten Termine:
+Quartalszahlen, Wirtschaftsdaten, Anhörungen und Entscheidungen aus Politik und Regulierung. Jeder Termin nennt die
+betroffenen Firmen mit **Score 0–100 und Begründung** („NVDA – Absatzmarkt China (9,1 % Umsatz, GJ 2026)“).
+Die Quellen werden **einmal am Tag** abgefragt (stündlicher Lauf, je Quelle `alle_stunden: 24`), neue Termine kommen
+dazu, Verschiebungen und Absagen werden je Termin protokolliert und im Dashboard markiert.
+
+**Bedienen:** Zeitraum (Heute / Woche / Monat / alle kommenden / vergangene), Kategorie (Farbe), Filter nach Firma,
+Land, Gremium, Wichtigkeit, „nur bestätigte“, „nur Watchlist“. Antippen öffnet die Details: Beschreibung, Akteure,
+Konsens und Ist-Werte, Ergebnis, betroffene Firmen mit Begründung, Quellen, Änderungsverlauf. Die Detailansicht jeder Firma
+zeigt ihren Kalender. Uhrzeiten in Berliner Zeit, gespeichert wird in UTC.
+
+**Kalender abonnieren:** `kalender.ics` (alle Termine mit Firmenbezug) und `kalender/<ticker>.ics` je Firma, z. B.
+`https://oschmannphil-arch.github.io/Ole/kalender/nvda.ics`. In Google/Apple/Outlook als **Abo-Adresse** eintragen,
+dann aktualisiert er sich selbst; Erinnerungen 1 Tag und 1 Stunde vorher (`kalender.erinnerungen_minuten`).
+Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich oben im Dashboard.
+
+| Quelle | Was | Schlüssel |
+|---|---|---|
+| Yahoo Finance | Quartalszahlen: Termin, vor/nach Börse, Konsens EPS/Umsatz, Ist-Werte, Überraschung; Ex-Dividende | – |
+| docs.house.gov | Sitzungen der wichtigsten House-Ausschüsse (Status, verlegt, geschlossen/klassifiziert) | – |
+| senate.gov | Anhörungsplan des Senats | – |
+| Congress.gov API | Ausschusssitzungen mit Zeugenlisten | `CONGRESS_API_KEY` oder `DATA_GOV_API_KEY` (kostenlos, api.data.gov) |
+| Federal Register | Kommentarfristen, Inkrafttreten, Public Inspection (BIS, USTR, FTC, DOJ, NRC, DOE, FERC) | – |
+| BLS | Release-Kalender (CPI, Arbeitsmarkt, PPI) | – (`SEC_USER_AGENT` als Kontaktangabe) |
+| FRED/ALFRED | Release-Termine (BIP, PCE, Einzelhandel …), Vorwert und Ist-Wert | `FRED_API_KEY` (kostenlos) |
+| `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ) – gepflegt, mit Quellenlink | – |
+| Google News | Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt) | – |
+| Börsengänge, Lock-up-Ende | Nasdaq-IPO-Kalender bzw. Zeitraum aus Meldungen; Haltefrist üblich 180 Tage (geschätzt) | – |
+| `kalender/manuell.yaml` | eigene Termine (Vorrang vor allen Quellen) | – |
+
+Fehlt ein Schlüssel, ist die Quelle grau („inaktiv“), alles andere läuft weiter. Schlüssel als Repository-Secret anlegen
+(Settings → Secrets → Actions), lokal in `.env`. Konsens-Prognosen für Wirtschaftsdaten gibt es nicht kostenlos
+von offizieller Seite; das Feld bleibt leer.
+
+**Termine von Hand** (schreibt `kalender/manuell.yaml`, wirkt beim nächsten Lauf; die Datei lässt sich auch direkt auf github.com bearbeiten):
+
+```bash
+python -m ole.kalender_cli liste --ticker NVDA --tage 60
+python -m ole.kalender_cli neu --titel "Investor Day" --datum 2027-03-02 --uhrzeit 09:00 --kategorie corporate --ticker NVDA --quelle https://…
+python -m ole.kalender_cli status <id> postponed      # verschoben / cancelled / confirmed / tentative
+python -m ole.kalender_cli aendern <id> --ergebnis "EPS 2,90 $"
+python -m ole.kalender_cli loeschen <id>              # manuelle löschen, andere ausblenden
+python -m ole.kalender_cli bestaetigen <id>           # Vorschlag aus Nachrichten übernehmen (oder: verwerfen)
+```
+
+**Relevanz:** Direkte Nennung (Firma, Produkt, CEO/CFO/General Counsel) > zuständige Behörde > Branchenbegriff;
+dazu Fertigungsländer (gewichtet) und Absatzmärkte (nach Umsatzanteil), Gewicht des Termintyps, bestätigt > vorläufig.
+Gewichte und Schwellen: `kalender.relevanz` in `config.yaml`.
+
+**Profile pflegen:** Jede Firma im Register hat automatisch ein Profil (Name, Aliase, Kürzel, Sektor → Behörden und
+Stichwörter aus `kalender.sektoren`). Genauer wird es mit `profile/<TICKER>.yaml` (Vorlage: `profile/NVDA.yaml`):
+Fertigung mit Gewicht, Absatzmärkte mit Umsatzanteil aus dem letzten 10-K/20-F, Behörden, Ausschüsse, Partner (deren
+Quartalszahlen erscheinen mit niedrigerem Score), Personen, Nachrichtensuchen. **Nur belegte Zahlen mit Quelle eintragen**,
+Unbelegtes als `"TODO: prüfen"` – das zählt dann nicht. Wirtschaftsdaten anderer Länder erscheinen nur, wenn ein Profil
+dort Fertigung oder Absatz hat.
+
+**Offen:** BoJ-Termine 2027 außer Januar/Juli; Wirtschaftsdaten China, Taiwan, Südkorea, ifo, ZEW, PMI (keine offene
+Schnittstelle: als Liste in `kalender/makro.yaml` ergänzen); EU-Parlament, Bundestag, Legislativ-Yuan; Hauptversammlungen
+und Investor Days (bisher nur manuell). Automatische Profile ordnen Politik-Termine nur nach Sektor zu.
 
 ## Aufbau
 
@@ -169,7 +222,13 @@ ole/entities.py    Firmen unter verschiedenen Namen zusammenführen
 ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schlüssel)
 ole/gov.py         Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
-ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen)
+ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen) – Quelle für den Ereigniskalender
+ole/kalender.py    Ereigniskalender: Event-Modell, Zusammenführen, Änderungsprotokoll, ein Lauf
+ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, News)
+ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring
+ole/kalender_cli.py  Termine von Hand pflegen
+profile/           ausführliche Profile (NVDA.yaml)
+kalender/          manuelle Termine, Zentralbank-Termine
 ole/quotes.py      Tageskerzen mit Volumen, Volumen-Ausreißer
 ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)
