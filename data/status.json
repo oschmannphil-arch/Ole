@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T08:29:31+00:00",
- "ende": "2026-12-18T08:30:38+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 18,
- "uebersprungen": 3,
- "verarbeitet": 18,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-18T09:29:31+00:00",
+ "ende": "2026-12-18T09:30:48+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 17,
+ "uebersprungen": 5,
+ "verarbeitet": 0,
+ "offen": 17,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -31,14 +27,14 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "17 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 65,
   "ohne_analyse": [
    "lucidean"
   ],
-  "aelteste_analyse_stunden": 37.0,
+  "aelteste_analyse_stunden": 38.0,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -77,13 +73,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 12,
   "kuerzel": 17
  },
  "termine": {
@@ -115,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 363,
+   "anzahl": 366,
    "fehler": ""
   },
   {
