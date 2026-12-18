@@ -29,9 +29,24 @@
   "NANO": "2026-12-18T13:29:34+00:00",
   "SGRX": "2026-12-18T13:29:34+00:00",
   "VRT": "2026-12-18T13:29:34+00:00",
-  "EQIX": "2026-12-18T13:29:34+00:00"
+  "EQIX": "2026-12-18T13:29:34+00:00",
+  "NBIS": "2026-12-18T14:17:05+00:00",
+  "PLTR": "2026-12-18T14:17:05+00:00",
+  "OKLO": "2026-12-18T14:17:05+00:00",
+  "CEG": "2026-12-18T14:17:05+00:00",
+  "VST": "2026-12-18T14:17:05+00:00",
+  "NNE": "2026-12-18T14:17:05+00:00",
+  "ISRG": "2026-12-18T14:17:05+00:00",
+  "SYM": "2026-12-18T14:17:05+00:00",
+  "TSLA": "2026-12-18T14:17:05+00:00",
+  "QQQ": "2026-12-18T14:17:05+00:00",
+  "AVGO": "2026-12-18T14:17:05+00:00",
+  "ARM": "2026-12-18T14:17:05+00:00",
+  "UMC": "2026-12-18T14:17:05+00:00",
+  "005930.KS": "2026-12-18T14:17:05+00:00",
+  "2449.TW": "2026-12-18T14:17:05+00:00"
  },
- "aktualisiert": "2026-12-18T13:29:34+00:00",
+ "aktualisiert": "2026-12-18T14:17:05+00:00",
  "events": [
   {
    "id": "401cf8b25be2",
@@ -2671,6 +2686,47 @@
    ]
   },
   {
+   "id": "abe0d1a466d6",
+   "dedupe_key": "yahoo||2026-09-29|ex dividende 005930 ks 005930 ks",
+   "key": "exdiv|005930.KS|2026-09-29",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende 005930.KS (005930.KS)",
+   "description": "",
+   "start": "2026-09-29",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/005930.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/005930.KS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "005930.KS"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|005930.KS|2026-09-29"
+   ]
+  },
+  {
    "id": "6e2685497549",
    "dedupe_key": "house|house committee ways means|2026-10-06|one big beautiful bill delivering small business manufacturing working families",
    "key": "house|119575",
@@ -2820,6 +2876,211 @@
    "aenderungen": [],
    "keys": [
     "earnings|TSM|2026-10-15"
+   ]
+  },
+  {
+   "id": "2abd91ab6314",
+   "dedupe_key": "yahoo||2026-10-20|quartalszahlen isrg",
+   "key": "earnings|ISRG|2026-10-20",
+   "serie": "earnings|ISRG",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen ISRG",
+   "description": "",
+   "start": "2026-10-20",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 30,
+     "relevance_reason": "SPAI – Vergleichsfirma im Sektor Robotik: ISRG (ISRG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 30,
+     "relevance_reason": "PRZO – Vergleichsfirma im Sektor Robotik: ISRG (ISRG)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/ISRG",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/ISRG"
+    }
+   ],
+   "outcome": "EPS 3,00 $ (Konsens 2,64 $, Überraschung +13,61 %) · Umsatz 3,05 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "ISRG",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 2.64,
+    "eps_ist": 3.0,
+    "ueberraschung": 13.61,
+    "umsatz_ist": 3048700000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|ISRG|2026-10-20"
+   ]
+  },
+  {
+   "id": "7f1755bdba88",
+   "dedupe_key": "yahoo||2026-10-21|quartalszahlen tsla",
+   "key": "earnings|TSLA|2026-10-21",
+   "serie": "earnings|TSLA",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen TSLA",
+   "description": "",
+   "start": "2026-10-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 30,
+     "relevance_reason": "SPAI – Vergleichsfirma im Sektor Robotik: TSLA (TSLA)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 30,
+     "relevance_reason": "PRZO – Vergleichsfirma im Sektor Robotik: TSLA (TSLA)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/TSLA",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/TSLA"
+    }
+   ],
+   "outcome": "EPS 0,48 $ (Konsens 0,45 $, Überraschung +6,40 %) · Umsatz 28,05 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "TSLA",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.45,
+    "eps_ist": 0.48,
+    "ueberraschung": 6.4,
+    "umsatz_ist": 28046000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|TSLA|2026-10-21"
+   ]
+  },
+  {
+   "id": "d4710cfc97e4",
+   "dedupe_key": "yahoo||2026-10-28|quartalszahlen 005930 ks",
+   "key": "earnings|005930.KS|2026-10-28",
+   "serie": "earnings|005930.KS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 005930.KS",
+   "description": "",
+   "start": "2026-10-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 40,
+     "relevance_reason": "AMD – Zulieferer (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Wettbewerber (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 40,
+     "relevance_reason": "INTC – Wettbewerber (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Zulieferer (Foundry, Speicher): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/005930.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/005930.KS"
+    }
+   ],
+   "outcome": "EPS 11.462,00 $ (Konsens 13.710,03 $, Überraschung -16,40 %) · Umsatz 195.253,21 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "005930.KS",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 13710.03,
+    "eps_ist": 11462.0,
+    "ueberraschung": -16.4,
+    "umsatz_ist": 195253209000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|005930.KS|2026-10-28"
    ]
   },
   {
@@ -3163,6 +3424,109 @@
    ]
   },
   {
+   "id": "498f429376eb",
+   "dedupe_key": "yahoo||2026-11-02|quartalszahlen pltr",
+   "key": "earnings|PLTR|2026-11-02",
+   "serie": "earnings|PLTR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen PLTR",
+   "description": "",
+   "start": "2026-11-02",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NSCL",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 30,
+     "relevance_reason": "NSCL – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 30,
+     "relevance_reason": "GRRR – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 30,
+     "relevance_reason": "SPAI – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 30,
+     "relevance_reason": "SGRX – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 30,
+     "relevance_reason": "ANT – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 30,
+     "relevance_reason": "CRWV – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 30,
+     "relevance_reason": "ORCL – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/PLTR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/PLTR"
+    }
+   ],
+   "outcome": "EPS 0,44 $ (Konsens 0,41 $, Überraschung +8,41 %) · Umsatz 2,31 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "PLTR",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.41,
+    "eps_ist": 0.44,
+    "ueberraschung": 8.41,
+    "umsatz_ist": 2313411000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|PLTR|2026-11-02"
+   ]
+  },
+  {
    "id": "92a9f6cc90a0",
    "dedupe_key": "yahoo||2026-11-03|quartalszahlen amd",
    "key": "earnings|AMD|2026-11-03",
@@ -3364,6 +3728,85 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMCI|2026-11-03"
+   ]
+  },
+  {
+   "id": "7ea8d4f995c5",
+   "dedupe_key": "yahoo||2026-11-04|quartalszahlen arm",
+   "key": "earnings|ARM|2026-11-04",
+   "serie": "earnings|ARM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen ARM",
+   "description": "",
+   "start": "2026-11-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 30,
+     "relevance_reason": "GFS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 30,
+     "relevance_reason": "INTC – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/ARM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/ARM"
+    }
+   ],
+   "outcome": "EPS 0,52 $ (Konsens 0,48 $, Überraschung +9,33 %) · Umsatz 1,44 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "ARM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.48,
+    "eps_ist": 0.52,
+    "ueberraschung": 9.33,
+    "umsatz_ist": 1443000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|ARM|2026-11-04"
    ]
   },
   {
@@ -3642,6 +4085,260 @@
    ]
   },
   {
+   "id": "729ff52c7c9d",
+   "dedupe_key": "yahoo||2026-11-06|quartalszahlen oklo",
+   "key": "earnings|OKLO|2026-11-06",
+   "serie": "earnings|OKLO",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen OKLO",
+   "description": "",
+   "start": "2026-11-06",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 30,
+     "relevance_reason": "DJT – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 30,
+     "relevance_reason": "SMR – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 30,
+     "relevance_reason": "USAR – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 30,
+     "relevance_reason": "UUUU – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/OKLO",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/OKLO"
+    }
+   ],
+   "outcome": "EPS -0,22 $ (Konsens -0,26 $, Überraschung +14,79 %) · Umsatz 0,00 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "OKLO",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.26,
+    "eps_ist": -0.22,
+    "ueberraschung": 14.79,
+    "umsatz_ist": 1861000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|OKLO|2026-11-06"
+   ]
+  },
+  {
+   "id": "9e6bac130422",
+   "dedupe_key": "yahoo||2026-11-09|quartalszahlen ceg",
+   "key": "earnings|CEG|2026-11-09",
+   "serie": "earnings|CEG",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen CEG",
+   "description": "",
+   "start": "2026-11-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 30,
+     "relevance_reason": "DJT – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 30,
+     "relevance_reason": "SMR – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 30,
+     "relevance_reason": "USAR – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 30,
+     "relevance_reason": "UUUU – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/CEG",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/CEG"
+    }
+   ],
+   "outcome": "EPS 5,06 $ (Konsens 3,89 $, Überraschung +30,08 %) · Umsatz 9,55 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "CEG",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 3.89,
+    "eps_ist": 5.06,
+    "ueberraschung": 30.08,
+    "umsatz_ist": 9550000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|CEG|2026-11-09"
+   ]
+  },
+  {
    "id": "c15bbc37e7f0",
    "dedupe_key": "yahoo||2026-11-09|quartalszahlen fervo energy frvo",
    "key": "earnings|FRVO|2026-11-09",
@@ -3755,6 +4452,133 @@
    "aenderungen": [],
    "keys": [
     "earnings|USAR|2026-11-09"
+   ]
+  },
+  {
+   "id": "7966ea7ac867",
+   "dedupe_key": "yahoo||2026-11-09|quartalszahlen vst",
+   "key": "earnings|VST|2026-11-09",
+   "serie": "earnings|VST",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen VST",
+   "description": "",
+   "start": "2026-11-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 30,
+     "relevance_reason": "DJT – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 30,
+     "relevance_reason": "SMR – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 30,
+     "relevance_reason": "USAR – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 30,
+     "relevance_reason": "UUUU – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VST",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VST"
+    }
+   ],
+   "outcome": "EPS 3,23 $ (Konsens 2,28 $, Überraschung +41,41 %) · Umsatz 6,35 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "VST",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.28,
+    "eps_ist": 3.23,
+    "ueberraschung": 41.41,
+    "umsatz_ist": 6347000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|VST|2026-11-09"
    ]
   },
   {
@@ -4037,6 +4861,61 @@
    "aenderungen": [],
    "keys": [
     "bill|119|HR|10989|2026-11-10"
+   ]
+  },
+  {
+   "id": "b71aac9a3d55",
+   "dedupe_key": "yahoo||2026-11-10|quartalszahlen 2449 tw",
+   "key": "earnings|2449.TW|2026-11-10",
+   "serie": "earnings|2449.TW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 2449.TW",
+   "description": "",
+   "start": "2026-11-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 40,
+     "relevance_reason": "AMD – Zulieferer (Test): KYEC (2449.TW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/2449.TW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/2449.TW"
+    }
+   ],
+   "outcome": "EPS 2,06 $ (Konsens 2,15 $, Überraschung -4,21 %) · Umsatz 12,14 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "2449.TW",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.15,
+    "eps_ist": 2.06,
+    "ueberraschung": -4.21,
+    "umsatz_ist": 12142259000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|2449.TW|2026-11-10"
    ]
   },
   {
@@ -4560,6 +5439,125 @@
    ]
   },
   {
+   "id": "f9c03d7c57e6",
+   "dedupe_key": "yahoo||2026-11-12|quartalszahlen nbis",
+   "key": "earnings|NBIS|2026-11-12",
+   "serie": "earnings|NBIS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen NBIS",
+   "description": "",
+   "start": "2026-11-12",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NSCL",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 30,
+     "relevance_reason": "NSCL – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 30,
+     "relevance_reason": "GRRR – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 30,
+     "relevance_reason": "SGRX – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 30,
+     "relevance_reason": "CRWV – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 30,
+     "relevance_reason": "ORCL – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/NBIS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/NBIS"
+    }
+   ],
+   "outcome": "EPS -0,13 $ (Konsens -1,24 $, Überraschung +89,50 %) · Umsatz 0,98 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "NBIS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -1.24,
+    "eps_ist": -0.13,
+    "ueberraschung": 89.5,
+    "umsatz_ist": 980800000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|NBIS|2026-11-12"
+   ]
+  },
+  {
    "id": "1506eef1d0e2",
    "dedupe_key": "yahoo||2026-11-12|quartalszahlen x energy xe",
    "key": "earnings|XE|2026-11-12",
@@ -4709,6 +5707,47 @@
    "aenderungen": [],
    "keys": [
     "earnings|OBAI|2026-11-13"
+   ]
+  },
+  {
+   "id": "9d530e34e366",
+   "dedupe_key": "yahoo||2026-11-16|ex dividende ceg ceg",
+   "key": "exdiv|CEG|2026-11-16",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende CEG (CEG)",
+   "description": "",
+   "start": "2026-11-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/CEG",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/CEG"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "CEG"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|CEG|2026-11-16"
    ]
   },
   {
@@ -5605,6 +6644,69 @@
    ]
   },
   {
+   "id": "09441cc98de5",
+   "dedupe_key": "yahoo||2026-11-23|quartalszahlen sym",
+   "key": "earnings|SYM|2026-11-23",
+   "serie": "earnings|SYM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen SYM",
+   "description": "",
+   "start": "2026-11-23",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 30,
+     "relevance_reason": "SPAI – Vergleichsfirma im Sektor Robotik: SYM (SYM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 30,
+     "relevance_reason": "PRZO – Vergleichsfirma im Sektor Robotik: SYM (SYM)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/SYM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/SYM"
+    }
+   ],
+   "outcome": "EPS 0,17 $ (Konsens 0,16 $, Überraschung +8,34 %) · Umsatz 0,78 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "SYM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.16,
+    "eps_ist": 0.17,
+    "ueberraschung": 8.34,
+    "umsatz_ist": 777606000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|SYM|2026-11-23"
+   ]
+  },
+  {
    "id": "70c41eb6fecb",
    "dedupe_key": "yahoo||2026-11-24|ex dividende vrt vrt",
    "key": "exdiv|VRT|2026-11-24",
@@ -5643,6 +6745,133 @@
    "aenderungen": [],
    "keys": [
     "exdiv|VRT|2026-11-24"
+   ]
+  },
+  {
+   "id": "9bd81a4d8366",
+   "dedupe_key": "yahoo||2026-11-30|quartalszahlen nne",
+   "key": "earnings|NNE|2026-11-30",
+   "serie": "earnings|NNE",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen NNE",
+   "description": "",
+   "start": "2026-11-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AXM",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXM – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SBE",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 30,
+     "relevance_reason": "SBE – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 30,
+     "relevance_reason": "DJT – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 30,
+     "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 30,
+     "relevance_reason": "SMR – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 30,
+     "relevance_reason": "USAR – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 30,
+     "relevance_reason": "UUUU – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/NNE",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/NNE"
+    }
+   ],
+   "outcome": "EPS -0,26 $ (Konsens -0,29 $, Überraschung +9,45 %) · Umsatz 0,00 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "NNE",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.29,
+    "eps_ist": -0.26,
+    "ueberraschung": 9.45,
+    "umsatz_ist": 987239.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|NNE|2026-11-30"
    ]
   },
   {
@@ -5734,7 +6963,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6564,7 +7793,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7077,7 +8306,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7364,6 +8593,109 @@
    "aenderungen": [],
    "keys": [
     "bill|119|SJRES|221|2026-12-08"
+   ]
+  },
+  {
+   "id": "21905c04e809",
+   "dedupe_key": "yahoo||2026-12-09|quartalszahlen avgo",
+   "key": "earnings|AVGO|2026-12-09",
+   "serie": "earnings|AVGO",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen AVGO",
+   "description": "",
+   "start": "2026-12-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 40,
+     "relevance_reason": "AMD – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 30,
+     "relevance_reason": "GFS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 30,
+     "relevance_reason": "INTC – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/AVGO",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/AVGO"
+    }
+   ],
+   "outcome": "EPS 3,91 $ (Konsens 3,83 $, Überraschung +2,14 %) · Umsatz 35,44 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "AVGO",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 3.83,
+    "eps_ist": 3.91,
+    "ueberraschung": 2.14,
+    "umsatz_ist": 35442000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|AVGO|2026-12-09"
    ]
   },
   {
@@ -8571,7 +9903,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10718,6 +12050,47 @@
    ]
   },
   {
+   "id": "1377843059a6",
+   "dedupe_key": "yahoo||2026-12-21|ex dividende avgo avgo",
+   "key": "exdiv|AVGO|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende AVGO (AVGO)",
+   "description": "",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/AVGO",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/AVGO"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "AVGO"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|AVGO|2026-12-21"
+   ]
+  },
+  {
    "id": "ac347065a36a",
    "dedupe_key": "federal_register|nuclear regulatory commission|2026-12-21|inkrafttreten exemptions from materials licensing",
    "key": "fr|2026-20336|rule_effective",
@@ -11117,6 +12490,47 @@
    "aenderungen": [],
    "keys": [
     "exdiv|GFS|2026-12-22"
+   ]
+  },
+  {
+   "id": "b49be29eeda4",
+   "dedupe_key": "yahoo||2026-12-22|ex dividende vst vst",
+   "key": "exdiv|VST|2026-12-22",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende VST (VST)",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VST",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VST"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "VST"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|VST|2026-12-22"
    ]
   },
   {
@@ -13986,7 +15400,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14370,7 +15784,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16675,6 +18089,50 @@
    ]
   },
   {
+   "id": "c932dfdc62ba",
+   "dedupe_key": "yahoo||2027-01-21|quartalszahlen isrg",
+   "key": "earnings|ISRG|2027-01-21",
+   "serie": "earnings|ISRG",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen ISRG",
+   "description": "Konsens: EPS 2,95 $, Umsatz 3,24 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/ISRG",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/ISRG"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "ISRG",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 2.95408,
+    "umsatz_konsens": 3237528740.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|ISRG|2027-01-21"
+   ]
+  },
+  {
    "id": "442a16ea0f70",
    "dedupe_key": "makro_liste|bank japan|2027-01-22|boj zinsentscheid",
    "key": "makro|boj|2027-01-22",
@@ -17073,6 +18531,188 @@
    "aenderungen": [],
    "keys": [
     "makro|fomc|2027-01-27"
+   ]
+  },
+  {
+   "id": "30dcc6c2373e",
+   "dedupe_key": "yahoo||2027-01-27|quartalszahlen 005930 ks",
+   "key": "earnings|005930.KS|2027-01-27",
+   "serie": "earnings|005930.KS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 005930.KS",
+   "description": "Konsens: EPS 16.346,68 $, Umsatz 222.150,53 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 32,
+     "relevance_reason": "AMD – Zulieferer (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 32,
+     "relevance_reason": "GFS – Wettbewerber (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 32,
+     "relevance_reason": "INTC – Wettbewerber (Foundry): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Zulieferer (Foundry, Speicher): Samsung Electronics (005930.KS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/005930.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/005930.KS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "005930.KS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 16346.678,
+    "umsatz_konsens": 222150525110000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|005930.KS|2027-01-27"
+   ]
+  },
+  {
+   "id": "b3416cedd9fc",
+   "dedupe_key": "yahoo||2027-01-27|quartalszahlen tsla",
+   "key": "earnings|TSLA|2027-01-27",
+   "serie": "earnings|TSLA",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen TSLA",
+   "description": "Konsens: EPS 0,51 $, Umsatz 29,05 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/TSLA",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/TSLA"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "TSLA",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.50687,
+    "umsatz_konsens": 29050181190.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|TSLA|2027-01-27"
+   ]
+  },
+  {
+   "id": "b5b9da345ce8",
+   "dedupe_key": "yahoo||2027-01-27|quartalszahlen umc",
+   "key": "earnings|UMC|2027-01-27",
+   "serie": "earnings|UMC",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen UMC",
+   "description": "Konsens: EPS 0,22 $, Umsatz 77,05 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 32,
+     "relevance_reason": "AMD – Zulieferer (Foundry): UMC (UMC)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 32,
+     "relevance_reason": "GFS – Wettbewerber: UMC (UMC)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/UMC",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/UMC"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "UMC",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.22134,
+    "umsatz_konsens": 77054073570.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|UMC|2027-01-27"
    ]
   },
   {
@@ -18106,6 +19746,94 @@
    ]
   },
   {
+   "id": "88bf08f256ab",
+   "dedupe_key": "yahoo||2027-02-01|quartalszahlen pltr",
+   "key": "earnings|PLTR|2027-02-01",
+   "serie": "earnings|PLTR",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen PLTR",
+   "description": "Konsens: EPS 0,52 $, Umsatz 2,67 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/PLTR",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/PLTR"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "PLTR",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.52291,
+    "umsatz_konsens": 2674889040.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|PLTR|2027-02-01"
+   ]
+  },
+  {
+   "id": "f328faf171ea",
+   "dedupe_key": "yahoo||2027-02-01|quartalszahlen sym",
+   "key": "earnings|SYM|2027-02-01",
+   "serie": "earnings|SYM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen SYM",
+   "description": "Konsens: EPS 0,17 $, Umsatz 0,82 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/SYM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/SYM"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "SYM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.17025,
+    "umsatz_konsens": 818675810.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|SYM|2027-02-01"
+   ]
+  },
+  {
    "id": "d30bf09c7981",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-02-01|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-02-01",
@@ -18590,6 +20318,83 @@
    ]
   },
   {
+   "id": "abc69cbeeffa",
+   "dedupe_key": "yahoo||2027-02-03|quartalszahlen arm",
+   "key": "earnings|ARM|2027-02-03",
+   "serie": "earnings|ARM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen ARM",
+   "description": "Konsens: EPS 0,56 $, Umsatz 1,54 Mrd. $ · nach Börsenschluss",
+   "start": "2027-02-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 30,
+     "relevance_reason": "GFS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 30,
+     "relevance_reason": "INTC – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/ARM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/ARM"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "ARM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 0.56353,
+    "umsatz_konsens": 1538284740.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|ARM|2027-02-03"
+   ]
+  },
+  {
    "id": "b9e37c53cf62",
    "dedupe_key": "makro_liste|ezb rat|2027-02-04|ezb zinsentscheid mit pressekonferenz",
    "key": "makro|ezb|2027-02-04",
@@ -19061,6 +20866,50 @@
    ]
   },
   {
+   "id": "0a4be4475222",
+   "dedupe_key": "yahoo||2027-02-11|quartalszahlen nbis",
+   "key": "earnings|NBIS|2027-02-11",
+   "serie": "earnings|NBIS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen NBIS",
+   "description": "Konsens: EPS -0,86 $, Umsatz 1,21 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-11",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/NBIS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/NBIS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "NBIS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.86,
+    "umsatz_konsens": 1213839640.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|NBIS|2027-02-11"
+   ]
+  },
+  {
    "id": "878bf2c0d2ac",
    "dedupe_key": "makro_liste|deutscher bundestag|2027-02-15|sitzungswoche des bundestags",
    "key": "makro|bundestag|2027-02-15",
@@ -19393,6 +21242,50 @@
    ]
   },
   {
+   "id": "5d1092166f24",
+   "dedupe_key": "yahoo||2027-02-16|quartalszahlen nne",
+   "key": "earnings|NNE|2027-02-16",
+   "serie": "earnings|NNE",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen NNE",
+   "description": "Konsens: EPS -0,41 $, Umsatz 0,00 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/NNE",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/NNE"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "NNE",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.40667,
+    "umsatz_konsens": 1242670.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|NNE|2027-02-16"
+   ]
+  },
+  {
    "id": "feee909869fc",
    "dedupe_key": "makro_liste|zew mannheim|2027-02-16|zew konjunkturerwartungen",
    "key": "makro|zew|2027-02-16",
@@ -19547,6 +21440,50 @@
    "aenderungen": [],
    "keys": [
     "makro|ifo|2027-02-22"
+   ]
+  },
+  {
+   "id": "c3e64b1d068c",
+   "dedupe_key": "yahoo||2027-02-24|quartalszahlen ceg",
+   "key": "earnings|CEG|2027-02-24",
+   "serie": "earnings|CEG",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen CEG",
+   "description": "Konsens: EPS 2,43 $, Umsatz 8,44 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-24",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/CEG",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/CEG"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "CEG",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.42904,
+    "umsatz_konsens": 8441737450.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|CEG|2027-02-24"
    ]
   },
   {
@@ -19815,6 +21752,50 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMR|2027-02-25"
+   ]
+  },
+  {
+   "id": "babee6a03e23",
+   "dedupe_key": "yahoo||2027-02-25|quartalszahlen vst",
+   "key": "earnings|VST|2027-02-25",
+   "serie": "earnings|VST",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen VST",
+   "description": "Konsens: EPS 2,07 $, Umsatz 5,67 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-25",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/VST",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/VST"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "VST",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.07201,
+    "umsatz_konsens": 5665881410.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|VST|2027-02-25"
    ]
   },
   {
@@ -20573,6 +22554,107 @@
    ]
   },
   {
+   "id": "6f6e10820537",
+   "dedupe_key": "yahoo||2027-03-03|quartalszahlen avgo",
+   "key": "earnings|AVGO|2027-03-03",
+   "serie": "earnings|AVGO",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen AVGO",
+   "description": "Konsens: EPS 3,83 $, Umsatz 38,80 Mrd. $ · nach Börsenschluss",
+   "start": "2027-03-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 40,
+     "relevance_reason": "AMD – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 30,
+     "relevance_reason": "GFS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 30,
+     "relevance_reason": "INTC – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/AVGO",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/AVGO"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "AVGO",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 3.82818,
+    "umsatz_konsens": 38800472370.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|AVGO|2027-03-03"
+   ]
+  },
+  {
    "id": "9673967a3b8d",
    "dedupe_key": "makro_liste|nationaler volkskongress npc|2027-03-05|china jahrestagung nationaler volkskongress eröffnung regierungsbericht mit wachstumsziel",
    "key": "makro|cn_npc|2027-03-05",
@@ -20631,6 +22713,59 @@
    "aenderungen": [],
    "keys": [
     "makro|cn_npc|2027-03-05"
+   ]
+  },
+  {
+   "id": "ebd67546a257",
+   "dedupe_key": "yahoo||2027-03-05|quartalszahlen 2449 tw",
+   "key": "earnings|2449.TW|2027-03-05",
+   "serie": "earnings|2449.TW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 2449.TW",
+   "description": "Konsens: EPS 2,21 $, Umsatz 13,20 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-05",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 32,
+     "relevance_reason": "AMD – Zulieferer (Test): KYEC (2449.TW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/2449.TW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/2449.TW"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "2449.TW",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 2.20758,
+    "umsatz_konsens": 13200847110.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|2449.TW|2027-03-05"
    ]
   },
   {
@@ -20858,7 +22993,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20907,6 +23042,50 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-03-15"
+   ]
+  },
+  {
+   "id": "331550ad8984",
+   "dedupe_key": "yahoo||2027-03-16|quartalszahlen oklo",
+   "key": "earnings|OKLO|2027-03-16",
+   "serie": "earnings|OKLO",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen OKLO",
+   "description": "Konsens: EPS -0,29 $, Umsatz 0,00 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/OKLO",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/OKLO"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "OKLO",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.28713,
+    "umsatz_konsens": 1349200.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:17:05Z",
+   "last_changed": "2026-12-18T14:17:05Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|OKLO|2027-03-16"
    ]
   },
   {
@@ -21870,7 +24049,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23747,7 +25926,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:17:05Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31665,8 +33844,8 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 16,
-   "abgerufen_am": "2026-12-18T13:29:34+00:00"
+   "anzahl": 31,
+   "abgerufen_am": "2026-12-18T14:17:05+00:00"
   },
   "house": {
    "ok": true,

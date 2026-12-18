@@ -15168,5 +15168,128 @@
   "veroeffentlicht": "2026-12-16T12:00:00+00:00",
   "bewertet_am": "2026-12-18T12:34:29+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bac2dc7a51d65681",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence hat in einer Finanzierungsrunde 1,5 Milliarden US-Dollar eingesammelt, um universelle KI-Modelle für Robotik zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 0
+  },
+  "score": 75,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen zieht hochkarätige Investoren an und entwickelt grundlegende KI-Software für die Steuerung verschiedenster Robotik-Hardware, was enormen Marktbedarf deckt.",
+  "risiken": "Hoher Kapitalbedarf und intensive Konkurrenz im Bereich Robotik-KI.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Physical Intelligence Raises $1.5 Billion for a Robot Brain - www.trendingtopics.eu",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mc0FBLS1nd29ocW9FcUJ4dlkwVll3T3pNZUEteVZrdWx0X2MtSkUtUTRaVWdUYWNnSDZCRUU5d0VXRGZvTXdDOUwxNHZtdjhLbFhNMmtnQVhmMW9IM3FSV3ZsVDhkU1VONnluc3VhRjd0UQ?oc=5",
+  "veroeffentlicht": "2026-12-18T11:52:03+00:00",
+  "bewertet_am": "2026-12-18T14:20:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d13efbf312d25e26",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Halbleiter",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das auf fortschrittliche Werkstoffe und additive Fertigung spezialisierte Unternehmen 6K plant den Gang an die Börse durch eine SPAC-Merger-Transaktion, die das Unternehmen mit 550 Millionen US-Dollar bewertet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die Transaktion über einen SPAC-Zusammenschluss ist offiziell verkündet, wodurch der Börsengang als hochgradig wahrscheinlich gilt.",
+  "risiken": "Typische Risiken von SPAC-Transaktionen und Volatilität bei Industrie- und Technologiewerten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DDD",
+   "SSYS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.55,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "6K to go public through a SPAC merger that values it at $550 million - 3d adept",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84bXhldEQ0VWZZaEhFVzJJcUdTYnQ0dlBreXVQblVvT2N4M1hZZnhaX3pjbm5sOWhYcDFkMjJ0TzNXdjQzemI3TVg2a2RBdE15dUdGbWVYc1Joa05EUDNv?oc=5",
+  "veroeffentlicht": "2026-12-18T12:08:47+00:00",
+  "bewertet_am": "2026-12-18T14:20:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8159435ff2fb5f47",
+  "firma": "Fervo Energy",
+  "firma_key": "fervo energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Fervo Energy hat ein staatliches US-Darlehen des Energieministeriums in Höhe von 4,8 Milliarden US-Dollar erhalten, um Geothermie-Kraftwerke für die Stromversorgung von Google-Rechenzentren auszubauen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das DOE-Darlehen ist offiziell bewilligt und liefert massiven Rückenwind für geothermische Energie zur Deckung des enormen Strombedarfs von KI-Rechenzentren.",
+  "risiken": "Hohe kapitalintensive Infrastrukturprojekte mit langen Realisierungszeiten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "GEV",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 4800.0,
+  "quelle": "google_news",
+  "titel": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNb3F1bFpUdXlDbUxzeGJxTlIzZmxwMGQ2aTRLcnZNRWZGR3VkYlROaENtNE9RTkpOZXAyR3pCdnhYcUNwMzJNUWFhdVp5YVRzTVNKVFJ4WnpvcnAwQm40V09UY041ZUdIeVdCYnRER1dNQnphalJlLUllVlBrYUtUZWNrMWF3TVdnZ3VwX1M4anVpVmZadHRhNFhCZkRpNVU4RkJZNGxlVnNDX2FSTnRfenU2RTdFNWc4ajFHRFJkNGhpVkQzeGdMSTd1NEgtN0c1dk03UzNtd05sYWty?oc=5",
+  "veroeffentlicht": "2026-12-16T17:43:46+00:00",
+  "bewertet_am": "2026-12-18T14:20:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

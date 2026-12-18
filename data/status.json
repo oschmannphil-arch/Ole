@@ -1,33 +1,35 @@
 {
- "letzter_lauf": "2026-12-18T13:29:34+00:00",
- "ende": "2026-12-18T13:53:04+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 54,
- "uebersprungen": 17,
- "verarbeitet": 0,
- "offen": 54,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-18T14:17:05+00:00",
+ "ende": "2026-12-18T14:22:21+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 65,
+ "uebersprungen": 19,
+ "verarbeitet": 65,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
-   "gemini-3.5-flash-lite": 4
+   "gemini-4-hydrogen": 7,
+   "gemini-3.5-flash-lite": 7
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {
-   "google-suche": "2026-12-18T13:38+00:00"
+   "google-suche": "2026-12-18T15:21+00:00"
   },
   "nachholen": {
    "analyse": true,
@@ -36,7 +38,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "54 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
@@ -45,7 +47,7 @@
    "lucidean",
    "orca computing"
   ],
-  "aelteste_analyse_stunden": 42.0,
+  "aelteste_analyse_stunden": 42.8,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -101,7 +103,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 2,
   "kuerzel": 17
  },
  "termine": {
@@ -112,8 +114,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 310,
-  "neu": 22
+  "eintraege": 341,
+  "neu": 31
  },
  "analysen": 0,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
@@ -139,7 +141,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 392,
+   "anzahl": 351,
    "fehler": ""
   },
   {
