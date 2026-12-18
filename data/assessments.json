@@ -15085,5 +15085,88 @@
   "veroeffentlicht": "2026-12-18T10:26:30+00:00",
   "bewertet_am": "2026-12-18T10:30:55+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5e921473e9909e42",
+  "firma": "Sharon AI",
+  "firma_key": "sharon",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Sharon AI hat sich eine GPU-besicherte Kreditfazilität über 400 Millionen US-Dollar von Brookfield gesichert und einen Cluster mit 8.000 B300-GPUs in Australien in Betrieb genommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Bedarf an KI-Rechenleistung und Neocloud-Infrastruktur wächst stark. Die Partnerschaft mit einem großen Infrastrukturinvestor wie Brookfield und der Einsatz moderner B300-GPUs stärken die Marktposition in Australien und Neuseeland.",
+  "risiken": "Hoher Kapitalbedarf und Verschuldung durch GPU-besicherte Kredite sowie starker Wettbewerb durch Hyperscaler und andere Neocloud-Anbieter.",
+  "boersenkuerzel": "SHAZ",
+  "vergleichsfirmen": [
+   "NBIS",
+   "CRWV",
+   "APLD"
+  ],
+  "aliase": [
+   "SharonAI Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 400.0,
+  "quelle": "pressemitteilungen",
+  "titel": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
+  "url": "https://www.prnewswire.com/news-releases/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield-302971644.html",
+  "veroeffentlicht": "2026-12-18T12:00:00+00:00",
+  "bewertet_am": "2026-12-18T12:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5aeda127ff1a91de",
+  "firma": "Xcimer Energy",
+  "firma_key": "xcimer energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Xcimer Energy und der öffentliche Energieversorger Platte River Power Authority starten eine Kooperation zur Entwicklung eines ersten kommerziellen Laserfusions-Kraftwerks.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Kernfusion per Laser hat enormes Potenzial für grundlastfähige, saubere Energie, insbesondere angesichts des steigenden Strombedarfs durch Rechenzentren. Die Zusammenarbeit mit einem regionalen Energieversorger ist ein früher Schritt Richtung Kommerzialisierung.",
+  "risiken": "Die kommerzielle Kernfusion ist technologisch noch nicht bewiesen und erfordert Jahre weiterer Entwicklung sowie sehr hohe Investitionen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Xcimer Energy and Platte River Power Authority Launch Collaboration to Explore First-of-a-Kind Commercial Laser Fusion Power Plant - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVU4dEhQa0VPVWNad2Vzb25HUzRLd0xLaXd6LXFBM0cxY3FVTWVmR1RldUpkd0h1RnRNNVBUS1Jwa1h4bmFXZTB5THBhaFBhVFo1eldWZzlCSmIyemZFeC0yXzlXZ2gwSFd6SVY3WmhTTFdnSUl2QmVvXzNRODNBNzR0Wll0ZXZoM1cwSDZvN05KMHc?oc=5",
+  "veroeffentlicht": "2026-12-16T12:00:00+00:00",
+  "bewertet_am": "2026-12-18T12:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

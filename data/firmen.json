@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T11:29:38+00:00",
+ "aktualisiert": "2026-12-18T12:29:49+00:00",
  "firmen": {
   "tsmc arizona": {
    "name": "TSMC Arizona",
@@ -12,12 +12,12 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -25,14 +25,12 @@
    "letzte_meldung": "2026-12-11T11:49:06+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "whitehouse"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 66
+    "staerke": 58
    }
   },
   "openai": {
@@ -49,7 +47,7 @@
    "status": "IPO-Gerücht",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T06:38:03+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "Anfang 2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -62,7 +60,7 @@
    "letzte_meldung": "2026-12-18T06:38:03+00:00",
    "meldungen": 15,
    "signal": {
-    "erwaehnungen_7d": 15,
+    "erwaehnungen_7d": 14,
     "quellen_7d": [
      "google_news"
     ],
@@ -83,12 +81,12 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -96,14 +94,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 52
+    "staerke": 44
    }
   },
   "nuscale power": {
@@ -117,7 +113,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -128,7 +124,7 @@
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -136,14 +132,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 45
+    "staerke": 37
    }
   },
   "lalbaba engineering": {
@@ -157,12 +151,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -170,14 +164,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 43
+    "staerke": 35
    }
   },
   "mtar": {
@@ -191,12 +183,12 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -204,14 +196,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 50
+    "staerke": 42
    }
   },
   "plaid": {
@@ -225,12 +215,12 @@
    "status": "IPO geplant",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -238,14 +228,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 55
+    "staerke": 47
    }
   },
   "aquitaine metals": {
@@ -259,12 +247,12 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:50:52+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -272,14 +260,12 @@
    "letzte_meldung": "2026-12-11T11:50:52+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 37
+    "staerke": 29
    }
   },
   "deepseek": {
@@ -295,7 +281,7 @@
    "status": "IPO-Gerücht",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -308,7 +294,7 @@
    "letzte_meldung": "2026-12-13T09:30:27+00:00",
    "meldungen": 13,
    "signal": {
-    "erwaehnungen_7d": 13,
+    "erwaehnungen_7d": 6,
     "quellen_7d": [
      "google_news"
     ],
@@ -331,12 +317,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:05:09+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -344,14 +330,12 @@
    "letzte_meldung": "2026-12-11T12:05:09+00:00",
    "meldungen": 2,
    "signal": {
-    "erwaehnungen_7d": 2,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": -15,
     "eskalation": "",
     "neu": false,
-    "staerke": 37
+    "staerke": 25
    }
   },
   "qpiai": {
@@ -365,12 +349,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:02+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -378,14 +362,12 @@
    "letzte_meldung": "2026-12-11T11:51:02+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 47
+    "staerke": 39
    }
   },
   "atom computing": {
@@ -401,7 +383,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -414,14 +396,14 @@
    "letzte_meldung": "2026-12-12T00:30:42+00:00",
    "meldungen": 4,
    "signal": {
-    "erwaehnungen_7d": 4,
+    "erwaehnungen_7d": 2,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -1,
     "eskalation": "",
     "neu": false,
-    "staerke": 66
+    "staerke": 58
    }
   },
   "lucidean": {
@@ -435,7 +417,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T08:30:37+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -448,14 +430,14 @@
    "letzte_meldung": "2026-12-18T08:30:37+00:00",
    "meldungen": 3,
    "signal": {
-    "erwaehnungen_7d": 3,
+    "erwaehnungen_7d": 2,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": 11,
     "eskalation": "",
     "neu": false,
-    "staerke": 64
+    "staerke": 60
    }
   },
   "iqm": {
@@ -471,7 +453,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -484,14 +466,14 @@
    "letzte_meldung": "2026-12-14T12:34:08+00:00",
    "meldungen": 2,
    "signal": {
-    "erwaehnungen_7d": 2,
+    "erwaehnungen_7d": 1,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 55
+    "staerke": 51
    }
   },
   "chipagents": {
@@ -505,12 +487,12 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:13+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -518,14 +500,12 @@
    "letzte_meldung": "2026-12-11T11:51:13+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 41
+    "staerke": 33
    }
   },
   "psiquantum": {
@@ -539,12 +519,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -552,14 +532,12 @@
    "letzte_meldung": "2026-12-11T11:51:13+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 57
+    "staerke": 49
    }
   },
   "globalfoundries": {
@@ -573,7 +551,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -584,7 +562,7 @@
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -592,14 +570,12 @@
    "letzte_meldung": "2026-12-11T11:51:13+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 60
+    "staerke": 52
    }
   },
   "zainar": {
@@ -613,7 +589,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -626,14 +602,14 @@
    "letzte_meldung": "2026-12-12T15:31:12+00:00",
    "meldungen": 5,
    "signal": {
-    "erwaehnungen_7d": 5,
+    "erwaehnungen_7d": 2,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 66
+    "staerke": 54
    }
   },
   "exa": {
@@ -649,7 +625,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -662,14 +638,14 @@
    "letzte_meldung": "2026-12-17T20:33:24+00:00",
    "meldungen": 5,
    "signal": {
-    "erwaehnungen_7d": 5,
+    "erwaehnungen_7d": 3,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -4,
     "eskalation": "",
     "neu": false,
-    "staerke": 62
+    "staerke": 54
    }
   },
   "rogo": {
@@ -683,7 +659,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T18:30:31+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -696,14 +672,14 @@
    "letzte_meldung": "2026-12-12T18:30:31+00:00",
    "meldungen": 4,
    "signal": {
-    "erwaehnungen_7d": 4,
+    "erwaehnungen_7d": 2,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 61
+    "staerke": 53
    }
   },
   "nscale": {
@@ -717,7 +693,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T00:35:40+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -735,14 +711,14 @@
    "letzte_meldung": "2026-12-13T00:35:40+00:00",
    "meldungen": 6,
    "signal": {
-    "erwaehnungen_7d": 6,
+    "erwaehnungen_7d": 3,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -7,
     "eskalation": "",
     "neu": false,
-    "staerke": 50
+    "staerke": 42
    }
   },
   "conduct": {
@@ -756,12 +732,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -769,14 +745,12 @@
    "letzte_meldung": "2026-12-11T11:51:39+00:00",
    "meldungen": 2,
    "signal": {
-    "erwaehnungen_7d": 2,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": -10,
     "eskalation": "",
     "neu": false,
-    "staerke": 44
+    "staerke": 32
    }
   },
   "auterion": {
@@ -790,12 +764,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -803,14 +777,12 @@
    "letzte_meldung": "2026-12-11T11:51:26+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 54
+    "staerke": 46
    }
   },
   "valkai": {
@@ -824,7 +796,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T12:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -837,14 +809,14 @@
    "letzte_meldung": "2026-12-12T12:30:51+00:00",
    "meldungen": 2,
    "signal": {
-    "erwaehnungen_7d": 2,
+    "erwaehnungen_7d": 1,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -8,
     "eskalation": "",
     "neu": false,
-    "staerke": 45
+    "staerke": 41
    }
   },
   "logicorigin": {
@@ -858,12 +830,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -871,14 +843,12 @@
    "letzte_meldung": "2026-12-11T11:51:39+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 43
+    "staerke": 35
    }
   },
   "amca": {
@@ -892,12 +862,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -905,14 +875,12 @@
    "letzte_meldung": "2026-12-11T11:51:39+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 58
+    "staerke": 50
    }
   },
   "runlayer": {
@@ -926,12 +894,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -939,14 +907,12 @@
    "letzte_meldung": "2026-12-11T11:51:39+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 50
+    "staerke": 42
    }
   },
   "latentworlds": {
@@ -960,7 +926,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T09:31:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -973,14 +939,14 @@
    "letzte_meldung": "2026-12-14T09:31:11+00:00",
    "meldungen": 4,
    "signal": {
-    "erwaehnungen_7d": 4,
+    "erwaehnungen_7d": 3,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -4,
     "eskalation": "",
     "neu": false,
-    "staerke": 51
+    "staerke": 47
    }
   },
   "agentphone": {
@@ -994,12 +960,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:39+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1007,14 +973,12 @@
    "letzte_meldung": "2026-12-11T11:51:39+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 39
+    "staerke": 31
    }
   },
   "oracle": {
@@ -1028,7 +992,7 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -1039,7 +1003,7 @@
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1047,14 +1011,12 @@
    "letzte_meldung": "2026-12-11T11:51:49+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 55
+    "staerke": 47
    }
   },
   "astrocade": {
@@ -1068,12 +1030,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1081,14 +1043,12 @@
    "letzte_meldung": "2026-12-11T11:51:49+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 48
+    "staerke": 40
    }
   },
   "earthen": {
@@ -1102,12 +1062,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1115,14 +1075,12 @@
    "letzte_meldung": "2026-12-11T11:51:49+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 48
+    "staerke": 40
    }
   },
   "atomcrest": {
@@ -1136,12 +1094,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:49+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1149,14 +1107,12 @@
    "letzte_meldung": "2026-12-11T11:51:49+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 46
+    "staerke": 38
    }
   },
   "intel": {
@@ -1170,7 +1126,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -1181,7 +1137,7 @@
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1189,14 +1145,12 @@
    "letzte_meldung": "2026-12-11T11:51:49+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 55
+    "staerke": 47
    }
   },
   "rayneo": {
@@ -1210,12 +1164,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T11:51:57+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1223,14 +1177,12 @@
    "letzte_meldung": "2026-12-11T11:51:57+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 46
+    "staerke": 38
    }
   },
   "spacex": {
@@ -1244,12 +1196,12 @@
    "status": "IPO geplant",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1257,14 +1209,12 @@
    "letzte_meldung": "2026-12-11T11:52:05+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 65
+    "staerke": 57
    }
   },
   "anthropic": {
@@ -1280,7 +1230,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -1299,7 +1249,7 @@
    "letzte_meldung": "2026-12-17T20:33:24+00:00",
    "meldungen": 8,
    "signal": {
-    "erwaehnungen_7d": 8,
+    "erwaehnungen_7d": 7,
     "quellen_7d": [
      "google_news",
      "pressemitteilungen"
@@ -1323,7 +1273,7 @@
    "status": "IPO-Antrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T19:56:52+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -1336,14 +1286,14 @@
    "letzte_meldung": "2026-12-11T19:56:52+00:00",
    "meldungen": 2,
    "signal": {
-    "erwaehnungen_7d": 2,
+    "erwaehnungen_7d": 1,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": -5,
     "eskalation": "",
     "neu": false,
-    "staerke": 48
+    "staerke": 44
    }
   },
   "giga energy": {
@@ -1357,7 +1307,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1370,14 +1320,14 @@
    "letzte_meldung": "2026-12-15T20:31:08+00:00",
    "meldungen": 4,
    "signal": {
-    "erwaehnungen_7d": 4,
+    "erwaehnungen_7d": 3,
     "quellen_7d": [
      "google_news"
     ],
     "score_trend": 8,
     "eskalation": "",
     "neu": false,
-    "staerke": 71
+    "staerke": 67
    }
   },
   "langchain": {
@@ -1391,12 +1341,12 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
    "ipo_ueberfaellig": false,
-   "tage_seit_meldung": 6,
+   "tage_seit_meldung": 7,
    "ruhend": false,
    "bewertung_mrd_usd": null,
    "finanzierung_mio_usd": null,
@@ -1404,14 +1354,12 @@
    "letzte_meldung": "2026-12-11T12:25:01+00:00",
    "meldungen": 1,
    "signal": {
-    "erwaehnungen_7d": 1,
-    "quellen_7d": [
-     "google_news"
-    ],
+    "erwaehnungen_7d": 0,
+    "quellen_7d": [],
     "score_trend": 0,
     "eskalation": "",
     "neu": false,
-    "staerke": 52
+    "staerke": 44
    }
   },
   "goodvision": {
@@ -1427,7 +1375,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1464,7 +1412,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1498,7 +1446,7 @@
    "status": "IPO-Antrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1532,7 +1480,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1566,7 +1514,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1600,7 +1548,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T18:30:16+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1634,7 +1582,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1670,7 +1618,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T12:30:17+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1704,7 +1652,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1738,7 +1686,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1772,7 +1720,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-11T12:55:45+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1806,7 +1754,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T20:31:08+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1843,7 +1791,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T00:31:22+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1879,7 +1827,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1913,7 +1861,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T06:30:10+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1947,7 +1895,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T09:30:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -1981,7 +1929,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T07:30:50+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2015,7 +1963,7 @@
    "status": "Neugründung",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T09:30:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2049,7 +1997,7 @@
    "status": "Neugründung",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T09:30:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2090,7 +2038,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2130,7 +2078,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T12:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2163,8 +2111,8 @@
    "score": 72,
    "status": "Börsengang erfolgt",
    "status_quelle": "sec_tickerliste",
-   "status_stand": "2026-12-18T11:29:38+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_stand": "2026-12-18T12:29:49+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2203,7 +2151,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-12T21:30:33+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2237,7 +2185,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T00:35:40+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2271,7 +2219,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T00:35:40+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2305,7 +2253,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T00:35:40+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2339,7 +2287,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T03:32:23+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2375,7 +2323,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T03:32:23+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2415,7 +2363,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T06:31:17+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2449,7 +2397,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T15:30:37+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2485,7 +2433,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T18:34:04+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2520,7 +2468,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-16T19:30:15+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2554,7 +2502,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "analyse",
    "status_stand": "2026-12-16T19:30:15+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2594,7 +2542,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T15:30:37+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2628,7 +2576,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T03:30:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2662,7 +2610,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-13T18:30:16+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2696,7 +2644,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T00:30:21+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -2736,7 +2684,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2772,7 +2720,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T22:31:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2807,7 +2755,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T09:31:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2841,7 +2789,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T06:31:10+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2875,7 +2823,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T12:34:08+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2909,7 +2857,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T09:31:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2943,7 +2891,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T09:31:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -2977,7 +2925,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-14T09:31:11+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3011,7 +2959,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T14:31:28+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3045,7 +2993,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3081,7 +3029,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3115,7 +3063,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T10:30:42+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3149,7 +3097,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T07:30:50+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "2028",
    "ipo_zeitraum_bis": "2028-12-31",
@@ -3185,7 +3133,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3221,7 +3169,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T16:34:54+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3258,7 +3206,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3294,7 +3242,7 @@
    "status": "IPO-Antrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T00:30:56+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3330,7 +3278,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T00:30:56+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -3372,7 +3320,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T00:30:56+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3406,7 +3354,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T03:32:20+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3440,7 +3388,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T14:31:00+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3479,7 +3427,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T12:31:47+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3513,7 +3461,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T08:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3547,7 +3495,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T04:31:21+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3581,7 +3529,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T20:31:08+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3615,7 +3563,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T10:30:42+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3650,7 +3598,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T00:31:06+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -3684,7 +3632,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3718,7 +3666,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T14:31:00+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3752,7 +3700,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T14:31:28+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -3794,7 +3742,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3828,7 +3776,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3864,7 +3812,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T14:31:28+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3898,7 +3846,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3932,7 +3880,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -3967,8 +3915,8 @@
    "score": 39,
    "status": "Börsengang erfolgt",
    "status_quelle": "sec_tickerliste",
-   "status_stand": "2026-12-18T11:29:38+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_stand": "2026-12-18T12:29:49+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -4009,8 +3957,8 @@
    "score": 52,
    "status": "Börsengang erfolgt",
    "status_quelle": "sec_tickerliste",
-   "status_stand": "2026-12-18T11:29:38+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_stand": "2026-12-18T12:29:49+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -4052,7 +4000,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -4094,7 +4042,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4128,7 +4076,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T22:31:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4162,7 +4110,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T22:31:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4198,7 +4146,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T22:31:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -4240,7 +4188,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-15T22:31:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4279,7 +4227,7 @@
    "status": "Börsengang erfolgt",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T04:32:02+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "nasdaq_ipo_kalender",
@@ -4321,7 +4269,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4355,7 +4303,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T02:30:29+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4389,7 +4337,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T04:31:21+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4425,7 +4373,7 @@
    "status": "Sonstiges",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T06:30:31+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4459,7 +4407,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T07:30:50+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4493,7 +4441,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T08:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4529,7 +4477,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T08:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -4569,7 +4517,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4603,7 +4551,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T08:30:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4637,7 +4585,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T10:30:42+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "noch 2026",
    "ipo_zeitraum_bis": "2026-12-31",
@@ -4673,7 +4621,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4707,7 +4655,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T22:31:32+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4741,7 +4689,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T03:30:55+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4777,7 +4725,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T10:30:55+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4814,7 +4762,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4848,7 +4796,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T13:30:47+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4882,7 +4830,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T17:30:30+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4918,7 +4866,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4952,7 +4900,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -4987,7 +4935,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -5028,7 +4976,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5061,8 +5009,8 @@
    "score": 68,
    "status": "Börsengang erfolgt",
    "status_quelle": "sec_tickerliste",
-   "status_stand": "2026-12-18T11:29:38+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_stand": "2026-12-18T12:29:49+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -5102,7 +5050,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5139,7 +5087,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T02:30:56+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5173,7 +5121,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T20:31:02+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5207,7 +5155,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-16T20:31:02+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5243,7 +5191,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T00:31:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5279,7 +5227,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5313,7 +5261,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T07:30:50+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5347,7 +5295,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T07:30:50+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5381,7 +5329,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-17T12:31:47+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5417,7 +5365,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T10:30:55+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5451,7 +5399,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5485,7 +5433,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5519,7 +5467,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {
     "status": "erfolgt",
     "quelle": "sec_tickerliste",
@@ -5559,7 +5507,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5593,7 +5541,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5627,7 +5575,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5661,7 +5609,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T15:32:51+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5695,7 +5643,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T16:34:54+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5729,7 +5677,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T16:34:54+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5763,7 +5711,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T16:34:54+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5797,7 +5745,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T06:38:03+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5831,7 +5779,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5865,7 +5813,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5899,7 +5847,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T20:33:24+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5933,7 +5881,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-17T22:34:27+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -5969,7 +5917,7 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6005,7 +5953,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T02:30:56+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6041,7 +5989,7 @@
    "status": "IPO geplant",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T08:30:37+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "2027",
    "ipo_zeitraum_bis": "2027-12-31",
@@ -6077,7 +6025,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6111,7 +6059,7 @@
    "status": "Sonstiges",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6147,7 +6095,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6184,7 +6132,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6218,7 +6166,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "analyse",
    "status_stand": "2026-12-18T06:38:07+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6252,7 +6200,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T06:38:03+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6286,7 +6234,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T06:38:03+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6320,7 +6268,7 @@
    "status": "Neugründung",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T08:30:37+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6354,7 +6302,7 @@
    "status": "Finanzierungsrunde",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T10:30:55+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6388,7 +6336,7 @@
    "status": "Staatsbeteiligung/-auftrag",
    "status_quelle": "bewertung",
    "status_stand": "2026-12-18T10:30:55+00:00",
-   "status_geprueft_am": "2026-12-18T11:29:38+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
    "ipo": {},
    "ipo_zeitraum": "",
    "ipo_zeitraum_bis": "",
@@ -6409,6 +6357,76 @@
     "eskalation": "",
     "neu": true,
     "staerke": 63
+   }
+  },
+  "sharon": {
+   "name": "Sharon AI",
+   "cik": null,
+   "aliase": [
+    "SharonAI Holdings"
+   ],
+   "boersenkuerzel": "SHAZ",
+   "ticker_belegt": true,
+   "boersennotiert": false,
+   "score": 61,
+   "status": "Finanzierungsrunde",
+   "status_quelle": "bewertung",
+   "status_stand": "2026-12-18T12:34:29+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
+   "ipo": {},
+   "ipo_zeitraum": "",
+   "ipo_zeitraum_bis": "",
+   "ipo_ueberfaellig": false,
+   "tage_seit_meldung": -1,
+   "ruhend": false,
+   "bewertung_mrd_usd": null,
+   "finanzierung_mio_usd": 400.0,
+   "erste_meldung": "2026-12-18T12:34:29+00:00",
+   "letzte_meldung": "2026-12-18T12:34:29+00:00",
+   "meldungen": 1,
+   "signal": {
+    "erwaehnungen_7d": 1,
+    "quellen_7d": [
+     "pressemitteilungen"
+    ],
+    "score_trend": 0,
+    "eskalation": "",
+    "neu": true,
+    "staerke": 45
+   }
+  },
+  "xcimer energy": {
+   "name": "Xcimer Energy",
+   "cik": null,
+   "aliase": [],
+   "boersenkuerzel": "",
+   "ticker_belegt": null,
+   "boersennotiert": false,
+   "score": 66,
+   "status": "Sonstiges",
+   "status_quelle": "bewertung",
+   "status_stand": "2026-12-18T12:34:29+00:00",
+   "status_geprueft_am": "2026-12-18T12:29:49+00:00",
+   "ipo": {},
+   "ipo_zeitraum": "",
+   "ipo_zeitraum_bis": "",
+   "ipo_ueberfaellig": false,
+   "tage_seit_meldung": -1,
+   "ruhend": false,
+   "bewertung_mrd_usd": null,
+   "finanzierung_mio_usd": null,
+   "erste_meldung": "2026-12-18T12:34:29+00:00",
+   "letzte_meldung": "2026-12-18T12:34:29+00:00",
+   "meldungen": 1,
+   "signal": {
+    "erwaehnungen_7d": 1,
+    "quellen_7d": [
+     "google_news"
+    ],
+    "score_trend": 0,
+    "eskalation": "",
+    "neu": true,
+    "staerke": 48
    }
   }
  },
@@ -6436,57 +6454,58 @@
   "super micro computer": "supermicro",
   "colovore parent": "colovore",
   "natrium reactor": "natrium",
-  "terrapower": "natrium"
+  "terrapower": "natrium",
+  "sharonai": "sharon"
  },
  "quellen_gesundheit": {
   "edgar": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "whitehouse": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "truth_social": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "google_news": {
    "letzter_erfolg": "2026-12-18T11:29:38+00:00",
-   "fehler_in_folge": 0,
+   "fehler_in_folge": 1,
    "letzter_fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https:"
   },
   "startup_news": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "pressemitteilungen": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "behoerden_news": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": "https://www.energy.gov/listings/energy-news?view=rss: Kein gültiger Feed: <unknown>:41:65: not well-formed (invalid token); https://www.nrc.gov/readin"
   },
   "bluesky": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "federal_register": {
-   "letzter_erfolg": "2026-12-18T11:29:38+00:00",
+   "letzter_erfolg": "2026-12-18T12:29:49+00:00",
    "fehler_in_folge": 0,
    "letzter_fehler": ""
   },
   "nasdaq_ipo": {
    "letzter_erfolg": "2026-12-17T14:29:39+00:00",
-   "fehler_in_folge": 23,
+   "fehler_in_folge": 24,
    "letzter_fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
   }
  },
@@ -6505,7 +6524,7 @@
  "sektor_puls": {
   "Halbleiter": {
    "firmen": 28,
-   "neu_7d": 28,
+   "neu_7d": 22,
    "durchschnitt_score": 68,
    "ipo_aktiv": 2,
    "staerkste": [
@@ -6520,15 +6539,15 @@
      "staerke": 75
     },
     {
-     "key": "tsmc arizona",
-     "name": "TSMC Arizona",
+     "key": "hyperaccel",
+     "name": "HyperAccel",
      "staerke": 66
     }
    ]
   },
   "KI": {
-   "firmen": 102,
-   "neu_7d": 102,
+   "firmen": 103,
+   "neu_7d": 82,
    "durchschnitt_score": 65,
    "ipo_aktiv": 7,
    "staerkste": [
@@ -6550,8 +6569,8 @@
    ]
   },
   "Energie": {
-   "firmen": 43,
-   "neu_7d": 43,
+   "firmen": 44,
+   "neu_7d": 37,
    "durchschnitt_score": 71,
    "ipo_aktiv": 4,
    "staerkste": [
@@ -6574,30 +6593,30 @@
   },
   "Sonstige Technik": {
    "firmen": 21,
-   "neu_7d": 21,
+   "neu_7d": 12,
    "durchschnitt_score": 62,
    "ipo_aktiv": 3,
    "staerkste": [
     {
-     "key": "zainar",
-     "name": "ZaiNar",
-     "staerke": 66
-    },
-    {
-     "key": "amca",
-     "name": "Amca",
-     "staerke": 58
-    },
-    {
      "key": "energy fuels",
      "name": "Energy Fuels",
      "staerke": 58
+    },
+    {
+     "key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "staerke": 57
+    },
+    {
+     "key": "zainar",
+     "name": "ZaiNar",
+     "staerke": 54
     }
    ]
   },
   "Raumfahrt": {
    "firmen": 11,
-   "neu_7d": 11,
+   "neu_7d": 9,
    "durchschnitt_score": 71,
    "ipo_aktiv": 2,
    "staerkste": [
@@ -6607,20 +6626,20 @@
      "staerke": 75
     },
     {
-     "key": "spacex",
-     "name": "SpaceX",
-     "staerke": 65
-    },
-    {
      "key": "blue origin",
      "name": "Blue Origin",
      "staerke": 65
+    },
+    {
+     "key": "dzyne",
+     "name": "DZYNE",
+     "staerke": 63
     }
    ]
   },
   "Quantencomputing": {
    "firmen": 17,
-   "neu_7d": 17,
+   "neu_7d": 13,
    "durchschnitt_score": 67,
    "ipo_aktiv": 1,
    "staerkste": [
@@ -6630,20 +6649,20 @@
      "staerke": 68
     },
     {
-     "key": "atom computing",
-     "name": "Atom Computing",
-     "staerke": 66
-    },
-    {
      "key": "riverlane",
      "name": "Riverlane",
      "staerke": 60
+    },
+    {
+     "key": "qphox",
+     "name": "QphoX",
+     "staerke": 59
     }
    ]
   },
   "Rechenzentren": {
-   "firmen": 35,
-   "neu_7d": 35,
+   "firmen": 36,
+   "neu_7d": 32,
    "durchschnitt_score": 68,
    "ipo_aktiv": 2,
    "staerkste": [
@@ -6658,15 +6677,15 @@
      "staerke": 73
     },
     {
-     "key": "giga energy",
-     "name": "Giga Energy",
-     "staerke": 71
+     "key": "clickhouse",
+     "name": "ClickHouse",
+     "staerke": 70
     }
    ]
   },
   "Robotik": {
    "firmen": 19,
-   "neu_7d": 19,
+   "neu_7d": 16,
    "durchschnitt_score": 66,
    "ipo_aktiv": 2,
    "staerkste": [
