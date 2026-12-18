@@ -4171,7 +4171,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-17T22:29:44+00:00",
+  "abgerufen_am": "2026-12-18T03:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -5308,55 +5308,109 @@
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Liu Liang Chiu-Chu Sara (Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001392941-26-000017",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000139294126000017/xslF345X06/wk-form4_1793316453.xml",
-    "dokument": "xslF345X06/wk-form4_1793316453.xml"
+    "dokument": "xslF345X06/wk-form4_1793316453.xml",
+    "details": {
+     "insider": "Liu Liang Chiu-Chu Sara",
+     "rolle": "Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Liang Charles (President and CEO, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001392942-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000139294226000016/xslF345X06/wk-form4_1793316441.xml",
-    "dokument": "xslF345X06/wk-form4_1793316441.xml"
+    "dokument": "xslF345X06/wk-form4_1793316441.xml",
+    "details": {
+     "insider": "Liang Charles",
+     "rolle": "President and CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Cheung Kenneth (SVP,  Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001492126-26-000013",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000149212626000013/xslF345X06/wk-form4_1793310608.xml",
-    "dokument": "xslF345X06/wk-form4_1793310608.xml"
+    "dokument": "xslF345X06/wk-form4_1793310608.xml",
+    "details": {
+     "insider": "Cheung Kenneth",
+     "rolle": "SVP,  Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Xiao Jin (Sr. Corporate VP, Engineering) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002104631-26-000018",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000210463126000018/xslF345X06/wk-form4_1793310460.xml",
-    "dokument": "xslF345X06/wk-form4_1793310460.xml"
+    "dokument": "xslF345X06/wk-form4_1793310460.xml",
+    "details": {
+     "insider": "Xiao Jin",
+     "rolle": "Sr. Corporate VP, Engineering",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Thauberger Matthew (Chief Revenue Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002148161-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000214816126000012/xslF345X06/wk-form4_1793310267.xml",
-    "dokument": "xslF345X06/wk-form4_1793310267.xml"
+    "dokument": "xslF345X06/wk-form4_1793310267.xml",
+    "details": {
+     "insider": "Thauberger Matthew",
+     "rolle": "Chief Revenue Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Malyala Vikranth (SVP, Chief Business Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002135314-26-000014",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000213531426000014/xslF345X06/wk-form4_1793309848.xml",
-    "dokument": "xslF345X06/wk-form4_1793309848.xml"
+    "dokument": "xslF345X06/wk-form4_1793309848.xml",
+    "details": {
+     "insider": "Malyala Vikranth",
+     "rolle": "SVP, Chief Business Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
@@ -5380,19 +5434,37 @@
     "datum": "2026-10-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Liu Liang Chiu-Chu Sara (Aufsichtsrat, Großaktionär >10 %), 100.000 Aktien für 4,5 Mio, $",
     "acc": "0001392941-26-000015",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000139294126000015/xslF345X06/wk-form4_1791578674.xml",
-    "dokument": "xslF345X06/wk-form4_1791578674.xml"
+    "dokument": "xslF345X06/wk-form4_1791578674.xml",
+    "details": {
+     "insider": "Liu Liang Chiu-Chu Sara",
+     "rolle": "Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 100000,
+     "verkauf_usd": 4502000
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Liang Charles (President and CEO, Aufsichtsrat, Großaktionär >10 %), 100.000 Aktien für 4,5 Mio, $",
     "acc": "0001392942-26-000014",
     "url": "https://www.sec.gov/Archives/edgar/data/1375365/000139294226000014/xslF345X06/wk-form4_1791578647.xml",
-    "dokument": "xslF345X06/wk-form4_1791578647.xml"
+    "dokument": "xslF345X06/wk-form4_1791578647.xml",
+    "details": {
+     "insider": "Liang Charles",
+     "rolle": "President and CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 100000,
+     "verkauf_usd": 4502000
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-08",
