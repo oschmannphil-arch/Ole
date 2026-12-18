@@ -14430,5 +14430,176 @@
   "veroeffentlicht": "2026-12-16T19:24:31+00:00",
   "bewertet_am": "2026-12-18T02:30:56+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "eea0c94e67f9f24c",
+  "firma": "Aras",
+  "firma_key": "aras",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "GI Partners verkauft Aras, einen Anbieter von Software für Product Lifecycle Management und Engineering-KI, für 2,25 Milliarden US-Dollar an Renesas Electronics.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Die Übernahme durch einen großen Halbleiter- und Elektronikkonzerne wie Renesas unterstreicht den hohen Wert von Engineering-KI und PLM-Lösungen.",
+  "risiken": "Integrationsrisiken bei der Verschmelzung von Unternehmenssoftware mit Halbleitersystemen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ADSK",
+   "PTC",
+   "SNPS"
+  ],
+  "aliase": [
+   "Aras Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.25,
+  "finanzierung_mio_usd": 2250.0,
+  "quelle": "pressemitteilungen",
+  "titel": "GI Partners to Sell Aras to Renesas for $2.25 Billion",
+  "url": "https://www.prnewswire.com/news-releases/gi-partners-to-sell-aras-to-renesas-for-2-25-billion-302971420.html",
+  "veroeffentlicht": "2026-12-18T03:01:00+00:00",
+  "bewertet_am": "2026-12-18T04:32:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e4dde53337b7cad1",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "QphoX hat in einer Serie-A-Finanzierungsrunde 25 Millionen Euro eingesammelt, um die Quantenkonnektivität und den Bau verteilter Quantennetzwerke voranzutreiben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "QphoX liefert entscheidende Hardware zur Verbindung von Quantenprozessoren über Mikrowellen-Optik-Wandler, was für skalierbare Quantencomputer essenziell ist.",
+  "risiken": "Hoher technologischer Aufwand und frühe Kommerzialisierungsphase der Quantenindustrie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [
+   "QphoX B.V."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 27.0,
+  "quelle": "google_news",
+  "titel": "QphoX powers up quantum connectivity with €25M Series A - Tech.eu",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWUkxcDRHTUxzdEpfZXo3eXJGN3BEUGFXVUxqbDBzdXlSQXRCSEhJQlFyUEo0cjVsTzNwWWt6bEtFdWljdlZPZEh5LThNS1UtTF9jaHZEaHdleFJ4RXRBNEtrTDA2cmlibzBEenVNbUhlVk9oZTBIUzZPYkRBMlE4SURzeXI5eklaczhSQkxn?oc=5",
+  "veroeffentlicht": "2026-12-16T13:01:09+00:00",
+  "bewertet_am": "2026-12-18T04:32:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c8a705dea7e50f71",
+  "firma": "Natrium",
+  "firma_key": "natrium",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Atomaufsichtsbehörde NRC hat die Baugenehmigung für den fortschrittlichen Natrium-Reaktor erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Meilenstein der NRC-Genehmigung für den Natrium-Reaktor (entwickelt im Rahmen von TerraPower) ist ein massiver Rückenwind für die nukleare Energieversorgung von KI-Rechenzentren.",
+  "risiken": "Hohe regulatorische Hürden, lange Bauzeiten und enorme Kapitalintensität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [
+   "Natrium Reactor",
+   "TerraPower"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "NRC Approves the Natrium® Reactor Construction Permit - WBOC TV",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYnZ6bUE5RGJCRUVjckVEd0JxT05ScjFWdkxjV0pITThxN1F4ZnRhY1kwbElaLTlwQWpqYmw3dFRSTmFFRHpxU2MtMnltZzBXZXlwZkNYd1NhU1E2cWJpNWtENlV3UDg3Mm53RnI5Y1dhdUJtVUZPQUoyN0xhSk1zVl9pb3VnSzltTkRFT0NTTkY1Y2lUd3o2QVF0aE9TaGtKQk5JQ1dZaGVFb1JfOTBBNXJVd19MUUhuZV81enQ1Nkhkb1NsUGxVZ0dkZTZzTGcxcERyYkJVTFdiOVkwQzYzUFZBVnpFTnItbWc?oc=5",
+  "veroeffentlicht": "2026-12-17T17:57:00+00:00",
+  "bewertet_am": "2026-12-18T04:32:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9674edf7db0acb46",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies hat seinen Börsengang an der Nasdaq zu einem Preis von 6 US-Dollar je Aktie erfolgreich bepreist.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen ist im Bereich der Laseranreicherung von Uran tätig, was für die künftige Brennstoffversorgung fortschrittlicher Kernreaktoren von strategischer Bedeutung ist.",
+  "risiken": "Starke Abhängigkeit von staatlichen Regulierungen und geopolitischen Faktoren im Nuklearsektor.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "UEC"
+  ],
+  "aliase": [
+   "LIST",
+   "LIS Tech"
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies prices IPO at $6 per share on Nasdaq By Investing.com - Investing.com South Africa",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaVRzTEVFVjRzOEhYdGZwU2ZZVXpMZ2J5RVE5TVBMVnlpUjNEc3U5MlJJTm1PdDQ2RU9xc2hnT1k0a0NQQTM3VVhTaUQtUEhwamNqQm9zbnFfOTUtSlRGcjBuX0tWTWdlZE5kMlhpTE53d25QOHhzb0dtQkF1SHVCTm1PNTZMMVNlM1o3OW9GaXhlT3d3MU9TbTdmVXc3ZXBpZ1JJclFDNmd4TVhvM0MzaXd6WEE?oc=5",
+  "veroeffentlicht": "2026-12-16T03:47:14+00:00",
+  "bewertet_am": "2026-12-18T04:32:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

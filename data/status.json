@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-18T03:29:44+00:00",
- "ende": "2026-12-18T03:31:06+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 4,
- "verarbeitet": 0,
- "offen": 7,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-18T04:29:56+00:00",
+ "ende": "2026-12-18T04:32:02+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 17,
+ "uebersprungen": 5,
+ "verarbeitet": 17,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
-   "gemini-4-hydrogen": 13,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 14,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,18 +32,20 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 63,
+  "firmen_mit_analyse_pflicht": 65,
   "ohne_analyse": [
    "6k",
+   "aras",
    "crux",
    "hyundai motor",
+   "natrium",
    "radiant",
    "supermicro"
   ],
-  "aelteste_analyse_stunden": 32.0,
+  "aelteste_analyse_stunden": 33.0,
   "analysen_veraltet": [
    "amca",
    "amd",
@@ -107,13 +113,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -145,7 +151,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 355,
+   "anzahl": 359,
    "fehler": ""
   },
   {
