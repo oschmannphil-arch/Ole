@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-18T19:29:42+00:00",
- "ende": "2026-12-18T19:30:56+00:00",
+ "letzter_lauf": "2026-12-18T20:29:48+00:00",
+ "ende": "2026-12-18T20:35:49+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 3,
- "verarbeitet": 0,
- "offen": 11,
- "neue_bewertungen": 0,
+ "neue_meldungen": 26,
+ "uebersprungen": 17,
+ "verarbeitet": 26,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 18,
+   "gemini-4-hydrogen": 19,
    "gemini-3.5-flash-lite": 10
   },
   "limits": {
@@ -28,12 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 65,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 12.9,
+  "ohne_analyse": [
+   "dzyne"
+  ],
+  "aelteste_analyse_stunden": 13.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,19 +57,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 23
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.c",
+  "abgerufen": 12,
   "kuerzel": 17
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 23
+  "eintraege": 12
  },
  "kalender": {
   "ok": true,
@@ -81,7 +83,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 11,
+   "anzahl": 10,
    "fehler": ""
   },
   {
@@ -99,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 361,
+   "anzahl": 363,
    "fehler": ""
   },
   {
@@ -111,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 39,
    "fehler": ""
   },
   {
@@ -123,7 +125,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 7,
+   "anzahl": 6,
    "fehler": ""
   },
   {

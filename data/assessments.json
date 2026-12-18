@@ -15952,5 +15952,210 @@
   "veroeffentlicht": "2026-12-17T16:06:30+00:00",
   "bewertet_am": "2026-12-18T19:13:32+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2e09eb1273a929d0",
+  "firma": "US-Korea Energie- und Industrieabkommen",
+  "firma_key": "us korea energie und industrieabkommen",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Regierung unter Präsident Trump hat Investitionsabkommen mit Südkorea angekündigt, die hunderte Milliarden US-Dollar in die amerikanische Energieversorgung, den Schiffbau und die Industrie lenken sollen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Das Abkommen signalisiert erheblichen politischen Rückenwind und geplante Kapitalzuflüsse für den US-Energiesektor und die heimische Industrie. Konkrete Einzelunternehmen oder detaillierte Zeitpläne werden in der Meldung jedoch noch nicht genannt.",
+  "risiken": "Politische Absichtserklärungen und internationale Investitionszusagen können sich bei der Umsetzung verzögern oder geringer ausfallen als angekündigt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GEV",
+   "CEG",
+   "PWR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "whitehouse",
+  "titel": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+  "url": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+  "veroeffentlicht": "2026-12-18T19:39:43+00:00",
+  "bewertet_am": "2026-12-18T20:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4fafd132464449d8",
+  "firma": "Databricks",
+  "firma_key": "databricks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Databricks hat eine Finanzierungsrunde über 4 Milliarden US-Dollar bei einer Bewertung von 236 Milliarden US-Dollar abgeschlossen, um die Entwicklung von Enterprise-KI-Agenten voranzutreiben.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "hoch",
+  "begruendung": "Mit einer Bewertung von 236 Milliarden US-Dollar gehört Databricks zu den bedeutendsten privaten KI- und Datenplattformen weltweit. Die enorme Kapitalaufnahme unterstreicht die starke Marktposition und macht einen Börsengang innerhalb der nächsten Jahre sehr wahrscheinlich.",
+  "risiken": "Die extrem hohe Bewertung setzt voraus, dass das Wachstum bei KI-Agenten und Unternehmenssoftware dauerhaft hoch bleibt; zudem besteht starker Wettbewerb durch Hyperscaler und Snowflake.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PLTR",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 236.0,
+  "finanzierung_mio_usd": 4000.0,
+  "quelle": "google_news",
+  "titel": "Databricks Secures $4 Billion Funding at $236 Billion Valuation to Drive Enterprise AI Agents - FF News",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGZJTDcta2JMZ1hyZ3diemtSMTE3czRUY1JJdGVrZk9WM2VGX3hJUFZsc2RVaUNwSzdReFduRDhudDlvY0dLeFp5SmwteEZ3dkc3ZzZMcEVkVFNnSmRJWGdDUC0yc2RzV3lSUjE3T3hzZ0RnR2RRUzk1cXNoRERIVQ?oc=5",
+  "veroeffentlicht": "2026-12-17T21:41:40+00:00",
+  "bewertet_am": "2026-12-18T20:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "46e0fefed2beedb6",
+  "firma": "Antares",
+  "firma_key": "antares",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ein Bericht beleuchtet den Aufstieg des Nuklear-Startups Antares zu einem Unternehmen mit einer Bewertung von 4 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Antares positioniert sich im wachsenden Markt für kompakte Nuklearenergie und Mikroreaktoren, die unter anderem für Rechenzentren und abgelegene Infrastruktur benötigt werden. Da nur die Schlagzeile vorliegt, sind Details zu Technologie, Umsatz und konkreten IPO-Plänen nicht belegt.",
+  "risiken": "Nukleare Startups unterliegen strengen regulatorischen Genehmigungsverfahren, langen Entwicklungszyklen und hohem Kapitalbedarf.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [
+   "Antares Nuclear"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "How Antares Became a $4B Nuclear Company - dot.LA",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSQ1Z5SGdJMng5Nk9vWnU2RlRpV09nRjluOXRRRWFxRk5BSXF5ZVRWVVVCWGV3Z2hrSWNPOThkd3NCMFlrbmhNQzFjZExvSVhwVVM0R2pQYU1IYzU4T21VRGNyMjRXaGlfSXM1SEI0UXRBWmhNMEE?oc=5",
+  "veroeffentlicht": "2026-12-18T19:18:07+00:00",
+  "bewertet_am": "2026-12-18T20:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6478d7302e86cbbe",
+  "firma": "Ondas",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Ondas-Tochter DZYNE hat einen Auftrag der US-Armee im Wert von 500 Millionen US-Dollar zur Drohnenabwehr erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Für ein kleineres Technologieunternehmen im Bereich autonomer Systeme und Drohnenabwehr stellt ein 500-Millionen-Dollar-Vertrag mit der US-Armee einen massiven Wachstumsschub dar. Die staatliche Nachfrage nach Counter-Drone-Lösungen steigt stark.",
+  "risiken": "Abhängigkeit von einzelnen Regierungsaufträgen sowie mögliche Verzögerungen bei der Auslieferung und Budgetfreigabe durch das Militär.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas Holdings",
+   "DZYNE"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas Soars 9% on $500 Million Army Counter-Drone Contract for Its DZYNE Unit - TIKR.com",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbnNwcUFYdTYtR01YZThmV21NMVRlVmwzWVRpU0NZUHNjdDliRWpYREpHYm9QRUhiOG9xaUlFX1FqeTBWV3B2Q1RCTUdqajJxbEFCa2JQam95NlRRc3ZMWUZ0VUVXd29fWk1BdkV0Uy13ZWU4Ri04aDJKQmpmUGVtZDljbVBIWER1RFNpRVhlcFZIOGRib1UyOFFNLTFMakdsNjhfZWM2blhhVlNUaF9ZcU9ZbXQ1a1RkdEpqcFBMSm1IeHdMcUdoc0k5b3g4M0NvMl9rb1ZzN1lXUQ?oc=5",
+  "veroeffentlicht": "2026-12-18T20:18:29+00:00",
+  "bewertet_am": "2026-12-18T20:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4be666f31fc835b4",
+  "firma": "Pentagon Drone Dominance Programm",
+  "firma_key": "pentagon drone dominance programm",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das US-Verteidigungsministerium weitet unter Verteidigungsminister Hegseth das Programm zur Drohnendominanz durch eine neue Initiative aus.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Ausweitung des Pentagon-Programms signalisiert anhaltende staatliche Förderung und Beschaffung für US-Drohnen- und Robotikfirmen. Konkrete Auftragsvolumina oder begünstigte Unternehmen gehen aus der knappen Meldung nicht hervor.",
+  "risiken": "Unklare Budgetzuweisungen und politischer Wettbewerb um Verteidigungsetats können die tatsächliche Vergabe verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "ONDS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHM1eXIwM0ctZkM2RjJ6MnIydlhuUk54M3dyRUQyd0dsMDZwSTA4TkRFY3pZQWVXZ0U5TzEwU1RFMF90OXNicWlWbTR1TGJfSEs5NDNySWNKSVZYOVBxT0lRTWJZcFZxdDFxNUM2RUlDNGM3R2hkZ3RrWjVkZjc3NTU5bWNja21zVlFhSlQ2dmxVRDRBei01QVVtOTlINzI0SzZ4eHpGQllUT2RoUDdhZy1aNENzZVQ4WmFTSEpn?oc=5",
+  "veroeffentlicht": "2026-12-17T02:18:14+00:00",
+  "bewertet_am": "2026-12-18T20:32:23+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-18T19:29:42+00:00",
+ "aktualisiert": "2026-12-18T20:29:48+00:00",
  "eintraege": [
   {
    "datum": "2026-12-31",
@@ -36,36 +36,6 @@
    "geschaetzt": false
   },
   {
-   "datum": "2027-01-28",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (INTC)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "intel",
-   "firma": "Intel",
-   "url": "https://finance.yahoo.com/quote/INTC",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-02-10",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (GFS)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "globalfoundries",
-   "firma": "GlobalFoundries",
-   "url": "https://finance.yahoo.com/quote/GFS",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-02-11",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (LPTH)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "lightpath",
-   "firma": "LightPath Technologies",
-   "url": "https://finance.yahoo.com/quote/LPTH",
-   "geschaetzt": false
-  },
-  {
    "datum": "2027-02-16",
    "art": "Behördenfrist",
    "unterart": "Kommentarfrist",
@@ -87,86 +57,6 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
    "dokument": "2026-25733",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-02-25",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (CRWV)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "coreweave",
-   "firma": "CoreWeave",
-   "url": "https://finance.yahoo.com/quote/CRWV",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-02-25",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (UUUU)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "energy fuels",
-   "firma": "Energy Fuels",
-   "url": "https://finance.yahoo.com/quote/UUUU",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-02-25",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (SMR)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "nuscale power",
-   "firma": "NuScale Power",
-   "url": "https://finance.yahoo.com/quote/SMR",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-11",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (FRVO)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "fervo energy",
-   "firma": "Fervo Energy",
-   "url": "https://finance.yahoo.com/quote/FRVO",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-11",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (ORCL)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "oracle",
-   "firma": "Oracle",
-   "url": "https://finance.yahoo.com/quote/ORCL",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-18",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (XE)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "x energy",
-   "firma": "X-energy",
-   "url": "https://finance.yahoo.com/quote/XE",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-22",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (LAES)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "sealsq",
-   "firma": "SEALSQ",
-   "url": "https://finance.yahoo.com/quote/LAES",
-   "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-29",
-   "art": "Quartalszahlen",
-   "titel": "Quartalszahlen (USAR)",
-   "quelle": "Yahoo Finance",
-   "firma_key": "usa rare earth",
-   "firma": "USA Rare Earth",
-   "url": "https://finance.yahoo.com/quote/USAR",
    "geschaetzt": false
   },
   {
@@ -240,76 +130,6 @@
    "geschaetzt": true
   }
  ],
- "quartalszahlen": {
-  "ANT": {
-   "datum": "",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "GFS": {
-   "datum": "2027-02-10",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "ORCL": {
-   "datum": "2027-03-11",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "INTC": {
-   "datum": "2027-01-28",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "SMR": {
-   "datum": "2027-02-25",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "AXM": {
-   "datum": "",
-   "abgerufen_am": "2026-12-18T12:29:49+00:00"
-  },
-  "XE": {
-   "datum": "2027-03-18",
-   "abgerufen_am": "2026-12-18T15:29:43+00:00"
-  },
-  "SBE": {
-   "datum": "",
-   "abgerufen_am": "2026-12-17T19:29:43+00:00"
-  },
-  "CRWV": {
-   "datum": "2027-02-25",
-   "abgerufen_am": "2026-12-18T14:17:05+00:00"
-  },
-  "USAR": {
-   "datum": "2027-03-29",
-   "abgerufen_am": "2026-12-17T19:29:43+00:00"
-  },
-  "SPAI": {
-   "datum": "",
-   "abgerufen_am": "2026-12-18T15:29:43+00:00"
-  },
-  "UUUU": {
-   "datum": "2027-02-25",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "LPTH": {
-   "datum": "2027-02-11",
-   "abgerufen_am": "2026-12-18T01:05:20+00:00"
-  },
-  "LAES": {
-   "datum": "2027-03-22",
-   "abgerufen_am": "2026-12-18T08:29:31+00:00"
-  },
-  "FRVO": {
-   "datum": "2027-03-11",
-   "abgerufen_am": "2026-12-17T19:29:43+00:00"
-  },
-  "NANO": {
-   "datum": "",
-   "abgerufen_am": "2026-12-17T19:29:43+00:00"
-  },
-  "LIST": {
-   "datum": "",
-   "abgerufen_am": "2026-12-18T02:29:30+00:00"
-  }
- },
  "behoerden": {
   "2026-25366|Kommentarfrist": {
    "datum": "2027-01-28",
