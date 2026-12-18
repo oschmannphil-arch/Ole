@@ -1,0 +1,764 @@
+{
+ "data": [
+  {
+   "type": "documents",
+   "id": "FERC-2026-6773-0001",
+   "attributes": {
+    "agencyId": "FERC",
+    "objectId": "09000064b97285e0",
+    "frDocNum": "2026-23443",
+    "documentType": "Notice",
+    "withdrawn": false,
+    "highlightedContent": "",
+    "commentEndDate": "2026-12-19T04:59:59Z",
+    "commentStartDate": "2026-11-18T05:00:00Z",
+    "lastModifiedDate": "2026-11-18T18:28:14Z",
+    "openForComment": true,
+    "withinCommentPeriod": true,
+    "postedDate": "2026-11-18T05:00:00Z",
+    "title": "Agency Information Collection Activities; Proposals, Submissions, and Approvals",
+    "docketId": null,
+    "subtype": null,
+    "allowLateComments": false
+   }
+  },
+  {
+   "type": "documents",
+   "id": "NRC-2026-1882-0002",
+   "attributes": {
+    "agencyId": "NRC",
+    "objectId": "09000064b9731314",
+    "frDocNum": "2026-23630",
+    "documentType": "Notice",
+    "withdrawn": false,
+    "highlightedContent": "",
+    "commentEndDate": "2026-12-22T04:59:59Z",
+    "commentStartDate": "2026-11-20T05:00:00Z",
+    "lastModifiedDate": "2026-12-18T10:00:48Z",
+    "openForComment": true,
+    "withinCommentPeriod": true,
+    "postedDate": "2026-11-20T05:00:00Z",
+    "title": "NuFuels, Inc.; Crownpoint Uranium Recovery Project; Draft Environmental Assessment and Draft Programmatic Agreement",
+    "docketId": "NRC-2026-1882",
+    "subtype": null,
+    "allowLateComments": false
+   }
+  },
+  {
+   "type": "documents",
+   "id": "FERC-2026-6178-0001",
+   "attributes": {
+    "agencyId": "FERC",
+    "objectId": "09000064b9684f8a",
+    "frDocNum": "2026-21443",
+    "documentType": "Proposed Rule",
+    "withdrawn": false,
+    "highlightedContent": "",
+    "commentEndDate": "2026-12-22T04:59:59Z",
+    "commentStartDate": "2026-10-20T04:00:00Z",
+    "lastModifiedDate": "2026-10-20T16:25:55Z",
+    "openForComment": true,
+    "withinCommentPeriod": true,
+    "postedDate": "2026-10-20T04:00:00Z",
+    "title": "Authorizations for Certain Activities at Liquefied Natural Gas Plants",
+    "docketId": null,
+    "subtype": null,
+    "allowLateComments": false
+   }
+  },
+  {
+   "type": "documents",
+   "id": "NRC-2026-5248-0001",
+   "attributes": {
+    "agencyId": "NRC",
+    "objectId": "09000064b97312c8",
+    "frDocNum": "2026-23629",
+    "documentType": "Notice",
+    "withdrawn": false,
+    "highlightedContent": "",
+    "commentEndDate": "2026-12-22T04:59:59Z",
+    "commentStartDate": "2026-11-20T05:00:00Z",
+    "lastModifiedDate": "2026-12-16T10:00:29Z",
+    "openForComment": true,
+    "withinCommentPeriod": true,
+    "postedDate": "2026-11-20T05:00:00Z",
+    "title": "Draft Revisions to Regulatory Issue Summary and Supplement: Use of EPRI/NEI Joint Task Force Report, Guideline on Licensing Digital Upgrades: EPRI TR\u2013102348, Revision 1, NEI 01\u201301: A Revision of EPRI TR\u2013 102348",
+    "docketId": "NRC-2026-5248",
+    "subtype": null,
+    "allowLateComments": false
+   }
+  },
+  {
+   "type": "documents",
+   "id": "NRC-2026-5546-0001",
+   "attributes": {
+    "agencyId": "NRC",
+    "objectId": "09000064b9744cc5",
+    "frDocNum": "2026-23865",
+    "documentType": "Notice",
+    "withdrawn": false,
+    "highlightedContent": "",
+    "commentEndDate": "2026-12-25T04:59:59Z",
+    "commentStartDate": "2026-11-24T05:00:00Z",
+    "lastModifiedDate": "2026-11-24T19:27:40Z",
+    "openForComment": true,
+    "withinCommentPeriod": true,
+    "postedDate": "2026-11-24T05:00:00Z",
+    "title": "International Isotopes Fluorine Products, Inc.; Consideration of Approval of Transfer of Control of License",
+    "docketId": "NRC-2026-5546",
+    "subtype": null,
+    "allowLateComments": false
+   }
+  }
+ ],
+ "meta": {
+  "aggregations": {
+   "documentType": [
+    {
+     "docCount": 34,
+     "label": "Notice"
+    },
+    {
+     "docCount": 3,
+     "label": "Rule"
+    },
+    {
+     "docCount": 2,
+     "label": "Proposed Rule"
+    }
+   ],
+   "subtype": [],
+   "withinCommentPeriod": [
+    {
+     "docCount": 39,
+     "label": "true"
+    },
+    {
+     "docCount": 0,
+     "label": "false"
+    }
+   ],
+   "agencyId": [
+    {
+     "docCount": 103,
+     "value": "FAA"
+    },
+    {
+     "docCount": 93,
+     "value": "FMCSA"
+    },
+    {
+     "docCount": 92,
+     "value": "FDA"
+    },
+    {
+     "docCount": 60,
+     "value": "EPA"
+    },
+    {
+     "docCount": 39,
+     "value": "FCC"
+    },
+    {
+     "docCount": 27,
+     "value": "FRA"
+    },
+    {
+     "docCount": 25,
+     "value": "CMS"
+    },
+    {
+     "docCount": 25,
+     "value": "HUD"
+    },
+    {
+     "docCount": 23,
+     "value": "FWS"
+    },
+    {
+     "docCount": 23,
+     "value": "NRC"
+    },
+    {
+     "docCount": 22,
+     "value": "DOD"
+    },
+    {
+     "docCount": 21,
+     "value": "NARA"
+    },
+    {
+     "docCount": 21,
+     "value": "NCUA"
+    },
+    {
+     "docCount": 21,
+     "value": "VA"
+    },
+    {
+     "docCount": 20,
+     "value": "DOL"
+    },
+    {
+     "docCount": 20,
+     "value": "NOAA"
+    },
+    {
+     "docCount": 18,
+     "value": "FEMA"
+    },
+    {
+     "docCount": 17,
+     "value": "OPM"
+    },
+    {
+     "docCount": 16,
+     "value": "APHIS"
+    },
+    {
+     "docCount": 15,
+     "value": "USCIS"
+    },
+    {
+     "docCount": 14,
+     "value": "AMS"
+    },
+    {
+     "docCount": 14,
+     "value": "ED"
+    },
+    {
+     "docCount": 14,
+     "value": "NHTSA"
+    },
+    {
+     "docCount": 13,
+     "value": "CDC"
+    },
+    {
+     "docCount": 13,
+     "value": "DEA"
+    },
+    {
+     "docCount": 13,
+     "value": "FHWA"
+    },
+    {
+     "docCount": 13,
+     "value": "PHMSA"
+    },
+    {
+     "docCount": 13,
+     "value": "USCG"
+    },
+    {
+     "docCount": 11,
+     "value": "USCBP"
+    },
+    {
+     "docCount": 10,
+     "value": "ARTS"
+    },
+    {
+     "docCount": 10,
+     "value": "OSHA"
+    },
+    {
+     "docCount": 9,
+     "value": "CFTC"
+    },
+    {
+     "docCount": 9,
+     "value": "DOS"
+    },
+    {
+     "docCount": 9,
+     "value": "FNA"
+    },
+    {
+     "docCount": 8,
+     "value": "DARS"
+    },
+    {
+     "docCount": 8,
+     "value": "FDIC"
+    },
+    {
+     "docCount": 8,
+     "value": "MARAD"
+    },
+    {
+     "docCount": 8,
+     "value": "STB"
+    },
+    {
+     "docCount": 8,
+     "value": "TTB"
+    },
+    {
+     "docCount": 7,
+     "value": "DOE"
+    },
+    {
+     "docCount": 7,
+     "value": "FAR"
+    },
+    {
+     "docCount": 7,
+     "value": "FTC"
+    },
+    {
+     "docCount": 7,
+     "value": "NSF"
+    },
+    {
+     "docCount": 6,
+     "value": "FERC"
+    },
+    {
+     "docCount": 6,
+     "value": "FTA"
+    },
+    {
+     "docCount": 6,
+     "value": "SEC"
+    },
+    {
+     "docCount": 5,
+     "value": "CPPBSD"
+    },
+    {
+     "docCount": 5,
+     "value": "CPSC"
+    },
+    {
+     "docCount": 5,
+     "value": "EIB"
+    },
+    {
+     "docCount": 5,
+     "value": "FAS"
+    },
+    {
+     "docCount": 5,
+     "value": "FISCAL"
+    },
+    {
+     "docCount": 5,
+     "value": "OCC"
+    },
+    {
+     "docCount": 5,
+     "value": "USBC"
+    },
+    {
+     "docCount": 5,
+     "value": "USC"
+    },
+    {
+     "docCount": 5,
+     "value": "WCPO"
+    },
+    {
+     "docCount": 4,
+     "value": "CFPB"
+    },
+    {
+     "docCount": 4,
+     "value": "CNCS"
+    },
+    {
+     "docCount": 4,
+     "value": "COLC"
+    },
+    {
+     "docCount": 4,
+     "value": "DHS"
+    },
+    {
+     "docCount": 4,
+     "value": "GSA"
+    },
+    {
+     "docCount": 4,
+     "value": "IRS"
+    },
+    {
+     "docCount": 4,
+     "value": "ITC"
+    },
+    {
+     "docCount": 4,
+     "value": "NMB"
+    },
+    {
+     "docCount": 4,
+     "value": "PBGC"
+    },
+    {
+     "docCount": 4,
+     "value": "SSA"
+    },
+    {
+     "docCount": 4,
+     "value": "TSA"
+    },
+    {
+     "docCount": 4,
+     "value": "USN"
+    },
+    {
+     "docCount": 3,
+     "value": "ACF"
+    },
+    {
+     "docCount": 3,
+     "value": "BIS"
+    },
+    {
+     "docCount": 3,
+     "value": "BOEM"
+    },
+    {
+     "docCount": 3,
+     "value": "CDFI"
+    },
+    {
+     "docCount": 3,
+     "value": "DOT"
+    },
+    {
+     "docCount": 3,
+     "value": "EIA"
+    },
+    {
+     "docCount": 3,
+     "value": "ETA"
+    },
+    {
+     "docCount": 3,
+     "value": "FS"
+    },
+    {
+     "docCount": 3,
+     "value": "MSHA"
+    },
+    {
+     "docCount": 3,
+     "value": "NASA"
+    },
+    {
+     "docCount": 3,
+     "value": "NASS"
+    },
+    {
+     "docCount": 3,
+     "value": "USGS"
+    },
+    {
+     "docCount": 3,
+     "value": "USPS"
+    },
+    {
+     "docCount": 2,
+     "value": "CISA"
+    },
+    {
+     "docCount": 2,
+     "value": "DOJ"
+    },
+    {
+     "docCount": 2,
+     "value": "EBSA"
+    },
+    {
+     "docCount": 2,
+     "value": "FHFA"
+    },
+    {
+     "docCount": 2,
+     "value": "FINCEN"
+    },
+    {
+     "docCount": 2,
+     "value": "FSA"
+    },
+    {
+     "docCount": 2,
+     "value": "HHS"
+    },
+    {
+     "docCount": 2,
+     "value": "ICEB"
+    },
+    {
+     "docCount": 2,
+     "value": "ITA"
+    },
+    {
+     "docCount": 2,
+     "value": "MSPB"
+    },
+    {
+     "docCount": 2,
+     "value": "NIFA"
+    },
+    {
+     "docCount": 2,
+     "value": "NLRB"
+    },
+    {
+     "docCount": 2,
+     "value": "SAMHSA"
+    },
+    {
+     "docCount": 1,
+     "value": "ACUS"
+    },
+    {
+     "docCount": 1,
+     "value": "ATF"
+    },
+    {
+     "docCount": 1,
+     "value": "ATSDR"
+    },
+    {
+     "docCount": 1,
+     "value": "BIA"
+    },
+    {
+     "docCount": 1,
+     "value": "BLM"
+    },
+    {
+     "docCount": 1,
+     "value": "COE"
+    },
+    {
+     "docCount": 1,
+     "value": "DEPO"
+    },
+    {
+     "docCount": 1,
+     "value": "DFC"
+    },
+    {
+     "docCount": 1,
+     "value": "DOI"
+    },
+    {
+     "docCount": 1,
+     "value": "EEOC"
+    },
+    {
+     "docCount": 1,
+     "value": "FASAB"
+    },
+    {
+     "docCount": 1,
+     "value": "FMCS"
+    },
+    {
+     "docCount": 1,
+     "value": "FRS"
+    },
+    {
+     "docCount": 1,
+     "value": "GEO"
+    },
+    {
+     "docCount": 1,
+     "value": "IHS"
+    },
+    {
+     "docCount": 1,
+     "value": "LMSO"
+    },
+    {
+     "docCount": 1,
+     "value": "LSC"
+    },
+    {
+     "docCount": 1,
+     "value": "MCC"
+    },
+    {
+     "docCount": 1,
+     "value": "MKU"
+    },
+    {
+     "docCount": 1,
+     "value": "MMA"
+    },
+    {
+     "docCount": 1,
+     "value": "NPS"
+    },
+    {
+     "docCount": 1,
+     "value": "OMB"
+    },
+    {
+     "docCount": 1,
+     "value": "OSHRC"
+    },
+    {
+     "docCount": 1,
+     "value": "PC"
+    },
+    {
+     "docCount": 1,
+     "value": "PTO"
+    },
+    {
+     "docCount": 1,
+     "value": "RBS"
+    },
+    {
+     "docCount": 1,
+     "value": "RITA"
+    },
+    {
+     "docCount": 1,
+     "value": "RUS"
+    },
+    {
+     "docCount": 1,
+     "value": "SLSDC"
+    },
+    {
+     "docCount": 1,
+     "value": "TREAS"
+    },
+    {
+     "docCount": 1,
+     "value": "TVA"
+    },
+    {
+     "docCount": 1,
+     "value": "USA"
+    },
+    {
+     "docCount": 1,
+     "value": "USAF"
+    },
+    {
+     "docCount": 1,
+     "value": "USDA"
+    }
+   ],
+   "commentEndDate": [
+    {
+     "label": "Next 3 Days",
+     "fromDate": "2026-12-18 00:00:00",
+     "toDate": "2026-12-20 23:59:58",
+     "docCount": 1
+    },
+    {
+     "label": "Next 7 Days",
+     "fromDate": "2026-12-18 00:00:00",
+     "toDate": "2026-12-24 23:59:58",
+     "docCount": 4
+    },
+    {
+     "label": "Next 15 Days",
+     "fromDate": "2026-12-18 00:00:00",
+     "toDate": "2027-01-01 23:59:58",
+     "docCount": 15
+    },
+    {
+     "label": "Next 30 Days",
+     "fromDate": "2026-12-18 00:00:00",
+     "toDate": "2027-01-16 23:59:58",
+     "docCount": 23
+    },
+    {
+     "label": "Next 90 Days",
+     "fromDate": "2026-12-18 00:00:00",
+     "toDate": "2027-03-17 23:59:58",
+     "docCount": 39
+    }
+   ],
+   "openForComment": [
+    {
+     "docCount": 0,
+     "label": "true"
+    },
+    {
+     "docCount": 39,
+     "label": "false"
+    }
+   ],
+   "postedDate": [
+    {
+     "label": "Last 3 Days",
+     "fromDate": "2026-12-16 00:00:00",
+     "toDate": "2026-12-18 23:59:59",
+     "docCount": 2
+    },
+    {
+     "label": "Last 7 Days",
+     "fromDate": "2026-12-12 00:00:00",
+     "toDate": "2026-12-18 23:59:59",
+     "docCount": 6
+    },
+    {
+     "label": "Last 15 Days",
+     "fromDate": "2026-12-04 00:00:00",
+     "toDate": "2026-12-18 23:59:59",
+     "docCount": 18
+    },
+    {
+     "label": "Last 30 Days",
+     "fromDate": "2026-11-19 00:00:00",
+     "toDate": "2026-12-18 23:59:59",
+     "docCount": 36
+    },
+    {
+     "label": "Last 90 Days",
+     "fromDate": "2026-09-20 00:00:00",
+     "toDate": "2026-12-18 23:59:59",
+     "docCount": 39
+    }
+   ]
+  },
+  "filters": {
+   "commentEndDate": {
+    "fromDate": "2026-12-18",
+    "toDate": null
+   },
+   "agencyId": [
+    {
+     "label": "FERC",
+     "value": "FERC"
+    },
+    {
+     "label": "USTR",
+     "value": "USTR"
+    },
+    {
+     "label": "DOE",
+     "value": "DOE"
+    },
+    {
+     "label": "BIS",
+     "value": "BIS"
+    },
+    {
+     "label": "NRC",
+     "value": "NRC"
+    }
+   ]
+  },
+  "hasNextPage": true,
+  "hasPreviousPage": false,
+  "numberOfElements": 25,
+  "pageNumber": 1,
+  "pageSize": 25,
+  "totalElements": 39,
+  "totalPages": 2,
+  "firstPage": true,
+  "lastPage": false
+ }
+}

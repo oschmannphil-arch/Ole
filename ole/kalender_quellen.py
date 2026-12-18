@@ -19,6 +19,7 @@ import time
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 import yaml
@@ -282,6 +283,43 @@ def fetch_federal_register(cfg: dict, now: datetime, get=None, sleep=time.sleep)
     except Exception:  # noqa: BLE001 – Vorab-Einblick ist nur Zusatz
         pass
     return out
+
+
+# ---------- Regulations.gov: Kommentarfristen (gleicher Schlüssel wie Federal Register -> wird zusammengeführt) ----------
+
+REGS = "https://api.regulations.gov/v4/documents"
+REGS_NAMES = {"BIS": "Commerce Department, Industry and Security Bureau", "NRC": "Nuclear Regulatory Commission",
+              "DOE": "Energy Department", "FERC": "Federal Energy Regulatory Commission", "FTC": "Federal Trade Commission",
+              "USTR": "Trade Representative, Office of United States", "ATR": "Justice Department, Antitrust Division",
+              "DOD": "Defense Department", "BLM": "Interior Department, Land Management Bureau"}  # Namen wie im Federal Register
+
+
+def parse_regulations(payload: dict, cfg: dict | None = None) -> list[dict]:
+    cfg = cfg or {}
+    out = []
+    for d in (payload or {}).get("data") or []:
+        a = d.get("attributes") or {}
+        title, end = str(a.get("title") or "").strip(), a.get("commentEndDate")
+        if not title or not end or a.get("withdrawn") or _skip_title(title, cfg):
+            continue
+        # Frist endet um 23:59 Washingtoner Zeit; als Tag zählt der Tag in Washington
+        day = datetime.fromisoformat(end.replace("Z", "+00:00")).astimezone(ZoneInfo(ET_ZONE)).strftime("%Y-%m-%d")
+        doc = a.get("frDocNum") or d.get("id")
+        out.append(event(
+            "regulations_gov", f"Ende der Kommentarfrist: {title}", day, category="policy", subtype="comment_deadline",
+            body=REGS_NAMES.get(a.get("agencyId"), str(a.get("agencyId") or "")), jurisdiction="US", importance=2,
+            source_url=f"https://www.regulations.gov/document/{d.get('id')}",
+            key=f"fr|{doc}|comment_deadline" if a.get("frDocNum") else f"regs|{d.get('id')}",
+            extra={"dokument": doc, "dokumenttyp": a.get("documentType"), "docket": a.get("docketId")}))
+    return out
+
+
+def fetch_regulations(cfg: dict, now: datetime, key: str, get=None, sleep=time.sleep) -> list[dict]:
+    if not key:
+        raise Inactive("kein API-Key: Secret DATA_GOV_API_KEY (kostenlos bei api.data.gov)")
+    params = {"api_key": key, "filter[commentEndDate][ge]": now.strftime("%Y-%m-%d"), "page[size]": 250, "sort": "commentEndDate",
+              "filter[agencyId]": ",".join(cfg.get("regs_behoerden") or [])}
+    return parse_regulations(request(REGS, params=params, get=get, sleep=sleep).json(), cfg)
 
 
 # ---------- Makro: BLS, FRED, Zentralbanken ----------
@@ -732,6 +770,9 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("congress"):
         out["congress"] = (hours("congress"), (lambda now, ev, pr: fetch_congress(
             kcfg, now, congress_key, ((data.get("quellen") or {}).get("congress") or {}).get("abgerufen_am", ""))) if congress_key else None)
+    if on("regulations_gov"):
+        out["regulations_gov"] = (hours("regulations_gov"), (lambda now, ev, pr: fetch_regulations(kcfg, now, congress_key))
+                                  if congress_key else None)
     if on("federal_register"):
         out["federal_register"] = (hours("federal_register"), lambda now, ev, pr: fetch_federal_register(kcfg, now))
     if on("bls"):

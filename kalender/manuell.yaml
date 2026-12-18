@@ -81,5 +81,67 @@ termine:
   wichtigkeit: 3
   quellen:
   - https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
+- id: gtc-2027-keynote
+  titel: 'NVIDIA GTC 2027: Keynote Jensen Huang (Konferenz 15.–18.03., San Jose)'
+  datum: '2027-03-15'
+  ende_datum: '2027-03-18'
+  kategorie: corporate
+  art: keynote
+  gremium: NVIDIA
+  land: US
+  akteure: ['Jensen Huang (CEO, NVIDIA)']
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 100, grund: 'NVDA – eigene Konferenz, Keynote des CEO (oft neue Produkte)'}
+  - {ticker: TSM, name: TSMC, score: 40, grund: 'TSM – Foundry von NVIDIA'}
+  - {ticker: SMCI, name: Supermicro, score: 40, grund: 'SMCI – Server mit NVIDIA-GPUs'}
+  - {ticker: CRWV, name: CoreWeave, score: 40, grund: 'CRWV – Cloud mit NVIDIA-GPUs'}
+  wichtigkeit: 3
+  quellen: [https://www.nvidia.com/gtc/, https://www.nvidia.com/gtc/faq/]
+  notiz: Uhrzeit der Keynote noch nicht veröffentlicht
+- id: ces-2027
+  titel: 'CES 2027, Las Vegas (Messe 06.–09.01., Pressetage 04.–05.01.)'
+  datum: '2027-01-06'
+  ende_datum: '2027-01-09'
+  kategorie: corporate
+  art: conference
+  gremium: Consumer Technology Association
+  land: US
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 45, grund: 'NVDA – große Branchenmesse (Keynotes und Produktvorstellungen üblich)'}
+  - {ticker: AMD, name: AMD, score: 45, grund: 'AMD – große Branchenmesse (Keynotes und Produktvorstellungen üblich)'}
+  - {ticker: INTC, name: Intel, score: 45, grund: 'INTC – große Branchenmesse (Keynotes und Produktvorstellungen üblich)'}
+  wichtigkeit: 2
+  quellen: [https://www.cta.tech/events/ces-2027/]
+- id: computex-2027
+  titel: 'Computex 2027, Taipeh (01.–04.06.)'
+  datum: '2027-06-01'
+  ende_datum: '2027-06-04'
+  kategorie: corporate
+  art: conference
+  gremium: TAITRA
+  land: TW
+  status: tentative
+  betroffen:
+  - {ticker: NVDA, name: NVIDIA, score: 45, grund: 'NVDA – große Branchenmesse in Taiwan (Keynotes üblich)'}
+  - {ticker: AMD, name: AMD, score: 45, grund: 'AMD – große Branchenmesse in Taiwan (Keynotes üblich)'}
+  - {ticker: INTC, name: Intel, score: 45, grund: 'INTC – große Branchenmesse in Taiwan (Keynotes üblich)'}
+  - {ticker: SMCI, name: Supermicro, score: 40, grund: 'SMCI – Branchenmesse in Taiwan'}
+  wichtigkeit: 2
+  quellen: [https://www.gloture.co.jp/en/blog/computex-2027-guide]
+  notiz: Termin laut Veranstalter TAITRA, Änderungen vorbehalten (Sekundärquelle)
+- id: semicon-west-2027
+  titel: 'SEMICON West 2027, Phoenix (30.03.–01.04.)'
+  datum: '2027-03-30'
+  ende_datum: '2027-04-01'
+  kategorie: corporate
+  art: conference
+  gremium: SEMI
+  land: US
+  betroffen:
+  - {ticker: TSM, name: TSMC, score: 40, grund: 'TSM – Halbleiter-Branchenmesse (TSMC Arizona)'}
+  - {ticker: INTC, name: Intel, score: 40, grund: 'INTC – Halbleiter-Branchenmesse'}
+  - {ticker: GFS, name: GlobalFoundries, score: 40, grund: 'GFS – Halbleiter-Branchenmesse'}
+  wichtigkeit: 1
+  quellen: [https://www.semi.org/en/semi-press-release/semi-announces-new-spring-schedule-for-semicon-west-beginning-march-30-april-1-2027]
 vorschlaege: {}
 ausgeblendet: []

@@ -334,3 +334,20 @@ def test_profiles_have_no_split_yaml_entries():
         for sec, keys in known.items():
             for x in d.get(sec) or []:
                 assert set(x) <= keys, f"{path.name} {sec}: {x}"
+
+
+def test_regulations_gov_merges_with_federal_register():
+    evs = kq.parse_regulations(json.loads((FIX / "regulations_gov.json").read_text()), KCFG)
+    assert evs and not any("Information Collection" in e["title"] for e in evs)
+    nrc = next(e for e in evs if e["body"] == "Nuclear Regulatory Commission")
+    assert nrc["key"].startswith("fr|") and nrc["start"] == "2026-12-21"   # 04:59:59Z = 23:59 Washington am Vortag
+    fr = kalender.event("federal_register", nrc["title"], nrc["start"], category="policy", key=nrc["key"])
+    events, log = {}, []
+    kalender.merge(events, [fr, nrc], {"federal_register": 2, "regulations_gov": 3}, NOW, log)
+    (ev,) = events.values()
+    assert {s["source"] for s in ev["sources"]} == {"federal_register", "regulations_gov"}
+    try:
+        kq.fetch_regulations(KCFG, NOW, "")
+        raise AssertionError
+    except kq.Inactive:
+        pass
