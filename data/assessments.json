@@ -14804,5 +14804,127 @@
   "veroeffentlicht": "2026-12-18T04:35:00+00:00",
   "bewertet_am": "2026-12-18T06:38:03+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "05bce816e523c48a",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "DBCA plant eine SPAC-Merger mit 6K zu einer Bewertung von 550 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Die geplante SPAC-Transaktion gibt 6K eine Bewertung von 550 Mio. USD und soll das Unternehmen an die Börse bringen. Das Unternehmen ist im Bereich fortschrittlicher Materialien und Energietechnologien tätig. Der Markt für solche Spezialmaterialien zeigt starkes Wachstum.",
+  "risiken": "SPAC-Transaktionen bergen regulatorische und finanzielle Risiken, und das Scheitern solcher Deals kommt häufig vor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ALB",
+   "MP"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.55,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DBCA Plans SPAC Merger With 6K at $550M Valuation - GuruFocus",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWmEwcGstd2VNamZNU2plU0xyaVphWWVWd2VpR2FOU0M2YzVoWV9wSWQ1bVB6dEV2VDZMNjRjX1FSSWx0NEx3V2RRQlNzTHVEOGZaWHg4QklLQUNST0dSczNsbjRNRU9xelo4TnMwdTUxVVF5MDlST3RjaEp2UExYYUdhUXNFaGRkMHdvX1VZZXI?oc=5",
+  "veroeffentlicht": "2026-12-18T08:03:05+00:00",
+  "bewertet_am": "2026-12-18T08:30:37+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2cb3e210fcf90723",
+  "firma": "Lucidean",
+  "firma_key": "lucidean",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Lucidean hat in einer Finanzierungsrunde 44 Millionen US-Dollar eingesammelt, um Datenengpässe in KI-Rechenzentren zu beseitigen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Lucidean adressiert mit seiner Technologie einen der größten Engpässe bei modernen KI-Rechenzentren: den Datentransfer. Die frische Finanzierung von 44 Mio. USD unterstreicht das Vertrauen der Investoren in die Infrastruktur-Lösung.",
+  "risiken": "Hohe Konkurrenz im Bereich Rechenzentrumsinfrastruktur und Abhängigkeit von den Investitionszyklen großer Cloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ANET",
+   "MRVL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 44.0,
+  "quelle": "google_news",
+  "titel": "Lucidean Raises $44M to Break the Data Bottleneck Inside AI Data Centers - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcnYwYlBQdHRfRTIzLTV0ei1iM1gxLWpUQlAxLUtBaTBvSWxERUpsbmpUN2NVTURZOUFVS3Z6TjFBR2JjWWllakwwUUVTNVl6bFNGVi1xSW85ZWx1WjFmUnBuNmIxaVJFckhQRVlEWVJkYmE3czNIcUxIaHJvckJQN3ZTamJ2Zko2WEMxMnM2dThGSlEtNTVLbVJnS04xZV9nNWFYR2hHRXozNENuMVE?oc=5",
+  "veroeffentlicht": "2026-12-18T07:42:36+00:00",
+  "bewertet_am": "2026-12-18T08:30:37+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d6644340be3eff75",
+  "firma": "KrateoSky",
+  "firma_key": "krateosky",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "KrateoSky ist aus der Stealth-Phase hervorgegangen und will ein führender amerikanischer Anbieter für autonome Luftfahrt-Robotik werden.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen verlässt den Stealth-Modus und fokussiert sich auf autonome Drohnen und Luftfahrtsysteme. Ein starker Fokus auf den US-Markt bietet potenzielle Anknüpfungspunkte für staatliche und militärische Aufträge.",
+  "risiken": "Frühphasen-Startup ohne nennenswerte nachgewiesene Umsätze oder Referenzen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "AVAV",
+   "ONDS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "KrateoSky Emerges from Stealth to Build the American Leader in Autonomous Aerial Robotics - sUAS News",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZE9xY2g4ak9ISk9fdzFPRXZsVXR4RzdWd0VIdUs4amhIQ3hJTXV5MmFoamxDU2RqSFVDdV95UTVtZmZaeV9XU1lUR3ZjOGdueUgwcS1zVXNmLVZWYUhIbE9SdnhoS2dwRE5qRWVsd2ItMGdFN2tOeHh4d1A3SmNLMVBpSGJIOG41MzBvTlIwRVQtV2hZdUhUSENOVWRHU2Z0dl9sYjNKYm9lcWQxU19XbjdHWk44YUJLdEpEQjI2Yi0?oc=5",
+  "veroeffentlicht": "2026-12-18T06:52:05+00:00",
+  "bewertet_am": "2026-12-18T08:30:37+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
