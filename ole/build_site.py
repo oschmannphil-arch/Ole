@@ -153,7 +153,8 @@ def ics(events: list[dict], name: str, alarms: list[int], stamp: str, firm: str 
     for e in events:
         start = str(e["start"])
         if len(start) == 10:
-            nxt = (datetime.fromisoformat(start) + timedelta(days=1)).strftime("%Y%m%d")
+            last = e["end"] if len(e.get("end") or "") == 10 else start  # mehrtägig: DTEND ist der Tag nach dem letzten Tag
+            nxt = (datetime.fromisoformat(last) + timedelta(days=1)).strftime("%Y%m%d")
             when = [f"DTSTART;VALUE=DATE:{start.replace('-', '')}", f"DTEND;VALUE=DATE:{nxt}"]
         else:
             s = datetime.fromisoformat(start.replace("Z", "+00:00"))

@@ -251,7 +251,7 @@ def manual_events(data: dict) -> list[dict]:
     for t in data.get("termine") or []:
         tz = t.get("zeitzone") or "America/New_York"
         start = to_utc(str(t["datum"]), t.get("uhrzeit"), tz)
-        end = to_utc(str(t.get("ende_datum") or t["datum"]), t["ende_uhrzeit"], tz) if t.get("ende_uhrzeit") else ""
+        end = to_utc(str(t.get("ende_datum") or t["datum"]), t.get("ende_uhrzeit"), tz) if t.get("ende_uhrzeit") or t.get("ende_datum") else ""
         affected = [{"ticker": a.get("ticker", ""), "firma_key": a.get("firma_key", ""), "name": a.get("name", ""),
                      "score": int(a.get("score", 100)), "relevance_reason": a.get("grund", "manuell zugeordnet")}
                     for a in t.get("betroffen") or []]

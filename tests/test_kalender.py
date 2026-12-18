@@ -351,3 +351,43 @@ def test_regulations_gov_merges_with_federal_register():
         raise AssertionError
     except kq.Inactive:
         pass
+
+
+def test_multi_day_manual_event_and_ics_end(tmp_path):
+    from ole import build_site
+    (ev,) = kalender.manual_events({"termine": [{"id": "x", "titel": "Messe", "datum": "2027-01-06", "ende_datum": "2027-01-09",
+                                                 "kategorie": "corporate", "betroffen": [{"ticker": "NVDA", "grund": "NVDA – Messe"}]}]})
+    assert ev["start"] == "2027-01-06" and ev["end"] == "2027-01-09"
+    build_site.write_calendars({"events": [ev]}, tmp_path, [])
+    text = (tmp_path / "kalender" / "nvda.ics").read_bytes().decode()
+    assert "DTSTART;VALUE=DATE:20270106" in text and "DTEND;VALUE=DATE:20270110" in text
+
+
+def test_rule_based_dates_are_tentative():
+    assert kq.rule_dates("erster_werktag", "2026-12-18", 2)[:2] == ["2027-01-04", "2027-02-01"]
+    assert kq.rule_dates("tag:20", "2027-02-01", 1)[0] == "2027-02-22"         # 20.02.2027 ist Samstag -> Montag
+    assert kq.rule_dates("jaehrlich:03-05", "2026-12-18") == ["2027-03-05"]
+    evs = kq.curated_macro(kq.load_curated(), "2026-12-18")
+    npc = next(e for e in evs if e["extra"]["makro_key"] == "cn_npc")
+    assert npc["status"] == "tentative" and npc["category"] == "policy" and "Regel" in npc["notes"]
+    ism = next(e for e in evs if e["extra"]["makro_key"] == "ism")
+    assert ism["start"] == "2027-01-04T15:00:00Z" and ism["status"] == "tentative"
+
+
+def test_bills_only_with_profile_terms():
+    payload = json.loads((FIX / "congress_bills.json").read_text())
+    p = {"CRWV": {"namen": ["CoreWeave"], "stichwoerter": [{"wort": "data center"}, {"wort": "data centers"}]}}
+    evs = kq.parse_bills(payload, kq.profile_terms(p), "2026-12-18")
+    assert {e["extra"]["gesetz"] for e in evs} == {"HR 11568", "S 5962"}
+    titles = " ".join(e["title"] for e in evs)
+    assert "USCP Empowerment" not in titles and evs                         # ohne Bezug: nicht übernommen
+    assert all(e["source_url"].startswith("https://www.congress.gov/bill/119th-congress/") for e in evs)
+    assert all(e["status"] == "done" for e in evs)                           # letzter Schritt liegt in der Vergangenheit
+
+
+def test_europarl_plenary_grouped_and_bundestag_weeks():
+    evs = kq.parse_ep_plenary(json.loads((FIX / "europarl_meetings.json").read_text()), "2026-01-01")
+    assert evs and evs[0]["jurisdiction"] == "EU" and evs[0]["category"] == "policy"
+    assert all(e["end"] == "" or e["end"] > e["start"] for e in evs)
+    bt = [e for e in kq.curated_macro(kq.load_curated(), "2026-12-18") if e["extra"]["makro_key"] == "bundestag"]
+    assert len(bt) == 21 and bt[0]["start"] == "2027-01-11" and bt[0]["end"] == "2027-01-15"

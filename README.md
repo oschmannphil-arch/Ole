@@ -180,7 +180,12 @@ Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich 
 | SEC (DEF 14A) | Hauptversammlungen der börsennotierten Firmen (Datum aus der Einladung) | – |
 | Google News | Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt) | – |
 | Börsengänge, Lock-up-Ende | Nasdaq-IPO-Kalender bzw. Zeitraum aus Meldungen; Haltefrist üblich 180 Tage (geschätzt) | – |
-| `kalender/manuell.yaml` | eigene Termine (Vorrang vor allen Quellen) | – |
+| `kalender/manuell.yaml` | eigene Termine (Vorrang vor allen Quellen), Konferenzen (GTC, CES, Computex, SEMICON West), DFARS-Stichtag | – |
+| Congress.gov (Gesetze) | Gesetzesvorhaben mit Profil-Bezug: letzter Schritt (Überweisung, Abstimmung, Gesetz) | `DATA_GOV_API_KEY` |
+| EU-Parlament (Open Data) | Plenartagungen (Folgejahr automatisch, sobald veröffentlicht) | – |
+| Bundestag | Sitzungswochen 2027 (Beschluss Ältestenrat), in `kalender/makro.yaml` | – |
+| Regeln (vorläufig) | Korea-Exporte (1. Werktag), Taiwan-Exportaufträge (~20.), ISM (1. Werktag), Volkskongress China (5. März) – nach veröffentlichter Praxis berechnet, immer „vorläufig“ | – |
+| Regulations.gov | Kommentarfristen (mit dem Federal Register zusammengeführt, Link zur Stellungnahme) | `DATA_GOV_API_KEY` |
 
 Fehlt ein Schlüssel, ist die Quelle grau („inaktiv“), alles andere läuft weiter. Schlüssel als Repository-Secret anlegen
 (Settings → Secrets → Actions), lokal in `.env`. Konsens-Prognosen für Wirtschaftsdaten gibt es nicht kostenlos
@@ -209,8 +214,8 @@ Quartalszahlen erscheinen mit niedrigerem Score), Personen, Nachrichtensuchen. *
 Unbelegtes als `"TODO: prüfen"` – das zählt dann nicht. Wirtschaftsdaten anderer Länder erscheinen nur, wenn ein Profil
 dort Fertigung oder Absatz hat.
 
-**Offen:** Wirtschaftsdaten Taiwan (Exportaufträge), Südkorea (Exporte), PMI (S&P Global), Euroraum-Inflation nach Januar 2027:
-kein offizieller Kalender gefunden – als Liste in `kalender/makro.yaml` ergänzen. EU-Parlament (Open-Data-API
+**Offen:** PMI von S&P Global (Kalender blockt automatische Abrufe), Euroraum-Inflation nach Januar 2027, Legislativ-Yuan
+(Sitzungsbeginn wird kurzfristig ausgehandelt) – bei Bedarf als Liste in `kalender/makro.yaml` ergänzen. EU-Parlament (Open-Data-API
 liefert Sitzungstage, für 2027 noch nichts, und ohne Themen), Bundestag, Legislativ-Yuan: bisher manuell. Investor Days und
 Keynotes: manuell. Automatische Profile ordnen Politik-Termine nur nach Sektor zu.
 

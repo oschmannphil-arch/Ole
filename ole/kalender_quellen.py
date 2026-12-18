@@ -216,6 +216,77 @@ def fetch_congress(cfg: dict, now: datetime, key: str, last: str = "", get=None,
     return out
 
 
+BILL_PATH = {"HR": "house-bill", "S": "senate-bill", "HRES": "house-resolution", "SRES": "senate-resolution",
+             "HJRES": "house-joint-resolution", "SJRES": "senate-joint-resolution", "HCONRES": "house-concurrent-resolution",
+             "SCONRES": "senate-concurrent-resolution"}
+
+
+def profile_terms(profiles: dict) -> re.Pattern | None:
+    """Alle Firmennamen und Branchenbegriffe der Profile als ein Suchmuster (ganze Wörter)."""
+    words = {w for p in profiles.values() for w in [*p.get("namen", []), *(x["wort"] for x in p.get("stichwoerter", []))] if len(w) >= 3}
+    return re.compile(r"(?<![\w])(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?![\w])", re.I) if words else None
+
+
+def parse_bills(payload: dict, terms: re.Pattern | None, today: str) -> list[dict]:
+    """Gesetzesvorhaben mit Bezug zu einem Profil: letzter Schritt (Überweisung, Abstimmung, Gesetz) als Termin."""
+    out = []
+    for b in (payload or {}).get("bills") or []:
+        title, act = str(b.get("title") or ""), b.get("latestAction") or {}
+        day = str(act.get("actionDate") or "")[:10]
+        if not day or not terms or not terms.search(title):
+            continue
+        kind, num, congress = str(b.get("type") or "").upper(), b.get("number"), b.get("congress")
+        text = str(act.get("text") or "")
+        big = re.search(r"Became Public Law|Passed|Agreed to in (the )?(Senate|House)|Signed by President|Vetoed", text, re.I)
+        out.append(event(
+            "congress_bills", f"{kind} {num}: {title[:180]} – {text[:120]}", day, category="policy", subtype="bill_action",
+            body="US-Kongress", jurisdiction="US", status="done" if day < today else "confirmed", importance=3 if big else 2,
+            description=f"Letzter Schritt: {text}", key=f"bill|{congress}|{kind}|{num}|{day}",
+            source_url=f"https://www.congress.gov/bill/{congress}th-congress/{BILL_PATH.get(kind, kind.lower())}/{num}",
+            extra={"gesetz": f"{kind} {num}"}))
+    return out
+
+
+def fetch_bills(cfg: dict, now: datetime, key: str, profiles: dict, last: str = "", get=None, sleep=time.sleep) -> list[dict]:
+    if not key:
+        raise Inactive("kein API-Key: Secret DATA_GOV_API_KEY (kostenlos bei api.data.gov)")
+    since = last or (now - timedelta(days=int(cfg.get("congress_erstabruf_tage", 21)))).isoformat(timespec="seconds")
+    since = datetime.fromisoformat(since).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    payload = request(f"{CONGRESS_API}/bill/{congress_number(now.date())}", get=get, sleep=sleep, params={
+        "api_key": key, "format": "json", "limit": 250, "sort": "updateDate+desc", "fromDateTime": since})
+    return parse_bills(payload.json(), profile_terms(profiles), now.strftime("%Y-%m-%d"))
+
+
+# ---------- EU-Parlament: Plenarsitzungen (Open-Data-API) ----------
+
+EP_MEETINGS = "https://data.europarl.europa.eu/api/v2/meetings"
+
+
+def parse_ep_plenary(payload: dict, today: str) -> list[dict]:
+    """Sitzungstage des Plenums (MTG-PL-JJJJ-MM-TT) -> eine Sitzungswoche je zusammenhängender Tagesfolge."""
+    days = sorted({str(x.get("activity_date") or "")[:10] for x in (payload or {}).get("data") or []
+                   if str(x.get("activity_id", "")).startswith("MTG-PL-") and str(x.get("activity_date") or "")[:10] >= today})
+    out, block = [], []
+    for d in days + [""]:
+        if block and (not d or (date.fromisoformat(d) - date.fromisoformat(block[-1])).days > 1):
+            out.append(event("europarl", "Plenartagung des Europäischen Parlaments", block[0], end=block[-1] if len(block) > 1 else "",
+                             category="policy", subtype="plenary", body="Europäisches Parlament (Plenum)", jurisdiction="EU",
+                             importance=1, source_url="https://www.europarl.europa.eu/plenary/en/home.html", key=f"ep|{block[0]}"))
+            block = []
+        if d:
+            block.append(d)
+    return out
+
+
+def fetch_ep(cfg: dict, now: datetime, get=None, sleep=time.sleep) -> list[dict]:
+    out = []
+    for year in (now.year, now.year + 1):  # der Plenarkalender des Folgejahres erscheint im Laufe des Jahres
+        resp = request(EP_MEETINGS, get=get, sleep=sleep, params={"year": year, "format": "application/ld+json", "limit": 500})
+        if resp.status_code == 200 and resp.content:
+            out += parse_ep_plenary(resp.json(), now.strftime("%Y-%m-%d"))
+    return out
+
+
 # ---------- Federal Register: Fristen, Inkrafttreten, Public Inspection ----------
 
 FR_DOCS = "https://www.federalregister.gov/api/v1/documents.json"
@@ -511,14 +582,39 @@ def load_curated(path: Path = MAKRO_YAML) -> list[dict]:
     return (yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}).get("termine") or []
 
 
+def rule_dates(rule: str, today: str, months: int = 12) -> list[str]:
+    """Termine nach veröffentlichter Regel: "erster_werktag" (Mo–Fr) oder "tag:N" (Tag N, am Wochenende der nächste Montag)
+    oder "jaehrlich:MM-TT". Feiertage kennt die Regel nicht – darum sind solche Termine immer vorläufig."""
+    start = date.fromisoformat(today)
+    out = []
+    if rule.startswith("jaehrlich:"):
+        mm, dd = (int(x) for x in rule.split(":")[1].split("-"))
+        return [d.isoformat() for y in (start.year, start.year + 1) if (d := date(y, mm, dd)) >= start]
+    for i in range(months + 1):
+        y, m = start.year + (start.month - 1 + i) // 12, (start.month - 1 + i) % 12 + 1
+        d = date(y, m, 1) if rule == "erster_werktag" else date(y, m, int(rule.split(":")[1]))
+        while d.weekday() >= 5 or (d.month, d.day) in ((1, 1), (12, 25)):  # Wochenende, Neujahr, Weihnachten
+            d += timedelta(days=1)
+        if d >= start:
+            out.append(d.isoformat())
+    return out
+
+
 def curated_macro(entries: list[dict], today: str) -> list[dict]:
     out = []
     for spec in entries:
+        if spec.get("regel"):
+            spec = {**spec, "status": "tentative", "daten": rule_dates(spec["regel"], today),
+                    "hinweis": (spec.get("hinweis", "") + " · " if spec.get("hinweis") else "") + "nach Regel berechnet, unbestätigt"}
         for d in spec.get("daten") or []:
             day = str(d)[:10]
             if day >= today:
                 ev = macro_event("makro_liste", spec, to_utc(day, spec.get("uhrzeit"), spec.get("zeitzone", ET_ZONE)),
                                  spec.get("quelle", ""), status=spec.get("status", "confirmed"))
+                if spec.get("kategorie"):  # z. B. politische Termine aus derselben Liste
+                    ev["category"] = spec["kategorie"]
+                if spec.get("dauer_tage"):
+                    ev["end"] = (date.fromisoformat(day) + timedelta(days=int(spec["dauer_tage"]) - 1)).isoformat()
                 ev["extra"]["stand"] = str(spec.get("stand", ""))
                 out.append(ev)
     return out
@@ -770,6 +866,10 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("congress"):
         out["congress"] = (hours("congress"), (lambda now, ev, pr: fetch_congress(
             kcfg, now, congress_key, ((data.get("quellen") or {}).get("congress") or {}).get("abgerufen_am", ""))) if congress_key else None)
+    if on("congress_bills"):
+        out["congress_bills"] = (hours("congress_bills"), (lambda now, ev, pr: fetch_bills(
+            kcfg, now, congress_key, pr, ((data.get("quellen") or {}).get("congress_bills") or {}).get("abgerufen_am", "")))
+            if congress_key else None)
     if on("regulations_gov"):
         out["regulations_gov"] = (hours("regulations_gov"), (lambda now, ev, pr: fetch_regulations(kcfg, now, congress_key))
                                   if congress_key else None)
@@ -783,6 +883,8 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("makro_liste"):
         out["makro_liste"] = (hours("makro_liste"), lambda now, ev, pr: only_relevant_countries(
             curated_macro(load_curated(), now.strftime("%Y-%m-%d")), pr))
+    if on("europarl"):
+        out["europarl"] = (hours("europarl"), lambda now, ev, pr: fetch_ep(kcfg, now))
     if on("nbs"):
         out["nbs"] = (hours("nbs"), lambda now, ev, pr: only_relevant_countries(fetch_nbs(kcfg, now), pr))
     if on("sec"):

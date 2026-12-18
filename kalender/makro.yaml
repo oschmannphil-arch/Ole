@@ -66,3 +66,57 @@ termine:
   stand: 2026-12-18
   hinweis: "TODO: prüfen – weitere Termine 2027 aus dem Eurostat-Veröffentlichungskalender ergänzen (bisher nur der nächste offiziell bestätigt)"
   daten: [2027-01-06]
+# --- Termine nach veröffentlichter Regel (kein offizieller Jahreskalender): immer "vorläufig" ---
+- key: kr_exporte
+  titel: Südkorea-Exporte (Vormonat)
+  gremium: Ministry of Trade, Industry and Energy (MOTIE)
+  land: KR
+  art: trade
+  wichtigkeit: 2
+  regel: erster_werktag
+  quelle: https://english.motie.go.kr/
+  hinweis: "Regel laut Praxis: Handelsdaten am ersten Werktag des Monats (z. B. 01.12.2026); früher Indikator für Halbleiter"
+- key: tw_exportauftraege
+  titel: Taiwan-Exportaufträge
+  gremium: Ministry of Economic Affairs (MOEA)
+  land: TW
+  art: trade
+  wichtigkeit: 2
+  regel: "tag:20"
+  uhrzeit: '16:00'
+  zeitzone: Asia/Taipei
+  quelle: https://www.moea.gov.tw/MNS/dos/
+  hinweis: "Regel laut Praxis: um den 20. des Monats (z. B. 20.10. und 20.11.2026)"
+- key: ism
+  titel: US-Einkaufsmanagerindex Industrie (ISM)
+  gremium: Institute for Supply Management
+  land: US
+  global: true
+  art: pmi
+  wichtigkeit: 3
+  regel: erster_werktag
+  uhrzeit: '10:00'
+  quelle: https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/
+  hinweis: "Regel: erster Werktag des Monats, 10:00 Uhr Washington"
+- key: cn_npc
+  titel: China – Jahrestagung Nationaler Volkskongress (Eröffnung, Regierungsbericht mit Wachstumsziel)
+  gremium: Nationaler Volkskongress (NPC)
+  land: CN
+  kategorie: policy
+  art: legislative_session
+  wichtigkeit: 3
+  regel: "jaehrlich:03-05"
+  quelle: http://www.npc.gov.cn/englishnpc/
+  hinweis: "Regel: Eröffnung seit Jahren am 5. März; offizieller Termin wird im Februar vom Ständigen Ausschuss beschlossen"
+- key: bundestag
+  titel: Sitzungswoche des Bundestags
+  gremium: Deutscher Bundestag
+  land: DE
+  kategorie: policy
+  art: legislative_session
+  wichtigkeit: 1
+  dauer_tage: 5
+  quelle: https://www.bundestag.de/parlament/plenum/sitzungskalender/bt2027-1158140
+  stand: 2026-12-18
+  hinweis: Beschluss des Ältestenrats (Drucksache 21/4850); Tagesordnung je Woche auf bundestag.de
+  daten: [2027-01-11, 2027-01-25, 2027-02-15, 2027-03-01, 2027-03-15, 2027-04-05, 2027-04-12, 2027-04-26, 2027-05-10, 2027-05-31, 2027-06-14, 2027-06-28, 2027-07-05, 2027-09-06, 2027-09-20, 2027-10-04, 2027-10-25, 2027-11-08, 2027-11-22, 2027-11-29, 2027-12-13]

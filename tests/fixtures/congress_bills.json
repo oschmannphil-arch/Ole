@@ -1,0 +1,85 @@
+{
+ "bills": [
+  {
+   "congress": 119,
+   "introducedDate": "2025-05-13",
+   "latestAction": {
+    "actionDate": "2026-12-16",
+    "actionTime": "18:59:46",
+    "text": "Motion to reconsider laid on the table Agreed to without objection."
+   },
+   "number": "3334",
+   "originChamber": "House",
+   "originChamberCode": "H",
+   "title": "USCP Empowerment Act of 2026",
+   "type": "HR",
+   "updateDate": "2026-12-18",
+   "updateDateIncludingText": "2026-12-18",
+   "url": "https://api.congress.gov/v3/bill/119/hr/3334?format=json"
+  },
+  {
+   "congress": 119,
+   "introducedDate": "2026-12-17",
+   "latestAction": {
+    "actionDate": "2026-12-17",
+    "text": "Referred to the House Committee on Science, Space, and Technology."
+   },
+   "number": "11563",
+   "originChamber": "House",
+   "originChamberCode": "H",
+   "title": "To authorize appropriations for the Center for AI Standards and Innovation, and for other purposes.",
+   "type": "HR",
+   "updateDate": "2026-12-18",
+   "updateDateIncludingText": "2026-12-18",
+   "url": "https://api.congress.gov/v3/bill/119/hr/11563?format=json"
+  },
+  {
+   "congress": 119,
+   "introducedDate": "2026-12-17",
+   "latestAction": {
+    "actionDate": "2026-12-17",
+    "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+   },
+   "number": "11568",
+   "originChamber": "House",
+   "originChamberCode": "H",
+   "title": "To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for other purposes.",
+   "type": "HR",
+   "updateDate": "2026-12-18",
+   "updateDateIncludingText": "2026-12-18",
+   "url": "https://api.congress.gov/v3/bill/119/hr/11568?format=json"
+  },
+  {
+   "congress": 119,
+   "introducedDate": "2026-12-16",
+   "latestAction": {
+    "actionDate": "2026-12-16",
+    "text": "Referred to the House Committee on Energy and Commerce."
+   },
+   "number": "11497",
+   "originChamber": "House",
+   "originChamberCode": "H",
+   "title": "To establish the Federal Artificial Intelligence Commission, to require general purpose AI models with systemic risk be reviewed before public access, and for other purposes.",
+   "type": "HR",
+   "updateDate": "2026-12-18",
+   "updateDateIncludingText": "2026-12-18",
+   "url": "https://api.congress.gov/v3/bill/119/hr/11497?format=json"
+  },
+  {
+   "congress": 119,
+   "introducedDate": "2026-12-15",
+   "latestAction": {
+    "actionDate": "2026-12-15",
+    "text": "Read twice and referred to the Committee on Finance."
+   },
+   "number": "5962",
+   "originChamber": "Senate",
+   "originChamberCode": "S",
+   "title": "Tax AI Data Centers Act",
+   "type": "S",
+   "updateDate": "2026-12-18",
+   "updateDateIncludingText": "2026-12-18",
+   "url": "https://api.congress.gov/v3/bill/119/s/5962?format=json"
+  }
+ ]
+}
