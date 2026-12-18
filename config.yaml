@@ -363,3 +363,74 @@ analysis:
 top:
   min_score: 75
   min_confidence: mittel
+
+# Ereigniskalender (ole/kalender.py): Quartalszahlen, Wirtschaftsdaten, Anhörungen, Politik – je Firma mit Relevanz-Score.
+# Ohne KI-Anfragen. Jede Quelle wird höchstens alle "alle_stunden" abgefragt (Standard: einmal am Tag).
+kalender:
+  enabled: true
+  vergangene_tage: 120          # erledigte Termine (mit Ergebnis) so lange zeigen
+  # Bei widersprüchlichen Angaben gewinnt die Quelle mit der kleineren Zahl.
+  prioritaet: {manuell: 0, house: 1, senate: 1, congress: 2, federal_register: 2, bls: 2, nbs: 2, sec: 2, fred: 3, makro_liste: 3, yahoo: 4, termine: 4, google_news: 9}
+  quellen:                      # aktiv: false schaltet eine Quelle ab
+    house: {alle_stunden: 24}
+    senate: {alle_stunden: 24}
+    congress: {alle_stunden: 24}          # braucht CONGRESS_API_KEY oder DATA_GOV_API_KEY, sonst inaktiv
+    federal_register: {alle_stunden: 24}
+    bls: {alle_stunden: 24}
+    fred: {alle_stunden: 24}              # braucht FRED_API_KEY, sonst inaktiv
+    makro_liste: {alle_stunden: 24}
+    nbs: {alle_stunden: 24}               # China: Jahreskalender des Statistikamts (neues Jahr automatisch, sobald veröffentlicht)
+    sec: {alle_stunden: 24}               # Hauptversammlungen aus der SEC-Einladung (DEF 14A)
+    news: {alle_stunden: 24}
+  yahoo_alle_stunden: 24        # Quartalszahlen je Kürzel einmal am Tag
+  yahoo_max_abrufe: 15          # höchstens so viele Kürzel pro Lauf, der Rest folgt in den nächsten Läufen
+  news_tage: 7
+  # Ausschüsse des Repräsentantenhauses (docs.house.gov, Codes wie FA00). "wichtig" = Wichtigkeit 3.
+  house_ausschuesse: [FA00, ZS00, IG00, IF00, JU00, BA00, SY00, AS00, HM00, WM00]
+  wichtig: [FA00, ZS00, IG00, IF00, JU00]
+  klassifiziert: [IG00]         # geschlossene Sitzungen dieser Ausschüsse sind klassifiziert
+  senate_wichtig: [SSBK, SSCM, SSJU, SLIN, SSFR]   # Banking, Commerce, Judiciary, Intelligence, Foreign Relations
+  congress_wichtig: [ssbk, sscm, ssju, slin, hsfa, hszs, hlig, hsif, hsju]
+  # Federal Register: Behörden, deren Fristen und Inkrafttreten in den Kalender kommen (Relevanz entscheidet das Profil)
+  fr_behoerden: [industry-and-security-bureau, trade-representative-office-of-united-states, federal-trade-commission,
+                 antitrust-division, nuclear-regulatory-commission, energy-department, federal-energy-regulatory-commission]
+  fr_ausschliessen: [Information Collection, Sunshine Act, Privacy Act of 1974]
+  # Wirtschaftsdaten aus BLS-Kalender und FRED (Name wie dort). global: zählt für alle börsennotierten Firmen.
+  makro:
+    - {key: cpi, titel: US-Verbraucherpreise (CPI), art: cpi, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Labor Statistics,
+       bls: Consumer Price Index, fred: Consumer Price Index, fred_serie: CPIAUCSL, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
+    - {key: nfp, titel: US-Arbeitsmarktbericht, art: jobs, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Labor Statistics,
+       bls: Employment Situation, fred: Employment Situation, fred_serie: PAYEMS, fred_einheit: chg, einheit: Tsd. Stellen ggü. Vormonat}
+    - {key: ppi, titel: US-Erzeugerpreise (PPI), art: ppi, land: US, wichtigkeit: 2, gremium: US Bureau of Labor Statistics,
+       bls: Producer Price Index, fred: Producer Price Index}
+    - {key: gdp, titel: US-BIP, art: gdp, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Economic Analysis,
+       fred: Gross Domestic Product, fred_serie: GDPC1, fred_einheit: pca, einheit: "% annualisiert ggü. Vorquartal"}
+    - {key: pce, titel: US-Konsumausgaben und PCE-Preise, art: pce, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Economic Analysis,
+       fred: Personal Income and Outlays, fred_serie: PCEPI, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
+    - {key: retail, titel: US-Einzelhandelsumsätze, art: retail_sales, land: US, wichtigkeit: 2, gremium: US Census Bureau,
+       fred: Advance Monthly Sales for Retail and Food Services, fred_serie: RSAFS, fred_einheit: pch, einheit: "% ggü. Vormonat"}
+    - {key: cn_pmi, titel: China-Einkaufsmanagerindex (PMI), art: pmi, land: CN, wichtigkeit: 3, gremium: National Bureau of Statistics of China}
+    - {key: cn_cpi, titel: China-Verbraucherpreise (CPI), art: cpi, land: CN, wichtigkeit: 2, gremium: National Bureau of Statistics of China}
+    - {key: cn_ppi, titel: China-Erzeugerpreise (PPI), art: ppi, land: CN, wichtigkeit: 2, gremium: National Bureau of Statistics of China}
+    - {key: cn_wirtschaft, titel: "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)", art: gdp, land: CN,
+       wichtigkeit: 3, gremium: National Bureau of Statistics of China}
+  # Automatische Profile (alle Firmen im Register): Stichwörter und Behörden je Sektor
+  sektoren:
+    KI: {stichwoerter: [artificial intelligence, AI chip, export control], behoerden: [Industry and Security Bureau]}
+    Halbleiter: {stichwoerter: [semiconductor, export control, CHIPS Act], behoerden: [Industry and Security Bureau]}
+    Quantencomputing: {stichwoerter: [quantum], behoerden: [Industry and Security Bureau]}
+    Energie: {stichwoerter: [nuclear, reactor, grid, transmission], behoerden: [Nuclear Regulatory Commission, Energy Department, Federal Energy Regulatory Commission]}
+    Rechenzentren: {stichwoerter: [data center, datacenter]}
+    Robotik: {stichwoerter: [robot, robotics]}
+    Raumfahrt: {stichwoerter: [satellite, spectrum, launch]}
+  namen_ignorieren: [Conduct, Foil, Exponential, Earthen, Ceres, Hercules, Marlowe, Momentive]   # Firmennamen, die normale Wörter sind
+  relevanz:
+    min_score: 30               # ab hier gilt eine Firma als betroffen
+    max_betroffene: 30
+    voll_ab_anteil: 0.25        # ab 25 % Umsatzanteil zählt ein Absatzmarkt voll
+    gewichte: {eigener_termin: 100, direkt: 90, behoerde: 60, gremium_zuschlag: 15, stichwort: 45, sektor_behoerde: 25,
+               sektor_stichwort: 35, partner: 40, sektor_partner: 30, makro_global: 50, makro_land: 60, land: 50, land_zuschlag: 20}
+    typ: {earnings: 1.0, hearing: 1.0, policy: 0.9, macro: 0.8, corporate: 0.9}
+    untertyp: {markup: 0.7, publication: 0.8}
+    status: {confirmed: 1.0, done: 1.0, tentative: 0.8, postponed: 0.7, cancelled: 0.4}
+  erinnerungen_minuten: [1440, 60]   # Alarme in den .ics-Dateien (1 Tag und 1 Stunde vorher)

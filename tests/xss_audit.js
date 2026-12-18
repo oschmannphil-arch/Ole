@@ -65,6 +65,14 @@ const port = process.argv[2], label = process.argv[3];
     await pg.locator('[data-agart=""]').click();
     await pg.click('#agwatch'); await check('termine-watch'); await pg.click('#agwatch');
     if (await pg.locator('#agics:not([disabled])').count()) { await pg.click('#agics'); await check('termine-ics'); }
+    for (const r of ['heute', 'woche', 'alle', 'vergangen', 'monat']) { await pg.click(`[data-agrange=${r}]`); await check('termine-zeitraum ' + r); }
+    await pg.click('#agbezug'); await check('termine-ohne-bezug'); await pg.click('#agbezug');
+    for (const id of ['#agfirma', '#agland', '#aggremium']) { if (await pg.locator(`${id} option`).count() > 1) { await pg.selectOption(id, {index: 1}); await check('termine-auswahl ' + id); await pg.selectOption(id, {index: 0}); } }
+    await pg.click('[data-agrange=alle]');
+    const evs = pg.locator('#list [data-ev]');
+    for (let i = 0; i < Math.min(await evs.count(), 4); i++) { await evs.nth(i).click(); await pg.waitForTimeout(60); await check('ereignis-detail ' + i);
+      if (await pg.locator('#detail [data-agopen]').count()) { await pg.locator('#detail [data-agopen]').first().click(); await pg.waitForTimeout(60); await check('ereignis-firma ' + i); }
+      await pg.keyboard.press('Escape'); }
     const ag = pg.locator('#list [data-agopen]');
     for (let i = 0; i < Math.min(await ag.count(), 6); i++) { await ag.nth(i).click(); await pg.waitForTimeout(60); await check('termin-detail ' + i); await pg.keyboard.press('Escape'); }
     if (errs.length) { fail++; console.log(`FAIL ${label} ${w}px Konsole:`, errs.slice(0, 5)); }

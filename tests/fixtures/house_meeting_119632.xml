@@ -1,0 +1,39 @@
+<?xml-stylesheet type='text/xsl' href='/xslt/cr-public.xslt'?>
+<committee-meeting congress-num="119" session-num="2" meeting-id="HHRG119632" meeting-type="HHRG" create-date="2026-12-02T17:09:48.847" orig-publish-date="2026-12-02T17:18:45.790" update-date="2026-12-10T09:34:13.610">
+  <current-status>R</current-status>
+  <language>en-us</language>
+  <copyright>Pursuant to Title 17 Section 105 of the United States Code, this file is not subject to copyright protection and is in the public domain.</copyright>
+  <publish-dates>
+    <publish-date date="2026-12-02T17:18:45.790" />
+    <publish-date date="2026-12-04T17:11:36.050" />
+    <publish-date date="2026-12-10T09:34:13.610" />
+  </publish-dates>
+  <meeting-details>
+    <updates>
+      <update-date date="2026-12-04T17:06:15.217" publish-date="2026-12-04T17:11:36.050">
+        <explanatory-notes doc-modified="False" />
+      </update-date>
+    </updates>
+    <committees>
+      <committee-name id="IG00">Permanent Select Committee on Intelligence</committee-name>
+    </committees>
+    <meeting-date>
+      <calendar-date>2026-12-10</calendar-date>
+      <start-time>14:00:00</start-time>
+    </meeting-date>
+    <rescheduled-dates>
+      <meeting-dates>
+        <calendar-date>2026-12-09</calendar-date>
+        <start-time>10:00:00</start-time>
+        <end-time>00:00:00</end-time>
+      </meeting-dates>
+    </rescheduled-dates>
+    <meeting-location>
+      <capitol-complex>
+        <room>-----</room>
+        <building>CAPITOL</building>
+      </capitol-complex>
+    </meeting-location>
+    <meeting-title>Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)</meeting-title>
+  </meeting-details>
+</committee-meeting>

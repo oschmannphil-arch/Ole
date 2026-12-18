@@ -1,0 +1,41 @@
+{
+ "committeeMeeting": {
+  "chamber": "Senate",
+  "committees": [
+   {
+    "name": "Senate Banking, Housing, and Urban Affairs",
+    "systemCode": "ssbk00",
+    "url": "https://api.congress.gov/v3/committee/senate/ssbk00?format=json"
+   }
+  ],
+  "congress": 119,
+  "date": "2026-12-03T15:00:00Z",
+  "eventId": "338900",
+  "location": {
+   "building": "Hart Senate Office Building",
+   "room": "216"
+  },
+  "meetingStatus": "Scheduled",
+  "title": "Oversight hearings to examine United States export controls.",
+  "type": "Open Hearing",
+  "updateDate": "2026-12-02T21:08:26Z",
+  "videos": [
+   {
+    "name": "Oversight hearings to examine United States export controls.",
+    "url": "https://www.congress.gov/event/119th-Congress/senate-event/338900"
+   },
+   {
+    "name": "Oversight hearings to examine United States export controls.",
+    "url": "https://www.senate.gov/isvp/?comm=banking&filename=banking120326"
+   }
+  ],
+  "meetingDocuments": []
+ },
+ "request": {
+  "chamber": "senate",
+  "congress": "119",
+  "contentType": "application/json",
+  "eventId": "338900",
+  "format": "json"
+ }
+}

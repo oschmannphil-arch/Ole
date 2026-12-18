@@ -13,7 +13,7 @@ def pay(s, url=False):
     return (f"javascript:window.__xss=1#{n}" if url else PAY[n % len(PAY)] + f"#{n}")
 def walk(o, url=False):
     if isinstance(o, dict):
-        return {(pay(k) if k not in STRUKTUR else k): walk(v, k in ("url",)) for k, v in o.items()}
+        return {(pay(k) if k not in STRUKTUR else k): walk(v, k in ("url", "source_url")) for k, v in o.items()}
     if isinstance(o, list): return [walk(v, url) for v in o]
     if isinstance(o, str):
         if keep_dates and DATE.search(o): return o
@@ -30,7 +30,12 @@ STRUKTUR = {"erstellt","status","bewertungen","analysen","firmen","sektor_uebers
   "termine","sec_ereignisse","art","geschaetzt","unterart","dokument","form","acc","details","signal","insider","rolle",
   "kauf_stueck","kauf_usd","verkauf_stueck","verkauf_usd","ticker_namen","app_version",
   "kurs_signale","kerzen","volumen","hat_volumen","ausreisser","faktor","veraenderung","volumen_faktor","volumen_median_50t",
-  "ausreisser_90t","volumen_ausreisser_90t"}
+  "ausreisser_90t","volumen_ausreisser_90t",
+  "kalender","kalender_quellen","kalender_erinnerungen","id","category","subtype","title","description","start","end","all_day","time_known",
+  "jurisdiction","body","actors","affected","importance","source","source_url","sources","retrieved_at","last_changed","aenderungen",
+  "outcome","notes","extra","vorschlag","relevance_reason","zusatz","berechnet","inaktiv","abgerufen_am","zeit","feld","alt","neu",
+  "zeitpunkt","eps_konsens","umsatz_konsens","eps_ist","ueberraschung","vorwert","ist","einheit","werte_quelle","werte_stand","manuell_id",
+  "global","makro_key","prognose"}
 
 
 def make_variant(src, dst, keep=True):

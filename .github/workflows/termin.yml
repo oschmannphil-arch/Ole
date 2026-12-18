@@ -1,0 +1,100 @@
+name: termin
+
+# Formular für manuelle Termine (auch vom Handy): Actions → termin → Run workflow.
+# Schreibt kalender/manuell.yaml; der nächste stündliche Lauf übernimmt den Termin ins Dashboard.
+on:
+  workflow_dispatch:
+    inputs:
+      befehl:
+        description: "Was tun?"
+        type: choice
+        options: [neu, status, loeschen, bestaetigen, verwerfen]
+        default: neu
+      id:
+        description: "ID (für status/loeschen/bestaetigen/verwerfen; steht in der Detailansicht)"
+        required: false
+      titel:
+        description: "Titel (neu)"
+        required: false
+      datum:
+        description: "Datum JJJJ-MM-TT (neu)"
+        required: false
+      uhrzeit:
+        description: "Uhrzeit HH:MM, leer = ganztägig"
+        required: false
+      zeitzone:
+        description: "Zeitzone der Uhrzeit"
+        required: false
+        default: Europe/Berlin
+      kategorie:
+        description: "Kategorie (neu)"
+        type: choice
+        options: [hearing, policy, corporate, earnings, macro]
+        default: corporate
+      gremium:
+        description: "Gremium/Behörde (optional)"
+        required: false
+      ticker:
+        description: "Betroffener Ticker (optional, z. B. NVDA)"
+        required: false
+      quelle:
+        description: "Quellen-Link (https://…)"
+        required: false
+      status:
+        description: "Neuer Status (für status)"
+        type: choice
+        options: [postponed, cancelled, confirmed, tentative]
+        default: postponed
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monitor   # nicht gleichzeitig mit dem stündlichen Lauf committen
+  cancel-in-progress: false
+
+jobs:
+  termin:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      # Eingaben nur über Umgebungsvariablen, nie direkt ins Skript einsetzen (sonst wären Befehle einschleusbar)
+      - name: Termin schreiben
+        env:
+          BEFEHL: ${{ inputs.befehl }}
+          ID: ${{ inputs.id }}
+          TITEL: ${{ inputs.titel }}
+          DATUM: ${{ inputs.datum }}
+          UHRZEIT: ${{ inputs.uhrzeit }}
+          ZEITZONE: ${{ inputs.zeitzone }}
+          KATEGORIE: ${{ inputs.kategorie }}
+          GREMIUM: ${{ inputs.gremium }}
+          TICKER: ${{ inputs.ticker }}
+          QUELLE: ${{ inputs.quelle }}
+          STATUS: ${{ inputs.status }}
+        run: |
+          args=("$BEFEHL")
+          case "$BEFEHL" in
+            neu)
+              args+=(--titel "$TITEL" --datum "$DATUM" --kategorie "$KATEGORIE" --zeitzone "$ZEITZONE")
+              [ -n "$UHRZEIT" ] && args+=(--uhrzeit "$UHRZEIT")
+              [ -n "$GREMIUM" ] && args+=(--gremium "$GREMIUM")
+              [ -n "$TICKER" ] && args+=(--ticker "$TICKER")
+              [ -n "$QUELLE" ] && args+=(--quelle "$QUELLE") ;;
+            status) args+=("$ID" "$STATUS") ;;
+            *) args+=("$ID") ;;
+          esac
+          python -m ole.kalender_cli "${args[@]}"
+      - name: Speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add kalender/manuell.yaml
+          git diff --cached --quiet && exit 0
+          git commit -m "Kalender: ${{ inputs.befehl }} (Formular)"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep $((i * 5)); done
+          exit 1
