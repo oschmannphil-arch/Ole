@@ -49,6 +49,7 @@ const port = process.argv[2], label = process.argv[3];
     }
     await check('nach allen Details');
     // Vergleich zweier Firmen
+    if (await pg.locator('#cmpclear').count()) await pg.click('#cmpclear');  // Zustand aus der Detail-Schleife verwerfen
     await pg.locator('#list tbody tr .namebtn').nth(0).click(); await pg.click('#cmpbtn'); await pg.keyboard.press('Escape');
     await pg.locator('#list tbody tr .namebtn').nth(1).click(); await pg.click('#cmpbtn'); await pg.keyboard.press('Escape');
     await pg.waitForTimeout(150); await check('tray'); await pg.click('#cmpopen'); await check('vergleich');

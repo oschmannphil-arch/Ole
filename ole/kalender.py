@@ -270,6 +270,8 @@ def manual_events(data: dict) -> list[dict]:
 # ---------- ein Lauf ----------
 
 def _due(state: dict, hours: float, now: datetime) -> bool:
+    if state.get("ok") is False and not state.get("inaktiv"):
+        return True  # zuletzt fehlgeschlagen: im nächsten Lauf erneut versuchen
     last = state.get("abgerufen_am")
     return not last or now - datetime.fromisoformat(last) >= timedelta(hours=hours) - timedelta(minutes=5)
 

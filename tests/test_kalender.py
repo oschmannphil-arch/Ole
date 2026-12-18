@@ -423,3 +423,10 @@ def test_failed_source_retries_next_run_and_user_agent_is_cleaned():
     finally:
         m.fetch_bls = orig
     assert seen["ua"] == "Ole-Monitor x@example.com"
+
+
+def test_old_failed_state_is_retried():
+    store = SimpleNamespace(kalender={"quellen": {"x": {"ok": False, "inaktiv": False, "fehler": "alt", "abgerufen_am": NOW.isoformat()}}},
+                            agenda={}, assessments=[], companies={})
+    kalender.update(store, CFG, NOW.replace(hour=13), fetchers={"x": (24, lambda *a: [])}, manual={"termine": []}, profiles={})
+    assert store.kalender["quellen"]["x"]["ok"] and store.kalender["quellen"]["x"]["fehler"] == ""
