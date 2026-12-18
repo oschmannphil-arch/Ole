@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T02:29:30+00:00",
- "ende": "2026-12-18T02:31:15+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 53,
- "uebersprungen": 1,
- "verarbeitet": 53,
- "offen": 0,
- "neue_bewertungen": 7,
+ "letzter_lauf": "2026-12-18T03:29:44+00:00",
+ "ende": "2026-12-18T03:31:06+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
+ "uebersprungen": 4,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 63,
@@ -43,11 +39,13 @@
    "radiant",
    "supermicro"
   ],
-  "aelteste_analyse_stunden": 31.0,
+  "aelteste_analyse_stunden": 32.0,
   "analysen_veraltet": [
    "amca",
+   "amd",
    "anax power",
    "anduril",
+   "antares",
    "atom computing",
    "auterion",
    "carnegie robotics",
@@ -55,17 +53,24 @@
    "cyera",
    "d fend",
    "deepseek",
+   "disa uranium",
    "discovery loop",
+   "energy fuels",
    "exa",
    "fervo energy",
    "giga energy",
    "globalfoundries",
    "group14",
    "hermeus",
+   "hyperlight",
    "intel",
    "iqm",
+   "kepler",
    "langchain",
    "marlowe",
+   "mistral",
+   "mtar",
+   "nord quantique",
    "oracle",
    "perplexity",
    "plaid",
@@ -73,8 +78,12 @@
    "qphox",
    "rebellions",
    "rolls royce",
+   "runlayer",
+   "sb energy",
    "spacex",
    "tsmc arizona",
+   "x energy",
+   "zainar",
    "zap energy",
    "zutacore"
   ],
@@ -98,13 +107,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
-  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 12,
+  "fehler": "",
+  "abgerufen": 2,
   "kuerzel": 17
  },
  "termine": {
@@ -118,7 +127,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 11,
+   "anzahl": 7,
    "fehler": ""
   },
   {
@@ -136,7 +145,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 354,
+   "anzahl": 355,
    "fehler": ""
   },
   {
@@ -148,7 +157,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 35,
    "fehler": ""
   },
   {
