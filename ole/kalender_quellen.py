@@ -1,0 +1,667 @@
+"""Quellen des Ereigniskalenders. Jede liefert Events im Format von ole/kalender.py; Parser sind getrennt vom Abruf,
+damit Tests mit gespeicherten Beispielantworten laufen (tests/fixtures/).
+
+  Quartalszahlen   Yahoo Finance (yfinance): Termin, vor/nach Börse, Konsens EPS/Umsatz, Ist-Werte, Überraschung, Ex-Dividende
+  Anhörungen       House: docs.house.gov (Feed je Ausschuss, ohne Key) · Senat: senate.gov (XML, ohne Key)
+                   Congress.gov API (Zeugenlisten; Key CONGRESS_API_KEY bzw. DATA_GOV_API_KEY, sonst inaktiv)
+                   Google News: Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt)
+  Politik          Federal Register: Kommentarfristen und Inkrafttreten, Public Inspection (ohne Key)
+  Makro            BLS-Releasekalender (.ics), FRED Release-Termine und Werte (Key FRED_API_KEY, sonst inaktiv),
+                   Zentralbanken aus kalender/makro.yaml (gepflegt, mit Quellenlink)
+"""
+
+from __future__ import annotations
+
+import html
+import math
+import re
+import time
+import xml.etree.ElementTree as ET
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+import yaml
+
+from .kalender import ROOT, day_of, event, norm, to_utc
+from .sources import BROWSER_UA, DEFAULT_SEC_UA, google_news_url, parse_feed, strip_html
+
+TIMEOUT = 30
+ET_ZONE = "America/New_York"
+MAKRO_YAML = ROOT / "kalender" / "makro.yaml"
+
+
+class Inactive(Exception):
+    """Quelle bewusst aus (z. B. kein API-Key): im Dashboard grau statt rot."""
+
+
+def request(url: str, params=None, headers=None, tries: int = 3, sleep=time.sleep, get=None):
+    """GET mit Wiederholung und wachsender Pause (2 s, 4 s) bei Netzfehlern, 429 und 5xx."""
+    get = get or (lambda u, p, h: requests.get(u, params=p, headers=h, timeout=TIMEOUT))
+    last = None
+    for i in range(tries):
+        try:
+            resp = get(url, params, {"User-Agent": BROWSER_UA, **(headers or {})})
+            if resp.status_code == 429 or resp.status_code >= 500:
+                raise RuntimeError(f"HTTP {resp.status_code}")
+            resp.raise_for_status()
+            return resp
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+            if i < tries - 1:
+                sleep(2 ** (i + 1))
+    raise last
+
+
+# ---------- House: docs.house.gov ----------
+
+HOUSE_FEED = "https://docs.house.gov/Committee/RSS.ashx?Code={code}"
+_HOUSE_DATE = re.compile(r"Meeting Date:\s*\w+,\s*([A-Za-z]+ \d{1,2}, \d{4})(?:\s+(\d{1,2}:\d{2}\s*[AP]M))?", re.I)
+_HOUSE_STATUS = re.compile(r"Status:\s*([A-Za-z ]+?)\s*\)", re.I)
+STATUS_MAP = {"scheduled": "confirmed", "rescheduled": "confirmed", "postponed": "postponed", "cancelled": "cancelled",
+              "canceled": "cancelled"}
+
+
+def hearing_subtype(title: str, kind: str = "", classified: bool = False) -> str:
+    t = f"{title} {kind}".lower()
+    if "business meeting" in t or "markup" in t:
+        return "markup"
+    if "closed" in t:
+        return "classified_briefing" if classified else "closed_hearing"
+    return "public_hearing"
+
+
+def parse_house_feed(xml: str | bytes, code: str, now: datetime, cfg: dict | None = None) -> list[dict]:
+    """Ein Ausschuss-Feed -> Anhörungen. Zeiten stehen in Washingtoner Ortszeit."""
+    cfg = cfg or {}
+    text = xml.decode("utf-8", "replace") if isinstance(xml, bytes) else xml
+    m = re.search(r"<title>U\.S\. House of Representatives - (.+?) Meeting Feed</title>", text)
+    committee = html.unescape(m.group(1)) if m else code
+    since = (now - timedelta(days=int(cfg.get("vergangene_tage", 30)))).strftime("%Y-%m-%d")
+    out = []
+    for it in parse_feed(text, "house"):
+        desc = it.text
+        dm = _HOUSE_DATE.search(desc)
+        if not dm:
+            continue
+        day = datetime.strptime(dm.group(1), "%B %d, %Y").strftime("%Y-%m-%d")
+        if day < since:
+            continue
+        clock = datetime.strptime(dm.group(2).upper().replace(" ", ""), "%I:%M%p").strftime("%H:%M") if dm.group(2) else None
+        sm = _HOUSE_STATUS.search(desc)
+        raw_status = (sm.group(1).strip().lower() if sm else "scheduled")
+        sub = desc.split("\n")[0].split("Meeting Date:")[0].strip()
+        body = f"House {committee}" + (f" – {sub}" if sub and sub.lower() != committee.lower() else "")
+        event_id = (it.url.rsplit("EventID=", 1)[-1] if "EventID=" in it.url else it.id)
+        notes = "verlegt (neuer Termin laut Ausschuss)" if raw_status == "rescheduled" else ""
+        out.append(event(
+            "house", it.title, to_utc(day, clock, ET_ZONE), category="hearing",
+            subtype=hearing_subtype(it.title, classified=code in set(cfg.get("klassifiziert", ["IG00"]))),
+            body=body, jurisdiction="US", status=STATUS_MAP.get(raw_status, "confirmed"),
+            description=re.sub(r"\s*\(Status:.*$", "", desc.replace("\n", " · ")).strip(),
+            importance=3 if code in set(cfg.get("wichtig", [])) else 2, source_url=it.url.replace("http://", "https://"),
+            notes=notes, key=f"house|{event_id}", extra={"ausschuss_code": code, "status_quelle": raw_status}))
+    return out
+
+
+def fetch_house(cfg: dict, now: datetime, get=None, sleep=time.sleep) -> list[dict]:
+    out, errors = [], []
+    for code in cfg.get("house_ausschuesse") or []:
+        try:
+            out += parse_house_feed(request(HOUSE_FEED.format(code=code), get=get, sleep=sleep).text, code, now, cfg)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{code}: {str(exc)[:60]}")
+    if errors and not out:
+        raise RuntimeError("; ".join(errors))
+    return out
+
+
+# ---------- Senat: senate.gov ----------
+
+SENATE_XML = "https://www.senate.gov/general/committee_schedules/hearings.xml"
+
+
+def _clock(value: str) -> str | None:
+    value = (value or "").strip().upper()
+    for fmt in ("%H:%M:%S", "%H:%M", "%I:%M %p", "%I:%M%p"):
+        try:
+            return datetime.strptime(value, fmt).strftime("%H:%M")
+        except ValueError:
+            pass
+    return None
+
+
+def parse_senate(xml: str | bytes, cfg: dict | None = None) -> list[dict]:
+    cfg = cfg or {}
+    root = ET.fromstring(xml if isinstance(xml, bytes) else xml.encode("utf-8"))
+    out = []
+    for m in root.iter("meeting"):
+        get = lambda tag: (m.findtext(tag) or "").strip()  # noqa: E731
+        matter, day, committee = get("matter"), get("date_iso_8601"), get("committee")
+        if not matter or not day or not committee or matter.lower().startswith("no committee hearings"):
+            continue
+        sub = get("sub_cmte")
+        body = ("" if committee.lower().startswith("senate") else "Senate ") + committee + (f" – {sub}" if sub else "")
+        code = get("cmte_code")
+        out.append(event(
+            "senate", matter, to_utc(day, _clock(get("time")), ET_ZONE), category="hearing",
+            subtype=hearing_subtype(matter, get("type")), body=body, jurisdiction="US",
+            description=" · ".join(x for x in (get("room") and f"Raum {get('room')}", get("type")) if x),
+            importance=3 if code[:4].upper() in {c[:4].upper() for c in cfg.get("senate_wichtig", [])} else 2,
+            source_url=get("video_url") or "https://www.senate.gov/committees/hearings_meetings.htm",
+            key=f"senate|{code}|{day}|{norm(matter)[:60]}", extra={"ausschuss_code": code}))
+    return out
+
+
+def fetch_senate(cfg: dict, now: datetime, get=None, sleep=time.sleep) -> list[dict]:
+    return parse_senate(request(SENATE_XML, get=get, sleep=sleep).content, cfg)
+
+
+# ---------- Congress.gov API (Zeugenlisten) ----------
+
+CONGRESS_API = "https://api.congress.gov/v3"
+
+
+def congress_number(day: date) -> int:
+    """Kongress-Periode: beginnt am 3. Januar ungerader Jahre (119. = 2025/26)."""
+    year = day.year - (1 if day.month == 1 and day.day < 3 else 0)
+    return (year - 1789) // 2 + 1
+
+
+def parse_congress_meeting(payload: dict, cfg: dict | None = None) -> dict | None:
+    cfg = cfg or {}
+    m = (payload or {}).get("committeeMeeting") or {}
+    if not m.get("date") or not m.get("title"):
+        return None
+    chamber = (m.get("chamber") or "").lower()
+    committees = [c.get("name", "") for c in m.get("committees") or []]
+    body = committees[0] if committees else chamber.title()
+    witnesses = [", ".join(x for x in (w.get("name"), w.get("position"), w.get("organization")) if x) for w in m.get("witnesses") or []]
+    links = [v.get("url") for v in m.get("videos") or [] if "congress.gov/event" in (v.get("url") or "")]
+    eid, congress = m.get("eventId"), m.get("congress")
+    url = links[0] if links else f"https://www.congress.gov/event/{congress}th-Congress/{chamber}-event/{eid}"
+    title = html.unescape(m["title"]).strip().strip("“”\"")
+    codes = {c.get("systemCode", "")[:4].lower() for c in m.get("committees") or []}
+    return event(
+        "congress", title, m["date"], category="hearing", subtype=hearing_subtype(title, m.get("type", ""),
+                                                                                    classified="hlig" in codes or "slin" in codes),
+        body=body, jurisdiction="US", status=STATUS_MAP.get((m.get("meetingStatus") or "").lower(), "confirmed"),
+        description=" · ".join(x for x in (m.get("type"), " / ".join(committees[1:])) if x), actors=witnesses,
+        importance=3 if codes & {c.lower() for c in cfg.get("congress_wichtig", [])} else 2, source_url=url,
+        key=f"{chamber}|{eid}" if chamber == "house" else f"congress|{chamber}|{eid}",
+        extra={"zeugen": len(witnesses)})
+
+
+def fetch_congress(cfg: dict, now: datetime, key: str, last: str = "", get=None, sleep=time.sleep) -> list[dict]:
+    if not key:
+        raise Inactive("kein API-Key: Secret CONGRESS_API_KEY oder DATA_GOV_API_KEY (kostenlos bei api.data.gov)")
+    since = last or (now - timedelta(days=int(cfg.get("congress_erstabruf_tage", 21)))).isoformat(timespec="seconds")
+    since = datetime.fromisoformat(since).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    congress = congress_number(now.date())
+    out, budget = [], int(cfg.get("congress_max_details", 80))
+    for chamber in ("house", "senate"):
+        resp = request(f"{CONGRESS_API}/committee-meeting/{congress}/{chamber}", get=get, sleep=sleep,
+                       params={"api_key": key, "format": "json", "limit": 250, "fromDateTime": since,
+                               "toDateTime": now.strftime("%Y-%m-%dT%H:%M:%SZ")})
+        for row in resp.json().get("committeeMeetings") or []:
+            if budget <= 0:
+                break
+            budget -= 1
+            detail = request(f"{CONGRESS_API}/committee-meeting/{congress}/{chamber}/{row['eventId']}", get=get, sleep=sleep,
+                             params={"api_key": key, "format": "json"}).json()
+            ev = parse_congress_meeting(detail, cfg)
+            if ev and day_of(ev["start"]) >= (now - timedelta(days=30)).strftime("%Y-%m-%d"):
+                out.append(ev)
+    return out
+
+
+# ---------- Federal Register: Fristen, Inkrafttreten, Public Inspection ----------
+
+FR_DOCS = "https://www.federalregister.gov/api/v1/documents.json"
+FR_PI = "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json"
+FR_FIELDS = ["title", "abstract", "html_url", "publication_date", "agencies", "type", "document_number",
+             "effective_on", "comments_close_on"]
+
+
+def _skip_title(title: str, cfg: dict) -> bool:
+    return any(x.lower() in title.lower() for x in cfg.get("fr_ausschliessen") or [])
+
+
+def parse_fr_deadlines(payload: dict, today: str, cfg: dict | None = None) -> list[dict]:
+    cfg = cfg or {}
+    out = []
+    for d in (payload or {}).get("results") or []:
+        title = str(d.get("title") or "").strip()
+        if not title or _skip_title(title, cfg):
+            continue
+        agencies = [a.get("name") or a.get("raw_name") for a in d.get("agencies") or [] if isinstance(a, dict)]
+        body = ", ".join(a for a in agencies if a)[:160] or "US-Behörde"
+        for field, subtype, label in (("comments_close_on", "comment_deadline", "Ende der Kommentarfrist"),
+                                      ("effective_on", "rule_effective", "Inkrafttreten")):
+            day = str(d.get(field) or "")[:10]
+            if day and day >= today:
+                out.append(event(
+                    "federal_register", f"{label}: {title}", day, category="policy", subtype=subtype, body=body,
+                    jurisdiction="US", description=re.sub(r"\s+", " ", str(d.get("abstract") or ""))[:900],
+                    importance=2, source_url=str(d.get("html_url") or ""), key=f"fr|{d.get('document_number')}|{subtype}",
+                    extra={"dokument": d.get("document_number"), "dokumenttyp": d.get("type")}))
+    return out
+
+
+def parse_fr_inspection(payload: dict, agencies: list[str], cfg: dict | None = None) -> list[dict]:
+    """Public Inspection: Dokumente, die morgen im Federal Register erscheinen (Vorab-Einblick)."""
+    cfg = cfg or {}
+    wanted = [a.lower() for a in agencies]
+    out = []
+    for d in (payload or {}).get("results") or []:
+        names = [str(a.get("name") or "") for a in d.get("agencies") or []] or list(d.get("agency_names") or [])
+        title = str(d.get("title") or "").strip()
+        if not title or _skip_title(title, cfg) or not any(w in n.lower() or n.lower() in w for n in names for w in wanted):
+            continue
+        day = str(d.get("publication_date") or "")[:10]
+        if not day:
+            continue
+        out.append(event(
+            "federal_register", f"Veröffentlichung im Federal Register: {title}", day, category="policy", subtype="publication",
+            body=", ".join(names)[:160], jurisdiction="US", importance=1, source_url=str(d.get("html_url") or ""),
+            key=f"frpi|{d.get('document_number')}", extra={"dokument": d.get("document_number"), "dokumenttyp": d.get("type")}))
+    return out
+
+
+def fetch_federal_register(cfg: dict, now: datetime, get=None, sleep=time.sleep) -> list[dict]:
+    today = now.strftime("%Y-%m-%d")
+    slugs = cfg.get("fr_behoerden") or []
+    out = []
+    for cond in ("comment_date", "effective_date"):
+        params = {"per_page": 200, "order": "oldest", f"conditions[{cond}][gte]": today,
+                  "conditions[agencies][]": slugs, "fields[]": FR_FIELDS}
+        out += parse_fr_deadlines(request(FR_DOCS, params=params, get=get, sleep=sleep).json(), today, cfg)
+    try:
+        names = [s.replace("-", " ").replace(" department", "") for s in slugs]
+        out += parse_fr_inspection(request(FR_PI, get=get, sleep=sleep).json(), names, cfg)
+    except Exception:  # noqa: BLE001 – Vorab-Einblick ist nur Zusatz
+        pass
+    return out
+
+
+# ---------- Makro: BLS, FRED, Zentralbanken ----------
+
+def _ics_events(text: str) -> list[dict]:
+    text = re.sub(r"\r?\n[ \t]", "", text)  # gefaltete Zeilen zusammenfügen
+    out = []
+    for block in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
+        row = {}
+        for line in block.strip().splitlines():
+            if ":" in line:
+                k, v = line.split(":", 1)
+                row[k.split(";")[0].upper()] = (k, v.strip())
+        out.append(row)
+    return out
+
+
+TZ_ALIAS = {"US-EASTERN": ET_ZONE, "US/EASTERN": ET_ZONE, "EASTERN STANDARD TIME": ET_ZONE}
+
+
+def parse_bls_ics(text: str, makro: list[dict], today: str) -> list[dict]:
+    wanted = [(m, m["bls"].lower()) for m in makro if m.get("bls")]
+    out = []
+    for row in _ics_events(text):
+        summary = (row.get("SUMMARY") or ("", ""))[1].replace("\\,", ",")
+        spec = next((m for m, name in wanted if summary.lower().startswith(name)), None)
+        if not spec or "DTSTART" not in row:
+            continue
+        k, v = row["DTSTART"]
+        tzm = re.search(r"TZID=([^;:]+)", k)
+        tz = TZ_ALIAS.get(tzm.group(1).upper(), tzm.group(1)) if tzm else "UTC"
+        day = f"{v[:4]}-{v[4:6]}-{v[6:8]}"
+        if day < today:
+            continue
+        clock = f"{v[9:11]}:{v[11:13]}" if "T" in v else None
+        out.append(macro_event("bls", spec, to_utc(day, clock, tz), "https://www.bls.gov/schedule/news_release/"))
+    return out
+
+
+def macro_event(source: str, spec: dict, start: str, url: str, status: str = "confirmed") -> dict:
+    day = start[:10]
+    return event(source, spec["titel"], start, category="macro", subtype=spec.get("art", ""), body=spec.get("gremium", ""),
+                 jurisdiction=spec.get("land", "US"), status=status, importance=spec.get("wichtigkeit", 2), source_url=url,
+                 description=spec.get("beschreibung", ""), notes=spec.get("hinweis", ""),
+                 key=f"makro|{spec['key']}|{day}", serie=f"makro|{spec['key']}",
+                 extra={"global": bool(spec.get("global")), "makro_key": spec["key"], "einheit": spec.get("einheit", "")})
+
+
+def fetch_bls(cfg: dict, now: datetime, user_agent: str, get=None, sleep=time.sleep) -> list[dict]:
+    resp = request("https://www.bls.gov/schedule/news_release/bls.ics", headers={"User-Agent": user_agent}, get=get, sleep=sleep)
+    if "BEGIN:VCALENDAR" not in resp.text[:200]:
+        raise RuntimeError("BLS hat keinen Kalender geliefert (Zugriff gesperrt? SEC_USER_AGENT mit Kontaktangabe setzen)")
+    return parse_bls_ics(resp.text, cfg.get("makro") or [], now.strftime("%Y-%m-%d"))
+
+
+FRED = "https://api.stlouisfed.org/fred"
+
+
+def parse_fred_dates(payload: dict, makro: list[dict], today: str) -> list[dict]:
+    wanted = {m["fred"].lower(): m for m in makro if m.get("fred")}
+    out = []
+    for r in (payload or {}).get("release_dates") or []:
+        spec = wanted.get(str(r.get("release_name", "")).lower())
+        if spec and str(r.get("date", "")) >= today:
+            out.append(macro_event("fred", spec, str(r["date"])[:10],
+                                   f"https://fred.stlouisfed.org/releases/calendar?rid={r.get('release_id', '')}"))
+    return out
+
+
+def fred_values(observations: dict) -> tuple[float | None, float | None, str]:
+    """(letzter Wert, vorheriger Wert, Stichtag) aus FRED series/observations (neueste zuerst)."""
+    vals = [(o.get("date"), o.get("value")) for o in (observations or {}).get("observations") or []]
+    nums = [(d, float(v)) for d, v in vals if v not in (None, ".", "")]
+    if not nums:
+        return None, None, ""
+    return nums[0][1], (nums[1][1] if len(nums) > 1 else None), nums[0][0]
+
+
+def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep=time.sleep) -> list[dict]:
+    if not key:
+        raise Inactive("kein API-Key: Secret FRED_API_KEY (kostenlos bei fred.stlouisfed.org)")
+    today = now.strftime("%Y-%m-%d")
+    makro = cfg.get("makro") or []
+    payload = request(f"{FRED}/releases/dates", get=get, sleep=sleep, params={
+        "api_key": key, "file_type": "json", "realtime_start": today, "limit": 1000, "sort_order": "asc",
+        "include_release_dates_with_no_data": "true"}).json()
+    out = parse_fred_dates(payload, makro, today)
+    # Vorwert und Ist-Wert je Reihe: einmal abrufen, an die Termine dieser Reihe hängen (vor dem Termin: nur Vorwert)
+    for spec in [m for m in makro if m.get("fred_serie")]:
+        try:
+            obs = request(f"{FRED}/series/observations", get=get, sleep=sleep, params={
+                "api_key": key, "file_type": "json", "series_id": spec["fred_serie"], "units": spec.get("fred_einheit", "lin"),
+                "sort_order": "desc", "limit": 2}).json()
+        except Exception:  # noqa: BLE001
+            continue
+        latest, before, stamp = fred_values(obs)
+        if latest is None:
+            continue
+        for ev in list(events.values()) + out:
+            if ev.get("extra", {}).get("makro_key") != spec["key"]:
+                continue
+            published = ev["status"] == "done" or day_of(ev["start"]) <= today
+            ev["extra"].update({"vorwert": before if published else latest, "ist": latest if published else None,
+                                "werte_stand": stamp, "werte_quelle": f"FRED {spec['fred_serie']}"})
+    return out
+
+
+def load_curated(path: Path = MAKRO_YAML) -> list[dict]:
+    if not Path(path).exists():
+        return []
+    return (yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}).get("termine") or []
+
+
+def curated_macro(entries: list[dict], today: str) -> list[dict]:
+    out = []
+    for spec in entries:
+        for d in spec.get("daten") or []:
+            day = str(d)[:10]
+            if day >= today:
+                ev = macro_event("makro_liste", spec, to_utc(day, spec.get("uhrzeit"), spec.get("zeitzone", ET_ZONE)),
+                                 spec.get("quelle", ""), status=spec.get("status", "confirmed"))
+                ev["extra"]["stand"] = str(spec.get("stand", ""))
+                out.append(ev)
+    return out
+
+
+def countries(profiles: dict) -> set[str]:
+    """Länder aus den Profilen (Fertigung und Absatzmärkte): nur dort zählen Wirtschaftsdaten (plus globale Taktgeber)."""
+    return {x["land"] for p in profiles.values() for x in (p.get("produktion") or []) + (p.get("absatz") or [])}
+
+
+def only_relevant_countries(found: list[dict], profiles: dict) -> list[dict]:
+    lands = countries(profiles)
+    return [e for e in found if e["extra"].get("global") or e["jurisdiction"] in lands]
+
+
+# ---------- Quartalszahlen: Yahoo Finance ----------
+
+def _nan(x):
+    try:
+        return None if x is None or (isinstance(x, float) and math.isnan(x)) else float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def yahoo_details(ticker: str) -> dict:
+    """Rohdaten von Yahoo: nächster Termin (+ ob geschätzt), Konsens, Ex-Dividende, letzte Quartale mit Ist-Werten."""
+    import yfinance as yf
+
+    t = yf.Ticker(ticker)
+    cal = t.calendar or {}
+    if hasattr(cal, "to_dict") and not isinstance(cal, dict):
+        cal = cal.to_dict()
+    rows = []
+    try:
+        df = t.get_earnings_dates(limit=6)
+        for ts, r in (df.iterrows() if df is not None else []):
+            rows.append({"zeit": ts.isoformat(), "eps_konsens": _nan(r.get("EPS Estimate")),
+                         "eps_ist": _nan(r.get("Reported EPS")), "ueberraschung": _nan(r.get("Surprise(%)"))})
+    except Exception:  # noqa: BLE001 – ältere/neuere yfinance-Versionen: dann nur der Kalender
+        pass
+    dates = cal.get("Earnings Date") or []
+    dates = dates if isinstance(dates, (list, tuple)) else [dates]
+    return {"termine": [str(d)[:10] for d in dates if d], "geschaetzt": bool(cal.get("Is Earnings Date Estimate", False)),
+            "eps_konsens": _nan(cal.get("Earnings Average")), "umsatz_konsens": _nan(cal.get("Revenue Average")),
+            "ex_dividende": str(cal.get("Ex-Dividend Date") or "")[:10], "quartale": rows}
+
+
+def _when(iso: str) -> str:
+    """Yahoo-Uhrzeit (Ortszeit Börse) -> BMO/AMC. Yahoo nennt meist nur 16:00 oder 08:00 als Richtwert."""
+    try:
+        dt = datetime.fromisoformat(iso)
+    except ValueError:
+        return ""
+    h = dt.hour + dt.minute / 60
+    if h == 0:
+        return ""
+    return "AMC" if h >= 16 else "BMO" if h < 9.5 else "während des Handels"
+
+
+def _fmt(x: float | None, unit: str = "") -> str:
+    if x is None:
+        return "?"
+    return f"{x:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") + unit
+
+
+def earnings_events(ticker: str, name: str, d: dict, now: datetime, keep_days: int = 120) -> list[dict]:
+    today = now.strftime("%Y-%m-%d")
+    cutoff = (now - timedelta(days=keep_days)).strftime("%Y-%m-%d")
+    url = f"https://finance.yahoo.com/quote/{ticker}"
+    title = f"Quartalszahlen {name} ({ticker})" if name and name.upper() != ticker else f"Quartalszahlen {ticker}"
+    out = []
+    by_day = {r["zeit"][:10]: r for r in d.get("quartale") or []}
+    upcoming = sorted(x for x in d.get("termine") or [] if x >= today)
+    if upcoming:
+        day = upcoming[0]
+        when = _when((by_day.get(day) or {}).get("zeit", ""))
+        konsens = [f"EPS {_fmt(d.get('eps_konsens'), ' $')}" if d.get("eps_konsens") is not None else "",
+                   f"Umsatz {_fmt((d.get('umsatz_konsens') or 0) / 1e9, ' Mrd. $')}" if d.get("umsatz_konsens") else ""]
+        out.append(event(
+            "yahoo", title, day, category="earnings", subtype="earnings", time_known=False,
+            status="tentative" if d.get("geschaetzt") else "confirmed",
+            description=" · ".join(x for x in [f"Konsens: {', '.join(k for k in konsens if k)}" if any(konsens) else "",
+                                               {"AMC": "nach Börsenschluss", "BMO": "vor Börsenbeginn"}.get(when, when),
+                                               "Termin geschätzt (vom Unternehmen noch nicht bestätigt)" if d.get("geschaetzt") else ""] if x),
+            importance=3, source_url=url, key=f"earnings|{ticker}|{day}", serie=f"earnings|{ticker}", fenster_tage=30,
+            extra={"ticker": ticker, "zeitpunkt": when, "eps_konsens": d.get("eps_konsens"), "umsatz_konsens": d.get("umsatz_konsens")}))
+    for day, r in sorted(by_day.items()):
+        if not (cutoff <= day < today) or r.get("eps_ist") is None:
+            continue
+        surprise = r.get("ueberraschung")
+        outcome = (f"EPS {_fmt(r['eps_ist'], ' $')} (Konsens {_fmt(r.get('eps_konsens'), ' $')}"
+                   + (f", Überraschung {'+' if surprise >= 0 else ''}{_fmt(surprise, ' %')}" if surprise is not None else "") + ")")
+        out.append(event(
+            "yahoo", title, day, category="earnings", subtype="earnings", time_known=False, status="done", outcome=outcome,
+            importance=3, source_url=url, key=f"earnings|{ticker}|{day}", serie=f"earnings|{ticker}", fenster_tage=30,
+            extra={"ticker": ticker, "zeitpunkt": _when(r["zeit"]), "eps_konsens": r.get("eps_konsens"),
+                   "eps_ist": r["eps_ist"], "ueberraschung": surprise}))
+    ex = d.get("ex_dividende") or ""
+    if ex and ex >= cutoff:
+        out.append(event("yahoo", f"Ex-Dividende {name or ticker} ({ticker})", ex, category="corporate", subtype="ex_dividend",
+                         importance=1, source_url=url, key=f"exdiv|{ticker}|{ex}", extra={"ticker": ticker}))
+    return out
+
+
+def fetch_yahoo(state: dict, tickers: list[str], names: dict, now: datetime, cfg: dict, details=yahoo_details,
+                sleep=time.sleep) -> list[dict]:
+    """Je Kürzel höchstens alle N Stunden (Standard 24), höchstens max_abrufe pro Lauf; der Rest folgt im nächsten Lauf."""
+    every = timedelta(hours=float(cfg.get("yahoo_alle_stunden", 24)))
+    budget = int(cfg.get("yahoo_max_abrufe", 15))
+    out, errors = [], []
+    stale = [t for t in tickers if not state.get(t) or now - datetime.fromisoformat(state[t]) >= every]
+    for t in stale[:budget]:
+        try:
+            out += earnings_events(t, names.get(t, ""), details(t), now, int(cfg.get("vergangene_tage", 120)))
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{t}: {str(exc)[:60]}")
+        state[t] = now.isoformat(timespec="seconds")
+        sleep(float(cfg.get("yahoo_pause", 1)))
+    if errors and not out and len(errors) == len(stale[:budget]):
+        raise RuntimeError("; ".join(errors)[:300])
+    return out
+
+
+# ---------- Vorschläge aus News (nicht-öffentliche Befragungen) ----------
+
+_MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_DATE = re.compile(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s+(\d{4}))?", re.I)
+HEARING_WORDS = re.compile(r"\b(testif\w*|testimony|hearing|closed[- ]door|transcribed interview|classified (?:briefing|hearing|session)"
+                           r"|deposition|appear before|questioned by|subpoena\w*)\b", re.I)
+
+
+def news_subtype(text: str) -> str:
+    t = text.lower()
+    if "classified" in t:
+        return "classified_briefing"
+    if "closed-door" in t or "closed door" in t or "transcribed interview" in t or "deposition" in t:
+        return "closed_door_interview"
+    return "public_hearing" if "hearing" in t or "testif" in t else "hearing"
+
+
+def find_date(text: str, published: str) -> str:
+    """Erstes Datum im Text, das nicht vor der Meldung liegt (Jahr fehlt: Jahr der Meldung bzw. das folgende)."""
+    try:
+        pub = datetime.fromisoformat(published.replace("Z", "+00:00")).date()
+    except ValueError:
+        return ""
+    for m in _DATE.finditer(text):
+        month, day = _MONTHS[m.group(1)[:3].lower()], int(m.group(2))
+        for year in ([int(m.group(3))] if m.group(3) else [pub.year, pub.year + 1]):
+            try:
+                d = date(year, month, day)
+            except ValueError:
+                break
+            if d >= pub:
+                return d.isoformat()
+    return ""
+
+
+def news_suggestions(items, profile: dict, existing: dict) -> list[dict]:
+    """Meldungen mit Anhörungs-Wort und Datum -> Vorschlag (tentativ, unbestätigt) je Firma, Tag und Format."""
+    out: dict[str, dict] = {}
+    names = re.compile("|".join(re.escape(n) for n in profile["namen"] + [x["name"] for x in profile.get("personen") or []]), re.I)
+    known_days = {day_of(e["start"]) for e in existing.values() if e["category"] == "hearing"
+                  and any(a.get("ticker") == profile["ticker"] for a in e.get("affected") or []) and not e.get("vorschlag")}
+    for it in items:
+        text = f"{it.title}. {it.text}"
+        if not HEARING_WORDS.search(text) or not names.search(text):
+            continue
+        day = find_date(text, it.published)
+        if not day or day in known_days:
+            continue
+        sub = news_subtype(text)
+        key = f"news|{profile['ticker']}|{day}|{sub}"
+        if key in out:
+            out[key]["sources"].append({"source": "google_news", "url": it.url})
+            continue
+        ev = event("google_news", f"Vorschlag: {strip_html(it.title)[:200]}", day, category="hearing", subtype=sub,
+                   jurisdiction="US", status="tentative", description="Aus Nachrichten erkannt, unbestätigt. Bestätigen oder verwerfen: "
+                   "python -m ole.kalender_cli bestaetigen|verwerfen <id>", importance=2, source_url=it.url, key=key, vorschlag=True,
+                   affected=[{"ticker": profile["ticker"], "firma_key": profile.get("firma_key", ""), "name": profile["name"],
+                              "score": 60, "relevance_reason": f"{profile['ticker']} – in Nachrichten genannt (unbestätigt)"}])
+        out[key] = ev
+    return list(out.values())
+
+
+def fetch_news(profiles: dict, now: datetime, existing: dict, cfg: dict, fetch_items=None) -> list[dict]:
+    def default(q):
+        return parse_feed(request(google_news_url(q, int(cfg.get("news_tage", 7)))).content, "google_news")
+    fetch_items = fetch_items or default
+    out = []
+    for p in profiles.values():
+        items = []
+        for q in p.get("news_suchen") or []:
+            try:
+                items += fetch_items(q)
+            except Exception:  # noqa: BLE001
+                continue
+        out += news_suggestions(items, p, existing)
+    return out
+
+
+# ---------- Zusammenstellung ----------
+
+def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
+    """name -> (Abrufintervall in Stunden, Funktion(now, events, profiles) -> Events | None wenn inaktiv)."""
+    from .profile import earnings_tickers
+
+    kcfg = cfg.get("kalender") or {}
+    q = kcfg.get("quellen") or {}
+    hours = lambda name, default=24: float((q.get(name) or {}).get("alle_stunden", default))  # noqa: E731
+    on = lambda name: (q.get(name) or {}).get("aktiv", True)  # noqa: E731
+    congress_key = env.get("CONGRESS_API_KEY") or env.get("DATA_GOV_API_KEY") or ""
+    fred_key = env.get("FRED_API_KEY") or ""
+    ua = env.get("SEC_USER_AGENT") or DEFAULT_SEC_UA
+    agenda = getattr(store, "agenda", None) or {}
+    out = {}
+
+    def yahoo(now, events, profiles):
+        names = {p["ticker"]: p["name"] for p in profiles.values() if p["ticker"]}
+        return fetch_yahoo(data.setdefault("yahoo_stand", {}), earnings_tickers(profiles), names, now, kcfg)
+
+    def agenda_events(now, events, profiles):
+        """Termine des bisherigen Kalenders (Börsengänge, Lock-up-Ende) übernehmen."""
+        found = []
+        firms = ((getattr(store, "companies", None) or {}).get("firmen")) or {}
+        for e in agenda.get("eintraege") or []:
+            if e.get("art") not in ("Börsengang", "Lock-up-Ende") or not e.get("datum"):
+                continue
+            ticker = ((firms.get(e.get("firma_key")) or {}).get("boersenkuerzel") or "") if e.get("firma_key") else ""
+            found.append(event(
+                "termine", f"{e['art']}: {e.get('firma', '')}", e["datum"], category="corporate",
+                subtype="ipo" if e["art"] == "Börsengang" else "lockup_end", description=e.get("titel", ""),
+                status="tentative" if e.get("geschaetzt") else "confirmed", importance=2, source_url=e.get("url", ""),
+                key=f"agenda|{e['art']}|{e.get('firma_key') or e.get('firma')}", serie=f"agenda|{e['art']}|{e.get('firma_key') or e.get('firma')}",
+                fenster_tage=400, affected=[{"ticker": ticker, "firma_key": e.get("firma_key", ""), "name": e.get("firma", ""), "score": 100,
+                                             "relevance_reason": f"{e.get('firma', '')} – eigener Termin ({e['art']}, Quelle: {e.get('quelle', '')})"}]
+                if e.get("firma_key") else []))
+        return found
+
+    out["termine"] = (1, agenda_events)
+    if on("yahoo"):
+        out["yahoo"] = (0, yahoo)  # Takt steuert fetch_yahoo je Kürzel
+    if on("house"):
+        out["house"] = (hours("house"), lambda now, ev, pr: fetch_house(kcfg, now))
+    if on("senate"):
+        out["senate"] = (hours("senate"), lambda now, ev, pr: fetch_senate(kcfg, now))
+    if on("congress"):
+        out["congress"] = (hours("congress"), (lambda now, ev, pr: fetch_congress(
+            kcfg, now, congress_key, ((data.get("quellen") or {}).get("congress") or {}).get("abgerufen_am", ""))) if congress_key else None)
+    if on("federal_register"):
+        out["federal_register"] = (hours("federal_register"), lambda now, ev, pr: fetch_federal_register(kcfg, now))
+    if on("bls"):
+        out["bls"] = (hours("bls"), lambda now, ev, pr: only_relevant_countries(fetch_bls(kcfg, now, ua), pr))
+    if on("fred"):
+        out["fred"] = (hours("fred"), (lambda now, ev, pr: only_relevant_countries(fetch_fred(kcfg, now, fred_key, ev), pr))
+                       if fred_key else None)
+    if on("makro_liste"):
+        out["makro_liste"] = (hours("makro_liste"), lambda now, ev, pr: only_relevant_countries(
+            curated_macro(load_curated(), now.strftime("%Y-%m-%d")), pr))
+    if on("news"):
+        out["news"] = (hours("news"), lambda now, ev, pr: fetch_news(pr, now, ev, kcfg))
+    return out
