@@ -46,7 +46,7 @@ def test_dashboard_fuehrt_keine_nutzlast_aus(tmp_path, modus):
 def _add_sample_agenda(path: Path):
     """Termine und SEC-Meldungen zu echten Firmen ergänzen, damit der Termin-Tab und die Detail-Abschnitte mitgeprüft werden."""
     import json
-    from datetime import date, timedelta
+    from datetime import date, datetime, timedelta, timezone
 
     data = json.loads(path.read_text(encoding="utf-8"))
     keys = [f["key"] for f in data.get("firmen", [])][:3] or ["x"]
@@ -59,6 +59,26 @@ def _add_sample_agenda(path: Path):
         {"datum": soon(10), "art": "Behördenfrist", "unterart": "Kommentarfrist", "titel": "Kommentarfrist: Regel",
          "quelle": "Federal Register", "firma_key": "", "firma": "NRC", "url": "https://www.federalregister.gov/d/1",
          "dokument": "2026-1", "geschaetzt": False}]
+    now = datetime.now(timezone.utc)
+    iso = lambda h: (now + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
+    aff = [{"ticker": "ABC", "firma_key": keys[0], "name": "Firma A", "score": 95, "relevance_reason": "ABC – direkt genannt", "zusatz": "x"},
+           {"ticker": "", "firma_key": keys[-1], "name": "Firma B", "score": 40, "relevance_reason": "Firma B – Sektor"}]
+    data["kalender"] = [
+        {"id": "e1", "category": "hearing", "subtype": "classified_briefing", "title": "Anhörung", "description": "d", "start": iso(5),
+         "end": "", "all_day": False, "time_known": True, "status": "confirmed", "jurisdiction": "US", "body": "House Committee",
+         "actors": ["CEO"], "affected": aff, "importance": 3, "source": "house", "source_url": "https://docs.house.gov/x",
+         "sources": [{"source": "house", "url": "https://docs.house.gov/x"}], "outcome": "", "notes": "verlegt", "vorschlag": False,
+         "extra": {}, "aenderungen": [{"zeit": iso(-1), "feld": "start", "alt": iso(-30), "neu": iso(5), "quelle": "house"}]},
+        {"id": "e2", "category": "earnings", "subtype": "earnings", "title": "Quartalszahlen", "description": "", "start": soon(9),
+         "end": "", "all_day": True, "time_known": False, "status": "tentative", "jurisdiction": "", "body": "", "actors": [],
+         "affected": aff[:1], "importance": 3, "source": "yahoo", "source_url": "https://finance.yahoo.com/quote/ABC",
+         "sources": [{"source": "yahoo", "url": "https://finance.yahoo.com/quote/ABC"}], "outcome": "", "notes": "", "vorschlag": True,
+         "extra": {"zeitpunkt": "AMC", "eps_konsens": 1.2, "umsatz_konsens": 2e9}},
+        {"id": "e3", "category": "macro", "subtype": "cpi", "title": "CPI", "start": soon(-5), "all_day": True, "time_known": False,
+         "status": "done", "jurisdiction": "US", "body": "BLS", "affected": aff[:1], "importance": 2, "source": "bls",
+         "sources": [{"source": "bls", "url": ""}], "outcome": "2,9 %", "extra": {"vorwert": 3.0, "ist": 2.9, "einheit": "%"}}]
+    data["kalender_quellen"] = {"house": {"ok": True, "anzahl": 1, "abgerufen_am": iso(-1)}, "fred": {"ok": False, "inaktiv": True, "fehler": "kein Key"}}
+    data["kalender_erinnerungen"] = [1440, 60]
     data["sec_ereignisse"] = {keys[0]: [
         {"datum": date.today().isoformat(), "form": "4", "art": "insider", "titel": "Insider-Kauf: X", "acc": "1", "signal": "kauf",
          "url": "https://www.sec.gov/a", "dokument": "a.xml", "details": {"insider": "X", "rolle": "CEO", "kauf_stueck": 1,

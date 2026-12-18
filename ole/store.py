@@ -29,6 +29,7 @@ class Store:
         self.events: dict = self._load("ereignisse.json", {})  # SEC-Pflichtmeldungen je Firma (ole/events.py)
         self.agenda: dict = self._load("termine.json", {})     # Termin-Kalender (ole/agenda.py)
         self.quotes: dict = self._load("kurse.json", {})       # Tageskerzen mit Volumen (ole/quotes.py)
+        self.kalender: dict = self._load("kalender.json", {})  # Ereigniskalender (ole/kalender.py)
 
     def _load(self, name: str, default):
         path = self.dir / name
@@ -85,6 +86,7 @@ class Store:
         self._save("pending.json", self.pending)
         self._save("ereignisse.json", self.events)
         self._save("termine.json", self.agenda)
+        self._save("kalender.json", self.kalender)
         self._save("kurse.json", self.quotes, compact=True)
         self._save("firmen.json", self.companies)
         self._save("status.json", status)

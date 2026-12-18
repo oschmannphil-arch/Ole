@@ -1,0 +1,293 @@
+"""Ereigniskalender: Zeitzonen, Parser je Quelle (echte, gekürzte Antworten in tests/fixtures/), Zusammenführen,
+Scoring und der NVIDIA-Fall vom Dezember 2026 als Integrationstest."""
+
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+from types import SimpleNamespace
+
+import yaml
+
+from ole import kalender, kalender_quellen as kq, profile
+from ole.main import load_config
+from ole.sources import Item
+
+FIX = Path(__file__).parent / "fixtures"
+ROOT = Path(__file__).resolve().parent.parent
+NOW = datetime(2026, 12, 18, 12, 0, tzinfo=timezone.utc)
+CFG = load_config()
+KCFG = CFG["kalender"]
+
+
+def nvda_profiles():
+    return profile.build_profiles(SimpleNamespace(assessments=[], companies={}), CFG,
+                                  detailed=[yaml.safe_load((ROOT / "profile" / "NVDA.yaml").read_text(encoding="utf-8"))])
+
+
+# ---------- Zeit ----------
+
+def test_to_utc_handles_daylight_saving():
+    assert kalender.to_utc("2026-12-03", "10:00") == "2026-12-03T15:00:00Z"   # Winterzeit Washington: UTC-5
+    assert kalender.to_utc("2027-07-01", "10:00") == "2027-07-01T14:00:00Z"   # Sommerzeit: UTC-4
+    assert kalender.to_utc("2027-02-04", None) == "2027-02-04"                # ohne Uhrzeit: ganztägig
+    assert kalender.day_of("2026-12-10T23:30:00Z") == "2026-12-11"            # gruppiert wird nach Berliner Tag
+
+
+# ---------- Parser ----------
+
+def test_house_feed_parses_closed_rescheduled_intelligence_session():
+    evs = kq.parse_house_feed((FIX / "house_ig00.xml").read_text(), "IG00", NOW, KCFG)
+    (ev,) = [e for e in evs if "119632" in e["key"]]
+    assert ev["start"] == "2026-12-10T19:00:00Z" and ev["time_known"]          # 2:00 PM ET
+    assert ev["subtype"] == "classified_briefing" and ev["status"] == "confirmed" and "verlegt" in ev["notes"]
+    assert ev["body"] == "House Permanent Select Committee on Intelligence" and ev["importance"] == 3
+
+
+def test_house_feed_maps_status_and_subcommittee():
+    evs = kq.parse_house_feed((FIX / "house_fa00.xml").read_text(), "FA00", NOW, KCFG)
+    assert evs and all(e["body"].startswith("House Committee on Foreign Affairs") for e in evs)
+    assert any(" – " in e["body"] and "Subcommittee" in e["body"] for e in evs)
+    assert {e["status"] for e in evs} <= {"confirmed", "postponed", "cancelled"}
+
+
+def test_senate_xml_skips_placeholder_and_reads_hearing():
+    assert kq.parse_senate((FIX / "senate_leer.xml").read_bytes()) == []
+    # Aufbau wie die echte Datei (senate_leer.xml), Inhalt der Anhörung vom 03.12.2026
+    xml = """<?xml version="1.0" encoding="UTF-8"?><css_meetings_scheduled><meeting><cmte_code>SSBK00</cmte_code>
+      <committee>Banking, Housing, and Urban Affairs</committee><type/><date>03-DEC-2026</date>
+      <date_iso_8601>2026-12-03</date_iso_8601><time>10:00:00</time><room>SH-216</room>
+      <matter>Oversight hearings to examine United States export controls.</matter><video_url/></meeting></css_meetings_scheduled>"""
+    (ev,) = kq.parse_senate(xml, KCFG)
+    assert ev["start"] == "2026-12-03T15:00:00Z" and ev["body"] == "Senate Banking, Housing, and Urban Affairs"
+    assert ev["subtype"] == "public_hearing" and ev["importance"] == 3
+
+
+def test_congress_meeting_detail():
+    ev = kq.parse_congress_meeting(json.loads((FIX / "congress_338900.json").read_text()), KCFG)
+    assert ev["start"] == "2026-12-03T15:00:00Z" and ev["body"] == "Senate Banking, Housing, and Urban Affairs"
+    assert ev["source_url"] == "https://www.congress.gov/event/119th-Congress/senate-event/338900"
+    house = kq.parse_congress_meeting(json.loads((FIX / "congress_119553.json").read_text()), KCFG)
+    assert house["key"] == "house|119553" and any("Karen Bass" in a for a in house["actors"])   # Zeugen als Akteure
+    assert kq.congress_number(NOW.date()) == 119
+
+
+def test_congress_without_key_is_inactive():
+    try:
+        kq.fetch_congress(KCFG, NOW, "")
+        raise AssertionError("ohne Key muss die Quelle inaktiv sein")
+    except kq.Inactive as exc:
+        assert "API-Key" in str(exc)
+
+
+def test_bls_ics_eastern_time_to_utc():
+    evs = kq.parse_bls_ics((FIX / "bls.ics").read_text(), KCFG["makro"], "2026-12-01")
+    cpi = [e for e in evs if e["extra"]["makro_key"] == "cpi"]
+    assert cpi and cpi[0]["start"] == "2026-12-10T13:30:00Z"                   # 8:30 ET
+    assert all(e["category"] == "macro" and e["jurisdiction"] == "US" for e in evs)
+
+
+def test_federal_register_deadlines_skip_paperwork():
+    evs = kq.parse_fr_deadlines(json.loads((FIX / "fr_fristen.json").read_text()), "2026-12-18", KCFG)
+    assert evs and not any("Information Collection" in e["title"] for e in evs)
+    q = [e for e in evs if "Quantum and Semiconductor" in e["title"]]
+    assert q and q[0]["subtype"] == "comment_deadline" and q[0]["start"] == "2027-02-16"
+    assert "Industry and Security Bureau" in q[0]["body"]
+
+
+def test_fred_dates_and_values():
+    payload = {"release_dates": [{"release_id": 10, "release_name": "Consumer Price Index", "date": "2027-01-13"},
+                                 {"release_id": 1, "release_name": "Something Else", "date": "2027-01-13"}]}
+    (ev,) = kq.parse_fred_dates(payload, KCFG["makro"], "2026-12-18")
+    assert ev["start"] == "2027-01-13" and ev["all_day"] and ev["extra"]["makro_key"] == "cpi"
+    assert kq.fred_values({"observations": [{"date": "2026-11-01", "value": "2.9"}, {"date": "2026-10-01", "value": "3.0"}]}) == (2.9, 3.0, "2026-11-01")
+
+
+def test_curated_central_banks_and_country_filter():
+    entries = kq.load_curated()
+    evs = kq.curated_macro(entries, "2026-12-18")
+    fomc = [e for e in evs if e["extra"]["makro_key"] == "fomc"]
+    assert len(fomc) == 8 and fomc[0]["start"] == "2027-01-27" and fomc[0]["status"] == "tentative"
+    kept = kq.only_relevant_countries(evs, nvda_profiles())
+    assert any(e["extra"]["makro_key"] == "ezb" for e in kept)          # global
+    assert not any(e["extra"]["makro_key"] == "boj" for e in kept)      # Japan: kein NVDA-Standort/Absatzmarkt im Profil
+
+
+def test_earnings_from_yahoo_data():
+    d = {"termine": ["2027-02-24"], "geschaetzt": True, "eps_konsens": 2.86706, "umsatz_konsens": 130265250480,
+         "ex_dividende": "2026-12-02", "quartale": [
+             {"zeit": "2027-02-24T16:00:00-05:00", "eps_konsens": 2.87, "eps_ist": None, "ueberraschung": None},
+             {"zeit": "2026-11-17T16:00:00-05:00", "eps_konsens": 2.48, "eps_ist": 2.68, "ueberraschung": 8.28}]}
+    evs = kq.earnings_events("NVDA", "NVIDIA", d, NOW)
+    nxt = next(e for e in evs if e["start"] == "2027-02-24")
+    assert nxt["status"] == "tentative" and nxt["extra"]["zeitpunkt"] == "AMC" and "130,27 Mrd. $" in nxt["description"]
+    past = next(e for e in evs if e["start"] == "2026-11-17")
+    assert past["status"] == "done" and "2,68 $" in past["outcome"] and "+8,28 %" in past["outcome"]
+    assert any(e["subtype"] == "ex_dividend" for e in evs)
+
+
+def test_news_suggestion_needs_hearing_word_name_and_date():
+    p = nvda_profiles()["NVDA"]
+    items = [Item("1", "google_news", "Nvidia CEO Jensen Huang to testify before Senate on Jan. 14", "", "u1", "2027-01-05T10:00:00+00:00"),
+             Item("2", "google_news", "Jensen Huang hearing set for January 14, closed-door", "", "u2", "2027-01-06T10:00:00+00:00"),
+             Item("3", "google_news", "Nvidia shares rise", "", "u3", "2027-01-05T10:00:00+00:00")]
+    evs = kq.news_suggestions(items, p, {})
+    assert {e["start"] for e in evs} == {"2027-01-14"} and all(e["vorschlag"] and e["status"] == "tentative" for e in evs)
+    assert kq.find_date("hearing on Dec. 3", "2026-12-20T00:00:00Z") == "2027-12-03"   # ohne Jahr: nächstes passendes
+
+
+# ---------- Zusammenführen ----------
+
+def test_merge_logs_reschedule_and_dedupes_across_sources():
+    events, log = {}, []
+    a = kalender.event("house", "Hearing X", "2026-12-09T15:00:00Z", category="hearing", body="House Committee on Foreign Affairs", key="house|1")
+    kalender.merge(events, [a], {}, NOW, log)
+    b = kalender.event("house", "Hearing X", "2026-12-10T19:00:00Z", category="hearing", body="House Committee on Foreign Affairs", key="house|1")
+    kalender.merge(events, [b], {}, NOW, log)
+    (ev,) = events.values()
+    assert ev["start"] == "2026-12-10T19:00:00Z" and ev["aenderungen"][-1]["alt"] == "2026-12-09T15:00:00Z"
+    # gleiche Sitzung aus anderer Quelle: zusammenführen, höhere Priorität gewinnt beim Titel, Quellen werden gesammelt
+    c = kalender.event("manuell", "Mein Titel", "2026-12-10T19:00:00Z", category="hearing", body="House Foreign Affairs Committee",
+                       source_url="https://x", key="manuell|m")
+    kalender.merge(events, [c], {"manuell": 0, "house": 1}, NOW, log)
+    (ev,) = events.values()
+    assert ev["title"] == "Mein Titel" and ev["source"] == "manuell" and len(ev["sources"]) == 2
+
+
+def test_lower_priority_conflict_is_noted_not_applied():
+    events, log = {}, []
+    kalender.merge(events, [kalender.event("manuell", "T", "2027-01-05", category="corporate", key="m")], {"manuell": 0, "yahoo": 4}, NOW, log)
+    kalender.merge(events, [kalender.event("yahoo", "T", "2027-01-05", category="corporate", key="m", status="cancelled")],
+                   {"manuell": 0, "yahoo": 4}, NOW, log)
+    (ev,) = events.values()
+    assert ev["status"] == "confirmed" and "Konflikt: yahoo" in ev["notes"]
+
+
+def test_earnings_series_detects_postponement():
+    events, log = {}, []
+    mk = lambda day: kalender.event("yahoo", "Q", day, category="earnings", key=f"earnings|X|{day}", serie="earnings|X", fenster_tage=30)  # noqa: E731
+    kalender.merge(events, [mk("2027-02-24")], {}, NOW, log)
+    kalender.merge(events, [mk("2027-02-26")], {}, NOW, log)
+    (ev,) = events.values()
+    assert ev["start"] == "2027-02-26" and ev["aenderungen"][0]["feld"] == "start"
+
+
+# ---------- Scoring ----------
+
+def test_scoring_reasons_for_nvda():
+    p = nvda_profiles()["NVDA"]
+    rule = kalender.event("federal_register", "Ende der Kommentarfrist: Controls on Critical Quantum and Semiconductor Technologies",
+                          "2027-02-16", category="policy", body="Commerce Department, Industry and Security Bureau", jurisdiction="US")
+    s, why = profile.score(rule, p, CFG)
+    assert s >= 60 and "US Commerce / BIS" in why and "Absatzmarkt USA (69,3 % Umsatz" in why
+    cn = kalender.event("makro_liste", "China PMI", "2027-01-31", category="macro", jurisdiction="CN")
+    s, why = profile.score(cn, p, CFG)
+    assert 0 < s < 60 and "Absatzmarkt China (9,1 % Umsatz, GJ 2026)" in why
+    tw = kalender.event("makro_liste", "Taiwan Exportaufträge", "2027-01-20", category="macro", jurisdiction="TW")
+    assert "Fertigung via TSMC" in profile.score(tw, p, CFG)[1]
+    tsm = kalender.event("yahoo", "Quartalszahlen TSMC (TSM)", "2027-01-15", category="earnings", extra={"ticker": "TSM"})
+    s, why = profile.score(tsm, p, CFG)
+    assert s == 40 and "Zulieferer (Foundry): TSMC" in why
+    unrelated = kalender.event("house", "Homelessness Services", "2027-01-15", category="hearing", body="House Committee on Oversight")
+    assert profile.score(unrelated, p, CFG)[0] == 0
+    tentative = dict(rule, status="tentative")
+    assert profile.score(tentative, p, CFG)[0] < profile.score(rule, p, CFG)[0]
+
+
+def test_auto_profile_case_sensitive_names_and_sector():
+    store = SimpleNamespace(companies={"firmen": {"conduct": {"name": "Conduct"}, "oklo": {"name": "Oklo", "boersenkuerzel": "OKLO", "boersennotiert": True}}},
+                            assessments=[{"firma_key": "oklo", "sektoren": ["Energie"], "bewertet_am": "1"}])
+    profs = profile.build_profiles(store, CFG, detailed=[])
+    ev = kalender.event("house", "Rules of conduct for nuclear reactor licensing", "2027-01-15", category="hearing", body="House X")
+    assert profile.score(ev, profs["conduct"], CFG)[0] == 0
+    s, why = profile.score(ev, profs["OKLO"], CFG)
+    assert s >= 30 and "Sektor Energie" in why
+
+
+# ---------- NVIDIA, Dezember 2026 ----------
+
+def test_nvidia_december_2026_all_four_events():
+    """Alle vier Termine erscheinen bei NVDA mit Datum, Gremium, Format und Begründung; Feeds und manuelle Einträge
+    werden zu je einem Termin zusammengeführt."""
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    fetchers = {
+        "house": (24, lambda now, ev, pr: kq.parse_house_feed((FIX / "house_ig00.xml").read_text(), "IG00", now, KCFG)),
+        "congress": (24, lambda now, ev, pr: [kq.parse_congress_meeting(json.loads((FIX / "congress_338900.json").read_text()), KCFG)]),
+    }
+    out = kalender.update(store, CFG, NOW, fetchers=fetchers, manual=kalender.load_manual(), profiles=nvda_profiles())
+    assert out["ok"]
+    nvda = [e for e in store.kalender["events"] if any(a["ticker"] == "NVDA" for a in e["affected"])]
+    by_day = {kalender.day_of(e["start"]): e for e in nvda if e["category"] == "hearing"}
+    assert set(by_day) >= {"2026-12-01", "2026-12-02", "2026-12-03", "2026-12-10"}
+    exp = {"2026-12-01": ("closed_door_interview", "House Committee on Foreign Affairs"),
+           "2026-12-02": ("closed_door_interview", "House Committee on Foreign Affairs"),
+           "2026-12-03": ("public_hearing", "Senate Banking"),
+           "2026-12-10": ("classified_briefing", "House Permanent Select Committee on Intelligence")}
+    for day, (sub, body) in exp.items():
+        ev = by_day[day]
+        assert ev["subtype"] == sub and body in ev["body"] and ev["status"] == "done"
+        a = next(a for a in ev["affected"] if a["ticker"] == "NVDA")
+        assert a["score"] >= 90 and a["relevance_reason"].startswith("NVDA – ")
+        assert all(s["url"].startswith("https://") for s in ev["sources"])
+    assert by_day["2026-12-03"]["start"] == "2026-12-03T15:00:00Z"            # 10:00 Washington
+    assert by_day["2026-12-10"]["start"] == "2026-12-10T19:00:00Z"            # 14:00 Washington
+    # zusammengeführt: Feed-Termin und manueller Termin sind ein Event mit beiden Quellen
+    assert {s["source"] for s in by_day["2026-12-10"]["sources"]} == {"manuell", "house"}
+    assert {s["source"] for s in by_day["2026-12-03"]["sources"]} == {"manuell", "congress"}
+    assert sum(1 for e in store.kalender["events"] if kalender.day_of(e["start"]) == "2026-12-10" and e["category"] == "hearing") == 1
+    # zweiter Lauf am selben Tag: Quellen nicht erneut abgefragt, nichts doppelt
+    n = len(store.kalender["events"])
+    kalender.update(store, CFG, NOW.replace(hour=13), fetchers={"house": (24, lambda *a: 1 / 0)},
+                    manual=kalender.load_manual(), profiles=nvda_profiles())
+    assert len(store.kalender["events"]) == n and store.kalender["quellen"]["house"]["ok"]
+
+
+def test_source_error_and_inactive_do_not_stop_the_rest():
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    out = kalender.update(store, CFG, NOW, fetchers={"kaputt": (24, lambda *a: 1 / 0), "ohne_key": (24, None)},
+                          manual=kalender.load_manual(), profiles=nvda_profiles())
+    q = store.kalender["quellen"]
+    assert not out["ok"] and not q["kaputt"]["ok"] and q["ohne_key"]["inaktiv"]
+    assert len(store.kalender["events"]) == 4
+
+
+def test_manual_suggestion_decisions():
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    sug = kalender.event("google_news", "Vorschlag: X", "2027-01-14", category="hearing", status="tentative", key="news|NVDA|x", vorschlag=True)
+    kalender.update(store, CFG, NOW, fetchers={"news": (24, lambda *a: [dict(sug)])}, manual={"termine": []}, profiles={})
+    kalender.update(store, CFG, NOW, fetchers={}, manual={"termine": [], "vorschlaege": {sug["id"]: "bestaetigt"}}, profiles={})
+    (ev,) = store.kalender["events"]
+    assert ev["status"] == "confirmed" and not ev["vorschlag"]
+    kalender.update(store, CFG, NOW, fetchers={}, manual={"termine": [], "vorschlaege": {sug["id"]: "verworfen"}}, profiles={})
+    assert store.kalender["events"] == []
+
+
+def test_cli_new_status_delete(tmp_path, monkeypatch):
+    from ole import kalender_cli
+    path = tmp_path / "manuell.yaml"
+    monkeypatch.setattr(kalender_cli, "MANUELL", path)
+    assert kalender_cli.main(["neu", "--titel", "Investor Day", "--datum", "2027-03-02", "--uhrzeit", "09:00",
+                              "--kategorie", "corporate", "--ticker", "nvda", "--quelle", "https://example.com"]) == 0
+    (t,) = kalender.load_manual(path)["termine"]
+    assert t["betroffen"][0]["ticker"] == "NVDA" and t["quellen"] == ["https://example.com"]
+    kalender_cli.main(["status", t["id"], "postponed"])
+    (ev,) = kalender.manual_events(kalender.load_manual(path))
+    assert ev["status"] == "postponed" and ev["start"] == "2027-03-02T14:00:00Z"
+    kalender_cli.main(["loeschen", "abc123"])
+    kalender_cli.main(["loeschen", t["id"]])
+    data = kalender.load_manual(path)
+    assert data["termine"] == [] and data["ausgeblendet"] == ["abc123"]
+
+
+def test_ics_feed_per_company(tmp_path):
+    from ole import build_site
+    ev = kalender.event("house", "Anhörung, mit; Sonderzeichen", "2026-12-03T15:00:00Z", category="hearing", body="Senate Banking",
+                        affected=[{"ticker": "NVDA", "firma_key": "", "name": "NVIDIA", "score": 95, "relevance_reason": "NVDA – direkt"},
+                                  {"ticker": "AMD", "firma_key": "", "name": "AMD", "score": 40, "relevance_reason": "AMD – Sektor"}])
+    day = kalender.event("makro_liste", "FOMC", "2027-01-27", category="macro", status="tentative",
+                         affected=[{"ticker": "NVDA", "firma_key": "", "name": "NVIDIA", "score": 38, "relevance_reason": "NVDA – global"}])
+    assert build_site.write_calendars({"events": [ev, day]}, tmp_path, [1440, 60]) == 2
+    text = (tmp_path / "kalender" / "nvda.ics").read_bytes().decode()
+    assert "DTSTART:20261203T150000Z" in text and "DTSTART;VALUE=DATE:20270127" in text and "STATUS:TENTATIVE" in text
+    assert "Anhörung\\, mit\\; Sonderzeichen" in text and "AMD – Sektor" not in text and text.count("TRIGGER:-PT60M") == 2
+    assert all(len(line.encode()) <= 75 for line in text.split("\r\n"))
+    assert (tmp_path / "kalender" / "amd.ics").exists() and (tmp_path / "kalender.ics").exists()

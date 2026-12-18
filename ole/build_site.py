@@ -6,9 +6,11 @@ import hashlib
 import json
 import sys
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+
+import re
 
 from .analyze import CRITERIA
 from .main import load_config
@@ -126,6 +128,71 @@ def sektor_uebersicht(bewertungen: list[dict], firmen: list[dict], sektoren: lis
     return out
 
 
+def _ics_text(s) -> str:
+    return str(s or "").replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\r", "").replace("\n", "\\n")
+
+
+def _fold(line: str) -> str:
+    out = []
+    while len(line.encode()) > 74:  # RFC 5545: höchstens 75 Bytes je Zeile
+        cut = 73
+        while len(line[:cut].encode()) > 73:
+            cut -= 1
+        out.append(line[:cut])
+        line = " " + line[cut:]
+    return "\r\n".join(out + [line])
+
+
+ICS_STATUS = {"tentative": "TENTATIVE", "postponed": "TENTATIVE", "cancelled": "CANCELLED"}
+
+
+def ics(events: list[dict], name: str, alarms: list[int], stamp: str, firm: str = "") -> str:
+    """Kalenderdatei (RFC 5545) zum Abonnieren: Zeiten in UTC, ganztägige Termine als DATE, Erinnerungen als VALARM."""
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Ole Zukunftsfirmen-Radar//Kalender//DE", "CALSCALE:GREGORIAN",
+             "METHOD:PUBLISH", _fold(f"X-WR-CALNAME:{_ics_text(name)}"), "REFRESH-INTERVAL;VALUE=DURATION:PT12H"]
+    for e in events:
+        start = str(e["start"])
+        if len(start) == 10:
+            nxt = (datetime.fromisoformat(start) + timedelta(days=1)).strftime("%Y%m%d")
+            when = [f"DTSTART;VALUE=DATE:{start.replace('-', '')}", f"DTEND;VALUE=DATE:{nxt}"]
+        else:
+            s = datetime.fromisoformat(start.replace("Z", "+00:00"))
+            end = datetime.fromisoformat(e["end"].replace("Z", "+00:00")) if len(e.get("end") or "") > 10 else s + timedelta(hours=1)
+            when = [f"DTSTART:{s.strftime('%Y%m%dT%H%M%SZ')}", f"DTEND:{end.strftime('%Y%m%dT%H%M%SZ')}"]
+        why = "\n".join(a["relevance_reason"] for a in e.get("affected") or []
+                        if not firm or firm in (a.get("ticker"), a.get("firma_key")))[:1500]
+        desc = "\n".join(x for x in (e.get("description"), e.get("body"), why, e.get("outcome") and "Ergebnis: " + e["outcome"],
+                                      "Quellen: " + " ".join(x["url"] for x in e.get("sources") or [] if x.get("url"))) if x)
+        lines += ["BEGIN:VEVENT", f"UID:{e['id']}@ole-radar", f"DTSTAMP:{stamp}", *when,
+                  _fold(f"SUMMARY:{_ics_text(('★ ' if e.get('importance', 0) >= 3 else '') + e['title'])}"),
+                  _fold(f"DESCRIPTION:{_ics_text(desc)}"), f"STATUS:{ICS_STATUS.get(e['status'], 'CONFIRMED')}"]
+        if e.get("source_url", "").startswith("https://"):
+            lines.append(_fold(f"URL:{e['source_url']}"))
+        if e["status"] not in ("cancelled", "done"):
+            for m in alarms:
+                lines += ["BEGIN:VALARM", "ACTION:DISPLAY", _fold(f"DESCRIPTION:{_ics_text(e['title'])}"), f"TRIGGER:-PT{int(m)}M", "END:VALARM"]
+        lines.append("END:VEVENT")
+    return "\r\n".join(lines + ["END:VCALENDAR"]) + "\r\n"
+
+
+def write_calendars(kal: dict, out_dir: Path, alarms: list[int]) -> int:
+    """site/kalender.ics (alle Termine mit Firmenbezug) und site/kalender/<firma>.ics (je betroffene Firma)."""
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    events = [e for e in kal.get("events") or [] if e.get("affected")]
+    (out_dir / "kalender").mkdir(parents=True, exist_ok=True)
+    (out_dir / "kalender.ics").write_text(ics(events, "Ole Kalender", alarms, stamp), encoding="utf-8")
+    by_firm: dict[str, tuple[str, list]] = {}
+    for e in events:
+        for a in e["affected"]:
+            fid = a.get("ticker") or a.get("firma_key")
+            if fid:
+                by_firm.setdefault(fid, (a.get("name") or fid, []))[1].append(e)
+    for fid, (name, evs) in by_firm.items():
+        slug = re.sub(r"[^a-z0-9]+", "-", fid.lower()).strip("-")
+        (out_dir / "kalender" / f"{slug}.ics").write_text(ics(evs, f"Ole · {name}", alarms, stamp, fid), encoding="utf-8")
+    return len(by_firm)
+
+
 def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path:
     cfg = load_config()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -136,7 +203,8 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
 
     bewertungen = load("assessments.json", [])
     analysen = load("analyses.json", {})
-    register = load("firmen.json", {})  # Firmenregister: IPO-Belege, Frühwarn-Signal, zusammengeführte Namen
+    register = load("firmen.json", {})
+    kalender = load("kalender.json", {})  # Firmenregister: IPO-Belege, Frühwarn-Signal, zusammengeführte Namen
     firmen = firmen_kennzahlen(bewertungen, analysen)
     page = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
     # Version der Seite: Ein schon geöffnetes Dashboard lädt nur data.json nach. Passt die Version nicht mehr,
@@ -160,6 +228,11 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         # SEC-Pflichtmeldungen je Firma und Termin-Kalender (ohne KI)
         "sec_ereignisse": {k: v.get("ereignisse", []) for k, v in load("ereignisse.json", {}).items()},
         "termine": load("termine.json", {}).get("eintraege", []),
+        # Ereigniskalender: Termine mit betroffenen Firmen, Score und Begründung; Zustand der Quellen; Erinnerungen
+        "kalender": [{k: v for k, v in e.items() if k not in ("dedupe_key", "keys", "key", "serie", "fenster_tage")}
+                     for e in kalender.get("events", [])],
+        "kalender_quellen": kalender.get("quellen", {}),
+        "kalender_erinnerungen": (cfg.get("kalender") or {}).get("erinnerungen_minuten", [1440, 60]),
         # Volumen-Ausreißer je Firma (Abzeichen in der Liste); die Kerzen selbst stehen in kurse.json (lädt erst bei Bedarf)
         "kurs_signale": quote_signals(load("kurse.json", {})),
         "register": {k: {f: v.get(f) for f in ("ipo", "signal", "status", "status_quelle", "boersenkuerzel",
@@ -172,6 +245,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
                                                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out_dir / "index.html").write_text(page.replace("__APP_VERSION__", version), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("")
+    write_calendars(kalender, out_dir, (cfg.get("kalender") or {}).get("erinnerungen_minuten", [1440, 60]))
     return out_dir
 
 

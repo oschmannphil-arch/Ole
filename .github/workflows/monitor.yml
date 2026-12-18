@@ -49,6 +49,8 @@ jobs:
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT || secrets.SEC_USER_AGENT }}
           OLE_SOFORT: ${{ inputs.sofort }}
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY || secrets.DATA_GOV_API_KEY }}
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -m ole.main
 
       - name: Daten speichern
