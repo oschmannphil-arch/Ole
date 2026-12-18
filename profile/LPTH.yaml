@@ -1,0 +1,34 @@
+# Exposure-Profil LightPath (Regeln siehe NVDA.yaml). Quelle: Form 10-K für das Geschäftsjahr bis 30.06.2026, eingereicht am 11.09.2026.
+ticker: LPTH
+firma_key: lightpath
+cik: 889971
+name: LightPath Technologies
+sektoren: [Sonstige Technik]
+quelle: https://www.sec.gov/Archives/edgar/data/889971/000143774926030106/lpth20260630_10k.htm
+
+namen: [LightPath, LightPath Technologies, BlackDiamond]
+personen:
+  - {name: Sam Rubin, rolle: CEO}   # 10-K, Growth Strategy
+stichwoerter: [infrared, germanium, thermal imaging, night vision, export control, critical mineral]
+
+# Gewicht = Einschätzung aus dem 10-K
+produktion:
+  - {land: US, beschreibung: "Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire", gewicht: 1.0, quelle: "10-K"}
+  - {land: LV, beschreibung: "ISP Latvia, Riga", gewicht: 0.5, quelle: "10-K"}
+  - {land: CN, beschreibung: "Zhenjiang – Verkauf im Juli 2026 vereinbart", gewicht: 0.2, quelle: "10-K"}
+
+# Umsatz nach Lieferziel, GJ 2026 (bis 30.06.2026), Gesamt 71,72 Mio. $
+absatz:
+  - {land: US, anteil: 0.516, stichtag: GJ 2026, quelle: "10-K, Revenues by geographic area"}
+  - {land: GB, anteil: 0.209, stichtag: GJ 2026, quelle: "10-K (überwiegend ein Kunde, der Produkte zurück in die USA liefert)"}
+  - {land: IL, anteil: 0.107, stichtag: GJ 2026, quelle: "10-K"}
+  - {land: CN, anteil: 0.063, stichtag: GJ 2026, quelle: "10-K"}
+  - {land: "TODO: prüfen", anteil: 0.105, stichtag: GJ 2026, quelle: "10-K: übriges Europa, übriges Asien, Rest der Welt"}
+
+behoerden:
+  - {name: Department of War / DoD, match: [Defense Department, Department of Defense, Department of War], bereich: Rüstungsaufträge, grund: "10-K: Kunden sind DoD-Zulieferer"}
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: "Exportkontrolle, Germanium aus China"}
+gremien: []
+partner: []
+
+news_suchen: [LightPath germanium, LightPath infrared Department of War]

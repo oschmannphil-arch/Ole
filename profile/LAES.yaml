@@ -1,0 +1,33 @@
+# Exposure-Profil SEALSQ (Regeln siehe NVDA.yaml). Quelle: Form 20-F für 2025, eingereicht am 31.03.2026.
+ticker: LAES
+firma_key: sealsq
+cik: 1951222
+name: SEALSQ
+sektoren: [Halbleiter, Quantencomputing]
+quelle: https://www.sec.gov/Archives/edgar/data/1951222/000110465926037706/laes-20251231x20f.htm
+
+namen: [SEALSQ, WISeKey]
+personen:
+  - {name: Carlos Moreira, rolle: CEO}
+  - {name: John O’Hara, varianten: ["John O'Hara"], rolle: CFO}
+stichwoerter: [post-quantum, quantum, cryptography, semiconductor, secure element, export control]
+
+produktion:
+  - land: "TODO: prüfen"
+    beschreibung: "Sachanlagen nur in EMEA (20-F), Sitz Genf (Schweiz) – Land der Fertigung nicht einzeln ausgewiesen"
+    gewicht: "TODO: prüfen"
+    quelle: "20-F, Property, plant and equipment by region"
+
+# Umsatz nach Rechnungsadresse, 2025, Gesamt 18,25 Mio. $ – nur Regionen
+absatz:
+  - {land: "TODO: prüfen", anteil: 0.575, betrag_mio_usd: 10.487, stichtag: GJ 2025, quelle: "20-F: 'North America'"}
+  - {land: "TODO: prüfen", anteil: 0.243, betrag_mio_usd: 4.444, stichtag: GJ 2025, quelle: "20-F: 'Europe, Middle East & Africa'"}
+  - {land: "TODO: prüfen", anteil: 0.177, betrag_mio_usd: 3.227, stichtag: GJ 2025, quelle: "20-F: 'Asia Pacific'"}
+  - {land: "TODO: prüfen", anteil: 0.005, betrag_mio_usd: 0.094, stichtag: GJ 2025, quelle: "20-F: 'Latin America'"}
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: Exportkontrolle, grund: "20-F: Exportkontrollen"}
+gremien: []
+partner: []
+
+news_suchen: [SEALSQ post-quantum]
