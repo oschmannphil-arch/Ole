@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-18T21:29:42+00:00",
- "ende": "2026-12-18T21:30:52+00:00",
+ "letzter_lauf": "2026-12-18T22:29:43+00:00",
+ "ende": "2026-12-18T22:31:14+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 23,
- "uebersprungen": 16,
- "verarbeitet": 0,
- "offen": 23,
- "neue_bewertungen": 0,
+ "neue_meldungen": 40,
+ "uebersprungen": 21,
+ "verarbeitet": 40,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 19,
+   "gemini-4-hydrogen": 20,
    "gemini-3.5-flash-lite": 10
   },
   "limits": {
@@ -28,14 +28,15 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "23 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 65,
+  "firmen_mit_analyse_pflicht": 66,
   "ohne_analyse": [
-   "dzyne"
+   "dzyne",
+   "openrouter"
   ],
-  "aelteste_analyse_stunden": 14.9,
+  "aelteste_analyse_stunden": 15.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -46,7 +47,7 @@
   "sec": {
    "ok": true,
    "fehler": "",
-   "anzahl": 7927
+   "anzahl": 7924
   },
   "nasdaq": {
    "ok": false,
@@ -57,13 +58,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
+  "abgerufen": 0,
   "firmen": 23
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -83,7 +84,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 10,
    "fehler": ""
   },
   {
@@ -101,7 +102,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 363,
+   "anzahl": 355,
    "fehler": ""
   },
   {
@@ -113,7 +114,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 36,
    "fehler": ""
   },
   {
