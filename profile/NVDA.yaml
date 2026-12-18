@@ -1,0 +1,88 @@
+# Exposure-Profil NVIDIA. Grundlage für die Relevanz im Ereigniskalender (ole/profile.py).
+# Regel: nur belegte Angaben, jede Zahl mit Quelle und Stichtag. Nicht Belegtes steht als "TODO: prüfen" und zählt nicht.
+# Hauptquelle: Form 10-K für das Geschäftsjahr bis 25.01.2026, eingereicht am 25.02.2026.
+ticker: NVDA
+name: NVIDIA
+sektoren: [KI, Halbleiter, Rechenzentren]
+quelle: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
+
+namen: [NVIDIA, Nvidia, Mellanox, CUDA, Blackwell, GeForce]
+personen:   # 10-K, "Information About Our Executive Officers" (Stand 20.02.2026)
+  - {name: Jensen Huang, varianten: [Jen-Hsun Huang], rolle: CEO}
+  - {name: Colette Kress, varianten: [Colette M. Kress], rolle: CFO}
+  - {name: Tim Teter, varianten: [Timothy Teter, Timothy S. Teter], rolle: General Counsel}
+stichwoerter: [export control, export controls, AI chip, AI chips, semiconductor, semiconductors, GPU, GAIN AI Act, chip smuggling]
+
+# Fertigung: eigene Werke hat NVIDIA nicht (Fabless). Gewicht 0-1 = Bedeutung für die Lieferkette.
+# Der 10-K nennt die Partner, aber keine Anteile: Die Gewichte sind eine Einschätzung aus der Reihenfolge und Rolle im 10-K.
+produktion:
+  - land: TW
+    beschreibung: via TSMC (Wafer, CoWoS-Packaging)
+    gewicht: 1.0
+    quelle: 10-K S. 8 ("We utilize foundries, such as ... TSMC, and Samsung ... We utilize CoWoS technology")
+  - land: KR
+    beschreibung: via Samsung (Wafer, Speicher) und SK Hynix (Speicher)
+    gewicht: 0.6
+    quelle: 10-K S. 8 ("We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung")
+  - land: "TODO: prüfen"
+    beschreibung: Montage, Test, Packaging bei Hon Hai (Foxconn), Wistron, Fabrinet – Standortländer nennt der 10-K nicht
+    gewicht: "TODO: prüfen"
+    quelle: 10-K S. 8
+
+# Umsatz nach Sitz der Kunden (Customer Headquarters), Geschäftsjahr bis 25.01.2026, Gesamt 215.938 Mio. $.
+# Achtung: Sitz des Kunden ≠ Endkunde. Laut 10-K gingen geschätzt 76 % des Data-Center-Umsatzes mit Kunden aus Taiwan
+# an Endkunden in den USA und Europa.
+absatz:
+  - {land: US, anteil: 0.693, betrag_mio_usd: 149617, stichtag: GJ 2026, quelle: "10-K, Segment Information (Geographic Revenue)"}
+  - {land: TW, anteil: 0.196, betrag_mio_usd: 42345, stichtag: GJ 2026, quelle: "10-K, Segment Information (Geographic Revenue)"}
+  - {land: CN, anteil: 0.091, betrag_mio_usd: 19677, stichtag: GJ 2026, quelle: "10-K, Segment Information (Geographic Revenue), inkl. Hongkong"}
+  - {land: "TODO: prüfen", anteil: 0.020, betrag_mio_usd: 4299, stichtag: GJ 2026, quelle: "10-K: 'Other' ohne Länderaufteilung"}
+
+behoerden:
+  - name: US Commerce / BIS
+    match: [Industry and Security Bureau, Bureau of Industry and Security]
+    bereich: Exportkontrolle
+    grund: 10-K beschreibt Exportkontrollen der US-Regierung für Rechenzentrums-Chips (China, D:1/D:4/D:5-Länder)
+  - name: Chinesische Regierung
+    match: [MOFCOM, Ministry of Commerce of China, SAMR]
+    bereich: Marktzugang China
+    grund: "10-K: Produkte für China brauchen Zustimmung von USG und chinesischer Regierung; zuständige Stelle: TODO: prüfen"
+  - name: EU-Kommission
+    match: [European Commission, EU-Kommission]
+    bereich: KI-Regulierung
+    grund: "10-K nennt den EU Code of Practice for General Purpose AI"
+  - name: "TODO: prüfen – Kartellbehörden (DOJ, FTC, SAMR, DG COMP) nennt der 10-K nicht namentlich"
+
+# Ausschüsse mit Zuständigkeit (Zuschlag nur, wenn Titel/Zeugen die Firma oder einen Branchenbegriff treffen)
+gremien:
+  - {name: Senate Banking, match: [Senate Banking Committee], grund: Exportkontrolle}
+  - {name: House Foreign Affairs, match: [House Committee on Foreign Affairs], grund: Exportkontrolle}
+  - {name: House Select Committee on China, match: [House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party], grund: China-Politik}
+  - {name: House Intelligence, match: [House Permanent Select Committee on Intelligence], grund: Spionageabwehr Technologie}
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce]}
+  - {name: Senate Commerce, match: [Senate Commerce Committee]}
+  - {name: Judiciary, match: [House Committee on the Judiciary, Senate Judiciary Committee], grund: Kartellrecht}
+
+# Partner (alle im 10-K genannt). Deren Quartalszahlen erscheinen bei NVDA mit niedrigerem Score.
+partner:
+  - {ticker: TSM, name: TSMC, rolle: Zulieferer (Foundry)}
+  - {ticker: 005930.KS, name: Samsung Electronics, rolle: Zulieferer (Foundry, Speicher)}
+  - {ticker: 000660.KS, name: SK Hynix, rolle: Zulieferer (Speicher)}
+  - {ticker: MU, name: Micron, rolle: Zulieferer (Speicher)}
+  - {ticker: 2317.TW, name: Hon Hai (Foxconn), rolle: Auftragsfertiger}
+  - {ticker: 3231.TW, name: Wistron, rolle: Auftragsfertiger}
+  - {ticker: FN, name: Fabrinet, rolle: Auftragsfertiger}
+  - {ticker: AMD, name: AMD, rolle: Wettbewerber}
+  - {ticker: INTC, name: Intel, rolle: Wettbewerber}
+  - {ticker: AVGO, name: Broadcom, rolle: Wettbewerber}
+  - {ticker: QCOM, name: Qualcomm, rolle: Wettbewerber}
+  - {ticker: GOOGL, name: Alphabet, rolle: Wettbewerber (eigene KI-Chips)}
+  - {ticker: AMZN, name: Amazon, rolle: Wettbewerber (eigene KI-Chips)}
+  - {ticker: MSFT, name: Microsoft, rolle: Wettbewerber (eigene KI-Chips)}
+# Kunden: der 10-K nennt Großkunden nur anonym ("Customer A ...") – TODO: prüfen
+
+# Suchen für Vorschläge aus Nachrichten (nicht-öffentliche Befragungen tauchen in keiner API auf)
+news_suchen:
+  - Nvidia testify Congress
+  - Jensen Huang hearing
+  - Nvidia closed-door interview committee

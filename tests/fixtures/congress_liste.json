@@ -1,0 +1,27 @@
+{
+ "committeeMeetings": [
+  {
+   "chamber": "Senate",
+   "congress": 119,
+   "eventId": "338900",
+   "updateDate": "2026-12-02T21:08:26Z",
+   "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338900?format=json"
+  },
+  {
+   "chamber": "Senate",
+   "congress": 119,
+   "eventId": "338860",
+   "updateDate": "2026-11-30T22:23:26Z",
+   "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338860?format=json"
+  }
+ ],
+ "pagination": {
+  "count": 36
+ },
+ "request": {
+  "chamber": "senate",
+  "congress": "119",
+  "contentType": "application/json",
+  "format": "json"
+ }
+}
