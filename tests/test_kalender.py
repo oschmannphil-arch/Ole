@@ -247,7 +247,7 @@ def test_source_error_and_inactive_do_not_stop_the_rest():
                           manual=kalender.load_manual(), profiles=nvda_profiles())
     q = store.kalender["quellen"]
     assert not out["ok"] and not q["kaputt"]["ok"] and q["ohne_key"]["inaktiv"]
-    assert len(store.kalender["events"]) == 4
+    assert len(store.kalender["events"]) == len(kalender.manual_events(kalender.load_manual()))
 
 
 def test_manual_suggestion_decisions():

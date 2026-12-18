@@ -1,0 +1,36 @@
+# Exposure-Profil USA Rare Earth (Regeln siehe NVDA.yaml). Quelle: Form 10-K für 2025, eingereicht am 30.03.2026.
+ticker: USAR
+firma_key: usa rare earth
+cik: 1970622
+name: USA Rare Earth
+sektoren: [Sonstige Technik]
+quelle: https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
+
+namen: [USA Rare Earth, Less Common Metals, Stillwater]
+personen:   # 10-K, Named Executive Officers 2025
+  - {name: Barbara Humpton, rolle: CEO}
+  - {name: William Robert Steele, varianten: [William Robert Steele Jr.], rolle: CFO}
+stichwoerter: [rare earth, rare earths, critical mineral, critical minerals, permanent magnet, magnet, DFARS, Section 232]
+
+# Gewicht = Einschätzung aus dem 10-K
+produktion:
+  - {land: US, beschreibung: "Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas", gewicht: 1.0, quelle: "10-K"}
+  - {land: GB, beschreibung: "Less Common Metals (Cheshire, Großbritannien)", gewicht: 0.6, quelle: "10-K"}
+
+# Umsatz 2025 (fast nur über die britische Tochter), Gesamt 1,643 Mio. $
+absatz:
+  - {land: US, anteil: 0.06, stichtag: GJ 2025, quelle: "10-K: United States 99 Tsd. $"}
+  - {land: "TODO: prüfen", anteil: 0.91, stichtag: GJ 2025, quelle: "10-K: 'Europe' 1.496 Tsd. $ ohne Länder"}
+  - {land: "TODO: prüfen", anteil: 0.03, stichtag: GJ 2025, quelle: "10-K: 'Asia' 48 Tsd. $"}
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: "Section 232, Exportkontrollen"}
+  - {name: Department of War / DoD, match: [Defense Department, Department of Defense, Department of War, Defense Acquisition Regulations System], bereich: Beschaffung (DFARS), grund: "10-K: DFARS 225.7018 ab 01.01.2027"}
+gremien:
+  - {name: House Select Committee on China, match: [House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party]}
+  - {name: Senate Armed Services, match: [Senate Armed Services]}
+partner:
+  - {ticker: UUUU, name: Energy Fuels, rolle: Wettbewerber (Seltene Erden)}
+  - {ticker: MP, name: MP Materials, rolle: Wettbewerber (Seltene Erden)}
+
+news_suchen: [USA Rare Earth Department of War, rare earth magnets DFARS]

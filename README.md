@@ -203,7 +203,7 @@ dazu Fertigungsländer (gewichtet) und Absatzmärkte (nach Umsatzanteil), Gewich
 Gewichte und Schwellen: `kalender.relevanz` in `config.yaml`.
 
 **Profile pflegen:** Jede Firma im Register hat automatisch ein Profil (Name, Aliase, Kürzel, Sektor → Behörden und
-Stichwörter aus `kalender.sektoren`). Genauer wird es mit `profile/<TICKER>.yaml` (vorhanden: NVDA, AMD, INTC, TSM, GFS, ORCL, CRWV, ANT, XE, SMR, FRVO; Vorlage: `profile/NVDA.yaml`):
+Stichwörter aus `kalender.sektoren`). Genauer wird es mit `profile/<TICKER>.yaml` (vorhanden: NVDA, AMD, INTC, TSM, GFS, ORCL, CRWV, ANT, XE, SMR, FRVO, SMCI, LIS, USAR, UUUU; Vorlage: `profile/NVDA.yaml`):
 Fertigung mit Gewicht, Absatzmärkte mit Umsatzanteil aus dem letzten 10-K/20-F, Behörden, Ausschüsse, Partner (deren
 Quartalszahlen erscheinen mit niedrigerem Score), Personen, Nachrichtensuchen. **Nur belegte Zahlen mit Quelle eintragen**,
 Unbelegtes als `"TODO: prüfen"` – das zählt dann nicht. Wirtschaftsdaten anderer Länder erscheinen nur, wenn ein Profil
@@ -231,7 +231,7 @@ ole/kalender.py    Ereigniskalender: Event-Modell, Zusammenführen, Änderungspr
 ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, NBS, SEC, News)
 ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring
 ole/kalender_cli.py  Termine von Hand pflegen
-profile/           ausführliche Profile (11 Firmen)
+profile/           ausführliche Profile (15 Firmen)
 kalender/          manuelle Termine, Zentralbank-Termine
 ole/quotes.py      Tageskerzen mit Volumen, Volumen-Ausreißer
 ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit

@@ -1,0 +1,29 @@
+# Exposure-Profil LIS Technologies (Regeln siehe NVDA.yaml). Quelle: Prospekt 424B4 zum Börsengang, eingereicht am 17.12.2026.
+# Kürzel laut SEC: LIS (im Firmenregister stand "LIST").
+ticker: LIS
+firma_key: lis
+cik: 1973276
+name: LIS Technologies
+sektoren: [Energie]
+quelle: https://www.sec.gov/Archives/edgar/data/1973276/000149315226057152/form424b4.htm
+
+namen: [LIS Technologies, CRISLA]
+personen:   # Prospekt, Management
+  - {name: Jay Jiang Yu, rolle: CEO}
+  - {name: Christo J. Liebenberg, varianten: [Christo Liebenberg], rolle: President}
+  - {name: Ewurama Rhule, rolle: CFO}
+stichwoerter: [uranium enrichment, laser enrichment, HALEU, LEU, enrichment, nuclear fuel]
+
+produktion:
+  - {land: US, beschreibung: "Oak Ridge Test Demonstration Facility (Tennessee)", gewicht: 1.0, quelle: "Prospekt"}
+absatz: []   # vor Umsatzbeginn
+
+behoerden:
+  - {name: NRC, match: [Nuclear Regulatory Commission], bereich: Genehmigung Anreicherung, grund: "Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge"}
+  - {name: Energieministerium (DOE), match: [Energy Department, Department of Energy], bereich: "Förderung LEU/HALEU", grund: "Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $)"}
+gremien:
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce]}
+  - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
+partner: []
+
+news_suchen: [LIS Technologies enrichment, LIS Technologies NRC]

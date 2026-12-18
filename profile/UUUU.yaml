@@ -1,0 +1,33 @@
+# Exposure-Profil Energy Fuels (Regeln siehe NVDA.yaml). Quelle: Form 10-K für 2025, eingereicht am 26.02.2026.
+ticker: UUUU
+firma_key: energy fuels
+cik: 1385849
+name: Energy Fuels
+sektoren: [Energie, Sonstige Technik]
+quelle: https://www.sec.gov/Archives/edgar/data/1385849/000138584926000009/efr-20251231.htm
+
+namen: [Energy Fuels, White Mesa Mill, Pinyon Plain]
+personen:
+  - {name: Mark Chalmers, varianten: [Mark S. Chalmers], rolle: CEO}   # 10-K, Unterschrift
+stichwoerter: [uranium, rare earth, rare earths, critical mineral, critical minerals, heavy mineral sands, Section 232, DFARS]
+
+produktion:
+  - {land: US, beschreibung: "White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch)", gewicht: 1.0, quelle: "10-K, Item 2 Properties"}
+  - land: "TODO: prüfen"
+    beschreibung: "Projekte Vara Mada (früher Toliara), Donald, Bahia – Länder nicht belegt"
+    gewicht: "TODO: prüfen"
+    quelle: "10-K, Item 2 Properties"
+absatz: []   # 10-K nennt Kunden nur anonym; Forderungen nach Land sind kein Umsatzanteil
+
+behoerden:
+  - {name: NRC, match: [Nuclear Regulatory Commission], bereich: Uran}
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: "Section 232 (kritische Mineralien)"}
+  - {name: Department of War / DoD, match: [Defense Department, Department of Defense, Department of War, Defense Acquisition Regulations System], bereich: Beschaffung (DFARS)}
+gremien:
+  - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
+  - {name: House Natural Resources, match: [House Committee on Natural Resources]}
+partner:
+  - {ticker: USAR, name: USA Rare Earth, rolle: Wettbewerber (Seltene Erden)}
+  - {ticker: MP, name: MP Materials, rolle: Wettbewerber (Seltene Erden)}
+
+news_suchen: [Energy Fuels uranium Section 232, Energy Fuels rare earth]

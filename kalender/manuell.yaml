@@ -68,5 +68,18 @@ termine:
   - https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html
   notiz: Vom 09.12. 10:00 auf 10.12. 14:00 verlegt (docs.house.gov)
   ergebnis: Kein Transkript und keine Zusammenfassung (Ausschuss laut CNBC)
+- id: dfars-225-7018-2027
+  titel: 'Inkrafttreten DFARS 225.7018: US-Verteidigungsministerium darf keine Magnete mit chinesischen Seltenen Erden mehr beschaffen'
+  datum: '2027-01-01'
+  kategorie: policy
+  art: rule_effective
+  gremium: Department of War (DFARS)
+  land: US
+  betroffen:
+  - {ticker: USAR, name: USA Rare Earth, score: 85, grund: 'USAR – Magnetproduktion in den USA, Regel schafft Nachfrage (10-K)'}
+  - {ticker: UUUU, name: Energy Fuels, score: 60, grund: 'UUUU – Seltene-Erden-Trennung in Utah'}
+  wichtigkeit: 3
+  quellen:
+  - https://www.sec.gov/Archives/edgar/data/1970622/000197062226000021/usar-20251231.htm
 vorschlaege: {}
 ausgeblendet: []
