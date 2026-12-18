@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T22:29:43+00:00",
- "ende": "2026-12-18T22:31:14+00:00",
+ "letzter_lauf": "2026-12-18T23:00:03+00:00",
+ "ende": "2026-12-18T23:01:08+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 40,
- "uebersprungen": 21,
- "verarbeitet": 40,
- "offen": 0,
- "neue_bewertungen": 5,
+ "neue_meldungen": 5,
+ "uebersprungen": 3,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
@@ -36,7 +36,7 @@
    "dzyne",
    "openrouter"
   ],
-  "aelteste_analyse_stunden": 15.9,
+  "aelteste_analyse_stunden": 16.4,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -102,7 +102,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 355,
+   "anzahl": 354,
    "fehler": ""
   },
   {
@@ -114,7 +114,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 35,
    "fehler": ""
   },
   {
