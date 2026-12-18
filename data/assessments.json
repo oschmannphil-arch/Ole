@@ -3546,7 +3546,7 @@
   "item_id": "23448e941de548a8",
   "firma": "SB Energy",
   "firma_key": "sb energy",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie",
    "Rechenzentren"
@@ -3562,11 +3562,11 @@
    "staat": 5
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 65,
   "sicherheit": "mittel",
   "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
   "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
-  "boersenkuerzel": "SBE",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "CEG",
    "VST",
@@ -3581,11 +3581,7 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
   "veroeffentlicht": "2026-12-11T21:56:17+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 65,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "9e50a2edc12c1f15",
@@ -15412,6 +15408,172 @@
   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVGdDTloyY0NPR2xVdk8zTy1aYXBDanZBeW82RFB1WFB0MFZkOThyU0RNVnA0ejBkT19aSVpTWWM2aUNQUXpxUzl3MjZicXpnS0ZEa2kxMUZzWGo1UlcwR2FjRS1kTnhNaEVOYWpoMmxMNV90cmVNYVQyZHByWGk1RWlXb3ZqMnA1SHhPLVhHSHBid3dEX1BXdTZwLVdwa2U0SXVMYjBtUXdlaF9nNndzN0g0MEduSFhIdlJVNnF6QlpHMl9RZDkwTDMtTkQxMmt4NkRCTzBBZkprMXhrUzdSd3pHXzd6ZnpES2hSSktnQUVCVUdObE9tVmg4azA?oc=5",
   "veroeffentlicht": "2026-12-18T10:09:10+00:00",
   "bewertet_am": "2026-12-18T15:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9c88d6c92db11845",
+  "firma": "SuperDial",
+  "firma_key": "superdial",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "SuperDial hat in einer Finanzierungsrunde unter Führung von N47 38,5 Millionen US-Dollar eingesammelt, um KI-Agenten für das Backoffice im Gesundheitswesen einzusetzen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Der US-Gesundheitsmarkt bietet mit seinem riesigen Verwaltungsaufwand ein großes Potenzial für spezialisierte KI-Agenten. Mit 38,5 Mio. USD erhält SuperDial solide Mittel zur Skalierung, befindet sich aber noch in einer frühen Phase ohne bekannte Umsatz- oder Börsenpläne.",
+  "risiken": "Starker Wettbewerb durch andere KI-Anbieter im Gesundheitswesen sowie strenge Datenschutz- und Regulierungsanforderungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PATH",
+   "AI",
+   "TEM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 38.5,
+  "quelle": "google_news",
+  "titel": "SuperDial Raises $38.5M From N47 to Run AI Agents in Healthcare's $1 Trillion Back Office - HackerNoon",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTnBYUV9vWWtEczFIdXI3T1dFSmhkb2tSeF9ZV3dkdHc0V1JKOWE3X0dmQW9NaXdmRTFURThOOHlMRklPQ3BrVnNWOFBXQTFOQVY5UXBqdHp3QnpGSHFZZEdrX0o0elRXbHlQSnpVRkVJdlByd0R3TG9LaDBtZGZZY2xvWnU2N0VvZjdqZVczQTZEUGc4VXlPSjg2ck9Ya0ZPRzFmX2tWd0EyMzlVNGY0?oc=5",
+  "veroeffentlicht": "2026-12-16T20:45:04+00:00",
+  "bewertet_am": "2026-12-18T16:31:19+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b5c7be41b8514abc",
+  "firma": "Databricks",
+  "firma_key": "databricks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Databricks hat 4 Milliarden US-Dollar bei einer Bewertung von 236 Milliarden US-Dollar aufgenommen und gleichzeitig Unity Ontology als Open Source veröffentlicht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 6
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "hoch",
+  "begruendung": "Databricks ist eine der zentralen Daten- und KI-Plattformen für Unternehmen weltweit. Die enorme Finanzierungsrunde bei einer Bewertung von 236 Mrd. USD unterstreicht das starke Wachstum und die Marktmacht des Unternehmens, das als einer der größten potenziellen Tech-Börsengänge gilt.",
+  "risiken": "Die extrem hohe Bewertung setzt ein anhaltend starkes Wachstum voraus; zudem herrscht intensiver Wettbewerb mit Hyperscalern und Snowflake.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PLTR",
+   "MDB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 236.0,
+  "finanzierung_mio_usd": 4000.0,
+  "quelle": "google_news",
+  "titel": "Databricks raises $4 billion at $236 billion and opens sources Unity Ontology - TechGig",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLVkxdDcxNTMyY2VKMUtZcEM2RjJZemhQZTVMTWNNcGVtckJMY3l4eGF2WTF6U0FnX2J0WlFhLVcySFNETFV6c3BTeGdPSVFEYldRY0p0bjhUVE4tdXpIMV96bHowVWI0UDhqTXM1V2J4Z2FDUjVWSzM0VnJNUl9VYVNTdGZRR0laZlJMVmsyWUJMMEdxOFZzMG9jelRQRjRkNWtZT1FZTmxPaEIwWHdVNVZIUDJzUEpocHVxc1c1Wk84MWE4R3Q3Y0xuenVKVXJpNkhNMzQ5Um5YNzFtMzU5OEdzN1J4VGFGaVBkdXljd9IBuAFBVV95cUxOa3hQbmtDQm4yVEZqV2hDZk9MazV4TUllM3dvN0xkTkg1VkUxb0xEOHN5c1NZR0lvSUJ3dndraDFmQjZ4ZVZlWEZIZXk2ZE1TcFZ5RFJHUGNOd1pqOUJOcnlXTER2cjZQUnFhbUVZTlUybVkxdHM1OVBROWQxVFhWR3NXbjA5MGRkOFlQY05fM2E0c1Zfd3c2MG8xbExqdHlVTUV1TDAtWDU3cEJSVjZOTjNxVUUyX0I3?oc=5",
+  "veroeffentlicht": "2026-12-18T10:12:59+00:00",
+  "bewertet_am": "2026-12-18T16:31:19+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "54ebc1e8e7ae0927",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Der Batteriematerial-Hersteller 6K geht eine Partnerschaft mit der SPAC D. Boral ein, um an die Börse zu gehen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Lokale und nachhaltige Lieferketten für Batteriematerialien sind für die Energiewende und Elektromobilität strategisch wichtig. Durch den geplanten SPAC-Zusammenschluss mit D. Boral rückt ein Börsengang von 6K in greifbare Nähe.",
+  "risiken": "SPAC-Transaktionen unterliegen häufig Verzögerungen, hohen Rückgabequoten der Aktionäre und schwankender Marktstimmung im Batteriesektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "ALB"
+  ],
+  "aliase": [
+   "6K Inc"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SPAC D. Boral Ties Up With Battery Materials Maker 6K - Finimize",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlFrTWRXc1JTSDdPd2NEZzhvWUViYmJ3VDF5Mnd4SmJhQy0zeFZ1bDlITUNlU283NFR5d0lja1JXZjh4WE0taGJNdkptejNDWmtNSVdDWU8tZHMzZ0ozOUZPdjRuOUJFcVRteVRxalZiWmlkTnh1U0Q0UVlDVHlFeEVpcm0yV1pa?oc=5",
+  "veroeffentlicht": "2026-12-18T10:43:56+00:00",
+  "bewertet_am": "2026-12-18T16:31:19+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1e499d648b106ff6",
+  "firma": "DZYNE",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "DZYNE, eine Tochtergesellschaft von Ondas, hat vom US-Militär einen Auftrag im Wert von 500 Millionen US-Dollar zur Drohnenabwehr erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Ein 500-Millionen-Dollar-Auftrag der US-Armee ist ein bedeutender Meilenstein für DZYNE und bestätigt die Relevanz der Technologie im Bereich Drohnenabwehr. Da die Muttergesellschaft Ondas bereits börsennotiert ist, wirkt sich der Auftrag direkt auf deren Bewertung aus.",
+  "risiken": "Hohe Abhängigkeit von staatlichen Verteidigungsbudgets und -zeitplänen sowie anhaltender Kursdruck bei der Muttergesellschaft Ondas.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "DZYNE Technologies",
+   "Ondas"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas Climbs 5% After Its DZYNE Unit Wins a $500 Million Army Counter-Drone Contract, but the Stock Is Still Down 55% in 2026 - 24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSVV0aG9YajZJc3JDT1ZhWmRVb251aFhBVEJCWWF3RXI2ek10NWtuSWdmSjRZdXM3RDJZS0FOY3gzNUlOU3AwVnBuRmI4S0o5S1c2MmR2cnQ2TkdKOEQyQlIxOUZCTFVwMDRGUE1iOUNBQUJ5NlNMR0d2QzhBWDdVT21OS2l2dWdMcUdReVRJaUtFa2xZbnN5QjJOd01iVmhXNXpYTHVyc2dXd1NIaVA0dWE3LXd1Y0h3aERlYUkxMW5zdmM3ZzVOU3lQOUtoSGxBOHhxcGFnZ05zZERfWGZjRkxmeWZXTHZjaFAwaGh4U1Y1WFA3MEFuUw?oc=5",
+  "veroeffentlicht": "2026-12-18T15:47:00+00:00",
+  "bewertet_am": "2026-12-18T16:31:19+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
