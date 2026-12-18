@@ -8,10 +8,10 @@ quelle: https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-
 
 namen: [Oracle, OCI, Oracle Cloud]
 personen:   # 10-K, "Information About Our Executive Officers"
-  - {name: Clayton Magouyrk, varianten: [Clayton M. Magouyrk], rolle: CEO}
-  - {name: Michael Sicilia, varianten: [Michael D. Sicilia, Mike Sicilia], rolle: CEO}
-  - {name: Hilary Maxson, rolle: CFO}
-  - {name: Larry Ellison, varianten: [Lawrence J. Ellison], rolle: Executive Chair und CTO}
+  - {name: Clayton Magouyrk, varianten: [Clayton M. Magouyrk], rolle: "CEO"}
+  - {name: Michael Sicilia, varianten: [Michael D. Sicilia, Mike Sicilia], rolle: "CEO"}
+  - {name: Hilary Maxson, rolle: "CFO"}
+  - {name: Larry Ellison, varianten: [Lawrence J. Ellison], rolle: "Executive Chair und CTO"}
 stichwoerter: [data center, datacenter, cloud, export control, power grid]
 
 produktion:

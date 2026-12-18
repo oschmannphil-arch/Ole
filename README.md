@@ -175,7 +175,7 @@ Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich 
 | Federal Register | Kommentarfristen, Inkrafttreten, Public Inspection (BIS, USTR, FTC, DOJ, NRC, DOE, FERC) | – |
 | BLS | Release-Kalender (CPI, Arbeitsmarkt, PPI) | – (`SEC_USER_AGENT` als Kontaktangabe) |
 | FRED/ALFRED | Release-Termine (BIP, PCE, Einzelhandel …), Vorwert und Ist-Wert | `FRED_API_KEY` (kostenlos) |
-| `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ 2027 vollständig) – gepflegt, mit Quellenlink | – |
+| `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ), ifo, ZEW, Euroraum-Inflation – gepflegt, mit Quellenlink | – |
 | Statistikamt China (NBS) | PMI, CPI, PPI, Konjunkturdaten mit Uhrzeit; Jahreskalender, das neue Jahr automatisch, sobald veröffentlicht | – |
 | SEC (DEF 14A) | Hauptversammlungen der börsennotierten Firmen (Datum aus der Einladung) | – |
 | Google News | Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt) | – |
@@ -209,8 +209,8 @@ Quartalszahlen erscheinen mit niedrigerem Score), Personen, Nachrichtensuchen. *
 Unbelegtes als `"TODO: prüfen"` – das zählt dann nicht. Wirtschaftsdaten anderer Länder erscheinen nur, wenn ein Profil
 dort Fertigung oder Absatz hat.
 
-**Offen:** Wirtschaftsdaten Taiwan (Exportaufträge), Südkorea (Exporte), Euroraum/Deutschland (HVPI, ifo, ZEW, PMI):
-keine maschinenlesbaren offiziellen Kalender gefunden – als Liste in `kalender/makro.yaml` ergänzen. EU-Parlament (Open-Data-API
+**Offen:** Wirtschaftsdaten Taiwan (Exportaufträge), Südkorea (Exporte), PMI (S&P Global), Euroraum-Inflation nach Januar 2027:
+kein offizieller Kalender gefunden – als Liste in `kalender/makro.yaml` ergänzen. EU-Parlament (Open-Data-API
 liefert Sitzungstage, für 2027 noch nichts, und ohne Themen), Bundestag, Legislativ-Yuan: bisher manuell. Investor Days und
 Keynotes: manuell. Automatische Profile ordnen Politik-Termine nur nach Sektor zu.
 

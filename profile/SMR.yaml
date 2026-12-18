@@ -8,13 +8,13 @@ quelle: https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-2
 
 namen: [NuScale, NuScale Power Module, NuScale Power]
 personen:
-  - {name: John Hopkins, rolle: CEO}   # 10-K, Exhibit 10.2 (Arbeitsvertrag)
+  - {name: John Hopkins, rolle: "CEO"}   # 10-K, Exhibit 10.2 (Arbeitsvertrag)
 stichwoerter: [small modular reactor, SMR, advanced reactor, standard design approval, nuclear]
 
 # Gewicht = Einschätzung: Reaktormodule fertigt Doosan Enerbility (10-K), Entwicklung und Zulassung in den USA
 produktion:
-  - {land: KR, beschreibung: via Doosan Enerbility (Reaktordruckbehälter, Fertigungspartner), gewicht: 1.0, quelle: "10-K: 'Doosan Enerbility Co., Ltd, the Company’s manufacturing partner'"}
-  - {land: US, beschreibung: Entwicklung, Zulassung (Oregon), gewicht: 0.5, quelle: "10-K"}
+  - {land: KR, beschreibung: "via Doosan Enerbility (Reaktordruckbehälter, Fertigungspartner)", gewicht: 1.0, quelle: "10-K: 'Doosan Enerbility Co., Ltd, the Company’s manufacturing partner'"}
+  - {land: US, beschreibung: "Entwicklung, Zulassung (Oregon)", gewicht: 0.5, quelle: "10-K"}
 absatz: []   # 10-K weist Umsatz nicht nach Ländern aus
 
 behoerden:
@@ -25,8 +25,8 @@ gremien:
   - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
 
 partner:
-  - {ticker: 034020.KS, name: Doosan Enerbility, rolle: Fertigungspartner}
-  - {ticker: FLR, name: Fluor, rolle: Großaktionär}
+  - {ticker: 034020.KS, name: Doosan Enerbility, rolle: "Fertigungspartner"}
+  - {ticker: FLR, name: Fluor, rolle: "Großaktionär"}
 # ENTRA1 und TVA (Kraftwerksprojekte) sind nicht börsennotiert
 
 news_suchen: [NuScale NRC, NuScale ENTRA1 TVA]

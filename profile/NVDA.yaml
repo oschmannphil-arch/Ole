@@ -9,9 +9,9 @@ quelle: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-
 
 namen: [NVIDIA, Nvidia, Mellanox, CUDA, Blackwell, GeForce]
 personen:   # 10-K, "Information About Our Executive Officers" (Stand 20.02.2026)
-  - {name: Jensen Huang, varianten: [Jen-Hsun Huang], rolle: CEO}
-  - {name: Colette Kress, varianten: [Colette M. Kress], rolle: CFO}
-  - {name: Tim Teter, varianten: [Timothy Teter, Timothy S. Teter], rolle: General Counsel}
+  - {name: Jensen Huang, varianten: [Jen-Hsun Huang], rolle: "CEO"}
+  - {name: Colette Kress, varianten: [Colette M. Kress], rolle: "CFO"}
+  - {name: Tim Teter, varianten: [Timothy Teter, Timothy S. Teter], rolle: "General Counsel"}
 stichwoerter: [export control, export controls, AI chip, AI chips, semiconductor, semiconductors, GPU, GAIN AI Act, chip smuggling]
 
 # Fertigung: eigene Werke hat NVIDIA nicht (Fabless). Gewicht 0-1 = Bedeutung für die Lieferkette.
@@ -74,20 +74,20 @@ gremien:
 
 # Partner (alle im 10-K genannt). Deren Quartalszahlen erscheinen bei NVDA mit niedrigerem Score.
 partner:
-  - {ticker: TSM, name: TSMC, rolle: Zulieferer (Foundry)}
-  - {ticker: 005930.KS, name: Samsung Electronics, rolle: Zulieferer (Foundry, Speicher)}
-  - {ticker: 000660.KS, name: SK Hynix, rolle: Zulieferer (Speicher)}
-  - {ticker: MU, name: Micron, rolle: Zulieferer (Speicher)}
-  - {ticker: 2317.TW, name: Hon Hai (Foxconn), rolle: Auftragsfertiger}
-  - {ticker: 3231.TW, name: Wistron, rolle: Auftragsfertiger}
-  - {ticker: FN, name: Fabrinet, rolle: Auftragsfertiger}
-  - {ticker: AMD, name: AMD, rolle: Wettbewerber}
-  - {ticker: INTC, name: Intel, rolle: Wettbewerber}
-  - {ticker: AVGO, name: Broadcom, rolle: Wettbewerber}
-  - {ticker: QCOM, name: Qualcomm, rolle: Wettbewerber}
-  - {ticker: GOOGL, name: Alphabet, rolle: Wettbewerber (eigene KI-Chips)}
-  - {ticker: AMZN, name: Amazon, rolle: Wettbewerber (eigene KI-Chips)}
-  - {ticker: MSFT, name: Microsoft, rolle: Wettbewerber (eigene KI-Chips)}
+  - {ticker: TSM, name: TSMC, rolle: "Zulieferer (Foundry)"}
+  - {ticker: 005930.KS, name: Samsung Electronics, rolle: "Zulieferer (Foundry, Speicher)"}
+  - {ticker: 000660.KS, name: SK Hynix, rolle: "Zulieferer (Speicher)"}
+  - {ticker: MU, name: Micron, rolle: "Zulieferer (Speicher)"}
+  - {ticker: 2317.TW, name: Hon Hai (Foxconn), rolle: "Auftragsfertiger"}
+  - {ticker: 3231.TW, name: Wistron, rolle: "Auftragsfertiger"}
+  - {ticker: FN, name: Fabrinet, rolle: "Auftragsfertiger"}
+  - {ticker: AMD, name: AMD, rolle: "Wettbewerber"}
+  - {ticker: INTC, name: Intel, rolle: "Wettbewerber"}
+  - {ticker: AVGO, name: Broadcom, rolle: "Wettbewerber"}
+  - {ticker: QCOM, name: Qualcomm, rolle: "Wettbewerber"}
+  - {ticker: GOOGL, name: Alphabet, rolle: "Wettbewerber (eigene KI-Chips)"}
+  - {ticker: AMZN, name: Amazon, rolle: "Wettbewerber (eigene KI-Chips)"}
+  - {ticker: MSFT, name: Microsoft, rolle: "Wettbewerber (eigene KI-Chips)"}
 # Kunden: der 10-K nennt Großkunden nur anonym ("Customer A ...") – TODO: prüfen
 
 # Suchen für Vorschläge aus Nachrichten (nicht-öffentliche Befragungen tauchen in keiner API auf)

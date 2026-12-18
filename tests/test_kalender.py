@@ -322,3 +322,15 @@ def test_every_profile_number_has_a_source():
                 assert v is None or isinstance(v, (int, float)) and 0 <= v <= 1 or str(v).startswith("TODO"), f"{path.name}: {x}"
         if d.get("absatz"):
             assert abs(sum(x["anteil"] for x in d["absatz"] if isinstance(x.get("anteil"), (int, float))) - 1) < 0.02, path.name
+
+
+def test_profiles_have_no_split_yaml_entries():
+    """Ein Komma in {kurzschreibweise} zerteilt Werte still: nur bekannte Felder erlaubt."""
+    known = {"produktion": {"land", "beschreibung", "gewicht", "quelle"}, "absatz": {"land", "anteil", "betrag_mio_usd", "stichtag", "quelle"},
+             "behoerden": {"name", "match", "bereich", "grund"}, "gremien": {"name", "match", "grund"},
+             "partner": {"ticker", "name", "rolle"}, "personen": {"name", "varianten", "rolle"}}
+    for path in sorted((ROOT / "profile").glob("*.yaml")):
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        for sec, keys in known.items():
+            for x in d.get(sec) or []:
+                assert set(x) <= keys, f"{path.name} {sec}: {x}"

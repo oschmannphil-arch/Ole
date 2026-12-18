@@ -488,7 +488,9 @@ def curated_macro(entries: list[dict], today: str) -> list[dict]:
 
 def countries(profiles: dict) -> set[str]:
     """Länder aus den Profilen (Fertigung und Absatzmärkte): nur dort zählen Wirtschaftsdaten (plus globale Taktgeber)."""
-    return {x["land"] for p in profiles.values() for x in (p.get("produktion") or []) + (p.get("absatz") or [])}
+    from .profile import EU
+    lands = {x["land"] for p in profiles.values() for x in (p.get("produktion") or []) + (p.get("absatz") or [])}
+    return lands | ({"EU"} if lands & EU else set())
 
 
 def only_relevant_countries(found: list[dict], profiles: dict) -> list[dict]:

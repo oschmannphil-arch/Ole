@@ -34,3 +34,35 @@ termine:
   quelle: https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref260731a.pdf
   hinweis: Zweitägige Sitzung, eingetragen ist der Entscheidungstag (2. Tag); Outlook Report im Januar, April, Juli, Oktober
   daten: [2027-01-22, 2027-03-18, 2027-04-28, 2027-06-11, 2027-07-22, 2027-09-22, 2027-10-29, 2027-12-17]
+- key: ifo
+  titel: ifo-Geschäftsklima Deutschland
+  gremium: ifo Institut
+  land: DE
+  art: business_climate
+  wichtigkeit: 2
+  uhrzeit: '10:30'
+  zeitzone: Europe/Berlin
+  quelle: https://www.ifo.de/en/survey/ifo-business-climate-index-germany
+  stand: 2026-12-18
+  daten: [2027-01-25, 2027-02-22, 2027-03-22, 2027-04-26, 2027-05-25, 2027-06-24, 2027-07-26, 2027-08-25, 2027-09-24, 2027-10-25, 2027-11-24, 2027-12-20]
+- key: zew
+  titel: ZEW-Konjunkturerwartungen
+  gremium: ZEW Mannheim
+  land: DE
+  art: business_climate
+  wichtigkeit: 2
+  uhrzeit: '11:05'
+  zeitzone: Europe/Berlin
+  quelle: https://www.zew.de/en/press/latest-press-releases/2027-release-dates-for-zew-indicator-of-economic-sentiment-fixed
+  stand: 2026-12-18
+  daten: [2027-01-19, 2027-02-16, 2027-03-16, 2027-04-13, 2027-05-11, 2027-06-15, 2027-07-20, 2027-08-17, 2027-09-14, 2027-10-19, 2027-11-16, 2027-12-14]
+- key: hicp_flash
+  titel: Euroraum-Inflation (HVPI, Schnellschätzung)
+  gremium: Eurostat
+  land: EU
+  art: cpi
+  wichtigkeit: 3
+  quelle: https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-17122026-ap
+  stand: 2026-12-18
+  hinweis: "TODO: prüfen – weitere Termine 2027 aus dem Eurostat-Veröffentlichungskalender ergänzen (bisher nur der nächste offiziell bestätigt)"
+  daten: [2027-01-06]

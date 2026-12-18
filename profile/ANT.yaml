@@ -8,9 +8,9 @@ quelle: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthr
 
 namen: [Anthropic, Claude]
 personen:   # Prospekt, Management
-  - {name: Dario Amodei, rolle: CEO}
-  - {name: Daniela Amodei, rolle: President}
-  - {name: Krishna Rao, rolle: CFO}
+  - {name: Dario Amodei, rolle: "CEO"}
+  - {name: Daniela Amodei, rolle: "President"}
+  - {name: Krishna Rao, rolle: "CFO"}
 stichwoerter: [artificial intelligence, frontier AI, AI model, AI models, AI safety, export control, export controls, data center, compute]
 
 produktion:
@@ -27,13 +27,13 @@ gremien:
   - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce], grund: KI-Regulierung}
 
 partner:
-  - {ticker: AMZN, name: Amazon (AWS), rolle: Cloud-Partner (Vertrieb von Claude)}
-  - {ticker: GOOGL, name: Google (GCP), rolle: Cloud-Partner und Investor}
-  - {ticker: MSFT, name: Microsoft (Azure), rolle: Cloud-Partner und Investor}
-  - {ticker: NVDA, name: NVIDIA, rolle: Investor (Privatplatzierung zum Börsengang)}
-  - {ticker: AMD, name: AMD, rolle: Investor (Privatplatzierung zum Börsengang)}
-  - {ticker: AVGO, name: Broadcom, rolle: Investor (Privatplatzierung zum Börsengang)}
-  - {ticker: MU, name: Micron, rolle: Investor (Privatplatzierung zum Börsengang)}
-  - {ticker: TSM, name: TSMC, rolle: Investor (Privatplatzierung zum Börsengang)}
+  - {ticker: AMZN, name: Amazon (AWS), rolle: "Cloud-Partner (Vertrieb von Claude)"}
+  - {ticker: GOOGL, name: Google (GCP), rolle: "Cloud-Partner und Investor"}
+  - {ticker: MSFT, name: Microsoft (Azure), rolle: "Cloud-Partner und Investor"}
+  - {ticker: NVDA, name: NVIDIA, rolle: "Investor (Privatplatzierung zum Börsengang)"}
+  - {ticker: AMD, name: AMD, rolle: "Investor (Privatplatzierung zum Börsengang)"}
+  - {ticker: AVGO, name: Broadcom, rolle: "Investor (Privatplatzierung zum Börsengang)"}
+  - {ticker: MU, name: Micron, rolle: "Investor (Privatplatzierung zum Börsengang)"}
+  - {ticker: TSM, name: TSMC, rolle: "Investor (Privatplatzierung zum Börsengang)"}
 
 news_suchen: [Anthropic Congress hearing, Dario Amodei testify]

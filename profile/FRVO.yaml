@@ -8,14 +8,14 @@ quelle: https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervo
 
 namen: [Fervo, Fervo Energy, Cape Station]
 personen:   # Prospekt, Management
-  - {name: Tim Latimer, rolle: CEO}
-  - {name: David Ulrey, rolle: CFO}
-  - {name: Gustavo Torres, rolle: General Counsel}
+  - {name: Tim Latimer, rolle: "CEO"}
+  - {name: David Ulrey, rolle: "CFO"}
+  - {name: Gustavo Torres, rolle: "General Counsel"}
 stichwoerter: [geothermal, enhanced geothermal, EGS, interconnection, transmission, power purchase agreement]
 
 # Gewicht = Einschätzung: alle Projekte in den USA
 produktion:
-  - {land: US, beschreibung: Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, gewicht: 1.0, quelle: "Prospekt"}
+  - {land: US, beschreibung: "Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada", gewicht: 1.0, quelle: "Prospekt"}
 absatz: []   # Stromverkauf in den USA, Anteile nicht ausgewiesen
 
 behoerden:
@@ -27,6 +27,6 @@ gremien:
   - {name: House Natural Resources, match: [House Committee on Natural Resources]}
 
 partner:
-  - {ticker: GOOGL, name: Google, rolle: Kunde (Geothermal Framework Agreement, März 2026)}
+  - {ticker: GOOGL, name: Google, rolle: "Kunde (Geothermal Framework Agreement, März 2026)"}
 
 news_suchen: [Fervo Energy geothermal permit, Fervo Cape Station]

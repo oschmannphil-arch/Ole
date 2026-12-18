@@ -8,17 +8,17 @@ quelle: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-2
 
 namen: [TSMC, Taiwan Semiconductor, TSMC Arizona, ESMC, JASM]
 personen:   # 20-F, Board of Directors / Kontaktperson
-  - {name: C.C. Wei, varianten: [C. C. Wei], rolle: Chairman und CEO}
-  - {name: Wendell Huang, rolle: CFO}
+  - {name: C.C. Wei, varianten: [C. C. Wei], rolle: "Chairman und CEO"}
+  - {name: Wendell Huang, rolle: "CFO"}
 stichwoerter: [export control, export controls, CHIPS Act, foundry, semiconductor, semiconductors, Taiwan Strait]
 
 # Eigene Fabs. Taiwan ist der Kern; Gewichte im Ausland = Einschätzung (20-F nennt Standorte, keine Kapazitätsanteile).
 produktion:
-  - {land: TW, beschreibung: Hauptstandorte (Hsinchu u. a.), gewicht: 1.0, quelle: "20-F"}
-  - {land: US, beschreibung: Arizona (CHIPS-Förderung bis 6,6 Mrd. $), gewicht: 0.4, quelle: "20-F, U.S. CHIPS Act"}
-  - {land: JP, beschreibung: Kumamoto (JASM), gewicht: 0.3, quelle: "20-F, Kapazitätsausbau"}
-  - {land: CN, beschreibung: Nanjing (US-Exportlizenz nötig), gewicht: 0.2, quelle: "20-F, VEU-Genehmigung bis Dez. 2025, seitdem Jahreslizenz"}
-  - {land: DE, beschreibung: Dresden (ESMC, EU-Beihilfe bis 5 Mrd. €), gewicht: 0.2, quelle: "20-F, European Chips Act"}
+  - {land: TW, beschreibung: "Hauptstandorte (Hsinchu u. a.)", gewicht: 1.0, quelle: "20-F"}
+  - {land: US, beschreibung: "Arizona (CHIPS-Förderung bis 6,6 Mrd. $)", gewicht: 0.4, quelle: "20-F, U.S. CHIPS Act"}
+  - {land: JP, beschreibung: "Kumamoto (JASM)", gewicht: 0.3, quelle: "20-F, Kapazitätsausbau"}
+  - {land: CN, beschreibung: "Nanjing (US-Exportlizenz nötig)", gewicht: 0.2, quelle: "20-F, VEU-Genehmigung bis Dez. 2025, seitdem Jahreslizenz"}
+  - {land: DE, beschreibung: "Dresden (ESMC, EU-Beihilfe bis 5 Mrd. €)", gewicht: 0.2, quelle: "20-F, European Chips Act"}
 
 # Umsatz nach Region, 2025, Gesamt 3.809.054 Mio. NT$
 absatz:
@@ -36,8 +36,8 @@ gremien:
   - {name: Senate Commerce, match: [Senate Commerce Committee]}
 
 partner:   # Kunden: laut deren eigenen Berichten (NVIDIA-, AMD-10-K nennen TSMC als Foundry)
-  - {ticker: NVDA, name: NVIDIA, rolle: Kunde}
-  - {ticker: AMD, name: AMD, rolle: Kunde}
-  - {ticker: INTC, name: Intel, rolle: Kunde und Wettbewerber}
+  - {ticker: NVDA, name: NVIDIA, rolle: "Kunde"}
+  - {ticker: AMD, name: AMD, rolle: "Kunde"}
+  - {ticker: INTC, name: Intel, rolle: "Kunde und Wettbewerber"}
 
 news_suchen: [TSMC Taiwan export controls, TSMC Arizona Commerce]

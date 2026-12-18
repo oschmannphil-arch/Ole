@@ -8,17 +8,17 @@ quelle: https://www.sec.gov/Archives/edgar/data/1709048/000170904826000022/gfs-2
 
 namen: [GlobalFoundries, GLOBALFOUNDRIES]
 personen:   # 20-F, Directors and Senior Management
-  - {name: Tim Breen, rolle: CEO}
-  - {name: Sam Franklin, rolle: CFO}
-  - {name: Saam Azar, rolle: Chief Legal Officer}
+  - {name: Tim Breen, rolle: "CEO"}
+  - {name: Sam Franklin, rolle: "CFO"}
+  - {name: Saam Azar, rolle: "Chief Legal Officer"}
 stichwoerter: [export control, export controls, CHIPS Act, European Chips Act, foundry, semiconductor, semiconductors]
 
 # Gewicht = Anteil am langfristigen Vermögen je Land (20-F, Note 31), auf den größten Standort normiert:
 # Singapur 4.364, USA 3.608, Deutschland 2.137 Mio. $ (31.12.2025)
 produktion:
-  - {land: SG, beschreibung: Fabs Singapur, gewicht: 1.0, quelle: "20-F, Note 31: Non-current assets Singapore 4.364 Mio. $"}
-  - {land: US, beschreibung: Malta (NY) und Burlington (VT), gewicht: 0.83, quelle: "20-F, Note 31: United States 3.608 Mio. $"}
-  - {land: DE, beschreibung: Dresden, gewicht: 0.49, quelle: "20-F, Note 31: Germany 2.137 Mio. $"}
+  - {land: SG, beschreibung: "Fabs Singapur", gewicht: 1.0, quelle: "20-F, Note 31: Non-current assets Singapore 4.364 Mio. $"}
+  - {land: US, beschreibung: "Malta (NY) und Burlington (VT)", gewicht: 0.83, quelle: "20-F, Note 31: United States 3.608 Mio. $"}
+  - {land: DE, beschreibung: "Dresden", gewicht: 0.49, quelle: "20-F, Note 31: Germany 2.137 Mio. $"}
 
 # Umsatz nach Sitz der Kunden, 2025, Gesamt 6.791 Mio. $
 absatz:
@@ -33,10 +33,10 @@ gremien:
   - {name: Senate Commerce, match: [Senate Commerce Committee]}
 
 partner:
-  - {ticker: AMD, name: AMD, rolle: Kunde (laut AMD-10-K)}
-  - {ticker: TSM, name: TSMC, rolle: Wettbewerber}
-  - {ticker: UMC, name: UMC, rolle: Wettbewerber}
-  - {ticker: INTC, name: Intel, rolle: Wettbewerber (Foundry)}
-  - {ticker: 005930.KS, name: Samsung Electronics, rolle: Wettbewerber (Foundry)}
+  - {ticker: AMD, name: AMD, rolle: "Kunde (laut AMD-10-K)"}
+  - {ticker: TSM, name: TSMC, rolle: "Wettbewerber"}
+  - {ticker: UMC, name: UMC, rolle: "Wettbewerber"}
+  - {ticker: INTC, name: Intel, rolle: "Wettbewerber (Foundry)"}
+  - {ticker: 005930.KS, name: Samsung Electronics, rolle: "Wettbewerber (Foundry)"}
 
 news_suchen: [GlobalFoundries CHIPS Act]
