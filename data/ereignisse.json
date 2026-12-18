@@ -1184,24 +1184,6 @@
      "verkauf_usd": 15316
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-18",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.031 $",
-    "acc": "0001628280-26-062750",
-    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026062750/xslF345X06/wk-form4_1789763847.xml",
-    "dokument": "xslF345X06/wk-form4_1789763847.xml",
-    "details": {
-     "insider": "Azar Samak L",
-     "rolle": "Chief Legal Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 335,
-     "verkauf_usd": 15031
-    },
-    "signal": ""
    }
   ]
  },
@@ -2375,15 +2357,6 @@
     "acc": "0001193125-26-458722",
     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
     "dokument": "ck0002110365-20261112.htm"
-   },
-   {
-    "datum": "2026-09-18",
-    "form": "S-1",
-    "art": "ipo",
-    "titel": "IPO-Antrag eingereicht (S-1)",
-    "acc": "0001193125-26-395475",
-    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
-    "dokument": "ck0002110365-20260918.htm"
    }
   ]
  },

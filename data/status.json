@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-17T23:29:35+00:00",
- "ende": "2026-12-17T23:30:47+00:00",
+ "letzter_lauf": "2026-12-18T01:05:20+00:00",
+ "ende": "2026-12-18T01:06:24+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 18,
- "uebersprungen": 13,
+ "neue_meldungen": 34,
+ "uebersprungen": 11,
  "verarbeitet": 0,
- "offen": 18,
+ "offen": 34,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "18 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "34 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 58,
   "ohne_analyse": [
    "crux"
   ],
-  "aelteste_analyse_stunden": 28.0,
+  "aelteste_analyse_stunden": 29.6,
   "analysen_veraltet": [
    "amca",
    "anax power",
@@ -96,7 +96,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "kuerzel": 16
  },
  "termine": {
@@ -128,7 +128,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 365,
+   "anzahl": 354,
    "fehler": ""
   },
   {
@@ -140,7 +140,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 32,
+   "anzahl": 38,
    "fehler": ""
   },
   {
@@ -152,13 +152,13 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 8,
+   "anzahl": 7,
    "fehler": ""
   },
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 5,
    "fehler": ""
   },
   {
