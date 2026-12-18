@@ -175,7 +175,9 @@ Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich 
 | Federal Register | Kommentarfristen, Inkrafttreten, Public Inspection (BIS, USTR, FTC, DOJ, NRC, DOE, FERC) | – |
 | BLS | Release-Kalender (CPI, Arbeitsmarkt, PPI) | – (`SEC_USER_AGENT` als Kontaktangabe) |
 | FRED/ALFRED | Release-Termine (BIP, PCE, Einzelhandel …), Vorwert und Ist-Wert | `FRED_API_KEY` (kostenlos) |
-| `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ) – gepflegt, mit Quellenlink | – |
+| `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ 2027 vollständig) – gepflegt, mit Quellenlink | – |
+| Statistikamt China (NBS) | PMI, CPI, PPI, Konjunkturdaten mit Uhrzeit; Jahreskalender, das neue Jahr automatisch, sobald veröffentlicht | – |
+| SEC (DEF 14A) | Hauptversammlungen der börsennotierten Firmen (Datum aus der Einladung) | – |
 | Google News | Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt) | – |
 | Börsengänge, Lock-up-Ende | Nasdaq-IPO-Kalender bzw. Zeitraum aus Meldungen; Haltefrist üblich 180 Tage (geschätzt) | – |
 | `kalender/manuell.yaml` | eigene Termine (Vorrang vor allen Quellen) | – |
@@ -184,7 +186,8 @@ Fehlt ein Schlüssel, ist die Quelle grau („inaktiv“), alles andere läuft w
 (Settings → Secrets → Actions), lokal in `.env`. Konsens-Prognosen für Wirtschaftsdaten gibt es nicht kostenlos
 von offizieller Seite; das Feld bleibt leer.
 
-**Termine von Hand** (schreibt `kalender/manuell.yaml`, wirkt beim nächsten Lauf; die Datei lässt sich auch direkt auf github.com bearbeiten):
+**Termine von Hand** (schreibt `kalender/manuell.yaml`, wirkt beim nächsten Lauf): per Formular auch vom Handy
+(Actions → **termin** → *Run workflow*), direkt in der Datei auf github.com oder lokal:
 
 ```bash
 python -m ole.kalender_cli liste --ticker NVDA --tage 60
@@ -206,9 +209,10 @@ Quartalszahlen erscheinen mit niedrigerem Score), Personen, Nachrichtensuchen. *
 Unbelegtes als `"TODO: prüfen"` – das zählt dann nicht. Wirtschaftsdaten anderer Länder erscheinen nur, wenn ein Profil
 dort Fertigung oder Absatz hat.
 
-**Offen:** BoJ-Termine 2027 außer Januar/Juli; Wirtschaftsdaten China, Taiwan, Südkorea, ifo, ZEW, PMI (keine offene
-Schnittstelle: als Liste in `kalender/makro.yaml` ergänzen); EU-Parlament, Bundestag, Legislativ-Yuan; Hauptversammlungen
-und Investor Days (bisher nur manuell). Automatische Profile ordnen Politik-Termine nur nach Sektor zu.
+**Offen:** Wirtschaftsdaten Taiwan (Exportaufträge), Südkorea (Exporte), Euroraum/Deutschland (HVPI, ifo, ZEW, PMI):
+keine maschinenlesbaren offiziellen Kalender gefunden – als Liste in `kalender/makro.yaml` ergänzen. EU-Parlament (Open-Data-API
+liefert Sitzungstage, für 2027 noch nichts, und ohne Themen), Bundestag, Legislativ-Yuan: bisher manuell. Investor Days und
+Keynotes: manuell. Automatische Profile ordnen Politik-Termine nur nach Sektor zu.
 
 ## Aufbau
 
@@ -224,7 +228,7 @@ ole/gov.py         Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
 ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen) – Quelle für den Ereigniskalender
 ole/kalender.py    Ereigniskalender: Event-Modell, Zusammenführen, Änderungsprotokoll, ein Lauf
-ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, News)
+ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, NBS, SEC, News)
 ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring
 ole/kalender_cli.py  Termine von Hand pflegen
 profile/           ausführliche Profile (NVDA.yaml)
@@ -236,6 +240,7 @@ ole/main.py        ein Lauf von Anfang bis Ende
 ole/build_site.py  Dashboard bauen
 web/index.html     das Dashboard
 .github/workflows/monitor.yml  stündlicher Lauf + Veröffentlichung
+.github/workflows/termin.yml   Formular für manuelle Termine
 ```
 
 ## Hinweise

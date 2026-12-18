@@ -30,7 +30,7 @@ termine:
   land: JP
   art: central_bank_decision
   wichtigkeit: 2
-  quelle: https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
   stand: 2026-12-18
-  hinweis: "TODO: prüfen – nur Januar und Juli belegt; die übrigen 6 Sitzungen 2027 stehen im BoJ-PDF vom 31.07.2026"
-  daten: [2027-01-22, 2027-07-22]
+  quelle: https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref260731a.pdf
+  hinweis: Zweitägige Sitzung, eingetragen ist der Entscheidungstag (2. Tag); Outlook Report im Januar, April, Juli, Oktober
+  daten: [2027-01-22, 2027-03-18, 2027-04-28, 2027-06-11, 2027-07-22, 2027-09-22, 2027-10-29, 2027-12-17]

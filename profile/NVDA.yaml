@@ -2,6 +2,7 @@
 # Regel: nur belegte Angaben, jede Zahl mit Quelle und Stichtag. Nicht Belegtes steht als "TODO: prüfen" und zählt nicht.
 # Hauptquelle: Form 10-K für das Geschäftsjahr bis 25.01.2026, eingereicht am 25.02.2026.
 ticker: NVDA
+cik: 1045810   # SEC (Hauptversammlung aus der Einladung DEF 14A)
 name: NVIDIA
 sektoren: [KI, Halbleiter, Rechenzentren]
 quelle: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm
@@ -24,8 +25,12 @@ produktion:
     beschreibung: via Samsung (Wafer, Speicher) und SK Hynix (Speicher)
     gewicht: 0.6
     quelle: 10-K S. 8 ("We purchase memory from SK Hynix Inc., Micron Technology, Inc., and Samsung")
+  - land: TH
+    beschreibung: via Fabrinet (Montage, Test, Packaging; Werke bei Bangkok)
+    gewicht: 0.3
+    quelle: "NVDA-10-K S. 8 (Fabrinet als Auftragsfertiger) + Fabrinet-10-K (Fertigung in Thailand): https://www.sec.gov/Archives/edgar/data/1408710/000140871025000039/0001408710-25-000039-index.htm"
   - land: "TODO: prüfen"
-    beschreibung: Montage, Test, Packaging bei Hon Hai (Foxconn), Wistron, Fabrinet – Standortländer nennt der 10-K nicht
+    beschreibung: Montage bei Hon Hai (Foxconn) und Wistron – deren Standortländer für NVIDIA-Produkte sind nicht belegt
     gewicht: "TODO: prüfen"
     quelle: 10-K S. 8
 
@@ -44,14 +49,18 @@ behoerden:
     bereich: Exportkontrolle
     grund: 10-K beschreibt Exportkontrollen der US-Regierung für Rechenzentrums-Chips (China, D:1/D:4/D:5-Länder)
   - name: Chinesische Regierung
-    match: [MOFCOM, Ministry of Commerce of China, SAMR]
+    match: [MOFCOM, Ministry of Commerce of China]
     bereich: Marktzugang China
     grund: "10-K: Produkte für China brauchen Zustimmung von USG und chinesischer Regierung; zuständige Stelle: TODO: prüfen"
   - name: EU-Kommission
     match: [European Commission, EU-Kommission]
     bereich: KI-Regulierung
     grund: "10-K nennt den EU Code of Practice for General Purpose AI"
-  - name: "TODO: prüfen – Kartellbehörden (DOJ, FTC, SAMR, DG COMP) nennt der 10-K nicht namentlich"
+  - name: SAMR (China, Kartellbehörde)
+    match: [SAMR, State Administration for Market Regulation]
+    bereich: Kartellrecht
+    grund: "Verfahren seit 09.12.2024 (Auflagen zur Mellanox-Übernahme), vorläufiger Verstoß am 15.09.2025 festgestellt, Entscheidung offen (Sekundärquellen: https://www.cloudspress.com/chinas-antitrust-probe-into-nvidia-advances-after-preliminary-violation-finding/)"
+  - name: "TODO: prüfen – US-Kartellverfahren (DOJ/FTC) und EU-Kommission (DG COMP): kein Primärbeleg gefunden"
 
 # Ausschüsse mit Zuständigkeit (Zuschlag nur, wenn Titel/Zeugen die Firma oder einen Branchenbegriff treffen)
 gremien:

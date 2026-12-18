@@ -389,6 +389,84 @@ def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep
     return out
 
 
+NBS = "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+NBS_ROWS = {"purchasing managers": "cn_pmi", "consumer price index": "cn_cpi", "producer price index": "cn_ppi",
+            "national economic performance": "cn_wirtschaft"}
+
+
+def nbs_calendar_links(index_html: str) -> dict[int, str]:
+    """Jahr -> Link des "Regular Press Release Calendar of NBS in <Jahr>" von der Übersichtsseite."""
+    return {int(y): NBS + href.lstrip("./") for href, y in
+            re.findall(r'href="([^"]+)"[^>]*>\s*\d+\.\s*Regular Press Release Calendar of NBS in (\d{4})', index_html)}
+
+
+def parse_nbs_calendar(page: str, year: int, makro: list[dict], today: str) -> list[dict]:
+    """Jahrestabelle des chinesischen Statistikamts: Zeile = Veröffentlichung, Spalten = Monate ("31/Thu"),
+    die Zeile darunter nennt die Uhrzeiten (Peking) in derselben Reihenfolge."""
+    specs = {m["key"]: m for m in makro}
+    cells = lambda row: [re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()  # noqa: E731
+                         for c in re.findall(r"<t[dh][^>]*>.*?</t[dh]>", row, re.S)]
+    rows = [cells(r) for r in re.findall(r"<tr.*?</tr>", page, re.S)]
+    out = []
+    for i, row in enumerate(rows):
+        if len(row) < 14 or not row[0].isdigit():
+            continue
+        key = next((k for name, k in NBS_ROWS.items() if name in row[1].lower()), None)
+        if not key or key not in specs:
+            continue
+        days = [(month, m.group(1)) for month, c in enumerate(row[2:14], 1) if (m := re.match(r"(\d{1,2})/", c))]
+        times = rows[i + 1] if i + 1 < len(rows) and all(re.fullmatch(r"\d{1,2}:\d{2}", c) for c in rows[i + 1]) else []
+        for n, (month, day) in enumerate(days):
+            iso = f"{year}-{month:02d}-{int(day):02d}"
+            if iso >= today:
+                clock = times[n] if n < len(times) else None
+                ev = macro_event("nbs", specs[key], to_utc(iso, clock, "Asia/Shanghai"), NBS)
+                ev["notes"] = "Termine laut NBS vorläufig, können sich verschieben"
+                out.append(ev)
+    return out
+
+
+def fetch_nbs(cfg: dict, now: datetime, get=None, sleep=time.sleep) -> list[dict]:
+    links = nbs_calendar_links(request(NBS, get=get, sleep=sleep).text)
+    out = []
+    for year in (now.year, now.year + 1):  # der Kalender fürs Folgejahr erscheint meist Ende Dezember
+        if year in links:
+            out += parse_nbs_calendar(request(links[year], get=get, sleep=sleep).text, year, cfg.get("makro") or [],
+                                      now.strftime("%Y-%m-%d"))
+    return out
+
+
+# ---------- Hauptversammlungen: SEC (DEF 14A nennt das Datum der Versammlung) ----------
+
+def parse_sec_meetings(sub: dict, ticker: str, name: str, today: str) -> list[dict]:
+    """data.sec.gov/submissions: bei DEF 14A steht im reportDate das Datum der Hauptversammlung."""
+    r = ((sub or {}).get("filings") or {}).get("recent") or {}
+    out = []
+    for form, filed, meeting, acc, doc in zip(r.get("form", []), r.get("filingDate", []), r.get("reportDate", []),
+                                              r.get("accessionNumber", []), r.get("primaryDocument", [])):
+        if form != "DEF 14A" or not meeting or meeting < today:
+            continue
+        cik = str(sub.get("cik", "")).lstrip("0")
+        url = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/{doc}"
+        out.append(event("sec", f"Hauptversammlung {name} ({ticker})", meeting, category="corporate", subtype="agm",
+                         description=f"Einladung (DEF 14A) eingereicht am {filed}", importance=2, source_url=url,
+                         key=f"agm|{ticker}|{meeting}", extra={"ticker": ticker}))
+    return out
+
+
+def fetch_sec_meetings(profiles: dict, now: datetime, user_agent: str, get=None, sleep=time.sleep) -> list[dict]:
+    out, today = [], now.strftime("%Y-%m-%d")
+    for p in profiles.values():
+        cik = str(p.get("cik") or "").strip()
+        if not (p["ticker"] and cik.isdigit()):
+            continue
+        sub = request(f"https://data.sec.gov/submissions/CIK{int(cik):010d}.json", headers={"User-Agent": user_agent},
+                      get=get, sleep=sleep).json()
+        out += parse_sec_meetings(sub, p["ticker"], p["name"], today)
+        sleep(0.2)  # SEC: höchstens 10 Anfragen pro Sekunde
+    return out
+
+
 def load_curated(path: Path = MAKRO_YAML) -> list[dict]:
     if not Path(path).exists():
         return []
@@ -662,6 +740,10 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("makro_liste"):
         out["makro_liste"] = (hours("makro_liste"), lambda now, ev, pr: only_relevant_countries(
             curated_macro(load_curated(), now.strftime("%Y-%m-%d")), pr))
+    if on("nbs"):
+        out["nbs"] = (hours("nbs"), lambda now, ev, pr: only_relevant_countries(fetch_nbs(kcfg, now), pr))
+    if on("sec"):
+        out["sec"] = (hours("sec"), lambda now, ev, pr: fetch_sec_meetings(pr, now, ua))
     if on("news"):
         out["news"] = (hours("news"), lambda now, ev, pr: fetch_news(pr, now, ev, kcfg))
     return out
