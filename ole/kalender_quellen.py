@@ -818,6 +818,53 @@ def fetch_news(profiles: dict, now: datetime, existing: dict, cfg: dict, fetch_i
     return out
 
 
+# ---------- Politik-Entscheidungen aus Nachrichten (Länder und Behörden ohne API) ----------
+
+DECISION_WORDS = re.compile(r"\b(decid\w+|decision|approv\w+|fine[sd]?|ban\w*|impos\w+|sanction\w*|tariff\w*|export control\w*|"
+                            r"license\w*|investigat\w+|probe|ruling|blocks?|restrict\w*|announc\w+)\b", re.I)
+
+
+def policy_news(items, body: str, land: str, terms: re.Pattern | None, now: datetime, must: str = "") -> list[dict]:
+    """Meldung über eine Entscheidung (Wort wie "approves", "fines", "export control") mit Profil-Bezug -> Politik-Termin.
+    Nennt die Meldung ein künftiges Datum (Frist, Inkrafttreten), zählt dieses (vorläufig), sonst der Tag der Meldung."""
+    from .kalender import similarity
+
+    out: dict[str, dict] = {}
+    need = re.compile(must, re.I) if must else None
+    for it in items:
+        text = f"{it.title}. {it.text}"
+        if not terms or not terms.search(text) or not DECISION_WORDS.search(text) or (need and not need.search(text)):
+            continue  # need: die Behörde selbst muss genannt sein, sonst gehört die Meldung nicht zu dieser Suche
+        future = find_date(text, it.published)
+        day = future or str(it.published)[:10]
+        if not day:
+            continue
+        title = re.sub(r"\s+-\s+[^-]{2,40}$", "", strip_html(it.title))  # " - Medium" am Ende weg
+        same = next((e for e in out.values() if e["start"] == day and similarity(e["title"], title) >= 0.3), None)
+        if same:  # dieselbe Nachricht aus einem anderen Medium: nur als weitere Quelle
+            same["sources"].append({"source": "politik_news", "url": it.url})
+            continue
+        key = f"politik|{norm(body)}|{day}|{norm(title)[:60]}"
+        out[key] = event("politik_news", title[:220], day, category="policy", subtype="decision", body=body,
+                         jurisdiction=land, status="tentative" if future else "done", importance=2, source_url=it.url,
+                         description="Aus Nachrichten erkannt" + (" (genanntes künftiges Datum)" if future else " (Tag der Meldung)"),
+                         key=key, vorschlag=bool(future))
+    return list(out.values())
+
+
+def fetch_policy_news(cfg: dict, now: datetime, profiles: dict, fetch_items=None) -> list[dict]:
+    def default(q):
+        return parse_feed(request(google_news_url(q, int(cfg.get("news_tage", 7)))).content, "google_news")
+    fetch_items = fetch_items or default
+    terms, out = profile_terms(profiles), []
+    for src in cfg.get("politik_suchen") or []:
+        try:
+            out += policy_news(fetch_items(src["suche"]), src["gremium"], src["land"], terms, now, src.get("muss", ""))
+        except Exception:  # noqa: BLE001 – eine Suche darf die anderen nicht stoppen
+            continue
+    return out
+
+
 # ---------- Zusammenstellung ----------
 
 def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
@@ -889,6 +936,8 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
         out["nbs"] = (hours("nbs"), lambda now, ev, pr: only_relevant_countries(fetch_nbs(kcfg, now), pr))
     if on("sec"):
         out["sec"] = (hours("sec"), lambda now, ev, pr: fetch_sec_meetings(pr, now, ua))
+    if on("politik_news"):
+        out["politik_news"] = (hours("politik_news"), lambda now, ev, pr: fetch_policy_news(kcfg, now, pr))
     if on("news"):
         out["news"] = (hours("news"), lambda now, ev, pr: fetch_news(pr, now, ev, kcfg))
     return out

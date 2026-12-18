@@ -185,6 +185,8 @@ Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich 
 | EU-Parlament (Open Data) | Plenartagungen (Folgejahr automatisch, sobald veröffentlicht) | – |
 | Bundestag | Sitzungswochen 2027 (Beschluss Ältestenrat), in `kalender/makro.yaml` | – |
 | Regeln (vorläufig) | Korea-Exporte (1. Werktag), Taiwan-Exportaufträge (~20.), ISM (1. Werktag), Volkskongress China (5. März) – nach veröffentlichter Praxis berechnet, immer „vorläufig“ | – |
+| Politik-Meldungen (Google News) | Entscheidungen von MOFCOM, SAMR, Zollkommission China, EU-Kommission (DG COMP, DG TRADE), METI, MOEA, MOTIE, Niederlande, USTR, Weißes Haus – nur mit Entscheidungswort, genannter Behörde und Profil-Bezug; künftiges Datum im Text = vorläufiger Termin (`kalender.politik_suchen`) | – |
+| FOMC-Protokolle | drei Wochen nach jedem Zinsentscheid (Regel der Fed, vorläufig) | – |
 | Regulations.gov | Kommentarfristen (mit dem Federal Register zusammengeführt, Link zur Stellungnahme) | `DATA_GOV_API_KEY` |
 
 Fehlt ein Schlüssel, ist die Quelle grau („inaktiv“), alles andere läuft weiter. Schlüssel als Repository-Secret anlegen

@@ -370,7 +370,7 @@ kalender:
   enabled: true
   vergangene_tage: 120          # erledigte Termine (mit Ergebnis) so lange zeigen
   # Bei widersprüchlichen Angaben gewinnt die Quelle mit der kleineren Zahl.
-  prioritaet: {manuell: 0, house: 1, senate: 1, congress: 2, congress_bills: 2, federal_register: 2, regulations_gov: 3, bls: 2, nbs: 2, europarl: 2, sec: 2, fred: 3, makro_liste: 3, yahoo: 4, termine: 4, google_news: 9}
+  prioritaet: {manuell: 0, house: 1, senate: 1, congress: 2, congress_bills: 2, federal_register: 2, regulations_gov: 3, bls: 2, nbs: 2, europarl: 2, sec: 2, fred: 3, makro_liste: 3, yahoo: 4, termine: 4, politik_news: 8, google_news: 9}
   quellen:                      # aktiv: false schaltet eine Quelle ab
     house: {alle_stunden: 24}
     senate: {alle_stunden: 24}
@@ -384,6 +384,7 @@ kalender:
     europarl: {alle_stunden: 24}          # Plenarsitzungen EU-Parlament (Open Data; 2027 sobald veröffentlicht)
     nbs: {alle_stunden: 24}               # China: Jahreskalender des Statistikamts (neues Jahr automatisch, sobald veröffentlicht)
     sec: {alle_stunden: 24}               # Hauptversammlungen aus der SEC-Einladung (DEF 14A)
+    politik_news: {alle_stunden: 24}      # Entscheidungen von Behörden ohne API (siehe politik_suchen)
     news: {alle_stunden: 24}
   yahoo_alle_stunden: 24        # Quartalszahlen je Kürzel einmal am Tag
   yahoo_max_abrufe: 15          # höchstens so viele Kürzel pro Lauf, der Rest folgt in den nächsten Läufen
@@ -398,6 +399,19 @@ kalender:
   fr_behoerden: [industry-and-security-bureau, trade-representative-office-of-united-states, federal-trade-commission,
                  antitrust-division, nuclear-regulatory-commission, energy-department, federal-energy-regulatory-commission]
   regs_behoerden: [BIS, USTR, FTC, ATR, NRC, DOE, FERC, DOD, BLM]   # Kürzel bei Regulations.gov
+  # Behörden und Länder ohne offene Schnittstelle: Google-News-Suche, nur Meldungen mit Entscheidungswort und Profil-Bezug
+  politik_suchen:
+    - {gremium: "MOFCOM (China, Handelsministerium)", land: CN, muss: "MOFCOM|Ministry of Commerce|China", suche: "MOFCOM export control OR unreliable entity OR tariff"}
+    - {gremium: "SAMR (China, Kartellbehörde)", land: CN, muss: "SAMR|State Administration for Market Regulation", suche: "SAMR antitrust investigation OR approval semiconductor OR chip"}
+    - {gremium: "Zollkommission des Staatsrats (China)", land: CN, muss: "Tariff Commission|State Council", suche: "China Customs Tariff Commission State Council tariff"}
+    - {gremium: "EU-Kommission DG COMP", land: EU, muss: "European Commission|EU Commission|Brussels|EU General Court|EU court", suche: "European Commission antitrust OR merger decision chip OR semiconductor OR AI"}
+    - {gremium: "EU-Kommission DG TRADE", land: EU, muss: "European Commission|EU Commission|Brussels", suche: "European Commission trade tariff OR anti-dumping OR export control"}
+    - {gremium: "METI (Japan)", land: JP, muss: "METI|Japan", suche: "METI export control semiconductor Japan"}
+    - {gremium: "MOEA (Taiwan)", land: TW, muss: "Taiwan", suche: "Taiwan Ministry of Economic Affairs export control chips"}
+    - {gremium: "MOTIE (Südkorea)", land: KR, muss: "MOTIE|Korea", suche: "MOTIE Korea semiconductor export control OR subsidy"}
+    - {gremium: "Niederländische Regierung (Exportlizenzen)", land: NL, muss: "Dutch|Netherlands", suche: "Dutch government export license ASML"}
+    - {gremium: "USTR", land: US, muss: "USTR|Trade Representative", suche: "USTR Section 301 tariff deadline"}
+    - {gremium: "Weißes Haus (Executive Orders)", land: US, muss: "executive order|White House|Trump", suche: "executive order semiconductor OR AI OR critical minerals OR nuclear signed"}
   fr_ausschliessen: [Information Collection, Sunshine Act, Privacy Act of 1974]
   # Wirtschaftsdaten aus BLS-Kalender und FRED (Name wie dort). global: zählt für alle börsennotierten Firmen.
   makro:

@@ -391,3 +391,15 @@ def test_europarl_plenary_grouped_and_bundestag_weeks():
     assert all(e["end"] == "" or e["end"] > e["start"] for e in evs)
     bt = [e for e in kq.curated_macro(kq.load_curated(), "2026-12-18") if e["extra"]["makro_key"] == "bundestag"]
     assert len(bt) == 21 and bt[0]["start"] == "2027-01-11" and bt[0]["end"] == "2027-01-15"
+
+
+def test_policy_news_needs_decision_word_and_profile_term():
+    terms = kq.profile_terms(nvda_profiles())
+    items = [Item("1", "google_news", "China's SAMR fines Nvidia over Mellanox conditions", "", "u1", "2026-12-17T08:00:00+00:00"),
+             Item("2", "google_news", "MOFCOM export controls on gallium take effect Jan. 15, semiconductor makers brace", "", "u2", "2026-12-17T08:00:00+00:00"),
+             Item("3", "google_news", "Nvidia shares rise", "", "u3", "2026-12-17T08:00:00+00:00")]
+    evs = kq.policy_news(items, "MOFCOM", "CN", terms, NOW)
+    by = {e["source_url"]: e for e in evs}
+    assert set(by) == {"u1", "u2"}
+    assert by["u1"]["status"] == "done" and by["u1"]["start"] == "2026-12-17"
+    assert by["u2"]["status"] == "tentative" and by["u2"]["start"] == "2027-01-15"
