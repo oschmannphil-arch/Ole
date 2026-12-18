@@ -1,0 +1,32 @@
+# Exposure-Profil NuScale Power (Regeln siehe NVDA.yaml). Quelle: Form 10-K für 2025, eingereicht am 26.02.2026.
+ticker: SMR
+firma_key: nuscale power
+cik: 1822966
+name: NuScale Power
+sektoren: [Energie]
+quelle: https://www.sec.gov/Archives/edgar/data/1822966/000182296626000018/smr-20251231.htm
+
+namen: [NuScale, NuScale Power Module, NuScale Power]
+personen:
+  - {name: John Hopkins, rolle: CEO}   # 10-K, Exhibit 10.2 (Arbeitsvertrag)
+stichwoerter: [small modular reactor, SMR, advanced reactor, standard design approval, nuclear]
+
+# Gewicht = Einschätzung: Reaktormodule fertigt Doosan Enerbility (10-K), Entwicklung und Zulassung in den USA
+produktion:
+  - {land: KR, beschreibung: via Doosan Enerbility (Reaktordruckbehälter, Fertigungspartner), gewicht: 1.0, quelle: "10-K: 'Doosan Enerbility Co., Ltd, the Company’s manufacturing partner'"}
+  - {land: US, beschreibung: Entwicklung, Zulassung (Oregon), gewicht: 0.5, quelle: "10-K"}
+absatz: []   # 10-K weist Umsatz nicht nach Ländern aus
+
+behoerden:
+  - {name: NRC, match: [Nuclear Regulatory Commission], bereich: Zulassung (Standard Design Approval), grund: "10-K: Design-Zulassung durch die NRC"}
+  - {name: Energieministerium (DOE), match: [Energy Department, Department of Energy], bereich: Förderung}
+gremien:
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce]}
+  - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
+
+partner:
+  - {ticker: 034020.KS, name: Doosan Enerbility, rolle: Fertigungspartner}
+  - {ticker: FLR, name: Fluor, rolle: Großaktionär}
+# ENTRA1 und TVA (Kraftwerksprojekte) sind nicht börsennotiert
+
+news_suchen: [NuScale NRC, NuScale ENTRA1 TVA]

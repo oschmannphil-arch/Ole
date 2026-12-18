@@ -1,0 +1,33 @@
+# Exposure-Profil X-Energy (Regeln siehe NVDA.yaml). Quelle: Prospekt 424B4 zum Börsengang, eingereicht am 27.04.2026.
+ticker: XE
+firma_key: x energy
+cik: 2088896
+name: X-Energy
+sektoren: [Energie]
+quelle: https://www.sec.gov/Archives/edgar/data/2088896/000110465926049515/tm2527015-22_424b4.htm
+
+namen: [X-energy, X-Energy, Xe-100, TRISO-X]
+personen:   # Prospekt, Management
+  - {name: J. Clay Sell, varianten: [Clay Sell], rolle: CEO}
+  - {name: Daniel Gross, rolle: CFO}
+  - {name: Steven Miller, rolle: Chief Legal Officer}
+stichwoerter: [advanced reactor, small modular reactor, HALEU, TRISO, high-temperature gas, Xe-100, nuclear fuel, ARDP]
+
+# Gewicht = Einschätzung (vor Umsatzbeginn keine Anteile)
+produktion:
+  - {land: US, beschreibung: Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), gewicht: 1.0, quelle: "Prospekt"}
+absatz: []   # vor Umsatzbeginn; Kunden-Pipeline in USA und Großbritannien (Dow, Amazon, Centrica)
+
+behoerden:
+  - {name: NRC, match: [Nuclear Regulatory Commission], bereich: Genehmigung Reaktoren und Brennstoff, grund: "Prospekt: Zulassung durch die NRC"}
+  - {name: Energieministerium (DOE), match: [Energy Department, Department of Energy], bereich: Förderung, grund: "Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $)"}
+gremien:
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce]}
+  - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
+
+partner:
+  - {ticker: DOW, name: Dow, rolle: Kunde (erstes Kraftwerk Seadrift)}
+  - {ticker: AMZN, name: Amazon, rolle: Kunde (mit Energy Northwest)}
+  - {ticker: CNA.L, name: Centrica, rolle: Kunde (Großbritannien)}
+
+news_suchen: [X-energy NRC permit, X-energy Xe-100]

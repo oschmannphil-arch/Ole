@@ -320,4 +320,5 @@ def test_every_profile_number_has_a_source():
             for f in ("gewicht", "anteil"):
                 v = x.get(f)
                 assert v is None or isinstance(v, (int, float)) and 0 <= v <= 1 or str(v).startswith("TODO"), f"{path.name}: {x}"
-        assert abs(sum(x["anteil"] for x in d.get("absatz") or [] if isinstance(x.get("anteil"), (int, float))) - 1) < 0.02, path.name
+        if d.get("absatz"):
+            assert abs(sum(x["anteil"] for x in d["absatz"] if isinstance(x.get("anteil"), (int, float))) - 1) < 0.02, path.name

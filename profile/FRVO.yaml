@@ -1,0 +1,32 @@
+# Exposure-Profil Fervo Energy (Regeln siehe NVDA.yaml). Quelle: Prospekt 424B4 zum Börsengang, eingereicht am 14.05.2026.
+ticker: FRVO
+firma_key: fervo energy
+cik: 1853868
+name: Fervo Energy
+sektoren: [Energie]
+quelle: https://www.sec.gov/Archives/edgar/data/1853868/000162828026034849/fervoenergy-424b4.htm
+
+namen: [Fervo, Fervo Energy, Cape Station]
+personen:   # Prospekt, Management
+  - {name: Tim Latimer, rolle: CEO}
+  - {name: David Ulrey, rolle: CFO}
+  - {name: Gustavo Torres, rolle: General Counsel}
+stichwoerter: [geothermal, enhanced geothermal, EGS, interconnection, transmission, power purchase agreement]
+
+# Gewicht = Einschätzung: alle Projekte in den USA
+produktion:
+  - {land: US, beschreibung: Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, gewicht: 1.0, quelle: "Prospekt"}
+absatz: []   # Stromverkauf in den USA, Anteile nicht ausgewiesen
+
+behoerden:
+  - {name: Bureau of Land Management, match: [Land Management Bureau, Bureau of Land Management], bereich: Pacht und Genehmigung von Bundesland, grund: "Prospekt: BLM-Genehmigungen"}
+  - {name: Energieministerium (DOE), match: [Energy Department, Department of Energy], bereich: Förderung}
+  - {name: FERC, match: [Federal Energy Regulatory Commission], bereich: Netzanschluss}
+gremien:
+  - {name: Senate Energy, match: [Senate Energy and Natural Resources]}
+  - {name: House Natural Resources, match: [House Committee on Natural Resources]}
+
+partner:
+  - {ticker: GOOGL, name: Google, rolle: Kunde (Geothermal Framework Agreement, März 2026)}
+
+news_suchen: [Fervo Energy geothermal permit, Fervo Cape Station]

@@ -1,0 +1,39 @@
+# Exposure-Profil Anthropic (Regeln siehe NVDA.yaml). Quelle: Prospekt 424B4 zum Börsengang, eingereicht am 19.11.2026.
+ticker: ANT
+firma_key: anthropic
+cik: 2130357
+name: Anthropic
+sektoren: [KI]
+quelle: https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm
+
+namen: [Anthropic, Claude]
+personen:   # Prospekt, Management
+  - {name: Dario Amodei, rolle: CEO}
+  - {name: Daniela Amodei, rolle: President}
+  - {name: Krishna Rao, rolle: CFO}
+stichwoerter: [artificial intelligence, frontier AI, AI model, AI models, AI safety, export control, export controls, data center, compute]
+
+produktion:
+  - land: "TODO: prüfen"
+    beschreibung: Rechenleistung über Cloud-Anbieter und Chip-Partner – Länder und Anteile nennt der Prospekt nicht
+    gewicht: "TODO: prüfen"
+    quelle: Prospekt
+absatz: []   # Umsatz nach Ländern nicht ausgewiesen; kein Kunde über 10 %, Top-5 rund 25 % (9 Monate bis 30.09.2026)
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: Exportkontrolle, grund: "Prospekt: Exportkontrollen für Chips betreffen die verfügbare Rechenleistung"}
+gremien:
+  - {name: Senate Commerce, match: [Senate Commerce Committee], grund: KI-Regulierung}
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce], grund: KI-Regulierung}
+
+partner:
+  - {ticker: AMZN, name: Amazon (AWS), rolle: Cloud-Partner (Vertrieb von Claude)}
+  - {ticker: GOOGL, name: Google (GCP), rolle: Cloud-Partner und Investor}
+  - {ticker: MSFT, name: Microsoft (Azure), rolle: Cloud-Partner und Investor}
+  - {ticker: NVDA, name: NVIDIA, rolle: Investor (Privatplatzierung zum Börsengang)}
+  - {ticker: AMD, name: AMD, rolle: Investor (Privatplatzierung zum Börsengang)}
+  - {ticker: AVGO, name: Broadcom, rolle: Investor (Privatplatzierung zum Börsengang)}
+  - {ticker: MU, name: Micron, rolle: Investor (Privatplatzierung zum Börsengang)}
+  - {ticker: TSM, name: TSMC, rolle: Investor (Privatplatzierung zum Börsengang)}
+
+news_suchen: [Anthropic Congress hearing, Dario Amodei testify]
