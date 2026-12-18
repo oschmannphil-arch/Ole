@@ -96,5 +96,8 @@ jobs:
           git add kalender/manuell.yaml
           git diff --cached --quiet && exit 0
           git commit -m "Kalender: ${{ inputs.befehl }} (Formular)"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep $((i * 5)); done
+          for i in 1 2 3; do  # nur den eigenen Commit neu aufsetzen (sicher auch nach einem Force-Push)
+            git fetch origin "${GITHUB_REF_NAME}" && git rebase --onto FETCH_HEAD HEAD~1 && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((i * 5))
+          done
           exit 1

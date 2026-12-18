@@ -59,10 +59,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Daten: Lauf $(date -u +'%Y-%m-%d %H:%M') UTC"
-          # Bei Überschneidung mit einem anderen Lauf gewinnen die Daten dieses (neueren) Laufs.
+          git diff --cached --quiet && exit 0
+          git commit -m "Daten: Lauf $(date -u +'%Y-%m-%d %H:%M') UTC"
+          # Nur den eigenen Daten-Commit auf den neuesten Stand setzen (nie die ganze Historie neu einspielen:
+          # sonst bringt ein Lauf nach einem Force-Push alte Dateien zurück). Bei Konflikten gewinnen die Daten dieses Laufs.
           for i in 1 2 3; do
-            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && exit 0
+            git fetch origin "${GITHUB_REF_NAME}" && git rebase -X theirs --onto FETCH_HEAD HEAD~1 \
+              && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
             git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
           done

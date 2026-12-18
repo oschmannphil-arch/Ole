@@ -334,6 +334,7 @@ weights:
 analysis:
   enabled: true
   min_score: 70        # nur Firmen ab diesem Score
+  aufbewahren_tage: 30 # Analysen, die so lange nicht erneuert wurden, werden gelöscht
   # Analysen laufen gebündelt alle 6 Stunden (0, 6, 12, 18 Uhr UTC) und bei Läufen von Hand.
   # Mit refresh_hours 20 ist dadurch keine Analyse älter als 24 Stunden.
   alle_stunden: 6

@@ -426,3 +426,16 @@ def test_failing_analysis_batch_is_paused_so_others_get_their_turn(tmp_path):
     assert A.calls == ["Kaputt"] and "Analyse-Fehler" in first["analyse_hinweis"]
     second = research.run_research(cfg, st, A(), **kw)  # nächster Lauf: Kaputt ruht, Gut kommt dran
     assert A.calls == ["Kaputt", "Gut"] and second["analysen"] == 1 and "gut" in st.analyses
+
+
+def test_prune_analyses_and_calendar_context():
+    now = datetime(2026, 12, 18, 12, tzinfo=timezone.utc)
+    store = SimpleNamespace(analyses={"neu": {"analysiert_am": "2026-12-10T00:00:00+00:00"},
+                                      "alt": {"analysiert_am": "2026-10-01T00:00:00+00:00"}, "kaputt": {}})
+    research.prune_analyses(store, 30, now)
+    assert set(store.analyses) == {"neu"}
+    ev = lambda day, key, status="confirmed": {"start": day, "category": "earnings", "title": f"T {key}", "status": status,  # noqa: E731
+                                                "affected": [{"firma_key": key}]}
+    store.kalender = {"events": [ev("2026-12-01", "x"), ev("2027-01-14", "x", "tentative"), ev("2027-01-15T15:00:00Z", "y")]}
+    assert research.kalender_termine(store, "x", now) == [
+        {"datum": "2027-01-14", "art": "earnings", "titel": "T x", "geschaetzt": True}]
