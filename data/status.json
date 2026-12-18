@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T20:29:48+00:00",
- "ende": "2026-12-18T20:35:49+00:00",
+ "letzter_lauf": "2026-12-18T21:29:42+00:00",
+ "ende": "2026-12-18T21:30:52+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 26,
- "uebersprungen": 17,
- "verarbeitet": 26,
- "offen": 0,
- "neue_bewertungen": 5,
+ "neue_meldungen": 23,
+ "uebersprungen": 16,
+ "verarbeitet": 0,
+ "offen": 23,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -28,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "23 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 65,
   "ohne_analyse": [
    "dzyne"
   ],
-  "aelteste_analyse_stunden": 13.9,
+  "aelteste_analyse_stunden": 14.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 3,
   "firmen": 23
  },
  "kurse": {
   "ok": true,
-  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.c",
-  "abgerufen": 12,
+  "fehler": "",
+  "abgerufen": 2,
   "kuerzel": 17
  },
  "termine": {
@@ -83,7 +83,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": ""
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 39,
+   "anzahl": 35,
    "fehler": ""
   },
   {
@@ -125,7 +125,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 5,
    "fehler": ""
   },
   {
