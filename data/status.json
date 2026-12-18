@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-18T07:02:06+00:00",
- "ende": "2026-12-18T07:03:10+00:00",
+ "letzter_lauf": "2026-12-18T07:29:49+00:00",
+ "ende": "2026-12-18T07:31:02+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 9,
+ "neue_meldungen": 11,
+ "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 8,
+ "offen": 11,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -30,12 +30,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 65,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 35.5,
+  "aelteste_analyse_stunden": 36.0,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -74,13 +74,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
