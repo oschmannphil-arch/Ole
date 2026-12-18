@@ -336,7 +336,7 @@ def update(store, cfg: dict, now: datetime, fetchers: dict | None = None, manual
     own = manual_events(manual, bad)
     states["manuell"] = {"ok": not bad, "inaktiv": False, "fehler": "; ".join(bad)[:300], "anzahl": len(own),
                          "abgerufen_am": now.isoformat(timespec="seconds")}
-    keep = {e["manuell_id"] for e in own}
+    keep = {e["manuell_id"] for e in own} | {str(t.get("id")) for t in manual.get("termine") or []}  # kaputte Einträge nicht löschen
     for k in [k for k, e in events.items() if e.get("manuell_id") and e["manuell_id"] not in keep]:
         del events[k]
     added += merge(events, own, prio, now, log)

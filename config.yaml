@@ -435,7 +435,7 @@ kalender:
     Energie: {stichwoerter: [nuclear, reactor, grid, transmission], behoerden: [Nuclear Regulatory Commission, Energy Department, Federal Energy Regulatory Commission]}
     Rechenzentren: {stichwoerter: [data center, datacenter]}
     Robotik: {stichwoerter: [robot, robotics]}
-    Raumfahrt: {stichwoerter: [satellite, spectrum, launch]}
+    Raumfahrt: {stichwoerter: [satellite, spectrum, rocket launch, launch vehicle]}
   namen_ignorieren: [Conduct, Foil, Exponential, Earthen, Ceres, Hercules, Marlowe, Momentive]   # Firmennamen, die normale Wörter sind
   relevanz:
     min_score: 30               # ab hier gilt eine Firma als betroffen

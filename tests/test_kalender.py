@@ -455,6 +455,9 @@ def test_bad_manual_entry_is_skipped_and_cli_rejects_it(tmp_path, monkeypatch):
     with pytest.raises(SystemExit):
         kalender_cli.main(["neu", "--titel", "X", "--datum", "2027-03-02", "--uhrzeit", "9 Uhr", "--kategorie", "corporate"])
     assert not (tmp_path / "m.yaml").exists()
+    # später kaputt gespeicherter Eintrag: vorhandener Termin bleibt stehen
+    kalender.update(store, CFG, NOW, fetchers={}, manual={"termine": [{"id": "gut", "titel": "U", "datum": "2027-3-2", "kategorie": "corporate"}]}, profiles={})
+    assert [e["manuell_id"] for e in store.kalender["events"]] == ["gut"]
 
 
 def test_profile_terms_ignore_auto_profile_names():
