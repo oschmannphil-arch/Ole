@@ -14601,5 +14601,208 @@
   "veroeffentlicht": "2026-12-16T03:47:14+00:00",
   "bewertet_am": "2026-12-18T04:32:02+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f7e06d487b575616",
+  "firma": "Last Energy",
+  "firma_key": "last energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Last Energy hat einen staatlichen Zuschuss in Höhe von 8 Millionen US-Dollar für seinen Nuklearstandort in Caldwell County erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an verlässlicher, CO2-freier Grundlastenergie für Rechenzentren und Industrie wächst stark. Staatliche Fördermittel validieren den Standort und senken das frühe Entwicklungsrisiko für die modularen Reaktoren von Last Energy.",
+  "risiken": "Kernenergieprojekte unterliegen strengen regulatorischen Genehmigungsverfahren und langen Bauzeiten. Verzögerungen oder Kostenüberschreitungen könnten weitere Finanzierungsrunden erschweren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.0,
+  "quelle": "google_news",
+  "titel": "Last Energy lands $8M state grant for Caldwell County nuclear site - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaS1uYlhyWU5GbUxnaVlfMENuQmt0WTkxbTNPMWdzWFprVDJyaHpfa3ctWklyU213WVYxY2hYRFNmcGZVUzMyMkl3OHRraWtzRjM3OVQ5QzFRVXZyT05QWU0zS3VRR2NFVmdRYmlPYjlmcG9zYktRZjNNcnpxaVFTN3dIS19LNlZSQWRZ?oc=5",
+  "veroeffentlicht": "2026-12-16T19:15:00+00:00",
+  "bewertet_am": "2026-12-18T06:38:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b4dfa3323e7e77f3",
+  "firma": "Crux",
+  "firma_key": "crux",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Infrastruktur-Finanzierungs-Startup Crux hat eine Finanzierungsrunde über 100 Millionen US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Finanzierung großer Energie- und Infrastrukturprojekte ist ein zentraler Engpass beim Ausbau von Netzen und Erzeugungskapazitäten. Eine 100-Millionen-Dollar-Runde unterstreicht das starke Investoreninteresse an der Plattform.",
+  "risiken": "Die genaue technologische Differenzierung und das Geschäftsmodell sind aus der Kurzmeldung nicht im Detail ersichtlich. Änderungen bei staatlichen Steuergutschriften oder Zinsen könnten das Transaktionsvolumen dämpfen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "HASI",
+   "FSLR",
+   "ENPH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Infrastructure financing startup Crux raises $100M in funding - SiliconANGLE",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
+  "veroeffentlicht": "2026-12-17T23:48:00+00:00",
+  "bewertet_am": "2026-12-18T06:38:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "add6330c064c2405",
+  "firma": "Ellipsis Health",
+  "firma_key": "ellipsis health",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Anwender",
+  "zusammenfassung": "Ellipsis Health hat 70 Millionen US-Dollar eingesammelt, um seinen KI-gestützten Pflegemanager Sage weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Anwendungen im Gesundheitswesen stoßen auf hohe Nachfrage zur Entlastung von Personal und zur Kostensenkung. Die Finanzierungsrunde über 70 Millionen US-Dollar ermöglicht eine breitere Kommerzialisierung.",
+  "risiken": "Der Markt für KI-Gesundheitssoftware ist stark umkämpft und unterliegt strengen Datenschutz- und Medizinproduktevorschriften. Als reiner Anwender ist der technologische Burggraben schwerer zu verteidigen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TEM",
+   "DOCS",
+   "TDOC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 70.0,
+  "quelle": "google_news",
+  "titel": "Ellipsis Health raises $70M to take its Sage AI care manager further - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNam4yWVdSY0FESEIzbTZzU2J3V0d1SFU2Sm5CR0hMc1hqWjNWeHc3dXpKTm5OMnc0RjdNbVZkQ01HMGg1eEtpbnZMM3VqYXh0SDlMQ25SLTZIWnFNRXAycGZSSGIzSXBMS0Q5eGItM08xUnpqczJ2eW1QRGlpbG5WVUV6czByTHVzT0JweGF0MTRtUQ?oc=5",
+  "veroeffentlicht": "2026-12-17T18:54:59+00:00",
+  "bewertet_am": "2026-12-18T06:38:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4267ae73d7882146",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Laut einem Medienbericht wird ein Börsengang von OpenAI für Anfang 2027 ins Auge gefasst, nachdem Anthropic bereits an die Börse gegangen ist.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 7
+  },
+  "score": 89,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI zählt zu den führenden Anbietern von Basismodellen und KI-Anwendungen weltweit. Der gemeldete Börsengang des Konkurrenten Anthropic erhöht den Druck und die Wahrscheinlichkeit, dass OpenAI Anfang 2027 folgt, um den enormen Kapitalbedarf für Rechenzentren zu decken.",
+  "risiken": "Es handelt sich bislang um Medienberichte ohne offiziellen S-1-Antrag. Zudem könnten hohe Verluste durch Rechenkosten, regulatorische Prüfungen oder interne Strukturfragen den Zeitplan verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Anfang 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI IPO Eyed for Early 2027 After Anthropic's Debut - Gotrade",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1VZHFBWE11c19YR1liY0Q3OTE1Rk94Y2R2YURUWUxiV0VsRGl1TnZOU1hBa3ZWVHFCcHJ2S2NlNkNaeTBjRkVzdWFoajE5dWk5ak5hWFUwSGRwTDd2Y2Y5QmxFUV95Q0NQcHdDOXBYLURtbGxzX2U3MmZrYVBRdw?oc=5",
+  "veroeffentlicht": "2026-12-18T05:00:00+00:00",
+  "bewertet_am": "2026-12-18T06:38:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "204b0636ba82d92d",
+  "firma": "Autofac",
+  "firma_key": "autofac",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Raumfahrt",
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Autofac hat 4,5 Millionen US-Dollar eingesammelt, um die automatisierte Produktion von Fluid-Leitungen für die Raumfahrt und Rechenzentren auszubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Flüssigkeitskühlung und präzise Leitungssysteme sind kritische Komponenten für moderne KI-Rechenzentren sowie die Raumfahrtindustrie. Die Automatisierung dieser Fertigung adressiert einen realen Engpass in der Lieferkette.",
+  "risiken": "Mit 4,5 Millionen US-Dollar befindet sich das Unternehmen noch in einer sehr frühen Phase. Über Umsatz, Kundenbasis und Management liegen aus der Meldung keine weiteren Details vor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "PH",
+   "RKLB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 4.5,
+  "quelle": "google_news",
+  "titel": "Autofac Raises $4.5 Million to Automate Fluid-Line Production for Aerospace and Data Centers - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92eWlTdjlUZUVYeWdQZjdLeHN1dHRCdzM2VVljT01BUGZXNEMwYnJ6OVNmbThjWEVNbDBiNTZlRzNUUnY5ekx4ZGYyYUJNMndFVGxydzkyTjB6ZmlfOFlhVXZIcnlMem1FN09YZzNKTEhXbl90R2c?oc=5",
+  "veroeffentlicht": "2026-12-18T04:35:00+00:00",
+  "bewertet_am": "2026-12-18T06:38:03+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
