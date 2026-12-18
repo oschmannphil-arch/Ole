@@ -15575,5 +15575,382 @@
   "veroeffentlicht": "2026-12-18T15:47:00+00:00",
   "bewertet_am": "2026-12-18T16:31:19+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0f92db8aee2ff93f",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "EigenQ ernennt Martin Zinny zum neuen CFO nach Abschluss einer Transaktion im Vorfeld eines geplanten Nasdaq-Börsengangs.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen bereitet aktiv ein Nasdaq-Listing vor und verstärkt dafür die Finanzführung mit einem erfahrenen Kapitalmarktexperten. Der Bereich Cybersicherheit und Quantentechnologie bietet strukturelles Wachstum, allerdings fehlen in der Meldung konkrete Finanzkennzahlen oder Details zur genauen Transaktionsstruktur.",
+  "risiken": "Geringe Transparenz über Umsatz und technologische Reife. Zudem unterliegen Quanten- und Cybersicherheits-IPOs über SPACs oder ähnliche Strukturen oft hohen Kursschwankungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS",
+   "CRWD"
+  ],
+  "aliase": [
+   "EigenQ, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "EigenQ Announces Martin Zinny as Post-Closing Chief Financial Officer Ahead of Anticipated Nasdaq Listing",
+  "url": "https://www.prnewswire.com/news-releases/eigenq-announces-martin-zinny-as-post-closing-chief-financial-officer-ahead-of-anticipated-nasdaq-listing-302971989.html",
+  "veroeffentlicht": "2026-12-18T19:02:00+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0f012694992025f5",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Investoren von OpenAI streben laut Berichten einen Börsengang mit einer Bewertung von bis zu 2 Billionen US-Dollar an, während Prognosemärkte dies skeptisch sehen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 7
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist das führende Unternehmen für generative KI mit enormer Marktmacht und tiefen Partnerschaften. Ein Börsengang zu einer Bewertung von 2 Billionen US-Dollar wäre historisch, stößt jedoch angesichts des hohen Kapitalbedarfs auf Skepsis an den Prognosemärkten.",
+  "risiken": "Extrem hohe Bewertungsanforderungen, enorme Rechen- und Energiekosten sowie zunehmender Wettbewerb durch andere KI-Labore und Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "NVDA",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI investors seek a $2 trillion IPO, but prediction markets aren’t buying it - Crypto Briefing",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtUEpUcGhka0RQQVF6cmJUVjMwc2Mya2paU09xLWs3TmJ6di02SHlNcmp5Zmg3cEtQRHc2OTFCRGZUR0F5YmpkLXNMMm45YmJMZ0puMnlCemh3cWtiM1IxQmxULTVjdU1aUXpheHlBdUJ5eVZUWmRRQldB?oc=5",
+  "veroeffentlicht": "2026-12-18T17:32:12+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0dfcb31e0d3eb1e3",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Robotik-Startup Physical Intelligence sammelt 1,5 Milliarden US-Dollar bei einer Bewertung von 20,6 Milliarden US-Dollar ein.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Bewertung von über 20 Milliarden US-Dollar und 1,5 Milliarden US-Dollar frischem Kapital gehört Physical Intelligence zu den führenden Akteuren im Bereich Foundation Models für Robotik. Die massive Finanzierung unterstreicht das Vertrauen der Investoren in die Skalierbarkeit physischer KI.",
+  "risiken": "Hoher Kapitalverbrauch für Training und Hardware-Integration sowie lange Entwicklungszyklen bis zur breiten industriellen Kommerzialisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "TER",
+   "SYM",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation - Forbes",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
+  "veroeffentlicht": "2026-12-16T19:04:46+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "00f511cb546758bb",
+  "firma": "MemStera",
+  "firma_key": "memstera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MemStera erhält eine Pre-Seed-Finanzierung in Höhe von 2,5 Millionen Euro unter Führung von Positron Ventures für photonischen Speicher.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Photonische Speichertechnologien könnten Engpässe bei der Datenübertragung und Energieeffizienz in KI-Rechenzentren lösen. Die frühe Pre-Seed-Finanzierung validiert den technologischen Ansatz, lässt aber noch keine Rückschlüsse auf die Serienreife zu.",
+  "risiken": "Sehr frühes Entwicklungsstadium mit hohem technischem Risiko bei der Skalierung und Integration in bestehende Halbleiter-Fertigungsprozesse.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MU",
+   "AVGO",
+   "COHR",
+   "LITE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.7,
+  "quelle": "google_news",
+  "titel": "MemStera Funding: €2.5M Pre-Seed Led by Positron Ventures for Photonic Memory - AI Funding Tracker",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85MWR2bmgxZ3hyZ18zZWd3dWp4Tm5ZQnpMc3JiRmJmUGZwR0dfZGcxR3VCXzVJTjMwOFhLWTJPVHFVZXYwd2gwcWNYcmROZUNjZ0xGSFdpWTZkUQ?oc=5",
+  "veroeffentlicht": "2026-12-18T12:30:00+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "78a3cb05d4492019",
+  "firma": "Revyl",
+  "firma_key": "revyl",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Revyl sichert sich 9,5 Millionen US-Dollar zur Verifizierung und Qualitätssicherung der Arbeit von KI-Programmieragenten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der zunehmenden Verbreitung autonomer Coding-Agenten wächst der Bedarf an automatisierten Test- und Verifizierungslösungen. Revyl adressiert diesen Engpass in der Softwareentwicklung, steht aber noch am Anfang der Kommerzialisierung.",
+  "risiken": "Starker Wettbewerb durch etablierte DevOps-Plattformen und große KI-Modellanbieter, die ähnliche Prüfmechanismen direkt integrieren könnten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GTLB",
+   "DDOG",
+   "MSFT",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 9.5,
+  "quelle": "google_news",
+  "titel": "Revyl raises $9.5M to verify AI coding agents' work - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkUwdEFJaXduN196emRhaFpkb3hIZ05ISjRvUElHZThWajZsaXRMT3dFQy1PcHFuXzdxTXNVMGVCSE5JUjk2NzQxRmJ0YW9YbDBCVDJZZVJfWENoMzA4RmlGcG1FalZuZTVSUXJubXg5di16dXQyRHVfc2hkSGd2S216SjVjN0l1ME80?oc=5",
+  "veroeffentlicht": "2026-12-17T09:46:57+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "be1f8cbca07aeb0a",
+  "firma": "Ramp",
+  "firma_key": "ramp",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Ramp sichert sich 3 Milliarden US-Dollar frisches Kapital bei einer Bewertung von 78 Milliarden US-Dollar zum Ausbau seiner KI-Finanztools.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die enorme Finanzierungsrunde bei 78 Milliarden US-Dollar Bewertung zeigt die starke Marktposition von Ramp im Bereich automatisierter Unternehmensfinanzen und KI-gestützter Ausgabensteuerung. Aufgrund der Größe und Reife ist ein Börsengang in den nächsten Jahren sehr wahrscheinlich.",
+  "risiken": "Hohe Bewertung erfordert anhaltend starkes Umsatzwachstum; intensiver Wettbewerb im Fintech- und Unternehmenssoftware-Sektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BILL",
+   "INTU",
+   "SQ",
+   "ADYEN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 78.0,
+  "finanzierung_mio_usd": 3000.0,
+  "quelle": "google_news",
+  "titel": "Ramp Secures $3B at a $78B Valuation to Expand Its AI Tools - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmJFeHFHU3Bqa1JHLUtCZllBV2hJTUdjR21lUjVFRkxXRGZBQlFPN0tZMVczWE5Rc2pjS1lqYmNEOUhsdVl0SUFOdUdJX3RfWWJ1MTFNLUk5T3cwSGlhVTNVbTRoOHZnZW9walhlaVVZZ0RjY0NZTVFtSWpURUhDdWVFTEZTQkZ1MlBac2pIZmJFQmdhMEpGTFU0UQ?oc=5",
+  "veroeffentlicht": "2026-12-18T07:11:24+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e3f47edadcf0db52",
+  "firma": "Valkai",
+  "firma_key": "valkai",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Anwender",
+  "zusammenfassung": "Das KI-Startup für Wirkstoffforschung Valkai erreicht mit Unterstützung von Sequoia, Index und a16z eine Bewertung von 1,5 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 9,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Valkai kombiniert KI mit der Medikamentenentwicklung und wird von drei der renommiertesten Wagniskapitalgeber weltweit unterstützt. Das Erreichen des Unicorn-Status unterstreicht das hohe Investorenvertrauen in KI-gestützte Biotechnologie.",
+  "risiken": "Lange regulatorische Zulassungszeiten und hohe klinische Ausfallraten in der Pharmabranche können die Monetarisierung verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RXRX",
+   "SDGR",
+   "ABCL",
+   "EXAI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0hHcnBTcGswc1BZYWhUNjFoVkg3bGhiakgycG9neUhxZDFtRkJpVDNVQWk0TUxBS0s2cTZVZlZldUYyUmhLejE5Wjlna1M3Nlo2dVBjYlBhazQ5QXVCM0hrV1pPVVlFRHFNS0IwZ1I4MVlacm1zOTJtdEJUb0hsREJqMFNDN3FSLTFtQjVtOUlNV1dtTDJZd1RRUFlxMnh6cDhleFNpa1dFcUZnNzcyU3BzVHBUSzU3RGpFVTEzc1FpaFFFVUdQVVl0dnRxVGs?oc=5",
+  "veroeffentlicht": "2026-12-17T10:05:17+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "39308ce9464c835c",
+  "firma": "World Mechanics",
+  "firma_key": "world mechanics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "a16z führt eine Pre-Seed-Runde über 30 Millionen US-Dollar bei World Mechanics an, um Erklärbarkeit und Interpretierbarkeit in physische KI zu bringen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine außergewöhnlich große Pre-Seed-Runde über 30 Millionen US-Dollar unter Führung von a16z signalisiert hohe Erwartungen an das Team und die Relevanz von Sicherheit und Nachvollziehbarkeit bei Robotik- und physischen KI-Systemen.",
+  "risiken": "Sehr frühes Stadium ohne etabliertes Geschäftsmodell; technologische Machbarkeit im großindustriellen Einsatz muss erst bewiesen werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "PLTR",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 30.0,
+  "quelle": "google_news",
+  "titel": "a16z Leads $30M Pre-Seed in World Mechanics to Bring Interpretability to Physical AI - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQVVlS1d2d1I4YUxUd1U5NDFjcTJtTUh2YkFIY0dQbkhGS1Z2QjkxYmd6MzVJR3FjZkVRdldXLTJsbzBRSzJSWjRlOUpyVTlNcFJqVk5lVDdHUWluMWZuNXVxVXEzVVpDQkVpNzhoVGVvejhWSGlKOS1WeFhfcjM5OHJ5bHZiLURRZklOWEhrMDZlaC1OSlpWTFpZdzVJTkVEeHNOd1NVclUzTHNOSFBVa2RiRWpnR1ItaTd1NGdR?oc=5",
+  "veroeffentlicht": "2026-12-17T09:50:19+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4596c51e48ec5b52",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Kara sammelt 8,2 Millionen US-Dollar für die Entwicklung diamantbasierter Kühlchips für KI-Hardware und Halbleiter ein.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Wärmemanagement ist einer der größten Engpässe bei leistungsstarken KI-Chips und Rechenzentren. Diamant als Halbleiter- und Kühlmaterial bietet überlegene Wärmeleitfähigkeit, was Kara zu einem potenziell wichtigen Infrastruktur-Zulieferer macht.",
+  "risiken": "Hohe Herstellungskosten und komplexe Skalierung von synthetischem Diamant in der Halbleiterfertigung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "VRT",
+   "AVGO",
+   "AMAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "Kara raises $8.2 million for diamond-based AI cooling chips - NewsBytes",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckRyQ2ZJdFJCRTZyVVo2MktDeU5YZkJqb2NTQ2pfUC1YVHdXeEdCREIzY1NfMzBSYXdBcWctNkozRnV5ODAwbmVFZEZ4bHh1bzdLREk3bWpzTjVmb29ySFFWY3NLUUhxWGF0R3ppelVTcmNBTEVZT3QyVnEwNmFSLXRsaDhWeFJOeEk1WnR1NXNSek9PMUN4Z21jcU1CNTRwQm41RWI0OUo?oc=5",
+  "veroeffentlicht": "2026-12-17T16:06:30+00:00",
+  "bewertet_am": "2026-12-18T19:13:32+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
