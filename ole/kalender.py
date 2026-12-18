@@ -245,25 +245,36 @@ def load_manual(path: Path = MANUELL) -> dict:
             "ausgeblendet": data.get("ausgeblendet") or []}
 
 
-def manual_events(data: dict) -> list[dict]:
-    """Einträge aus manuell.yaml -> Events. Uhrzeiten in der angegebenen Zeitzone (Standard: Washington)."""
+def manual_event(t: dict) -> dict:
+    """Ein Eintrag aus manuell.yaml -> Event. Wirft bei ungültigem Datum, Uhrzeit, Kategorie oder Status."""
+    tz = t.get("zeitzone") or "America/New_York"
+    start = to_utc(str(t["datum"]), t.get("uhrzeit"), tz)
+    end = to_utc(str(t.get("ende_datum") or t["datum"]), t.get("ende_uhrzeit"), tz) if t.get("ende_uhrzeit") or t.get("ende_datum") else ""
+    affected = [{"ticker": a.get("ticker", ""), "firma_key": a.get("firma_key", ""), "name": a.get("name", ""),
+                 "score": int(a.get("score", 100)), "relevance_reason": a.get("grund", "manuell zugeordnet")}
+                for a in t.get("betroffen") or []]
+    quellen = t.get("quellen") or []
+    ev = event("manuell", t["titel"], start, end=end, category=t.get("kategorie", "corporate"), subtype=t.get("art", ""),
+               body=t.get("gremium", ""), jurisdiction=t.get("land", ""), status=t.get("status", "confirmed"),
+               description=t.get("beschreibung", ""), actors=t.get("akteure"), affected=affected,
+               importance=t.get("wichtigkeit", 2), source_url=(quellen[0] if quellen else ""), outcome=t.get("ergebnis", ""),
+               notes=t.get("notiz", ""), key=f"manuell|{t['id']}")
+    ev["sources"] = [{"source": "manuell", "url": u} for u in quellen] or ev["sources"]
+    ev["manuell_id"] = t["id"]
+    return ev
+
+
+def manual_events(data: dict, errors: list | None = None) -> list[dict]:
+    """Alle Einträge aus manuell.yaml. Ein kaputter Eintrag wird übersprungen (Fehler in errors), damit ein Tippfehler
+    nicht den ganzen Kalender anhält."""
     out = []
     for t in data.get("termine") or []:
-        tz = t.get("zeitzone") or "America/New_York"
-        start = to_utc(str(t["datum"]), t.get("uhrzeit"), tz)
-        end = to_utc(str(t.get("ende_datum") or t["datum"]), t.get("ende_uhrzeit"), tz) if t.get("ende_uhrzeit") or t.get("ende_datum") else ""
-        affected = [{"ticker": a.get("ticker", ""), "firma_key": a.get("firma_key", ""), "name": a.get("name", ""),
-                     "score": int(a.get("score", 100)), "relevance_reason": a.get("grund", "manuell zugeordnet")}
-                    for a in t.get("betroffen") or []]
-        quellen = t.get("quellen") or []
-        ev = event("manuell", t["titel"], start, end=end, category=t.get("kategorie", "corporate"), subtype=t.get("art", ""),
-                   body=t.get("gremium", ""), jurisdiction=t.get("land", ""), status=t.get("status", "confirmed"),
-                   description=t.get("beschreibung", ""), actors=t.get("akteure"), affected=affected,
-                   importance=t.get("wichtigkeit", 2), source_url=(quellen[0] if quellen else ""), outcome=t.get("ergebnis", ""),
-                   notes=t.get("notiz", ""), key=f"manuell|{t['id']}")
-        ev["sources"] = [{"source": "manuell", "url": u} for u in quellen] or ev["sources"]
-        ev["manuell_id"] = t["id"]
-        out.append(ev)
+        try:
+            out.append(manual_event(t))
+        except Exception as exc:  # noqa: BLE001
+            if errors is None:
+                raise
+            errors.append(f"{t.get('id', '?')}: {str(exc)[:120]}")
     return out
 
 
@@ -321,7 +332,10 @@ def update(store, cfg: dict, now: datetime, fetchers: dict | None = None, manual
             states[name] = {**st, "ok": False, "inaktiv": False, "fehler": clean_error(exc)[:200]}  # ohne Zeitstempel: nächster Lauf versucht es erneut
 
     # Manuelle Einträge jeden Lauf (sie haben Vorrang), gelöschte manuelle Einträge verschwinden wieder.
-    own = manual_events(manual)
+    bad: list = []
+    own = manual_events(manual, bad)
+    states["manuell"] = {"ok": not bad, "inaktiv": False, "fehler": "; ".join(bad)[:300], "anzahl": len(own),
+                         "abgerufen_am": now.isoformat(timespec="seconds")}
     keep = {e["manuell_id"] for e in own}
     for k in [k for k, e in events.items() if e.get("manuell_id") and e["manuell_id"] not in keep]:
         del events[k]

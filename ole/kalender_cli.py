@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone
 
 import yaml
 
-from .kalender import CATEGORIES, MANUELL, ROOT, STATUS, load_manual, moment
+from .kalender import CATEGORIES, MANUELL, ROOT, STATUS, load_manual, manual_event, moment
 
 HEADER = (MANUELL.read_text(encoding="utf-8").split("termine:")[0] if MANUELL.exists() else "")
 FIELDS = ["titel", "datum", "uhrzeit", "zeitzone", "ende_uhrzeit", "kategorie", "art", "gremium", "land", "beschreibung",
@@ -30,6 +30,14 @@ FIELDS = ["titel", "datum", "uhrzeit", "zeitzone", "ende_uhrzeit", "kategorie", 
 def save(data: dict) -> None:
     MANUELL.parent.mkdir(exist_ok=True)
     MANUELL.write_text(HEADER + yaml.safe_dump(data, allow_unicode=True, sort_keys=False, width=140), encoding="utf-8")
+
+
+def check(ap, entry: dict) -> None:
+    """Datum, Uhrzeit, Kategorie und Status vor dem Speichern prüfen (sonst bliebe der Eintrag bei jedem Lauf hängen)."""
+    try:
+        manual_event(entry)
+    except Exception as exc:  # noqa: BLE001
+        ap.error(f"ungültiger Termin: {exc} (Datum JJJJ-MM-TT, Uhrzeit HH:MM)")
 
 
 def events() -> list[dict]:
@@ -75,6 +83,7 @@ def main(argv=None) -> int:
         entry = {"id": tid, **entry, "quellen": a.quelle, "akteure": a.akteur}
         if a.ticker:
             entry["betroffen"] = [{"ticker": a.ticker.upper(), "score": 100, "grund": f"{a.ticker.upper()} – {a.grund}"}]
+        check(ap, entry)
         data["termine"].append(entry)
         save(data)
         print(f"angelegt: {tid}")
@@ -95,11 +104,13 @@ def main(argv=None) -> int:
         if a.id not in own:
             ap.error("Status ändern geht nur für manuelle Termine; andere: als manuellen Termin anlegen oder ausblenden")
         own[a.id]["status"] = a.wert
+        check(ap, own[a.id])
     elif a.befehl == "aendern":
         if a.id not in own:
             ap.error(f"kein manueller Termin mit ID {a.id}")
         own[a.id].update({f: getattr(a, f) for f in FIELDS if getattr(a, f) is not None})
         own[a.id]["quellen"] = own[a.id].get("quellen", []) + a.quelle
+        check(ap, own[a.id])
     save(data)
     print(f"{a.befehl}: {a.id} (wirkt beim nächsten Lauf)")
     return 0

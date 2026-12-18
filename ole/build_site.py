@@ -226,9 +226,8 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         # Alte Firmenschlüssel -> neue (nach dem Zusammenführen von Namen), damit die Merkliste erhalten bleibt
         "zuordnung": register.get("zuordnung", {}),
         "ticker_namen": register.get("ticker_namen", {}),
-        # SEC-Pflichtmeldungen je Firma und Termin-Kalender (ohne KI)
+        # SEC-Pflichtmeldungen je Firma (ohne KI)
         "sec_ereignisse": {k: v.get("ereignisse", []) for k, v in load("ereignisse.json", {}).items()},
-        "termine": load("termine.json", {}).get("eintraege", []),
         # Ereigniskalender: Termine mit betroffenen Firmen, Score und Begründung; Zustand der Quellen; Erinnerungen
         "kalender": [{k: v for k, v in e.items() if k not in ("dedupe_key", "keys", "key", "serie", "fenster_tage")}
                      for e in kalender.get("events", [])],

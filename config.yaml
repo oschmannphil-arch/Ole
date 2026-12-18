@@ -299,15 +299,10 @@ kurse:
   max_abrufe: 15      # höchstens so viele Kürzel pro Lauf
   tage: 365           # so viel Verlauf im Chart
 
-# Termin-Kalender: Börsengänge, Ende der Haltefrist, Quartalszahlen, Behördenfristen (ohne KI-Anfragen).
+# Termin-Kalender: Börsengänge, Ende der Haltefrist, Behördenfristen (ohne KI-Anfragen). Quartalszahlen: kalender (unten).
 termine:
   enabled: true
   lockup_tage: 180                 # übliche Haltefrist nach dem Börsengang (geschätzt)
-  quartalszahlen: true             # Termine für Quartalszahlen von Yahoo Finance
-  quartalszahlen_alle_stunden: 24
-  min_score: 60
-  max_firmen: 40
-  max_abrufe: 15                   # höchstens so viele Yahoo-Abfragen pro Lauf
   horizont_tage: 550               # so weit in die Zukunft
 
 # Kostenlose Prüfquellen gegen veraltete IPO-Status (kein Schlüssel, keine KI-Anfragen).

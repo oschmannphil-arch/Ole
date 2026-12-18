@@ -233,7 +233,7 @@ ole/entities.py    Firmen unter verschiedenen Namen zusammenführen
 ole/listing.py     SEC-Tickerliste und Nasdaq-IPO-Kalender (kostenlos, ohne Schlüssel)
 ole/gov.py         Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
-ole/agenda.py      Termin-Kalender (Börsengänge, Lock-up, Quartalszahlen, Behördenfristen) – Quelle für den Ereigniskalender
+ole/agenda.py      Börsengänge, Lock-up, Behördenfristen – Quelle für den Ereigniskalender
 ole/kalender.py    Ereigniskalender: Event-Modell, Zusammenführen, Änderungsprotokoll, ein Lauf
 ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, NBS, SEC, News)
 ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring

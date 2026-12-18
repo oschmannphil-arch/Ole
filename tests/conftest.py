@@ -12,7 +12,7 @@ def _no_network_listings(monkeypatch):
     monkeypatch.setattr(main, "update_quotes", lambda store, cfg, now: quotes.update(
         store, cfg, now, fetchers=[_offline], sleep=lambda s: None))
     monkeypatch.setattr(main, "build_agenda", lambda store, cfg, listings, now, results: agenda.build(
-        store, cfg, listings, now, results, earnings=lambda t: ""))
+        store, cfg, listings, now, results))
     monkeypatch.setattr(main, "update_kalender", lambda store, cfg, now: kalender.update(
         store, cfg, now, fetchers={}, manual={"termine": []}, profiles={}))
 

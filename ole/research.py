@@ -136,6 +136,14 @@ def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict 
     }
 
 
+def kalender_termine(store, key: str, now: datetime) -> list[dict]:
+    """Kommende Termine dieser Firma aus dem Ereigniskalender (Quartalszahlen, Börsengang, Anhörungen ...), als Kontext."""
+    today = now.strftime("%Y-%m-%d")
+    events = ((getattr(store, "kalender", None) or {}).get("events")) or []
+    return [{"datum": e["start"][:10], "art": e["category"], "titel": e["title"], "geschaetzt": e["status"] == "tentative"}
+            for e in events if e["start"][:10] >= today and any(a.get("firma_key") == key for a in e.get("affected") or [])]
+
+
 def _store_analysis(store, key: str, rows: list[dict], analysis: dict, own: str | None, report: dict,
                     news: list[dict], analyzer, now: datetime) -> None:
     latest = rows[-1]
@@ -187,7 +195,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             news = news_fetcher(rows[-1]["firma"], own)
         except Exception as exc:  # noqa: BLE001
             news, report["fehler"]["news"] = [], str(exc)[:120]
-        termine = [t for t in ((getattr(store, "agenda", None) or {}).get("eintraege") or []) if t.get("firma_key") == key]
+        termine = kalender_termine(store, key, now)
         jobs.append((key, rows, own, report, news, build_context(rows, report, news, firms.get(key),
                                                                  (getattr(store, "events", None) or {}).get(key), termine)))
 

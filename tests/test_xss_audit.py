@@ -51,14 +51,6 @@ def _add_sample_agenda(path: Path):
     data = json.loads(path.read_text(encoding="utf-8"))
     keys = [f["key"] for f in data.get("firmen", [])][:3] or ["x"]
     soon = lambda d: (date.today() + timedelta(days=d)).isoformat()  # noqa: E731
-    data["termine"] = [
-        {"datum": soon(3), "art": "Börsengang", "titel": "Erster Handelstag erwartet", "quelle": "Nasdaq-IPO-Kalender",
-         "firma_key": keys[0], "firma": "Firma A", "url": "https://www.nasdaq.com/x", "geschaetzt": False},
-        {"datum": soon(40), "art": "Lock-up-Ende", "titel": "Haltefrist endet", "quelle": "berechnet", "firma_key": keys[-1],
-         "firma": "Firma B", "url": "", "geschaetzt": True},
-        {"datum": soon(10), "art": "Behördenfrist", "unterart": "Kommentarfrist", "titel": "Kommentarfrist: Regel",
-         "quelle": "Federal Register", "firma_key": "", "firma": "NRC", "url": "https://www.federalregister.gov/d/1",
-         "dokument": "2026-1", "geschaetzt": False}]
     now = datetime.now(timezone.utc)
     iso = lambda h: (now + timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")  # noqa: E731
     aff = [{"ticker": "ABC", "firma_key": keys[0], "name": "Firma A", "score": 95, "relevance_reason": "ABC – direkt genannt", "zusatz": "x"},

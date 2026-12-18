@@ -223,7 +223,9 @@ BILL_PATH = {"HR": "house-bill", "S": "senate-bill", "HRES": "house-resolution",
 
 def profile_terms(profiles: dict) -> re.Pattern | None:
     """Alle Firmennamen und Branchenbegriffe der Profile als ein Suchmuster (ganze Wörter)."""
-    words = {w for p in profiles.values() for w in [*p.get("namen", []), *(x["wort"] for x in p.get("stichwoerter", []))] if len(w) >= 3}
+    # Namen nur aus ausführlichen Profilen: automatische Namen sind oft Alltagswörter ("Conduct" trifft "to conduct a study")
+    words = {w for p in profiles.values() for w in [*(p.get("namen", []) if p.get("detailliert", True) else []),
+                                                     *(x["wort"] for x in p.get("stichwoerter", []))] if len(w) >= 3}
     return re.compile(r"(?<![\w])(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?![\w])", re.I) if words else None
 
 

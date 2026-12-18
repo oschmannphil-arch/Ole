@@ -148,22 +148,19 @@ def test_agenda_collects_ipo_lockup_earnings_and_deadlines(tmp_path):
     fr = SimpleNamespace(extra={"termine": [{"datum": "2027-01-15", "art": "Behördenfrist", "unterart": "Kommentarfrist",
                                              "titel": "Kommentarfrist: X", "firma": "NRC", "quelle": "Federal Register",
                                              "url": "https://x", "dokument": "2026-123", "geschaetzt": False}]})
-    asked = []
-    earnings = lambda t: asked.append(t) or {"ANT": "2027-02-20", "ALT": "2026-12-01"}[t]  # noqa: E731
     cfg = {"termine": {"min_score": 60}, "sources": {"edgar": {"form_d_keywords": ["quantum"]}}}
-    out = agenda.build(st, cfg, listings, NOW, [fr], earnings=earnings)
+    out = agenda.build(st, cfg, listings, NOW, [fr])
     got = [(e["datum"], e["art"], e["firma"]) for e in st.agenda["eintraege"]]
     assert ("2026-12-15", "Börsengang", "Quantum Leap Inc") in got
     assert not any(e[2] == "Boring Bank Corp" for e in got)  # ohne Themenbezug
     assert ("2027-06-30", "Börsengang", "Plan AI") in got
     assert ("2027-05-18", "Lock-up-Ende", "Anthropic") in got   # 19.11.2026 + 180 Tage
-    assert ("2027-02-20", "Quartalszahlen", "Anthropic") in got
     assert not any(e[2] == "Alt" for e in got)                # Termin vorbei, alte Haltefrist
     assert ("2027-01-15", "Behördenfrist", "NRC") in got
-    assert out["ok"] and sorted(asked) == ["ALT", "ANT"]
-    # Quartalszahlen werden nur einmal am Tag abgefragt, Behördenfristen bleiben ohne neue Quelle erhalten
-    agenda.build(st, cfg, listings, NOW.replace(hour=15), [], earnings=earnings)
-    assert sorted(asked) == ["ALT", "ANT"] and any(e["art"] == "Behördenfrist" for e in st.agenda["eintraege"])
+    assert out["ok"]
+    # Behördenfristen bleiben ohne neue Quelle erhalten (Quartalszahlen kommen aus dem Ereigniskalender)
+    agenda.build(st, cfg, listings, NOW.replace(hour=15), [])
+    assert any(e["art"] == "Behördenfrist" for e in st.agenda["eintraege"])
 
 
 def test_run_writes_events_and_agenda_files(tmp_path):

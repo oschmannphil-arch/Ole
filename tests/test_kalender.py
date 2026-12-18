@@ -438,3 +438,26 @@ def test_errors_never_store_keys_or_emails():
     out = kalender.update(store, CFG, NOW, fetchers={"fred": (24, lambda *a: (_ for _ in ()).throw(err))}, manual={"termine": []}, profiles={})
     text = store.kalender["quellen"]["fred"]["fehler"] + out["fehler"]
     assert "GEHEIM123" not in text and "example.com" not in text and "api_key=***" in text
+
+
+def test_bad_manual_entry_is_skipped_and_cli_rejects_it(tmp_path, monkeypatch):
+    import pytest
+    from ole import kalender_cli
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    manual = {"termine": [{"id": "kaputt", "titel": "T", "datum": "2027-3-2", "kategorie": "corporate"},
+                          {"id": "gut", "titel": "U", "datum": "2027-03-02", "kategorie": "corporate"}]}
+    kalender.update(store, CFG, NOW, fetchers={}, manual=manual, profiles={})
+    assert [e["manuell_id"] for e in store.kalender["events"]] == ["gut"]
+    assert not store.kalender["quellen"]["manuell"]["ok"] and "kaputt" in store.kalender["quellen"]["manuell"]["fehler"]
+    monkeypatch.setattr(kalender_cli, "MANUELL", tmp_path / "m.yaml")
+    with pytest.raises(SystemExit):
+        kalender_cli.main(["neu", "--titel", "X", "--datum", "2027-3-2", "--kategorie", "corporate"])
+    with pytest.raises(SystemExit):
+        kalender_cli.main(["neu", "--titel", "X", "--datum", "2027-03-02", "--uhrzeit", "9 Uhr", "--kategorie", "corporate"])
+    assert not (tmp_path / "m.yaml").exists()
+
+
+def test_profile_terms_ignore_auto_profile_names():
+    r = kq.profile_terms({"conduct": {"namen": ["Conduct"], "detailliert": False, "stichwoerter": [{"wort": "reactor", "sektor": "Energie"}]},
+                          "NVDA": {"namen": ["NVIDIA"], "detailliert": True, "stichwoerter": []}})
+    assert not r.search("A bill to conduct a study") and r.search("new reactor rules") and r.search("Nvidia export")
