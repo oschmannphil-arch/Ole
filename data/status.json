@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T04:29:56+00:00",
- "ende": "2026-12-18T04:32:02+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 17,
- "uebersprungen": 5,
- "verarbeitet": 17,
+ "letzter_lauf": "2026-12-18T05:29:48+00:00",
+ "ende": "2026-12-18T05:33:16+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 0,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
  "offen": 0,
- "neue_bewertungen": 4,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-17",
   "anfragen": {
@@ -45,7 +41,7 @@
    "radiant",
    "supermicro"
   ],
-  "aelteste_analyse_stunden": 33.0,
+  "aelteste_analyse_stunden": 34.0,
   "analysen_veraltet": [
    "amca",
    "amd",
@@ -113,13 +109,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 12,
   "kuerzel": 17
  },
  "termine": {
@@ -150,9 +146,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 359,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -163,7 +159,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 34,
    "fehler": ""
   },
   {
