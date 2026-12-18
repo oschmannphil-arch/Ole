@@ -888,7 +888,7 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     on = lambda name: (q.get(name) or {}).get("aktiv", True)  # noqa: E731
     congress_key = env.get("CONGRESS_API_KEY") or env.get("DATA_GOV_API_KEY") or ""
     fred_key = env.get("FRED_API_KEY") or ""
-    ua = env.get("SEC_USER_AGENT") or DEFAULT_SEC_UA
+    ua = " ".join((env.get("SEC_USER_AGENT") or DEFAULT_SEC_UA).split())  # Zeilenumbrüche aus der Repo-Variable entfernen
     agenda = getattr(store, "agenda", None) or {}
     out = {}
 

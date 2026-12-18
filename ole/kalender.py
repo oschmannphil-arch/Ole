@@ -310,8 +310,7 @@ def update(store, cfg: dict, now: datetime, fetchers: dict | None = None, manual
                             "abgerufen_am": now.isoformat(timespec="seconds")}
         except Exception as exc:  # noqa: BLE001 – eine kaputte Quelle stoppt nichts
             errors.append(f"{name}: {str(exc)[:120]}")
-            states[name] = {**st, "ok": False, "inaktiv": False, "fehler": str(exc)[:200],
-                            "abgerufen_am": now.isoformat(timespec="seconds")}
+            states[name] = {**st, "ok": False, "inaktiv": False, "fehler": str(exc)[:200]}  # ohne Zeitstempel: nächster Lauf versucht es erneut
 
     # Manuelle Einträge jeden Lauf (sie haben Vorrang), gelöschte manuelle Einträge verschwinden wieder.
     own = manual_events(manual)

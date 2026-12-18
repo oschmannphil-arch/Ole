@@ -405,3 +405,21 @@ def test_policy_news_needs_decision_word_and_profile_term():
     assert set(by) == {"u1", "u2"}
     assert by["u1"]["status"] == "done" and by["u1"]["start"] == "2026-12-17"
     assert by["u2"]["status"] == "tentative" and by["u2"]["start"] == "2027-01-15"
+
+
+def test_failed_source_retries_next_run_and_user_agent_is_cleaned():
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    calls = []
+    kalender.update(store, CFG, NOW, fetchers={"x": (24, lambda *a: calls.append(1) or 1 / 0)}, manual={"termine": []}, profiles={})
+    kalender.update(store, CFG, NOW.replace(hour=13), fetchers={"x": (24, lambda *a: calls.append(1) or [])}, manual={"termine": []}, profiles={})
+    assert len(calls) == 2 and store.kalender["quellen"]["x"]["ok"]
+    seen = {}
+    fetchers = kq.default_fetchers(CFG, {"SEC_USER_AGENT": "Ole-Monitor \n x@example.com"}, SimpleNamespace(agenda={}, companies={}), {})
+    import ole.kalender_quellen as m
+    orig = m.fetch_bls
+    m.fetch_bls = lambda cfg, now, ua, **k: seen.setdefault("ua", ua) and []
+    try:
+        fetchers["bls"][1](NOW, {}, {})
+    finally:
+        m.fetch_bls = orig
+    assert seen["ua"] == "Ole-Monitor x@example.com"
