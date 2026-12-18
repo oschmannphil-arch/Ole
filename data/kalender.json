@@ -44,9 +44,24 @@
   "ARM": "2026-12-18T14:17:05+00:00",
   "UMC": "2026-12-18T14:17:05+00:00",
   "005930.KS": "2026-12-18T14:17:05+00:00",
-  "2449.TW": "2026-12-18T14:17:05+00:00"
+  "2449.TW": "2026-12-18T14:17:05+00:00",
+  "AMZN": "2026-12-18T14:29:48+00:00",
+  "GOOGL": "2026-12-18T14:29:48+00:00",
+  "MSFT": "2026-12-18T14:29:48+00:00",
+  "MU": "2026-12-18T14:29:48+00:00",
+  "QCOM": "2026-12-18T14:29:48+00:00",
+  "MBLY": "2026-12-18T14:29:48+00:00",
+  "IONQ": "2026-12-18T14:29:48+00:00",
+  "RGTI": "2026-12-18T14:29:48+00:00",
+  "QBTS": "2026-12-18T14:29:48+00:00",
+  "QUBT": "2026-12-18T14:29:48+00:00",
+  "000660.KS": "2026-12-18T14:29:48+00:00",
+  "2317.TW": "2026-12-18T14:29:48+00:00",
+  "3231.TW": "2026-12-18T14:29:48+00:00",
+  "FN": "2026-12-18T14:29:48+00:00",
+  "034020.KS": "2026-12-18T14:29:48+00:00"
  },
- "aktualisiert": "2026-12-18T14:17:05+00:00",
+ "aktualisiert": "2026-12-18T14:29:48+00:00",
  "events": [
   {
    "id": "401cf8b25be2",
@@ -2727,6 +2742,69 @@
    ]
   },
   {
+   "id": "fb5a96544ab5",
+   "dedupe_key": "yahoo||2026-09-30|quartalszahlen mu",
+   "key": "earnings|MU|2026-09-30",
+   "serie": "earnings|MU",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MU",
+   "description": "",
+   "start": "2026-09-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Micron (MU)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Zulieferer (Speicher): Micron (MU)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MU"
+    }
+   ],
+   "outcome": "EPS 33,42 $ (Konsens 31,82 $, Überraschung +5,03 %) · Umsatz 54,23 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "MU",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 31.82,
+    "eps_ist": 33.42,
+    "ueberraschung": 5.03,
+    "umsatz_ist": 54229000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MU|2026-09-30"
+   ]
+  },
+  {
    "id": "6e2685497549",
    "dedupe_key": "house|house committee ways means|2026-10-06|one big beautiful bill delivering small business manufacturing working families",
    "key": "house|119575",
@@ -2766,6 +2844,47 @@
    "aenderungen": [],
    "keys": [
     "house|119575"
+   ]
+  },
+  {
+   "id": "3e4e7e430cd1",
+   "dedupe_key": "yahoo||2026-10-14|ex dividende mu mu",
+   "key": "exdiv|MU|2026-10-14",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende MU (MU)",
+   "description": "",
+   "start": "2026-10-14",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MU"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MU"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|MU|2026-10-14"
    ]
   },
   {
@@ -3005,6 +3124,61 @@
    ]
   },
   {
+   "id": "fd577037984f",
+   "dedupe_key": "yahoo||2026-10-27|quartalszahlen 000660 ks",
+   "key": "earnings|000660.KS|2026-10-27",
+   "serie": "earnings|000660.KS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 000660.KS",
+   "description": "",
+   "start": "2026-10-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Zulieferer (Speicher): SK Hynix (000660.KS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/000660.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/000660.KS"
+    }
+   ],
+   "outcome": "EPS 54.454,00 $ (Konsens 86.216,03 $, Überraschung -36,84 %) · Umsatz 104.615,48 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "000660.KS",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 86216.03,
+    "eps_ist": 54454.0,
+    "ueberraschung": -36.84,
+    "umsatz_ist": 104615483000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|000660.KS|2026-10-27"
+   ]
+  },
+  {
    "id": "d4710cfc97e4",
    "dedupe_key": "yahoo||2026-10-28|quartalszahlen 005930 ks",
    "key": "earnings|005930.KS|2026-10-28",
@@ -3203,6 +3377,148 @@
    ]
   },
   {
+   "id": "d0dab4882727",
+   "dedupe_key": "yahoo||2026-10-28|quartalszahlen googl",
+   "key": "earnings|GOOGL|2026-10-28",
+   "serie": "earnings|GOOGL",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen GOOGL",
+   "description": "",
+   "start": "2026-10-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Cloud-Partner und Investor: Google (GCP) (GOOGL)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 40,
+     "relevance_reason": "FRVO – Kunde (Geothermal Framework Agreement, März 2026): Google (GOOGL)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Alphabet (GOOGL)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GOOGL",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GOOGL"
+    }
+   ],
+   "outcome": "EPS 2,12 $ (Konsens 3,01 $, Überraschung -29,54 %) · Umsatz 127,58 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "GOOGL",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 3.01,
+    "eps_ist": 2.12,
+    "ueberraschung": -29.54,
+    "umsatz_ist": 127577000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|GOOGL|2026-10-28"
+   ]
+  },
+  {
+   "id": "ee6246a0324d",
+   "dedupe_key": "yahoo||2026-10-28|quartalszahlen msft",
+   "key": "earnings|MSFT|2026-10-28",
+   "serie": "earnings|MSFT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MSFT",
+   "description": "",
+   "start": "2026-10-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Cloud-Partner und Investor: Microsoft (Azure) (MSFT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Kunde (67 % Umsatz 2025): Microsoft (MSFT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Microsoft (MSFT)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MSFT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MSFT"
+    }
+   ],
+   "outcome": "EPS 4,89 $ (Konsens 4,72 $, Überraschung +3,59 %) · Umsatz 92,28 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "MSFT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 4.72,
+    "eps_ist": 4.89,
+    "ueberraschung": 3.59,
+    "umsatz_ist": 92279000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MSFT|2026-10-28"
+   ]
+  },
+  {
    "id": "440a34cee655",
    "dedupe_key": "yahoo||2026-10-28|quartalszahlen vrt",
    "key": "earnings|VRT|2026-10-28",
@@ -3322,6 +3638,77 @@
    ]
   },
   {
+   "id": "15a613f3ea44",
+   "dedupe_key": "yahoo||2026-10-29|quartalszahlen amzn",
+   "key": "earnings|AMZN|2026-10-29",
+   "serie": "earnings|AMZN",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen AMZN",
+   "description": "",
+   "start": "2026-10-29",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Cloud-Partner (Vertrieb von Claude): Amazon (AWS) (AMZN)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Amazon (AMZN)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Kunde (mit Energy Northwest): Amazon (AMZN)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/AMZN",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/AMZN"
+    }
+   ],
+   "outcome": "EPS 1,89 $ (Konsens 1,96 $, Überraschung -3,47 %) · Umsatz 201,94 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "AMZN",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 1.96,
+    "eps_ist": 1.89,
+    "ueberraschung": -3.47,
+    "umsatz_ist": 201944000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|AMZN|2026-10-29"
+   ]
+  },
+  {
    "id": "44773d9f57d3",
    "dedupe_key": "yahoo||2026-10-29|quartalszahlen intel intc",
    "key": "earnings|INTC|2026-10-29",
@@ -3421,6 +3808,116 @@
    "aenderungen": [],
    "keys": [
     "earnings|INTC|2026-10-29"
+   ]
+  },
+  {
+   "id": "4673e669dc8d",
+   "dedupe_key": "yahoo||2026-10-29|quartalszahlen mbly",
+   "key": "earnings|MBLY|2026-10-29",
+   "serie": "earnings|MBLY",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MBLY",
+   "description": "",
+   "start": "2026-10-29",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 40,
+     "relevance_reason": "INTC – Tochter (Mehrheit): Mobileye (MBLY)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MBLY",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MBLY"
+    }
+   ],
+   "outcome": "EPS 0,11 $ (Konsens 0,10 $, Überraschung +8,82 %) · Umsatz 0,49 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "MBLY",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.1,
+    "eps_ist": 0.11,
+    "ueberraschung": 8.82,
+    "umsatz_ist": 492000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MBLY|2026-10-29"
+   ]
+  },
+  {
+   "id": "3db3aa77992f",
+   "dedupe_key": "yahoo||2026-11-02|quartalszahlen fn",
+   "key": "earnings|FN|2026-11-02",
+   "serie": "earnings|FN",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen FN",
+   "description": "",
+   "start": "2026-11-02",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Auftragsfertiger: Fabrinet (FN)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/FN",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/FN"
+    }
+   ],
+   "outcome": "EPS 4,34 $ (Konsens 4,20 $, Überraschung +3,41 %) · Umsatz 1,47 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "FN",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 4.2,
+    "eps_ist": 4.34,
+    "ueberraschung": 3.41,
+    "umsatz_ist": 1474459000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|FN|2026-11-02"
    ]
   },
   {
@@ -3959,6 +4456,124 @@
    ]
   },
   {
+   "id": "70d8c6de439c",
+   "dedupe_key": "yahoo||2026-11-04|quartalszahlen qcom",
+   "key": "earnings|QCOM|2026-11-04",
+   "serie": "earnings|QCOM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QCOM",
+   "description": "",
+   "start": "2026-11-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 40,
+     "relevance_reason": "INTC – Wettbewerber: Qualcomm (QCOM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Wettbewerber: Qualcomm (QCOM)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QCOM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QCOM"
+    }
+   ],
+   "outcome": "EPS 2,17 $ (Konsens 2,16 $, Überraschung +0,48 %) · Umsatz 10,32 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "QCOM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 2.16,
+    "eps_ist": 2.17,
+    "ueberraschung": 0.48,
+    "umsatz_ist": 10322000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QCOM|2026-11-04"
+   ]
+  },
+  {
+   "id": "68dc5601f026",
+   "dedupe_key": "yahoo||2026-11-05|quartalszahlen ionq",
+   "key": "earnings|IONQ|2026-11-05",
+   "serie": "earnings|IONQ",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen IONQ",
+   "description": "",
+   "start": "2026-11-05",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Quantencomputing: IONQ (IONQ)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/IONQ",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/IONQ"
+    }
+   ],
+   "outcome": "EPS 1,35 $ (Konsens -0,77 $, Überraschung +274,42 %) · Umsatz 0,17 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "IONQ",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.77,
+    "eps_ist": 1.35,
+    "ueberraschung": 274.42,
+    "umsatz_ist": 173831000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|IONQ|2026-11-05"
+   ]
+  },
+  {
    "id": "819cdcdcfd03",
    "dedupe_key": "yahoo||2026-11-05|quartalszahlen nuscale power smr",
    "key": "earnings|SMR|2026-11-05",
@@ -4390,6 +5005,61 @@
    "aenderungen": [],
    "keys": [
     "earnings|FRVO|2026-11-09"
+   ]
+  },
+  {
+   "id": "ea9cbf9841ec",
+   "dedupe_key": "yahoo||2026-11-09|quartalszahlen qubt",
+   "key": "earnings|QUBT|2026-11-09",
+   "serie": "earnings|QUBT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QUBT",
+   "description": "",
+   "start": "2026-11-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Quantencomputing: QUBT (QUBT)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QUBT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QUBT"
+    }
+   ],
+   "outcome": "EPS -0,06 $ (Konsens -0,06 $, Überraschung -8,00 %) · Umsatz 0,01 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "QUBT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.06,
+    "eps_ist": -0.06,
+    "ueberraschung": -8.0,
+    "umsatz_ist": 9500000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QUBT|2026-11-09"
    ]
   },
   {
@@ -5107,6 +5777,116 @@
    ]
   },
   {
+   "id": "0a0930468ed7",
+   "dedupe_key": "yahoo||2026-11-10|quartalszahlen qbts",
+   "key": "earnings|QBTS|2026-11-10",
+   "serie": "earnings|QBTS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QBTS",
+   "description": "",
+   "start": "2026-11-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Quantencomputing: QBTS (QBTS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QBTS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QBTS"
+    }
+   ],
+   "outcome": "EPS -0,13 $ (Konsens -0,10 $, Überraschung -30,00 %)",
+   "notes": "",
+   "extra": {
+    "ticker": "QBTS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.1,
+    "eps_ist": -0.13,
+    "ueberraschung": -30.0,
+    "umsatz_ist": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QBTS|2026-11-10"
+   ]
+  },
+  {
+   "id": "c878081af085",
+   "dedupe_key": "yahoo||2026-11-10|quartalszahlen rgti",
+   "key": "earnings|RGTI|2026-11-10",
+   "serie": "earnings|RGTI",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen RGTI",
+   "description": "",
+   "start": "2026-11-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 30,
+     "relevance_reason": "LAES – Vergleichsfirma im Sektor Quantencomputing: RGTI (RGTI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/RGTI",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/RGTI"
+    }
+   ],
+   "outcome": "EPS -0,06 $ (Konsens -0,05 $, Überraschung -17,07 %) · Umsatz 0,00 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "RGTI",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.05,
+    "eps_ist": -0.06,
+    "ueberraschung": -17.07,
+    "umsatz_ist": 1411000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|RGTI|2026-11-10"
+   ]
+  },
+  {
    "id": "53e14eeb0bfd",
    "dedupe_key": "congress_bills|us kongress|2026-11-11|hr 10993 solid waste management improvement act referred house committee agriculture",
    "key": "bill|119|HR|10993|2026-11-11",
@@ -5154,6 +5934,61 @@
    "aenderungen": [],
    "keys": [
     "bill|119|HR|10993|2026-11-11"
+   ]
+  },
+  {
+   "id": "34fc52778325",
+   "dedupe_key": "yahoo||2026-11-11|quartalszahlen 3231 tw",
+   "key": "earnings|3231.TW|2026-11-11",
+   "serie": "earnings|3231.TW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 3231.TW",
+   "description": "",
+   "start": "2026-11-11",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Auftragsfertiger: Wistron (3231.TW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/3231.TW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/3231.TW"
+    }
+   ],
+   "outcome": "EPS 5,74 $ (Konsens 4,78 $, Überraschung +19,98 %) · Umsatz 1.149,09 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "3231.TW",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 4.78,
+    "eps_ist": 5.74,
+    "ueberraschung": 19.98,
+    "umsatz_ist": 1149090429000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|3231.TW|2026-11-11"
    ]
   },
   {
@@ -5439,6 +6274,61 @@
    ]
   },
   {
+   "id": "a88d4b3fcacb",
+   "dedupe_key": "yahoo||2026-11-12|quartalszahlen 2317 tw",
+   "key": "earnings|2317.TW|2026-11-12",
+   "serie": "earnings|2317.TW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 2317.TW",
+   "description": "",
+   "start": "2026-11-12",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Auftragsfertiger: Hon Hai (Foxconn) (2317.TW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/2317.TW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/2317.TW"
+    }
+   ],
+   "outcome": "EPS 5,51 $ (Konsens 5,14 $, Überraschung +7,18 %) · Umsatz 3.015,63 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "2317.TW",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 5.14,
+    "eps_ist": 5.51,
+    "ueberraschung": 7.18,
+    "umsatz_ist": 3015633915000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|2317.TW|2026-11-12"
+   ]
+  },
+  {
    "id": "f9c03d7c57e6",
    "dedupe_key": "yahoo||2026-11-12|quartalszahlen nbis",
    "key": "earnings|NBIS|2026-11-12",
@@ -5652,6 +6542,61 @@
    "aenderungen": [],
    "keys": [
     "house|119592"
+   ]
+  },
+  {
+   "id": "55323e278ce9",
+   "dedupe_key": "yahoo||2026-11-13|quartalszahlen 034020 ks",
+   "key": "earnings|034020.KS|2026-11-13",
+   "serie": "earnings|034020.KS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 034020.KS",
+   "description": "",
+   "start": "2026-11-13",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 40,
+     "relevance_reason": "SMR – Fertigungspartner: Doosan Enerbility (034020.KS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/034020.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/034020.KS"
+    }
+   ],
+   "outcome": "EPS -21,00 $ (Konsens 131,85 $, Überraschung -115,93 %) · Umsatz 4.449,42 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "034020.KS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 131.85,
+    "eps_ist": -21.0,
+    "ueberraschung": -115.93,
+    "umsatz_ist": 4449418000000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|034020.KS|2026-11-13"
    ]
   },
   {
@@ -6748,6 +7693,47 @@
    ]
   },
   {
+   "id": "0a1494c31ed7",
+   "dedupe_key": "yahoo||2026-11-27|ex dividende 000660 ks 000660 ks",
+   "key": "exdiv|000660.KS|2026-11-27",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende 000660.KS (000660.KS)",
+   "description": "",
+   "start": "2026-11-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/000660.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/000660.KS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "000660.KS"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|000660.KS|2026-11-27"
+   ]
+  },
+  {
    "id": "9bd81a4d8366",
    "dedupe_key": "yahoo||2026-11-30|quartalszahlen nne",
    "key": "earnings|NNE|2026-11-30",
@@ -6963,7 +7949,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7793,7 +8779,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8161,6 +9147,47 @@
    ]
   },
   {
+   "id": "fedcd8cc37c9",
+   "dedupe_key": "yahoo||2026-12-03|ex dividende qcom qcom",
+   "key": "exdiv|QCOM|2026-12-03",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende QCOM (QCOM)",
+   "description": "",
+   "start": "2026-12-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QCOM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QCOM"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "QCOM"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|QCOM|2026-12-03"
+   ]
+  },
+  {
    "id": "999e5836c07c",
    "dedupe_key": "congress|house education workforce subcommittee health employment labor pensions|2026-12-03|pro act less freedom fewer choices",
    "key": "house|119622",
@@ -8306,11 +9333,52 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
     "manuell|nvda-2026-12-03-senate-banking"
+   ]
+  },
+  {
+   "id": "c11d76559691",
+   "dedupe_key": "yahoo||2026-12-07|ex dividende googl googl",
+   "key": "exdiv|GOOGL|2026-12-07",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende GOOGL (GOOGL)",
+   "description": "",
+   "start": "2026-12-07",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GOOGL",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GOOGL"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "GOOGL"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|GOOGL|2026-12-07"
    ]
   },
   {
@@ -9903,7 +10971,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10776,6 +11844,69 @@
    "aenderungen": [],
    "keys": [
     "house|119642"
+   ]
+  },
+  {
+   "id": "812d06cd752e",
+   "dedupe_key": "yahoo||2026-12-17|quartalszahlen mu",
+   "key": "earnings|MU|2026-12-17",
+   "serie": "earnings|MU",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MU",
+   "description": "",
+   "start": "2026-12-17",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Micron (MU)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 40,
+     "relevance_reason": "NVDA – Zulieferer (Speicher): Micron (MU)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MU"
+    }
+   ],
+   "outcome": "EPS 39,93 $ (Konsens 38,44 $, Überraschung +3,87 %)",
+   "notes": "",
+   "extra": {
+    "ticker": "MU",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 38.44,
+    "eps_ist": 39.93,
+    "ueberraschung": 3.87,
+    "umsatz_ist": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MU|2026-12-17"
    ]
   },
   {
@@ -15194,7 +16325,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15400,7 +16531,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15784,7 +16915,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -18534,6 +19665,59 @@
    ]
   },
   {
+   "id": "18e658fe7255",
+   "dedupe_key": "yahoo||2027-01-27|quartalszahlen 000660 ks",
+   "key": "earnings|000660.KS|2027-01-27",
+   "serie": "earnings|000660.KS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 000660.KS",
+   "description": "Konsens: EPS 118.226,82 $, Umsatz 129.961,44 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Zulieferer (Speicher): SK Hynix (000660.KS)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/000660.KS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/000660.KS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "000660.KS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 118226.82,
+    "umsatz_konsens": 129961435120000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|000660.KS|2027-01-27"
+   ]
+  },
+  {
    "id": "30dcc6c2373e",
    "dedupe_key": "yahoo||2027-01-27|quartalszahlen 005930 ks",
    "key": "earnings|005930.KS|2027-01-27",
@@ -18608,6 +19792,75 @@
    "aenderungen": [],
    "keys": [
     "earnings|005930.KS|2027-01-27"
+   ]
+  },
+  {
+   "id": "1457638e285b",
+   "dedupe_key": "yahoo||2027-01-27|quartalszahlen msft",
+   "key": "earnings|MSFT|2027-01-27",
+   "serie": "earnings|MSFT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MSFT",
+   "description": "Konsens: EPS 4,85 $, Umsatz 96,69 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-27",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 32,
+     "relevance_reason": "ANT – Cloud-Partner und Investor: Microsoft (Azure) (MSFT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 32,
+     "relevance_reason": "CRWV – Kunde (67 % Umsatz 2025): Microsoft (MSFT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Microsoft (MSFT)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MSFT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MSFT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MSFT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 4.85298,
+    "umsatz_konsens": 96690191080.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MSFT|2027-01-27"
    ]
   },
   {
@@ -19102,6 +20355,59 @@
    "aenderungen": [],
    "keys": [
     "earnings|INTC|2027-01-28"
+   ]
+  },
+  {
+   "id": "88f1fcf3b507",
+   "dedupe_key": "yahoo||2027-01-28|quartalszahlen mbly",
+   "key": "earnings|MBLY|2027-01-28",
+   "serie": "earnings|MBLY",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MBLY",
+   "description": "Konsens: EPS 0,08 $, Umsatz 0,46 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-01-28",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 32,
+     "relevance_reason": "INTC – Tochter (Mehrheit): Mobileye (MBLY)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MBLY",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MBLY"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MBLY",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 0.08356,
+    "umsatz_konsens": 455280200.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MBLY|2027-01-28"
    ]
   },
   {
@@ -19743,6 +21049,59 @@
    "aenderungen": [],
    "keys": [
     "fr|2026-25488|rule_effective"
+   ]
+  },
+  {
+   "id": "bf87fb048ab5",
+   "dedupe_key": "yahoo||2027-02-01|quartalszahlen fn",
+   "key": "earnings|FN|2027-02-01",
+   "serie": "earnings|FN",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen FN",
+   "description": "Konsens: EPS 4,86 $, Umsatz 1,63 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Auftragsfertiger: Fabrinet (FN)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/FN",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/FN"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "FN",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 4.85567,
+    "umsatz_konsens": 1626742000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|FN|2027-02-01"
    ]
   },
   {
@@ -20395,6 +21754,136 @@
    ]
   },
   {
+   "id": "f3877dcdc7f9",
+   "dedupe_key": "yahoo||2027-02-03|quartalszahlen googl",
+   "key": "earnings|GOOGL|2027-02-03",
+   "serie": "earnings|GOOGL",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen GOOGL",
+   "description": "Konsens: EPS 3,25 $, Umsatz 142,27 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 32,
+     "relevance_reason": "ANT – Cloud-Partner und Investor: Google (GCP) (GOOGL)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 32,
+     "relevance_reason": "FRVO – Kunde (Geothermal Framework Agreement, März 2026): Google (GOOGL)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Alphabet (GOOGL)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/GOOGL",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/GOOGL"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "GOOGL",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 3.24875,
+    "umsatz_konsens": 142267911850.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|GOOGL|2027-02-03"
+   ]
+  },
+  {
+   "id": "0aed7a265ffb",
+   "dedupe_key": "yahoo||2027-02-03|quartalszahlen qcom",
+   "key": "earnings|QCOM|2027-02-03",
+   "serie": "earnings|QCOM",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QCOM",
+   "description": "Konsens: EPS 2,25 $, Umsatz 10,82 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 32,
+     "relevance_reason": "INTC – Wettbewerber: Qualcomm (QCOM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Wettbewerber: Qualcomm (QCOM)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QCOM",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QCOM"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "QCOM",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 2.25456,
+    "umsatz_konsens": 10821305400.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QCOM|2027-02-03"
+   ]
+  },
+  {
    "id": "b9e37c53cf62",
    "dedupe_key": "makro_liste|ezb rat|2027-02-04|ezb zinsentscheid mit pressekonferenz",
    "key": "makro|ezb|2027-02-04",
@@ -20661,6 +22150,75 @@
    "aenderungen": [],
    "keys": [
     "makro|ezb|2027-02-04"
+   ]
+  },
+  {
+   "id": "ed34d96f7867",
+   "dedupe_key": "yahoo||2027-02-04|quartalszahlen amzn",
+   "key": "earnings|AMZN|2027-02-04",
+   "serie": "earnings|AMZN",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen AMZN",
+   "description": "Konsens: EPS 2,49 $, Umsatz 244,96 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 32,
+     "relevance_reason": "ANT – Cloud-Partner (Vertrieb von Claude): Amazon (AWS) (AMZN)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Wettbewerber (eigene KI-Chips): Amazon (AMZN)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 32,
+     "relevance_reason": "XE – Kunde (mit Energy Northwest): Amazon (AMZN)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/AMZN",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/AMZN"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "AMZN",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 2.49111,
+    "umsatz_konsens": 244964608360.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|AMZN|2027-02-04"
    ]
   },
   {
@@ -21330,6 +22888,47 @@
    ]
   },
   {
+   "id": "2936b57a9eb2",
+   "dedupe_key": "yahoo||2027-02-18|ex dividende msft msft",
+   "key": "exdiv|MSFT|2027-02-18",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende MSFT (MSFT)",
+   "description": "",
+   "start": "2027-02-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MSFT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MSFT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MSFT"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|MSFT|2027-02-18"
+   ]
+  },
+  {
    "id": "ba8da0d69a90",
    "dedupe_key": "makro_liste|ministry economic affairs moea|2027-02-22|taiwan exportaufträge",
    "key": "makro|tw_exportauftraege|2027-02-22",
@@ -21484,6 +23083,50 @@
    "aenderungen": [],
    "keys": [
     "earnings|CEG|2027-02-24"
+   ]
+  },
+  {
+   "id": "c4be59e9c1c9",
+   "dedupe_key": "yahoo||2027-02-24|quartalszahlen ionq",
+   "key": "earnings|IONQ|2027-02-24",
+   "serie": "earnings|IONQ",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen IONQ",
+   "description": "Konsens: EPS -0,40 $, Umsatz 0,19 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-24",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/IONQ",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/IONQ"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "IONQ",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.395,
+    "umsatz_konsens": 191905790.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|IONQ|2027-02-24"
    ]
   },
   {
@@ -21752,6 +23395,50 @@
    "aenderungen": [],
    "keys": [
     "earnings|SMR|2027-02-25"
+   ]
+  },
+  {
+   "id": "58972584be6b",
+   "dedupe_key": "yahoo||2027-02-25|quartalszahlen qbts",
+   "key": "earnings|QBTS|2027-02-25",
+   "serie": "earnings|QBTS",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QBTS",
+   "description": "Konsens: EPS -0,06 $, Umsatz 0,03 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-25",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QBTS",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QBTS"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "QBTS",
+    "zeitpunkt": "BMO",
+    "eps_konsens": -0.06188,
+    "umsatz_konsens": 26402650.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QBTS|2027-02-25"
    ]
   },
   {
@@ -22185,6 +23872,50 @@
    "aenderungen": [],
    "keys": [
     "earnings|GRRR|2027-03-01"
+   ]
+  },
+  {
+   "id": "371b37e33e8c",
+   "dedupe_key": "yahoo||2027-03-01|quartalszahlen qubt",
+   "key": "earnings|QUBT|2027-03-01",
+   "serie": "earnings|QUBT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen QUBT",
+   "description": "Konsens: EPS -0,08 $, Umsatz 0,01 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/QUBT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/QUBT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "QUBT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.08333,
+    "umsatz_konsens": 10285330.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|QUBT|2027-03-01"
    ]
   },
   {
@@ -22655,6 +24386,50 @@
    ]
   },
   {
+   "id": "16182d478f23",
+   "dedupe_key": "yahoo||2027-03-04|quartalszahlen rgti",
+   "key": "earnings|RGTI|2027-03-04",
+   "serie": "earnings|RGTI",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen RGTI",
+   "description": "Konsens: EPS -0,06 $, Umsatz 0,01 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/RGTI",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/RGTI"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "RGTI",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -0.055,
+    "umsatz_konsens": 9232330.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|RGTI|2027-03-04"
+   ]
+  },
+  {
    "id": "9673967a3b8d",
    "dedupe_key": "makro_liste|nationaler volkskongress npc|2027-03-05|china jahrestagung nationaler volkskongress eröffnung regierungsbericht mit wachstumsziel",
    "key": "makro|cn_npc|2027-03-05",
@@ -22993,7 +24768,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23042,6 +24817,59 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-03-15"
+   ]
+  },
+  {
+   "id": "33c469791d7b",
+   "dedupe_key": "yahoo||2027-03-16|quartalszahlen 2317 tw",
+   "key": "earnings|2317.TW|2027-03-16",
+   "serie": "earnings|2317.TW",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen 2317.TW",
+   "description": "Konsens: EPS 6,14 $, Umsatz 3.558,99 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Auftragsfertiger: Hon Hai (Foxconn) (2317.TW)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/2317.TW",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/2317.TW"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "2317.TW",
+    "zeitpunkt": "BMO",
+    "eps_konsens": 6.14134,
+    "umsatz_konsens": 3558987864670.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|2317.TW|2027-03-16"
    ]
   },
   {
@@ -23934,6 +25762,67 @@
    ]
   },
   {
+   "id": "cbc99257d807",
+   "dedupe_key": "yahoo||2027-03-24|quartalszahlen mu",
+   "key": "earnings|MU|2027-03-24",
+   "serie": "earnings|MU",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen MU",
+   "description": "Konsens: EPS 43,50 $, Umsatz 68,06 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-03-24",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 32,
+     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Micron (MU)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "",
+     "name": "NVIDIA",
+     "score": 32,
+     "relevance_reason": "NVDA – Zulieferer (Speicher): Micron (MU)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/MU",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/MU"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "MU",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 43.50159,
+    "umsatz_konsens": 68063966109.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-18T14:29:48Z",
+   "last_changed": "2026-12-18T14:29:48Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|MU|2027-03-24"
+   ]
+  },
+  {
    "id": "5482960a82db",
    "dedupe_key": "yahoo||2027-03-29|quartalszahlen usa rare earth usar",
    "key": "earnings|USAR|2027-03-29",
@@ -24049,7 +25938,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -25700,7 +27589,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -25926,7 +27815,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-18T14:17:05Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26886,7 +28775,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32776,7 +34665,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32824,7 +34713,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32871,7 +34760,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32919,7 +34808,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32975,7 +34864,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T13:29:34Z",
+   "retrieved_at": "2026-12-18T14:29:48Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33838,14 +35727,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 8,
-   "abgerufen_am": "2026-12-18T13:29:34+00:00"
+   "abgerufen_am": "2026-12-18T14:29:48+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 31,
-   "abgerufen_am": "2026-12-18T14:17:05+00:00"
+   "anzahl": 34,
+   "abgerufen_am": "2026-12-18T14:29:48+00:00"
   },
   "house": {
    "ok": true,
