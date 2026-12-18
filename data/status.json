@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-18T10:29:43+00:00",
- "ende": "2026-12-18T10:30:57+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 54,
- "uebersprungen": 15,
- "verarbeitet": 54,
- "offen": 0,
- "neue_bewertungen": 4,
+ "letzter_lauf": "2026-12-18T11:29:38+00:00",
+ "ende": "2026-12-18T11:30:50+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 8,
+ "uebersprungen": 19,
+ "verarbeitet": 0,
+ "offen": 8,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -31,7 +27,7 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
@@ -40,7 +36,7 @@
    "lucidean",
    "orca computing"
   ],
-  "aelteste_analyse_stunden": 39.0,
+  "aelteste_analyse_stunden": 40.0,
   "analysen_veraltet": [
    "amd",
    "antares",
@@ -90,13 +86,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 21
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 17
  },
  "termine": {
@@ -110,7 +106,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 7,
+   "anzahl": 8,
    "fehler": ""
   },
   {
@@ -128,7 +124,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 382,
+   "anzahl": 369,
    "fehler": ""
   },
   {
@@ -140,7 +136,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 37,
    "fehler": ""
   },
   {
