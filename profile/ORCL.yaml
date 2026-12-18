@@ -1,0 +1,33 @@
+# Exposure-Profil Oracle (Regeln siehe NVDA.yaml). Quelle: Form 10-K für das Geschäftsjahr bis 31.05.2026, eingereicht am 22.06.2026.
+ticker: ORCL
+firma_key: oracle
+cik: 1341439
+name: Oracle
+sektoren: [KI, Rechenzentren]
+quelle: https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm
+
+namen: [Oracle, OCI, Oracle Cloud]
+personen:   # 10-K, "Information About Our Executive Officers"
+  - {name: Clayton Magouyrk, varianten: [Clayton M. Magouyrk], rolle: CEO}
+  - {name: Michael Sicilia, varianten: [Michael D. Sicilia, Mike Sicilia], rolle: CEO}
+  - {name: Hilary Maxson, rolle: CFO}
+  - {name: Larry Ellison, varianten: [Lawrence J. Ellison], rolle: Executive Chair und CTO}
+stichwoerter: [data center, datacenter, cloud, export control, power grid]
+
+produktion:
+  - land: "TODO: prüfen"
+    beschreibung: Rechenzentren in vielen Ländern, Hardware von Auftragsfertigern – Länder und Anteile nennt der 10-K nicht
+    gewicht: "TODO: prüfen"
+    quelle: "10-K, Manufacturing / Oracle Cloud Operations"
+
+# Umsatz nach Region, GJ 2026 (bis 31.05.2026), Gesamt 67.357 Mio. $ – nur Regionen, keine Länder
+absatz:
+  - {land: "TODO: prüfen", anteil: 0.66, betrag_mio_usd: 44478, stichtag: GJ 2026, quelle: "10-K: 'Americas' (USA nicht einzeln ausgewiesen)"}
+  - {land: "TODO: prüfen", anteil: 0.23, betrag_mio_usd: 15297, stichtag: GJ 2026, quelle: "10-K: 'EMEA'"}
+  - {land: "TODO: prüfen", anteil: 0.11, betrag_mio_usd: 7582, stichtag: GJ 2026, quelle: "10-K: 'Asia Pacific'"}
+
+behoerden: []
+gremien: []
+partner: []   # kein Kunde über 10 % Umsatz (10-K); Zulieferer nennt der 10-K nicht namentlich
+
+news_suchen: [Oracle data center Congress, Oracle OpenAI Stargate]

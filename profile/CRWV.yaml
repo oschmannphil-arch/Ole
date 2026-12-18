@@ -1,0 +1,33 @@
+# Exposure-Profil CoreWeave (Regeln siehe NVDA.yaml). Quelle: Form 10-K für 2025, eingereicht am 02.03.2026.
+ticker: CRWV
+firma_key: coreweave
+cik: 1769628
+name: CoreWeave
+sektoren: [KI, Rechenzentren]
+quelle: https://www.sec.gov/Archives/edgar/data/1769628/000176962826000104/crwv-20251231.htm
+
+namen: [CoreWeave]
+personen:
+  - {name: Michael Intrator, rolle: CEO}   # 10-K, Risk Factors
+stichwoerter: [data center, datacenter, GPU, AI chip, AI chips, export control, power grid]
+
+# Gewicht aus dem 10-K: 88 % des Anlagevermögens in den USA, kein anderes Land über 10 %
+produktion:
+  - {land: US, beschreibung: Rechenzentren (88 % des Anlagevermögens), gewicht: 1.0, quelle: "10-K, Note 15 Geographic Information"}
+
+# Umsatz nach Kundenadresse, 2025, Gesamt 5.131 Mio. $
+absatz:
+  - {land: US, anteil: 0.936, betrag_mio_usd: 4801, stichtag: GJ 2025, quelle: "10-K, Note 15"}
+  - {land: "TODO: prüfen", anteil: 0.064, betrag_mio_usd: 330, stichtag: GJ 2025, quelle: "10-K: 'All other countries'"}
+
+behoerden: []
+gremien: []
+
+partner:
+  - {ticker: NVDA, name: NVIDIA, rolle: Zulieferer (GPU-Systeme), Investor (2 Mrd. $, Jan. 2026)}
+  - {ticker: MSFT, name: Microsoft, rolle: Kunde (67 % Umsatz 2025)}
+  - {ticker: AMD, name: AMD, rolle: Zulieferer (CPU)}
+  - {ticker: INTC, name: Intel, rolle: Zulieferer (CPU)}
+# OpenAI: Großauftrag bis 6,5 Mrd. $ (10-K), nicht börsennotiert
+
+news_suchen: [CoreWeave data center power, Michael Intrator hearing]
