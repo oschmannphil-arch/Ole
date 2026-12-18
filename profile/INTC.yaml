@@ -1,0 +1,47 @@
+# Exposure-Profil Intel (Regeln siehe NVDA.yaml). Quelle: Form 10-K für das Geschäftsjahr bis 27.12.2025, eingereicht am 23.01.2026.
+ticker: INTC
+firma_key: intel
+cik: 50863
+name: Intel
+sektoren: [KI, Halbleiter]
+quelle: https://www.sec.gov/Archives/edgar/data/50863/000005086326000011/intc-20251227.htm
+
+namen: [Intel, Intel Foundry, Xeon, Core Ultra, Gaudi, Mobileye]
+personen:   # 10-K, "Information About Our Executive Officers"
+  - {name: Lip-Bu Tan, rolle: CEO}
+  - {name: David Zinsner, rolle: CFO}
+  - {name: April Miller Boise, rolle: Chief Legal Officer}
+stichwoerter: [export control, export controls, CHIPS Act, semiconductor, semiconductors, foundry, AI chip]
+
+# Eigene Werke. Gewicht = Einschätzung aus dem 10-K (Anteile nicht angegeben).
+produktion:
+  - {land: US, beschreibung: eigene Fabs und Packaging (New Mexico), gewicht: 1.0, quelle: "10-K: Fertigung überwiegend in den USA, New Mexico = wichtigstes Advanced Packaging"}
+  - {land: IE, beschreibung: Fab 34 (Irland), gewicht: 0.5, quelle: "10-K, Note 4 (Ireland SCIP, Fab 34)"}
+  - {land: MY, beschreibung: Montage und Test, neues Packaging-Werk im Bau, gewicht: 0.4, quelle: "10-K: key assembly and test facilities in China, New Mexico, Vietnam and Malaysia"}
+  - {land: VN, beschreibung: Montage und Test, gewicht: 0.4, quelle: "10-K (wie oben)"}
+  - {land: CN, beschreibung: Montage und Test, gewicht: 0.3, quelle: "10-K (wie oben)"}
+
+# Umsatz nach Rechnungsadresse der Kunden, GJ 2025, Gesamt 52.853 Mio. $
+absatz:
+  - {land: US, anteil: 0.298, betrag_mio_usd: 15757, stichtag: GJ 2025, quelle: "10-K, Net revenue by region"}
+  - {land: CN, anteil: 0.240, betrag_mio_usd: 12694, stichtag: GJ 2025, quelle: "10-K, Net revenue by region"}
+  - {land: SG, anteil: 0.180, betrag_mio_usd: 9535, stichtag: GJ 2025, quelle: "10-K, Net revenue by region"}
+  - {land: TW, anteil: 0.145, betrag_mio_usd: 7672, stichtag: GJ 2025, quelle: "10-K, Net revenue by region"}
+  - {land: "TODO: prüfen", anteil: 0.136, betrag_mio_usd: 7195, stichtag: GJ 2025, quelle: "10-K: 'Other regions'"}
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: Exportkontrolle, grund: "10-K: Exportkontrollen"}
+  - {name: US Commerce (CHIPS), match: [CHIPS Program Office, National Institute of Standards and Technology], bereich: Subventionen, grund: "10-K: CHIPS-Förderung der US-Fabs"}
+gremien:
+  - {name: Senate Commerce, match: [Senate Commerce Committee]}
+  - {name: House Energy & Commerce, match: [House Committee on Energy and Commerce]}
+
+partner:
+  - {ticker: TSM, name: TSMC, rolle: Zulieferer (Foundry) und Wettbewerber}
+  - {ticker: AMD, name: AMD, rolle: Wettbewerber}
+  - {ticker: NVDA, name: NVIDIA, rolle: Wettbewerber}
+  - {ticker: QCOM, name: Qualcomm, rolle: Wettbewerber}
+  - {ticker: 005930.KS, name: Samsung Electronics, rolle: Wettbewerber (Foundry)}
+  - {ticker: MBLY, name: Mobileye, rolle: Tochter (Mehrheit)}
+
+news_suchen: [Intel testify Congress, Lip-Bu Tan hearing, Intel CHIPS Act Commerce]

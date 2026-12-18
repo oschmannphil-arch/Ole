@@ -1,0 +1,43 @@
+# Exposure-Profil TSMC (Regeln siehe NVDA.yaml). Quelle: Form 20-F für 2025, eingereicht am 16.04.2026.
+ticker: TSM
+firma_key: tsmc arizona   # so heißt TSMC im Firmenregister des Radars
+cik: 1046179
+name: TSMC
+sektoren: [Halbleiter, KI]
+quelle: https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm
+
+namen: [TSMC, Taiwan Semiconductor, TSMC Arizona, ESMC, JASM]
+personen:   # 20-F, Board of Directors / Kontaktperson
+  - {name: C.C. Wei, varianten: [C. C. Wei], rolle: Chairman und CEO}
+  - {name: Wendell Huang, rolle: CFO}
+stichwoerter: [export control, export controls, CHIPS Act, foundry, semiconductor, semiconductors, Taiwan Strait]
+
+# Eigene Fabs. Taiwan ist der Kern; Gewichte im Ausland = Einschätzung (20-F nennt Standorte, keine Kapazitätsanteile).
+produktion:
+  - {land: TW, beschreibung: Hauptstandorte (Hsinchu u. a.), gewicht: 1.0, quelle: "20-F"}
+  - {land: US, beschreibung: Arizona (CHIPS-Förderung bis 6,6 Mrd. $), gewicht: 0.4, quelle: "20-F, U.S. CHIPS Act"}
+  - {land: JP, beschreibung: Kumamoto (JASM), gewicht: 0.3, quelle: "20-F, Kapazitätsausbau"}
+  - {land: CN, beschreibung: Nanjing (US-Exportlizenz nötig), gewicht: 0.2, quelle: "20-F, VEU-Genehmigung bis Dez. 2025, seitdem Jahreslizenz"}
+  - {land: DE, beschreibung: Dresden (ESMC, EU-Beihilfe bis 5 Mrd. €), gewicht: 0.2, quelle: "20-F, European Chips Act"}
+
+# Umsatz nach Region, 2025, Gesamt 3.809.054 Mio. NT$
+absatz:
+  - {land: US, anteil: 0.75, stichtag: GJ 2025, quelle: "20-F, Net revenue by geography: 'North America' (als USA gewertet)"}
+  - {land: CN, anteil: 0.09, stichtag: GJ 2025, quelle: "20-F, Net revenue by geography"}
+  - {land: JP, anteil: 0.04, stichtag: GJ 2025, quelle: "20-F, Net revenue by geography"}
+  - {land: "TODO: prüfen", anteil: 0.09, stichtag: GJ 2025, quelle: "20-F: 'Asia Pacific' ohne Länder (ohne China, Japan)"}
+  - {land: "TODO: prüfen", anteil: 0.03, stichtag: GJ 2025, quelle: "20-F: 'EMEA'"}
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: Exportkontrolle, grund: "20-F: Exportlizenz für Nanjing"}
+  - {name: US Commerce (CHIPS), match: [CHIPS Program Office, National Institute of Standards and Technology], bereich: Subventionen, grund: "20-F: Förderung TSMC Arizona"}
+gremien:
+  - {name: House Select Committee on China, match: [House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party]}
+  - {name: Senate Commerce, match: [Senate Commerce Committee]}
+
+partner:   # Kunden: laut deren eigenen Berichten (NVIDIA-, AMD-10-K nennen TSMC als Foundry)
+  - {ticker: NVDA, name: NVIDIA, rolle: Kunde}
+  - {ticker: AMD, name: AMD, rolle: Kunde}
+  - {ticker: INTC, name: Intel, rolle: Kunde und Wettbewerber}
+
+news_suchen: [TSMC Taiwan export controls, TSMC Arizona Commerce]

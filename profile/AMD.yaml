@@ -1,0 +1,49 @@
+# Exposure-Profil AMD (Regeln siehe NVDA.yaml). Quelle: Form 10-K für das Geschäftsjahr bis 27.12.2025, eingereicht am 04.02.2026.
+ticker: AMD
+firma_key: amd
+cik: 2488
+name: AMD
+sektoren: [KI, Halbleiter, Rechenzentren]
+quelle: https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm
+
+namen: [AMD, Advanced Micro Devices, EPYC, Instinct, Ryzen, Radeon, Xilinx]
+personen:   # 10-K, Exhibit-Liste (Verträge); Rollen laut Proxy 2026
+  - {name: Lisa Su, varianten: [Lisa T. Su], rolle: CEO}
+  - {name: Jean Hu, rolle: CFO}
+stichwoerter: [export control, export controls, AI chip, AI chips, semiconductor, semiconductors, GPU]
+
+# Fabless. Gewicht = Einschätzung aus der Rolle im 10-K (keine Anteile angegeben).
+produktion:
+  - {land: TW, beschreibung: via TSMC (Wafer für HPC, FPGA, SoC), gewicht: 1.0, quelle: "10-K, Manufacturing Facilities"}
+  - land: "TODO: prüfen"
+    beschreibung: GlobalFoundries (12/14 nm), UMC, Samsung; Montage/Test bei Tongfu-JVs, SPIL, KYEC im asiatisch-pazifischen Raum – Länder nicht genannt
+    gewicht: "TODO: prüfen"
+    quelle: "10-K, Manufacturing Facilities"
+
+# Umsatz nach Rechnungsadresse der Kunden, GJ 2025, Gesamt 34.639 Mio. $
+absatz:
+  - {land: US, anteil: 0.328, betrag_mio_usd: 11363, stichtag: GJ 2025, quelle: "10-K, Note 4 (Geographic regions)"}
+  - {land: CN, anteil: 0.224, betrag_mio_usd: 7751, stichtag: GJ 2025, quelle: "10-K, Note 4, inkl. Hongkong"}
+  - {land: TW, anteil: 0.150, betrag_mio_usd: 5186, stichtag: GJ 2025, quelle: "10-K, Note 4"}
+  - {land: SG, anteil: 0.124, betrag_mio_usd: 4284, stichtag: GJ 2025, quelle: "10-K, Note 4"}
+  - {land: "TODO: prüfen", anteil: 0.175, betrag_mio_usd: 6055, stichtag: GJ 2025, quelle: "10-K: 'Other regions' ohne Aufteilung"}
+
+behoerden:
+  - {name: US Commerce / BIS, match: [Industry and Security Bureau, Bureau of Industry and Security], bereich: Exportkontrolle, grund: "10-K: Exportkontrollen (16 Erwähnungen)"}
+gremien:
+  - {name: Senate Banking, match: [Senate Banking Committee], grund: Exportkontrolle}
+  - {name: House Foreign Affairs, match: [House Committee on Foreign Affairs], grund: Exportkontrolle}
+  - {name: House Select Committee on China, match: [House Select Committee on the Strategic Competition Between the United States and the Chinese Communist Party]}
+
+partner:
+  - {ticker: TSM, name: TSMC, rolle: Zulieferer (Foundry)}
+  - {ticker: GFS, name: GlobalFoundries, rolle: Zulieferer (Foundry)}
+  - {ticker: UMC, name: UMC, rolle: Zulieferer (Foundry)}
+  - {ticker: 005930.KS, name: Samsung Electronics, rolle: Zulieferer (Foundry)}
+  - {ticker: 2449.TW, name: KYEC, rolle: Zulieferer (Test)}
+  - {ticker: NVDA, name: NVIDIA, rolle: Wettbewerber}
+  - {ticker: INTC, name: Intel, rolle: Wettbewerber}
+  - {ticker: AVGO, name: Broadcom, rolle: Wettbewerber}
+# Kunden: kein Kunde über 10 % Umsatz in 2025 (10-K)
+
+news_suchen: [AMD testify Congress, Lisa Su hearing, AMD export license China]

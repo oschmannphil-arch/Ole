@@ -308,3 +308,16 @@ def test_sec_proxy_gives_annual_meeting_date():
     (ev,) = kq.parse_sec_meetings(sub, "NVDA", "NVIDIA", "2026-01-01")
     assert ev["start"] == "2026-06-24" and ev["subtype"] == "agm" and ev["source_url"].startswith("https://www.sec.gov/Archives/")
     assert kq.parse_sec_meetings(sub, "NVDA", "NVIDIA", "2026-12-18") == []   # vorbei: nichts Neues
+
+
+def test_every_profile_number_has_a_source():
+    """Regel der Profile: keine Zahl ohne Quelle; Unbelegtes steht als 'TODO: prüfen' und zählt nicht."""
+    for path in sorted((ROOT / "profile").glob("*.yaml")):
+        d = yaml.safe_load(path.read_text(encoding="utf-8"))
+        assert d.get("ticker") and d.get("quelle"), path.name
+        for x in (d.get("produktion") or []) + (d.get("absatz") or []):
+            assert x.get("quelle"), f"{path.name}: {x}"
+            for f in ("gewicht", "anteil"):
+                v = x.get(f)
+                assert v is None or isinstance(v, (int, float)) and 0 <= v <= 1 or str(v).startswith("TODO"), f"{path.name}: {x}"
+        assert abs(sum(x["anteil"] for x in d.get("absatz") or [] if isinstance(x.get("anteil"), (int, float))) - 1) < 0.02, path.name
