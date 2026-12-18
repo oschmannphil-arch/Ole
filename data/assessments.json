@@ -14926,5 +14926,164 @@
   "veroeffentlicht": "2026-12-18T06:52:05+00:00",
   "bewertet_am": "2026-12-18T08:30:37+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "06241eaab4ac0dd3",
+  "firma": "RomoDynamics",
+  "firma_key": "romodynamics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "RomoDynamics hat die ROMOMO-Linie von Hochleistungs-Planetenaktuatoren für humanoide Roboter und Roboterarme vorgestellt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen bedient den wachsenden Markt für Robotik-Komponenten mit speziellen Aktuatoren, wobei genaue Finanzdaten und Bewertungen noch nicht offengelegt wurden.",
+  "risiken": "Hoher Wettbewerb im Bereich Roboterhardware und unklare finanzielle Kennzahlen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "FANUY"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Built for Robotics: RomoDynamics Launches ROMOMO High-Performance and Cost-Effective EDU Planetary Actuators",
+  "url": "https://www.prnewswire.com/news-releases/built-for-robotics-romodynamics-launches-romomo-high-performance-and-cost-effective-edu-planetary-actuators-302971614.html",
+  "veroeffentlicht": "2026-12-18T10:00:00+00:00",
+  "bewertet_am": "2026-12-18T10:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a4c541691c168241",
+  "firma": "ORCA Computing",
+  "firma_key": "orca computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "ORCA Computing hat in einer Series-B-Finanzierungsrunde 32 Millionen britische Pfund (ca. 40,9 Mio. USD) eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen entwickelt photonische Quantensysteme und konnte namhafte Investoren und frisches Kapital für die Weiterentwicklung gewinnen.",
+  "risiken": "Technstechnische Hürden bei der Skalierung photonischer Quantencomputer und langer Weg zur Rentabilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 40.9,
+  "quelle": "google_news",
+  "titel": "ORCA Computing Raises £32 Million in Series B Funding - The Quantum Insider",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeFY4RV9MMVJ1TnAza3J3YkNEeWxFY3hLSG8tZkJvN2NvUWwwUll5ZVl5ZC10emtfTTc2QkltZ2x2RTkxeUo4YXlySUFYVjVKRGlPRXhIUTN0SlpBVjB6YXFKN0MwaWNqUGtDTS1zdW96SjVGWW9XcWVodXZnMkIxMkdfVnNaOEdMZVh0TUkybHRCUllzdkE?oc=5",
+  "veroeffentlicht": "2026-12-17T09:12:19+00:00",
+  "bewertet_am": "2026-12-18T10:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0ee415c36899efa7",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das niederländische Quantentechnologie-Unternehmen QphoX hat 25 Millionen Euro eingeworben, um Quantencomputer zu verbinden und zu skalieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "QphoX adressiert ein zentrales Problem des Quantencomputing (Vernetzung von Qubits über Mikrowellen-zu-Optik-Wandler) und wird von Investoren kräftig unterstützt.",
+  "risiken": "Hoher Forschungsaufwand und starke Abhängigkeit von technologischen Durchbrüchen in der Quantennetzwerktechnik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 26.5,
+  "quelle": "google_news",
+  "titel": "QphoX raises 25M euros to connect and scale quantum computers - GamesBeat",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnZfU3FoWVNlTVBnYjc3b1FzUlpjYXhKX3JnU1lIM0laUE9KejN1cXBGRXN0U1lvY2Jadk1USnhRWmxJZV9BUi0yWmtqMERmUnU1eUMtSnNDRlA5M281STF3TFNDMnUxUGJmZzBvQkNxenhiT0lmNjdjTk5kdm1GVTd6WTVwRjg?oc=5",
+  "veroeffentlicht": "2026-12-16T13:02:21+00:00",
+  "bewertet_am": "2026-12-18T10:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "82790e9fdd4f1053",
+  "firma": "DZYNE",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "DZYNE hat einen 500-Millionen-Dollar-Vertrag mit der US-Armee zur Lieferung von Anti-Drohnen- und Counter-UAS-Fähigkeiten erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Ein substanzieller Regierungsauftrag im Wert von einer halben Milliarde US-Dollar unterstreicht die starke Position des Unternehmens im Verteidigungssektor für Drohnenabwehr.",
+  "risiken": "Starke Abhängigkeit von staatlichen Budgets und geopolitischen Entscheidungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "AV",
+   "LMT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "DZYNE to Supply Army Counter-UAS Capabilities Under $500M Contract - GovCon Wire",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS0xuTGlBOTl2bVZmbGJkNExkQTVDbmVqMDBCMGdidFNXSHdxRU55MkNxSTBWT20wWDJId214Zm1BY0VDc1ozQnlGRDgyRkE2dGtVN3dWMXN4Q0sxSkhBVzR0NHZzSHoweDI3dGZTc2VUbnczZ1ZTZEhBbnZERjB5Vy1Pa016cjhydWR0LU1uQQ?oc=5",
+  "veroeffentlicht": "2026-12-18T10:26:30+00:00",
+  "bewertet_am": "2026-12-18T10:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
