@@ -269,6 +269,12 @@ def manual_events(data: dict) -> list[dict]:
 
 # ---------- ein Lauf ----------
 
+def clean_error(exc) -> str:
+    """Fehlertext ohne API-Keys und E-Mail-Adressen: er landet in data/ und damit im öffentlichen Repo."""
+    text = re.sub(r"(api_key=)[^&\s'\"]+", r"\1***", str(exc))
+    return re.sub(r"[\w.+-]+@[\w-]+\.[\w.-]+", "***@***", text)
+
+
 def _due(state: dict, hours: float, now: datetime) -> bool:
     if state.get("ok") is False and not state.get("inaktiv"):
         return True  # zuletzt fehlgeschlagen: im nächsten Lauf erneut versuchen
@@ -308,11 +314,11 @@ def update(store, cfg: dict, now: datetime, fetchers: dict | None = None, manual
             states[name] = {"ok": True, "inaktiv": False, "fehler": "", "anzahl": len(found),
                             "abgerufen_am": now.isoformat(timespec="seconds")}
         except kalender_quellen.Inactive as exc:
-            states[name] = {"ok": False, "inaktiv": True, "fehler": str(exc)[:200], "anzahl": 0,
+            states[name] = {"ok": False, "inaktiv": True, "fehler": clean_error(exc)[:200], "anzahl": 0,
                             "abgerufen_am": now.isoformat(timespec="seconds")}
         except Exception as exc:  # noqa: BLE001 – eine kaputte Quelle stoppt nichts
-            errors.append(f"{name}: {str(exc)[:120]}")
-            states[name] = {**st, "ok": False, "inaktiv": False, "fehler": str(exc)[:200]}  # ohne Zeitstempel: nächster Lauf versucht es erneut
+            errors.append(f"{name}: {clean_error(exc)[:120]}")
+            states[name] = {**st, "ok": False, "inaktiv": False, "fehler": clean_error(exc)[:200]}  # ohne Zeitstempel: nächster Lauf versucht es erneut
 
     # Manuelle Einträge jeden Lauf (sie haben Vorrang), gelöschte manuelle Einträge verschwinden wieder.
     own = manual_events(manual)

@@ -36227,7 +36227,7 @@
   "bls": {
    "ok": false,
    "inaktiv": false,
-   "fehler": "Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\n***@***'",
+   "fehler": "Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\***@***'",
    "abgerufen_am": "2026-12-18T12:29:49+00:00"
   },
   "fred": {
@@ -36261,7 +36261,7 @@
   "sec": {
    "ok": false,
    "inaktiv": false,
-   "fehler": "Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\n***@***'",
+   "fehler": "Invalid leading whitespace, reserved character(s), or return character(s) in header value: 'Ole-Monitor \\***@***'",
    "abgerufen_am": "2026-12-18T12:29:49+00:00"
   },
   "news": {

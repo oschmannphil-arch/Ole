@@ -430,3 +430,11 @@ def test_old_failed_state_is_retried():
                             agenda={}, assessments=[], companies={})
     kalender.update(store, CFG, NOW.replace(hour=13), fetchers={"x": (24, lambda *a: [])}, manual={"termine": []}, profiles={})
     assert store.kalender["quellen"]["x"]["ok"] and store.kalender["quellen"]["x"]["fehler"] == ""
+
+
+def test_errors_never_store_keys_or_emails():
+    err = RuntimeError("404 for url: https://api.stlouisfed.org/fred/x?api_key=GEHEIM123&file_type=json, header 'Ole x@example.com'")
+    store = SimpleNamespace(kalender={}, agenda={}, assessments=[], companies={})
+    out = kalender.update(store, CFG, NOW, fetchers={"fred": (24, lambda *a: (_ for _ in ()).throw(err))}, manual={"termine": []}, profiles={})
+    text = store.kalender["quellen"]["fred"]["fehler"] + out["fehler"]
+    assert "GEHEIM123" not in text and "example.com" not in text and "api_key=***" in text
