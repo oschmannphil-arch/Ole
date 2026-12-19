@@ -521,3 +521,13 @@ def test_sec_filings_count_as_ipo_evidence_only_without_ticker(tmp_path):
     f = store.companies["firmen"]
     assert f["alt chip"]["ipo"] == {}                                   # Rückzug eines Shelf-Antrags: kein IPO-Ereignis
     assert f["neu quantum"]["ipo"]["status"] == "erfolgt" and f["neu quantum"]["status"] == "Börsengang erfolgt"
+
+
+def test_sec_listing_found_via_alias():
+    """SEC führt SpaceX als "Space Exploration Technologies Corp": ohne Alias bliebe die Firma fälschlich in der IPO-Pipeline."""
+    from ole import listing, registry
+    index = listing.parse_sec_tickers({"0": {"cik_str": 1181412, "ticker": "SPCX", "title": "SPACE EXPLORATION TECHNOLOGIES CORP"}})
+    listings = {"sec": {"index": index}}
+    assert registry.listing_evidence("spacex", "SpaceX", "", listings) is None
+    ev = registry.listing_evidence("spacex", "SpaceX", "", listings, ["space exploration technologies"])
+    assert ev["status"] == "erfolgt" and ev["ticker"] == "SPCX"

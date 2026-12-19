@@ -60,7 +60,7 @@ def _mentions_company(title: str, key: str) -> bool:
     return bool(key) and all(re.search(rf"\b{re.escape(tok)}\b", low) for tok in key.split())
 
 
-def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict | None:
+def listing_evidence(key: str, name: str, ticker: str, listings: dict, aliases=()) -> dict | None:
     """Stärkster Beleg zu IPO/Börsennotierung aus den kostenlosen Listen: {"status", "quelle", "ticker", ...}."""
     best = None
     for r in (listings.get("nasdaq") or {}).get("zeilen", []):
@@ -73,7 +73,9 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict) -> dict |
             best = cur
     if best and best["status"] == "erfolgt":
         return best
-    hit = (listings.get("sec") or {}).get("index", {}).get(key)
+    index = (listings.get("sec") or {}).get("index", {})
+    # SEC-Name kann anders lauten ("SpaceX" = "Space Exploration Technologies"): Aliase aus config.yaml mitprüfen
+    hit = next((index[k] for k in [key, *(entities.canonical_key(a) for a in aliases)] if k in index), None)
     # OTC-Mäntel und sehr kurze Namen sind zu unsicher (zufällige Namensgleichheit mit einem Startup)
     if hit and len(entities.compact(key)) >= 4 and str(hit.get("boerse", "")).upper() != "OTC":
         return {"status": "erfolgt", "quelle": "sec_tickerliste", "ticker": hit["ticker"], "datum": "", "preis": "",
@@ -189,7 +191,7 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
 
         # Nur "erfolgt" bleibt über Läufe erhalten (klebrig); Termine aus dem Kalender werden jedes Mal neu belegt.
         ipo = dict(prev.get("ipo") or {}) if (prev.get("ipo") or {}).get("status") == "erfolgt" else {}
-        ev = listing_evidence(key, name, ticker, listings)
+        ev = listing_evidence(key, name, ticker, listings, (cfg.get("firmen_aliase") or {}).get(key, ()))
         # 424B4/RW gibt es auch bei alten Börsenfirmen (Folgeangebot, Rückzug eines Shelf-Antrags): nur ohne Kürzel ein IPO-Beleg
         sec_ev = None if ticker else filing_evidence((getattr(store, "events", None) or {}).get(key))
         if sec_ev and (not ev or (sec_ev["status"] == "erfolgt" and ev["status"] != "erfolgt")

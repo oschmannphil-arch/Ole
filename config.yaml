@@ -278,6 +278,7 @@ firmen_aliase:
   deepseek: ["deep seek", "hangzhou deepseek"]
   openai: ["open ai"]
   tsmc: ["taiwan semiconductor", "taiwan semiconductor manufacturing"]
+  spacex: ["space exploration technologies", "space x"]   # SEC-Name: Space Exploration Technologies Corp (SPCX)
 
 # SEC-Pflichtmeldungen der beobachteten Firmen (8-K, Insiderkäufe, 424B4, 13D ...), kostenlos und ohne KI-Anfragen.
 sec_ereignisse:
