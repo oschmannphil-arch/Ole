@@ -3264,7 +3264,7 @@
   "item_id": "5bb9c5144f514502",
   "firma": "Axiom Solutions International",
   "firma_key": "axiom international",
-  "ereignis": "Neugründung",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Rechenzentren",
    "Energie"
@@ -3299,7 +3299,10 @@
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmhuV0RPbXJvSWJWX21TV1NkNUctVnJDeEtoY042cU1feXNVczItMVlqTVhoWHB3eFg1YjlaZWVCVWdSOFdJbnh6bVY5d2dxU29xZG5FeWp3SlNpcVVBQ0IyZmJzNC00aE5UeE1kMEdEemdHNTB1VlB4TmhSMWx6am5WcWtoYlF4LUhEVFJB?oc=5",
   "veroeffentlicht": "2026-12-12T00:46:00+00:00",
   "bewertet_am": "2026-12-12T09:30:30+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "Neugründung",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "manuell"
  },
  {
   "item_id": "4d63f00dc629f1d6",
@@ -3546,7 +3549,7 @@
   "item_id": "23448e941de548a8",
   "firma": "SB Energy",
   "firma_key": "sb energy",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie",
    "Rechenzentren"
@@ -3562,11 +3565,11 @@
    "staat": 5
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 65,
   "sicherheit": "mittel",
   "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
   "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
-  "boersenkuerzel": "SBE",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "CEG",
    "VST",
@@ -3581,11 +3584,7 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
   "veroeffentlicht": "2026-12-11T21:56:17+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 65,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "9e50a2edc12c1f15",
@@ -4206,7 +4205,7 @@
   "item_id": "5628a520f7ba8d10",
   "firma": "Nscale",
   "firma_key": "nscale",
-  "ereignis": "Sonstiges",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Rechenzentren",
    "KI"
@@ -4241,7 +4240,10 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54X0hRcWpXYVdYZVJRbXh2RVNqTkxBeVlEVHppVERuQ3A0elU1b2FCdU9ST2FIVXotM09IWGhiQXllcXV1dTBIak9PQ2txZ0pMQzRoeWs3ekw1U2Y1LWt5UzFWZ3ZUMFljWmlpbmw5bGNvZHRrU1E?oc=5",
   "veroeffentlicht": "2026-12-11T16:00:00+00:00",
   "bewertet_am": "2026-12-13T00:35:40+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "Sonstiges",
+  "wahrscheinlichkeit_modell": 25,
+  "status_quelle": "manuell"
  },
  {
   "item_id": "e4539ad95f02371c",
@@ -15794,7 +15796,7 @@
   "item_id": "be1f8cbca07aeb0a",
   "firma": "Ramp",
   "firma_key": "ramp",
-  "ereignis": "Finanzierungsrunde",
+  "ereignis": "IPO-Gerücht",
   "sektoren": [
    "KI",
    "Sonstige Technik"
@@ -15830,7 +15832,10 @@
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNmJFeHFHU3Bqa1JHLUtCZllBV2hJTUdjR21lUjVFRkxXRGZBQlFPN0tZMVczWE5Rc2pjS1lqYmNEOUhsdVl0SUFOdUdJX3RfWWJ1MTFNLUk5T3cwSGlhVTNVbTRoOHZnZW9walhlaVVZZ0RjY0NZTVFtSWpURUhDdWVFTEZTQkZ1MlBac2pIZmJFQmdhMEpGTFU0UQ?oc=5",
   "veroeffentlicht": "2026-12-18T07:11:24+00:00",
   "bewertet_am": "2026-12-18T19:13:32+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "Finanzierungsrunde",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "manuell"
  },
  {
   "item_id": "e3f47edadcf0db52",
@@ -16665,7 +16670,7 @@
   "item_id": "1072d018fbb9378f",
   "firma": "ProLogium",
   "firma_key": "prologium",
-  "ereignis": "IPO geplant",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "Energie"
   ],
@@ -16701,7 +16706,10 @@
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTZ4cVpkcG1pLXBMbENNaFpIM01PMWVhMWxLczBmN09JTmd0STY1Z2lETl81Yy1BN2hNQ202UkhmdjBfNGJXRnNHc1Rta29wbmxsLXJfX3IybW5RLXF0X2hKck4wOUloeV9ibVBwMkZGN3RhYVIyeDlLVDluUmRUWXJzbTVrRFBibjZVSmE5MTh0YVNDWmExOTZpb2NHVUVLMnl4cF9ETVdoZ3FoYXVlQTJoemMyaGlzamdnT1p1SkVHVWZRYmFQM2c3OV9PNDZXRnVXbHdla3dkZ3FkRkE?oc=5",
   "veroeffentlicht": "2026-12-18T01:50:17+00:00",
   "bewertet_am": "2026-12-19T02:31:19+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 70,
+  "status_quelle": "sec_tickerliste"
  },
  {
   "item_id": "1819005deb667c30",
