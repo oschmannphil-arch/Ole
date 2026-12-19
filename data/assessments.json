@@ -17921,5 +17921,170 @@
   "veroeffentlicht": "2026-12-19",
   "bewertet_am": "2026-12-19T16:31:03+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1fd285b39e71085e",
+  "firma": "Sealsq",
+  "firma_key": "sealsq",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Sealsq hat in einer registrierten Direktplatzierung über die SEC 150 Millionen US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 150 Mio. USD ist offiziell gemeldet und stärkt die Position des Unternehmens im Bereich post-quanten-sicherer Halbleiter.",
+  "risiken": "Intensiver Wettbewerb im Halbleitersektor und hohe Kapitalverbrennungsrate.",
+  "boersenkuerzel": "LAES",
+  "vergleichsfirmen": [
+   "LAES",
+   "IONQ",
+   "QBTS"
+  ],
+  "aliase": [
+   "SEALSQ Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "Sealsq Raises $150mn In Registered Direct Offering From SEC - Quantum Zeitgeist",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPblFSN2MxN2hNTUFSblVXZGs3aWFOd1Y4TXpkd0ZYeGxVclZzbVAxTVNWOEpJMjlQbzFGakxuWXpNaGFpbC1pQmdNU0xzc3hrNmVkS3BhS0wzUlBYYWZKRHplM2JITE1RdjRQcU14Z3B5aUJSbzJZUmY2b1IyWndQeg?oc=5",
+  "veroeffentlicht": "2026-12-19T09:52:23+00:00",
+  "bewertet_am": "2026-12-19T18:31:34+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "48536aefee3e9fe1",
+  "firma": "MemStera",
+  "firma_key": "memstera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "MemStera hat 2,5 Millionen Euro für die Entwicklung photonischer KI-Speichertechnologie eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die frische Finanzierung von 2,5 Mio. EUR ermöglicht die Weiterentwicklung photonischer Speicher für KI-Anwendungen.",
+  "risiken": "Frühe Phase, starker Wettbewerb bei photonischen Rechenarchitekturen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "INTC",
+   "AMD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.7,
+  "quelle": "google_news",
+  "titel": "MemStera Raises €2.5 Million For Photonic AI Memory - Quantum Zeitgeist",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ONlFfdjlncVVLVzdORjlfS3A2T2J2bjM3c3NqOU8yNHF0OEtac01TTW1jcDlRYVpMQUc3ZjhXbllmTWoxUjF5elY0a3NIRnBPTTVlV1Q0bkpKX24tUVFndUhfeERPMVg1NkZ2R3R2Z2tzYkRJ?oc=5",
+  "veroeffentlicht": "2026-12-18T13:39:01+00:00",
+  "bewertet_am": "2026-12-19T18:31:34+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "29e6458128f16b01",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Quantensoftware-Unternehmen EigenQ hat ein bevorstehendes Listing an der Nasdaq bestätigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen hat das Nasdaq-Listing selbst bestätigt, was auf eine fortgeschrittene Planungsphase hindeutet.",
+  "risiken": "Marktvolatilität bei Technologie-IPOs und unbewiesenes Geschäftsmodell.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nasdaq Listing Nears For Quantum Firm EigenQ, It Confirms - Quantum Zeitgeist",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rY1dram9ReEZIUGZHVm1JN0NiVGFxNVU4ZktWcWN4ZGJwVDMzTFhqNnFWcEFoNF9vdkp0WHRZMFRCeWh6Rnl0eHh2VTU1N2dudlhha21WUEo4R2RYVlpwaVFzc2ktYXY5aU5KaE40NWhGWkk4VXlMdEhR?oc=5",
+  "veroeffentlicht": "2026-12-19T09:52:23+00:00",
+  "bewertet_am": "2026-12-19T18:31:34+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f4f8f7287a2ded67",
+  "firma": "LionsBot",
+  "firma_key": "lionsbot",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LionsBot hat 84,4 Millionen US-Dollar eingesellt, um Reinigungs- und Industrieroboter für neue Branchen zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Eine substanzielle Finanzierungsrunde von über 84 Mio. USD unterstreicht das kommerzielle Potenzial der Roboterlösungen.",
+  "risiken": "Hoher Kapitalbedarf für die Skalierung von Hardware-Produktionen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 84.4,
+  "quelle": "google_news",
+  "titel": "LionsBot raises US$84.4 million to develop robots for new industries - Tech Edition",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSDhrQnFmNFU0TVQ2ZWtVLUVJWkZHZXNsZXF0X1Vqc190cV9XZkxtXy1qdzRXbG1ZRHlqNExjU1dEVGRLaHdjck5jeTZDejMwT3pwSjlrMmIyQlpIQlJxODNZUElvcnV0ZVE0cmNVXzBLa091OFpma0xoVDV5NUUyNi1IcEZVS2xYbXJWYW1NMVc4UVkzRkE?oc=5",
+  "veroeffentlicht": "2026-12-18T19:03:01+00:00",
+  "bewertet_am": "2026-12-19T18:31:34+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

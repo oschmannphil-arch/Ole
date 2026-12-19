@@ -7665,64 +7665,127 @@
     "datum": "2026-12-11",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Teter Timothy S. (EVP, General Counsel and Sec) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001696841-26-000020",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000020/xslF345X06/wk-form4_1797026527.xml",
-    "dokument": "xslF345X06/wk-form4_1797026527.xml"
+    "dokument": "xslF345X06/wk-form4_1797026527.xml",
+    "details": {
+     "insider": "Teter Timothy S.",
+     "rolle": "EVP, General Counsel and Sec",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: GAWEL SCOTT (Principal Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001243821-26-000009",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml",
-    "dokument": "xslF345X06/wk-form4_1796940724.xml"
+    "dokument": "xslF345X06/wk-form4_1796940724.xml",
+    "details": {
+     "insider": "GAWEL SCOTT",
+     "rolle": "Principal Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Teter Timothy S. (EVP, General Counsel and Sec) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001696841-26-000018",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml",
-    "dokument": "xslF345X06/wk-form4_1796940679.xml"
+    "dokument": "xslF345X06/wk-form4_1796940679.xml",
+    "details": {
+     "insider": "Teter Timothy S.",
+     "rolle": "EVP, General Counsel and Sec",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shoquist Debora (EVP, Operations) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001283854-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml",
-    "dokument": "xslF345X06/wk-form4_1796940636.xml"
+    "dokument": "xslF345X06/wk-form4_1796940636.xml",
+    "details": {
+     "insider": "Shoquist Debora",
+     "rolle": "EVP, Operations",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Parker Nicholas P. (Chief Commercial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002152188-26-000009",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml",
-    "dokument": "xslF345X06/wk-form4_1796940574.xml"
+    "dokument": "xslF345X06/wk-form4_1796940574.xml",
+    "details": {
+     "insider": "Parker Nicholas P.",
+     "rolle": "Chief Commercial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Kress Colette (EVP & Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001588670-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml",
-    "dokument": "xslF345X06/wk-form4_1796940517.xml"
+    "dokument": "xslF345X06/wk-form4_1796940517.xml",
+    "details": {
+     "insider": "Kress Colette",
+     "rolle": "EVP & Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Dabiri John (Aufsichtsrat), 439 Aktien für 56.947 $",
     "acc": "0001818224-26-000008",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml",
-    "dokument": "xslF345X06/wk-form4_1796852890.xml"
+    "dokument": "xslF345X06/wk-form4_1796852890.xml",
+    "details": {
+     "insider": "Dabiri John",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 439,
+     "verkauf_usd": 56947
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-09",
@@ -7746,19 +7809,37 @@
     "datum": "2026-12-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: COXE TENCH (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001197647-26-000015",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml",
-    "dokument": "xslF345X06/wk-form4_1796419973.xml"
+    "dokument": "xslF345X06/wk-form4_1796419973.xml",
+    "details": {
+     "insider": "COXE TENCH",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Teter Timothy S. (EVP, General Counsel and Sec), 30.000 Aktien für 4,5 Mio, $",
     "acc": "0001696841-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000016/xslF345X06/wk-form4_1795470863.xml",
-    "dokument": "xslF345X06/wk-form4_1795470863.xml"
+    "dokument": "xslF345X06/wk-form4_1795470863.xml",
+    "details": {
+     "insider": "Teter Timothy S.",
+     "rolle": "EVP, General Counsel and Sec",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 30000,
+     "verkauf_usd": 4542781
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-23",
@@ -7791,37 +7872,73 @@
     "datum": "2026-11-06",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: COXE TENCH (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001197647-26-000013",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000013/xslF345X06/wk-form4_1793999520.xml",
-    "dokument": "xslF345X06/wk-form4_1793999520.xml"
+    "dokument": "xslF345X06/wk-form4_1793999520.xml",
+    "details": {
+     "insider": "COXE TENCH",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-09",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: COXE TENCH (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001197647-26-000011",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000011/xslF345X06/wk-form4_1791579847.xml",
-    "dokument": "xslF345X06/wk-form4_1791579847.xml"
+    "dokument": "xslF345X06/wk-form4_1791579847.xml",
+    "details": {
+     "insider": "COXE TENCH",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Teter Timothy S. (EVP, General Counsel and Sec), 30.460 Aktien für 6,8 Mio, $",
     "acc": "0001696841-26-000014",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000014/xslF345X06/wk-form4_1790196985.xml",
-    "dokument": "xslF345X06/wk-form4_1790196985.xml"
+    "dokument": "xslF345X06/wk-form4_1790196985.xml",
+    "details": {
+     "insider": "Teter Timothy S.",
+     "rolle": "EVP, General Counsel and Sec",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 30460,
+     "verkauf_usd": 6786533
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-09-22",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: STEVENS MARK A (Aufsichtsrat), 1.366.000 Aktien für 300,1 Mio, $",
     "acc": "0001199039-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/xslF345X06/wk-form4_1790110579.xml",
-    "dokument": "xslF345X06/wk-form4_1790110579.xml"
+    "dokument": "xslF345X06/wk-form4_1790110579.xml",
+    "details": {
+     "insider": "STEVENS MARK A",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1366000,
+     "verkauf_usd": 300147095
+    },
+    "signal": "verkauf"
    }
   ]
  },
@@ -7833,19 +7950,37 @@
     "datum": "2026-12-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: ARNOLD FRANCES (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-501737",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "ARNOLD FRANCES",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shriram Kavitark Ram (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-501733",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Shriram Kavitark Ram",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-16",

@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-19T17:29:45+00:00",
- "ende": "2026-12-19T17:31:02+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
+ "letzter_lauf": "2026-12-19T18:29:36+00:00",
+ "ende": "2026-12-19T18:31:44+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 50,
  "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 10,
- "neue_bewertungen": 0,
+ "verarbeitet": 50,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 9,
-   "gemini-3.5-flash-lite": 12
+   "gemini-4-hydrogen": 10,
+   "gemini-3.5-flash-lite": 13
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 75,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 16.9,
+  "aelteste_analyse_stunden": 17.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,25 +59,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 9,
+  "abgerufen": 0,
   "firmen": 31
  },
  "kurse": {
   "ok": true,
-  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 11,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 29
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 13
+  "eintraege": 14
  },
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 452,
-  "neu": 0
+  "eintraege": 453,
+  "neu": 1
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -99,7 +103,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 266,
+   "anzahl": 300,
    "fehler": ""
   },
   {
