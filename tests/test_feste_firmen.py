@@ -33,7 +33,8 @@ def test_fixed_firm_result_only_when_stale():
 def test_prompt_names_fixed_firms():
     assert fixed_names(CFG) == ["NVIDIA", "Alphabet"]
     assert "NVIDIA, Alphabet" in system_prompt(["KI"], fixed_names(CFG))
-    assert "Fest beobachtete" not in system_prompt(["KI"])
+    assert "Fest beobachtete Firma:" in system_prompt(["KI"], ["NVIDIA"]) and "IMMER" in system_prompt(["KI"], ["NVIDIA"])
+    assert "fest beobachtete Firmen" not in system_prompt(["KI"])
 
 
 def test_cap_never_drops_protected(tmp_path, monkeypatch):

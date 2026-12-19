@@ -193,7 +193,8 @@ def fixed_firm_result(cfg: dict, assessments: list[dict], now: datetime, news=No
             errors.append(f"{f['firma']}: {exc}"[:120])
             continue
         hint = f"Fest beobachtete Firma: {f['firma']} ({f.get('ticker', '')}). Meldung zu dieser Firma bewerten."
-        items += [Item(make_id("google_news", r["url"] or r["titel"]), "google_news", r["titel"],
+        # ID mit Datum: bleibt eine Firma unbewertet, kommen dieselben Schlagzeilen am nächsten Tag erneut an die KI
+        items += [Item(make_id("feste_firmen", f"{r['url'] or r['titel']}|{now:%Y-%m-%d}"), "google_news", r["titel"],
                        f"{hint} Quelle: {r['quelle']}", r["url"], r["datum"]) for r in rows]
     if not items and not errors:
         return None
