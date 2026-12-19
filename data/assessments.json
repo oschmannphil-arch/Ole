@@ -17072,5 +17072,87 @@
   "veroeffentlicht": "2026-12-19T00:44:00+00:00",
   "bewertet_am": "2026-12-19T08:30:59+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4432b7abd6a72d81",
+  "firma": "Case45",
+  "firma_key": "case45",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Case45 hat eine Seed-Finanzierungsrunde in Höhe von 7,4 Millionen US-Dollar abgeschlossen, um seine Zero-Shot-Onkologie-KI auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 1
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Finanzierungsrunde ist erfolgreich abgeschlossen worden. Der Markt für KI im Gesundheitswesen und in der Onkologie wächst stark. Die Technologie zielt auf einen spezialisierten und hochrelevanten Anwendungsbereich ab.",
+  "risiken": "Hohe Konkurrenz im Bereich medizinischer KI und regulatorische Hürden bei klinischen Anwendungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "PATH",
+   "DOCS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 7.4,
+  "quelle": "google_news",
+  "titel": "Case45 Raises $7.4M Seed to Expand Zero-Shot Oncology AI - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnN4VGszekxrTFBBVzNtSDhyaUFveHBxRGVZc1BDNWJseGtUNno3YUIxcmJlbHZROWJ2cE5rUmZpaUhGV2lHbEdTTmdFRFNFRVhneUxPanBFMVEyVzJCQk1abXVSQW9ZTjFNV3VmejY5VjV1OUFYS2FjMUNrWW9xZmdoUQ?oc=5",
+  "veroeffentlicht": "2026-12-17T13:39:08+00:00",
+  "bewertet_am": "2026-12-19T10:32:50+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a6482193a386e6f2",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Batteriehersteller 6K plant einen SPAC-Merger im Wert von 550 Millionen US-Dollar, unterstützt durch drei beteiligte Firmen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Ein SPAC-Merger in dieser Größenordnung zeigt starkes Interesse von Investoren an fortschrittlicher Batteriefertigung und Materialtechnologie. 6K besetzt eine wichtige Nische in der Lieferkette für Energiespeicher.",
+  "risiken": "SPAC-Transaktionen bergen regulatorische Risiken und Marktschwankungen, zudem kann der tatsächliche Kapitalzufluss von Rückkäufen beeinflusst werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "JOBY",
+   "RIVN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.55,
+  "finanzierung_mio_usd": 550.0,
+  "quelle": "google_news",
+  "titel": "3 Firms Drive Battery Maker 6K's $550M SPAC Merger - Law360",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZlpBbThSeTlLY2RHcWNTZEFObG92cmltbXA2QkV1b1BTU2l0OE5Yb1JmM3Fhb3BuNVFzcE5BYVcwWVktcjcxOXpLSjFjWlEwN2d3NGtNNmJnZnZHekpSTWxFTl9fRzhSVkJKUmhXa0FHcVFzbWRCRVctNlNPNXZfanZsZFFYU2FORzhKOF9hbHdfX1V5VVhqX21fSWfSAVZBVV95cUxPRVllLUI3TmFsc1JVbWZrdDdycWNYUWtJdFh3a3BKa2REblFuVjhTZVVZZjh5YW1MQ1BsRXliZW5YUk9EbGo2UV9BeWF5UGI2aTM2VTZlZw?oc=5",
+  "veroeffentlicht": "2026-12-18T22:48:46+00:00",
+  "bewertet_am": "2026-12-19T10:32:50+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
