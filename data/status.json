@@ -1,28 +1,30 @@
 {
- "letzter_lauf": "2026-12-19T13:29:39+00:00",
- "ende": "2026-12-19T13:31:33+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 16,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 16,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-19T14:29:41+00:00",
+ "ende": "2026-12-19T14:31:51+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 22,
+ "uebersprungen": 2,
+ "verarbeitet": 22,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 5,
-   "gemini-3.5-flash-lite": 5
+   "gemini-4-hydrogen": 6,
+   "gemini-3.5-flash-lite": 6
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-19T13:32+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -30,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "16 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 71,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 12.9,
+  "aelteste_analyse_stunden": 13.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 6,
   "firmen": 28
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 15,
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 8,
   "kuerzel": 26
  },
  "termine": {
@@ -74,8 +76,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 443,
-  "neu": 4
+  "eintraege": 450,
+  "neu": 7
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -101,7 +103,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 290,
+   "anzahl": 285,
    "fehler": ""
   },
   {
@@ -125,7 +127,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 5,
    "fehler": ""
   },
   {

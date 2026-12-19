@@ -17334,5 +17334,45 @@
   "veroeffentlicht": "2026-12-17T14:17:00+00:00",
   "bewertet_am": "2026-12-19T12:31:25+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3ecbf84d9ff303ff",
+  "firma": "Interlatent",
+  "firma_key": "interlatent",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die KI-Startup-Firma Interlatent nimmt am Winter-Batch von Y Combinator teil.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Die Teilnahme an Y Combinator verschafft dem jungen Unternehmen hohe Sichtbarkeit und Zugang zu Top-Investoren. Der KI-Sektor wächst rasant, was den Marktwind verstärkt. Konkrete Finanzierungszahlen ausserhalb der YC-Standardförderung sind noch nicht umfassend beziffert.",
+  "risiken": "Hohe Konkurrenz im KI-Bereich und frühe Phase des Unternehmens mit ungewissem kommerziellen Erfolg.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Madhuri Dixit's 21-year-old son Ryan Nene takes AI startup Interlatent to Y Combinator's winter... - Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxON2lMU19yeHY1V05jY0EzYXFkbjZibDZHbXNMRjBrdVB6SnNncktiZ1FHdjNnMXlwb3h2eHRqZGdwaUlOLUtQQW9Xb0g2UFZ4bUhVbTZpOTAzRTZnckE1VmhHNGRscXRlaU0yTVlqWXZBNk1wdUJSemo4SkFfMTZ5b0tndm5mYXVFNUNOdUZocXVOR3FBNlFfSndFaVUyUWhPUUJ2bXo1TEhpTjVQTUtScktlZlc4T01MdzFscDZ0QUpVTkhsU0FVS09xMV8tY0VoUld1YWxlRzhDU19zS1VzRkE0Mm0wdzk5dGF2WGlWcGRjX29QQUxkQlhOQdIBgAJBVV95cUxNc3ZTd0Q5NUFSZWhZdW5qeWRHb3ZaOXdZNEV4N3ozMWFZY3MwWkEtb3FZUUs3TVNnQ0tBY3dhUGRSUFV2cm5ROEliSE55LVlZZmZjRnhFMFBjVWMzWVotYW5fS3dJenB3V1hrQ05IN0NmX3dzdGxsSkdXUXhNV3NMWV9PQTYtbmt6aXZkTENmNVpDSU9wSWFQeVllQk80TkpPLWVHNlpGeWxpWGhpNlZHTHdIME1ab1ZtVG41QzlzREszOTRua1dpM04tUEZfc0hnTGJqdmstblF1T09DaUdWLXIxVGtQbHd1Z3ZzclR1Wk1ZdWQwMF8wQ1BDWWhDYTBu?oc=5",
+  "veroeffentlicht": "2026-12-19T12:41:17+00:00",
+  "bewertet_am": "2026-12-19T14:31:15+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
