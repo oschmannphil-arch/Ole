@@ -5821,5 +5821,268 @@
     "dokument": "ea0306273-8k_ondas.htm"
    }
   ]
+ },
+ "prologium": {
+  "cik": 2137754,
+  "abgerufen_am": "2026-12-19T02:29:49+00:00",
+  "ereignisse": []
+ },
+ "deep fission": {
+  "cik": 1918102,
+  "abgerufen_am": "2026-12-19T02:29:49+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-18",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001104659-26-138893",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138893/tm2628600-6_424b5.htm",
+    "dokument": "tm2628600-6_424b5.htm"
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
+    "acc": "0001104659-26-138876",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926138876/tm2632162d1_8k.htm",
+    "dokument": "tm2632162d1_8k.htm"
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: GLANVILLE THOMAS S (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136669",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926136669/xslF345X06/tm2631781-5_4seq1.xml",
+    "dokument": "xslF345X06/tm2631781-5_4seq1.xml",
+    "details": {
+     "insider": "GLANVILLE THOMAS S",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Goldman Tepper Leslie (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136668",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926136668/xslF345X06/tm2631781-4_4seq1.xml",
+    "dokument": "xslF345X06/tm2631781-4_4seq1.xml",
+    "details": {
+     "insider": "Goldman Tepper Leslie",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Angell Jonathon (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136667",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926136667/xslF345X06/tm2631781-3_4seq1.xml",
+    "dokument": "xslF345X06/tm2631781-3_4seq1.xml",
+    "details": {
+     "insider": "Angell Jonathon",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Muller Elizabeth (CEO, President, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136666",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926136666/xslF345X06/tm2631781-2_4seq1.xml",
+    "dokument": "xslF345X06/tm2631781-2_4seq1.xml",
+    "details": {
+     "insider": "Muller Elizabeth",
+     "rolle": "CEO, President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: JANOVER BLAKE (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136665",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926136665/xslF345X06/tm2631781-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2631781-1_4seq1.xml",
+    "details": {
+     "insider": "JANOVER BLAKE",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Muller Richard (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-135307",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926135307/xslF345X06/tm2631398-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2631398-1_4seq1.xml",
+    "details": {
+     "insider": "Muller Richard",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001104659-26-134628",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926134628/tm2631267d1_8k.htm",
+    "dokument": "tm2631267d1_8k.htm"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: JANOVER BLAKE (Aufsichtsrat), 5.000 Aktien für 11.079 $",
+    "acc": "0001104659-26-129202",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926129202/xslF345X06/tm2630090-3_4seq1.xml",
+    "dokument": "xslF345X06/tm2630090-3_4seq1.xml",
+    "details": {
+     "insider": "JANOVER BLAKE",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 5000,
+     "kauf_usd": 11079,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Peres Mark Wayne (Chief Nuclear Officer), 2.525 Aktien für 5.000 $",
+    "acc": "0001104659-26-129201",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926129201/xslF345X06/tm2630090-2_4seq1.xml",
+    "dokument": "xslF345X06/tm2630090-2_4seq1.xml",
+    "details": {
+     "insider": "Peres Mark Wayne",
+     "rolle": "Chief Nuclear Officer",
+     "kauf_stueck": 2525,
+     "kauf_usd": 5000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Muller Richard (Chief Technology Officer), 15.000 Aktien für 31.697 $",
+    "acc": "0001104659-26-129199",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926129199/xslF345X06/tm2630090-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2630090-1_4seq1.xml",
+    "details": {
+     "insider": "Muller Richard",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 15000,
+     "kauf_usd": 31697,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Goldman Tepper Leslie (Aufsichtsrat), 5.128 Aktien für 10.000 $",
+    "acc": "0001104659-26-128614",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926128614/xslF345X06/tm2629955-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2629955-1_4seq1.xml",
+    "details": {
+     "insider": "Goldman Tepper Leslie",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 5128,
+     "kauf_usd": 10000,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Kauf: Muller Elizabeth (CEO, President, Aufsichtsrat, Großaktionär >10 %), 10.000 Aktien für 21.612 $",
+    "acc": "0001104659-26-127276",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926127276/xslF345X06/tm2629747-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2629747-1_4seq1.xml",
+    "details": {
+     "insider": "Muller Elizabeth",
+     "rolle": "CEO, President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 10000,
+     "kauf_usd": 21612,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001104659-26-122741",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926122741/tmb-20260930x10q.htm",
+    "dokument": "tmb-20260930x10q.htm"
+   },
+   {
+    "datum": "2026-10-20",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001104659-26-117389",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926117389/tm2627978d1_8k.htm",
+    "dokument": "tm2627978d1_8k.htm"
+   },
+   {
+    "datum": "2026-09-21",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001104659-26-109201",
+    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926109201/tm2625786d1_8k.htm",
+    "dokument": "tm2625786d1_8k.htm"
+   }
+  ]
  }
 }

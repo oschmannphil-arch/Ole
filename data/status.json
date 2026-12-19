@@ -1,28 +1,26 @@
 {
- "letzter_lauf": "2026-12-19T01:29:42+00:00",
- "ende": "2026-12-19T01:30:52+00:00",
+ "letzter_lauf": "2026-12-19T02:29:49+00:00",
+ "ende": "2026-12-19T02:32:29+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 10,
- "verarbeitet": 0,
- "offen": 13,
- "neue_bewertungen": 0,
+ "neue_meldungen": 48,
+ "uebersprungen": 3,
+ "verarbeitet": 48,
+ "offen": 0,
+ "neue_bewertungen": 9,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 23,
+   "gemini-4-hydrogen": 24,
    "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-19T01:33+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -30,12 +28,16 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 66,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.9,
+  "firmen_mit_analyse_pflicht": 69,
+  "ohne_analyse": [
+   "atomic industries",
+   "deep fission",
+   "prologium"
+  ],
+  "aelteste_analyse_stunden": 19.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,14 +59,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
-  "firmen": 23
+  "abgerufen": 2,
+  "firmen": 25
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 2,
-  "kuerzel": 17
+  "fehler": "PRLG: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
+  "abgerufen": 1,
+  "kuerzel": 19
  },
  "termine": {
   "ok": true,
@@ -74,8 +76,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 383,
-  "neu": 0
+  "eintraege": 384,
+  "neu": 1
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -101,7 +103,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 342,
+   "anzahl": 359,
    "fehler": ""
   },
   {
@@ -125,7 +127,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 5,
+   "anzahl": 4,
    "fehler": ""
   },
   {

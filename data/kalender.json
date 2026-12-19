@@ -64,9 +64,11 @@
   "MP": "2026-12-18T15:29:43+00:00",
   "DOW": "2026-12-18T15:29:43+00:00",
   "CNA.L": "2026-12-18T15:29:43+00:00",
-  "GVAI": "2026-12-18T22:29:43+00:00"
+  "GVAI": "2026-12-18T22:29:43+00:00",
+  "FISN": "2026-12-19T02:29:49+00:00",
+  "PRLG": "2026-12-19T02:29:49+00:00"
  },
- "aktualisiert": "2026-12-19T01:29:42+00:00",
+ "aktualisiert": "2026-12-19T02:29:49+00:00",
  "events": [
   {
    "id": "401cf8b25be2",
@@ -4391,6 +4393,61 @@
    ]
   },
   {
+   "id": "3dba5ec3fbae",
+   "dedupe_key": "yahoo||2026-11-04|quartalszahlen deep fission fisn",
+   "key": "earnings|FISN|2026-11-04",
+   "serie": "earnings|FISN",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen Deep Fission (FISN)",
+   "description": "",
+   "start": "2026-11-04",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 100,
+     "relevance_reason": "FISN – eigene Quartalszahlen · direkt genannt: Deep Fission",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/FISN",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/FISN"
+    }
+   ],
+   "outcome": "EPS -0,36 $ (Konsens -1,18 $, Überraschung +69,49 %)",
+   "notes": "",
+   "extra": {
+    "ticker": "FISN",
+    "zeitpunkt": "AMC",
+    "eps_konsens": -1.18,
+    "eps_ist": -0.36,
+    "ueberraschung": 69.49,
+    "umsatz_ist": null
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-19T02:29:49Z",
+   "last_changed": "2026-12-19T02:29:49Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|FISN|2026-11-04"
+   ]
+  },
+  {
    "id": "461c7a4f76f2",
    "dedupe_key": "yahoo||2026-11-04|quartalszahlen energy fuels uuuu",
    "key": "earnings|UUUU|2026-11-04",
@@ -4788,6 +4845,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 30,
+     "relevance_reason": "FISN – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 30,
+     "relevance_reason": "PRLG – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -4961,6 +5034,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 30,
+     "relevance_reason": "FISN – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 30,
+     "relevance_reason": "PRLG – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -5085,6 +5174,22 @@
      "name": "Forge Nano",
      "score": 30,
      "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 30,
+     "relevance_reason": "FISN – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 30,
+     "relevance_reason": "PRLG – Vergleichsfirma im Sektor Energie: CEG (CEG)",
      "berechnet": true
     },
     {
@@ -5383,6 +5488,22 @@
      "name": "Forge Nano",
      "score": 30,
      "relevance_reason": "NANO – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 30,
+     "relevance_reason": "FISN – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 30,
+     "relevance_reason": "PRLG – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -8052,6 +8173,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 30,
+     "relevance_reason": "FISN – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 30,
+     "relevance_reason": "PRLG – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -8208,7 +8345,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9038,7 +9175,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9592,7 +9729,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10531,9 +10668,9 @@
     {
      "ticker": "",
      "firma_key": "dzyne",
-     "name": "DZYNE",
+     "name": "Ondas",
      "score": 35,
-     "relevance_reason": "DZYNE – Branchenbegriff: Robotics (Sektor Robotik)",
+     "relevance_reason": "Ondas – Branchenbegriff: Robotics (Sektor Robotik)",
      "berechnet": true
     },
     {
@@ -10542,6 +10679,14 @@
      "name": "World Mechanics",
      "score": 35,
      "relevance_reason": "World Mechanics – Branchenbegriff: Robotics (Sektor Robotik)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lionsbot",
+     "name": "LionsBot",
+     "score": 35,
+     "relevance_reason": "LionsBot – Branchenbegriff: Robotics (Sektor Robotik)",
      "berechnet": true
     }
    ],
@@ -11238,7 +11383,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14151,6 +14296,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -14172,14 +14333,6 @@
      "name": "Oracle",
      "score": 40,
      "relevance_reason": "ORCL – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 40,
-     "relevance_reason": "SMR – globaler Taktgeber (US Bureau of Economic Analysis) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -14431,6 +14584,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -14452,14 +14621,6 @@
      "name": "Oracle",
      "score": 40,
      "relevance_reason": "ORCL – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 40,
-     "relevance_reason": "SMR – globaler Taktgeber (US Bureau of Economic Analysis) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -16608,7 +16769,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16814,7 +16975,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -17094,6 +17255,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -17115,14 +17292,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -17206,7 +17375,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -19906,6 +20075,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -19927,14 +20112,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -21817,6 +21994,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -21838,14 +22031,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -22359,6 +22544,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -22484,14 +22685,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -24770,6 +24963,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -24791,14 +25000,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -25311,7 +25512,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -25723,6 +25924,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -25744,14 +25961,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -25940,6 +26149,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -26065,14 +26290,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -26497,7 +26714,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26777,6 +26994,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -26798,14 +27031,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -27387,6 +27612,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -27408,14 +27649,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -27560,6 +27793,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -27685,14 +27934,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -27994,6 +28235,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -28015,14 +28272,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -28180,7 +28429,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28406,7 +28655,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28686,6 +28935,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -28707,14 +28972,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -28963,6 +29220,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -28984,14 +29257,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -29136,6 +29401,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -29262,14 +29543,6 @@
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -29390,7 +29663,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29915,6 +30188,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -29936,14 +30225,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -30289,6 +30570,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -30414,14 +30711,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -30714,6 +31003,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -30735,14 +31040,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -31044,6 +31341,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -31065,14 +31378,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -31531,6 +31836,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -31552,14 +31873,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -31748,6 +32061,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -31873,14 +32202,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -32173,6 +32494,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -32194,14 +32531,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -32704,6 +33033,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -32725,14 +33070,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -33226,6 +33563,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -33247,14 +33600,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -33399,6 +33744,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -33524,14 +33885,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -33877,6 +34230,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -33898,14 +34267,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -34242,6 +34603,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -34263,14 +34640,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (US Federal Reserve (FOMC)) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -34773,6 +35142,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 32,
+     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 32,
+     "relevance_reason": "PRLG – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -34794,14 +35179,6 @@
      "name": "Oracle",
      "score": 32,
      "relevance_reason": "ORCL – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMR",
-     "firma_key": "nuscale power",
-     "name": "NuScale Power",
-     "score": 32,
-     "relevance_reason": "SMR – globaler Taktgeber (Institute for Supply Management) · Fertigung Entwicklung, Zulassung (Oregon), USA",
      "berechnet": true
     }
    ],
@@ -35034,6 +35411,22 @@
      "berechnet": true
     },
     {
+     "ticker": "FISN",
+     "firma_key": "deep fission",
+     "name": "Deep Fission",
+     "score": 40,
+     "relevance_reason": "FISN – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRLG",
+     "firma_key": "prologium",
+     "name": "ProLogium",
+     "score": 40,
+     "relevance_reason": "PRLG – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -35159,14 +35552,6 @@
      "name": "Energy Fuels",
      "score": 40,
      "relevance_reason": "UUUU – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 40,
-     "relevance_reason": "XE – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -35392,7 +35777,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35440,7 +35825,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35487,7 +35872,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35503,7 +35888,7 @@
    "category": "corporate",
    "subtype": "ipo",
    "title": "Börsengang: OpenAI",
-   "description": "Börsengang erwartet: Anfang 2027 (spätestes Datum des Zeitraums)",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "start": "2027-12-31",
    "end": "",
    "all_day": true,
@@ -35535,7 +35920,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35591,7 +35976,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T01:29:42Z",
+   "retrieved_at": "2026-12-19T02:29:49Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36454,14 +36839,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 8,
-   "abgerufen_am": "2026-12-19T01:29:42+00:00"
+   "abgerufen_am": "2026-12-19T02:29:49+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-19T01:29:42+00:00"
+   "anzahl": 1,
+   "abgerufen_am": "2026-12-19T02:29:49+00:00"
   },
   "house": {
    "ok": true,
@@ -36566,7 +36951,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-19T01:29:42+00:00"
+   "abgerufen_am": "2026-12-19T02:29:49+00:00"
   }
  },
  "log": [
