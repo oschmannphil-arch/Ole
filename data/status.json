@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-19T08:29:43+00:00",
- "ende": "2026-12-19T08:31:04+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 6,
+ "letzter_lauf": "2026-12-19T09:29:36+00:00",
+ "ende": "2026-12-19T09:30:40+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
  "uebersprungen": 0,
- "verarbeitet": 6,
- "offen": 0,
- "neue_bewertungen": 2,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
@@ -31,13 +27,16 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 72,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.9,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 26.9,
+  "analysen_veraltet": [
+   "6k",
+   "last energy"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [
@@ -58,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 27
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "kuerzel": 21
  },
  "termine": {
@@ -132,7 +131,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 6,
    "fehler": ""
   },
   {
