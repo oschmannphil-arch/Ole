@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-19T15:44:55+00:00",
- "ende": "2026-12-19T15:46:24+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-19T16:29:40+00:00",
+ "ende": "2026-12-19T16:31:39+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 19,
+ "uebersprungen": 4,
+ "verarbeitet": 19,
+ "offen": 0,
+ "neue_bewertungen": 10,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 9,
+   "gemini-3.5-flash-lite": 12
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -30,18 +28,18 @@
    "google-suche": "2026-12-19T16:41+00:00"
   },
   "nachholen": {
-   "analyse": true,
-   "bewertung": true
+   "analyse": false,
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 72,
+  "firmen_mit_analyse_pflicht": 75,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 15.2,
+  "aelteste_analyse_stunden": 15.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,14 +61,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 28
+  "abgerufen": 20,
+  "firmen": 31
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 26
+  "abgerufen": 15,
+  "kuerzel": 29
  },
  "termine": {
   "ok": true,
@@ -83,7 +81,7 @@
   "eintraege": 452,
   "neu": 0
  },
- "analysen": 0,
+ "analysen": 3,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -107,7 +105,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 306,
+   "anzahl": 277,
    "fehler": ""
   },
   {
@@ -131,7 +129,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 4,
    "fehler": ""
   },
   {
@@ -148,9 +146,9 @@
   },
   {
    "name": "feste_firmen",
-   "ok": false,
-   "anzahl": 6,
-   "fehler": "Alphabet: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%22Alphabet%22+OR+%22Goog"
+   "ok": true,
+   "anzahl": 9,
+   "fehler": ""
   }
  ]
 }
