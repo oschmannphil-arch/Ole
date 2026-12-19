@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-19T19:56:07+00:00",
- "ende": "2026-12-19T19:57:17+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 13,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-19T20:29:43+00:00",
+ "ende": "2026-12-19T20:31:10+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 18,
+ "uebersprungen": 4,
+ "verarbeitet": 18,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
-   "gemini-3.5-flash-lite": 13
+   "gemini-4-hydrogen": 11,
+   "gemini-3.5-flash-lite": 14
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,16 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 75,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.4,
+  "firmen_mit_analyse_pflicht": 78,
+  "ohne_analyse": [
+   "constellation energy",
+   "instinct",
+   "oklo"
+  ],
+  "aelteste_analyse_stunden": 19.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,13 +64,13 @@
   "ok": true,
   "fehler": "",
   "abgerufen": 2,
-  "firmen": 31
+  "firmen": 33
  },
  "kurse": {
   "ok": true,
   "fehler": "",
   "abgerufen": 2,
-  "kuerzel": 29
+  "kuerzel": 31
  },
  "termine": {
   "ok": true,
@@ -99,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 266,
+   "anzahl": 276,
    "fehler": ""
   },
   {

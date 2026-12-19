@@ -8580,19 +8580,571 @@
     "datum": "2026-10-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: ARNOLD FRANCES (Aufsichtsrat), 83 Aktien für 28.257 $",
     "acc": "0001193125-26-412669",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526412669/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "ARNOLD FRANCES",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 83,
+     "verkauf_usd": 28257
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-29",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: WALKER JOHN KENT (President, Global Affairs, CLO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-408019",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526408019/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "WALKER JOHN KENT",
+     "rolle": "President, Global Affairs, CLO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   }
+  ]
+ },
+ "constellation energy": {
+  "cik": 1868275,
+  "abgerufen_am": "2026-12-19T20:29:43+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0001868275-26-000125",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+    "dokument": "ceg-20261209.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001868275-26-000119",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
+    "dokument": "ceg-20260930.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen, Mitteilung an Investoren",
+    "acc": "0001868275-26-000116",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
+    "dokument": "ceg-20261109.htm"
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Harrington Charles L. (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000905148-26-004335",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826004335/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Harrington Charles L.",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: CRANDALL ROGER W (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0000905148-26-004333",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000090514826004333/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "CRANDALL ROGER W",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   }
+  ]
+ },
+ "oklo": {
+  "cik": 1849056,
+  "abgerufen_am": "2026-12-19T20:29:43+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Renner Alexandra (Chief Product Officer), 504 Aktien für 9.537 $",
+    "acc": "0002147680-26-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000026/xslF345X06/wk-form4_1797370685.xml",
+    "dokument": "xslF345X06/wk-form4_1797370685.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 504,
+     "verkauf_usd": 9537
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Hanson John (Chief of Staff), 489 Aktien für 9.253 $",
+    "acc": "0002146828-26-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000018/xslF345X06/wk-form4_1797370370.xml",
+    "dokument": "xslF345X06/wk-form4_1797370370.xml",
+    "details": {
+     "insider": "Hanson John",
+     "rolle": "Chief of Staff",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 489,
+     "verkauf_usd": 9253
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Renner Alexandra (Chief Product Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002147680-26-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000024/xslF345X06/wk-form4_1797369904.xml",
+    "dokument": "xslF345X06/wk-form4_1797369904.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: DeWitte Jacob (Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002021433-26-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000027/xslF345X06/wk-form4_1797282874.xml",
+    "dokument": "xslF345X06/wk-form4_1797282874.xml",
+    "details": {
+     "insider": "DeWitte Jacob",
+     "rolle": "Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Cochran Caroline (Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002021786-26-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000027/xslF345X06/wk-form4_1797282755.xml",
+    "dokument": "xslF345X06/wk-form4_1797282755.xml",
+    "details": {
+     "insider": "Cochran Caroline",
+     "rolle": "Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 348 Aktien für 6.970 $",
+    "acc": "0002146790-26-000039",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000039/xslF345X06/wk-form4_1797023830.xml",
+    "dokument": "xslF345X06/wk-form4_1797023830.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 348,
+     "verkauf_usd": 6970
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 224 Aktien für 4.314 $",
+    "acc": "0002146790-26-000037",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000037/xslF345X06/wk-form4_1796851308.xml",
+    "dokument": "xslF345X06/wk-form4_1796851308.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 224,
+     "verkauf_usd": 4314
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 567 Aktien für 12.241 $",
+    "acc": "0002146790-26-000035",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000035/xslF345X06/wk-form4_1796679057.xml",
+    "dokument": "xslF345X06/wk-form4_1796679057.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 567,
+     "verkauf_usd": 12241
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Bealmear Richard Craig (Chief Financial Officer), 16.858 Aktien für 370.190 $",
+    "acc": "0001855623-26-000024",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000024/xslF345X06/wk-form4_1796332223.xml",
+    "dokument": "xslF345X06/wk-form4_1796332223.xml",
+    "details": {
+     "insider": "Bealmear Richard Craig",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 16858,
+     "verkauf_usd": 370190
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Cochran Caroline (Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %), 80.000 Aktien für 1,8 Mio, $",
+    "acc": "0002021786-26-000025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000025/xslF345X06/wk-form4_1796246491.xml",
+    "dokument": "xslF345X06/wk-form4_1796246491.xml",
+    "details": {
+     "insider": "Cochran Caroline",
+     "rolle": "Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 80000,
+     "verkauf_usd": 1840200
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: DeWitte Jacob (Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %), 80.000 Aktien für 1,8 Mio, $",
+    "acc": "0002021433-26-000025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000025/xslF345X06/wk-form4_1796246417.xml",
+    "dokument": "xslF345X06/wk-form4_1796246417.xml",
+    "details": {
+     "insider": "DeWitte Jacob",
+     "rolle": "Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 80000,
+     "verkauf_usd": 1840200
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002164059-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/xslF345X06/wk-form4_1796160667.xml",
+    "dokument": "xslF345X06/wk-form4_1796160667.xml"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146828-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/xslF345X06/wk-form4_1796160612.xml",
+    "dokument": "xslF345X06/wk-form4_1796160612.xml"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002080717-26-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/xslF345X06/wk-form4_1796160550.xml",
+    "dokument": "xslF345X06/wk-form4_1796160550.xml"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002163354-26-000006",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/xslF345X06/wk-form4_1796160499.xml",
+    "dokument": "xslF345X06/wk-form4_1796160499.xml"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002147680-26-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/xslF345X06/wk-form4_1796160461.xml",
+    "dokument": "xslF345X06/wk-form4_1796160461.xml"
+   },
+   {
+    "datum": "2026-11-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000033",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000033/xslF345X06/wk-form4_1795469599.xml",
+    "dokument": "xslF345X06/wk-form4_1795469599.xml"
+   },
+   {
+    "datum": "2026-11-19",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000031",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000031/xslF345X06/wk-form4_1795123188.xml",
+    "dokument": "xslF345X06/wk-form4_1795123188.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002163354-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000004/xslF345X06/wk-form4_1794951615.xml",
+    "dokument": "xslF345X06/wk-form4_1794951615.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002147680-26-000018",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000018/xslF345X06/wk-form4_1794951544.xml",
+    "dokument": "xslF345X06/wk-form4_1794951544.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146828-26-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000014/xslF345X06/wk-form4_1794951467.xml",
+    "dokument": "xslF345X06/wk-form4_1794951467.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000029/xslF345X06/wk-form4_1794951432.xml",
+    "dokument": "xslF345X06/wk-form4_1794951432.xml"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
+    "acc": "0001849056-26-000055",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm",
+    "dokument": "oklo-20261111.htm"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0000905148-26-004999",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000090514826004999/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002080717-26-000015",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000015/xslF345X06/wk-form4_1794863002.xml",
+    "dokument": "xslF345X06/wk-form4_1794863002.xml"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001595888-26-000165",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000159588826000165/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000027",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000027/xslF345X06/wk-form4_1794347507.xml",
+    "dokument": "xslF345X06/wk-form4_1794347507.xml"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001628280-26-071319",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm",
+    "dokument": "oklo-20260930.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000025/xslF345X06/wk-form4_1793912960.xml",
+    "dokument": "xslF345X06/wk-form4_1793912960.xml"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001855623-26-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000022/xslF345X06/wk-form4_1793827087.xml",
+    "dokument": "xslF345X06/wk-form4_1793827087.xml"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002021433-26-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000023/xslF345X06/wk-form4_1793827021.xml",
+    "dokument": "xslF345X06/wk-form4_1793827021.xml"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002021786-26-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000023/xslF345X06/wk-form4_1793826972.xml",
+    "dokument": "xslF345X06/wk-form4_1793826972.xml"
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146828-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000012/xslF345X06/wk-form4_1793655014.xml",
+    "dokument": "xslF345X06/wk-form4_1793655014.xml"
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002147680-26-000016",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000016/xslF345X06/wk-form4_1793654922.xml",
+    "dokument": "xslF345X06/wk-form4_1793654922.xml"
+   },
+   {
+    "datum": "2026-10-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000023/xslF345X06/wk-form4_1792700558.xml",
+    "dokument": "xslF345X06/wk-form4_1792700558.xml"
+   },
+   {
+    "datum": "2026-10-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000021/xslF345X06/wk-form4_1792527961.xml",
+    "dokument": "xslF345X06/wk-form4_1792527961.xml"
+   },
+   {
+    "datum": "2026-10-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146828-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000010/xslF345X06/wk-form4_1792095818.xml",
+    "dokument": "xslF345X06/wk-form4_1792095818.xml"
+   },
+   {
+    "datum": "2026-10-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002147680-26-000014",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000014/xslF345X06/wk-form4_1792095757.xml",
+    "dokument": "xslF345X06/wk-form4_1792095757.xml"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000019/xslF345X06/wk-form4_1791923982.xml",
+    "dokument": "xslF345X06/wk-form4_1791923982.xml"
+   },
+   {
+    "datum": "2026-10-08",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0002146790-26-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000017/xslF345X06/wk-form4_1791490531.xml",
+    "dokument": "xslF345X06/wk-form4_1791490531.xml"
    }
   ]
  }

@@ -18086,5 +18086,175 @@
   "veroeffentlicht": "2026-12-18T19:03:01+00:00",
   "bewertet_am": "2026-12-19T18:31:34+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "665ddc31407d4063",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Oklo baut seine Nuklearbrennstoff-Allianz aus, um das langfristige Wachstum und die Versorgung für seine Mikroreaktoren zu sichern.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Oklo ist ein führender Entwickler von Kernkraft-Mikroreaktoren (SMRs) mit starkem Rückenwind durch den steigenden Energiebedarf von Rechenzentren und KI. Die Allianz stärkt die Lieferkette für Brennstoffe.",
+  "risiken": "Regulatorische Hürden bei der nuklearen Zulassung und Verzögerungen beim Bau erster kommerzieller Reaktoren.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "SMR",
+   "LEU",
+   "CEG"
+  ],
+  "aliase": [
+   "Oklo Inc"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oklo Expands Nuclear Fuel Alliance: Can It Fuel Long-Term Growth? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPamJ6R1YtZkFpNTlZR0ROVXFPOGkyVHU0VV9nU1NmWWM1aTNhbzZHZVpPbEdweVZGeW5RY2VFRVFTcUpnLW44QXFZZTFkX3JHcXg2RlZrTFZZZldlTUhiTmxjcDRnVTJkM0Y1MUMzbDhKRW51Q2Z3ai1QTzBvR0FKc0poNi1yVXVKdzA3Z3Zrdk12Mjdkd0E?oc=5",
+  "veroeffentlicht": "2026-12-18T13:46:00+00:00",
+  "bewertet_am": "2026-12-19T20:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6748116136ce9c0d",
+  "firma": "Constellation Energy",
+  "firma_key": "constellation energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Constellation Energy rollt das Projekt Atlas für seine Nuklearflotte aus, um die Stromversorgung für industrielle Großabnehmer und Rechenzentren zu optimieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Constellation Energy ist der größte Betreiber von Kernkraftwerken in den USA und profitiert massiv vom Trend, Rechenzentren direkt mit CO2-freier Grundlastenergie zu versorgen.",
+  "risiken": "Hohe Kapitalintensität und strikte atomrechtliche Regulierung.",
+  "boersenkuerzel": "CEG",
+  "vergleichsfirmen": [
+   "VST",
+   "NEE",
+   "OKLO"
+  ],
+  "aliase": [
+   "Constellation Energy Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Constellation Energy (CEG) Rolls Out Project Atlas For Its Nuclear Fleet - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYnlicE1uazlwWlRNSjRVRWg4T29tMERQaUNtQlRGaDJidUk3NllkdDVSX1YtLVZ5aFNzSnZueE1kc0ppbTJLdHZ4VjFNM0dTV0xDVTFGVWtqLVY5RDBja1RUZ1A5UnJJWHF6RGo3d1BWV1dvaDdDVDI0UExaZTZuTW54WmF6Sk5RcDdrc3V1U3VPekhheXQzZzlkS1FPZTVkNG9faQ?oc=5",
+  "veroeffentlicht": "2026-12-18T18:09:36+00:00",
+  "bewertet_am": "2026-12-19T20:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d73008caabdc4236",
+  "firma": "Instinct",
+  "firma_key": "instinct",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Instinct hat in einer neuen Finanzierungsrunde 1 Milliarde US-Dollar bei einer Bewertung von 10 Milliarden US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Milliardenfinanzierung unterstreicht das immense Kapitalinteresse an fortgeschrittenen KI-Startups. Die Bewertung von 10 Mrd. USD positioniert das Unternehmen als bedeutenden Player.",
+  "risiken": "Intensiver Wettbewerb im KI-Sektor und hoher Kapitalbedarf für das Training von Modellen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [
+   "Instinct AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 10.0,
+  "finanzierung_mio_usd": 1000.0,
+  "quelle": "google_news",
+  "titel": "AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune - UA.NEWS",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnVTY1NGR1VtbmY2cTRpdFoxVklVR3BtOURWRGsydm9mUDJOTnRFalZ5UkRpUFhHVzdYUDRpRVRkQWQzMEZhclI3UkFQaUotLXZYTFBNX2ZhMThVd1lwcjRxdHNiTlRnOS1rdG5oZWFNaVlzRE5aRjN4ZHI0TDJVeEhvdkpCcTVpaG9uWHZpTktkVHlsS2E4Qy1IVGQ?oc=5",
+  "veroeffentlicht": "2026-12-19T15:28:07+00:00",
+  "bewertet_am": "2026-12-19T20:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b7c9235bcaac90b5",
+  "firma": "Dynolt",
+  "firma_key": "dynolt",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nach dem Rollout von 100.000 EV-Ladegeräten hat Dynolt 5 Millionen US-Dollar eingesammelt, um Leistungselektronik jenseits von Elektrofahrzeugen zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Dynolt expandiert mit seiner Expertise in Leistungselektronik in wachstumsstarke Bereiche wie Netzinfrastruktur und industrielle Stromversorgung, was für die Energieversorgung von Rechenzentren relevant ist.",
+  "risiken": "Geringes Fundingvolumen im Vergleich zu großen Halbleiter- und Energieunternehmen; stark umkämpfter Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ENPH",
+   "SEDG",
+   "ON"
+  ],
+  "aliase": [
+   "Dynolt Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 5.0,
+  "quelle": "google_news",
+  "titel": "After 1 lakh EV chargers in 18 months, Dynolt raises $5 million to take power electronics beyond EVs - Indian Startup News",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVGthSUJkeGhvTEFWcVpfbktKY2IzSy1qOFA1d2E1ZFJPdUVuZExvTWwzLUR0ZDZ2YzdxQ1NRVW5CRXd1cGNYY2hEd0hGaElTMDZNdTdkYkFOS2cyWi0tODNEb2ItbjhLOGpSNTUwdDVRejR2TmJIMDVzRDNDeTRPWjZEQjFNSDVQdWluR3BtWDVkdFBnREJqVjZXaFJCbWNXLUpYUnRhZ0pnY2tCdEFtd3Bmb1ZoUHBJS1ltdXhhWFRBLW5HUFVQUEtabkl0Sk9zNF9yV0RmU0pNdVYxT2fSAd4BQVVfeXFMTVRrYUlCZHhob0xBVnFaX25LSmNiM0stajhQNXdhNWRST3VFbmRMb01sMy1EdGQ2dmM3cUNTUVVuQkV3dXBjWGNoRHdIRmhJUzA2TXU3ZGJBTktnMlotLTgzRG9iLW44SzhqUjU1MHQ1UXo0dk5iSDA1c0QzQ3k0T1o2REIxTUg1UHVpbkdwbVg1ZHRQZ0RCalY2V2hSQm1jVy1KWFJ0YWdKZ2NrQnRBbXdwZm9WaFBwSUtZbXV4YVhUQS1uR1BVUFBLWm5JdEpPczRfcldEZlNKTXVWMU9n?oc=5",
+  "veroeffentlicht": "2026-12-19T13:27:06+00:00",
+  "bewertet_am": "2026-12-19T20:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
