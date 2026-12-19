@@ -16661,7 +16661,7 @@
   "item_id": "1072d018fbb9378f",
   "firma": "ProLogium",
   "firma_key": "prologium",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -16676,11 +16676,11 @@
    "staat": 6
   },
   "score": 71,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 70,
   "sicherheit": "hoch",
   "begruendung": "ProLogium zählt zu den führenden Entwicklern von Festkörperbatterien. Die Anpassung der SPAC-Bewertung auf 2,5 Mrd. USD zeigt, dass an der Umsetzung des Börsengangs aktiv gearbeitet wird.",
   "risiken": "Der Kapitalbedarf für den Aufbau der Massenproduktion ist enorm, und Bewertungsabschläge im SPAC-Prozess deuten auf ein schwieriges Marktumfeld hin.",
-  "boersenkuerzel": "PRLG",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "QS",
    "SLDP",
@@ -16697,11 +16697,7 @@
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTZ4cVpkcG1pLXBMbENNaFpIM01PMWVhMWxLczBmN09JTmd0STY1Z2lETl81Yy1BN2hNQ202UkhmdjBfNGJXRnNHc1Rta29wbmxsLXJfX3IybW5RLXF0X2hKck4wOUloeV9ibVBwMkZGN3RhYVIyeDlLVDluUmRUWXJzbTVrRFBibjZVSmE5MTh0YVNDWmExOTZpb2NHVUVLMnl4cF9ETVdoZ3FoYXVlQTJoemMyaGlzamdnT1p1SkVHVWZRYmFQM2c3OV9PNDZXRnVXbHdla3dkZ3FkRkE?oc=5",
   "veroeffentlicht": "2026-12-18T01:50:17+00:00",
   "bewertet_am": "2026-12-19T02:31:19+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 70,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "1819005deb667c30",
@@ -16911,6 +16907,88 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1RNdXJDMDQ1Wnc4d0V0ak1meXdxSTJ5NmhWZVk5b3pScnhMT05vUTJtN2VUdklzSXBWZDRySUN6dmVFb20zd1hSMDQ3VkVTdkM1N1dIZnNCazljWG1PTE5xYkdtVkMxZ3kxMG9uNGxqQ20tMnkxdlQ3T0ZaZ1M1YWdiUERmXzVUSWNCNXFiRWtaLXBPaEJJUjBfbEw2SWc3Zjd0b2130gFWQVVfeXFMT0VZZS1CN05hbHNSVW1ma3Q3cnFjWFFrSXRYd2twSmtkRG5RblY4U2VVWWY4eWFtTENQbEV5YmVuWFJPRGxqNlFfQXlheVBiNmkzNlU2ZWc?oc=5",
   "veroeffentlicht": "2026-12-18T22:48:46+00:00",
   "bewertet_am": "2026-12-19T04:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "170f0d7c653db773",
+  "firma": "San Francisco Robot Startup",
+  "firma_key": "san francisco robot startup",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ein Roboter-Startup aus San Francisco hat in einer Finanzierungsrunde 1,5 Milliarden US-Dollar bei einer Bewertung von 20,6 Milliarden US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Finanzierungsrunde ist Medienberichten zufolge abgeschlossen, genaue Details zum Namen des Startups fehlen jedoch in der Schlagzeile. Die hohe Bewertung zeigt starkes Investoreninteresse an autonomer Robotik und KI-Integration.",
+  "risiken": "Hoher Kapitalbedarf und starker Wettbewerb in der autonomen Robotik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "GOOGL",
+   "AMZN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation - Forbes Middle East",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT2JhR0x6UC1meHc1cG83MUFpeVg2RGVUeTlmb2xUWF9LSEZBc0doZ29YemNUekpfcEJ1N2lUM1pVUmZsU1JKMHVwLXYxTDZ5LXoxQUVaWDUzWG1QNV9FY0loLUxfcjAteWRwZmdUbkw5MzJheDlDVjRIX1VTNzFhNnNJTHdyeDVuZkFXWGZiVUVuQ0FEOEdQOWZKY1ZZQXBvWEE4M0o4TkN3ek1faTZZWUZxejE2cElzanJDaEFMbk0tSXN1b3hMczBSR25BQQ?oc=5",
+  "veroeffentlicht": "2026-12-19T05:02:28+00:00",
+  "bewertet_am": "2026-12-19T06:31:16+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "90f1c6e83e38b9ac",
+  "firma": "Jabil",
+  "firma_key": "jabil",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Jabil verzeichnet einen Umsatzsprung von 51 Prozent, angetrieben durch die starke Nachfrage nach KI-Infrastruktur.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 4
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als etablierter Fertigungspartner für Elektronik und Infrastruktur profitiert das Unternehmen massiv vom aktuellen Boom bei KI-Rechenzentren.",
+  "risiken": "Abhängigkeit von wenigen Großkunden im Technologiebereich und zyklische Nachfrage.",
+  "boersenkuerzel": "JBL",
+  "vergleichsfirmen": [
+   "CLS",
+   "FLEX",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jabil revenue jumps 51% as AI infrastructure demand lifts results - JournalArta",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSGUtanVHcGVsRG53a1hSNDBwM0NYZkp5dXZMRmF5Y3J2dXh4ZkFBZlFkSDN1UzV5Q0NpR1BPTDhHSFd2d3pKYUk5VU01U29GTEt0RWptMy1KdlFTZjlZem9DMzJQWXNoNURqcUdORFoxU3dkY2FFSnRxdGVDZWlFVnhIWW84dWQ2ZkR6SUY0VXNqMTVKemRGU3Y0Q081QWs4V2V4YjBB?oc=5",
+  "veroeffentlicht": "2026-12-19T00:34:00+00:00",
+  "bewertet_am": "2026-12-19T06:31:16+00:00",
   "modell": "gemini-3.5-flash-lite"
  }
 ]

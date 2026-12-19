@@ -1,26 +1,34 @@
 {
- "letzter_lauf": "2026-12-19T05:29:40+00:00",
- "ende": "2026-12-19T05:30:48+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 4,
+ "letzter_lauf": "2026-12-19T06:29:59+00:00",
+ "ende": "2026-12-19T06:40:19+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 9,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 4,
- "neue_bewertungen": 0,
+ "verarbeitet": 9,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 6,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 26,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 27,
+   "gemini-3.5-flash-lite": 16
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-19T07:34+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -28,16 +36,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 70,
-  "ohne_analyse": [
-   "atomic industries",
-   "deep fission",
-   "prologium"
-  ],
-  "aelteste_analyse_stunden": 22.9,
+  "firmen_mit_analyse_pflicht": 72,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 23.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,14 +63,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 25
+  "abgerufen": 20,
+  "firmen": 26
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 19
+  "fehler": "PRLG: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.",
+  "abgerufen": 11,
+  "kuerzel": 20
  },
  "termine": {
   "ok": true,
@@ -76,10 +80,10 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 384,
-  "neu": 0
+  "eintraege": 388,
+  "neu": 4
  },
- "analysen": 0,
+ "analysen": 36,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -103,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 312,
+   "anzahl": 310,
    "fehler": ""
   },
   {
@@ -116,7 +120,7 @@
    "name": "pressemitteilungen",
    "ok": true,
    "anzahl": 39,
-   "fehler": ""
+   "fehler": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==: Kein gültiger Feed: <unknown>:61:2: mismatched tag"
   },
   {
    "name": "behoerden_news",
