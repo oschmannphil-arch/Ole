@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -1564,7 +1564,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2029,7 +2029,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2089,7 +2089,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2185,7 +2185,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2227,7 +2227,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2368,7 +2368,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2407,8 +2407,80 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Magnetar Financial LLC (Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-139258",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139258/xslF345X06/tm2632242-4_4seq1.xml",
+    "dokument": "xslF345X06/tm2632242-4_4seq1.xml",
+    "details": {
+     "insider": "Magnetar Financial LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Magnetar Financial LLC (Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-139257",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139257/xslF345X06/tm2632242-3_4seq1.xml",
+    "dokument": "xslF345X06/tm2632242-3_4seq1.xml",
+    "details": {
+     "insider": "Magnetar Financial LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Magnetar Financial LLC (Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-139255",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139255/xslF345X06/tm2632242-2_4seq1.xml",
+    "dokument": "xslF345X06/tm2632242-2_4seq1.xml",
+    "details": {
+     "insider": "Magnetar Financial LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Magnetar Financial LLC (Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-139254",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000110465926139254/xslF345X06/tm2632242-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2632242-1_4seq1.xml",
+    "details": {
+     "insider": "Magnetar Financial LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-15",
     "form": "4",
@@ -3020,75 +3092,12 @@
      "verkauf_usd": 26661770
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 307.692 Aktien für 26,7 Mio, $",
-    "acc": "0001769628-26-000435",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000435/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Intrator Michael N",
-     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 307692,
-     "verkauf_usd": 26713370
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 55.764 Aktien für 4,8 Mio, $",
-    "acc": "0001769628-26-000434",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000434/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Agrawal Nitin",
-     "rolle": "Chief Financial Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 55764,
-     "verkauf_usd": 4841823
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-22",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Venturo Brian M (Chief Strategy Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001769628-26-000433",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000433/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Venturo Brian M",
-     "rolle": "Chief Strategy Officer, Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-22",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft, sonstiges Ereignis",
-    "acc": "0001769628-26-000432",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000432/crwv-20260917.htm",
-    "dokument": "crwv-20260917.htm"
    }
   ]
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3391,8 +3400,116 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: BURGHER CEDRIC W. (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040354",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040354/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "BURGHER CEDRIC W.",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Taylor Darrell Wayne (General Counsel) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040353",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040353/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Taylor Darrell Wayne",
+     "rolle": "General Counsel",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Toretta Jonathan Paul (Chief Dev. Officer/CEO, TAE Gl) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040352",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040352/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Toretta Jonathan Paul",
+     "rolle": "Chief Dev. Officer/CEO, TAE Gl",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Ferreira Sonet (Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040351",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040351/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Ferreira Sonet",
+     "rolle": "Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Binderbauer Michl (Co-Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040350",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040350/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Binderbauer Michl",
+     "rolle": "Co-Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-18",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Woodbury Jeffrey J (President/COO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040348",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040348/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "Woodbury Jeffrey J",
+     "rolle": "President/COO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-17",
     "form": "8-K",
@@ -3637,7 +3754,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3886,7 +4003,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4582,7 +4699,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4678,7 +4795,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -4855,7 +4972,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
@@ -5113,7 +5230,7 @@
  },
  "supermicro": {
   "cik": 1375365,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -5656,7 +5773,7 @@
  },
  "dzyne": {
   "cik": 1646188,
-  "abgerufen_am": "2026-12-19T00:29:44+00:00",
+  "abgerufen_am": "2026-12-19T03:29:59+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",

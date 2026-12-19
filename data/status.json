@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-19T02:33:26+00:00",
- "ende": "2026-12-19T02:34:34+00:00",
+ "letzter_lauf": "2026-12-19T03:29:59+00:00",
+ "ende": "2026-12-19T03:34:23+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 1,
- "uebersprungen": 0,
- "verarbeitet": 1,
- "offen": 0,
+ "neue_meldungen": 6,
+ "uebersprungen": 9,
+ "verarbeitet": 0,
+ "offen": 6,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 69,
@@ -37,7 +37,7 @@
    "deep fission",
    "prologium"
   ],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 25
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.c",
+  "abgerufen": 12,
   "kuerzel": 19
  },
  "termine": {
@@ -103,7 +103,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 325,
+   "anzahl": 320,
    "fehler": ""
   },
   {
@@ -115,7 +115,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 39,
    "fehler": ""
   },
   {
