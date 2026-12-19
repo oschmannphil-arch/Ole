@@ -16824,5 +16824,93 @@
   "veroeffentlicht": "2026-12-17T06:59:02+00:00",
   "bewertet_am": "2026-12-19T02:31:19+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "df4d142000519451",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das auf Urananreicherung spezialisierte Unternehmen LIS Technologies hat einen IPO im Wert von 18,6 Millionen US-Dollar bepreist und debütiert an der Börse.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Börsengang wurde offiziell bepreist und durchgeführt. Als Unternehmen im Bereich der Laser-Urananreicherung (LIS) bedient es einen kritischen und stark nachgefragten Infrastrukturmarkt für die Kernenergie.",
+  "risiken": "Hoher Kapitalbedarf, regulatorische Hürden im Nuklearsektor und starker Wettbewerb etablierter Anreicherungsmethoden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CCJ",
+   "LEU",
+   "OKLO"
+  ],
+  "aliase": [
+   "LIST",
+   "LIS Tech"
+  ],
+  "ipo_zeitraum": "Dezember 2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 18.6,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Prices $18.6M Initial Public Offering - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYm1SU0p0aEFad3M3SDNnYlVINzVCMnBBODZiQ2tndGxiYmR6QzN1d2N4SGhfeW44Mm03aWFBbng3UDNYYUVIWmZFM0FsTF9rTkZiZ2xRbmlhWHFNYldscVdoQWNpZW1ETmx4T1Rxemk1TEtabERKMmhUNGhQeUdrLU0xVEFHU3JoQmM5Yk0zTWVWMU1RUHEzdjhwUml0SXg4NXhOOHMxUWNYdU84RzkwaDJDNHhvOEZoUEtfOVV1eGlRcFhIRDNCSA?oc=5",
+  "veroeffentlicht": "2026-12-17T14:22:14+00:00",
+  "bewertet_am": "2026-12-19T04:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "42ab4d66278cf598",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Batteriematerial- und Pulverhersteller 6K steht vor einer Fusion mit einer SPAC im Wert von 550 Millionen US-Dollar, unterstützt durch drei beteiligte Firmen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Eine geplante SPAC-Transaktion in dieser Größe zeigt starkes institutionelles Interesse an fortschrittlichen Fertigungstechnologien für Batterien.",
+  "risiken": "SPAC-Transaktionen bergen oft Risiken von sinkenden Bewertungen und Verwässerungen nach dem Zusammenschluss.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ALB",
+   "LAC"
+  ],
+  "aliase": [
+   "6K Inc",
+   "6K Materials"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.55,
+  "finanzierung_mio_usd": 550.0,
+  "quelle": "google_news",
+  "titel": "3 Firms Drive Battery Maker 6K's $550M SPAC Merger - Law360",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1RNdXJDMDQ1Wnc4d0V0ak1meXdxSTJ5NmhWZVk5b3pScnhMT05vUTJtN2VUdklzSXBWZDRySUN6dmVFb20zd1hSMDQ3VkVTdkM1N1dIZnNCazljWG1PTE5xYkdtVkMxZ3kxMG9uNGxqQ20tMnkxdlQ3T0ZaZ1M1YWdiUERmXzVUSWNCNXFiRWtaLXBPaEJJUjBfbEw2SWc3Zjd0b2130gFWQVVfeXFMT0VZZS1CN05hbHNSVW1ma3Q3cnFjWFFrSXRYd2twSmtkRG5RblY4U2VVWWY4eWFtTENQbEV5YmVuWFJPRGxqNlFfQXlheVBiNmkzNlU2ZWc?oc=5",
+  "veroeffentlicht": "2026-12-18T22:48:46+00:00",
+  "bewertet_am": "2026-12-19T04:30:51+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
