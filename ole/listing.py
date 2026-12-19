@@ -124,6 +124,7 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
                 raw = _get(SEC_TICKERS_FALLBACK, user_agent=ua, accept="application/json").json()
             index, info = parse_sec_tickers(raw), sec_ticker_info(raw)
             out["sec"] = {"ok": bool(index), "fehler": "" if index else "leere Liste", "index": index,
+                          "mit_boerse": any(v["boerse"] for v in index.values()),  # Ersatzliste ohne Börsenangabe: False
                           "namen": {t: v["name"] for t, v in info.items()},
                           "ciks": {t: v["cik"] for t, v in info.items() if v["cik"]}, "tickers": sorted(info)}
         except Exception as exc:  # noqa: BLE001

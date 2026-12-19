@@ -65,7 +65,20 @@ def phase_von(ereignis: str, analyse: dict | None = None) -> str:
     return PHASEN.get(stand or ereignis, "Sonstige")
 
 
-def firmen_kennzahlen(bewertungen: list[dict], analysen: dict) -> list[dict]:
+def phase_mit_register(ereignis: str, analyse: dict | None, reg: dict | None) -> str:
+    """Das Register prüft die Börsennotierung gegen SEC-Liste und Belege: es geht vor der Art der letzten Meldung
+    (Finanzierungsrunde einer Börsenfirma) und vor einer KI, die "Börsengang erfolgt" behauptet."""
+    phase = phase_von(ereignis, analyse)
+    if reg is None:
+        return phase
+    if reg.get("status_quelle") == "manuell":  # von Hand nachgeprüft (config.yaml: status_manuell)
+        phase = PHASEN.get(reg.get("status", ""), "Sonstige")
+    if reg.get("boersennotiert"):
+        return "Börse"
+    return "IPO-Pipeline" if phase == "Börse" else phase
+
+
+def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | None = None) -> list[dict]:
     """Pro Firma: Chancen-Wert, Phase, Frische, Score-Entwicklung, Bestätigung durch mehrere Quellen."""
     gruppen: dict[str, list[dict]] = defaultdict(list)
     for a in bewertungen:
@@ -86,7 +99,8 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict) -> list[dict]:
         out.append({
             "key": key,
             "chancen_wert": chancen_wert(neu.get("score", 0), neu.get("eintrittswahrscheinlichkeit", 0), neu.get("sicherheit", "")),
-            "phase": phase_von(neu.get("ereignis", ""), analyse),
+            # börsennotiert (laut Register) geht vor: eine Finanzierungsrunde macht eine Börsenfirma nicht zur Frühphase
+            "phase": phase_mit_register(neu.get("ereignis", ""), analyse, (register or {}).get(key) if register is not None else None),
             "erste_meldung": min(zeiten).isoformat() if zeiten else "",
             "neueste_meldung": max(zeiten).isoformat() if zeiten else "",
             "erste_bewertung": min(bewertet).isoformat() if bewertet else "",
@@ -206,7 +220,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
     analysen = load("analyses.json", {})
     register = load("firmen.json", {})
     kalender = load("kalender.json", {})  # Firmenregister: IPO-Belege, Frühwarn-Signal, zusammengeführte Namen
-    firmen = firmen_kennzahlen(bewertungen, analysen)
+    firmen = firmen_kennzahlen(bewertungen, analysen, register.get("firmen") or {})
     page = (ROOT / "web" / "index.html").read_text(encoding="utf-8")
     # Version der Seite: Ein schon geöffnetes Dashboard lädt nur data.json nach. Passt die Version nicht mehr,
     # lädt es sich einmal komplett neu, damit neue Funktionen auch ohne manuelles Neuladen ankommen.

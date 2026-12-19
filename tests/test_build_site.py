@@ -91,3 +91,24 @@ def test_build_gibt_firmenregister_und_zuordnung_weiter(tmp_path):
     out = json.loads((bs.build(data, tmp_path / "site") / "data.json").read_text(encoding="utf-8"))
     assert out["zuordnung"] == {"exa labs": "exa"}
     assert out["register"]["anthropic"]["ipo"]["ticker"] == "ANT" and "intern" not in out["register"]["anthropic"]
+
+
+def test_listed_company_is_boerse_whatever_the_last_event():
+    row = {"firma": "Intel", "firma_key": "intel", "ereignis": "Staatsbeteiligung/-auftrag", "score": 80,
+           "eintrittswahrscheinlichkeit": 90, "sicherheit": "hoch", "bewertet_am": "2026-12-18T10:00:00+00:00", "url": "u", "quelle": "q"}
+    assert bs.firmen_kennzahlen([row], {})[0]["phase"] == "Staat"
+    assert bs.firmen_kennzahlen([row], {}, {"intel": {"boersennotiert": True}})[0]["phase"] == "Börse"
+
+
+def test_register_overrides_ai_claim_of_listing():
+    row = {"firma": "SB Energy", "firma_key": "sbe", "ereignis": "Börsengang erfolgt", "score": 70,
+           "eintrittswahrscheinlichkeit": 90, "sicherheit": "hoch", "bewertet_am": "2026-12-18T10:00:00+00:00", "url": "u", "quelle": "q"}
+    assert bs.firmen_kennzahlen([row], {})[0]["phase"] == "Börse"                                   # ohne Register: wie bisher
+    assert bs.firmen_kennzahlen([row], {}, {"sbe": {"boersennotiert": False}})[0]["phase"] == "IPO-Pipeline"
+
+
+def test_manual_status_sets_phase():
+    row = {"firma": "Nscale", "firma_key": "nscale", "ereignis": "Sonstiges", "score": 50,
+           "eintrittswahrscheinlichkeit": 50, "sicherheit": "mittel", "bewertet_am": "2026-12-18T10:00:00+00:00", "url": "u", "quelle": "q"}
+    reg = {"nscale": {"boersennotiert": False, "status": "IPO geplant", "status_quelle": "manuell"}}
+    assert bs.firmen_kennzahlen([row], {}, reg)[0]["phase"] == "IPO-Pipeline"

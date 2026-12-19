@@ -531,3 +531,23 @@ def test_sec_listing_found_via_alias():
     assert registry.listing_evidence("spacex", "SpaceX", "", listings) is None
     ev = registry.listing_evidence("spacex", "SpaceX", "", listings, ["space exploration technologies"])
     assert ev["status"] == "erfolgt" and ev["ticker"] == "SPCX"
+
+
+def test_ticker_from_assessment_confirmed_by_sec_name():
+    from ole import listing, registry
+    index = listing.parse_sec_tickers({"0": {"ticker": "AMD", "title": "ADVANCED MICRO DEVICES INC"},
+                                       "1": {"ticker": "DJT", "title": "Trump Media & Technology Group Corp."}})
+    listings = {"sec": {"index": index}}
+    assert registry.listing_evidence("amd", "AMD", "AMD", listings)["status"] == "erfolgt"
+    assert registry.listing_evidence("tae", "TAE", "DJT", listings) is None   # fremdes Kürzel: Name passt nicht
+
+
+def test_sec_ticker_without_exchange_is_not_listed():
+    """Reserviertes Kürzel ohne Börse (SPAC-Fusion, verschobener Börsengang) ist kein Börsengang."""
+    from ole import listing, registry
+    raw = {"fields": ["cik", "name", "ticker", "exchange"],
+           "data": [[1, "Prologium Holding Inc.", "PRLG", None], [2, "Our Bond, Inc.", "OBAI", "Nasdaq"]]}
+    index = listing.parse_sec_tickers(raw)
+    listings = {"sec": {"ok": True, "index": index, "mit_boerse": True}}
+    assert registry.listing_evidence("prologium", "ProLogium", "PRLG", listings) is None
+    assert registry.listing_evidence("our bond", "Our Bond", "OBAI", listings)["status"] == "erfolgt"

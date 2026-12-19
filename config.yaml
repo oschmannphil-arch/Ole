@@ -280,6 +280,19 @@ firmen_aliase:
   tsmc: ["taiwan semiconductor", "taiwan semiconductor manufacturing"]
   spacex: ["space exploration technologies", "space x"]   # SEC-Name: Space Exploration Technologies Corp (SPCX)
 
+# Börsennotiert außerhalb der USA (die SEC-Liste kennt sie nicht): Firmenschlüssel -> Yahoo-Kürzel, per Yahoo geprüft am 19.12.2026
+boersennotiert_ausland:
+  rolls royce: RR.L
+  mtar: MTARTECH.NS
+  lalbaba engineering: LALBABA.NS
+  hyundai motor: 005380.KS
+
+# Status von Hand korrigiert, wenn die KI-Bewertung nachweislich veraltet ist (geht der KI vor, nicht einem Börsengang)
+status_manuell:
+  axiom international: {status: IPO geplant, stand: 2026-12-19, beleg: "https://stockanalysis.com/private/axiom-solutions-international/ – Abspaltung von Flex, Nasdaq (AXM) im 1. Quartal 2027"}
+  nscale: {status: IPO geplant, stand: 2026-12-19, beleg: "Bloomberg 03.12.2026: Nscale verschiebt Börsengang auf 2027"}
+  ramp: {status: IPO-Gerücht, stand: 2026-12-19, beleg: "Bloomberg 16.12.2026: Ramp-CEO erwägt Börsengang (Bewertung 78 Mrd. $)"}
+
 # SEC-Pflichtmeldungen der beobachteten Firmen (8-K, Insiderkäufe, 424B4, 13D ...), kostenlos und ohne KI-Anfragen.
 sec_ereignisse:
   enabled: true

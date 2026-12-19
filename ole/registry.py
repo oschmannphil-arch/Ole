@@ -60,6 +60,26 @@ def _mentions_company(title: str, key: str) -> bool:
     return bool(key) and all(re.search(rf"\b{re.escape(tok)}\b", low) for tok in key.split())
 
 
+def traded(row: dict, listings: dict) -> bool:
+    """Handelt die Aktie? OTC-Mäntel zählen nicht; ohne Börse steht nur ein reserviertes Kürzel (SPAC-Fusion, verschobener
+    Börsengang), solange die Liste überhaupt Börsen angibt."""
+    boerse = str(row.get("boerse", "")).upper()
+    return boerse != "OTC" and (bool(boerse) or not (listings.get("sec") or {}).get("mit_boerse"))
+
+
+def names_match(name: str, sec_name: str) -> bool:
+    """Gleiche Firma? "Supermicro" ~ "Super Micro Computer", "AMD" ~ "Advanced Micro Devices", "Ondas" ~ "Ondas Holdings".
+    Kurze Namen nur über die Abkürzung (sonst passt "TAE" in fast alles)."""
+    mine = entities.compact(entities.canonical_key(name)) or entities.compact(name.lower())
+    words = [t for t in entities.tokens(sec_name) if t not in entities.LEGAL]
+    if not mine:
+        return False
+    if mine == "".join(w[0] for w in words if w not in ("and", "of", "the")) or (words and words[0] == mine):
+        return True
+    # ganze Wörter von vorn: "supermicro" = "super" + "micro", aber "kara" ≠ "karat"
+    return any(mine == "".join(words[:n]) for n in range(1, len(words) + 1))
+
+
 def listing_evidence(key: str, name: str, ticker: str, listings: dict, aliases=()) -> dict | None:
     """Stärkster Beleg zu IPO/Börsennotierung aus den kostenlosen Listen: {"status", "quelle", "ticker", ...}."""
     best = None
@@ -74,10 +94,16 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict, aliases=(
     if best and best["status"] == "erfolgt":
         return best
     index = (listings.get("sec") or {}).get("index", {})
+    # Kürzel aus der Bewertung: zählt, wenn die SEC es kennt UND der Name dort passt (sonst zufälliges fremdes Kürzel)
+    base = (ticker or "").split(".")[0].upper()
+    by_ticker = next((r for r in index.values() if base and r["ticker"] == base), None)
+    if by_ticker and traded(by_ticker, listings) and names_match(name, by_ticker["name"]):
+        return {"status": "erfolgt", "quelle": "sec_tickerliste", "ticker": ticker, "datum": "", "preis": "",
+                "boerse": by_ticker.get("boerse", ""), "gefunden_als": by_ticker["name"]}
     # SEC-Name kann anders lauten ("SpaceX" = "Space Exploration Technologies"): Aliase aus config.yaml mitprüfen
     hit = next((index[k] for k in [key, *(entities.canonical_key(a) for a in aliases)] if k in index), None)
     # OTC-Mäntel und sehr kurze Namen sind zu unsicher (zufällige Namensgleichheit mit einem Startup)
-    if hit and len(entities.compact(key)) >= 4 and str(hit.get("boerse", "")).upper() != "OTC":
+    if hit and len(entities.compact(key)) >= 4 and traded(hit, listings):
         return {"status": "erfolgt", "quelle": "sec_tickerliste", "ticker": hit["ticker"], "datum": "", "preis": "",
                 "boerse": hit.get("boerse", ""), "gefunden_als": hit["name"]}
     return best
@@ -191,7 +217,13 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
 
         # Nur "erfolgt" bleibt über Läufe erhalten (klebrig); Termine aus dem Kalender werden jedes Mal neu belegt.
         ipo = dict(prev.get("ipo") or {}) if (prev.get("ipo") or {}).get("status") == "erfolgt" else {}
+        if ipo.get("quelle") == "sec_tickerliste" and (listings.get("sec") or {}).get("ok"):
+            ipo = {}  # Beleg aus der SEC-Liste wird jeden Lauf neu geprüft (die Liste ist ja da), nicht festgehalten
         ev = listing_evidence(key, name, ticker, listings, (cfg.get("firmen_aliase") or {}).get(key, ()))
+        ausland = (cfg.get("boersennotiert_ausland") or {}).get(key)
+        if ausland and not (ev and ev["status"] == "erfolgt"):  # Nicht-US-Börse: die SEC-Liste kennt sie nicht
+            ticker = ausland
+            ev = {"status": "erfolgt", "quelle": "liste_ausland", "ticker": ausland, "gefunden_als": name}
         # 424B4/RW gibt es auch bei alten Börsenfirmen (Folgeangebot, Rückzug eines Shelf-Antrags): nur ohne Kürzel ein IPO-Beleg
         sec_ev = None if ticker else filing_evidence((getattr(store, "events", None) or {}).get(key))
         if sec_ev and (not ev or (sec_ev["status"] == "erfolgt" and ev["status"] != "erfolgt")
@@ -219,6 +251,14 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             status, quelle, stamp = "IPO geplant", ipo["quelle"], now.isoformat(timespec="seconds")
         elif ipo.get("status") == "beantragt" and RANG.get(status, 0) < RANG["IPO-Antrag"]:
             status, quelle, stamp = "IPO-Antrag", ipo["quelle"], now.isoformat(timespec="seconds")
+        fix = (cfg.get("status_manuell") or {}).get(key)
+        if fix and fix.get("status") in RANG and ipo.get("status") != "erfolgt":  # nachgeprüft, mit Beleg in config.yaml
+            status, quelle, stamp = fix["status"], "manuell", str(fix.get("stand") or now.isoformat(timespec="seconds"))
+        # KI sagt "erfolgt", die SEC kennt das Kürzel aber nur ohne Börse (reserviert: SPAC, Antrag): noch nicht gehandelt
+        sec = listings.get("sec") or {}
+        reserved = next((r for r in (sec.get("index") or {}).values() if ticker and r["ticker"] == ticker.split(".")[0].upper()), None)
+        if status == ERFOLGT and ipo.get("status") != "erfolgt" and reserved and sec.get("mit_boerse") and not reserved.get("boerse"):
+            status, quelle, stamp = "IPO-Antrag", "sec_tickerliste", now.isoformat(timespec="seconds")
         if ipo.get("ticker") and not ticker:
             ticker = ipo["ticker"]
 
