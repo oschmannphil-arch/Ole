@@ -1,41 +1,42 @@
 {
- "letzter_lauf": "2026-12-19T07:29:52+00:00",
- "ende": "2026-12-19T07:31:16+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 2,
+ "letzter_lauf": "2026-12-19T08:29:43+00:00",
+ "ende": "2026-12-19T08:31:04+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 6,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 2,
- "neue_bewertungen": 0,
+ "verarbeitet": 6,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
-  "tag": "2026-12-18",
+  "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 27,
-   "gemini-3.5-flash-lite": 16
+   "gemini-4-hydrogen": 1,
+   "gemini-3.5-flash-lite": 1
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-19T07:34+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0,
-  "analyse_pause": {}
+  "bewertung_fehler": 0
  },
- "hinweis": "2 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 72,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 24.9,
+  "aelteste_analyse_stunden": 25.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,14 +58,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 6,
-  "firmen": 26
+  "abgerufen": 1,
+  "firmen": 27
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 5,
-  "kuerzel": 20
+  "abgerufen": 1,
+  "kuerzel": 21
  },
  "termine": {
   "ok": true,
@@ -101,7 +102,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 298,
+   "anzahl": 294,
    "fehler": ""
   },
   {
@@ -114,7 +115,7 @@
    "name": "pressemitteilungen",
    "ok": true,
    "anzahl": 39,
-   "fehler": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==: Kein gültiger Feed: <unknown>:61:2: mismatched tag"
+   "fehler": ""
   },
   {
    "name": "behoerden_news",

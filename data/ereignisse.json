@@ -6768,64 +6768,127 @@
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Dastoor Michael (CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008470",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008470/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "Dastoor Michael",
+     "rolle": "CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Melachrino Kristine (EVP, General Counsel) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008469",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008469/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "Melachrino Kristine",
+     "rolle": "EVP, General Counsel",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: BORGES STEVEN D (EVP, Global Business Units) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008468",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008468/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "BORGES STEVEN D",
+     "rolle": "EVP, Global Business Units",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Schick Gary K. (SVP, CHRO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008467",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008467/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "Schick Gary K.",
+     "rolle": "SVP, CHRO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: McKay Francis (SVP, Chief Procurement Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008466",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008466/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "McKay Francis",
+     "rolle": "SVP, Chief Procurement Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Priestley Andrew (EVP, Chief Operations Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008465",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008465/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "Priestley Andrew",
+     "rolle": "EVP, Chief Operations Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Berry Adam E. (SVP, IR and Corporate Affairs) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001225208-26-008464",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000122520826008464/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml"
+    "dokument": "xslF345X06/doc4.xml",
+    "details": {
+     "insider": "Berry Adam E.",
+     "rolle": "SVP, IR and Corporate Affairs",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-09-30",
@@ -6835,6 +6898,102 @@
     "acc": "0001628280-26-063890",
     "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026063890/jbl-20260930.htm",
     "dokument": "jbl-20260930.htm"
+   }
+  ]
+ },
+ "goodvision": {
+  "cik": 2026767,
+  "abgerufen_am": "2026-12-19T08:29:43+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-16",
+    "form": "SCHEDULE 13D",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, aktiv (13D)",
+    "acc": "0001493152-26-057098",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057098/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13D_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-12-16",
+    "form": "SCHEDULE 13D",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, aktiv (13D)",
+    "acc": "0001493152-26-057097",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057097/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13D_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-12-16",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001493152-26-057096",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057096/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-12-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Vertrag beendet, Kauf/Verkauf abgeschlossen, neue Verbindlichkeit, Aktien ohne Registrierung verkauft, Kontrollwechsel, Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung, Mitteilung an Investoren",
+    "acc": "0001493152-26-057073",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226057073/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001493152-26-051900",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226051900/form10-q.htm",
+    "dokument": "form10-q.htm"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001193125-26-452192",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000119312526452192/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
+    "acc": "0001493152-26-046872",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226046872/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-10-08",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Hauptversammlung",
+    "acc": "0001493152-26-046343",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226046343/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001493152-26-045978",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226045978/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-09-21",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
+    "acc": "0001493152-26-043574",
+    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226043574/form8-k.htm",
+    "dokument": "form8-k.htm"
    }
   ]
  }
