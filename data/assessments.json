@@ -16365,5 +16365,92 @@
   "veroeffentlicht": "2026-12-18T20:58:56+00:00",
   "bewertet_am": "2026-12-18T22:31:10+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "66da840c427f62f3",
+  "firma": "6K",
+  "firma_key": "6k",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Der Batterie- und Materialhersteller 6K treibt eine SPAC-Fusion im Volumen von 550 Millionen US-Dollar voran, um an die Börse zu gehen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Der Bedarf an heimischen Batteriematerialien und sauberer Energieinfrastruktur wächst stark. Ein SPAC-Merger im Volumen von 550 Mio. USD deutet auf fortgeschrittene Börsengangspläne hin, auch wenn SPAC-Transaktionen traditionell höheren Vollzugsrisiken unterliegen.",
+  "risiken": "SPAC-Fusionen können sich verzögern oder scheitern, und junge Batterieunternehmen stehen unter hohem Kapital- und Wettbewerbsdruck.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "SLDP",
+   "ENVX",
+   "ALB"
+  ],
+  "aliase": [
+   "6K Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "3 Firms Drive Battery Maker 6K's $550M SPAC Merger - Law360",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hcEY2SEt3bzRFME1EQjM4UHhxenppZjFDUW9rM2Qtb2JZSWhzMXg2SHBVV3dWWm1LV3hJUk5PTEtTX1V0OXlvbEtPS21PSXVT0gFWQVVfeXFMT0VZZS1CN05hbHNSVW1ma3Q3cnFjWFFrSXRYd2twSmtkRG5RblY4U2VVWWY4eWFtTENQbEV5YmVuWFJPRGxqNlFfQXlheVBiNmkzNlU2ZWc?oc=5",
+  "veroeffentlicht": "2026-12-18T22:48:46+00:00",
+  "bewertet_am": "2026-12-19T00:33:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dfc98ffb699bd668",
+  "firma": "Hyperlight",
+  "firma_key": "hyperlight",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Halbleiterkonzern Broadcom hat sich mit einer Finanzierung von 5 Millionen US-Dollar an dem Photonik-Startup Hyperlight beteiligt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Photonik-Komponenten sind entscheidend für die schnelle und energieeffiziente Datenübertragung in KI-Rechenzentren. Die strategische Beteiligung durch Broadcom validiert die Technologie von Hyperlight und verbessert die Marktchancen erheblich.",
+  "risiken": "Das Unternehmen befindet sich noch in einer frühen Phase mit vergleichsweise kleiner Finanzierungsrunde und muss sich gegen etablierte Konzerne behaupten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVGO",
+   "COHR",
+   "LITE",
+   "MRVL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 5.0,
+  "quelle": "google_news",
+  "titel": "Broadcom quietly backs photonics startup Hyperlight with $5M - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGVKZDhZRnNCV0w1RTg4MkFNcVJUcTNoUW56dzV2TVMzcnhSLVhxMXFaUHRRM2JBQkJEd3I2eWhKcktvb01BNkxyRFRTbjFHNEp2WjA0VGFsSWRmS05kWDE4Rml6dXdQX0VhRk5oNEVMWTRqUTlUR29XVlk3bXpSWERHTTlwVkpsQmZjOE5mOEwzWnRzRU82UA?oc=5",
+  "veroeffentlicht": "2026-12-17T17:16:24+00:00",
+  "bewertet_am": "2026-12-19T00:33:29+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

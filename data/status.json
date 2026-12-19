@@ -1,26 +1,32 @@
 {
- "letzter_lauf": "2026-12-18T23:29:36+00:00",
- "ende": "2026-12-18T23:31:03+00:00",
+ "letzter_lauf": "2026-12-19T00:29:44+00:00",
+ "ende": "2026-12-19T00:35:53+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 12,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 12,
- "neue_bewertungen": 0,
+ "neue_meldungen": 32,
+ "uebersprungen": 6,
+ "verarbeitet": 32,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std."
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
-   "gemini-4-hydrogen": 20,
+   "gemini-4-hydrogen": 23,
    "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-19T01:33+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -28,15 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 66,
-  "ohne_analyse": [
-   "dzyne",
-   "openrouter"
-  ],
-  "aelteste_analyse_stunden": 16.9,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 17.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -58,13 +61,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 23
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "SBE: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; AXM: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 12,
   "kuerzel": 17
  },
  "termine": {
@@ -78,7 +81,7 @@
   "eintraege": 383,
   "neu": 0
  },
- "analysen": 0,
+ "analysen": 4,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -102,7 +105,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 349,
+   "anzahl": 354,
    "fehler": ""
   },
   {
@@ -132,7 +135,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 4,
    "fehler": ""
   },
   {
