@@ -1,27 +1,27 @@
 {
- "letzter_lauf": "2026-12-19T15:39:02+00:00",
- "ende": "2026-12-19T15:41:45+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 23,
- "uebersprungen": 1,
- "verarbeitet": 23,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-19T15:44:55+00:00",
+ "ende": "2026-12-19T15:46:24+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 14,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 14,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 4,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
-   "gemini-3.5-flash-lite": 9
+   "gemini-4-hydrogen": 8,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -30,18 +30,18 @@
    "google-suche": "2026-12-19T16:41+00:00"
   },
   "nachholen": {
-   "analyse": false,
-   "bewertung": false
+   "analyse": true,
+   "bewertung": true
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 72,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 15.1,
+  "aelteste_analyse_stunden": 15.2,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -83,7 +83,7 @@
   "eintraege": 452,
   "neu": 0
  },
- "analysen": 1,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -107,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 278,
+   "anzahl": 306,
    "fehler": ""
   },
   {
@@ -148,9 +148,9 @@
   },
   {
    "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 9,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 6,
+   "fehler": "Alphabet: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%22Alphabet%22+OR+%22Goog"
   }
  ]
 }
