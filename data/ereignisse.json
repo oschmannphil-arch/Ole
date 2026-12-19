@@ -6903,7 +6903,7 @@
  },
  "goodvision": {
   "cik": 2026767,
-  "abgerufen_am": "2026-12-19T08:29:43+00:00",
+  "abgerufen_am": "2026-12-19T12:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -6994,6 +6994,102 @@
     "acc": "0001493152-26-043574",
     "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226043574/form8-k.htm",
     "dokument": "form8-k.htm"
+   }
+  ]
+ },
+ "spacex": {
+  "cik": 1181412,
+  "abgerufen_am": "2026-12-19T12:29:38+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Johnsen Bret W (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-136663",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926136663/xslF345X06/tm2631805-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2631805-1_4seq1.xml",
+    "details": {
+     "insider": "Johnsen Bret W",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-07",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001628280-26-077534",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+    "dokument": "spcx-20261207.htm"
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): neue Verbindlichkeit",
+    "acc": "0001628280-26-077444",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+    "dokument": "spcx-20261201.htm"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0001628280-26-071689",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026071689/spcx-20261104.htm",
+    "dokument": "spcx-20261104.htm"
+   },
+   {
+    "datum": "2026-10-26",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001104659-26-118614",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926118614/tm2628247d1_8k.htm",
+    "dokument": "tm2628247d1_8k.htm"
+   },
+   {
+    "datum": "2026-10-22",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001628280-26-066880",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+    "dokument": "spcx-20260930.htm"
+   },
+   {
+    "datum": "2026-10-20",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001628280-26-066482",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm",
+    "dokument": "spcx-20261020.htm"
+   },
+   {
+    "datum": "2026-09-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Shotwell Gwynne (President and COO, Aufsichtsrat), 342.170 Aktien für 52,5 Mio, $",
+    "acc": "0001628280-26-063378",
+    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026063378/xslF345X06/wk-form4_1790280657.xml",
+    "dokument": "xslF345X06/wk-form4_1790280657.xml",
+    "details": {
+     "insider": "Shotwell Gwynne",
+     "rolle": "President and COO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 342170,
+     "verkauf_usd": 52546493
+    },
+    "signal": "verkauf"
    }
   ]
  }

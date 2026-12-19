@@ -3546,7 +3546,7 @@
   "item_id": "23448e941de548a8",
   "firma": "SB Energy",
   "firma_key": "sb energy",
-  "ereignis": "IPO geplant",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Energie",
    "Rechenzentren"
@@ -3562,11 +3562,11 @@
    "staat": 5
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 65,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "mittel",
   "begruendung": "Der massive Energiebedarf von KI-Rechenzentren macht Energieversorger wie SB Energy zu einem kritischen Engpassfaktor. Die erneute Milliardeninvestition durch Nvidia unterstreicht die strategische Bedeutung des Unternehmens vor dem Börsengang.",
   "risiken": "Hoher Kapitalbedarf für den Ausbau der Energieinfrastruktur sowie mögliche Verzögerungen bei Netzanschlüssen und Genehmigungen.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "SBE",
   "vergleichsfirmen": [
    "CEG",
    "VST",
@@ -3581,7 +3581,11 @@
   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjVaOUZDeENnM0JNTU1aOUxJY2lHMzdBOE5GUUZqc2VtOUxIWjVlRVdCa3JwY3dnWHBCS1FHWm1tVEd6NkdOTThCVTdmLXR1dEw1S0tSTWlHTzNaZDFsc3pqbktvTHBDRjJ6ZTV1NVJacWozUEhhTndCRmN5UDBod3N2YVBUNnl5T1JpSkFWQlNCcWpRbEdXSVZRc05JV3RUOU9HMTRR?oc=5",
   "veroeffentlicht": "2026-12-11T21:56:17+00:00",
   "bewertet_am": "2026-12-12T15:31:12+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 65,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "9e50a2edc12c1f15",
@@ -17154,5 +17158,173 @@
   "veroeffentlicht": "2026-12-18T22:48:46+00:00",
   "bewertet_am": "2026-12-19T10:32:50+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5d52a83d6e49fee0",
+  "firma": "Unbekanntes Robotik-Startup",
+  "firma_key": "unbekanntes robotik startup",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ein nicht namentlich genanntes Robotik-Startup aus San Francisco hat eine Finanzierungsrunde über 1,5 Milliarden US-Dollar bei einer Bewertung von 20,6 Milliarden US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 8,
+   "staat": 2
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierungsrunde von 1,5 Milliarden US-Dollar zu einer Bewertung von 20,6 Milliarden US-Dollar deutet auf ein führendes Unternehmen im Bereich Robotik und KI hin. Da der konkrete Firmenname in der Meldung nicht genannt wird, bleibt die Einschätzung zu Technologie und Team zwangsläufig vage.",
+  "risiken": "Fehlende Details zum Geschäftsmodell und zur Identität des Unternehmens erschweren eine genaue Risikoanalyse. Zudem ist die Bewertung sehr ambitioniert.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 20.6,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "San Francisco Robot Startup Raises $1.5B At $20.6B Valuation - Forbes Middle East",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5",
+  "veroeffentlicht": "2026-12-19T05:15:39+00:00",
+  "bewertet_am": "2026-12-19T12:31:25+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dd88b533b7c65211",
+  "firma": "Dzyne",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Dzyne hat einen Auftrag der US-Armee im Wert von 500 Millionen US-Dollar zur Lieferung kommerzieller Drohnenabwehrsysteme erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Der 500-Millionen-Dollar-Vertrag mit der US-Armee verschafft Dzyne erhebliche Planungssicherheit und unterstreicht die starke Nachfrage nach Drohnenabwehrsystemen. Als privater Verteidigungs- und Robotikspezialist profitiert das Unternehmen direkt von den steigenden Militärausgaben für unbemannte Systeme.",
+  "risiken": "Hohe Abhängigkeit von staatlichen Beschaffungszyklen und politischen Budgetentscheidungen. Zudem herrscht starker Wettbewerb durch etablierte Rüstungskonzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "ONDS"
+  ],
+  "aliase": [
+   "Dzyne Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Dzyne to Supply Commercial Drone Defenses to US Army Under $500M Deal - The Defense Post",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMERFRW1TQkFfYnNndE5reUJqTU9NZUpZQzJMWGhLalRWY3pZSGFsVUc1WGVVcDlzNUZDYzN0dnhlRHhhaVVjcnpxbnFaVkl3RUlSNjc3NXhxNERVRi1MMTZ5VUFkOV9YT05hOS11bkpXQkpSTHZxNGNKNFpFWEVodGFfcng1eWYyWjFPZVVENGVrUU52NXJoZDVudFZPX0lldGg2MDl2X0pIazQ?oc=5",
+  "veroeffentlicht": "2026-12-19T12:02:02+00:00",
+  "bewertet_am": "2026-12-19T12:31:25+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "708b179422bf5a41",
+  "firma": "Ondas",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ondas hat einen Auftrag der US-Armee zur Drohnenabwehr erhalten, was den Aktienkurs innerhalb einer Woche um 17 Prozent steigen ließ.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Auftrag der US-Armee bestätigt die Relevanz der Drohnenabwehr-Technologie von Ondas in einem stark wachsenden Markt. Durch die angekündigte Beschleunigung der Beschaffung im Pentagon könnten weitere Aufträge folgen.",
+  "risiken": "Als kleineres börsennotiertes Unternehmen trägt Ondas Finanzierungs- und Skalierungsrisiken bei der Umsetzung größerer Regierungsaufträge.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas Soars 17% in a Week on an Army Counter-Drone Contract as Hegseth Says Drone Buying Is “Moving in Weeks” - TIKR.com",
+  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdEZHaVN6OXd4TXVvRG55d2NmdWprWmI0bXVlbE9xVTVpMWg4VXdOUXc2ODhmeU9SSlkyOFBhOVppY1ZhRUlPb2ozZ0NUUUkxOFI4Rjl0Rkg0Rkh4VVFoNzF4NEtPOG5tUGpZMnNEd2xwRDA0dzhUR0lMaHVpd1RGNGwzZHc5cDdaRS1CblRQVzdwZEJYZmNZZW13QnprRy11WFJWVERGcWs1Um9BYUxyaDhhbkZGM3VlbkZfVC1VMERZa05lRk1Ka2dLelU2Q2ZDTWFRM0tlSUZVRmYxOTlmNy1od2lUT2czaktTMzhscjljbExabnkzQU5JWDg1cEZaQ1JIRWpoNFljYm9IWnZ0Qw?oc=5",
+  "veroeffentlicht": "2026-12-19T11:59:50+00:00",
+  "bewertet_am": "2026-12-19T12:31:25+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "356ccf6ca6577582",
+  "firma": "Pentagon Drohnen-Initiative (12 Mrd. USD)",
+  "firma_key": "pentagon drohnen initiative 12 mrd usd",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das US-Verteidigungsministerium stellt 12 Milliarden US-Dollar für Drohnen bereit und will die Beschaffungsprozesse laut Kriegsminister Pete Hegseth auf wenige Wochen verkürzen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die Bereitstellung von 12 Milliarden US-Dollar und die angekündigte massive Beschleunigung der Vergabeprozesse sind ein starkes politisches Signal für den gesamten Drohnen- und Robotiksektor. Junge Technologieanbieter profitieren besonders von kürzeren Ausschreibungsfristen.",
+  "risiken": "Haushaltsverhandlungen im US-Kongress und bürokratische Hürden könnten die tatsächliche Auszahlung der Mittel verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "ONDS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 12000.0,
+  "quelle": "google_news",
+  "titel": "'Now We're Moving in Weeks,' Says War Secretary Pete Hegseth. Ondas Just Rose 5% as the Pentagon Lines Up $12 Billion for Drones - 24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPeWdhbHptMC1fOGh3NEwyaW50cklrQUZPLWZjdU9Td2RpcXhPb1F2Q1BScUxkYUhKdXlOWFN1YkNWNTRnYjlRcGFscnBTQzRkOXZnenUxbXZKZ2ZtVVAzSzJSa3hfRVVyaVNjdms3TWJxamU4OTNQOGpXcmZiTFZ5VUFhckN6amFrV1M3Q3MyVkUycFpCMkNJQ3ZHMkJIUzNWNjk4bVJmZ3BTc2YwdGVHVXpGOVFIS3BJRERsbXZiWHZxNkhpUjlvRnIzYk80eTFUZ0F3elh0Z2VKSHYxdWZBbk12bTNtOHRYNzBZQkVGemQ0bkg5Ni1PUQ?oc=5",
+  "veroeffentlicht": "2026-12-17T14:17:00+00:00",
+  "bewertet_am": "2026-12-19T12:31:25+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
