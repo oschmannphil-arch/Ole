@@ -2089,7 +2089,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2185,7 +2185,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3097,7 +3097,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3685,7 +3685,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -4003,7 +4003,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4342,7 +4342,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -4972,7 +4972,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
@@ -5695,7 +5695,7 @@
  },
  "sharon": {
   "cik": 2068385,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -5773,7 +5773,7 @@
  },
  "dzyne": {
   "cik": 1646188,
-  "abgerufen_am": "2026-12-19T17:29:45+00:00",
+  "abgerufen_am": "2026-12-19T21:29:37+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -8889,100 +8889,199 @@
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Petit de Mange Edward (VP of Recycling), 305 Aktien für 6.409 $",
     "acc": "0002164059-26-000004",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216405926000004/xslF345X06/wk-form4_1796160667.xml",
-    "dokument": "xslF345X06/wk-form4_1796160667.xml"
+    "dokument": "xslF345X06/wk-form4_1796160667.xml",
+    "details": {
+     "insider": "Petit de Mange Edward",
+     "rolle": "VP of Recycling",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 305,
+     "verkauf_usd": 6409
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hanson John (Chief of Staff), 362 Aktien für 7.607 $",
     "acc": "0002146828-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000016/xslF345X06/wk-form4_1796160612.xml",
-    "dokument": "xslF345X06/wk-form4_1796160612.xml"
+    "dokument": "xslF345X06/wk-form4_1796160612.xml",
+    "details": {
+     "insider": "Hanson John",
+     "rolle": "Chief of Staff",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 362,
+     "verkauf_usd": 7607
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Goodwin William Carroll Murphy (Chief Strategy Officer), 387 Aktien für 8.132 $",
     "acc": "0002080717-26-000017",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000017/xslF345X06/wk-form4_1796160550.xml",
-    "dokument": "xslF345X06/wk-form4_1796160550.xml"
+    "dokument": "xslF345X06/wk-form4_1796160550.xml",
+    "details": {
+     "insider": "Goodwin William Carroll Murphy",
+     "rolle": "Chief Strategy Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 387,
+     "verkauf_usd": 8132
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Webster Ryan (VP of Fuel Fabrication), 146 Aktien für 3.068 $",
     "acc": "0002163354-26-000006",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000006/xslF345X06/wk-form4_1796160499.xml",
-    "dokument": "xslF345X06/wk-form4_1796160499.xml"
+    "dokument": "xslF345X06/wk-form4_1796160499.xml",
+    "details": {
+     "insider": "Webster Ryan",
+     "rolle": "VP of Fuel Fabrication",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 146,
+     "verkauf_usd": 3068
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Renner Alexandra (Chief Product Officer), 2.172 Aktien für 45.642 $",
     "acc": "0002147680-26-000022",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000022/xslF345X06/wk-form4_1796160461.xml",
-    "dokument": "xslF345X06/wk-form4_1796160461.xml"
+    "dokument": "xslF345X06/wk-form4_1796160461.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2172,
+     "verkauf_usd": 45642
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 89 Aktien für 1.974 $",
     "acc": "0002146790-26-000033",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000033/xslF345X06/wk-form4_1795469599.xml",
-    "dokument": "xslF345X06/wk-form4_1795469599.xml"
+    "dokument": "xslF345X06/wk-form4_1795469599.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 89,
+     "verkauf_usd": 1974
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 188 Aktien für 4.358 $",
     "acc": "0002146790-26-000031",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000031/xslF345X06/wk-form4_1795123188.xml",
-    "dokument": "xslF345X06/wk-form4_1795123188.xml"
+    "dokument": "xslF345X06/wk-form4_1795123188.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 188,
+     "verkauf_usd": 4358
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Webster Ryan (VP of Fuel Fabrication), 5.213 Aktien für 121.434 $",
     "acc": "0002163354-26-000004",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000216335426000004/xslF345X06/wk-form4_1794951615.xml",
-    "dokument": "xslF345X06/wk-form4_1794951615.xml"
+    "dokument": "xslF345X06/wk-form4_1794951615.xml",
+    "details": {
+     "insider": "Webster Ryan",
+     "rolle": "VP of Fuel Fabrication",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 5213,
+     "verkauf_usd": 121434
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Renner Alexandra (Chief Product Officer), 530 Aktien für 12.575 $",
     "acc": "0002147680-26-000018",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000018/xslF345X06/wk-form4_1794951544.xml",
-    "dokument": "xslF345X06/wk-form4_1794951544.xml"
+    "dokument": "xslF345X06/wk-form4_1794951544.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 530,
+     "verkauf_usd": 12575
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hanson John (Chief of Staff), 513 Aktien für 12.172 $",
     "acc": "0002146828-26-000014",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000014/xslF345X06/wk-form4_1794951467.xml",
-    "dokument": "xslF345X06/wk-form4_1794951467.xml"
+    "dokument": "xslF345X06/wk-form4_1794951467.xml",
+    "details": {
+     "insider": "Hanson John",
+     "rolle": "Chief of Staff",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 513,
+     "verkauf_usd": 12172
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 1.165 Aktien für 27.233 $",
     "acc": "0002146790-26-000029",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000029/xslF345X06/wk-form4_1794951432.xml",
-    "dokument": "xslF345X06/wk-form4_1794951432.xml"
+    "dokument": "xslF345X06/wk-form4_1794951432.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1165,
+     "verkauf_usd": 27233
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-17",
@@ -9006,10 +9105,19 @@
     "datum": "2026-11-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Goodwin William Carroll Murphy (Chief Strategy Officer), 11.366 Aktien für 267.820 $",
     "acc": "0002080717-26-000015",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000208071726000015/xslF345X06/wk-form4_1794863002.xml",
-    "dokument": "xslF345X06/wk-form4_1794863002.xml"
+    "dokument": "xslF345X06/wk-form4_1794863002.xml",
+    "details": {
+     "insider": "Goodwin William Carroll Murphy",
+     "rolle": "Chief Strategy Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 11366,
+     "verkauf_usd": 267820
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-12",
@@ -9024,10 +9132,19 @@
     "datum": "2026-11-10",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Narayanadas Vivek (General Counsel & Secretary) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002146790-26-000027",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000027/xslF345X06/wk-form4_1794347507.xml",
-    "dokument": "xslF345X06/wk-form4_1794347507.xml"
+    "dokument": "xslF345X06/wk-form4_1794347507.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-06",
@@ -9042,19 +9159,37 @@
     "datum": "2026-11-05",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Narayanadas Vivek (General Counsel & Secretary) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002146790-26-000025",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000025/xslF345X06/wk-form4_1793912960.xml",
-    "dokument": "xslF345X06/wk-form4_1793912960.xml"
+    "dokument": "xslF345X06/wk-form4_1793912960.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Bealmear Richard Craig (Chief Financial Officer), 16.727 Aktien für 427.375 $",
     "acc": "0001855623-26-000022",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000185562326000022/xslF345X06/wk-form4_1793827087.xml",
-    "dokument": "xslF345X06/wk-form4_1793827087.xml"
+    "dokument": "xslF345X06/wk-form4_1793827087.xml",
+    "details": {
+     "insider": "Bealmear Richard Craig",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 16727,
+     "verkauf_usd": 427375
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-04",
