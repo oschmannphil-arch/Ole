@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-19T04:29:43+00:00",
- "ende": "2026-12-19T04:30:55+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 14,
+ "letzter_lauf": "2026-12-19T05:29:40+00:00",
+ "ende": "2026-12-19T05:30:48+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 4,
  "uebersprungen": 0,
- "verarbeitet": 14,
- "offen": 0,
- "neue_bewertungen": 2,
+ "verarbeitet": 0,
+ "offen": 4,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-18",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 70,
@@ -41,7 +37,7 @@
    "deep fission",
    "prologium"
   ],
-  "aelteste_analyse_stunden": 21.9,
+  "aelteste_analyse_stunden": 22.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
+  "abgerufen": 0,
   "firmen": 25
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 0,
   "kuerzel": 19
  },
  "termine": {
@@ -107,7 +103,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 322,
+   "anzahl": 312,
    "fehler": ""
   },
   {
