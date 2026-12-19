@@ -5946,7 +5946,7 @@
  },
  "deep fission": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-19T16:29:40+00:00",
+  "abgerufen_am": "2026-12-19T19:56:07+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -6903,7 +6903,7 @@
  },
  "goodvision": {
   "cik": 2026767,
-  "abgerufen_am": "2026-12-19T15:29:46+00:00",
+  "abgerufen_am": "2026-12-19T19:56:07+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -8256,37 +8256,73 @@
     "datum": "2026-11-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: WALKER JOHN KENT (President, Global Affairs, CLO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-482548",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "WALKER JOHN KENT",
+     "rolle": "President, Global Affairs, CLO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Porat Ruth (President and CIO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-482547",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Porat Ruth",
+     "rolle": "President and CIO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Saraci Marsida (VP, Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-482545",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Saraci Marsida",
+     "rolle": "VP, Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Ashkenazi Anat (SVP, Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-482544",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ashkenazi Anat",
+     "rolle": "SVP, Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-24",
@@ -8301,10 +8337,19 @@
     "datum": "2026-11-23",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shriram Kavitark Ram (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-472910",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526472910/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Shriram Kavitark Ram",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-19",
@@ -8319,19 +8364,37 @@
     "datum": "2026-11-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shriram Kavitark Ram (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-464050",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526464050/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Shriram Kavitark Ram",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-16",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hennessy John L. (Aufsichtsrat), 300 Aktien für 90.000 $",
     "acc": "0001193125-26-463983",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526463983/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Hennessy John L.",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 300,
+     "verkauf_usd": 90000
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-05",
@@ -8355,10 +8418,19 @@
     "datum": "2026-10-30",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: ARNOLD FRANCES (Aufsichtsrat), 82 Aktien für 23.288 $",
     "acc": "0001193125-26-442116",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526442116/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "ARNOLD FRANCES",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 82,
+     "verkauf_usd": 23288
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-29",
@@ -8382,64 +8454,127 @@
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Saraci Marsida (VP, Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434846",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434846/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Saraci Marsida",
+     "rolle": "VP, Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: WALKER JOHN KENT (President, Global Affairs, CLO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434841",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434841/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "WALKER JOHN KENT",
+     "rolle": "President, Global Affairs, CLO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Schindler Philipp (SVP, Chief Business Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434840",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434840/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Schindler Philipp",
+     "rolle": "SVP, Chief Business Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Porat Ruth (President and CIO) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434839",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434839/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Porat Ruth",
+     "rolle": "President and CIO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Ashkenazi Anat (SVP, Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434837",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434837/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ashkenazi Anat",
+     "rolle": "SVP, Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-27",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Pichai Sundar (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-434831",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526434831/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Pichai Sundar",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-15",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shriram Kavitark Ram (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-423187",
     "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526423187/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Shriram Kavitark Ram",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-02",
