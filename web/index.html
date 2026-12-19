@@ -249,7 +249,7 @@
       <p><b>Score (0–100)</b>: wie groß das Zukunftspotenzial ist, aus sechs gewichteten Kriterien (Markt, Technologie, Rolle in der Lieferkette, Team, Finanzen, Staat).</p>
       <p><b>Wahrscheinlichkeit</b>: wie wahrscheinlich das Potenzial eintritt (bei Finanzierungsrunden: Börsengang innerhalb von 3 Jahren).</p>
       <p><b>Chancen-Wert</b>: Score × Wahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der KI (mittel ×0,85, niedrig ×0,65). Er sortiert „groß und wahrscheinlich“ nach oben.</p>
-      <p><b>Phase</b>: Frühphase (Finanzierung, noch nicht an der Börse) · IPO-Pipeline (Börsengang beantragt, geplant oder Gerücht) · Börse · Staat.</p>
+      <p><b>Phase</b>: Börse (offiziell notiert, mit Aktienkurs) · IPO-Pipeline (Börsengang gerüchteweise, geplant oder beantragt) · Frühphase (Neugründung oder Finanzierungsrunde). Firmen ohne eine dieser Phasen stehen im Tab „Ohne Phase“. <b>Staat</b> ist ein Merkmal daneben: Die Firma hat eine Staatsbeteiligung oder einen Staatsauftrag erhalten.</p>
       <p><b>NEU / ▲</b>: seit deinem letzten Besuch neu bewertet bzw. Score gestiegen. <b>✓</b>: mehrere unabhängige Meldungen bestätigen die Firma.</p>
     </div>
   </details>
@@ -269,6 +269,7 @@
   <div class="tabs" role="tablist">
     <button class="tab on" role="tab" aria-selected="true" data-tab="firmen">Firmen</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="ipo">IPO-Pipeline</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="ohne" title="Nicht börsennotiert, kein Börsengang geplant, keine Finanzierung oder Gründung bekannt">Ohne Phase</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="watch">Watchlist</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="politik">Politik-Signale</button>
     <button class="tab" role="tab" aria-selected="false" data-tab="termine">Termine</button>
@@ -365,9 +366,10 @@ const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_f
   whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "Nasdaq IPO-Kalender",
   federal_register: "Federal Register", startup_news: "Startup-News",
   pressemitteilungen: "Pressemitteilungen", behoerden_news: "Energieministerium", bluesky: "Bluesky"};
-const PHASE_HINT = {"Börse": "bereits börsennotiert", "IPO-Pipeline": "Börsengang beantragt, geplant oder gerüchteweise",
-  "Frühphase": "Finanzierungsrunde oder Neugründung, noch nicht an der Börse", "Staat": "Staatsbeteiligung oder Staatsauftrag", "Sonstige": "keine klare Phase"};
-const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea", "Staat": "#6aa8ff", "Sonstige": "#8b95a3"};
+const PHASE_HINT = {"Börse": "offiziell börsennotiert, mit öffentlichem Aktienkurs", "IPO-Pipeline": "Börsengang gerüchteweise, geplant oder beantragt",
+  "Frühphase": "Neugründung oder Finanzierungsrunde, noch nicht an der Börse"};
+const PHASE_COLOR = {"Börse": "#4cc38a", "IPO-Pipeline": "#e0a63a", "Frühphase": "#c792ea"};
+const OHNE_COLOR = "#8b95a3";  // ohne Phase: nicht börsennotiert, kein Börsengang geplant, keine Finanzierung/Gründung bekannt
 const PAGE = 60;
 
 let DATA = null, COMPANIES = [], POLICY = [], tab = "firmen", sortKey = "chance", sortDir = -1, shown = PAGE;
@@ -400,7 +402,7 @@ function group(rows, firmen) {
     const m = meta.get(key) || {};
     const chance = m.chancen_wert ?? Math.round(latest.score * latest.eintrittswahrscheinlichkeit / 100);
     const c = {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))],
-      m: {chance, phase: m.phase || "Sonstige", neueste: m.neueste_meldung || latest.bewertet_am,
+      m: {chance, phase: m.phase || "", staat: !!m.staat, neueste: m.neueste_meldung || latest.bewertet_am,
           erste: m.erste_meldung || list[0].bewertet_am, ersteBew: m.erste_bewertung || list[0].bewertet_am,
           quellen: m.quellen || 1, bestaetigt: !!m.bestaetigt, trend: m.score_trend || 0}};
     c.text = (latest.firma + " " + latest.boersenkuerzel + " " + latest.zusammenfassung + " " + list.map((h) => h.titel).join(" ")).toLowerCase();
@@ -512,14 +514,16 @@ function renderTop() {
     <button class="card" data-key="${esc(c.key)}" style="border-left-color:${PHASE_COLOR[c.m.phase] || "#4cc38a"}">
       <div class="top"><span class="name">${esc(c.latest.firma)}${badges(c)}</span>
         <span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert: Score × Wahrscheinlichkeit × Sicherheit">${c.m.chance}</span></div>
-      <div>${phaseChip(c.m.phase)}${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
+      <div>${phaseChip(c.m.phase)}${staatChip(c)}${chips([c.latest.ereignis])}${chips(c.latest.sektoren)}</div>
       <div class="meta">Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} % wahrscheinlich · Meldung ${ago(c.m.neueste)}${c.m.bestaetigt ? " · mehrfach bestätigt" : ""}</div>
       <p>${esc(c.latest.zusammenfassung)}</p>
     </button>`).join("") : `<div class="muted">In den letzten 7 Tagen gab es keine neuen Meldungen zu beobachteten Firmen.</div>`;
 }
 
 function chips(list) { return (list || []).map((s) => `<span class="chip">${esc(s)}</span>`).join(""); }
-function phaseChip(p) { if (p === "Sonstige") return ""; return `<span class="chip ph-${esc(p)}" title="${esc(PHASE_HINT[p] || "")}">${esc(p)}</span>`; }
+function phaseChip(p) { return p ? `<span class="chip ph-${esc(p)}" title="${esc(PHASE_HINT[p] || "")}">${esc(p)}</span>` : `<span class="chip" title="nicht börsennotiert, kein Börsengang geplant, keine Finanzierung oder Gründung bekannt">ohne Phase</span>`; }
+// Merkmal neben der Phase: Empfänger einer Staatsbeteiligung oder eines Staatsauftrags
+function staatChip(c) { return c.m.staat ? `<span class="chip ph-Staat" title="Staatsbeteiligung oder Staatsauftrag">Staat</span>` : ""; }
 
 function renderSectors() {
   const max = Math.max(1, ...(DATA.sektor_uebersicht || []).map((s) => s.schnitt_chance));
@@ -543,13 +547,13 @@ function renderMatrix() {
   for (let v = Math.ceil(x0 / 20) * 20; v <= 100; v += 20) grid.push(`<text x="${X(v)}" y="${H - 22}" text-anchor="middle">${v} %</text>`);
   for (let v = Math.ceil(y0 / 10) * 10; v <= 100; v += 10) grid.push(`<line x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#1f2630"/><text x="${L - 4}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`);
   const dots = [...pts].sort((a, b) => a.m.chance - b.m.chance).map((c) => {
-    const col = PHASE_COLOR[c.m.phase] || "#8b95a3";
+    const col = PHASE_COLOR[c.m.phase] || OHNE_COLOR;
     return `<circle class="pt" data-key="${esc(c.key)}" cx="${X(c.latest.eintrittswahrscheinlichkeit).toFixed(1)}" cy="${Y(c.latest.score).toFixed(1)}" r="${(4 + c.m.chance / 25).toFixed(1)}"
       fill="${col}" fill-opacity=".55" stroke="${col}" tabindex="0" role="button" aria-label="${esc(c.latest.firma)}: Score ${c.latest.score}, Wahrscheinlichkeit ${c.latest.eintrittswahrscheinlichkeit} Prozent"><title>${esc(c.latest.firma)} · Score ${c.latest.score} · ${c.latest.eintrittswahrscheinlichkeit} %</title></circle>`;
   }).join("");
   const labels = [...pts].sort((a, b) => b.m.chance - a.m.chance).slice(0, 5).map((c) =>
     `<text x="${(X(c.latest.eintrittswahrscheinlichkeit) + 8).toFixed(1)}" y="${(Y(c.latest.score) + 4).toFixed(1)}" style="fill:#c9d1d9" pointer-events="none">${esc(c.latest.firma.slice(0, 14))}</text>`).join("");
-  const legend = Object.keys(PHASE_COLOR).map((p) => `<span><span class="dot" style="background:${PHASE_COLOR[p]}"></span>${esc(p)}</span>`).join("");
+  const legend = [...Object.keys(PHASE_COLOR), ""].map((p) => `<span><span class="dot" style="background:${PHASE_COLOR[p] || OHNE_COLOR}"></span>${esc(p || "ohne Phase")}</span>`).join("");
   $("#matrix").innerHTML = `<svg class="matrix" viewBox="0 0 ${W} ${H}" role="group" aria-label="Potenzial-Matrix: Wahrscheinlichkeit (waagerecht) gegen Score (senkrecht)">
     ${grid.join("")}
     <rect x="${mx}" y="${T}" width="${W - R - mx}" height="${my - T}" fill="#4cc38a" fill-opacity=".07" stroke="#25583f" stroke-dasharray="4 4"/>
@@ -656,6 +660,8 @@ function visibleRows() {
   let rows = COMPANIES.filter((c) => matches(c.latest, c.text));
   if (tab === "watch") rows = rows.filter((c) => watch.has(c.key));
   if (tab === "ipo") rows = rows.filter((c) => c.m.phase === "IPO-Pipeline");
+  if (tab === "firmen") rows = rows.filter((c) => c.m.phase);   // ohne Phase: eigene Liste
+  if (tab === "ohne") rows = rows.filter((c) => !c.m.phase);
   const ph = $("#phase").value;
   if (ph) rows = rows.filter((c) => c.m.phase === ph);
   const wk = Date.now() - 7 * 864e5;
@@ -679,7 +685,8 @@ function renderList() {
     const msg = !DATA.bewertungen.length
       ? "Noch keine Bewertungen. Der Monitor läuft stündlich – oder auf GitHub unter Actions → monitor → „Run workflow“ sofort starten."
       : tab === "watch" ? "Watchlist ist leer. Mit ★ in der Tabelle Firmen hinzufügen."
-      : tab === "ipo" ? "Keine Firmen in der IPO-Pipeline für diese Filter." : "Keine Treffer für diese Filter.";
+      : tab === "ipo" ? "Keine Firmen in der IPO-Pipeline für diese Filter."
+      : tab === "ohne" ? "Keine Firmen ohne Phase für diese Filter." : "Keine Treffer für diese Filter.";
     $("#list").innerHTML = `<div class="empty">${msg}</div>`;
     return;
   }
@@ -690,8 +697,8 @@ function renderList() {
       <td><span class="score ${chanceClass(c.m.chance)}" title="Chancen-Wert">${c.m.chance}</span></td>
       <td class="hide-sm"><span class="score ${scoreClass(a.score)}">${a.score}</span></td>
       <td><button class="namebtn" data-open="${esc(c.key)}">${esc(a.firma)}</button>${a.boersenkuerzel ? `<span class="ticker">${esc(a.boersenkuerzel)}</span>` : ""}${badges(c)}${verdictChip(c.key)}
-        <div class="sub">${phaseChip(c.m.phase)} ${esc(a.ereignis)} · Score ${a.score} · ${a.eintrittswahrscheinlichkeit} % · Sicherheit ${esc(a.sicherheit)}</div></td>
-      <td class="hide-sm">${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}<br>${phaseChip(c.m.phase)}</td>
+        <div class="sub">${phaseChip(c.m.phase)}${staatChip(c)} ${esc(a.ereignis)} · Score ${a.score} · ${a.eintrittswahrscheinlichkeit} % · Sicherheit ${esc(a.sicherheit)}</div></td>
+      <td class="hide-sm">${esc(a.ereignis)}${a.standAusAnalyse ? ` <span class="muted" title="aktueller Stand laut Analyse">⟳</span>` : ""}<br>${phaseChip(c.m.phase)}${staatChip(c)}</td>
       <td class="hide-sm">${chips(c.sectors)}</td>
       <td class="hide-sm muted">${esc(a.rolle)}</td>
       <td class="hide-sm"><span class="bar"><i style="width:${a.eintrittswahrscheinlichkeit}%"></i></span>${a.eintrittswahrscheinlichkeit}%</td>
@@ -1282,7 +1289,7 @@ function openCompare() {
   num2("Wahrsch.", (c) => c.latest.eintrittswahrscheinlichkeit, (v) => v + " %", 1);
   txt("Sicherheit", (c) => c.latest.sicherheit);
   sec("Profil");
-  txt("Phase", (c) => c.m.phase);
+  txt("Phase", (c) => (c.m.phase || "ohne Phase") + (c.m.staat ? " · Staat" : ""));
   txt("Ereignis", (c) => c.latest.ereignis);
   txt("Rolle", (c) => c.latest.rolle);
   txt("Sektoren", (c) => c.sectors.join(", "));
@@ -1414,7 +1421,7 @@ function openDetail(a, history) {
     const rank = [...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1;
     const sek = (DATA.sektor_uebersicht || []).filter((s) => (a.sektoren || []).includes(s.sektor));
     const sekTxt = sek.map((s) => `${esc(s.sektor)}-Ø ${s.schnitt_score}`).join(", ");
-    radar = `<div class="timeline">Phase: ${phaseChip(c.m.phase)} · Erste Meldung <b>${esc(ago(c.m.erste))}</b>, neueste <b>${esc(ago(c.m.neueste))}</b>
+    radar = `<div class="timeline">Phase: ${phaseChip(c.m.phase)}${staatChip(c)} · Erste Meldung <b>${esc(ago(c.m.erste))}</b>, neueste <b>${esc(ago(c.m.neueste))}</b>
       · ${c.history.length} Meldung${c.history.length === 1 ? "" : "en"} aus ${c.m.quellen} Quelle${c.m.quellen === 1 ? "" : "n"}${c.m.bestaetigt ? " (mehrfach bestätigt)" : " (noch unbestätigt)"}
       ${c.m.trend ? ` · Score-Änderung <b class="${c.m.trend > 0 ? "pos" : "neg"}">${c.m.trend > 0 ? "+" : ""}${c.m.trend}</b>` : ""}${sekTxt ? ` · Vergleich: ${sekTxt}` : ""}</div>`;
   }

@@ -31,8 +31,9 @@ PHASEN = {
     "IPO-Gerücht": "IPO-Pipeline",
     "Neugründung": "Frühphase",
     "Finanzierungsrunde": "Frühphase",
-    "Staatsbeteiligung/-auftrag": "Staat",
 }
+# Staat ist keine Phase, sondern ein Merkmal neben der Phase: Firma ist Empfänger einer Staatsbeteiligung oder eines Staatsauftrags
+STAAT = "Staatsbeteiligung/-auftrag"
 # Abschlag je nach Sicherheit der KI-Einschätzung (unsichere Einschätzungen zählen weniger).
 SICHERHEIT_FAKTOR = {"hoch": 1.0, "mittel": 0.85, "niedrig": 0.65}
 
@@ -61,21 +62,25 @@ def chancen_wert(score: float, wahrscheinlichkeit: float, sicherheit: str) -> in
 
 
 def phase_von(ereignis: str, analyse: dict | None = None) -> str:
+    """Phase aus dem aktuellen Stand; "" wenn er keine Phase ergibt (Staatsauftrag, Sonstiges)."""
     stand = (analyse or {}).get("aktueller_stand")
-    return PHASEN.get(stand or ereignis, "Sonstige")
+    return PHASEN.get(stand or ereignis, "")
 
 
-def phase_mit_register(ereignis: str, analyse: dict | None, reg: dict | None) -> str:
-    """Das Register prüft die Börsennotierung gegen SEC-Liste und Belege: es geht vor der Art der letzten Meldung
-    (Finanzierungsrunde einer Börsenfirma) und vor einer KI, die "Börsengang erfolgt" behauptet."""
-    phase = phase_von(ereignis, analyse)
-    if reg is None:
-        return phase
-    if reg.get("status_quelle") == "manuell":  # von Hand nachgeprüft (config.yaml: status_manuell)
-        phase = PHASEN.get(reg.get("status", ""), "Sonstige")
-    if reg.get("boersennotiert"):
+def phase_firma(liste: list[dict], analyse: dict | None, reg: dict | None) -> str:
+    """Börse / IPO-Pipeline / Frühphase oder "" (ohne Phase: nicht börsennotiert, kein Börsengang geplant, keine
+    Finanzierung oder Gründung bekannt). Das Register (SEC-Liste, Belege, Korrekturen von Hand) geht der KI vor."""
+    if reg and reg.get("boersennotiert"):
         return "Börse"
-    return "IPO-Pipeline" if phase == "Börse" else phase
+    if reg and reg.get("status_quelle") == "manuell":  # von Hand nachgeprüft (config.yaml: status_manuell)
+        phase = PHASEN.get(reg.get("status", ""), "")
+    else:
+        phase = phase_von(liste[-1].get("ereignis", ""), analyse)
+        for a in reversed(liste):  # letzte Meldung ohne Phase (Staatsauftrag, Sonstiges): die davor zählt
+            if phase:
+                break
+            phase = PHASEN.get(a.get("ereignis", ""), "")
+    return "IPO-Pipeline" if phase == "Börse" and reg is not None else phase  # "erfolgt" ohne Beleg im Register
 
 
 def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | None = None) -> list[dict]:
@@ -99,8 +104,8 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | 
         out.append({
             "key": key,
             "chancen_wert": chancen_wert(neu.get("score", 0), neu.get("eintrittswahrscheinlichkeit", 0), neu.get("sicherheit", "")),
-            # börsennotiert (laut Register) geht vor: eine Finanzierungsrunde macht eine Börsenfirma nicht zur Frühphase
-            "phase": phase_mit_register(neu.get("ereignis", ""), analyse, (register or {}).get(key) if register is not None else None),
+            "phase": phase_firma(liste, analyse, (register or {}).get(key) if register is not None else None),
+            "staat": any(STAAT in (a.get("ereignis"), a.get("ereignis_modell")) for a in liste) or (analyse or {}).get("aktueller_stand") == STAAT,
             "erste_meldung": min(zeiten).isoformat() if zeiten else "",
             "neueste_meldung": max(zeiten).isoformat() if zeiten else "",
             "erste_bewertung": min(bewertet).isoformat() if bewertet else "",

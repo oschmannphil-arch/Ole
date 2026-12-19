@@ -28,6 +28,7 @@ const port = process.argv[2], label = process.argv[3];
     await pg.keyboard.press('Escape');
     await pg.fill('#q', 'window'); await pg.waitForTimeout(250); await check('suche'); await pg.fill('#q', '');
     await pg.click('[data-tab=ipo]'); await check('ipo');
+    await pg.click('[data-tab=ohne]'); await check('ohne-phase');
     for (const p of ['frueh','sicher','steigt']) { await pg.click(`[data-tab=firmen]`); await pg.click(`[data-preset=${p}]`); await check('preset ' + p); await pg.click(`[data-preset=${p}]`); }
     await pg.click('[data-tab=politik]'); await check('politik');
     if (await pg.locator('#list tbody tr').count()) { await pg.locator('#list tbody tr').first().click(); await pg.waitForTimeout(150); await check('politik-detail'); await pg.keyboard.press('Escape'); }

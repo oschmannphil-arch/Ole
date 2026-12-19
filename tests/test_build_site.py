@@ -28,7 +28,7 @@ def test_chancen_wert_gewichtet_nach_sicherheit_und_klemmt():
 def test_phase_nutzt_aktuellen_stand_aus_analyse():
     assert bs.phase_von("IPO-Antrag") == "IPO-Pipeline"
     assert bs.phase_von("IPO-Antrag", {"aktueller_stand": "Börsengang erfolgt"}) == "Börse"
-    assert bs.phase_von("Sonstiges") == "Sonstige"
+    assert bs.phase_von("Sonstiges") == "" and bs.phase_von("Staatsbeteiligung/-auftrag") == ""
 
 
 def test_firmen_kennzahlen_gruppiert_und_trend():
@@ -96,8 +96,10 @@ def test_build_gibt_firmenregister_und_zuordnung_weiter(tmp_path):
 def test_listed_company_is_boerse_whatever_the_last_event():
     row = {"firma": "Intel", "firma_key": "intel", "ereignis": "Staatsbeteiligung/-auftrag", "score": 80,
            "eintrittswahrscheinlichkeit": 90, "sicherheit": "hoch", "bewertet_am": "2026-12-18T10:00:00+00:00", "url": "u", "quelle": "q"}
-    assert bs.firmen_kennzahlen([row], {})[0]["phase"] == "Staat"
-    assert bs.firmen_kennzahlen([row], {}, {"intel": {"boersennotiert": True}})[0]["phase"] == "Börse"
+    out = bs.firmen_kennzahlen([row], {})[0]
+    assert out["phase"] == "" and out["staat"]                     # Staat ist ein Merkmal, keine Phase
+    out = bs.firmen_kennzahlen([row], {}, {"intel": {"boersennotiert": True}})[0]
+    assert out["phase"] == "Börse" and out["staat"]
 
 
 def test_register_overrides_ai_claim_of_listing():
@@ -112,3 +114,14 @@ def test_manual_status_sets_phase():
            "eintrittswahrscheinlichkeit": 50, "sicherheit": "mittel", "bewertet_am": "2026-12-18T10:00:00+00:00", "url": "u", "quelle": "q"}
     reg = {"nscale": {"boersennotiert": False, "status": "IPO geplant", "status_quelle": "manuell"}}
     assert bs.firmen_kennzahlen([row], {}, reg)[0]["phase"] == "IPO-Pipeline"
+
+
+def test_phase_falls_back_to_last_phase_event_and_staat_flag():
+    base = {"firma": "X", "firma_key": "x", "score": 70, "eintrittswahrscheinlichkeit": 50, "sicherheit": "mittel", "url": "u", "quelle": "q"}
+    rows = [dict(base, ereignis="Finanzierungsrunde", bewertet_am="2026-12-01T00:00:00+00:00"),
+            dict(base, ereignis="Staatsbeteiligung/-auftrag", bewertet_am="2026-12-10T00:00:00+00:00", url="u2")]
+    out = bs.firmen_kennzahlen(rows, {}, {"x": {"boersennotiert": False}})[0]
+    assert out["phase"] == "Frühphase" and out["staat"]           # Staatsauftrag ändert die Phase nicht
+    only = [dict(base, ereignis="Sonstiges", bewertet_am="2026-12-10T00:00:00+00:00")]
+    out = bs.firmen_kennzahlen(only, {}, {"x": {"boersennotiert": False}})[0]
+    assert out["phase"] == "" and not out["staat"]                # ohne Phase: eigene Liste im Dashboard
