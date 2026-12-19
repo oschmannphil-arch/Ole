@@ -151038,5 +151038,1874 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXh4dlZBdXJWUEwxUlUwcnZ4VjJVNUZxQzdtM3YzUTBiWUw5Yy12Uk1SZlZVVGhyOGR2Vmg1RXItczUtS3BzVzU0WThaTGxUUzFRMVlQdUF4OXcwaktLV1U2bThDd0JaZU96V1R5b3ZsdlVCREFIcjlQempPTV9WMQ?oc=5"
    }
   ]
+ },
+ "tylsemi": {
+  "aktueller_stand": "Finanzierungsrunde",
+  "boersenkuerzel": "",
+  "urteil": "neutral",
+  "fazit": "TYLsemi hat eine strategische Finanzierungsrunde mit der Beteiligung von MediaTek gesichert, um sein Chiplet-Ökosystem für KI-Anwendungen auszubauen. Die technologische Ausrichtung im Halbleitersektor ist vielversprechend, jedoch bestehen erhebliche Abhängigkeiten und ein hoher Innovationsdruck.",
+  "kursanalyse": "TYLsemi ist nicht börsennotiert, weshalb keine direkten Kurse vorliegen. Vergleichbare Halbleiter- und KI-Schwergewichte zeigen ein gemischtes Bild: Während TSMC und QCOM im letzten Monat verhalten bis negativ tendierten (TSMC Rendite 1m: -1.8 Prozent), verzeichneten Werte wie MRVL (+20.4 Prozent 1m) und AVGO (+10.5 Prozent 1m) starke Zuwächse bei hoher Volatilität.",
+  "mustervergleich": "Es liegen keine Mustervergleiche oder Daten zu einer Kursentwicklung nach einem Börsengang vor, da TYLsemi privat ist.",
+  "nachrichtenlage": "Aktuelle Schlagzeilen vom 17. und 18. Dezember 2026 bestätigen übereinstimmend, dass MediaTek in TYLsemi investiert hat, um die Chiplet-Plattform für maßgeschneiderte KI-Silizium-Infrastrukturen zu unterstützen.",
+  "chancen": [
+   "Strategische Partnerschaft und Rückendeckung durch den Branchenriesen MediaTek",
+   "Hohe Nachfrage nach fortschrittlichen Chiplet-Technologien für KI-Anwendungen",
+   "Positionierung im stark wachsenden Markt für kundenspezifische Halbleiter"
+  ],
+  "risiken": [
+   "Starke technologische Abhängigkeit von großen Halbleiter-Partnern",
+   "Hoher Innovationsdruck und intensiver Wettbewerb im Halbleitersektor",
+   "Fehlende eigene Börsennotierung und begrenzte Transparenz im Vergleich zu etablierten Peers"
+  ],
+  "beobachten": [
+   "Fortschritte bei der kommerziellen Nutzung der Chiplet-Plattform",
+   "Weitere Investorenrunden oder strategische Kooperationen",
+   "Entwicklung der breiteren Halbleiter- und KI-Märkte"
+  ],
+  "faktencheck": "",
+  "web_quellen": [],
+  "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
+  "firma": "TYLsemi",
+  "score_bei_analyse": 70,
+  "analysiert_am": "2026-12-19T15:41:24+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "markt": {
+   "eigener_ticker": null,
+   "kennzahlen": {
+    "TSM": {
+     "kurs": 355.06,
+     "stand": "2026-12-18",
+     "rendite_1m": -1.8,
+     "rendite_3m": -18.1,
+     "rendite_6m": -22.7,
+     "rendite_1j": 26.1,
+     "rendite_ytd": 18.1,
+     "volatilitaet": 62.2,
+     "max_rueckgang_1j": -34.5,
+     "abstand_hoch_1j": -26.7,
+     "trend": "Abwärtstrend",
+     "rsi14": 49.6,
+     "erster_handelstag": "1997-10-09",
+     "volumen_faktor": 1.0,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.4,
+       "veraenderung": -10.8
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.4,
+       "veraenderung": -9.5
+      }
+     ]
+    },
+    "AVGO": {
+     "kurs": 391.05,
+     "stand": "2026-12-18",
+     "rendite_1m": 10.5,
+     "rendite_3m": 9.6,
+     "rendite_6m": -4.6,
+     "rendite_1j": 19.4,
+     "rendite_ytd": 13.6,
+     "volatilitaet": 64.5,
+     "max_rueckgang_1j": -39.3,
+     "abstand_hoch_1j": -18.5,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 67.5,
+     "erster_handelstag": "2009-08-06",
+     "volumen_faktor": 3.7,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-12-18",
+       "faktor": 3.7,
+       "veraenderung": 0.5
+      }
+     ]
+    },
+    "QCOM": {
+     "kurs": 168.85,
+     "stand": "2026-12-18",
+     "rendite_1m": 6.2,
+     "rendite_3m": -4.5,
+     "rendite_6m": -24.5,
+     "rendite_1j": -1.0,
+     "rendite_ytd": 0.8,
+     "volatilitaet": 63.0,
+     "max_rueckgang_1j": -41.0,
+     "abstand_hoch_1j": -31.7,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 54.2,
+     "erster_handelstag": "1991-12-13",
+     "volumen_faktor": 2.2,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 3.7,
+       "veraenderung": -9.5
+      }
+     ]
+    },
+    "MRVL": {
+     "kurs": 175.2,
+     "stand": "2026-12-18",
+     "rendite_1m": 20.4,
+     "rendite_3m": -28.3,
+     "rendite_6m": -43.6,
+     "rendite_1j": 107.8,
+     "rendite_ytd": 106.5,
+     "volatilitaet": 102.0,
+     "max_rueckgang_1j": -61.3,
+     "abstand_hoch_1j": -44.6,
+     "trend": "Abwärtstrend",
+     "rsi14": 57.8,
+     "erster_handelstag": "2000-06-30",
+     "volumen_faktor": 1.5,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-02",
+       "faktor": 3.3,
+       "veraenderung": -12.7
+      },
+      {
+       "datum": "2026-11-05",
+       "faktor": 3.5,
+       "veraenderung": -16.4
+      }
+     ]
+    },
+    "AMD": {
+     "kurs": 512.84,
+     "stand": "2026-12-18",
+     "rendite_1m": -3.3,
+     "rendite_3m": -8.4,
+     "rendite_6m": -4.6,
+     "rendite_1j": 155.1,
+     "rendite_ytd": 139.5,
+     "volatilitaet": 98.1,
+     "max_rueckgang_1j": -37.7,
+     "abstand_hoch_1j": -21.0,
+     "trend": "Aufwärtstrend",
+     "rsi14": 57.6,
+     "erster_handelstag": "1980-03-17",
+     "volumen_faktor": 1.2,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 3.8,
+       "veraenderung": -17.3
+      },
+      {
+       "datum": "2026-11-19",
+       "faktor": 3.2,
+       "veraenderung": -7.7
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.1,
+       "veraenderung": -13.2
+      }
+     ]
+    },
+    "QQQ": {
+     "kurs": 677.9,
+     "stand": "2026-12-18",
+     "rendite_1m": 2.8,
+     "rendite_3m": -5.9,
+     "rendite_6m": -8.3,
+     "rendite_1j": 11.8,
+     "rendite_ytd": 10.7,
+     "volatilitaet": 34.2,
+     "max_rueckgang_1j": -19.9,
+     "abstand_hoch_1j": -10.8,
+     "trend": "Abwärtstrend",
+     "rsi14": 56.2,
+     "erster_handelstag": "1999-03-10",
+     "volumen_faktor": 1.4,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.0,
+       "veraenderung": -6.5
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.6,
+       "veraenderung": -5.7
+      }
+     ]
+    }
+   },
+   "verlauf": {
+    "TSM": [
+     [
+      "2025-12-19",
+      100.0,
+      285.8057
+     ],
+     [
+      "2025-12-26",
+      104.8,
+      299.5445
+     ],
+     [
+      "2026-01-02",
+      110.6,
+      316.132
+     ],
+     [
+      "2026-01-09",
+      112.0,
+      320.1083
+     ],
+     [
+      "2026-01-16",
+      118.5,
+      338.674
+     ],
+     [
+      "2026-01-23",
+      115.9,
+      331.226
+     ],
+     [
+      "2026-01-30",
+      114.4,
+      326.9629
+     ],
+     [
+      "2026-02-06",
+      120.7,
+      345.0539
+     ],
+     [
+      "2026-02-13",
+      126.8,
+      362.3734
+     ],
+     [
+      "2026-02-20",
+      128.2,
+      366.5078
+     ],
+     [
+      "2026-02-27",
+      129.6,
+      370.5039
+     ],
+     [
+      "2026-03-06",
+      117.3,
+      335.2023
+     ],
+     [
+      "2026-03-13",
+      117.1,
+      334.6285
+     ],
+     [
+      "2026-03-20",
+      114.3,
+      326.5749
+     ],
+     [
+      "2026-03-27",
+      113.4,
+      324.0951
+     ],
+     [
+      "2026-04-03",
+      117.7,
+      336.2956
+     ],
+     [
+      "2026-04-10",
+      128.6,
+      367.6001
+     ],
+     [
+      "2026-04-17",
+      128.6,
+      367.5009
+     ],
+     [
+      "2026-04-24",
+      139.7,
+      399.2022
+     ],
+     [
+      "2026-05-01",
+      138.0,
+      394.451
+     ],
+     [
+      "2026-05-08",
+      142.9,
+      408.3476
+     ],
+     [
+      "2026-05-15",
+      140.3,
+      401.0769
+     ],
+     [
+      "2026-05-22",
+      140.4,
+      401.2455
+     ],
+     [
+      "2026-05-29",
+      145.2,
+      415.0628
+     ],
+     [
+      "2026-06-05",
+      144.1,
+      411.8093
+     ],
+     [
+      "2026-06-12",
+      147.5,
+      421.4832
+     ],
+     [
+      "2026-06-19",
+      160.8,
+      459.4527
+     ],
+     [
+      "2026-06-26",
+      150.4,
+      429.8546
+     ],
+     [
+      "2026-07-03",
+      151.0,
+      431.6541
+     ],
+     [
+      "2026-07-10",
+      151.0,
+      431.6044
+     ],
+     [
+      "2026-07-17",
+      138.6,
+      396.0707
+     ],
+     [
+      "2026-07-24",
+      140.3,
+      401.0816
+     ],
+     [
+      "2026-07-31",
+      140.6,
+      401.9167
+     ],
+     [
+      "2026-08-07",
+      146.1,
+      417.6156
+     ],
+     [
+      "2026-08-14",
+      148.3,
+      423.8892
+     ],
+     [
+      "2026-08-21",
+      145.7,
+      416.5319
+     ],
+     [
+      "2026-08-28",
+      145.2,
+      415.1101
+     ],
+     [
+      "2026-09-04",
+      149.2,
+      426.4344
+     ],
+     [
+      "2026-09-11",
+      150.7,
+      430.7394
+     ],
+     [
+      "2026-09-18",
+      151.6,
+      433.3206
+     ],
+     [
+      "2026-09-25",
+      157.2,
+      449.211
+     ],
+     [
+      "2026-10-02",
+      164.9,
+      471.3122
+     ],
+     [
+      "2026-10-09",
+      158.1,
+      451.9027
+     ],
+     [
+      "2026-10-16",
+      143.9,
+      411.329
+     ],
+     [
+      "2026-10-23",
+      146.0,
+      417.2107
+     ],
+     [
+      "2026-10-30",
+      141.7,
+      404.8691
+     ],
+     [
+      "2026-11-06",
+      131.0,
+      374.2744
+     ],
+     [
+      "2026-11-13",
+      139.1,
+      397.4921
+     ],
+     [
+      "2026-11-20",
+      111.2,
+      317.7205
+     ],
+     [
+      "2026-11-27",
+      123.2,
+      352.243
+     ],
+     [
+      "2026-12-04",
+      125.0,
+      357.2973
+     ],
+     [
+      "2026-12-11",
+      115.8,
+      330.97
+     ],
+     [
+      "2026-12-18",
+      124.2,
+      355.06
+     ]
+    ],
+    "AVGO": [
+     [
+      "2025-12-19",
+      100.0,
+      337.848
+     ],
+     [
+      "2025-12-26",
+      103.7,
+      350.1999
+     ],
+     [
+      "2026-01-02",
+      102.3,
+      345.7146
+     ],
+     [
+      "2026-01-09",
+      101.5,
+      343.0792
+     ],
+     [
+      "2026-01-16",
+      103.5,
+      349.7822
+     ],
+     [
+      "2026-01-23",
+      94.2,
+      318.2958
+     ],
+     [
+      "2026-01-30",
+      97.5,
+      329.4841
+     ],
+     [
+      "2026-02-06",
+      98.0,
+      331.0952
+     ],
+     [
+      "2026-02-13",
+      95.7,
+      323.3877
+     ],
+     [
+      "2026-02-20",
+      97.9,
+      330.8267
+     ],
+     [
+      "2026-02-27",
+      94.1,
+      317.7985
+     ],
+     [
+      "2026-03-06",
+      97.3,
+      328.6686
+     ],
+     [
+      "2026-03-13",
+      94.8,
+      320.3942
+     ],
+     [
+      "2026-03-20",
+      91.4,
+      308.8081
+     ],
+     [
+      "2026-03-27",
+      88.7,
+      299.6592
+     ],
+     [
+      "2026-04-03",
+      92.8,
+      313.4821
+     ],
+     [
+      "2026-04-10",
+      109.6,
+      370.2886
+     ],
+     [
+      "2026-04-17",
+      119.9,
+      405.1599
+     ],
+     [
+      "2026-04-24",
+      124.7,
+      421.3248
+     ],
+     [
+      "2026-05-01",
+      124.3,
+      419.8498
+     ],
+     [
+      "2026-05-08",
+      126.8,
+      428.5402
+     ],
+     [
+      "2026-05-15",
+      125.4,
+      423.7465
+     ],
+     [
+      "2026-05-22",
+      122.2,
+      412.734
+     ],
+     [
+      "2026-05-29",
+      131.8,
+      445.2532
+     ],
+     [
+      "2026-06-05",
+      113.8,
+      384.4205
+     ],
+     [
+      "2026-06-12",
+      112.7,
+      380.7729
+     ],
+     [
+      "2026-06-19",
+      121.3,
+      409.9535
+     ],
+     [
+      "2026-06-26",
+      107.8,
+      364.3565
+     ],
+     [
+      "2026-07-03",
+      106.5,
+      359.7948
+     ],
+     [
+      "2026-07-10",
+      118.2,
+      399.243
+     ],
+     [
+      "2026-07-17",
+      109.6,
+      370.1559
+     ],
+     [
+      "2026-07-24",
+      112.8,
+      381.2258
+     ],
+     [
+      "2026-07-31",
+      115.0,
+      388.5724
+     ],
+     [
+      "2026-08-07",
+      126.4,
+      426.9825
+     ],
+     [
+      "2026-08-14",
+      116.1,
+      392.2757
+     ],
+     [
+      "2026-08-21",
+      108.9,
+      367.7803
+     ],
+     [
+      "2026-08-28",
+      109.0,
+      368.1197
+     ],
+     [
+      "2026-09-04",
+      105.7,
+      357.2495
+     ],
+     [
+      "2026-09-11",
+      107.0,
+      361.332
+     ],
+     [
+      "2026-09-18",
+      105.7,
+      356.96
+     ],
+     [
+      "2026-09-25",
+      104.4,
+      352.81
+     ],
+     [
+      "2026-10-02",
+      105.1,
+      355.14
+     ],
+     [
+      "2026-10-09",
+      107.0,
+      361.54
+     ],
+     [
+      "2026-10-16",
+      97.3,
+      328.75
+     ],
+     [
+      "2026-10-23",
+      95.2,
+      321.68
+     ],
+     [
+      "2026-10-30",
+      96.5,
+      326.08
+     ],
+     [
+      "2026-11-06",
+      86.9,
+      293.69
+     ],
+     [
+      "2026-11-13",
+      102.7,
+      347.01
+     ],
+     [
+      "2026-11-20",
+      90.1,
+      304.41
+     ],
+     [
+      "2026-11-27",
+      92.4,
+      312.34
+     ],
+     [
+      "2026-12-04",
+      93.9,
+      317.18
+     ],
+     [
+      "2026-12-11",
+      103.8,
+      350.8
+     ],
+     [
+      "2026-12-18",
+      115.7,
+      391.05
+     ]
+    ],
+    "QCOM": [
+     [
+      "2025-12-19",
+      100.0,
+      171.5992
+     ],
+     [
+      "2025-12-26",
+      99.7,
+      171.1684
+     ],
+     [
+      "2026-01-02",
+      98.7,
+      169.3765
+     ],
+     [
+      "2026-01-09",
+      101.4,
+      174.0765
+     ],
+     [
+      "2026-01-16",
+      91.0,
+      156.099
+     ],
+     [
+      "2026-01-23",
+      88.9,
+      152.574
+     ],
+     [
+      "2026-01-30",
+      86.5,
+      148.4321
+     ],
+     [
+      "2026-02-06",
+      78.4,
+      134.479
+     ],
+     [
+      "2026-02-13",
+      80.3,
+      137.769
+     ],
+     [
+      "2026-02-20",
+      81.5,
+      139.9035
+     ],
+     [
+      "2026-02-27",
+      81.2,
+      139.3944
+     ],
+     [
+      "2026-03-06",
+      77.9,
+      133.7164
+     ],
+     [
+      "2026-03-13",
+      74.6,
+      127.9318
+     ],
+     [
+      "2026-03-20",
+      74.6,
+      128.0106
+     ],
+     [
+      "2026-03-27",
+      73.0,
+      125.2612
+     ],
+     [
+      "2026-04-03",
+      72.8,
+      124.9557
+     ],
+     [
+      "2026-04-10",
+      73.5,
+      126.1974
+     ],
+     [
+      "2026-04-17",
+      78.2,
+      134.2189
+     ],
+     [
+      "2026-04-24",
+      85.5,
+      146.685
+     ],
+     [
+      "2026-05-01",
+      101.7,
+      174.4354
+     ],
+     [
+      "2026-05-08",
+      125.8,
+      215.9033
+     ],
+     [
+      "2026-05-15",
+      115.7,
+      198.5593
+     ],
+     [
+      "2026-05-22",
+      136.8,
+      234.6959
+     ],
+     [
+      "2026-05-29",
+      144.2,
+      247.3689
+     ],
+     [
+      "2026-06-05",
+      124.5,
+      213.5851
+     ],
+     [
+      "2026-06-12",
+      122.0,
+      209.4111
+     ],
+     [
+      "2026-06-19",
+      130.3,
+      223.6442
+     ],
+     [
+      "2026-06-26",
+      109.2,
+      187.3246
+     ],
+     [
+      "2026-07-03",
+      101.6,
+      174.3279
+     ],
+     [
+      "2026-07-10",
+      109.0,
+      187.0971
+     ],
+     [
+      "2026-07-17",
+      99.0,
+      169.9067
+     ],
+     [
+      "2026-07-24",
+      96.2,
+      165.1491
+     ],
+     [
+      "2026-07-31",
+      85.1,
+      146.0003
+     ],
+     [
+      "2026-08-07",
+      96.8,
+      166.0294
+     ],
+     [
+      "2026-08-14",
+      95.6,
+      163.982
+     ],
+     [
+      "2026-08-21",
+      92.7,
+      158.997
+     ],
+     [
+      "2026-08-28",
+      94.6,
+      162.3995
+     ],
+     [
+      "2026-09-04",
+      97.8,
+      167.8082
+     ],
+     [
+      "2026-09-11",
+      105.5,
+      180.9651
+     ],
+     [
+      "2026-09-18",
+      103.0,
+      176.7386
+     ],
+     [
+      "2026-09-25",
+      117.0,
+      200.8547
+     ],
+     [
+      "2026-10-02",
+      107.1,
+      183.8491
+     ],
+     [
+      "2026-10-09",
+      101.7,
+      174.5309
+     ],
+     [
+      "2026-10-16",
+      99.7,
+      171.1596
+     ],
+     [
+      "2026-10-23",
+      101.9,
+      174.9386
+     ],
+     [
+      "2026-10-30",
+      95.5,
+      163.88
+     ],
+     [
+      "2026-11-06",
+      95.9,
+      164.4966
+     ],
+     [
+      "2026-11-13",
+      100.0,
+      171.5176
+     ],
+     [
+      "2026-11-20",
+      86.9,
+      149.112
+     ],
+     [
+      "2026-11-27",
+      103.9,
+      178.28
+     ],
+     [
+      "2026-12-04",
+      94.4,
+      161.97
+     ],
+     [
+      "2026-12-11",
+      90.7,
+      155.65
+     ],
+     [
+      "2026-12-18",
+      98.4,
+      168.85
+     ]
+    ],
+    "MRVL": [
+     [
+      "2025-12-19",
+      100.0,
+      83.9484
+     ],
+     [
+      "2025-12-26",
+      102.7,
+      86.1946
+     ],
+     [
+      "2026-01-02",
+      106.3,
+      89.2395
+     ],
+     [
+      "2026-01-09",
+      99.0,
+      83.1397
+     ],
+     [
+      "2026-01-16",
+      95.8,
+      80.3823
+     ],
+     [
+      "2026-01-23",
+      95.5,
+      80.1526
+     ],
+     [
+      "2026-01-30",
+      93.9,
+      78.8438
+     ],
+     [
+      "2026-02-06",
+      95.5,
+      80.2025
+     ],
+     [
+      "2026-02-13",
+      93.6,
+      78.5341
+     ],
+     [
+      "2026-02-20",
+      94.6,
+      79.4033
+     ],
+     [
+      "2026-02-27",
+      97.2,
+      81.6112
+     ],
+     [
+      "2026-03-06",
+      106.6,
+      89.4836
+     ],
+     [
+      "2026-03-13",
+      104.6,
+      87.7752
+     ],
+     [
+      "2026-03-20",
+      104.6,
+      87.8252
+     ],
+     [
+      "2026-03-27",
+      112.9,
+      94.7884
+     ],
+     [
+      "2026-04-03",
+      127.5,
+      107.0066
+     ],
+     [
+      "2026-04-10",
+      153.0,
+      128.4303
+     ],
+     [
+      "2026-04-17",
+      166.3,
+      139.625
+     ],
+     [
+      "2026-04-24",
+      195.6,
+      164.2336
+     ],
+     [
+      "2026-05-01",
+      196.4,
+      164.8733
+     ],
+     [
+      "2026-05-08",
+      202.6,
+      170.0509
+     ],
+     [
+      "2026-05-15",
+      210.6,
+      176.8077
+     ],
+     [
+      "2026-05-22",
+      233.8,
+      196.2387
+     ],
+     [
+      "2026-05-29",
+      244.1,
+      204.9047
+     ],
+     [
+      "2026-06-05",
+      313.7,
+      263.3475
+     ],
+     [
+      "2026-06-12",
+      333.0,
+      279.5699
+     ],
+     [
+      "2026-06-19",
+      369.8,
+      310.4355
+     ],
+     [
+      "2026-06-26",
+      317.6,
+      266.6459
+     ],
+     [
+      "2026-07-03",
+      292.1,
+      245.1759
+     ],
+     [
+      "2026-07-10",
+      280.8,
+      235.7585
+     ],
+     [
+      "2026-07-17",
+      224.7,
+      188.6388
+     ],
+     [
+      "2026-07-24",
+      231.3,
+      194.1876
+     ],
+     [
+      "2026-07-31",
+      223.4,
+      187.519
+     ],
+     [
+      "2026-08-07",
+      260.5,
+      218.6722
+     ],
+     [
+      "2026-08-14",
+      264.4,
+      221.9715
+     ],
+     [
+      "2026-08-21",
+      282.3,
+      236.9882
+     ],
+     [
+      "2026-08-28",
+      258.0,
+      216.5727
+     ],
+     [
+      "2026-09-04",
+      266.2,
+      223.5012
+     ],
+     [
+      "2026-09-11",
+      281.2,
+      236.0484
+     ],
+     [
+      "2026-09-18",
+      290.9,
+      244.1966
+     ],
+     [
+      "2026-09-25",
+      312.0,
+      261.8828
+     ],
+     [
+      "2026-10-02",
+      324.3,
+      272.2305
+     ],
+     [
+      "2026-10-09",
+      327.9,
+      275.28
+     ],
+     [
+      "2026-10-16",
+      271.4,
+      227.83
+     ],
+     [
+      "2026-10-23",
+      272.2,
+      228.51
+     ],
+     [
+      "2026-10-30",
+      234.0,
+      196.4
+     ],
+     [
+      "2026-11-06",
+      168.2,
+      141.2
+     ],
+     [
+      "2026-11-13",
+      186.7,
+      156.76
+     ],
+     [
+      "2026-11-20",
+      145.7,
+      122.28
+     ],
+     [
+      "2026-11-27",
+      167.4,
+      140.54
+     ],
+     [
+      "2026-12-04",
+      181.0,
+      151.91
+     ],
+     [
+      "2026-12-11",
+      177.3,
+      148.86
+     ],
+     [
+      "2026-12-18",
+      208.7,
+      175.2
+     ]
+    ],
+    "AMD": [
+     [
+      "2025-12-19",
+      100.0,
+      213.43
+     ],
+     [
+      "2025-12-26",
+      100.7,
+      214.99
+     ],
+     [
+      "2026-01-02",
+      104.7,
+      223.47
+     ],
+     [
+      "2026-01-09",
+      95.2,
+      203.17
+     ],
+     [
+      "2026-01-16",
+      108.6,
+      231.83
+     ],
+     [
+      "2026-01-23",
+      121.7,
+      259.68
+     ],
+     [
+      "2026-01-30",
+      110.9,
+      236.73
+     ],
+     [
+      "2026-02-06",
+      97.7,
+      208.44
+     ],
+     [
+      "2026-02-13",
+      97.1,
+      207.32
+     ],
+     [
+      "2026-02-20",
+      93.8,
+      200.15
+     ],
+     [
+      "2026-02-27",
+      93.8,
+      200.21
+     ],
+     [
+      "2026-03-06",
+      90.2,
+      192.43
+     ],
+     [
+      "2026-03-13",
+      90.6,
+      193.39
+     ],
+     [
+      "2026-03-20",
+      94.3,
+      201.33
+     ],
+     [
+      "2026-03-27",
+      94.6,
+      201.99
+     ],
+     [
+      "2026-04-03",
+      101.9,
+      217.5
+     ],
+     [
+      "2026-04-10",
+      114.8,
+      245.04
+     ],
+     [
+      "2026-04-17",
+      130.4,
+      278.39
+     ],
+     [
+      "2026-04-24",
+      163.0,
+      347.81
+     ],
+     [
+      "2026-05-01",
+      168.9,
+      360.54
+     ],
+     [
+      "2026-05-08",
+      213.3,
+      455.19
+     ],
+     [
+      "2026-05-15",
+      198.7,
+      424.1
+     ],
+     [
+      "2026-05-22",
+      219.0,
+      467.51
+     ],
+     [
+      "2026-05-29",
+      241.8,
+      516.1
+     ],
+     [
+      "2026-06-05",
+      218.5,
+      466.38
+     ],
+     [
+      "2026-06-12",
+      239.7,
+      511.57
+     ],
+     [
+      "2026-06-19",
+      251.8,
+      537.37
+     ],
+     [
+      "2026-06-26",
+      244.4,
+      521.58
+     ],
+     [
+      "2026-07-03",
+      242.6,
+      517.82
+     ],
+     [
+      "2026-07-10",
+      261.4,
+      557.89
+     ],
+     [
+      "2026-07-17",
+      232.3,
+      495.76
+     ],
+     [
+      "2026-07-24",
+      244.6,
+      521.95
+     ],
+     [
+      "2026-07-31",
+      223.1,
+      476.15
+     ],
+     [
+      "2026-08-07",
+      226.5,
+      483.36
+     ],
+     [
+      "2026-08-14",
+      241.0,
+      514.39
+     ],
+     [
+      "2026-08-21",
+      221.7,
+      473.25
+     ],
+     [
+      "2026-08-28",
+      218.1,
+      465.58
+     ],
+     [
+      "2026-09-04",
+      223.8,
+      477.57
+     ],
+     [
+      "2026-09-11",
+      241.8,
+      516.13
+     ],
+     [
+      "2026-09-18",
+      262.3,
+      559.82
+     ],
+     [
+      "2026-09-25",
+      295.5,
+      630.63
+     ],
+     [
+      "2026-10-02",
+      297.0,
+      633.91
+     ],
+     [
+      "2026-10-09",
+      284.9,
+      608.1
+     ],
+     [
+      "2026-10-16",
+      247.7,
+      528.75
+     ],
+     [
+      "2026-10-23",
+      242.1,
+      516.79
+     ],
+     [
+      "2026-10-30",
+      236.5,
+      504.8
+     ],
+     [
+      "2026-11-06",
+      210.4,
+      449.04
+     ],
+     [
+      "2026-11-13",
+      250.2,
+      534.06
+     ],
+     [
+      "2026-11-20",
+      198.8,
+      424.39
+     ],
+     [
+      "2026-11-27",
+      198.9,
+      424.54
+     ],
+     [
+      "2026-12-04",
+      211.4,
+      451.14
+     ],
+     [
+      "2026-12-11",
+      196.9,
+      420.28
+     ],
+     [
+      "2026-12-18",
+      240.3,
+      512.84
+     ]
+    ],
+    "QQQ": [
+     [
+      "2025-12-19",
+      100.0,
+      614.1643
+     ],
+     [
+      "2025-12-26",
+      101.2,
+      621.7724
+     ],
+     [
+      "2026-01-02",
+      99.5,
+      611.039
+     ],
+     [
+      "2026-01-09",
+      101.7,
+      624.5231
+     ],
+     [
+      "2026-01-16",
+      100.8,
+      619.1514
+     ],
+     [
+      "2026-01-23",
+      101.0,
+      620.6064
+     ],
+     [
+      "2026-01-30",
+      100.9,
+      619.7593
+     ],
+     [
+      "2026-02-06",
+      98.9,
+      607.5807
+     ],
+     [
+      "2026-02-13",
+      97.7,
+      599.877
+     ],
+     [
+      "2026-02-20",
+      98.8,
+      606.7436
+     ],
+     [
+      "2026-02-27",
+      98.5,
+      605.2287
+     ],
+     [
+      "2026-03-06",
+      97.3,
+      597.7144
+     ],
+     [
+      "2026-03-13",
+      96.3,
+      591.7048
+     ],
+     [
+      "2026-03-20",
+      94.5,
+      580.0844
+     ],
+     [
+      "2026-03-27",
+      91.4,
+      561.3775
+     ],
+     [
+      "2026-04-03",
+      95.0,
+      583.7296
+     ],
+     [
+      "2026-04-10",
+      99.3,
+      609.7639
+     ],
+     [
+      "2026-04-17",
+      105.4,
+      647.463
+     ],
+     [
+      "2026-04-24",
+      107.9,
+      662.4609
+     ],
+     [
+      "2026-05-01",
+      109.5,
+      672.709
+     ],
+     [
+      "2026-05-08",
+      115.6,
+      709.7097
+     ],
+     [
+      "2026-05-15",
+      115.2,
+      707.4147
+     ],
+     [
+      "2026-05-22",
+      116.6,
+      716.0062
+     ],
+     [
+      "2026-05-29",
+      120.0,
+      736.7318
+     ],
+     [
+      "2026-06-05",
+      114.6,
+      703.5529
+     ],
+     [
+      "2026-06-12",
+      117.2,
+      719.7981
+     ],
+     [
+      "2026-06-19",
+      120.3,
+      739.0369
+     ],
+     [
+      "2026-06-26",
+      114.9,
+      705.7846
+     ],
+     [
+      "2026-07-03",
+      115.9,
+      711.8582
+     ],
+     [
+      "2026-07-10",
+      118.0,
+      724.7548
+     ],
+     [
+      "2026-07-17",
+      113.1,
+      694.6062
+     ],
+     [
+      "2026-07-24",
+      111.3,
+      683.5178
+     ],
+     [
+      "2026-07-31",
+      111.9,
+      687.2739
+     ],
+     [
+      "2026-08-07",
+      117.6,
+      722.2774
+     ],
+     [
+      "2026-08-14",
+      118.9,
+      730.309
+     ],
+     [
+      "2026-08-21",
+      116.0,
+      712.6974
+     ],
+     [
+      "2026-08-28",
+      116.5,
+      715.6843
+     ],
+     [
+      "2026-09-04",
+      116.9,
+      718.2116
+     ],
+     [
+      "2026-09-11",
+      116.3,
+      714.1359
+     ],
+     [
+      "2026-09-18",
+      117.3,
+      720.699
+     ],
+     [
+      "2026-09-25",
+      121.2,
+      744.5
+     ],
+     [
+      "2026-10-02",
+      122.0,
+      749.58
+     ],
+     [
+      "2026-10-09",
+      122.3,
+      751.27
+     ],
+     [
+      "2026-10-16",
+      115.6,
+      709.8
+     ],
+     [
+      "2026-10-23",
+      114.7,
+      704.4
+     ],
+     [
+      "2026-10-30",
+      112.4,
+      690.49
+     ],
+     [
+      "2026-11-06",
+      106.8,
+      656.1
+     ],
+     [
+      "2026-11-13",
+      110.7,
+      679.89
+     ],
+     [
+      "2026-11-20",
+      99.1,
+      608.45
+     ],
+     [
+      "2026-11-27",
+      106.0,
+      650.99
+     ],
+     [
+      "2026-12-04",
+      106.6,
+      654.41
+     ],
+     [
+      "2026-12-11",
+      104.3,
+      640.57
+     ],
+     [
+      "2026-12-18",
+      110.4,
+      677.9
+     ]
+    ]
+   },
+   "nach_boersengang": {},
+   "muster": {},
+   "fehler": {},
+   "stand": "2026-12-19"
+  },
+  "news": [
+   {
+    "titel": "MediaTek backs TYLsemi’s chiplet bet - Jon Peddie Research",
+    "quelle": "Jon Peddie Research",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLOWJYVDFYRUNXdU80MDB1UkFXNW1SbHVlMXJfaHZ4U043UGpiMFdWM2lOUkY1cXAyZUI2TGo4a1hPRVROMXdYeDBVdmJkbGNZNHdVZDEtd1NnaUpvTVdtR2NZdUVEUEdWclA1UFU2UkdqOFZKV3c?oc=5"
+   },
+   {
+    "titel": "MediaTek Invests in TYLsemi’s Chiplet Technology - EE Times Asia",
+    "quelle": "EE Times Asia",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zZ1U5UHhIQkNhcXVIUXVYM1k5SEExVFhqLTd0WDA5N3FGNGJKbUZUT2prcTVmVzA4SV9tRFVQRk9JX3F4eHhUV0NqZjdkZUx2dzFFaHBJdHY1MXRlTzhpSU5Fb1pLNUZJd3pfeENBRWxyZFBVRTA5emxiN3I?oc=5"
+   },
+   {
+    "titel": "MediaTek Invests in TYLsemi to Strengthen Chiplet Ecosystem for Custom Silicon - Electronics For You BUSINESS",
+    "quelle": "Electronics For You BUSINESS",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnp6MVNZT2VmYmZEd2xrWUJTaHBKVURXLUpTTlp4M0lMN3dJYmlDTVhVS3BGLTVxeC1ZQW41cEs1YVJNOEFpdk9XODJVb1BvYlJ4NDMyV2ZqeHhJNGZ1X3RUbkZ4a2s2Sm5PVjVSbUxsR3p0OXpBYUFfdElTOTFSVGhHODRDT3dlRzNTLUFMWDB2MFpMYkhDRkJEa0wwMUI1VHh2N1hSS3ZuQjE0Qm11SDlSNDgzVERFSkdOXzVNc1YwNHczYUE?oc=5"
+   },
+   {
+    "titel": "MediaTek invests in TYLsemi to support AI chiplet ecosystem - electronics.economictimes.indiatimes.com",
+    "quelle": "electronics.economictimes.indiatimes.com",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENQZ3g5c2pTUHg1SlFCTmZvbkp0Mzd6aGZUNkRTNmpfOWZOSmUtRVdCQTJJUmk0R3pWUk15cGJQTDJYekwyZmswNDdCWFlKcTVIenQ0MWVhOEpWRng5bzNoQ3BSaDVZYmVOU1NnLXBEaldfVUJRS1R1STBHZkM4d3FHMG9oT05TSVpqdl8xd3Y0MklDN3lTbTFicTM3c2kyUU9pTkRvUHMyTkNCQktISmJ3YUpZU2VRclhQVFNBWDBLbDNlczJnVklleFV1WlpxajdTQ0Z3ONIB3AFBVV95cUxOY3hDdWxaX1BJOEhObjBLQXUzWEJYQnJyRHkzc0hvMDNIRkJEYjgtclVVSENiWktvTDVLVWNpM3NYYmE3Vl9SdGNkRjhQbVI4bHN3ZTdaZEQ4SFFqdjdfR3BObEN6eDZfQnFLNFlaUi1DcDVHWDlWWHZrVlhURVlyTGlnT2JkOHl5aUxQbGpXYlNPajVvZ1VCWnNmMUpjTG0tU3NUU1YzcnU0cTg0WlJsay1taXZPQS1kT2RQaFhyLXZlVDdZa3A0UnhzTjRmNFVtc1VVNFE1YXJxS0xj?oc=5"
+   },
+   {
+    "titel": "MediaTek Invests In TYLsemi To Support Chiplet-Based Custom AI Silicon - Pulse 2.0",
+    "quelle": "Pulse 2.0",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOVdVeWVTM3QwMi1KU1pDTGh0NUFtMzZTcGo2amNSVDhUZW5XMnh2Wng0bFpkbzRVTG9mc2U5Y3hMRGZoY1lLdWdHanJOZVRfMmpLUUJfTGZRVVN0QW9iSnF2QXBONk1SamhIUzU2ZXpVSGV2ZHdHaHpYR0Z2ZVIwY3d3aHk5Zm1pX0xjV3lvZVBBS2d2?oc=5"
+   },
+   {
+    "titel": "MediaTek Backs TYLsemi’s Chiplet Platform for Custom AI Silicon - Unite.AI",
+    "quelle": "Unite.AI",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVk51UzQwaks4bUNZM1NKYW5pcHpwa3VtbzIwbW9nZVNSUTVjanV3WXZRUjJER2RIV18wTlUzM1ExS2tUUFIyVzI1Yk9MS2NLVmVrVzM1TE84Xy1yS3JqUDVxVUFibTJDb1FZZi1xX2JIeWhSRDRLekhrTlRwQ29KSDVhakx1VkF5T2hOTw?oc=5"
+   },
+   {
+    "titel": "MediaTek backs chiplet startup TYLsemi, five months after its $43M launch - Dealroom",
+    "quelle": "Dealroom",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM1RQdVNNd0xCSEY1dFBXR01ZZnRrSFdvRkNIdnRWTWpsSXlMcVZDcTZZYVd4NHh4RC1sUGVxMTlDaDdibktYT0JYb2pSUC1NbHJIczFLdjFzZlJfeG9SRlJlTmppUS1pSUNBWXJVazVzX253NE5ucWlLb1NEZW9QcEJwWGFIZ3k3ektRNF96VE05M0JXTzZ2cGhQMG1vdWJKSjlabmh4SV8?oc=5"
+   },
+   {
+    "titel": "TYLsemi Receives Investment From MediaTek - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWm9WR2ttM0VndjV1QVVxRzZWci1uZ0FHYTNsekFDRFcwV08xaHFrNG95MWV3QlNRMHQ0ZG1PV0o4dkg2NFc3ODRVdzgxQUtudThndWxKNVNPdGtyMVEtbC1IejRCRmNBM0d3SlF0bmY4Zkw5QlV4eVc5ZktEdTlUUGJMb2ZXOHBTM2htZHFWYjBmODlXcDRjZDZUUklncHpTcm9HT2d3?oc=5"
+   },
+   {
+    "titel": "TylSemi, Inc. announced that it has received funding from MediaTek Inc. - marketscreener.com",
+    "quelle": "marketscreener.com",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYktHSlNqTG9FTHc5OHBHcGVlUEYxR0xlWi1mcDAzemhIZ3lRdlZsaS1qWHRRbUtzYnU2NlJmWlgxTzNuUW1jZlVOZW1uRV9zWTlNekRtX05ZZ0pyWmxMMXRBZ3hDX0JJY081WnlFdUxFVHROcE5CXzJuZFpMU3NlMGh5S3NLM0k1b0RiRFdKa3NWOTFEUVdGdnVrbDhXcFpHZWRkRVF2eUl5VmdvcF9ncGpaR09jTGFYRms2azd3?oc=5"
+   },
+   {
+    "titel": "MediaTek Invests in TYLsemi to Support Next-Generation AI Infrastructure - PR Newswire",
+    "quelle": "PR Newswire",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdDNRVGRCQ21CdkFzUXRpa25jLThzNWViUVFyVF8tVVdoWUpOUHRmVTNUVnVGNnpRVmdLdWZYdzZKQVBJUWxIOU1rM3E0MmRwNVMtZFhvTGtJb0xiOE1kbU8zTXVNUFJUX0k5MHZRU3dpZWdZTU5ySkZ3dWZQb2g3czl1STZrQzVHd2NMS2MwNjR6Z2VHOUQtYUxOWUFhRlVpa2Nkdkw1Tk1Cb2xYWmI2bTM1eEJvbjZUa0lNTmVWaExMdGxUSnUw?oc=5"
+   }
+  ]
  }
 }
