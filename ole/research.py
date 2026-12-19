@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 
 from .analyze import QuotaExhausted
 from .market import PriceCache, market_report, valid_ticker
-from .sources import fetch_company_news
+from .sources import fetch_company_news, protected_keys
 
 
 def _ts(iso: str) -> datetime:
@@ -136,10 +136,11 @@ def build_context(rows: list[dict], report: dict, news: list[dict], entry: dict 
     }
 
 
-def prune_analyses(store, days: int, now: datetime) -> None:
-    """Analysen, die seit `days` Tagen nicht erneuert wurden, löschen: sonst wächst analyses.json (und data.json) ohne Ende."""
+def prune_analyses(store, days: int, now: datetime, keep: set[str] | frozenset = frozenset()) -> None:
+    """Analysen, die seit `days` Tagen nicht erneuert wurden, löschen: sonst wächst analyses.json (und data.json) ohne Ende.
+    Analysen von `keep` (feste Firmen, gesicherte Watchlist) bleiben."""
     cutoff = (now - timedelta(days=days)).isoformat()
-    store.analyses = {k: a for k, a in store.analyses.items() if str(a.get("analysiert_am", "")) >= cutoff}
+    store.analyses = {k: a for k, a in store.analyses.items() if k in keep or str(a.get("analysiert_am", "")) >= cutoff}
 
 
 def kalender_termine(store, key: str, now: datetime) -> list[dict]:
@@ -173,7 +174,7 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
     deadline = clock() + float(acfg.get("max_minuten", 12)) * 60
     cache = cache or PriceCache()
     now = datetime.now(timezone.utc)
-    prune_analyses(store, int(acfg.get("aufbewahren_tage", 30)), now)
+    prune_analyses(store, int(acfg.get("aufbewahren_tage", 30)), now, protected_keys(cfg))
     if hasattr(analyzer, "usable") and not analyzer.usable():  # Kontingent schon weg: nichts vorbereiten
         daily = any(analyzer.quota.blocked(m) for m in analyzer.resolve_chain()) if hasattr(analyzer, "quota") else True
         return {"analysen": 0, "analyse_hinweis": "Gemini-Tageskontingent aufgebraucht – Analysen folgen später" if daily

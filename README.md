@@ -148,6 +148,15 @@ python -m pytest                      # Tests
 - **Volumen-Ausreißer:** Tage mit mindestens dreifachem Volumen (gegenüber dem Median der 50 Tage davor) sind im Chart
   markiert; ein frischer Ausreißer zeigt in der Liste „Vol ×N“. Die Analyse bekommt Volumen-Faktor und Ausreißer als Kontext.
 
+## Feste Firmen und Watchlist
+
+- **Fest beobachtet** (`feste_firmen` in `config.yaml`, aktuell NVIDIA, Alphabet, Palantir): Ist die letzte KI-Bewertung
+  älter als 20 Stunden, holt der Lauf die 3 neuesten Schlagzeilen und lässt sie bewerten. Die KI wird angewiesen, diese
+  Firmen immer zu bewerten, auch als großer Konzern. Ihre Bewertungen und Analysen werden nie gelöscht.
+- **Watchlist (★)**: liegt im Browser. Fällt eine Watchlist-Firma aus den Daten, zeigt das Dashboard sie weiter mit
+  ihrem letzten Stand, markiert als „archiviert“. Damit sie auch auf dem Server nie gelöscht wird (und auf allen
+  Geräten erhalten bleibt): Schlüssel aus „Watchlist → Export“ unter `watchlist:` in `config.yaml` eintragen.
+
 ## Ereigniskalender (Tab „Termine“, ohne KI-Anfragen)
 
 Für jede Firma im Radar (und jede mit eigenem Profil, z. B. NVIDIA) zeigt der Kalender die kursrelevanten Termine:

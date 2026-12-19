@@ -16,6 +16,7 @@ from .analyze import (
     analysis_system,
     faktencheck_prompt,
     finish_analysis,
+    fixed_names,
     map_results,
     render_items,
     system_prompt,
@@ -89,7 +90,7 @@ class ClaudeAnalyzer:
         return json.loads(_text(response) or "{}")
 
     def analyze(self, items: list[Item]) -> list[dict]:
-        data = self._json(render_items(items), system_prompt(self.cfg["sectors"]), Antwort)
+        data = self._json(render_items(items), system_prompt(self.cfg["sectors"], fixed_names(self.cfg)), Antwort)
         return map_results(json.dumps(data), items, self.cfg, self.model)
 
     def faktencheck(self, firma: str, ticker: str | None) -> tuple[str, list[dict], str]:

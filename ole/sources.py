@@ -165,6 +165,41 @@ def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limi
     return out[:limit]
 
 
+def protected_keys(cfg: dict) -> set[str]:
+    """Firmenschlüssel, deren Bewertungen und Analysen nie gelöscht werden: feste Firmen und die gesicherte Watchlist."""
+    from .listing import canonical_key
+    fixed = ((cfg.get("feste_firmen") or {}).get("firmen")) or []
+    return {canonical_key(f["firma"]) for f in fixed} | {str(k).strip() for k in cfg.get("watchlist") or [] if str(k).strip()}
+
+
+def fixed_firm_result(cfg: dict, assessments: list[dict], now: datetime, news=None) -> SourceResult | None:
+    """Neueste Schlagzeilen zu fest beobachteten Firmen, deren letzte Bewertung älter als `stunden` ist. Die KI bekommt
+    im Text den Hinweis, dass die Firma fest beobachtet wird (siehe system_prompt)."""
+    from .listing import canonical_key
+    fcfg = cfg.get("feste_firmen") or {}
+    news = news or fetch_company_news
+    last: dict[str, str] = {}
+    for a in assessments:
+        k = a.get("firma_key", "")
+        last[k] = max(last.get(k, ""), a.get("bewertet_am", ""))
+    cutoff = (now - timedelta(hours=float(fcfg.get("stunden", 20)))).isoformat()
+    items, errors = [], []
+    for f in fcfg.get("firmen") or []:
+        if last.get(canonical_key(f["firma"]), "") >= cutoff:
+            continue
+        try:
+            rows = news(f.get("suche") or f["firma"], None if f.get("suche") else f.get("ticker"), days=2, limit=3, ipo_days=0)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{f['firma']}: {exc}"[:120])
+            continue
+        hint = f"Fest beobachtete Firma: {f['firma']} ({f.get('ticker', '')}). Meldung zu dieser Firma bewerten."
+        items += [Item(make_id("google_news", r["url"] or r["titel"]), "google_news", r["titel"],
+                       f"{hint} Quelle: {r['quelle']}", r["url"], r["datum"]) for r in rows]
+    if not items and not errors:
+        return None
+    return SourceResult("feste_firmen", not errors, len(items), "; ".join(errors), items)
+
+
 def fetch_google_news(queries: list[str]) -> SourceResult:
     # Google drosselt schnelle Serien von RSS-Abrufen (429): kurze Pause zwischen den Suchen.
     return _unique_titles(_fetch_feeds("google_news", [google_news_url(q) for q in queries], pause=1.5, max_text=500))

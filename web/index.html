@@ -410,6 +410,29 @@ function group(rows, firmen) {
   });
 }
 
+// Watchlist-Firmen verschwinden nie: Ihr letzter Stand wird im Browser gemerkt. Fällt eine Firma aus den Daten
+// (alte Bewertungen werden irgendwann gelöscht), erscheint sie weiter, markiert als „archiviert“.
+function keepWatched(list) {
+  let cache = {};
+  try { cache = JSON.parse(store.get("ole-watch-cache", "{}")) || {}; } catch { cache = {}; }
+  const map = DATA.zuordnung || {};
+  for (const k of Object.keys(cache)) if (map[k] && map[k] !== k && !cache[map[k]]) cache[map[k]] = cache[k];
+  const have = new Set(list.map((c) => c.key));
+  const next = {};
+  for (const k of watch) {
+    const c = list.find((x) => x.key === k);
+    if (c) next[k] = {latest: c.latest, sectors: c.sectors, m: c.m};
+    else if (cache[k] && cache[k].latest && !have.has(k)) {
+      next[k] = cache[k];
+      const a = cache[k].latest;
+      list.push({key: k, latest: a, history: [a], sectors: cache[k].sectors || [], m: {...cache[k].m, trend: 0}, archiv: true,
+                 text: (a.firma + " " + (a.boersenkuerzel || "") + " " + (a.zusammenfassung || "")).toLowerCase()});
+    }
+  }
+  try { store.set("ole-watch-cache", JSON.stringify(next)); } catch { /* Speicher voll: Liste bleibt trotzdem */ }
+  return list;
+}
+
 const isNew = (c) => prevVisit > 0 && new Date(c.m.ersteBew).getTime() > prevVisit;
 const isUp = (c) => prevVisit > 0 && c.m.trend > 0 && new Date(c.latest.bewertet_am).getTime() > prevVisit && !isNew(c);
 
@@ -433,7 +456,7 @@ async function loadData() {
     store.set("ole-watch", JSON.stringify([...watch]));
   }
   loadedAt = Date.now();
-  COMPANIES = group(DATA.bewertungen, DATA.firmen);
+  COMPANIES = keepWatched(group(DATA.bewertungen, DATA.firmen));
   POLICY = DATA.bewertungen.filter((a) => a.ereignis === "Politik-Signal")
                            .sort((x, y) => y.bewertet_am.localeCompare(x.bewertet_am));
 }
@@ -502,6 +525,7 @@ function volBadge(key) {
   return `<span class="volb" title="Handelsvolumen am ${esc(fmtDay(a.datum))} ${a.faktor.toLocaleString("de-DE")}-mal so hoch wie üblich${esc(ch)}">Vol ×${Math.round(a.faktor)}</span>`;
 }
 function badges(c) {
+  if (c.archiv) return `<span class="ticker" title="Nicht mehr in den aktuellen Daten – letzter bekannter Stand, bleibt wegen der Watchlist sichtbar">archiviert</span>`;
   return (isNew(c) ? `<span class="badge-new">NEU</span>` : "") + volBadge(c.key) +
     (c.m.trend > 0 ? `<span class="up" title="Score seit der vorigen Meldung gestiegen">▲${c.m.trend}</span>` : c.m.trend < 0 ? `<span class="down" title="Score gesunken">▼${-c.m.trend}</span>` : "");
 }
@@ -733,6 +757,7 @@ function onListClick(e) {
 function toggleWatch(key) {
   watch.has(key) ? watch.delete(key) : watch.add(key);
   store.set("ole-watch", JSON.stringify([...watch]));
+  COMPANIES = keepWatched(COMPANIES.filter((c) => !c.archiv || watch.has(c.key)));
   renderList();
 }
 

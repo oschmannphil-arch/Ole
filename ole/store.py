@@ -69,9 +69,19 @@ class Store:
         for item_id in item_ids:
             self.seen[item_id] = stamp
 
-    def add_assessments(self, rows: list[dict]) -> None:
+    def add_assessments(self, rows: list[dict], keep: set[str] | frozenset = frozenset()) -> None:
+        """Neue Bewertungen anhängen; über MAX_ASSESSMENTS fallen die ältesten weg, nie aber die von `keep`
+        (feste Firmen, gesicherte Watchlist)."""
         self.assessments.extend(rows)
-        self.assessments = self.assessments[-MAX_ASSESSMENTS:]
+        drop = len(self.assessments) - MAX_ASSESSMENTS
+        if drop > 0:
+            out = []
+            for a in self.assessments:
+                if drop > 0 and a.get("firma_key") not in keep:
+                    drop -= 1
+                    continue
+                out.append(a)
+            self.assessments = out
 
     def prune_seen(self) -> None:
         cutoff = datetime.now(timezone.utc) - timedelta(days=SEEN_DAYS)

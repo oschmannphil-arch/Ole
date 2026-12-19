@@ -19,7 +19,7 @@ from . import agenda, entities, events, kalender, listing, quotes, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import Item, SourceResult, dedupe_similar, fetch_all, prefilter, prioritize
+from .sources import Item, SourceResult, dedupe_similar, fetch_all, fixed_firm_result, prefilter, prioritize, protected_keys
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -104,6 +104,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         now: datetime | None = None, force: bool = False, listings: dict | None = None) -> dict:
     started = now_iso()
     now = now or datetime.now(timezone.utc)
+    fetch_fixed = results is None
     results = list(results if results is not None else fetch_all(cfg, now))
     # Kostenlose Prüflisten (SEC-Tickerliste, Nasdaq-IPO-Kalender): für Status-Prüfung und als zusätzliche Quelle.
     try:  # Prüflisten sind nur Zusatz: ein Ausfall (403, HTML statt JSON, Timeout, Programmfehler) stoppt nichts
@@ -115,6 +116,13 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
         calendar = SourceResult("nasdaq_ipo", False, 0, str(exc)[:150], [])
     if calendar is not None:
         results.append(calendar)
+    if fetch_fixed:  # fest beobachtete Firmen: eigene Schlagzeilen, wenn die letzte Bewertung alt ist
+        try:
+            fixed = fixed_firm_result(cfg, store.assessments, now)
+        except Exception as exc:  # noqa: BLE001
+            fixed = SourceResult("feste_firmen", False, 0, str(exc)[:150], [])
+        if fixed is not None:
+            results.append(fixed)
     new_items = [it for r in results for it in r.items if store.is_new(it.id)]
     # Gespeicherte, noch offene Meldungen früherer Läufe (inzwischen evtl. nicht mehr im Feed) wieder aufnehmen.
     fields = set(Item.__dataclass_fields__)
@@ -172,7 +180,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
                 break
             if book is not None:
                 book.data["bewertung_fehler"] = 0
-            store.add_assessments(rows)
+            store.add_assessments(rows, protected_keys(cfg))
             store.mark_seen(it.id for it in batch)
             processed += len(batch)
             added += len(rows)

@@ -279,6 +279,20 @@ firmen_aliase:
   openai: ["open ai"]
   tsmc: ["taiwan semiconductor", "taiwan semiconductor manufacturing"]
   spacex: ["space exploration technologies", "space x"]   # SEC-Name: Space Exploration Technologies Corp (SPCX)
+  alphabet: ["google", "alphabet inc"]
+
+# Fest beobachtete Firmen: stehen immer in der Liste. Eigene Google-News-Suche, sobald die letzte KI-Bewertung älter als
+# `stunden` ist (höchstens 3 Meldungen je Firma); ihre Bewertungen und Analysen werden nie gelöscht.
+feste_firmen:
+  stunden: 20
+  firmen:
+    - {firma: NVIDIA, ticker: NVDA}
+    - {firma: Alphabet, ticker: GOOGL, suche: '"Alphabet" OR "Google" stock OR GOOGL'}
+    - {firma: Palantir, ticker: PLTR}
+
+# Watchlist dauerhaft sichern: Firmenschlüssel (aus „Watchlist → Export“) werden nie aus den Daten gelöscht.
+# Im Browser bleiben Watchlist-Firmen ohnehin sichtbar, auch wenn sie aus den Daten fallen (letzter Stand, markiert).
+watchlist: []
 
 # Börsennotiert außerhalb der USA (die SEC-Liste kennt sie nicht): Firmenschlüssel -> Yahoo-Kürzel, per Yahoo geprüft am 19.12.2026
 boersennotiert_ausland:
