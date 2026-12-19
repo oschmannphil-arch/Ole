@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-19T21:29:37+00:00",
+ "aktualisiert": "2026-12-19T22:29:35+00:00",
  "eintraege": [
   {
    "datum": "2026-12-30",
@@ -124,6 +124,16 @@
    "art": "Börsengang",
    "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "quelle": "Meldungen",
+   "firma_key": "mobilewalla",
+   "firma": "Mobilewalla",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
    "firma_key": "momentive",
    "firma": "Momentive",
    "url": "",
@@ -136,6 +146,16 @@
    "quelle": "Meldungen",
    "firma_key": "openai",
    "firma": "OpenAI",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "pernod ricard india",
+   "firma": "Pernod Ricard India",
    "url": "",
    "geschaetzt": true
   },

@@ -9195,91 +9195,181 @@
     "datum": "2026-11-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: DeWitte Jacob (Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %), 80.000 Aktien für 2,0 Mio, $",
     "acc": "0002021433-26-000023",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202143326000023/xslF345X06/wk-form4_1793827021.xml",
-    "dokument": "xslF345X06/wk-form4_1793827021.xml"
+    "dokument": "xslF345X06/wk-form4_1793827021.xml",
+    "details": {
+     "insider": "DeWitte Jacob",
+     "rolle": "Co-Founder, CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 80000,
+     "verkauf_usd": 1971193
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Cochran Caroline (Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %), 80.000 Aktien für 2,0 Mio, $",
     "acc": "0002021786-26-000023",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000202178626000023/xslF345X06/wk-form4_1793826972.xml",
-    "dokument": "xslF345X06/wk-form4_1793826972.xml"
+    "dokument": "xslF345X06/wk-form4_1793826972.xml",
+    "details": {
+     "insider": "Cochran Caroline",
+     "rolle": "Co-Founder, COO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 80000,
+     "verkauf_usd": 1971193
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-11-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Hanson John (Chief of Staff), 1.034 Aktien für 27.616 $",
     "acc": "0002146828-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000012/xslF345X06/wk-form4_1793655014.xml",
-    "dokument": "xslF345X06/wk-form4_1793655014.xml"
+    "dokument": "xslF345X06/wk-form4_1793655014.xml",
+    "details": {
+     "insider": "Hanson John",
+     "rolle": "Chief of Staff",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1034,
+     "verkauf_usd": 27616
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-02",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Renner Alexandra (Chief Product Officer), 1.068 Aktien für 28.524 $",
     "acc": "0002147680-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000016/xslF345X06/wk-form4_1793654922.xml",
-    "dokument": "xslF345X06/wk-form4_1793654922.xml"
+    "dokument": "xslF345X06/wk-form4_1793654922.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1068,
+     "verkauf_usd": 28524
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-22",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 1.021 Aktien für 27.056 $",
     "acc": "0002146790-26-000023",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000023/xslF345X06/wk-form4_1792700558.xml",
-    "dokument": "xslF345X06/wk-form4_1792700558.xml"
+    "dokument": "xslF345X06/wk-form4_1792700558.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1021,
+     "verkauf_usd": 27056
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-20",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 2.359 Aktien für 65.179 $",
     "acc": "0002146790-26-000021",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000021/xslF345X06/wk-form4_1792527961.xml",
-    "dokument": "xslF345X06/wk-form4_1792527961.xml"
+    "dokument": "xslF345X06/wk-form4_1792527961.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2359,
+     "verkauf_usd": 65179
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-15",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Hanson John (Chief of Staff) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002146828-26-000010",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214682826000010/xslF345X06/wk-form4_1792095818.xml",
-    "dokument": "xslF345X06/wk-form4_1792095818.xml"
+    "dokument": "xslF345X06/wk-form4_1792095818.xml",
+    "details": {
+     "insider": "Hanson John",
+     "rolle": "Chief of Staff",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-15",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Renner Alexandra (Chief Product Officer), 688 Aktien für 21.156 $",
     "acc": "0002147680-26-000014",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214768026000014/xslF345X06/wk-form4_1792095757.xml",
-    "dokument": "xslF345X06/wk-form4_1792095757.xml"
+    "dokument": "xslF345X06/wk-form4_1792095757.xml",
+    "details": {
+     "insider": "Renner Alexandra",
+     "rolle": "Chief Product Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 688,
+     "verkauf_usd": 21156
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-13",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 364 Aktien für 12.627 $",
     "acc": "0002146790-26-000019",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000019/xslF345X06/wk-form4_1791923982.xml",
-    "dokument": "xslF345X06/wk-form4_1791923982.xml"
+    "dokument": "xslF345X06/wk-form4_1791923982.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 364,
+     "verkauf_usd": 12627
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-08",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 288 Aktien für 10.740 $",
     "acc": "0002146790-26-000017",
     "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000017/xslF345X06/wk-form4_1791490531.xml",
-    "dokument": "xslF345X06/wk-form4_1791490531.xml"
+    "dokument": "xslF345X06/wk-form4_1791490531.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 288,
+     "verkauf_usd": 10740
+    },
+    "signal": ""
    }
   ]
  }
