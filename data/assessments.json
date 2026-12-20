@@ -19584,5 +19584,48 @@
   "veroeffentlicht": "2026-12-20T12:47:32+00:00",
   "bewertet_am": "2026-12-20T16:30:49+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "84af97d3748c6c28",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die Aktie von Oklo, einem Entwickler von Kernreaktoren für die Stromversorgung von Rechenzentren, legte innerhalb einer Woche um 21 % zu.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Oklo ist bereits börsennotiert und profitiert stark vom aktuellen Boom der Kernenergie zur Deckung des enormen Strombedarfs von KI-Rechenzentren. Der Kursverlauf spiegelt großes Marktinteresse wider.",
+  "risiken": "Regulatorische Hürden bei der nuklearen Zulassung und Verzögerungen beim Bau von Reaktoren könnten das Wachstum bremsen.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "SMR",
+   "CCJ",
+   "NNE"
+  ],
+  "aliase": [
+   "Oklo Power"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "“The New American Nuclear Renaissance Is Here”: Oklo Just Gained 21% in a Week. Take Profits, or Buy More? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRTI5UF96bm9Db3FoNmU1VU9ad1ZMNE9jc1FjOEtTYnRTN3JSdGF4cm9PSnFpcjhsRVJmWVhxTmJvRWdxTS1IbC1ubnd1SUZTMEZhWkxoek5UY3Zma3l0UUVITnBkSUVjZ1FreERIdTZ3MVpkU0JqZDFEcll6UXk2bjZzZklUZGFBRlE4UGVnYVI5N0tMZ1lFZk9lZ3hqUFA1UzdzLU9B?oc=5",
+  "veroeffentlicht": "2026-12-19T11:26:36+00:00",
+  "bewertet_am": "2026-12-20T18:31:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
