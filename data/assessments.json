@@ -19541,5 +19541,48 @@
   "veroeffentlicht": "2026-12-20",
   "bewertet_am": "2026-12-20T14:31:15+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "728868dba85664b2",
+  "firma": "Amazon",
+  "firma_key": "amazon",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Amazon plant die Finanzierung von 12 kleinen Atomreaktoren (SMRs) an einem Standort von Vistra, um den enormen Energiebedarf von Rechenzentren zu decken.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 7
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Amazon investiert massiv in saubere Energie für seine KI-Infrastruktur. Die Partnerschaft mit Vistra und SMR-Entwicklern zeigt den dringenden Bedarf an verlässlicher Grundlast.",
+  "risiken": "Regulatorische Hürden bei Atomkraft und Verzögerungen beim Bau von SMRs.",
+  "boersenkuerzel": "AMZN",
+  "vergleichsfirmen": [
+   "VST",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Amazon.com"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUTZxMTZGRHBOczVuSjB2ZnJXUFBxVVR2MkpQa19YdmFUMUo2dF9xWTFieUJPbWZSd0FZWVdxUXgwOEUxU3ZVNjN2LU44U1k1ZTBvcURvWUZCSTJ2bGlaUFV0TFVBY1FBNGU2VUhLVDUxdzJIeFRzQ211bmZZemNIZElRc2Z6aVdtLXlN?oc=5",
+  "veroeffentlicht": "2026-12-20T12:47:32+00:00",
+  "bewertet_am": "2026-12-20T16:30:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

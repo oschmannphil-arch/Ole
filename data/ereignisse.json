@@ -9375,7 +9375,7 @@
  },
  "lockheed martin": {
   "cik": 936468,
-  "abgerufen_am": "2026-12-20T12:29:43+00:00",
+  "abgerufen_am": "2026-12-20T16:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -9556,6 +9556,345 @@
      "verkauf_usd": 0
     },
     "signal": ""
+   }
+  ]
+ },
+ "amazon": {
+  "cik": 1018724,
+  "abgerufen_am": "2026-12-20T16:29:42+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001104659-26-134848",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+    "dokument": "tm2631152d1_8k.htm"
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Herrington Douglas J (CEO Worldwide Amazon Stores), 1.000 Aktien für 254.520 $",
+    "acc": "0001018724-26-000060",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/xslF345X06/wk-form4_1796333012.xml",
+    "dokument": "xslF345X06/wk-form4_1796333012.xml",
+    "details": {
+     "insider": "Herrington Douglas J",
+     "rolle": "CEO Worldwide Amazon Stores",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1000,
+     "verkauf_usd": 254520
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Jassy Andrew R (President and CEO, Aufsichtsrat), 20.000 Aktien für 5,1 Mio, $",
+    "acc": "0001374545-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000012/xslF345X06/wk-form4_1795563957.xml",
+    "dokument": "xslF345X06/wk-form4_1795563957.xml",
+    "details": {
+     "insider": "Jassy Andrew R",
+     "rolle": "President and CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 20000,
+     "verkauf_usd": 5126831
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Garman Matthew S (CEO Amazon Web Services), 14.541 Aktien für 3,7 Mio, $",
+    "acc": "0002024813-26-000012",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000012/xslF345X06/wk-form4_1795563607.xml",
+    "dokument": "xslF345X06/wk-form4_1795563607.xml",
+    "details": {
+     "insider": "Garman Matthew S",
+     "rolle": "CEO Amazon Web Services",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 14541,
+     "verkauf_usd": 3729332
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Herrington Douglas J (CEO Worldwide Amazon Stores), 6.362 Aktien für 1,6 Mio, $",
+    "acc": "0001936006-26-000032",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000032/xslF345X06/wk-form4_1795563271.xml",
+    "dokument": "xslF345X06/wk-form4_1795563271.xml",
+    "details": {
+     "insider": "Herrington Douglas J",
+     "rolle": "CEO Worldwide Amazon Stores",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6362,
+     "verkauf_usd": 1623658
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Zapolsky David (Senior Vice President), 15.430 Aktien für 3,9 Mio, $",
+    "acc": "0001557979-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000010/xslF345X06/wk-form4_1795562881.xml",
+    "dokument": "xslF345X06/wk-form4_1795562881.xml",
+    "details": {
+     "insider": "Zapolsky David",
+     "rolle": "Senior Vice President",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 15430,
+     "verkauf_usd": 3917827
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Olsavsky Brian T (Senior Vice President and CFO), 6.172 Aktien für 1,6 Mio, $",
+    "acc": "0001639902-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000163990226000010/xslF345X06/wk-form4_1795562447.xml",
+    "dokument": "xslF345X06/wk-form4_1795562447.xml",
+    "details": {
+     "insider": "Olsavsky Brian T",
+     "rolle": "Senior Vice President and CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6172,
+     "verkauf_usd": 1604720
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-24",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Reynolds Shelley (Vice President), 2.343 Aktien für 597.863 $",
+    "acc": "0001018724-26-000058",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000058/xslF345X06/wk-form4_1795562035.xml",
+    "dokument": "xslF345X06/wk-form4_1795562035.xml",
+    "details": {
+     "insider": "Reynolds Shelley",
+     "rolle": "Vice President",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2343,
+     "verkauf_usd": 597863
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Huttenlocher Daniel P (Aufsichtsrat), 783 Aktien für 203.290 $",
+    "acc": "0001018724-26-000056",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000056/xslF345X06/wk-form4_1795209411.xml",
+    "dokument": "xslF345X06/wk-form4_1795209411.xml",
+    "details": {
+     "insider": "Huttenlocher Daniel P",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 783,
+     "verkauf_usd": 203290
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Herrington Douglas J (CEO Worldwide Amazon Stores), 3.741 Aktien für 976.711 $",
+    "acc": "0001936006-26-000030",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000030/xslF345X06/wk-form4_1794951971.xml",
+    "dokument": "xslF345X06/wk-form4_1794951971.xml",
+    "details": {
+     "insider": "Herrington Douglas J",
+     "rolle": "CEO Worldwide Amazon Stores",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 3741,
+     "verkauf_usd": 976711
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: SMITH BRAD D (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000054",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000054/xslF345X06/wk-form4_1794951713.xml",
+    "dokument": "xslF345X06/wk-form4_1794951713.xml",
+    "details": {
+     "insider": "SMITH BRAD D",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: COOPER EDITH W (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000052",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000052/xslF345X06/wk-form4_1794951462.xml",
+    "dokument": "xslF345X06/wk-form4_1794951462.xml",
+    "details": {
+     "insider": "COOPER EDITH W",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: STONESIFER PATRICIA Q (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000050",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000050/xslF345X06/wk-form4_1794951114.xml",
+    "dokument": "xslF345X06/wk-form4_1794951114.xml",
+    "details": {
+     "insider": "STONESIFER PATRICIA Q",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: RUBINSTEIN JONATHAN (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000048",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000048/xslF345X06/wk-form4_1794950800.xml",
+    "dokument": "xslF345X06/wk-form4_1794950800.xml",
+    "details": {
+     "insider": "RUBINSTEIN JONATHAN",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Huttenlocher Daniel P (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000046",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000046/xslF345X06/wk-form4_1794950452.xml",
+    "dokument": "xslF345X06/wk-form4_1794950452.xml",
+    "details": {
+     "insider": "Huttenlocher Daniel P",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: BEZOS JEFFREY P (Executive Chair, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001018724-26-000044",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000044/xslF345X06/wk-form4_1794864240.xml",
+    "dokument": "xslF345X06/wk-form4_1794864240.xml",
+    "details": {
+     "insider": "BEZOS JEFFREY P",
+     "rolle": "Executive Chair, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001018724-26-000042",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000042/xslF345X06/wk-form4_1794526071.xml",
+    "dokument": "xslF345X06/wk-form4_1794526071.xml"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001104659-26-126255",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926126255/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001936006-26-000028",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000028/xslF345X06/wk-form4_1793831214.xml",
+    "dokument": "xslF345X06/wk-form4_1793831214.xml"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001018724-26-000040",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm",
+    "dokument": "amzn-20260930.htm"
+   },
+   {
+    "datum": "2026-10-29",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001018724-26-000038",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20261029.htm",
+    "dokument": "amzn-20261029.htm"
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001936006-26-000026",
+    "url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000026/xslF345X06/wk-form4_1791230893.xml",
+    "dokument": "xslF345X06/wk-form4_1791230893.xml"
    }
   ]
  }

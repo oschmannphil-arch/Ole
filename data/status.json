@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-20T15:29:39+00:00",
- "ende": "2026-12-20T15:31:00+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 0,
- "uebersprungen": 0,
- "verarbeitet": 0,
+ "letzter_lauf": "2026-12-20T16:29:42+00:00",
+ "ende": "2026-12-20T16:31:23+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 4,
+ "uebersprungen": 2,
+ "verarbeitet": 4,
  "offen": 0,
- "neue_bewertungen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 7
+   "gemini-4-hydrogen": 9,
+   "gemini-3.5-flash-lite": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -31,9 +35,11 @@
  "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 79,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 14.8,
+  "firmen_mit_analyse_pflicht": 80,
+  "ohne_analyse": [
+   "amazon"
+  ],
+  "aelteste_analyse_stunden": 15.8,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,14 +61,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 34
+  "abgerufen": 2,
+  "firmen": 35
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 33
+  "abgerufen": 4,
+  "kuerzel": 34
  },
  "termine": {
   "ok": true,
@@ -100,7 +106,7 @@
    "name": "google_news",
    "ok": true,
    "anzahl": 190,
-   "fehler": "https://news.google.com/rss/search?q=quantum+computing+startup+raises+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=quantum+computing+startup+raises+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+   "fehler": ""
   },
   {
    "name": "startup_news",
