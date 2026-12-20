@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-20T02:29:45+00:00",
- "ende": "2026-12-20T02:31:15+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 7,
+ "letzter_lauf": "2026-12-20T03:29:45+00:00",
+ "ende": "2026-12-20T03:31:00+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 2,
  "uebersprungen": 0,
- "verarbeitet": 7,
- "offen": 0,
- "neue_bewertungen": 1,
+ "verarbeitet": 0,
+ "offen": 2,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "2 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 78,
@@ -40,7 +36,7 @@
    "ceres",
    "etched"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -62,7 +58,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 13,
   "firmen": 33
  },
  "kurse": {
@@ -106,7 +102,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 267,
+   "anzahl": 266,
    "fehler": ""
   },
   {
