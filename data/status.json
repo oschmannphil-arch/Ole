@@ -1,26 +1,34 @@
 {
- "letzter_lauf": "2026-12-19T23:29:43+00:00",
- "ende": "2026-12-19T23:30:49+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 8,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-20T00:29:44+00:00",
+ "ende": "2026-12-20T00:39:23+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 10,
+ "uebersprungen": 0,
+ "verarbeitet": 10,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 15
+   "gemini-4-hydrogen": 13,
+   "gemini-3.5-flash-lite": 18
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-20T01:38+00:00"
+  },
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -28,16 +36,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 77,
-  "ohne_analyse": [
-   "constellation energy",
-   "instinct",
-   "oklo"
-  ],
-  "aelteste_analyse_stunden": 22.9,
+  "firmen_mit_analyse_pflicht": 76,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +63,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 9,
   "firmen": 33
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 4,
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 11,
   "kuerzel": 31
  },
  "termine": {
@@ -79,7 +83,7 @@
   "eintraege": 455,
   "neu": 0
  },
- "analysen": 0,
+ "analysen": 7,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -103,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 271,
+   "anzahl": 272,
    "fehler": ""
   },
   {
@@ -133,7 +137,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 4,
    "fehler": ""
   },
   {
