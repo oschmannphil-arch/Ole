@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-20T16:29:42+00:00",
- "ende": "2026-12-20T16:31:23+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 4,
- "uebersprungen": 2,
- "verarbeitet": 4,
- "offen": 0,
- "neue_bewertungen": 1,
+ "letzter_lauf": "2026-12-20T17:29:42+00:00",
+ "ende": "2026-12-20T17:31:26+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
+ "uebersprungen": 3,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
@@ -32,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 80,
   "ohne_analyse": [
    "amazon"
   ],
-  "aelteste_analyse_stunden": 15.8,
+  "aelteste_analyse_stunden": 16.8,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -61,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 20,
   "firmen": 35
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 15,
   "kuerzel": 34
  },
  "termine": {
@@ -105,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 190,
+   "anzahl": 186,
    "fehler": ""
   },
   {
@@ -129,7 +125,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 3,
    "fehler": ""
   },
   {
