@@ -1474,7 +1474,7 @@
   "item_id": "9e95e88ddb8f082b",
   "firma": "SpaceX",
   "firma_key": "spacex",
-  "ereignis": "IPO geplant",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Raumfahrt",
    "Energie"
@@ -1490,17 +1490,21 @@
    "staat": 9
   },
   "score": 95,
-  "eintrittswahrscheinlichkeit": 75,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "hoch",
   "begruendung": "SpaceX dominiert die globale Raumfahrtinfrastruktur und Satellitenkommunikation. Berichte deuten auf fortgeschrittene IPO-Schritte hin.",
   "risiken": "Regulatorische Hürden und hohe Kapitalintensität.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "SPCX",
   "quelle": "google_news",
   "titel": "SpaceX and Anthropic set IPO records ahead of Momentive filing - qz.com",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzl2Y2tBX183VThVbk5pemdaTWxuWEkxVUVrbFN5R2wtV3NFNkc4aTNYRTg0MktDRGFZZFYxel9DblVVdTI2VTBiM3NNMFFmOG9hZlE5VHY3UVB6aVlpS0hPSERZS0UxRXJBVDVJQjhjTWh2Rm5wVV9QeGlEcVpNTklTYkdkWTlsQzZwV2hR?oc=5",
   "veroeffentlicht": "Thu, 10 Dec 2026 19:34:49 GMT",
   "bewertet_am": "2026-12-11T11:52:05+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "9e95e88ddb8f082b",
@@ -16670,7 +16674,7 @@
   "item_id": "1072d018fbb9378f",
   "firma": "ProLogium",
   "firma_key": "prologium",
-  "ereignis": "IPO-Antrag",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -16706,10 +16710,7 @@
   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTZ4cVpkcG1pLXBMbENNaFpIM01PMWVhMWxLczBmN09JTmd0STY1Z2lETl81Yy1BN2hNQ202UkhmdjBfNGJXRnNHc1Rta29wbmxsLXJfX3IybW5RLXF0X2hKck4wOUloeV9ibVBwMkZGN3RhYVIyeDlLVDluUmRUWXJzbTVrRFBibjZVSmE5MTh0YVNDWmExOTZpb2NHVUVLMnl4cF9ETVdoZ3FoYXVlQTJoemMyaGlzamdnT1p1SkVHVWZRYmFQM2c3OV9PNDZXRnVXbHdla3dkZ3FkRkE?oc=5",
   "veroeffentlicht": "2026-12-18T01:50:17+00:00",
   "bewertet_am": "2026-12-19T02:31:19+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 70,
-  "status_quelle": "sec_tickerliste"
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "1819005deb667c30",
@@ -19043,5 +19044,127 @@
   "veroeffentlicht": "2026-12-20T08:30:17+00:00",
   "bewertet_am": "2026-12-20T08:42:00+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9ff271ec21b7da75",
+  "firma": "Crux",
+  "firma_key": "crux",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Crux hat in einer Series-C-Finanzierungsrunde 100 Mio. US-Dollar eingesammelt, um KI-Agenten für die Due-Diligence-Prüfung bei Transaktionen einzusetzen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-C-Runde über 100 Mio. US-Dollar zeigt starkes Investorenvertrauen und eine fortgeschrittene Unternehmensphase. Der Einsatz von KI-Agenten in der Finanz- und Transaktionsprüfung adressiert einen großen, zahlungskräftigen Markt. Da jedoch nur die Schlagzeile vorliegt, sind Details zu Umsatz und Burggraben begrenzt.",
+  "risiken": "Hoher Wettbewerbsdruck durch etablierte Finanzdatenanbieter und andere KI-Startups im Bereich Legal- und FinTech.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SPGI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Crux Series C raises $100M as its AI agents take on deal diligence - The Next Web",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZUHdZRFBfOVkwOHNMM2hVZWNtakhzZURLcXItNGtHV3pkRl9qSjZ5ME85U2EzVWJOM0hJTjBUWTdZdFQzSHFPdnFMSzVOaXc1Y3hxNm5saHMtZlZXVUZfbHNRby16QWZFRElzS0lIS0g3WVBFeXJPa0Zvb0Q?oc=5",
+  "veroeffentlicht": "2026-12-18T15:54:21+00:00",
+  "bewertet_am": "2026-12-20T12:31:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "49b99b93cf8d2a27",
+  "firma": "Eon",
+  "firma_key": "e on",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der südkoreanische Rechenzentrums-Zulieferer Eon hat 51,7 Mio. US-Dollar vom Investor STIC Fund erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Zulieferer für Rechenzentren profitieren direkt vom weltweiten Ausbau der KI-Infrastruktur. Das Investment von 51,7 Mio. US-Dollar durch einen namhaften südkoreanischen Fonds unterstreicht die Wachstumsambitionen. Genaue Angaben zu den Produkten und Marktanteilen von Eon fehlen jedoch in der Meldung.",
+  "risiken": "Abhängigkeit von großen Rechenzentrumsbetreibern sowie intensive Konkurrenz im asiatischen Hardware- und Infrastrukturmarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "SMCI",
+   "ANET"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 51.7,
+  "quelle": "google_news",
+  "titel": "STIC fund bets $51.7M on Korean data center supplier Eon - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODJkcTVJWm1FWmJncmliZGJOVU8yYjRndkljT3kwQy1VNkllRGlwbFVvcGZUQVJtZUxQU2dUZFM3N2VEUHhpNHQyRm16RVpfaWxGamhTbVJKZGxpSFVhU1Q4UXdIRmNzaWFyV1lISW05ZEpjUE9JV043ZWpFTDBTLUZJMmVyd2dZdkswWlJlbjZnYzQ?oc=5",
+  "veroeffentlicht": "2026-12-18T16:32:40+00:00",
+  "bewertet_am": "2026-12-20T12:31:23+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "83dfd0ff8f120cc5",
+  "firma": "Savitar",
+  "firma_key": "savitar",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Savitar hat 45 Mio. US-Dollar eingesammelt und plant die Einstellung von 1.000 Mitarbeitern in Indien für den Bereich Utility AI.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Kombination aus KI und Energieversorgung (Utility AI) trifft auf einen stark wachsenden Bedarf an Netzoptimierung und Effizienzsteigerung. Die geplante Expansion um 1.000 Stellen deutet auf ein skalierendes Geschäftsmodell hin. Aufgrund der knappen Meldung bleibt die technologische Tiefe schwer einschätzbar.",
+  "risiken": "Lange Verkaufszyklen bei konservativen Energieversorgern sowie Integrationsrisiken bei einem so schnellen Personalaufbau.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "STEM",
+   "ITRI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 45.0,
+  "quelle": "google_news",
+  "titel": "Savitar Raises $45M, Eyes 1,000 India Hires for Utility AI - TechnoSports Media Group",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQTg4TTJJUXpzNWtMd2t0ZXIwTWx6MVkxVFVCQndUU1dVWEV2V0hRbFBhaDBkbThFZHR4aU12ejJxZU9HS2Z3QUkwel82Y0I1ODVBN1BsUkUzcFd2TmsxRjZ0aHFabVJHTEg5OGVSbVBZT3hLWU4yc21lRkFETGFmeQ?oc=5",
+  "veroeffentlicht": "2026-12-20T12:05:16+00:00",
+  "bewertet_am": "2026-12-20T12:31:23+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
