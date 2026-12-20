@@ -18877,5 +18877,130 @@
   "veroeffentlicht": "2026-12-20T05:15:00+00:00",
   "bewertet_am": "2026-12-20T06:30:48+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4dcb372b7e450be8",
+  "firma": "Terray",
+  "firma_key": "terray",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Anwender",
+  "zusammenfassung": "Das von Nvidia unterstützte KI-Biotech-Unternehmen Terray hat eine Series-C-Finanzierungsrunde über 157 Millionen US-Dollar für die KI-gestützte Wirkstoffforschung abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 5,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Series-C-Runde über 157 Mio. USD mit Beteiligung von Nvidia unterstreicht das starke Investorenvertrauen in die KI-Plattform für Wirkstoffforschung. Der Markt für KI-gestützte Medikamentenentwicklung wächst stark, allerdings sind klinische Erfolge und lange Entwicklungszyklen typisch für die Branche.",
+  "risiken": "Hoher Kapitalbedarf bis zur Marktreife von Medikamenten und das Risiko klinischer Fehlschläge. Starker Wettbewerb durch andere KI-Biotech-Firmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RXRX",
+   "SDGR",
+   "ABCL"
+  ],
+  "aliase": [
+   "Terray Therapeutics"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 157.0,
+  "quelle": "google_news",
+  "titel": "Nvidia-backed Terray raises $157M Series C for AI drug discovery - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWtyakVZQTljNXZVdVplX09mbXQxTDB0MnRsd0NjU1UzQ1Zmb21SRWZINTV5VGdfN1UtTThQUGtXaWRtZHRJRGVXVWNaemx1bHZTRXdCaExNZF82Z1dKYWs5MW4zX05Sa2ZKZnZzWWhtaUNEVlg2cDFFTWphZm9wb3psOUhTNV84MnpKag?oc=5",
+  "veroeffentlicht": "2026-12-20T07:17:46+00:00",
+  "bewertet_am": "2026-12-20T08:32:53+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bccf4c85826296fe",
+  "firma": "TAE",
+  "firma_key": "tae",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das US-Fusionsenergieunternehmen TAE hat seine Fusion mit Trump Media abgeschlossen und geht damit an die Börse.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "TAE zählt zu den bekanntesten privaten Fusionsenergie-Unternehmen in den USA und erschließt sich über den Zusammenschluss mit Trump Media den öffentlichen Kapitalmarkt. Der enorm steigende Strombedarf durch KI-Rechenzentren sorgt für starken Rückenwind bei neuen Energiequellen.",
+  "risiken": "Kommerzielle Kernfusion ist technisch noch nicht im Regelbetrieb bewiesen und erfordert weiterhin enorme Investitionen. Politische und regulatorische Einflüsse durch die Verbindung zu Trump Media können zu hoher Kursvolatilität führen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [
+   "TAE Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Trump Media and US Fusion Energy Firm TAE Close 'Merger' Deal - Engineering News-Record",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEYxekxoRW1JRnZPblRSc3lIbjJ1cWNLYURvRXFpQ3k0Y202ZEljel9xM3JuamtobHhGX2ZaNi1vcmxkWFVqZEVncERlbDZSS0t6MmpjblNCS3FMbEd0aWlodnpsbFBZSlRUeUFBX0lxM0tvcGZmczNoR2wyQ1RlMGVlV0VValkxQ3BSdTZxb1VDOVRYM3kzU01R?oc=5",
+  "veroeffentlicht": "2026-12-20T01:32:39+00:00",
+  "bewertet_am": "2026-12-20T08:32:53+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "04827e3266657cf9",
+  "firma": "US Drone Dominance Program",
+  "firma_key": "us drone dominance program",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Die USA erweitern ihr Drone Dominance Program um acht neue Kategorien für autonome Drohnen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die Ausweitung des staatlichen Programms auf acht neue autonome Kategorien signalisiert eine klare Erhöhung der Nachfrage und Fördermittel für Drohnen- und Autonomie-Anbieter. Dies gibt jungen Technologieunternehmen in den Bereichen Robotik und KI-Steuerung starken Rückenwind.",
+  "risiken": "Abhängigkeit von Verteidigungshaushalten und strengen Beschaffungsprozessen. Verzögerungen bei der Auftragsvergabe sind möglich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "US Expands Drone Dominance Program with Eight New Autonomous Categories - Israel Defense",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NS3BtckxHcVVSRUhlbVNHOWhLNEtNeklOaDhoYlBnZktQWEhzV3N6WmZlajg1N2xHQmdnSG01WHVUSVA4M3p6dlZJTVdUdjBxSEdpZEI5Rks?oc=5",
+  "veroeffentlicht": "2026-12-20T07:00:11+00:00",
+  "bewertet_am": "2026-12-20T08:32:53+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
