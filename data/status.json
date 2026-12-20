@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-20T14:29:42+00:00",
- "ende": "2026-12-20T14:31:54+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 17,
- "uebersprungen": 2,
- "verarbeitet": 17,
+ "letzter_lauf": "2026-12-20T15:24:50+00:00",
+ "ende": "2026-12-20T15:26:06+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 0,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
  "offen": 0,
- "neue_bewertungen": 9,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
@@ -37,7 +33,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 79,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 13.8,
+  "aelteste_analyse_stunden": 14.8,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,7 +55,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 13,
   "firmen": 34
  },
  "kurse": {
@@ -77,7 +73,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 463,
-  "neu": 1
+  "neu": 0
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -103,7 +99,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 210,
+   "anzahl": 197,
    "fehler": ""
   },
   {
@@ -141,12 +137,6 @@
    "ok": false,
    "anzahl": 0,
    "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 6,
-   "fehler": ""
   }
  ]
 }
