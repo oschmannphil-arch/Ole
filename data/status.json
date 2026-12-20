@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-20T02:13:41+00:00",
- "ende": "2026-12-20T02:17:55+00:00",
+ "letzter_lauf": "2026-12-20T02:29:45+00:00",
+ "ende": "2026-12-20T02:31:15+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 4,
+ "neue_meldungen": 7,
  "uebersprungen": 0,
- "verarbeitet": 4,
+ "verarbeitet": 7,
  "offen": 0,
- "neue_bewertungen": 4,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-4-hydrogen: überlastet"
@@ -18,8 +18,8 @@
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 14,
-   "gemini-3.5-flash-lite": 19
+   "gemini-4-hydrogen": 15,
+   "gemini-3.5-flash-lite": 20
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -40,7 +40,7 @@
    "ceres",
    "etched"
   ],
-  "aelteste_analyse_stunden": 19.7,
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -62,13 +62,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 33
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 15,
   "kuerzel": 31
  },
  "termine": {
@@ -105,9 +105,9 @@
   },
   {
    "name": "google_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
+   "ok": true,
+   "anzahl": 267,
+   "fehler": ""
   },
   {
    "name": "startup_news",

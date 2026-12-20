@@ -18704,5 +18704,49 @@
   "veroeffentlicht": "2026-12-18T09:17:05+00:00",
   "bewertet_am": "2026-12-20T02:17:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "461cc9c2be54c817",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia-Aktien verzeichnen nach einer Erholung der Tech-Werte einen kräftigen Anstieg, was dem CEO einen massiven Kursgewinn beschert.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der unangefochtene Marktführer für KI-Hardware und GPUs, exzellent abgesichert durch CUDA und starke Partnerschaften weltweit.",
+  "risiken": "Hohe Bewertung, geopolitische Risiken in Taiwan und potenzielle Exportbeschränkungen nach China.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jensen Huang’s $10.4 billion windfall: Nvidia soars nearly 12% as tech stocks rebound - The Financial Express",
+  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX2ZkTkxicEhpVUVVZ21uWW9XNFR2aXI1d0dYRG84VzZCNkFuOG8yYlFqZXJwTXd3LTljZHVwMFVuSER0ekU2TDhFRVZjN1BVcVFwYjNZblVJMUZmQmN3bTJ4S05WVEd3UGVEQzhwd3hTYXRNdU52NTZlVklSc1M4c2MyZGdhWXJMZURneHFOY0dPOTRGSFNDUTg0ZG5ZZmRmR3pqQmVHOGZrU0hXMEdnNE5PMjllb21nYVJCaXRnUkVyMG51RjZ0clhRWjA0OTJMb0E2RTZLT1UteDZSZmfSAeQBQVVfeXFMUDhUYTVhUVJKUGVXbzZ1QUd4VDJlYzlnNWdDWGNHVDhkZ09Ucjg1T0VtamRVRlJYWkwtaC1uNEhreXBwT19sTEU3UkxmU2lNdXdKbm1ZbkxuUXhnS3FmblEtbWxRRlp5SFBUYUsxRnRpcGxWQzZPVVNpX2N2WUVvTXcyNkZsVGxjaWwxaFpIaVdtZzV6cmlUWkVPTFFlLUE0aHhDN2ZlN25mS3VYdms2aWJkUnFrSG1Pd1FNZGZkRjBtOFd5ZFY3ZzFRY0ZTM29lRW95MWZYSFJMZWs0UHpKQVJOZGQy?oc=5",
+  "veroeffentlicht": "2026-12-18T05:00:28+00:00",
+  "bewertet_am": "2026-12-20T02:31:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
