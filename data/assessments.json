@@ -18540,5 +18540,169 @@
   "veroeffentlicht": "2026-12-17T23:30:18+00:00",
   "bewertet_am": "2026-12-20T00:38:43+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5acad0c77f51cd7a",
+  "firma": "Ceres",
+  "firma_key": "ceres",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ceres ist mit einer Finanzierung von 65 Millionen US-Dollar aus der Deckung gekommen und entwickelt optische Chips für die KI-Inferenz.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die optische Datenverarbeitung für KI-Inferenz bietet einen enormen Hebel zur Energieeinsparung. Die Finanzierungsrunde über 65 Mio. USD ist offiziell bekannt gegeben worden.",
+  "risiken": "Optische Hardware-Ansätze stehen vor großen Herausforderungen bei der Skalierung und Integration in bestehende Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AVGO",
+   "MRVL"
+  ],
+  "aliase": [
+   "Ceres Labs"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 65.0,
+  "quelle": "google_news",
+  "titel": "Ceres Emerges From Stealth With $65M to Compute AI Inference With Light - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTFZvRHJiQjAyaW9ZTk5jWkJkYm9EZUVJQURzX19SM042bUR0RUZXdFctRFNkOHBhaDQwbUNwbUhxTGlkRUI3TzRhN2hTcTVRNUpB?oc=5",
+  "veroeffentlicht": "2026-12-20T01:02:08+00:00",
+  "bewertet_am": "2026-12-20T02:17:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "edee8f1174258fbd",
+  "firma": "Crux",
+  "firma_key": "crux",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Crux hat eine Series-C-Finanzierungsrunde über 100 Millionen US-Dollar eingesammelt, um die Finanzierung von sauberer Energieinfrastruktur zu modernisieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen adressiert den wachsenden Markt für die Finanzierung von Energiewendeprojekten. Die 100 Millionen US-Dollar Series C zeigt starkes Investoreninteresse.",
+  "risiken": "Abhängigkeit von regulatorischen Rahmenbedingungen und steuerlichen Anreizen für erneuerbare Energien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ENPH",
+   "NEE"
+  ],
+  "aliase": [
+   "Crux Climate"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 100.0,
+  "quelle": "google_news",
+  "titel": "Crux Raises $100M Series C to Modernize How Clean Energy Infrastructure Gets Financed - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTkRON2tkcDl4MzN5Wld6bXBzNTJiS3o2MWtxMllyeEYyZ08tLU1HMmxIdEFNQVhIZXBicmlDbDRWLXZhVHpDLXlJaUhDY3B0eXNB?oc=5",
+  "veroeffentlicht": "2026-12-19T23:57:34+00:00",
+  "bewertet_am": "2026-12-20T02:17:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c8d580970977e035",
+  "firma": "Etched",
+  "firma_key": "etched",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "OpenAI-Modelle haben Chip-Kernels von Etched in kurzer Zeit extrem nah an das theoretische Leistungslimit optimiert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 75,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Etched baut spezialisierte ASICs für Transformers, was bei erfolgreicher Kommerzialisierung den GPU-Markt herausfordern kann. Die erfolgreiche Zusammenarbeit mit OpenAI unterstreicht das technologische Potenzial.",
+  "risiken": "Hohe Konkurrenz durch etablierte Chip-Giganten wie NVIDIA und das Risiko von Verzögerungen bei der Hardware-Produktion.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "INTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI models tune Etched chip kernels to 97% of roofline in 28 hours - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenN0YmtDWWFqUnZUejM1UXRkVjRsc0JGdTN5NDhPdTVnWi1mWTEycWlhUFdFQkZ6Vjh2Y20wekVlbmhrS3oxSG1lbGd1a3VwYkRiTWZZNTlNZC15X3RwRHZZRm4xMHJsZVVIc0tCUjJYUkNOR2h6Y0NKYkVZR0hxcHg3RERGVk8zNlVobTNGdGpwT0E?oc=5",
+  "veroeffentlicht": "2026-12-18T23:16:34+00:00",
+  "bewertet_am": "2026-12-20T02:17:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6d1ea550cb7801e0",
+  "firma": "Black Box",
+  "firma_key": "black box",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Black Box hat einen Großauftrag von einem US-Hyperscaler im Wert von 140 Millionen US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der 140-Millionen-Dollar-Auftrag von einem Hyperscaler zeigt die starke Nachfrage nach Infrastruktur für Rechenzentren und KI-Workloads.",
+  "risiken": "Margendruck im Infrastruktur- und Integrationsgeschäft.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BELFB",
+   "VRT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 140.0,
+  "quelle": "google_news",
+  "titel": "Black Box Wins $140 Million US Hyperscaler Order - TICE News",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXpva2JDcFVGRkhuQTJvSVVBcWdFM0w0ckVRVXVOT09FOWo0R1FtVjNBWmwyTnpQVnBiVFFLQ18wQm8yangzQXJ0ek9rTHBicHhaaTRVOG1WdjBKeDIzRW5CSjFObVR0WXcwYkVzbWNKemlfUFNuaWJ5enU4UVVJa0dpazQ5VzY2Ym5xUHJJYzhSVXI3NWJlYtIBmAFBVV95cUxQOXpva2JDcFVGRkhuQTJvSVVBcWdFM0w0ckVRVXVOT09FOWo0R1FtVjNBWmwyTnpQVnBiVFFLQ18wQm8yangzQXJ0ek9rTHBicHhaaTRVOG1WdjBKeDIzRW5CSjFObVR0WXcwYkVzbWNKemlfUFNuaWJ5enU4UVVJa0dpazQ5VzY2Ym5xUHJJYzhSVXI3NWJlYg?oc=5",
+  "veroeffentlicht": "2026-12-18T09:17:05+00:00",
+  "bewertet_am": "2026-12-20T02:17:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
