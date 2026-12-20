@@ -1,34 +1,44 @@
 {
- "letzter_lauf": "2026-12-20T05:29:42+00:00",
- "ende": "2026-12-20T05:30:47+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 8,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-20T06:29:43+00:00",
+ "ende": "2026-12-20T06:31:51+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 16,
+ "uebersprungen": 3,
+ "verarbeitet": 16,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "Google-Suche: Minutenlimit, Pause 1 Std.",
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 21
+   "gemini-4-hydrogen": 17,
+   "gemini-3.5-flash-lite": 24
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {},
+  "gesperrt": {
+   "google-suche": "2026-12-20T07:31+00:00"
+  },
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 79,
@@ -37,7 +47,7 @@
    "etched",
    "lockheed martin"
   ],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 24.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,19 +69,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 34
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 15,
   "kuerzel": 32
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 16
+  "eintraege": 15
  },
  "kalender": {
   "ok": true,
@@ -80,7 +90,7 @@
   "neu": 0
  },
  "analysen": 0,
- "analyse_hinweis": "",
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
@@ -103,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 259,
+   "anzahl": 249,
    "fehler": ""
   },
   {

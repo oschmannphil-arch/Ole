@@ -18834,5 +18834,48 @@
   "veroeffentlicht": "2026-12-18T04:36:51+00:00",
   "bewertet_am": "2026-12-20T04:34:43+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b3a92afbe8890cb7",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LIS Technologies ist an der Börse platziert und wurde in den Nasdaq Composite Index aufgenommen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen ist erfolgreich an der Börse gelistet und profitiert von technologischer Spezialisierung im Bereich Laser-Isotopentrennung.",
+  "risiken": "Hohe Volatilität bei Kleinwerten und unklare Profitabilität in der frühen Phase.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "LEU",
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [
+   "LIST"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Is LIS Technologies (LIS) Fully Priced On Its IPO And Nasdaq Composite Addition? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1FiRnIxVjVFQ2hLTnRSa0tnZVBvaDRzZlRETGYzdzFLdWhDOVpXOVVJUl9aOE5mTTVocVRseTkyM2NUY19LUnlPNU1DVXRQWTNkUjhtbDNOWUJLYmVNY1N3RGZrUTFuUWhpMW5BUHN0TzBpV3NSVEdZZEV2T1ZwOTVJd092NmctcDI2ajF0S1MwQ0o4dG1TMmdRSEM0bzQ?oc=5",
+  "veroeffentlicht": "2026-12-20T05:15:00+00:00",
+  "bewertet_am": "2026-12-20T06:30:48+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
