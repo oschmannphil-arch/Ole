@@ -19627,5 +19627,45 @@
   "veroeffentlicht": "2026-12-19T11:26:36+00:00",
   "bewertet_am": "2026-12-20T18:31:04+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e0dcaf6869f055a8",
+  "firma": "Coinflow",
+  "firma_key": "coinflow",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Coinflow hat eine strategische Finanzierungsrunde über 42 Millionen US-Dollar abgeschlossen, um seine globale Zahlungs- und Finanzinfrastruktur auszubauen.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 1
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 42 Mio. USD wurde erfolgreich vermeldet und dient der Expansion der Infrastruktur im Zahlungsverkehr.",
+  "risiken": "Starker Wettbewerb im Bereich digitaler Zahlungsdienste und regulatorischer Druck.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "V",
+   "MA",
+   "PYPL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 42.0,
+  "quelle": "google_news",
+  "titel": "Coinflow Raises $42 Million Strategic Round To Expand Global Payments Infrastructure - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZVGpldXI3blZ6NVhhOVc5NTJfUGpRM3B2bWIwNHZqQlFWX0x1Ynhid3Zjd1dJSS03ZHdnaTc5N2tTOTRieThsdHhkLVNpbHZhSUVPbTlVTW5Qdw?oc=5",
+  "veroeffentlicht": "2026-12-20T21:05:38+00:00",
+  "bewertet_am": "2026-12-20T22:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
