@@ -1,6 +1,6 @@
 {
- "letzter_lauf": "2026-12-20T15:24:50+00:00",
- "ende": "2026-12-20T15:26:06+00:00",
+ "letzter_lauf": "2026-12-20T15:29:39+00:00",
+ "ende": "2026-12-20T15:31:00+00:00",
  "modell": "gemini-4-hydrogen",
  "neue_meldungen": 0,
  "uebersprungen": 0,
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
+  "abgerufen": 0,
   "firmen": 34
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 15,
+  "abgerufen": 0,
   "kuerzel": 33
  },
  "termine": {
@@ -99,8 +99,8 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 197,
-   "fehler": ""
+   "anzahl": 190,
+   "fehler": "https://news.google.com/rss/search?q=quantum+computing+startup+raises+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=quantum+computing+startup+raises+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "name": "startup_news",
