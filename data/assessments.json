@@ -18748,5 +18748,91 @@
   "veroeffentlicht": "2026-12-18T05:00:28+00:00",
   "bewertet_am": "2026-12-20T02:31:01+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "46dcc8a01c799386",
+  "firma": "Physical Intelligence",
+  "firma_key": "physical intelligence",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Physical Intelligence hat eine Finanzierungsrunde über 1,5 Milliarden US-Dollar eingesammelt, um KI-Agenten und physische KI-Systeme weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 1,5 Milliarden USD ist branchenbekannt und unterstreicht das hohe Interesse an Robotik-KI.",
+  "risiken": "Hoher Kapitalbedarf und starker Wettbewerb im Bereich physischer KI-Agenten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [
+   "Physical Intelligence Corp."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1500.0,
+  "quelle": "google_news",
+  "titel": "[WOWTALE Global Weekly #9] Ramp's $3B Round and Physical Intelligence's $1.5B Lead a Week That Funded Agents, Their Security and the Physical World - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PMEJ1aEF4eXVpYkZ5Zk52Y01Gb3pUR21hTDlaYUczbzVVVnlpVElRMEM4UkFHT0xJTnpIcXVjWjlnT0o4TEtwZFlrZ3pJcFhYY0ZN?oc=5",
+  "veroeffentlicht": "2026-12-20T03:42:38+00:00",
+  "bewertet_am": "2026-12-20T04:34:43+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "aa455ae1b21231f0",
+  "firma": "Lockheed Martin",
+  "firma_key": "lockheed martin",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Lockheed Martin hat einen 300-Kilowatt-Laser namens Valkyrie nach erfolgreichen Tests gegen Marschflugkörper ausgeliefert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Rüstungskonzern hat das Hochenergie-Lasersystem erfolgreich an das Verteidigungsministerium geliefert.",
+  "risiken": "Hohe Abhängigkeit von Rüstungsetats und politischen Haushaltsentscheidungen.",
+  "boersenkuerzel": "LMT",
+  "vergleichsfirmen": [
+   "RTX",
+   "NOC",
+   "GD"
+  ],
+  "aliase": [
+   "Lockheed Martin Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lockheed Martin Delivers 300-Kilowatt Valkyrie Laser After Downed Cruise Missile Test - The SOFX Report",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzVuclFPQ3U4VTEzMzZPWnItZW5oS3F6X3BkTzdfMDBXWE42MFo3dlNOYmUyR0pneXVuancxcDFWNGlWQW1reXVyYk92UkM1Y084QUZTYzJhSWZGZDNwQmVxLUdLNC1UWWJhQ05MczIzdmlfLXNETnBhajE5a1FWNlVkcmk4bWVfUjhzR1lhSE9DUDRMelZmQ041VlVCNlBVYjV1ZWlkSVg1ZTQ?oc=5",
+  "veroeffentlicht": "2026-12-18T04:36:51+00:00",
+  "bewertet_am": "2026-12-20T04:34:43+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-20T03:29:45+00:00",
- "ende": "2026-12-20T03:31:00+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 2,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 2,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-20T04:29:42+00:00",
+ "ende": "2026-12-20T04:34:52+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 5,
+ "uebersprungen": 4,
+ "verarbeitet": 5,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-19",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
-   "gemini-3.5-flash-lite": 20
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 21
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,15 +32,16 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "2 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 78,
+  "firmen_mit_analyse_pflicht": 79,
   "ohne_analyse": [
    "ceres",
-   "etched"
+   "etched",
+   "lockheed martin"
   ],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -58,14 +63,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 13,
-  "firmen": 33
+  "abgerufen": 1,
+  "firmen": 34
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 15,
-  "kuerzel": 31
+  "fehler": "LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 1,
+  "kuerzel": 32
  },
  "termine": {
   "ok": true,
@@ -75,8 +80,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 455,
-  "neu": 0
+  "eintraege": 458,
+  "neu": 3
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -102,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 266,
+   "anzahl": 267,
    "fehler": ""
   },
   {
