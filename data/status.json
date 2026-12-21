@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-21T08:29:39+00:00",
- "ende": "2026-12-21T08:31:00+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 41,
- "uebersprungen": 15,
- "verarbeitet": 41,
- "offen": 0,
- "neue_bewertungen": 6,
+ "letzter_lauf": "2026-12-21T09:29:44+00:00",
+ "ende": "2026-12-21T09:31:00+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 12,
+ "uebersprungen": 9,
+ "verarbeitet": 0,
+ "offen": 12,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
@@ -31,12 +27,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 130.0,
+  "aelteste_analyse_stunden": 131.0,
   "analysen_veraltet": [
    "dzyne",
    "karman industries"
@@ -61,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 18,
   "firmen": 38
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "FI: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 14,
   "kuerzel": 37
  },
  "termine": {
@@ -105,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 183,
+   "anzahl": 190,
    "fehler": ""
   },
   {
@@ -117,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 33,
+   "anzahl": 37,
    "fehler": ""
   },
   {
