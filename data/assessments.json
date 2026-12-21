@@ -21360,5 +21360,134 @@
   "veroeffentlicht": "2026-12-21T19:42:23+00:00",
   "bewertet_am": "2026-12-21T20:32:48+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ffcb783445018797",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "CEO Jensen Huang richtet sich in einem Brief an die Mitarbeiter, während das Unternehmen im Fokus der Öffentlichkeit steht.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der weltweite Marktführer für KI-Hardware und GPUs. Das Unternehmen dominiert das gesamte Ökosystem rund um künstliche Intelligenz und Rechenzentren.",
+  "risiken": "Hohe geopolitische Risiken bezüglich Chipexporten und sehr hohe Markterwartungen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’ - The New York Times",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUZ5LXlNYVk3VlZYcTExbHg1WElPWG4xUmFLcTJMbmlROXhIWnJGWUFQelRqb2wxbkZFVzk2NGU1VlluVC1ZWlJ4Q3lvQ1ctc3dHZ0xHa2V4WVVRWDFNQTZ5M0ZHX2U5MzdCem5ybTdoRVVSdkxBcnpPS1d3NmJmbVN6WDN2WlctRjYwelRB?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T22:31:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "545372aed9685785",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia sieht sich neuen Tests ausgesetzt, da der US-Senat über Chip-Exportbeschränkungen berät.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als dominanter Akteur im Halbleiter- und KI-Sektor steht Nvidia regelmäßig im Zentrum politischer und regulatorischer Debatten.",
+  "risiken": "Mögliche Verschärfungen von Exportbeschränkungen könnten den Zugang zu wichtigen Auslandsmärkten erschweren.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "QCOM"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia Stock Faces Another Test as Senate Passes Chip Export Curbs - Barron's",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1oNnhDdTdNSHltcVZJTzVZNFYyNkhwc2t4NkNWRUxkeTFvVk0ycW5HR0Q4QUVkdFpic2pKTnUxWUpfTWJrbF9Rb2FjS2s2TERKbk9DX29WLXh5MWRuMFZFaDdMS3BuQk5iRmhoemppM1VWeEhNOS1VOGJoekhUYzBzSFYwZ0sycEE?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T22:31:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6fc340c2e019b852",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "CEO Jensen Huang wendet sich mit einem Feiertagsbrief an die Belegschaft und verspricht vollen Einsatz.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA bleibt der unangefochtene Marktführer für KI-Beschleuniger und prägt die technologische Entwicklung maßgeblich.",
+  "risiken": "Zyklische Schwankungen der Nachfrage nach Rechenzentrumshardware.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "TSM",
+   "MSFT"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees - CNBC",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T22:31:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
