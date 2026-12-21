@@ -1,22 +1,16 @@
 {
- "letzter_lauf": "2026-12-21T18:29:45+00:00",
- "ende": "2026-12-21T18:33:02+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 43,
- "uebersprungen": 17,
- "verarbeitet": 43,
- "offen": 0,
- "neue_bewertungen": 6,
+ "letzter_lauf": "2026-12-21T19:29:44+00:00",
+ "ende": "2026-12-21T19:31:23+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 19,
+ "uebersprungen": 22,
+ "verarbeitet": 0,
+ "offen": 19,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
- ],
- "ki_anfragen": 6,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
@@ -36,12 +30,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 19,
+  "abgerufen": 0,
   "firmen": 39
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 15,
+  "abgerufen": 7,
   "kuerzel": 37
  },
  "termine": {
@@ -83,13 +77,13 @@
   "eintraege": 474,
   "neu": 0
  },
- "analysen": 30,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -107,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 250,
+   "anzahl": 261,
    "fehler": ""
   },
   {
@@ -119,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 39,
    "fehler": ""
   },
   {
@@ -131,7 +125,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 8,
    "fehler": ""
   },
   {
