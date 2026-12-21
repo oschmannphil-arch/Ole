@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-21T03:29:39+00:00",
- "ende": "2026-12-21T03:30:47+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 12,
- "uebersprungen": 3,
- "verarbeitet": 0,
- "offen": 12,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-21T04:29:41+00:00",
+ "ende": "2026-12-21T04:31:11+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 22,
+ "uebersprungen": 6,
+ "verarbeitet": 22,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
-   "gemini-4-hydrogen": 14,
-   "gemini-3.5-flash-lite": 17
+   "gemini-4-hydrogen": 15,
+   "gemini-3.5-flash-lite": 18
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,15 +32,16 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 82,
+  "firmen_mit_analyse_pflicht": 83,
   "ohne_analyse": [
    "fiserv",
+   "lionsbot",
    "quantinuum"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -58,13 +63,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 37
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 6,
+  "abgerufen": 15,
   "kuerzel": 36
  },
  "termine": {
@@ -102,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 156,
+   "anzahl": 155,
    "fehler": ""
   },
   {
