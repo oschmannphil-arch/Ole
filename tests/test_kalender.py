@@ -140,6 +140,8 @@ def test_fred_asks_per_release_and_skips_what_official_sources_cover():
     evs = kq.fetch_fred(KCFG, NOW, "k", {"x": cpi}, get=get, sleep=lambda s: None)
     assert [(e["start"], e["extra"]["makro_key"]) for e in evs] == [("2027-01-15", "retail")]
     assert [p["release_id"] for u, p in calls if u == "release/dates"] == [9]
+    with pytest.raises(RuntimeError, match="kein künftiger Termin, letzter 2027-01-15"):     # sichtbar statt still leer
+        kq.fetch_fred(KCFG, NOW.replace(year=2028), "k", {"x": dict(cpi, start="2028-12-20")}, get=get, sleep=lambda s: None)
 
 
 def test_fred_dates_and_values():

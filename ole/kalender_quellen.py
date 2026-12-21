@@ -503,14 +503,18 @@ def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep
                if e["source"] in ("bls", "bea") and day_of(e["start"]) >= today}
     open_specs = [m for m in makro if m.get("fred") and m["key"] not in covered]
     ids = {r["name"].lower(): r["id"] for r in call("releases", limit=1000).get("releases") or []} if open_specs else {}
-    out = []
+    out, missing = [], []
     for spec in open_specs:
         rid = ids.get(spec["fred"].lower())
         if rid is None:
+            missing.append(f"„{spec['fred']}“ nicht unter {len(ids)} Veröffentlichungen gefunden")
             continue
         rows = call("release/dates", release_id=rid, sort_order="desc", limit=60,
                     include_release_dates_with_no_data="true").get("release_dates") or []
-        out += parse_fred_dates({"release_dates": [dict(r, release_name=spec["fred"]) for r in rows]}, [spec], today)
+        found = parse_fred_dates({"release_dates": [dict(r, release_name=spec["fred"]) for r in rows]}, [spec], today)
+        if not found:
+            missing.append(f"{spec['titel']}: kein künftiger Termin, letzter {rows[0]['date'] if rows else 'keiner'}")
+        out += found
     # Vorwert und Ist-Wert je Reihe: einmal abrufen, an die Termine dieser Reihe hängen (vor dem Termin: nur Vorwert)
     for spec in [m for m in makro if m.get("fred_serie")]:
         try:
@@ -528,6 +532,8 @@ def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep
             published = ev["status"] == "done" or day_of(ev["start"]) <= today
             ev["extra"].update({"vorwert": before if published else latest, "ist": latest if published else None,
                                 "werte_stand": stamp, "werte_quelle": f"FRED {spec['fred_serie']}"})
+    if missing and not out:  # Werte oben sind schon eingetragen; fehlende Termine sichtbar melden statt still 0 Einträge
+        raise RuntimeError("FRED: " + "; ".join(missing))
     return out
 
 
