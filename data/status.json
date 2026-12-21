@@ -1,9 +1,9 @@
 {
- "letzter_lauf": "2026-12-21T23:34:20+00:00",
- "ende": "2026-12-21T23:35:34+00:00",
+ "letzter_lauf": "2026-12-21T23:37:57+00:00",
+ "ende": "2026-12-21T23:39:06+00:00",
  "modell": "gemini-4-hydrogen",
  "neue_meldungen": 12,
- "uebersprungen": 0,
+ "uebersprungen": 1,
  "verarbeitet": 0,
  "offen": 12,
  "neue_bewertungen": 0,
@@ -33,7 +33,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 145.0,
+  "aelteste_analyse_stunden": 145.1,
   "analysen_veraltet": [
    "all purpose"
   ],
@@ -55,7 +55,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
@@ -70,10 +70,10 @@
   "eintraege": 17
  },
  "kalender": {
-  "ok": false,
-  "fehler": "fred: FRED: US-Einzelhandelsumsätze: kein künftiger Termin, letzter 2026-12-16",
-  "eintraege": 526,
-  "neu": 0
+  "ok": true,
+  "fehler": "",
+  "eintraege": 536,
+  "neu": 10
  },
  "trefferquote": {
   "ok": true,
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 278,
+   "anzahl": 268,
    "fehler": ""
   },
   {
