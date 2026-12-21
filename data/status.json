@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-21T14:29:46+00:00",
- "ende": "2026-12-21T14:31:41+00:00",
+ "letzter_lauf": "2026-12-21T15:29:40+00:00",
+ "ende": "2026-12-21T15:31:06+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 16,
- "uebersprungen": 22,
+ "neue_meldungen": 42,
+ "uebersprungen": 15,
  "verarbeitet": 0,
- "offen": 16,
+ "offen": 42,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,15 +20,13 @@
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 7,
+   "gemini-3.5-flash-lite": 9
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-21T14:38+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": true,
    "bewertung": true
@@ -43,10 +41,43 @@
   "ohne_analyse": [
    "dalpha"
   ],
-  "aelteste_analyse_stunden": 136.0,
+  "aelteste_analyse_stunden": 137.0,
   "analysen_veraltet": [
+   "amd",
+   "anthropic",
+   "blue origin",
+   "clickhouse",
+   "coreweave",
+   "databricks",
+   "deep fission",
+   "disa uranium",
    "dzyne",
-   "karman industries"
+   "energy fuels",
+   "exa",
+   "fervo energy",
+   "fireworks",
+   "hyperaccel",
+   "karman industries",
+   "kepler",
+   "last energy",
+   "lucidean",
+   "mistral",
+   "mtar",
+   "nord quantique",
+   "nvidia",
+   "openai",
+   "orca computing",
+   "physical intelligence",
+   "prologium",
+   "rebellions",
+   "runlayer",
+   "sb energy",
+   "shine",
+   "spacex",
+   "tae",
+   "tylsemi",
+   "xeonova",
+   "zainar"
   ],
   "grenze_stunden": 26
  },
@@ -68,13 +99,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 0,
   "firmen": 38
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 15,
+  "abgerufen": 7,
   "kuerzel": 37
  },
  "termine": {
@@ -112,7 +143,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 217,
+   "anzahl": 223,
    "fehler": ""
   },
   {
@@ -124,7 +155,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 39,
    "fehler": ""
   },
   {
@@ -136,7 +167,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 5,
    "fehler": ""
   },
   {
