@@ -325,11 +325,28 @@ sec_ereignisse:
 # Tageskerzen (Eröffnung, Hoch, Tief, Schluss, Volumen) der börsennotierten Firmen: Kerzen-Chart und Volumen-Ausreißer.
 kurse:
   enabled: true
-  min_score: 60
-  max_firmen: 40
+  min_score: 0        # alle börsennotierten Firmen: Die Trefferquote braucht auch die schwach bewerteten zum Vergleich
+  max_firmen: 80
   alle_stunden: 3     # jedes Kürzel höchstens so oft bei Yahoo abfragen
-  max_abrufe: 15      # höchstens so viele Kürzel pro Lauf
+  max_abrufe: 25      # höchstens so viele Kürzel pro Lauf
+  benchmark: QQQ      # Nasdaq-100
   tage: 365           # so viel Verlauf im Chart
+
+# Trefferquote: Kurs seit der ersten Bewertung, verglichen mit dem Nasdaq-100 (ohne KI-Anfragen)
+trefferquote:
+  handelstage: 60     # danach wird das Ergebnis einer Firma festgeschrieben
+  min_tage: 5         # vorher zählt eine Firma noch nicht
+  grenze_score: 75    # hohe gegen niedrige Scores
+  min_firmen: 30      # je Gruppe; darunter steht im Dashboard „noch nicht aussagekräftig“
+
+# Wichtige Ereignisse: Dashboard („Heute im Überblick“) und einmal am Tag eine Mail über ein GitHub-Issue
+meldungen:
+  mail: true          # false = keine Mail
+  ab_stunde_utc: 5    # erster Lauf ab 5 Uhr UTC (6 Uhr deutscher Winterzeit)
+  insider_usd: 1000000
+  volumen_faktor: 5   # Handelsvolumen gegenüber dem Median von 50 Tagen
+  min_chance: 60      # neue Firmen ab diesem Chancen-Wert
+  dashboard: "https://oschmannphil-arch.github.io/Ole/"
 
 # Termin-Kalender: Börsengänge, Ende der Haltefrist, Behördenfristen (ohne KI-Anfragen). Quartalszahlen: kalender (unten).
 termine:

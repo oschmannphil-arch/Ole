@@ -239,6 +239,10 @@
 
 <main>
   <div id="note"></div>
+  <details class="box" id="heutebox" style="margin-bottom:14px" open>
+    <summary>Heute im Überblick</summary>
+    <div class="inner small" id="heute" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 24px"></div>
+  </details>
   <div class="kpis" id="kpis"></div>
 
   <h2>Radar <small>· beste Chancen der letzten 7 Tage (Potenzial × Wahrscheinlichkeit)</small></h2>
@@ -246,7 +250,7 @@
   <details class="box">
     <summary>So lese ich die Zahlen</summary>
     <div class="inner small muted">
-      <p><b>Score (0–100)</b>: wie groß das Zukunftspotenzial ist, aus sechs gewichteten Kriterien (Markt, Technologie, Rolle in der Lieferkette, Team, Finanzen, Staat).</p>
+      <p><b>Score (0–100)</b>: wie groß das Zukunftspotenzial ist, aus sechs gewichteten Kriterien (Markt, Technologie, Rolle in der Lieferkette, Team, Finanzen, Staat). Gezeigt wird das Mittel der letzten höchstens 5 Bewertungen aus 14 Tagen; die einzelnen stehen im Score-Verlauf.</p>
       <p><b>Wahrscheinlichkeit</b>: wie wahrscheinlich das Potenzial eintritt (bei Finanzierungsrunden: Börsengang innerhalb von 3 Jahren). Firmen, die schon an der Börse sind, haben 100 %.</p>
       <p><b>Chancen-Wert</b>: Score × Wahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der KI (mittel ×0,85, niedrig ×0,65). Er sortiert „groß und wahrscheinlich“ nach oben.</p>
       <p><b>Phase</b>: Börse (offiziell notiert, mit Aktienkurs) · IPO-Pipeline (Börsengang gerüchteweise, geplant oder beantragt) · Frühphase (Neugründung oder Finanzierungsrunde). Firmen ohne eine dieser Phasen stehen im Tab „Ohne Phase“. <b>Staat</b> ist ein Merkmal daneben: Die Firma hat eine Staatsbeteiligung oder einen Staatsauftrag erhalten.</p>
@@ -257,6 +261,10 @@
   <details class="box" id="secbox">
     <summary>Sektoren im Überblick</summary>
     <div class="inner"><div class="sectors" id="sectors"></div></div>
+  </details>
+  <details class="box" id="trefferbox">
+    <summary>Trefferquote: Was brachten hohe Scores?</summary>
+    <div class="inner" id="treffer"></div>
   </details>
   <details class="box" id="matrixbox">
     <summary>Potenzial-Matrix: wie groß und wie wahrscheinlich?</summary>
@@ -401,7 +409,7 @@ function group(rows, firmen) {
     }
     const m = meta.get(key) || {}, reg = (DATA.register || {})[key] || {};
     // Tabelle und Chancen-Wert zeigen dieselbe Grundlage; geprüftes Kürzel aus dem Register geht dem der KI vor
-    latest = {...latest, eintrittswahrscheinlichkeit: m.wahrscheinlichkeit ?? latest.eintrittswahrscheinlichkeit,
+    latest = {...latest, score: m.score ?? latest.score, scoreBasis: m.score_basis || 1, eintrittswahrscheinlichkeit: m.wahrscheinlichkeit ?? latest.eintrittswahrscheinlichkeit,
               sicherheit: m.sicherheit || latest.sicherheit,
               boersenkuerzel: (reg.boersennotiert && reg.boersenkuerzel) || latest.boersenkuerzel};
     const chance = m.chancen_wert ?? Math.round(latest.score * latest.eintrittswahrscheinlichkeit / 100);
@@ -475,7 +483,7 @@ async function init() {
 }
 
 function renderAll() {
-  renderHeader(); renderKpis(); renderTop(); renderSectors(); renderMatrix(); renderList();
+  renderHeader(); renderToday(); renderKpis(); renderTop(); renderSectors(); renderHits(); renderMatrix(); renderList();
 }
 
 function renderHeader() {
@@ -509,6 +517,39 @@ function renderHeader() {
   const sn = $("#shownew");
   if (sn) sn.onclick = () => { $("#onlynew").checked = true; setTab("firmen"); $("#filters").scrollIntoView({behavior: "smooth"}); };
   $("#newlabel").hidden = prevVisit <= 0;
+}
+
+// Tagesüberblick: wichtige Ereignisse (48 Std.), neue Firmen (24 Std.), Termine heute und morgen
+const MELDUNG = {boerse: "Börse", antrag: "IPO-Antrag", insider: "Insiderkauf", volumen: "Volumen"};
+function renderToday() {
+  const since = (h) => Date.now() - h * 36e5;
+  const firm = (key, name) => COMPANIES.some((c) => c.key === key) ? `<button class="namebtn" data-heute="${esc(key)}">${esc(name)}</button>` : `<b>${esc(name)}</b>`;
+  const news = (DATA.meldungen || []).filter((m) => new Date(m.zeit) >= since(48)).reverse()
+    .sort((a, b) => (a.art === "volumen") - (b.art === "volumen")).slice(0, 6).map((m) =>
+    `<li><span class="chip">${esc(MELDUNG[m.art] || "Meldung")}</span> ${firm(m.firma_key, m.firma)} ${esc(m.text)}${safeUrl(m.url) ? ` <a href="${esc(safeUrl(m.url))}" target="_blank" rel="noopener noreferrer">Quelle</a>` : ""}</li>`);
+  const fresh = COMPANIES.filter((c) => !c.archiv && new Date(c.m.ersteBew) >= since(24)).sort((a, b) => b.m.chance - a.m.chance);
+  const freshRows = fresh.slice(0, 4).map((c) => `<li>${firm(c.key, c.latest.firma)} <span class="muted">Chancen-Wert ${c.m.chance}${c.m.phase ? " · " + esc(c.m.phase) : ""}</span></li>`);
+  const evs = agendaUpcoming(1).filter((e) => e.importance >= 2 && e.status !== "done").sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  const evRows = evs.slice(0, 6).map((e) => `<li><button class="namebtn" data-ev="${esc(e.id)}">${esc(e.title)}</button> <span class="muted">${esc(countdown(e))}${e.status === "tentative" ? ", vorläufig" : ""}</span></li>`);
+  const more = (n, shown) => n > shown ? `<li class="muted">+ ${n - shown} weitere</li>` : "";
+  const part = (title, rows, rest = "") => rows.length ? `<div><h4 style="margin-top:0">${title}</h4><ul class="points">${rows.join("")}${rest}</ul></div>` : "";
+  $("#heute").innerHTML = part("Wichtig", news) + part("Neu im Radar", freshRows, more(fresh.length, freshRows.length)) +
+    part("Termine heute und morgen", evRows, more(evs.length, evRows.length)) || `<p class="muted">Heute nichts Besonderes.</p>`;
+  $("#heute").querySelectorAll("[data-heute]").forEach((b) => b.onclick = () => openCompany(b.dataset.heute));
+}
+
+// Trefferquote: Kurs seit der ersten Bewertung gegen den Nasdaq-100 (ole/trefferquote.py)
+function renderHits() {
+  const t = DATA.trefferquote || {}, g = t.gruppen || [], z = t.zeilen || [];
+  if (!z.length) { $("#treffer").innerHTML = `<p class="muted">Noch keine Messwerte. Eine Firma zählt ab 5 Handelstagen nach ihrer ersten Bewertung.</p>`; return; }
+  const thin = g.length < 2 || g.some((x) => x.anzahl < t.min_firmen);
+  $("#treffer").innerHTML = `<p class="muted small">Kurs börsennotierter Firmen ab dem ersten Schlusskurs nach ihrer ersten Bewertung, höchstens ${num(t.handelstage)} Handelstage. „Mehr als Markt“ ist der Abstand zum Nasdaq-100 (QQQ) im selben Zeitraum, in Prozentpunkten.</p>
+    ${thin ? `<div class="stale">Noch nicht aussagekräftig: Dafür braucht es mindestens ${num(t.min_firmen)} Firmen je Gruppe und mehr Zeit.</div>` : ""}
+    <div style="overflow-x:auto"><table class="mini"><tr><th>Gruppe</th><th>Firmen</th><th>Rendite (Median)</th><th>Mehr als Markt (Median)</th><th>Besser als Markt</th></tr>
+      ${g.map((x) => `<tr><td>${esc(x.name)}</td><td>${num(x.anzahl)}</td><td>${pct(x.median_rendite)}</td><td>${pct(x.median_mehr)}</td><td>${num(x.anteil_besser)} %</td></tr>`).join("")}</table></div>
+    <div style="overflow-x:auto"><table class="mini"><tr><th>Firma</th><th>Score damals</th><th>seit</th><th>Tage</th><th>Rendite</th><th>Mehr als Markt</th></tr>
+      ${z.map((r) => `<tr><td>${esc(r.firma)} ${tickerTag(r.ticker)}</td><td>${num(r.score)}</td><td>${esc(fmtDay(r.start))}</td><td>${num(r.tage)}</td><td>${pct(r.rendite)}</td><td>${pct(r.mehr)}</td></tr>`).join("")}</table></div>
+    <p class="muted small">Vergangene Kurse sagen die Zukunft nicht voraus. Keine Anlageberatung.</p>`;
 }
 
 function renderKpis() {
@@ -1479,7 +1520,7 @@ function openDetail(a, history) {
     ${!isPolicy ? `<button class="star ${watch.has(key) ? "on" : ""}" id="dstar" aria-pressed="${watch.has(key)}">★ ${watch.has(key) ? "auf der Watchlist" : "zur Watchlist"}</button>` : ""}
     <div class="facts">
       ${c && !isPolicy ? `<div class="fact" title="Score × Wahrscheinlichkeit × Sicherheit"><b>${c.m.chance}</b><span>Chancen-Wert · Rang ${[...COMPANIES].sort((x, y) => y.m.chance - x.m.chance).findIndex((x) => x.key === key) + 1}/${COMPANIES.length}</span></div>` : ""}
-      <div class="fact"><b>${a.score}</b><span>Potenzial-Score</span></div>
+      <div class="fact"><b>${a.score}</b><span>Potenzial-Score${a.scoreBasis > 1 ? ` · Mittel aus ${a.scoreBasis} Bewertungen` : ""}</span></div>
       <div class="fact"><b>${a.eintrittswahrscheinlichkeit}%</b><span>Eintrittswahrscheinlichkeit</span></div>
       <div class="fact"><b>${esc(a.sicherheit)}</b><span>Sicherheit der Einschätzung</span></div>
     </div>

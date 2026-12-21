@@ -28,6 +28,8 @@ def update(store, cfg: dict, now: datetime, fetchers=None, sleep=time.sleep) -> 
                      and f.get("score", 0) >= qcfg.get("min_score", 60)), key=lambda kf: -kf[1].get("score", 0))
     listed = listed[: int(qcfg.get("max_firmen", 40))]
     wanted = {f["boersenkuerzel"].upper(): k for k, f in listed}
+    if listed and qcfg.get("benchmark"):
+        wanted.setdefault(qcfg["benchmark"], "")  # Vergleichsmaßstab der Trefferquote, gehört zu keiner Firma
     data = {t: v for t, v in (store.quotes or {}).items() if t in wanted}  # Kürzel außerhalb des Radars entfernen
     budget, fetched, errors = int(qcfg.get("max_abrufe", 15)), 0, []
     # Zuerst die am längsten nicht aufgefrischten

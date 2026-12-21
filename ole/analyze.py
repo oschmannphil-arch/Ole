@@ -303,7 +303,13 @@ Schreibe eine begründete Analyse auf Deutsch. Regeln:
   = Tage mit mindestens dreifachem Volumen (mit Kursänderung). Hohes Volumen bei steigendem Kurs deutet auf Kaufinteresse,
   bei fallendem auf Verkaufsdruck; nenne auffällige Tage und ob es dazu eine Meldung gibt.
 - Bei nicht börsennotierten Firmen: Ordne über die Vergleichsfirmen ein (Bewertungsniveau, Entwicklung nach dem Börsengang).
-- urteil: positiv, neutral oder negativ – bezogen auf das wirtschaftliche Potenzial und die aktuelle Lage.
+- urteil: Sei streng, "neutral" ist der Normalfall.
+  positiv nur, wenn mindestens zwei belegte, firmenspezifische Gründe aus den gelieferten Daten dafür sprechen (z. B. Umsatz
+  oder Auftrag mit Zahl, Kurs besser als die Vergleichsfirmen, Insiderkauf) UND kein schweres Risiko offen ist. Ein großer
+  Markt, bekannte Investoren, eine Finanzierungsrunde oder ein geplanter Börsengang allein reichen nicht.
+  negativ, wenn ein belegtes Problem überwiegt (z. B. Kurs deutlich schwächer als die Vergleichsfirmen, Klage, Verwässerung,
+  abgesagter Börsengang, sehr hohe Bewertung ohne belegten Umsatz).
+  Der erste Satz des Fazits nennt den ausschlaggebenden Grund.
 - aktueller_stand: Prüfe anhand der Schlagzeilen, ob sich der Stand seit der bisherigen Bewertung geändert hat
   (z. B. Börsengang inzwischen erfolgt). Die bisherige Bewertung kann veraltet oder falsch sein.
 - "faktencheck_websuche" ist eine Websuche von heute. Sie ist die aktuellste Quelle und hat Vorrang vor allem anderen

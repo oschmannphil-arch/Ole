@@ -149,6 +149,17 @@ python -m pytest                      # Tests (laufen auf GitHub bei jedem Push,
 - **Volumen-Ausreißer:** Tage mit mindestens dreifachem Volumen (gegenüber dem Median der 50 Tage davor) sind im Chart
   markiert; ein frischer Ausreißer zeigt in der Liste „Vol ×N“. Die Analyse bekommt Volumen-Faktor und Ausreißer als Kontext.
 
+## Tagesüberblick, Mail und Trefferquote (ohne KI-Anfragen)
+
+- **Heute im Überblick** (oben im Dashboard): wichtige Ereignisse der letzten 48 Stunden, neue Firmen, Termine heute und morgen.
+  Als wichtig gelten IPO-Antrag, Börsengang, Insiderkauf ab 1 Mio. $ und Handelsvolumen ab dem Fünffachen des Üblichen.
+- **Mail einmal am Tag:** Der erste Lauf ab 5 Uhr UTC schreibt denselben Überblick als Kommentar in das Issue „Ole: Tagesüberblick“.
+  Es ist dem Besitzer des Repos zugewiesen, deshalb schickt GitHub ihm eine Mail. Ist nichts los, kommt keine. Das Issue ist
+  öffentlich wie das Repo. Schwellen und Abschalten: `meldungen` in `config.yaml`.
+- **Trefferquote:** Kurs seit der ersten Bewertung gegen den Nasdaq-100 (QQQ), getrennt nach hohen und niedrigen Scores
+  (`data/trefferquote.json`). Start ist der erste Schlusskurs nach dem Tag der Bewertung, nach 60 Handelstagen steht das Ergebnis fest.
+- **Geglätteter Score:** Liste und Chancen-Wert nutzen das Mittel der letzten höchstens 5 Bewertungen aus 14 Tagen.
+
 ## Feste Firmen und Watchlist
 
 - **Fest beobachtet** (`feste_firmen` in `config.yaml`, aktuell NVIDIA, Alphabet, Palantir): Ist die letzte KI-Bewertung
@@ -251,6 +262,8 @@ ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring
 ole/kalender_cli.py  Termine von Hand pflegen
 profile/           ausführliche Profile (17 Firmen)
 kalender/          manuelle Termine, Zentralbank-Termine
+ole/meldungen.py   wichtige Ereignisse und Tagesmail
+ole/trefferquote.py  Kurs seit der ersten Bewertung gegen den Nasdaq-100
 ole/quotes.py      Tageskerzen mit Volumen, Volumen-Ausreißer
 ole/registry.py    Firmenregister: geprüfter Status, IPO-Termin, Signalstärke, Sektor-Puls, Quellen-Gesundheit
 ole/store.py       Daten als JSON in data/ (GitHub Actions speichert sonst nichts)

@@ -13,6 +13,7 @@ from pathlib import Path
 
 import re
 
+from . import trefferquote
 from .analyze import CRITERIA
 from .main import load_config
 from .quotes import signals as _quote_signals
@@ -84,6 +85,14 @@ def phase_firma(liste: list[dict], analyse: dict | None, reg: dict | None) -> st
     return "IPO-Pipeline" if phase == "Börse" and reg is not None else phase  # "erfolgt" ohne Beleg im Register
 
 
+def score_glatt(liste: list[dict]) -> tuple[int, int]:
+    """(Score, Anzahl): Mittel der letzten höchstens 5 Bewertungen aus 14 Tagen. Die KI bewertet fast gleiche Meldungen
+    sonst mal mit 54, mal mit 74."""
+    ende = parse_zeit(liste[-1].get("bewertet_am"))
+    teil = [a for a in liste[-5:] if ende and (t := parse_zeit(a.get("bewertet_am"))) and ende - t <= timedelta(days=14)] or liste[-1:]
+    return round(sum(a.get("score") or 0 for a in teil) / len(teil)), len(teil)
+
+
 def chance_basis(liste: list[dict], phase: str) -> tuple[float, str]:
     """(Wahrscheinlichkeit, Sicherheit) für den Chancen-Wert. Eine Nebenmeldung (Kredit-Gerücht) soll ihn nicht kippen:
     börsennotiert = 100 % (der Börsengang ist erfolgt) und die beste Sicherheit der letzten 30 Tage; sonst zählt die
@@ -108,7 +117,6 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | 
     out = []
     for key, liste in gruppen.items():
         liste = sorted(liste, key=lambda a: a.get("bewertet_am", ""))
-        neu = liste[-1]
         zeiten = [parse_zeit(a.get("veroeffentlicht")) or parse_zeit(a.get("bewertet_am")) for a in liste]
         zeiten = [t for t in zeiten if t]
         bewertet = [t for t in (parse_zeit(a.get("bewertet_am")) for a in liste) if t]
@@ -117,9 +125,12 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | 
         quellen = {a.get("quelle") for a in liste if a.get("quelle")}
         phase = phase_firma(liste, analyse, (register or {}).get(key) if register is not None else None)
         wahrscheinlich, sicher = chance_basis(liste, phase)
+        score, basis = score_glatt(liste)
         out.append({
             "key": key,
-            "chancen_wert": chancen_wert(neu.get("score", 0), wahrscheinlich, sicher),
+            "chancen_wert": chancen_wert(score, wahrscheinlich, sicher),
+            "score": score,
+            "score_basis": basis,
             "wahrscheinlichkeit": wahrscheinlich,
             "sicherheit": sicher,
             "phase": phase,
@@ -130,7 +141,7 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | 
             "meldungen": len(liste),
             "quellen": len(quellen),
             "bestaetigt": len(urls) >= 2,
-            "score_trend": (neu.get("score", 0) - liste[-2].get("score", 0)) if len(liste) > 1 else 0,
+            "score_trend": score - score_glatt(liste[:-1])[0] if len(liste) > 1 else 0,
             "score_start": liste[0].get("score", 0),
         })
     return sorted(out, key=lambda f: -f["chancen_wert"])
@@ -147,6 +158,7 @@ def sektor_uebersicht(bewertungen: list[dict], firmen: list[dict], sektoren: lis
         neueste[key] = a
         sek_je_firma[key].update(a.get("sektoren") or [])
     wert = {f["key"]: f["chancen_wert"] for f in firmen}
+    score = {f["key"]: f.get("score") for f in firmen}
     out = []
     for sektor in sektoren:
         mitglieder = [k for k, s in sek_je_firma.items() if sektor in s]
@@ -157,7 +169,7 @@ def sektor_uebersicht(bewertungen: list[dict], firmen: list[dict], sektoren: lis
         out.append({
             "sektor": sektor,
             "anzahl": len(mitglieder),
-            "schnitt_score": round(sum(neueste[k].get("score", 0) for k in mitglieder) / len(mitglieder)),
+            "schnitt_score": round(sum(score.get(k) or neueste[k].get("score", 0) for k in mitglieder) / len(mitglieder)),
             "schnitt_chance": round(sum(wert.get(k, 0) for k in mitglieder) / len(mitglieder)),
             "beste": neueste[beste].get("firma", ""),
             "beste_key": beste,
@@ -285,6 +297,8 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         "kalender": [{k: v for k, v in e.items() if k not in ("dedupe_key", "keys", "key", "serie", "fenster_tage")}
                      for e in kalender.get("events", [])],
         "kalender_quellen": kalender.get("quellen", {}),
+        "meldungen": load("meldungen.json", {}).get("liste", []),
+        "trefferquote": trefferquote.summary(load("trefferquote.json", {}), register.get("firmen") or {}, cfg),
         "kalender_erinnerungen": (cfg.get("kalender") or {}).get("erinnerungen_minuten", [1440, 60]),
         # Volumen-Ausreißer je Firma (Abzeichen in der Liste); die Kerzen selbst stehen in kurse.json (lädt erst bei Bedarf)
         "kurs_signale": quote_signals(load("kurse.json", {})),

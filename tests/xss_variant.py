@@ -36,7 +36,8 @@ STRUKTUR = {"erstellt","status","bewertungen","analysen","firmen","sektor_uebers
   "jurisdiction","body","actors","affected","importance","source","source_url","sources","retrieved_at","last_changed","aenderungen",
   "outcome","notes","extra","vorschlag","relevance_reason","zusatz","berechnet","inaktiv","abgerufen_am","zeit","feld","alt","neu",
   "zeitpunkt","eps_konsens","umsatz_konsens","eps_ist","ueberraschung","vorwert","ist","einheit","werte_quelle","werte_stand","manuell_id",
-  "global","makro_key","prognose","datei"}
+  "global","makro_key","prognose","datei",
+  "meldungen","text","trefferquote","gruppen","zeilen","min_firmen","handelstage","median_rendite","median_mehr","anteil_besser","rendite","markt","mehr","tage","score_basis"}
 
 
 def make_variant(src, dst, keep=True):

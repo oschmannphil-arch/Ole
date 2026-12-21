@@ -22,6 +22,8 @@ const port = process.argv[2], label = process.argv[3];
       if (bad.xss !== undefined || bad.imgs || bad.inl || bad.scripts !== 1 || bad.svgs || bad.jsLinks) { fail++; console.log(`FAIL ${label} ${w}px ${step}`, JSON.stringify(bad)); }
     };
     await check('liste');
+    await pg.click('#trefferbox summary'); await check('trefferquote');
+    for (const id of ['#heute', '#treffer']) if (label === 'keep' && !await pg.locator(`${id} button, ${id} table`).count()) { fail++; console.log('FAIL leer: ' + id); }
     await pg.click('#secbox summary'); await pg.click('#matrixbox summary'); await check('sektoren+matrix');
     const secs = await pg.locator('.sec:not([disabled])'); if (await secs.count()) { await secs.first().click(); await check('sektor-filter'); await pg.click('.sec.on'); }
     await pg.locator('#matrix [data-key]').first().click(); await pg.waitForTimeout(150); await check('matrix-klick');

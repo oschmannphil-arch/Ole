@@ -71,6 +71,11 @@ def _add_sample_agenda(path: Path):
          "sources": [{"source": "bls", "url": ""}], "outcome": "2,9 %", "extra": {"vorwert": 3.0, "ist": 2.9, "einheit": "%"}}]
     data["kalender_quellen"] = {"house": {"ok": True, "anzahl": 1, "abgerufen_am": iso(-1)}, "fred": {"ok": False, "inaktiv": True, "fehler": "kein Key"}}
     data["kalender_erinnerungen"] = [1440, 60]
+    data["meldungen"] = [{"id": "m", "zeit": iso(-1), "art": "insider", "firma_key": keys[0], "firma": "A", "text": "t", "url": "https://www.sec.gov/a"}]
+    data["trefferquote"] = {"min_firmen": 30, "handelstage": 60,
+                            "gruppen": [{"name": "Score ab 75", "anzahl": 1, "median_rendite": 1.0, "median_mehr": 0.5, "anteil_besser": 100}],
+                            "zeilen": [{"key": keys[0], "firma": "A", "ticker": "ABC", "score": 80, "start": soon(-9), "tage": 6,
+                                        "rendite": 1.0, "markt": 0.5, "mehr": 0.5}]}
     data["sec_ereignisse"] = {keys[0]: [
         {"datum": date.today().isoformat(), "form": "4", "art": "insider", "titel": "Insider-Kauf: X", "acc": "1", "signal": "kauf",
          "url": "https://www.sec.gov/a", "dokument": "a.xml", "details": {"insider": "X", "rolle": "CEO", "kauf_stueck": 1,

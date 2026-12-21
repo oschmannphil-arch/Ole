@@ -15,7 +15,7 @@ from pathlib import Path
 
 import yaml
 
-from . import agenda, entities, events, kalender, listing, quotes, registry
+from . import agenda, entities, events, kalender, listing, meldungen, quotes, registry, trefferquote
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
@@ -242,6 +242,12 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             extras["kalender"] = update_kalender(store, cfg, now)
         except Exception as exc:  # noqa: BLE001
             extras["kalender"] = {"ok": False, "fehler": str(exc)[:200]}
+        # Trefferquote, wichtige Ereignisse und die Tagesmail (den Versand übernimmt der Workflow)
+        for name, step in (("trefferquote", trefferquote.update), ("meldungen", meldungen.update), ("mail", write_mail)):
+            try:
+                extras[name] = step(store, cfg, now)
+            except Exception as exc:  # noqa: BLE001
+                extras[name] = {"ok": False, "fehler": str(exc)[:200]}
 
     status = {
         "letzter_lauf": started,
@@ -274,6 +280,15 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             store.pending = [it.to_dict() for it in new_items if store.is_new(it.id)][:1500]
         store.save(status)
     return status
+
+
+def write_mail(store, cfg: dict, now: datetime) -> dict:
+    """Schreibt die fällige Tagesmail in die Datei aus OLE_MAIL. Ohne die Variable (lokal) passiert nichts."""
+    path = os.environ.get("OLE_MAIL")
+    text = meldungen.digest(store, cfg, now) if path else ""
+    if text:
+        Path(path).write_text(text, encoding="utf-8")
+    return {"ok": True, "faellig": bool(text)}
 
 
 def main(argv=None) -> int:

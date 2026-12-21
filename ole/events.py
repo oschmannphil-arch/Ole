@@ -128,7 +128,7 @@ def parse_form4(xml_text: str) -> dict:
 
 
 def _usd(v: float) -> str:
-    return f"{v / 1e6:.1f} Mio. $".replace(".", ",") if v >= 1e6 else f"{v:,.0f} $".replace(",", ".")
+    return f"{v / 1e6:.1f}".replace(".", ",") + " Mio. $" if v >= 1e6 else f"{v:,.0f} $".replace(",", ".")
 
 
 def _stk(n: int) -> str:

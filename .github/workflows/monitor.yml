@@ -17,6 +17,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write      # Tagesüberblick als Kommentar (GitHub schickt ihn als Mail)
 
 concurrency:
   group: monitor
@@ -51,6 +52,7 @@ jobs:
           OLE_SOFORT: ${{ inputs.sofort }}
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY || secrets.DATA_GOV_API_KEY }}
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+          OLE_MAIL: ${{ runner.temp }}/mail.md
         run: python -m ole.main
 
       - name: Daten speichern
@@ -70,6 +72,24 @@ jobs:
             sleep $((i * 5))
           done
           exit 1
+
+      # Ein gesperrtes Issue, dem Besitzer zugewiesen: Jeder Kommentar kommt bei ihm als Mail an. Abschalten: config.yaml, meldungen.mail
+      - name: Tagesüberblick verschicken
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          MAIL: ${{ runner.temp }}/mail.md
+        run: |
+          [ -s "$MAIL" ] || exit 0
+          nr=$(gh issue list --state open --author "app/github-actions" --json number,title --jq '[.[] | select(.title == "Ole: Tagesüberblick")][0].number // empty')
+          if [ -n "$nr" ]; then
+            gh issue comment "$nr" --body-file "$MAIL"
+          else
+            url=$(gh issue create --title "Ole: Tagesüberblick" --body-file "$MAIL" --assignee "$GITHUB_REPOSITORY_OWNER")
+            gh issue lock "${url##*/}"
+          fi
 
       - name: Dashboard bauen
         run: python -m ole.build_site

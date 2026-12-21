@@ -42,7 +42,8 @@ def test_firmen_kennzahlen_gruppiert_und_trend():
     assert set(out) == {"acme", "solo"}  # Politik-Signale zählen nicht als Firma
     acme = out["acme"]
     assert acme["meldungen"] == 2 and acme["quellen"] == 2 and acme["bestaetigt"] is True
-    assert acme["score_trend"] == 12 and acme["score_start"] == 60
+    assert acme["score"] == 66 and acme["score_basis"] == 2       # Mittel aus 60 und 72
+    assert acme["score_trend"] == 6 and acme["score_start"] == 60
     assert acme["phase"] == "IPO-Pipeline"
     assert acme["erste_meldung"].startswith("2026-12-09") and acme["neueste_meldung"].startswith("2026-12-10")
     assert out["solo"]["bestaetigt"] is False and out["solo"]["score_trend"] == 0
@@ -147,3 +148,10 @@ def test_analyses_are_split_into_files(tmp_path):
     light = bs.write_analyses(an, tmp_path)
     assert light["a/b ö"]["kennzahlen"] == {"kurs": 5} and "fazit" not in light["a/b ö"] and light["ohne"]["kennzahlen"] is None
     assert json.loads((tmp_path / "analysen" / f"{light['a/b ö']['datei']}.json").read_text(encoding="utf-8")) == an["a/b ö"]
+
+
+def test_score_is_smoothed_over_recent_ratings_only():
+    r = lambda s, day: {"score": s, "bewertet_am": f"2026-12-{day:02d}T10:00:00+00:00"}  # noqa: E731
+    assert bs.score_glatt([r(54, 17), r(73, 18), r(72, 19), r(60, 20), r(64, 21)]) == (65, 5)
+    assert bs.score_glatt([r(10, 1), r(80, 20)]) == (80, 1)                            # älter als 14 Tage zählt nicht
+    assert bs.score_glatt([r(0, 15)] + [r(50, 16 + n) for n in range(5)]) == (50, 5)   # höchstens 5
