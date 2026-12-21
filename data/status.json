@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-21T22:29:59+00:00",
- "ende": "2026-12-21T22:31:58+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 38,
- "uebersprungen": 17,
- "verarbeitet": 38,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-21T23:13:02+00:00",
+ "ende": "2026-12-21T23:14:17+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 8,
+ "uebersprungen": 9,
+ "verarbeitet": 0,
+ "offen": 8,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 144.0,
+  "aelteste_analyse_stunden": 144.7,
   "analysen_veraltet": [
    "all purpose"
   ],
@@ -67,7 +63,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "kuerzel": 37
  },
  "termine": {
@@ -87,7 +83,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 15,
    "fehler": ""
   },
   {
@@ -105,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 276,
+   "anzahl": 268,
    "fehler": ""
   },
   {
@@ -117,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 35,
    "fehler": ""
   },
   {
@@ -143,12 +139,6 @@
    "ok": false,
    "anzahl": 0,
    "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "NVIDIA: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22NVIDIA%22+OR+NVDA+when%3A2d"
   }
  ]
 }
