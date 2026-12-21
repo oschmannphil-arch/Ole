@@ -20173,5 +20173,244 @@
   "veroeffentlicht": "2026-12-21T05:52:03+00:00",
   "bewertet_am": "2026-12-21T06:07:02+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "330543b41c8e0e7b",
+  "firma": "Huayi Quantum",
+  "firma_key": "huayi quantum",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Huayi Quantum hat in einer neuen Finanzierungsrunde Hunderte Millionen Yuan für die Entwicklung von Ionenfallen-Quantencomputern eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen entwickelt Ionenfallen-Quantencomputer, eine vielversprechende Technologie im Quantencomputing. Die frischen Mittel unterstreichen das Investoreninteresse in diesem Segment.",
+  "risiken": "Hoher Kapitalbedarf und starker globaler Wettbewerb im Bereich der Quanten-Hardware.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QUBT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 30.0,
+  "quelle": "google_news",
+  "titel": "Huayi Quantum raises hundreds of millions of yuan for trapped-ion quantum computers - TechNode",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOelFoSkZ5Z09DdzhmbF9MZlB0aWoxRl81enJIV1ZlanJiYVRGYlVkaXZDUEJVemQzM2ZvZWRsNXVzTzBuTVRqU1Z0SC1qMFdZNkxYMERnUzg0djd4SFItT0xFVEpJNTZxbjhKc2JSckk3di04RGRCVXd0VFV6Vi1WcFdXcGFFNXYyUTNoZUtvX1dCWVRDaVNXLVR0cnZsN0F6MDNBNmg3TjRPemZISnpLc09zSzFZREE?oc=5",
+  "veroeffentlicht": "2026-12-21T07:49:53+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "920a807b32135953",
+  "firma": "ORCA Computing",
+  "firma_key": "orca computing",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quanten-Startup ORCA hat 32 Millionen Pfund eingesammelt, um photonische Quantenmaschinen in Rechenzentren zu integrieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "hoch",
+  "begruendung": "ORCA setzt auf photonische Ansätze, die sich im Gegensatz zu anderen Quantentechnologien leichter bei Raumtemperatur betreiben und in bestehende Rechenzentren einbinden lassen.",
+  "risiken": "Kommerzielle Skalierbarkeit und Durchsetzung gegenüber etablierten Cloud- und KI-Infrastrukturen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI"
+  ],
+  "aliase": [
+   "ORCA"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 41.0,
+  "quelle": "google_news",
+  "titel": "Quantum startup ORCA raises £32M to put photonic machines in data centers - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS0M1ZUtoQWcwZWliVEEzSGxYLXJ5MWxaNlBaM1JzemhIZEx2OUZhN01nQk8wZFBCYTJlSS1yOUF4Y3JQRzZSTmg2cURkdXN4d0hIUExiRzJFRXdvbkxleHI3Wk9RcFB4YWNEczYzR2MwemR6Z0lSdm8xaHBNWU00WVd0MFhzTzZ0dVN1SDBTckcxdG92VE93bg?oc=5",
+  "veroeffentlicht": "2026-12-21T06:57:03+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "44a1e9d8bcd81cf0",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar bei einer Bewertung von 1,6 Milliarden US-Dollar aufgenommen, um Kühlungslösungen für KI-Rechenzentren bereitzustellen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "hoch",
+  "begruendung": "Die Kühlung von KI-Rechenzentren ist ein absoluter Engpass und stark wachsender Markt, da moderne GPUs enorme Abwärme erzeugen. Mit 1,6 Mrd. USD Bewertung ist das Unternehmen ein wichtiges Infrastruktur-Puzzleteil.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Thermomanagement-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.6,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries Raises $320M at $1.6B Valuation - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTWIxVmR4a2x6SFZIOVJsLUNvSkotYmJ4cE1STE13QkRfSW1nekVTeUtlLWdNWFo4b2lHN0V1V3ZXQkpuRG11SmJNbHI4MThqbkJmSVpEVGtFdzBWX2g5NHNTUmN0R1M0ZmVwWUdHQjZGbzhUb3djM3hicjQ4TTEzTHFHcDU4aHEzM1B3RTJLV2p0QUpYdDQ2Ym9OUkRhMFNr?oc=5",
+  "veroeffentlicht": "2026-12-21T08:13:23+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d064550e71b1687b",
+  "firma": "Desert Ant Labs",
+  "firma_key": "desert ant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Desert Ant Labs hat eine Seed-Runde über 23 Millionen US-Dollar abgeschlossen, um leistungsstarke On-Device-KI zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "mittel",
+  "begruendung": "On-Device-KI verlagert rechenintensive Prozesse direkt auf Endgeräte, was den Bedarf an zentralen Cloud-Rechenzentren ergänzt und datenschutzfreundliche Anwendungen ermöglicht.",
+  "risiken": "Frühe Phase, hoher Konkurrenzdruck durch große Tech-Konzerne, die eigene On-Device-Modelle bauen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AAPL",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 23.0,
+  "quelle": "google_news",
+  "titel": "Exclusive: Desert Ant Labs raises $23 million seed round to build powerful on-device AI - Fortune",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMDVrVkZsVUtRQ3E5MlVqYXZzbkpFZTlrZzVhQ3ZsWGhhVGhhZWxSUkt1bVN0WDVlMWVrZmk4YXlzdmxROG5WTFNqQUk2QnljQ20xTEQzV2ROR0tzUldJeGE5SjVUalJwSG1hTElEc1ZDZWdRcVdzTnFsWEtSX1l1TXZsZkUtYm1rUDhFRzIxdTlmMGNmSENBMGlweC0zaUxpc3E4OElXZE1CcURmSEppT2RGdVNGaHl1cG1waWhZRGlraDAzODhEcS1UeFBSLS15bV96UTNORnNOSkd4TGdTUTBROXA?oc=5",
+  "veroeffentlicht": "2026-12-21T08:00:00+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b0bca105e154b8ce",
+  "firma": "Cyera",
+  "firma_key": "cyera",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Cyera hat in einer Finanzierungsrunde 1 Milliarde US-Dollar bei einer Bewertung von 20 Milliarden US-Dollar eingesammelt, um KI-Agenten in Unternehmen abzusichern.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 7
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Mit einer Bewertung von 20 Mrd. USD und einer Mega-Runde von 1 Mrd. USD gehört Cyera zu den Schwergewichten der Datensicherheit für autonome KI-Agenten.",
+  "risiken": "Sehr hohe Bewertung setzt massives anhaltendes Wachstum voraus.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 20.0,
+  "finanzierung_mio_usd": 1000.0,
+  "quelle": "google_news",
+  "titel": "Cyera Secures $1B at a $20B Valuation to Secure AI Agents in the Enterprise - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkFqNlowZm5URDVLT1FBUnNFNnUwQTBzaEt2RUpDRlhlRTRUTlBtZTlZazdtLWtQM3dpOHBIMUQ2X3ItX080MnJJcXQ2T3RUb2xaOVZkZmZkUEdfRHp4M2FFanp1WHN5QjZLV1RIZkNjRVhDV3U0bVFvMzRhMVNJQUxHLU5SdmhVVUpXS0tKUGJidGQ2NkRNOW5aSG5aeElpYlcyaXNkMUxCLUhwdkU3OA?oc=5",
+  "veroeffentlicht": "2026-12-21T07:19:42+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4e3c527dec25e340",
+  "firma": "DZYNE",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Pentagon hat DZYNE einen Drohnenabwehr-Auftrag im Wert von 500 Millionen US-Dollar erteilt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Ein Großauftrag des US-Verteidigungsministeriums über 500 Mio. USD untermauert die technologische Relevanz im Bereich autonomer Systeme und Drohnenabwehr.",
+  "risiken": "Starke Abhängigkeit von staatlichen US-Budgets und geopolitischen Entscheidungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon Awards $500 Million Counter-Drone Contract to DZYNE - Israel Defense",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMi1hdllVV2tybDdyWnRySHB2bU5fb1dkYlFScWhVU3N0ZUd0TlZlTFpPZzZOa2YtdjBXN2phVWZjc2p3dlJLY2QzSzJnMzNVSWw1OENrLTI?oc=5",
+  "veroeffentlicht": "2026-12-21T08:01:25+00:00",
+  "bewertet_am": "2026-12-21T08:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
