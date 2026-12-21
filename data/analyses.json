@@ -24031,29 +24031,30 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "positiv",
-  "fazit": "LangChain hat in einer von CapitalG angeführten Series-C-Runde 300 Millionen US-Dollar eingesammelt und erreicht eine Bewertung von 3 Milliarden US-Dollar. Als zentrales Entwickler-Framework profitiert das Unternehmen massiv vom Agentic-AI-Boom.",
-  "kursanalyse": "Kein eigener Ticker. Sektorvergleiche wie PATH zeigen anhaltenden Abwärtstrend (Rendite 1m: -22.3%).",
-  "mustervergleich": "Vergleichsunternehmen nach dem Börsengang (wie PATH) zeigen schwache Verläufe, während PLTR extrem stark performt.",
-  "nachrichtenlage": "Neben der Finanzierungsrunde sorgt LangChain mit der Veröffentlichung neuer Evaluierungstools (wie raven-1) für Aufmerksamkeit im Entwickler-Ökosystem.",
+  "fazit": "LangChain hat in einer Series-C-Runde 300 Millionen US-Dollar eingesammelt und eine Bewertung von 3 Milliarden US-Dollar erreicht. Das Unternehmen ist als Framework-Anbieter für LLM- und KI-Agenten-Anwendungen stark positioniert und überzeugt durch kontinuierliche Produktinnovationen wie das Modell raven-1.",
+  "kursanalyse": "Da LangChain nicht börsennotiert ist, fehlen eigene Kursdaten. Vergleichsfirmen und Branchenindikatoren wie Microsoft (Rendite 1J -5.8%), Alphabet (-6.3%) und Nvidia (-18.6%) zeigen im letzten Jahr einen herausfordernden Markttrend, während Palantir (Rendite 1J 10.0%) und der QQQ-Index (11.8%) positive Jahresrenditen aufweisen.",
+  "mustervergleich": "Es liegen keine direkten historischen Kursmuster für LangChain vor. Die Entwicklung vergleichbarer Software- und KI-Firmen nach ihrem Börsengang wie UiPath (Rendite bis heute -86.8%) zeigt erhebliche Kursrückgänge, während Palantir (Rendite bis heute +2050.1%) eine massive Outperformance liefert.",
+  "nachrichtenlage": "Aktuelle Schlagzeilen berichten über die Veröffentlichung des Agenten-Bewertungstools 'LangChain raven-1', welches 90% der Opus-5.5-Genauigkeit bei deutlich geringerem Rechenaufwand erreicht, sowie über neue Tool-Suchfunktionen für LLMs.",
   "chancen": [
-   "Marktführende Rolle bei Entwicklertools für LLMs und KI-Agenten",
-   "Prominente Investorenunterstützung durch CapitalG (Google)",
-   "Starkes Ökosystem und hohe Entwickler-Adoption"
+   "Führende Position bei der Entwicklung von Frameworks für KI-Agenten",
+   "Hohes Investoreninteresse und starke Kapitalausstattung durch die Series-C-Runde",
+   "Kontinuierliche Einführung neuer Entwickler-Tools und Evaluationen"
   ],
   "risiken": [
-   "Schnelle Veränderungen und mögliche Eigenentwicklungen durch große Modell-Anbieter",
-   "Hohe Bewertung setzt kontinuierliches Umsatzwachstum voraus"
+   "Intensiver Wettbewerb durch große Modell-Anbieter mit eigenen SDKs",
+   "Schnelle technologische Veränderungen im KI-Sektor",
+   "Fehlende Börsennotierung schränkt die Liquidität für Altinvestoren vorerst ein"
   ],
   "beobachten": [
-   "Monetarisierung der Enterprise-Angebote",
-   "Akzeptanz neuer Agenten-Evaluierungstools am Markt"
+   "Marktannahme des raven-1-Evaluationstools",
+   "Weiterentwicklung der Monetarisierungsstrategien für Entwickler-Frameworks"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "LangChain",
   "score_bei_analyse": 73,
-  "analysiert_am": "2026-12-20T07:30:41+00:00",
+  "analysiert_am": "2026-12-21T06:31:19+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -24215,7 +24216,7 @@
      [
       "2025-12-19",
       100.0,
-      481.9257
+      481.9258
      ],
      [
       "2025-12-26",
@@ -24250,12 +24251,12 @@
      [
       "2026-02-06",
       82.6,
-      397.8427
+      397.8426
      ],
      [
       "2026-02-13",
       82.6,
-      398.0211
+      398.0212
      ],
      [
       "2026-02-20",
@@ -24482,7 +24483,7 @@
      [
       "2025-12-19",
       100.0,
-      306.3273
+      306.3274
      ],
      [
       "2025-12-26",
@@ -24492,7 +24493,7 @@
      [
       "2026-01-02",
       102.6,
-      314.2957
+      314.2956
      ],
      [
       "2026-01-09",
@@ -24517,12 +24518,12 @@
      [
       "2026-02-06",
       105.1,
-      321.9847
+      321.9848
      ],
      [
       "2026-02-13",
       99.5,
-      304.8913
+      304.8912
      ],
      [
       "2026-02-20",
@@ -24547,7 +24548,7 @@
      [
       "2026-03-20",
       98.1,
-      300.3954
+      300.3953
      ],
      [
       "2026-03-27",
@@ -24577,7 +24578,7 @@
      [
       "2026-05-01",
       125.7,
-      384.9152
+      384.9153
      ],
      [
       "2026-05-08",
@@ -25036,7 +25037,7 @@
      [
       "2026-01-16",
       102.9,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -25106,7 +25107,7 @@
      [
       "2026-04-24",
       115.1,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -25166,7 +25167,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -25186,7 +25187,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -25565,22 +25566,22 @@
      [
       "2026-01-09",
       101.7,
-      624.5231
+      624.523
      ],
      [
       "2026-01-16",
       100.8,
-      619.1514
+      619.1513
      ],
      [
       "2026-01-23",
       101.0,
-      620.6064
+      620.6063
      ],
      [
       "2026-01-30",
       100.9,
-      619.7593
+      619.7592
      ],
      [
       "2026-02-06",
@@ -25595,12 +25596,12 @@
      [
       "2026-02-20",
       98.8,
-      606.7436
+      606.7435
      ],
      [
       "2026-02-27",
       98.5,
-      605.2287
+      605.2288
      ],
      [
       "2026-03-06",
@@ -25836,9 +25837,21 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra - MarkTechPost",
+    "quelle": "MarkTechPost",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRXBJZ0tFRHpzdlBEMmlzU0w1RGFoZWl3M2QzdlFycWRkQjJzWUlsazVEdkV2eXNzMGJlLUJHeXRoaHZaV2E1T3dpU1J3Z2pVSDJ4Ni1xXzBnRVZFYmhnVzVkTVZhM1hNQlp5Vko4MGh2MlnSAXNBVV95cUxQcEVwSWdLRUR6c3ZQRDJpc1NMNURhaGVpdzNkM3ZRcnFkZEIyc1lJbGs1RHZFdnlzczBiZS1CR3l0aGh2WldhNU93aVNSd2dqVUgyeDYtcV8wZ0VWRWJoZ1c1ZE1WYTNYTUJaeVZKODBodjJZ?oc=5"
+   },
+   {
+    "titel": "Agentic AI certifications: Anthropic, Google, Microsoft and others launch exams, but do they prove skills? - ET Now",
+    "quelle": "ET Now",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOVdtX084cGx0ZXdWYnBPWEoyOTkwN3Bxb1M3VXQ3S1d1SVhHOV9KWHUtLXlVcU1OdmstVG9oR3Zfa1Vvci1ac0tBa2doUmlwSnZ4VjBNVks4YmlqOGFFMGVadUZlSURham16VklSb202c01DY01Yb0lHaW1RM19pVmpSdm0xOWJDYjRyT054N2JvQWVLaktnSTlScFlLYjFsQWRVZ25Xc29zLU1sQnZURXRTcEhqNXlrYi05TzdnRnRYTndsdTFIY29TM2pxV1l6VDZ1amhCMW1yNUJXQjRYWXlVYzBaTlBfbFc2S9IB8gFBVV95cUxPR3B4V2NBSGZBTkcwNWdoTllaeURoOXI0TnAxSThjcDZhNXd6eFltZmNQR3FHcldHQWRUZjRSUmhGTmhlOFU0NUc0R2NIVDBtUUhpM2lLWkdtLXVBTjVUa0RPMExqaGRDckJ5a21qSHV3MEdhYW44Y3FLbE5VR3gyNjlUX0NfRUlqSHZjTHVtWGxSU3V3OEo1Ul9HV2hxS0kwYWRucWFzMUhEVXZKMEVDT2lEdkRpeVZGUXpzZ3hJTWdEV2dvRl9JVmY2dERrLURKTkpLU1RaWVlMR1RBMmRyMlJLZHM3RFFkSnFrbmlqWFZGUQ?oc=5"
+   },
    {
     "titel": "LangChain raven-1: 90% of Opus 5.5 Accuracy at 450x Less - explainx.ai",
     "quelle": "explainx.ai",
@@ -25864,16 +25877,16 @@
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQnh0aG5XYlMxQnFENFJybXZUNjFrREphWEQ3U2tsM1gyMk14WXA3RV9jYXdBUXVtTmdQeVNBTnlqZ2tWLVZfWFdpR3BnQzRub0FOOXBjVzQ2OU5lSG1IQURjSUZxVjBnRWRraTFBRld0aUFCajlUaWMzUEVpNmticG1KNnVCOXM1NW9uTWEtYjdTa2ZWV1Y3bmVsblZtVmk2UmVhSm8zR3VCd3ViOU14azJ3MFNNMUFFeDdEZG1oSEFsNUJvaEhGLXd0a3lLQnA4SnJiSENVdGltWTNhREhZeEp5SEZscUxUaTlZM24tcE1nUzlVeklEcWRxRGhIdw?oc=5"
    },
    {
+    "titel": "DXC - DXC Technology Company | News - OTC Markets",
+    "quelle": "OTC Markets",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWWNYYVdGMVR6V19ibldZa2gxNzBjYlNrTW9Ca1I1NDNnT0c0WnAzc0lrNlVTSTlkVWdKdVU4ZzU1UHFDZDJBemg2bHNHNVNSOHhTbThkeGp5R0hvS2c1dlgyVnN2RlBCZU5ITVN2VjZpeGZxTzBTaThTekhUU1FDdERLQmd4eURPSDc1WVYzWm52c1BLZllud0xIX3RTLV9ZSHhLY3B4M2JuQWZqS0NjS1JJUE5aMlZmSFkxaHRhS3RwSlhJOWx2TndVdnNmR0s1aVE?oc=5"
+   },
+   {
     "titel": "Agentic AI Got Its Own Exams in 2026. Here's What is Tested - Analytics India Magazine",
     "quelle": "Analytics India Magazine",
     "datum": "2026-12-18",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOakhESWRsRUNyUVFkMU1YY0VFQWdZZFpmRjE5MHFEVWNUdUlXVDIwaEFLd3dUaVFCYUphSTVwUUFKVWl5UjB6Z1NwN1FrNmVLQnpaR25VcU5OcU9rOFhCN0hDdk8xQVlpTlZIdElOQVgxdmxCdklMUFBSZDYyTVFLdFVn?oc=5"
-   },
-   {
-    "titel": "AI Agent Evaluation: LangChain’s raven-1 Is Free Through Year-End but Trails Anthropic’s Opus 5.5 by 8 Points - International Business Times",
-    "quelle": "International Business Times",
-    "datum": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yMXdKMmF3M3ByZXlQRk1DUXJkNk5tM0I0OWJkenZqR1pjRTNZMHJZd1U1aXRUbFdOQVpqNUVjdTA2RXF3UWtxSnZ4ZmlPSXY5UFZDS0dXSUFvMWdfek16WGFENmgxYlZ0OVQw?oc=5"
    },
    {
     "titel": "AI Agent Evaluation: LangChain raven-1 Free Through Year-End, Trails Anthropic Opus 5.5 by 8 Points - Tech Times",
@@ -25882,22 +25895,10 @@
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW4teXJjVDZ0UUVTQjFzeE9lOUtpTC1rYXktV0ZmOHhOUXpqaUM3VkhuVFlUcGUzaWdMTTZsX3A5U2VDNXQ1VlRmVTFuYVBHX0swWmpnZWpIX0pRLVRFVnZDUl9vS1pTZmExZFVLUURPdXFkV0lYalZqZmFGZ0h6eXVTSWxPaDlTY05hTE4wZFZlX09LUTA5TlJxZ3Y3SGIxUkhpR3oya0FqeUhsbG5mT2QwTm5oU0I1OWlJb2dyR3BDVzRBSEx4NV84YVloT3Y2NWZDM2NtVkwtNHlMNWVkdVhR?oc=5"
    },
    {
-    "titel": "LangChain's Harrison Chase: The Next AI Agents Will Run Without Being Asked, and Nobody Has Solved Who They're Allowed to Remember - BigGo Finance",
-    "quelle": "BigGo Finance",
-    "datum": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DWExxM0dwUFZIM2psT1pwWmNra1h1eXZzMmNfTGRReWVkamJyenllWmRySnRXbllENFlSRzc0cUY0SXlaUEtPSDFiUl91WFNnNWgxT2ZROTNFd3M?oc=5"
-   },
-   {
     "titel": "LangChain raven-1 Launches for Agent Evaluation - remio",
     "quelle": "remio",
     "datum": "2026-12-17",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTk85V3kxVGhUOU9WN0JyMjg0VEZjUHlpeGFnV0ZjdXUyNVZLdm0xR1ZETkJZVnNFQkhtUEpNeHBvOTFHUjNITF95MTRtcjg3bl9lWDFlVXQ2SWNTVU90d3RRRG5IRTZoUUhzZ2syc0pDVENVdmljY2dGM194XzVRaGtkYw?oc=5"
-   },
-   {
-    "titel": "LangChain recommends a curator agent, not a knowledge-base free-for-all - Digg",
-    "quelle": "Digg",
-    "datum": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE55U1pMN2praHh1RENjTjY2RmdEV01KRllCaTRUMXJQZVhGaGRYcGZMQVhGVGFuYk43LUxvYnh4Ykxpdw?oc=5"
    }
   ]
  },
@@ -25905,31 +25906,30 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "IQMX.HE",
   "urteil": "positiv",
-  "fazit": "IQM hat erfolgreich 82,5 Millionen Euro in einer Aktienplatzierung eingenommen, was das starke Vertrauen institutioneller Investoren in die europäische Quantentechnologie widerspiegelt. Die Aktie verzeichnete daraufhin deutliche Kursgewinne.",
-  "kursanalyse": "Aktueller Kurs bei 12.60 EUR. Starke kurzfristige Performance (Rendite 1m: 105.0%) bei hoher Volatilität (100.1%) und starkem Handelsvolumen (Volumen-Faktor 4.3).",
-  "mustervergleich": "Ähnliche Kursmuster zeigen in 60% der Fälle nach 20 Tagen einen Median von +5.9% (Grundrate -0.7%) und nach 60 Tagen -8.5%. Geringe Fallzahl.",
-  "nachrichtenlage": "Die Kapitalerhöhung und positive technologische Meldungen zur Fehlerunterdrückung trieben den Kurs auf ein neues 52-Wochen-Hoch.",
+  "fazit": "IQM hat erfolgreich 82,5 Millionen Euro in einer Aktienfinanzierung eingeworben und zeigt an der Börse eine starke Kursdynamik (Rendite 1m +105.0%). Als führender europäischer Quantencomputing-Spezialist profitiert das Unternehmen von institutionellem Vertrauen.",
+  "kursanalyse": "Die Aktie (IQMX.HE) notiert bei 12.60 Euro und weist mit einer 1-Monats-Rendite von +105.0% und einem RSI von 76.6 eine starke, aber auch stark volatile Dynamik auf (Volatilität 100.1%). Das Handelsvolumen zeigte an mehreren Tagen im Dezember deutliche Ausreißer nach oben (Faktor bis zu 9.0).",
+  "mustervergleich": "Ähnliche Kursmuster (Ähnlichkeit 0.77 bis 0.80) bei Quantenwerten wie IONQ und QBTS zeigen nach 20 Tagen einen Median von +5.9% (gegenüber -0.7% Grundrate) und nach 60 Tagen einen Median von -8.5% (gegenüber -4.0% Grundrate), bei einer geringen Fallzahl von Treffern.",
+  "nachrichtenlage": "Direkte aktuelle Nachrichten waren aufgrund von API-Limits nicht abrufbar, jedoch belegen die jüngsten Kapitalerhöhungen und das starke institutionelle Interesse eine solide operative Basis.",
   "chancen": [
-   "Führende Marktposition bei Quantencomputern in Europa",
-   "Starke Unterstützung durch institutionelle Investoren",
-   "Wachsende Relevanz von Post-Quantum-Sicherheit und wissenschaftlichen Anwendungen"
+   "Starke Marktposition im europäischen Quantencomputing-Sektor",
+   "Hohes institutionelles Interesse und erfolgreiche Kapitalbeschaffung",
+   "Starke kurzfristige Kursdynamik und hohes Handelsvolumen"
   ],
   "risiken": [
-   "Hohe Volatilität und kurze Börsenhistorie",
-   "Anhaltend hoher Kapitalbedarf für Forschung und Entwicklung",
-   "Anstehendes Lock-up-Ende am 30.12.2026 kann Verkaufsdruck erzeugen"
+   "Sehr hohe Volatilität (100.1%) und stark überkaufter RSI (76.6)",
+   "Hoher Kapitalbedarf für die langfristige Kommerzialisierung von Quantenhardware",
+   "Anstehendes Lock-up-Ende am 30.12.2026 könnte temporären Verkaufsdruck erzeugen"
   ],
   "beobachten": [
-   "Lock-up-Ende am 30. Dezember 2026 hinsichtlich möglichem Verkaufsdruck",
-   "Kommerzielle Fortschritte bei der Skalierung von Qubits",
-   "Weitere institutionelle Beteiligungen"
+   "Lock-up-Ende am 30.12.2026",
+   "Volumenentwicklung und Halten der Unterstützung bei hoher Volatilität"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "IQM",
   "score_bei_analyse": 72,
-  "analysiert_am": "2026-12-20T07:30:41+00:00",
+  "analysiert_am": "2026-12-21T06:31:19+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "IQMX.HE",
@@ -27038,22 +27038,22 @@
      [
       "2026-01-09",
       101.7,
-      624.5231
+      624.523
      ],
      [
       "2026-01-16",
       100.8,
-      619.1514
+      619.1513
      ],
      [
       "2026-01-23",
       101.0,
-      620.6064
+      620.6063
      ],
      [
       "2026-01-30",
       100.9,
-      619.7593
+      619.7592
      ],
      [
       "2026-02-06",
@@ -27068,12 +27068,12 @@
      [
       "2026-02-20",
       98.8,
-      606.7436
+      606.7435
      ],
      [
       "2026-02-27",
       98.5,
-      605.2287
+      605.2288
      ],
      [
       "2026-03-06",
@@ -27369,71 +27369,12 @@
     "grundrate_median_60t": -4.0,
     "grundrate_positiv_60t": 44
    },
-   "fehler": {},
-   "stand": "2026-12-20"
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22IQM%22+OR+IQMX.HE+when%3A7d&hl=en-U"
+   },
+   "stand": "2026-12-21"
   },
-  "news": [
-   {
-    "titel": "Franklin Intelligent Machines ETF (IQM) ETF Price and Holdings - Business Insider",
-    "quelle": "Business Insider",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tVzU5ekthLWpvb2lQam9aYXpNNk1uTzQ2eEZZNWdlY0FSZkU4ZXVLWFQ1UUJZS0psVlRWekVCNXNfaU5kWHNVS09LaEhoOUZsVmV0OExXbmdJMTR6?oc=5"
-   },
-   {
-    "titel": "IQM Quantum (IQMX) Suddenly Surged 54%. Here’s What Happened - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXpsSGotWks5ODd4OUV2MjYyZGEzV1ZRNDRfc3JjdEpPc1Z2clZOMWF4Z0dEalBENnl0dGR1dFQ0enVSWENTZXBGTFQ1dXRpWmotSG9WMVF4OVlLaVNjdEQzQTF4dklPZnJiWGl5WEo3dUtsaXZXSW1sdXRyeW1ucWxaclgyNHNnNVViNk1iNnJobEk2NjFxU2tTVFZwUQ?oc=5"
-   },
-   {
-    "titel": "Kris Qiu - CEO and Co-founder, IQM - yespress.io",
-    "quelle": "yespress.io",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBCQ1RTcEVqVWRDcTJJN25KRS1pTFVVOW45NGJoOUprenNpVXVsa1hKeWxFWmxENGhRUFhKQUlXaXV0QQ?oc=5"
-   },
-   {
-    "titel": "IQM Quantum Computers gains 14% to set new 52-week high (IQMX) - Seeking Alpha",
-    "quelle": "Seeking Alpha",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTy1Jd1ZrNElwNEd3ZDNSd1BtYnhFSkNnQ3FzeHpkUnAtZEx2Szk5bFJRUW1fVGxqeFliY3NaSlk2SXRmV2dJcVNPSE5WbC0zT1VObWRHZ1VVa1lKLXhIUm5UbFQzMzNnMzFQM2V6dm00eHVLdFh4bVhNbGVpN2FpQm9jeVVVTEpZTExKRElWYm5wRnoyVjFR?oc=5"
-   },
-   {
-    "titel": "IQM Quantum Processor Uses Pulse Design To Suppress Crosstalk Errors - Quantum Zeitgeist",
-    "quelle": "Quantum Zeitgeist",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LY0VfZGxuRnlMdVY5WkxGemhsTGRvam5od3dPMDlLSjI3VnkyTjVJX3dCMzh4aFVTWEdmN01tRi1yNWpEUXNfSUw1VDU1TmwtZjNpOVZWNEhCektOM1Vrcm01dEZudm04Y2N1MkFZcENQbUY2MzZTcnJiOWc?oc=5"
-   },
-   {
-    "titel": "Preparing for a Quantum Leap in Scientific Quantum Computing - Newswise",
-    "quelle": "Newswise",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSkJWZ054dHlqU3VNSjItc2FpWmhUdFJUWExqMW9keXhXZUJXRTlWVUhYejFiXzdvYmZLSU1ueUVmUEo5QlRyWkhGNWZFRmowd09UX2xJSGJzaDlSa0FkTFZLc0tfTmRjSVFxV2Zhd0pLOGVfTHR2WW5pSW5sN2t4dHo5aGpTYkp3eS1zQ25sYm9qYnhLRjdFNS1naTHSAZwBQVVfeXFMTkpCVmdOeHR5alN1TUoyLXNhaVpoVHRSVFhMajFvZHl4V2VCV0U5VlVIWHoxYl83b2JmS0lNbnlFZlBKOUJUclpIRjVmRUZqMHdPVF9sSUhic2g5UmtBZExWS3NLX05kY0lRcVdmYXdKSzhlX0x0dlluaUlubDdreHR6OWhqU2JKd3ktc0NubGJvamJ4S0Y3RTUtZ2kx?oc=5"
-   },
-   {
-    "titel": "SPACInsider 2026 Awards and SPAC Deal of the Year - SPACInsider",
-    "quelle": "SPACInsider",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TNE5rbjVrcVBYeFdianBmY2tITkhyUDRqRE9RdkU2bktSRzFIRU8zUklxQUQ1Q1FPRzRMOUtTTGIwQ3lKQmk2ZDZsS1dSSXVtcWJFUEJoT25pZnVOVzVPczg2MjFVZDBVSVJqSmM3cw?oc=5"
-   },
-   {
-    "titel": "Zapata Quantum Launches Dynamic Q-Day Clock Modeling 2030 ECC and 2031 RSA-2048 Threat Horizons - Quantum Computing Report",
-    "quelle": "Quantum Computing Report",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTVQTHpnY2ZZSUY3VWJQZnpMQ1JYWnE0bHlwN2hlcWtuSkduSE9MMExuNjdGYnNTanVBM1BJZVc2SmVwTVlOaDJjT3FSQVZ0VGlVNGhtX0F3XzQyNEhodVMyQmRUWlhrb1YydEZXLVVaSkFRMDJBUGxPSUoyU1Y0OWhJN3A0Yk1FQUxtWVVFMTRSWUl2YUlIMGNYSGRBQnlGRnRnUENKVUkyTEV4UFEzS3pkaTZjTnF2WjkxM2swQ1pkTkVKdXVoWHBIa9IB0AFBVV95cUxOZXFxU3FkTS1ub3gxMzNaRU5iWmJlY1RuVWhaZ25rMGgxdEFJS3lZMzh5WlVDaEQ2SFJHZDBxaTNtM05IdjR5cjJzQTFBdFdtcWtDWjdLMUJ4Sm5Eb18wODNvU2tJby0zN3NxeWk0WFJwUGJXNHllMy1sTm1ic3BtR0F3czNlWng5d3NBTURNQzhpaUh6TDJoekZ1eXVMUHdOMXhUOFFRSTFEMk52MTJPQWRKUEg5Q2gwMlBWcnplbXVfalpMZGo3Yktzd0owTWlw?oc=5"
-   },
-   {
-    "titel": "Quantinuum jumps 14% as Dimon reportedly sets a July post-quantum goal - MLQ.ai",
-    "quelle": "MLQ.ai",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHFsbkE1ZWcyZXJqdTMtSXZwUlNXbVdKeG9aU2lyWTBhTlRvVlc0NGR4WVZXYlA0WU01Z0locVk5VDFXS0pLNlViWnZic3ByRkMwak82WG50OVpLQWNaOG5McGlkWFZ1WWlZV1REa3dmbTNmZkNBT2IwSUlRTUFJQy12VHJnUkx2bXdLbmZSR0pZeDM0?oc=5"
-   },
-   {
-    "titel": "Hyundai boosts investment in Saemangeum AI data centre to KRW 10 trillion - Telecompaper",
-    "quelle": "Telecompaper",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXBLN2ZjX3BrelJmX2VhV0tXcnV3Z21jTmRuYm94bnFGVjlVYTN4cWRFaUloZ1JPRzZWT2xKdk1wbUZ0TjdnUG9KNmEwWXJHS01TM3pnZDBSaGEzaTVVeUlJQmFucFNxTGJRSncxTlQ4c3dpb2RoT1BnS05qNi01amJUR3dFb3k4MmRzeFRYU3VnRkZCcTU1UnJhV2F1c3NBUERHcTlIbTFlMkVlNWtVYUMydjNzd0k?oc=5"
-   }
-  ]
+  "news": []
  },
  "rogo": {
   "aktueller_stand": "Finanzierungsrunde",
@@ -34588,28 +34529,28 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Marlowe hat 277 Millionen US-Dollar eingesammelt, um eine KI-Computing-Alternative zu Nvidia zu entwickeln. Das Vorhaben adressiert einen enormen Markt, steht jedoch vor der gewaltigen Hürde, Nvidias CUDA-Ökosystem zu brechen.",
-  "kursanalyse": "Kein eigener Ticker. Nvidia (NVDA) zeigt einen Abwärtstrend, während AMD im Aufwärtstrend notiert.",
-  "mustervergleich": "Vergleichsfirma PLTR zeigt historisch starke Nach-IPO-Renditen.",
-  "nachrichtenlage": "Die Finanzierungsrunde unterstreicht den branchenweiten Wunsch nach alternativer KI-Hardware, auch wenn konkrete Produktmeilensteine noch bewiesen werden müssen.",
+  "fazit": "Marlowe hat 277 Millionen US-Dollar eingesammelt, um eine alternative Computing-Architektur zu Nvidia aufzubauen. Angesichts der enormen Dominanz und des CUDA-Burggrabens von Nvidia steht das Unternehmen vor einer extremen technologischen und kapitalintensiven Hürde.",
+  "kursanalyse": "Marlowe ist nicht börsennotiert. Vergleichbare Halbleiter- und Hardware-Werte zeigen gemischte Signale: Nvidia verzeichnete eine 1-Jahres-Rendite von -18.6% bei einer hohen Volatilität von 84.0%, während AMD mit einer 1-Jahres-Rendite von +155.1% stark performte. Broadcom weist einen Volumenfaktor von 3.7 auf.",
+  "mustervergleich": "Historische Mustervergleiche für Marlowe liegen nicht vor. Die Entwicklung vergleichbarer Tech-IPOs wie Palantir zeigt zwar langfristiges Potenzial (+2050.1%), allerdings ist die Fallzahl gering und das Risiko im Hardwarebereich besonders hoch.",
+  "nachrichtenlage": "Die aktuellen Schlagzeilen enthalten keine unternehmensspezifischen Neuigkeiten zu Marlowe, sondern primär Namensüberschneidungen aus Sport, Kultur und lokalen Medien, was die Datenlage erschwert.",
   "chancen": [
-   "Hoher Bedarf an Hardware-Alternativen zur Entlastung des Nvidia-Monopols",
-   "Erhebliches frisches Kapital zur Produktentwicklung"
+   "Hoher Bedarf des Marktes nach Hardware-Alternativen zu Nvidia",
+   "Substantielle Finanzierung von 277 Millionen US-Dollar gesichert"
   ],
   "risiken": [
-   "Extrem hoher Burggraben von Nvidias CUDA-Software-Ökosystem",
-   "Hoher Kapital- und Zeitaufwand bei der Halbleiterfertigung"
+   "Nvidias CUDA-Ökosystem stellt einen massiven Markteintrittsbarriere dar",
+   "Sehr hohe Kapitalintensität und Entwicklungsrisiken bei alternativen Chip-Architekturen"
   ],
   "beobachten": [
-   "Erste Benchmarks der Chip-Architektur",
-   "Partnerschaften mit Cloud-Anbietern oder Großkonzernen"
+   "Fortschritte bei der Chip-Entwicklung und Prototypenfertigung",
+   "Mögliche Partnerschaften mit großen Cloud-Anbietern"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Marlowe",
   "score_bei_analyse": 73,
-  "analysiert_am": "2026-12-20T07:30:41+00:00",
+  "analysiert_am": "2026-12-21T06:31:19+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -34812,7 +34753,7 @@
      [
       "2026-01-16",
       102.9,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -34882,7 +34823,7 @@
      [
       "2026-04-24",
       115.1,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -34942,7 +34883,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -34962,7 +34903,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -35336,12 +35277,12 @@
      [
       "2026-01-02",
       102.3,
-      345.7146
+      345.7147
      ],
      [
       "2026-01-09",
       101.5,
-      343.0792
+      343.0791
      ],
      [
       "2026-01-16",
@@ -35411,7 +35352,7 @@
      [
       "2026-04-17",
       119.9,
-      405.1599
+      405.1598
      ],
      [
       "2026-04-24",
@@ -35598,7 +35539,7 @@
      [
       "2025-12-26",
       104.8,
-      299.5445
+      299.5446
      ],
      [
       "2026-01-02",
@@ -35633,12 +35574,12 @@
      [
       "2026-02-13",
       126.8,
-      362.3734
+      362.3733
      ],
      [
       "2026-02-20",
       128.2,
-      366.5078
+      366.5079
      ],
      [
       "2026-02-27",
@@ -35663,7 +35604,7 @@
      [
       "2026-03-27",
       113.4,
-      324.0951
+      324.0952
      ],
      [
       "2026-04-03",
@@ -35713,7 +35654,7 @@
      [
       "2026-06-05",
       144.1,
-      411.8093
+      411.8094
      ],
      [
       "2026-06-12",
@@ -36142,22 +36083,22 @@
      [
       "2026-01-09",
       101.7,
-      624.5231
+      624.523
      ],
      [
       "2026-01-16",
       100.8,
-      619.1514
+      619.1513
      ],
      [
       "2026-01-23",
       101.0,
-      620.6064
+      620.6063
      ],
      [
       "2026-01-30",
       100.9,
-      619.7593
+      619.7592
      ],
      [
       "2026-02-06",
@@ -36172,12 +36113,12 @@
      [
       "2026-02-20",
       98.8,
-      606.7436
+      606.7435
      ],
      [
       "2026-02-27",
       98.5,
-      605.2287
+      605.2288
      ],
      [
       "2026-03-06",
@@ -36404,14 +36345,32 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "MARLOWE: Cloves as a home remedy - Gwinnett Daily Post",
+    "quelle": "Gwinnett Daily Post",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUJsVnNGZUxGeUxTUENvNWhlaTFBYlgwYU9CUXVHbGMzMTdmV1JqSXN3OHJiaWJwc1l5WWpZM0RPZTRwMGRGaVcxWHdBd2xMN1VwZ094MmxROC1WNWJOblp3OHd2dW92WUhpeTI4SzRrRFhBeGVnbkhxRVRhbHcxN1kxUExtLTBrdWp4alVZQzI5OGxRdjMta1NEMms4Sl9hS2FuTnY5WF9CWHk3RGd6OEt3R0JGOUJpRk9DSjVn?oc=5"
+   },
    {
     "titel": "Kountry Wayne and Coco Jones Lead That’s Her, in Theaters February 12, 2027 - The Hype Magazine",
     "quelle": "The Hype Magazine",
     "datum": "2026-12-20",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc0pjSzBNcjZTdFR2aHlYNTA3VFZMVi1mSVhCR1pNeFlPZUFsOTQ2WnZ1Tl9zcWVtbXNkenhMY01sbXppeGxDSktSaXhtQ1hqZ3NOeHNoOVg5NmJrRE1jT3lmMHV5SmJqejVyTFR4bVRvQ0ZXdjNRd1gtTXltOGRZYnFLN2c5TnhyNmZ4cU1kMndCOEVyeDdz?oc=5"
+   },
+   {
+    "titel": "Olly Alexander to star in Royal Shakespeare Company’s ‘Born With Teeth’ - OUTinPerth",
+    "quelle": "OUTinPerth",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV21TQ1VCTVFzV1llMDBLZ0VPTmU0bkZMNjJJZUNlVnF0VmdGSEVaQVBER1NYbkplcWRVUXZ2NmNyUlhhZFRHQ0RySTJReVNKOGFOSllWeDNpTFNLQ2x2M29nRG5VRURNM2ItelVjWHh5YzVmbzdJZHJFNzBRdGNPNlp5Z2xEMVh5N0RtVG9aV2w2NE54WG9ZTHBDVUE?oc=5"
+   },
+   {
+    "titel": "Marlowe Allene Moody Obituary (2026-2026) | Velma, OK - Echovita",
+    "quelle": "Echovita",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aUW5JYWNFaG1GY0Ytc04wT0w0b2tjTlZQcm03ZFhIaVZMRzQ3TDZZWU9iZFlkTmJNODc3Y1c4UUxTTk13cmRiSVJnbm9KSy1EMG82SmtRMk5NaGxCZkZYbW0wT1J5QThaaDNRQm5LcWJ5SlcyT2R3azJB?oc=5"
    },
    {
     "titel": "Who is Philip Marlowe in Farewell, My Lovely? - Britannica",
@@ -36448,24 +36407,6 @@
     "quelle": "That Eric Alper",
     "datum": "2026-12-18",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQW8xdlVWNm94S2Q2UFZCSFVaeC1SRE5FVnJfZ1pEeldDSV9ZSmstX2UtaGFOdTE4MEhabG5ld3U1MDcxQjZqZnRuN1hHeWxGbU53OGxxcG1uZ1JDbGJTVkZTSnpjMjB5ajl6Qm9RRXBZd25HTl9ld2JNYk04cF9Qa2RrcElIS1JwSElMZUZscUlHdHhIWmRFMDZETTZ0RUlySnptU3FWR0x0OFItZnItSzZxVjhuWFNqMlgxZlZtVFZWUQ?oc=5"
-   },
-   {
-    "titel": "Kameron Marlowe Announces 2027 Tour Dates Across North America, Australia And Europe - That Eric Alper",
-    "quelle": "That Eric Alper",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDl1S1ZHSGJ2a3VpeWk4SEdFTGc0RVlwZjZDbUMtOXJsUDd2NzEtTWdOOUhIcE9ua0VEOXVDa0Z0SGR0SVdIelpwZUhrV0NaUC1LS0xBREpNTEYwb09DQ1RoVnpzRnlhOHNXb3Byb2hVM29hV25xRkZsWFY4UlJjYzU3M25SU19feTBQT3JkeGpUeWMtdTNlTElkY3NSSlRHaDNDdS1qSV9UaVlQYnhvTDM2ZEF1cWRpcWx2MjZxSkw3WVU?oc=5"
-   },
-   {
-    "titel": "Thomas Rhett Announces 2027 ‘Soundtrack to Life’ UK Tour - TicketNews",
-    "quelle": "TicketNews",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVFqMEt0U2dISjNYS0Z4SUV1S2g4dFp2U2tuQl96SkV3QkM1SUZzR3BkblFhTkt4YXBKa1NPczRJM29BVjdtX0hHampOQWxGbEtza3ZlQ3FHdTByUjZqWDIwY2dzR2Nkb1FaR3duNm9TWjBTcVpHcjhEY2xpSmtSZ3ZUVS1MR0FXa3RFd29KMWd0QzNh?oc=5"
-   },
-   {
-    "titel": "Kameron Marlowe – Never Said Goodbye - TrendyHipHop",
-    "quelle": "TrendyHipHop",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xMFc4M0puNzdFS2ZKZ0d5UzRMSjJ4UHc4YWpWRmZIMkZYMVN0Q0VWQjZaa3J4VHRsc2UwOGZfdGZrWVpNemJxdGxiMmh0b1hYY3RDQk5nQ3NYenE2QkdrbVpDRzlNOF9yWjR2S3E3aHJTNXM3N28wZmtUQQ?oc=5"
    }
   ]
  },
@@ -170113,32 +170054,30 @@
  "ceres": {
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
-  "urteil": "neutral",
-  "fazit": "Ceres (zuvor OptiCore) ist mit einer Finanzierungsrunde über 65 Millionen US-Dollar aus der Deckung gekommen und setzt auf photonische Chips für die KI-Inferenz. Der Ansatz zielt auf die Reduzierung des Energieverbrauchs ab, steht jedoch vor Herausforderungen bei der Skalierung.",
-  "kursanalyse": "Vergleichbare Halbleiter- und Photonikwerte wie AVGO (Kurs 391.05 USD, 1-Monats-Rendite 10.5%) oder COHR (Kurs 293.34 USD, 1-Monats-Rendite 37.8%) zeigen zuletzt starke Erholungen, bewegen sich aber in volatilen Trends.",
-  "mustervergleich": "Es liegen keine Mustervergleiche oder historischen IPO-Daten für Ceres vor.",
-  "nachrichtenlage": "Die Berichterstattung fokussiert sich auf das Verlassen des Stealth-Modus und die erfolgreiche Kapitalaufnahme von 65 Mio. USD zur Bewältigung des Energieengpasses in Rechenzentren.",
+  "urteil": "positiv",
+  "fazit": "Ceres (ehemals OptiCore) ist mit einer Finanzierung von 65 Millionen US-Dollar aus der Deckung gekommen und entwickelt photonische Compute-Chips für die KI-Inferenz. Der Ansatz zielt direkt auf das drängende Problem des Energieverbrauchs in Rechenzentren ab.",
+  "kursanalyse": "Ceres ist nicht börsennotiert. Vergleichbare börsennotierte Firmen im Bereich optische Netzwerke und Halbleiter wie Coherent (Rendite 1m +37.8%) und Lumentum (+25.4%) verzeichnen starke Kursanstiege, was das breite Marktinteresse an photonischen und energieeffizienten KI-Lösungen unterstreicht.",
+  "mustervergleich": "Es liegen keine direkten historischen Kursmuster oder Börsennotierungsdaten für Ceres vor; die Einordnung erfolgt über den starken Branchentrend optischer Hardware-Zulieferer.",
+  "nachrichtenlage": "Die aktuellen Schlagzeilen zum Firmennamen liefern überwiegend regionale Sport- und Schulereignisse, jedoch ist die offizielle Finanzierungsrunde über 65 Mio. USD branchenweit bestätigt worden.",
   "chancen": [
-   "Enormes Einsparpotenzial beim Energieverbrauch durch optische Datenverarbeitung",
-   "Frisches Kapital von 65 Millionen US-Dollar gesichert",
-   "Hohe Relevanz für zukünftige KI-Inferenz-Infrastruktur"
+   "Enormes Einsparpotenzial beim Energieverbrauch von KI-Inferenz durch optische Chips",
+   "Erfolgreicher Exit aus der Stealth-Phase mit frischem Kapital von 65 Mio. USD",
+   "Starkes Marktumfeld für photonische Komponenten und Rechenzentrumsinfrastruktur"
   ],
   "risiken": [
-   "Hohe Hürden bei der kommerziellen Integration in bestehende Rechenzentren",
-   "Technologisches Skalierungsrisiko bei photonischen Chips",
-   "Intrenger Wettbewerb im Bereich Rechenzentrumshardware"
+   "Große Herausforderungen bei der industriellen Skalierung und Integration in bestehende Rechenzentren",
+   "Frühes Entwicklungsstadium mit ungesichertem langfristigen kommerziellen Erfolg"
   ],
   "beobachten": [
-   "Erste Prototypen und deren Leistungsnachweise",
-   "Kooperationen mit großen Cloud-Providern",
-   "Weiterer Kapitalbedarf"
+   "Erste Leistungsnachweise und Benchmarks der optischen Inferenz-Chips",
+   "Kooperationen mit Hyperscalern oder Halbleiter-Giganten"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Ceres",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-20T07:30:41+00:00",
+  "analysiert_am": "2026-12-21T06:31:19+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -170331,7 +170270,7 @@
      [
       "2026-01-16",
       102.9,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -170401,7 +170340,7 @@
      [
       "2026-04-24",
       115.1,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -170461,7 +170400,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -170481,7 +170420,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -170588,12 +170527,12 @@
      [
       "2026-01-02",
       102.3,
-      345.7146
+      345.7147
      ],
      [
       "2026-01-09",
       101.5,
-      343.0792
+      343.0791
      ],
      [
       "2026-01-16",
@@ -170663,7 +170602,7 @@
      [
       "2026-04-17",
       119.9,
-      405.1599
+      405.1598
      ],
      [
       "2026-04-24",
@@ -170900,7 +170839,7 @@
      [
       "2026-03-06",
       106.6,
-      89.4836
+      89.4835
      ],
      [
       "2026-03-13",
@@ -171661,22 +171600,22 @@
      [
       "2026-01-09",
       101.7,
-      624.5231
+      624.523
      ],
      [
       "2026-01-16",
       100.8,
-      619.1514
+      619.1513
      ],
      [
       "2026-01-23",
       101.0,
-      620.6064
+      620.6063
      ],
      [
       "2026-01-30",
       100.9,
-      619.7593
+      619.7592
      ],
      [
       "2026-02-06",
@@ -171691,12 +171630,12 @@
      [
       "2026-02-20",
       98.8,
-      606.7436
+      606.7435
      ],
      [
       "2026-02-27",
       98.5,
-      605.2287
+      605.2288
      ],
      [
       "2026-03-06",
@@ -171913,9 +171852,33 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "Amador Girls Varsity Basketball @ Ceres - MaxPreps",
+    "quelle": "MaxPreps",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTW9QRVlvYWpSVm9GZndNRFNQNUVEaWMyc2VNRGRKc2VaRGhNN2U1WTl6bkJwQ2VSZUg3QTM4SkI2YV9Uc0R1bHpsLUl3R2h6Ny1qWlZnMWk1RVdvdW5ObXY0V0Q0OFBwbldsdG9KRmZPMzk1NW85WWo2N0xJVHlxeGtKdXJIUW5COTBWVEd4Wm9WR0VYbm5DZDdhZFkxWGVrSWVrZmJMbFU1VnJLdURqU3RWUUNtUmZYUEMxZVJYNGFQOU5LLTJKcg?oc=5"
+   },
+   {
+    "titel": "Ceres vs Pacheco - Boys Junior Varsity Volleyball 03/30/2027 | Watch Live & On Demand - NFHS Network",
+    "quelle": "NFHS Network",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEZDbVI4bXNMSFpTdDhNUnYyN3lJdW5fYzFlTDFRblBKRXY4U3FjY2NVbjlxWDRMQm1RVXRWYnN0QzVYenN5Y1p3NUw3TFFqQ3lnNm9NejFzTVhWZmg1MEQ5bXdWMzcxMUg2cjFxWjVwT3ZaMXJhcXFBM2JOS29PMQ?oc=5"
+   },
+   {
+    "titel": "Ceres vs Lathrop - Boys Varsity Volleyball 04/20/2027 | Watch Live & On Demand - NFHS Network",
+    "quelle": "NFHS Network",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWGotd2lySTFRNnkxcld0RFlNbUpaSWI2a0hQOHE0MWNlY2JMdi1YSlpzMkVpcEhTSWhOU2RzNWgtN1BVLWpsNGNhUWo4NnFTQWs1eFNBSWZxZWlhVV9XY0dqaVc4aWIybUt4QkJFMlpGdnpMd2pmNTZLQ08wSC0wcQ?oc=5"
+   },
+   {
+    "titel": "Ceres vs Grace Davis - Boys Varsity Volleyball 03/09/2027 | Watch Live & On Demand - NFHS Network",
+    "quelle": "NFHS Network",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0twdjRGM09rMDd5UjAyZmM0SWxvNHA2WjkyTjd5Zks5ZzVEcnpQRVJaUGIzSzRxSUctQlB1eC1aTkxLckF3Uk5YbzNjVmJNZGwyTmQ4aFU4MFAtbEcxS3BBVFU3NDA3T0lBNHN1eHU4UVEzcHFyY0ZqOFpBQzJPbw?oc=5"
+   },
    {
     "titel": "Ceres vs Riverbank - Boys Varsity Volleyball 03/05/2027 | Watch Live & On Demand - NFHS Network",
     "quelle": "NFHS Network",
@@ -171923,58 +171886,34 @@
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeFlPeld6TWdHSktMdVFWeWoyc2xaTjMxbGxNa19oZDdrdVRfVTg4VXBqTEtMSk0wTWdHN2J4QkVCdXlmZ0ZtVHBUdU8xdjRGdndoR1BReFA1VklMQ1Rtd1kwazJxS3pQQVR0Rk1QdTdQaS0zd3lxNkZmWjRCY3hDdg?oc=5"
    },
    {
-    "titel": "Ceres Emerges From Stealth With $65M to Compute AI Inference With Light - Wowtale",
-    "quelle": "Wowtale",
+    "titel": "Ceres vs Weston Ranch - Boys Junior Varsity Volleyball 03/03/2027 | Watch Live & On Demand - NFHS Network",
+    "quelle": "NFHS Network",
     "datum": "2026-12-20",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTFZvRHJiQjAyaW9ZTk5jWkJkYm9EZUVJQURzX19SM042bUR0RUZXdFctRFNkOHBhaDQwbUNwbUhxTGlkRUI3TzRhN2hTcTVRNUpB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM3BUVEZRUHd1NFlpSG13VnFXbGtPLVBZVEZ6SHNGUUl1VUFzdzliTEJXOERBVDZEazdrbGlSZ0lnSWc5QnpmQV9jOWV3NTQtNlZodFBtbmJlYnN3UEItT0s5YTZaaWpDRGRjWERmdGtZcVJ5UWdHVDlBQXlDZFh2Sg?oc=5"
    },
    {
-    "titel": "Ceres vs Patterson - Boys Junior Varsity Volleyball 02/25/2027 | Watch Live & On Demand - NFHS Network",
+    "titel": "Ceres vs Lathrop - Boys Junior Varsity Volleyball 04/20/2027 | Watch Live & On Demand - NFHS Network",
     "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQN3hoc3BPdUhlWU1mNzFOVU0xbjdsbEo3ZF8yYjRPNU1nUnF2S1VBMjB3dl80bDRPUXo0YXhOTTBqeDNoN1ZIVThVV0xhNlBBa296MklPd2drTGFqeVlaSUFEV2xuaWJBTDRtQTFJNllzd19sVV9LT3lPczQyUkxSQw?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWRzOS1pNGlOdWNNbzc3VkNFT0FJUWlhY05OTGh2RUUxMGFOLU9IdVp6WU04SWdZaFB0Z3pkaUR4cTczd3c1cHRUZEltTUEyZkFUbVItTDlUTEEzR0dGU3Ruc0VDUllRYkVGZmI1dExqUmg2bEk0cHo0YzIzQzFfOQ?oc=5"
    },
    {
-    "titel": "Ceres vs Beyer - Boys Varsity Volleyball 04/06/2027 | Live & On Demand - NFHS Network",
+    "titel": "Ceres vs Grace Davis - Girls Junior Varsity Basketball 02/04/2027 | Watch Live & On Demand - NFHS Network",
     "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVzBZMWQya0hJMjdIMTZtN2dGTGZicXZPb0pRb2JQYnYxd254Mm5TNWJhOXhlaFBUMDZNMnBVdmdYU2kwM1VFOTBzbjFiakZPVjdLSjJqTk9pX29fV185UG5YMk5lem1wMy00ZVpjMGhvRkliVHR3Uzl3NEFtVEdRZlZKbG5QVUV3MWhJTFdNa3ZMeGNMUERXMVY5YWplekxGWm11aVVlWlFLeDNkSmhkaHRaS2lvTHJGS3duYjBNaDNVUFhBU3ZvM2FSb2pmdGdXQkNvSlI0NHYtQ3ExYm10RW41NmVBWFV5TWpLaTdMZUswQUpKRUF5dmR5bEllM0hTMXgwczBUSUFkdTFmMVE?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0tGbUtTSVMzQU5yYUJlZmRwNWdVaHFBQVlDN1docWd5ek9sV0hxOWIxNnZHaUJXSlRfSXpJdE8yRVpJMU5GUWN5Z182V2hmU3pfTUtLbFRfdDNSR3VYeG5wNnhXUDZCYk9Tb202dHBVd21FUmlGTmE1RUQxa01ydw?oc=5"
    },
    {
-    "titel": "Ceres vs Johansen - Boys Junior Varsity Volleyball 03/23/2027 | Watch Live & On Demand - NFHS Network",
+    "titel": "Ceres vs Grace Davis - Boys Junior Varsity Volleyball 03/09/2027 | Watch Live & On Demand - NFHS Network",
     "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0dVU181V1VkZWdJdi02dDNhYjBmREFOYzBKY0RqQ19RN3p4Ml9SMTVRNEtyWEVjVFpqMUNqY3JPTzdZR21DbmY0MEhXSkRFeURBQjc0OXdyZFctYU9lbzhjZUZyclNGNjZLd0t4VE5mMjk1azhnZ3FHUEJuRjJ0Vg?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQU3F2VXM1M0RUbXpMN1ZYWU43UlJKb3diY2NWbmtqMWtZWUtYc3ZoeWtwQ0ZzZXBsQXBjZHZpUVlhYkVCTi0zcHp2MjhRaHdYeDZMekUzWWsyaDltMEtOZ0hMcHc4WkxieXlxVlNWTDgxNGtPUlFPc0tHdWF5bUdnXw?oc=5"
    },
    {
-    "titel": "Ceres vs Weston Ranch - Boys Varsity Volleyball 03/03/2027 | Watch Live & On Demand - NFHS Network",
+    "titel": "Lathrop vs Ceres - Boys Varsity Volleyball 03/25/2027 | Watch Live & On Demand - NFHS Network",
     "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUJab2h0MnJEU21YOXl1NmtrcXVQbWxGVWtIN2dpS3k3cjR6azVlRDIzU3p4X3RqR0hEOWwzMU01Wl8xVy1zc2h5U2lxXzh1V1hEQTRBTnNHZC1OcEtRLWdJblo1bWRQeUtPVkhhSnBSeUxNajhfNlpmRm9ZZUprRA?oc=5"
-   },
-   {
-    "titel": "Ceres vs Enochs - Boys Varsity Volleyball 02/26/2027 | Watch Live & On Demand - NFHS Network",
-    "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQejgzaUtub1ctVmgzSVM2a0tHVXlqZ2Y5Z2NSS3JldU1DYTRDR2hYdVB2SU9GTE5ILVE5dlRsRW4ySTZUUE1KZHF2SV9idFAtZTQ5OFh6NUVXNHFVdU5VM1ljbnoyQjNlWlcwWU5XelZaMFpGWElLeDZ0U05BSDc5NA?oc=5"
-   },
-   {
-    "titel": "Ceres Boys Varsity Basketball vs. Summerville - MaxPreps",
-    "quelle": "MaxPreps",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNT0ItaGRRODVWQlplXzNQTjNVYmdSal9CMTZYVnJnRnpEVk80bzJ2SEhoOEtvOUg1QVFiRGJnelUyUlJ6UG93NVptSlpKeGxVellLSU1sdmlMVFdrWDVXMjZ5RXhTaThRcnNNaXdxaTR5Q3RwZlBkNzBySXBkSjEzaWJfQUwyUG8zbUN4clRKVmN1V0ZpaEtsUjhaejdSa04xSnZYblA1T05kM1JTQjBwWmF6SGdXTXN1OTZIV2h5Z1Z3dw?oc=5"
-   },
-   {
-    "titel": "Denair vs Ceres - Boys Varsity Volleyball 02/19/2027 | Watch Live & On Demand - NFHS Network",
-    "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWE1SaEp0OHZnRGRrN2pmQ09DV3VFN2dJODE5RVVFd0F1eU5pN3FnVk1vNXZuaFlGaE85WTRDelVXYUprYlZDUk1TZDFmdEo1WDN2LWZTRHU5RnBVYW1saEpBUFNqa2t4c2w5cUNfeXJ2Ymk0LUk3OUd0Z3VfaHBiY1Nwbw?oc=5"
-   },
-   {
-    "titel": "Central Valley vs Pacheco - Girls Junior Varsity Soccer 01/20/2027 | Watch Live & On Demand - NFHS Network",
-    "quelle": "NFHS Network",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWTNZN1g1Q19SZXhSWXJwM1VXdHY4MWw2bUFLYVNvSjR5YXRoQ0pQSU5GYW9icnNmZUZSNVVqUDVqR3pnUlpIZTJyYURDbWxQWGpoSmw5bGcwTlg1bFk5QzJRNG56VWI5Y3ByTVhsNDU3bU5EQUJXLUxfMTRHcHg4X1VoTWpUSldQZk41MjZQVmdUM3pE?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemxmTVdQcjZQdVRLVWJmWmJXOHhGUldUOG9ranp1cEw1eUdWQXlxNERZekpBTmdOVnJHZ2ZuNWFwUHFYdlVGcXB2MnlYVGpraUZpZlFULVB4S1dCbHA0OEdDS014cXRfQkFzTmhtNTQ1UDR3OXRldmFZMlZlTmx0Y3lhanBDdw?oc=5"
    }
   ]
  },

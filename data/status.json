@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-21T06:05:46+00:00",
- "ende": "2026-12-21T06:08:53+00:00",
+ "letzter_lauf": "2026-12-21T06:29:45+00:00",
+ "ende": "2026-12-21T06:31:37+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 21,
- "uebersprungen": 5,
- "verarbeitet": 21,
+ "neue_meldungen": 4,
+ "uebersprungen": 8,
+ "verarbeitet": 4,
  "offen": 0,
- "neue_bewertungen": 1,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-"
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 6,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 23
+   "gemini-4-hydrogen": 17,
+   "gemini-3.5-flash-lite": 25
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -41,7 +39,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 84,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.6,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,13 +61,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 38
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 6,
   "kuerzel": 37
  },
  "termine": {
@@ -83,7 +81,7 @@
   "eintraege": 466,
   "neu": 0
  },
- "analysen": 36,
+ "analysen": 4,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -107,7 +105,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 159,
+   "anzahl": 161,
    "fehler": ""
   },
   {
@@ -119,7 +117,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 30,
+   "anzahl": 33,
    "fehler": ""
   },
   {
