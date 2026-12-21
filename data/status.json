@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-21T06:29:45+00:00",
- "ende": "2026-12-21T06:31:37+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 4,
- "uebersprungen": 8,
- "verarbeitet": 4,
- "offen": 0,
+ "letzter_lauf": "2026-12-21T07:29:48+00:00",
+ "ende": "2026-12-21T07:31:05+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 14,
+ "uebersprungen": 9,
+ "verarbeitet": 0,
+ "offen": 14,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 3,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
@@ -24,9 +20,7 @@
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-21T07:07+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -34,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 84,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -61,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 38
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 6,
+  "abgerufen": 15,
   "kuerzel": 37
  },
  "termine": {
@@ -81,7 +75,7 @@
   "eintraege": 466,
   "neu": 0
  },
- "analysen": 4,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -105,7 +99,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 161,
+   "anzahl": 168,
    "fehler": ""
   },
   {
@@ -117,7 +111,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 33,
+   "anzahl": 35,
    "fehler": ""
   },
   {
