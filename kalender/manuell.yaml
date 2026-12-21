@@ -143,5 +143,6 @@ termine:
   - {ticker: GFS, name: GlobalFoundries, score: 40, grund: 'GFS – Halbleiter-Branchenmesse'}
   wichtigkeit: 1
   quellen: [https://www.semi.org/en/semi-press-release/semi-announces-new-spring-schedule-for-semicon-west-beginning-march-30-april-1-2027]
-vorschlaege: {}
+vorschlaege:
+  c8c669b4b9d3: verworfen   # Huang-Anhörung vom 03.12.2026, fälschlich ins Jahr 2027 gelegt
 ausgeblendet: []

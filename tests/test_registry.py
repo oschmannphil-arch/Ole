@@ -551,3 +551,46 @@ def test_sec_ticker_without_exchange_is_not_listed():
     listings = {"sec": {"ok": True, "index": index, "mit_boerse": True}}
     assert registry.listing_evidence("prologium", "ProLogium", "PRLG", listings) is None
     assert registry.listing_evidence("our bond", "Our Bond", "OBAI", listings)["status"] == "erfolgt"
+
+
+# ---------- Ersatzkalender (Yahoo) und falsche Kürzel ----------
+
+def _yahoo_row(company, symbol, day, exchange="Nasdaq", action="Expected"):
+    return {"Symbol": symbol, "Company": company, "Exchange": exchange, "Date": f"{day} 05:00:00+00:00", "Action": action}
+
+
+def test_yahoo_steps_in_when_nasdaq_is_down(monkeypatch):
+    rows = [_yahoo_row("Helion Power Inc. Class A Common Stock", "HLNP", "2026-12-20"),
+            _yahoo_row("AI Power Infrastructure ETF", "AIPW", "2026-12-20"),               # kein Börsengang einer Firma
+            _yahoo_row("Fusion Acquisition Corp. Units", "FUSEU", "2026-12-20"),            # Mantel
+            _yahoo_row("Oracle Corp", "ORCL", "2026-12-20", "NYSE"),                        # wechselt nur die Börse
+            _yahoo_row("LIS Technologies Inc. Common Stock", "LIS", "2026-12-08"),          # vergangen: belegt nichts
+            _yahoo_row("Trinzic Robotics, Inc.", "TZIC", "2027-01-04", float("nan"))]
+    monkeypatch.setattr(listing, "_yahoo_ipo", lambda now: rows)
+    sec = json.loads((FIX / "sec_tickers.json").read_text())
+
+    def get(url, **k):
+        if "nasdaq" in url:
+            raise RuntimeError("timed out")
+        return type("R", (), {"json": lambda s: sec})()
+    monkeypatch.setattr(listing, "_get", get)
+    out = listing.fetch_listings(CFG, NOW)["nasdaq"]
+    assert [(r["name"], r["ticker"], r["status"], r["boerse"]) for r in out["zeilen"]] == [
+        ("Helion Power Inc.", "HLNP", "bevorstehend", "Nasdaq"), ("Trinzic Robotics, Inc.", "TZIC", "bevorstehend", "")]
+    assert out["ok"] and "Yahoo" in out["fehler"]                                          # im Dashboard sichtbar, dass Ersatz läuft
+    item = listing.calendar_items({"nasdaq": out}, ["power"], NOW)[0]
+    assert "Yahoo" in item.title and "Nasdaq-IPO" not in item.text and "yahoo" in item.url
+
+
+def test_unknown_ticker_is_replaced_by_the_one_the_sec_lists(tmp_path):
+    index = {"fiserv": {"name": "FISERV INC", "ticker": "FISV", "boerse": "Nasdaq"},
+             "lis": {"name": "LIS Technologies Inc", "ticker": "LIS", "boerse": "Nasdaq"}}
+    sec = {"ok": True, "fehler": "", "index": index, "mit_boerse": True, "tickers": ["FISV", "LIS"],
+           "namen": {"FISV": "FISERV INC", "LIS": "LIS Technologies Inc"}}
+    rows = [row("Fiserv", "Sonstiges", ticker="FI"),
+            row("LIS Technologies", "Börsengang erfolgt", t="2026-12-09T10:00:00+00:00", ticker="LIS"),
+            row("LIS Technologies", "Börsengang erfolgt", ticker="LIST")]
+    firms = build(tmp_path, rows, {"sec": sec, "nasdaq": {"ok": True, "zeilen": []}}).companies["firmen"]
+    assert firms["fiserv"]["boersenkuerzel"] == "FISV" and firms["fiserv"]["ticker_belegt"]
+    assert firms["lis"]["boersenkuerzel"] == "LIS" and firms["lis"]["boersennotiert"]
+    assert registry.pick_ticker("Foo", ["XXXX", "LIS"], {"sec": sec}) == "XXXX"             # fremdes Kürzel wird nicht übernommen

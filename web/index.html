@@ -247,7 +247,7 @@
     <summary>So lese ich die Zahlen</summary>
     <div class="inner small muted">
       <p><b>Score (0–100)</b>: wie groß das Zukunftspotenzial ist, aus sechs gewichteten Kriterien (Markt, Technologie, Rolle in der Lieferkette, Team, Finanzen, Staat).</p>
-      <p><b>Wahrscheinlichkeit</b>: wie wahrscheinlich das Potenzial eintritt (bei Finanzierungsrunden: Börsengang innerhalb von 3 Jahren).</p>
+      <p><b>Wahrscheinlichkeit</b>: wie wahrscheinlich das Potenzial eintritt (bei Finanzierungsrunden: Börsengang innerhalb von 3 Jahren). Firmen, die schon an der Börse sind, haben 100 %.</p>
       <p><b>Chancen-Wert</b>: Score × Wahrscheinlichkeit, abgeschwächt bei geringer Sicherheit der KI (mittel ×0,85, niedrig ×0,65). Er sortiert „groß und wahrscheinlich“ nach oben.</p>
       <p><b>Phase</b>: Börse (offiziell notiert, mit Aktienkurs) · IPO-Pipeline (Börsengang gerüchteweise, geplant oder beantragt) · Frühphase (Neugründung oder Finanzierungsrunde). Firmen ohne eine dieser Phasen stehen im Tab „Ohne Phase“. <b>Staat</b> ist ein Merkmal daneben: Die Firma hat eine Staatsbeteiligung oder einen Staatsauftrag erhalten.</p>
       <p><b>NEU / ▲</b>: seit deinem letzten Besuch neu bewertet bzw. Score gestiegen. <b>✓</b>: mehrere unabhängige Meldungen bestätigen die Firma.</p>
@@ -363,7 +363,7 @@ const store = {
 };
 const CONF = {niedrig: 0, mittel: 1, hoch: 2};
 const SOURCE_NAMES = {edgar: "SEC EDGAR", edgar_ipo: "SEC (IPO-Antrag)", edgar_form_d: "SEC (Form D)",
-  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "Nasdaq IPO-Kalender",
+  whitehouse: "Weißes Haus", truth_social: "Truth Social", google_news: "Google News", nasdaq_ipo: "IPO-Kalender",
   federal_register: "Federal Register", startup_news: "Startup-News",
   pressemitteilungen: "Pressemitteilungen", behoerden_news: "Energieministerium", bluesky: "Bluesky"};
 const PHASE_HINT = {"Börse": "offiziell börsennotiert, mit öffentlichem Aktienkurs", "IPO-Pipeline": "Börsengang gerüchteweise, geplant oder beantragt",
@@ -399,7 +399,11 @@ function group(rows, firmen) {
       latest = {...latest, ereignis: an.aktueller_stand || latest.ereignis,
                 boersenkuerzel: latest.boersenkuerzel || an.boersenkuerzel || "", standAusAnalyse: !!an.aktueller_stand};
     }
-    const m = meta.get(key) || {};
+    const m = meta.get(key) || {}, reg = (DATA.register || {})[key] || {};
+    // Tabelle und Chancen-Wert zeigen dieselbe Grundlage; geprüftes Kürzel aus dem Register geht dem der KI vor
+    latest = {...latest, eintrittswahrscheinlichkeit: m.wahrscheinlichkeit ?? latest.eintrittswahrscheinlichkeit,
+              sicherheit: m.sicherheit || latest.sicherheit,
+              boersenkuerzel: (reg.boersennotiert && reg.boersenkuerzel) || latest.boersenkuerzel};
     const chance = m.chancen_wert ?? Math.round(latest.score * latest.eintrittswahrscheinlichkeit / 100);
     const c = {key, latest, history: list, sectors: [...new Set(list.flatMap((a) => a.sektoren))],
       m: {chance, phase: m.phase || "", staat: !!m.staat, neueste: m.neueste_meldung || latest.bewertet_am,
@@ -895,7 +899,7 @@ function analysisHtml(an) {
       <p class="small" style="white-space:pre-line">${esc(an.faktencheck)}</p>
       ${(an.web_quellen || []).length ? `<ul class="points small">${an.web_quellen.map((q) => { const u = safeUrl(q.url);
         return u ? `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(q.titel || u)}</a></li>` : ""; }).join("")}</ul>` : ""}`
-      : an.websuche_fehler ? `<p class="muted small">Live-Faktencheck nicht möglich: ${esc(an.websuche_fehler)}</p>` : ""}
+      : `<p class="muted small">Ohne Live-Websuche erstellt: stützt sich auf Schlagzeilen, SEC-Daten und Kurse.</p>`}
     <h4>Fazit</h4><p>${esc(an.fazit)}</p>
     <h4>Kursanalyse</h4><p>${esc(an.kursanalyse)}</p>
     ${(() => { const ch = lineChart(m.verlauf, own, k); return ch ? `<div class="muted small">Kursverlauf 1 Jahr, Start = 100 · Linie antippen oder mit der Maus darüberfahren für den Kurs</div>${ch}` : ""; })()}
@@ -935,7 +939,7 @@ function sparkline(history) {
 // Belege aus dem Firmenregister (ohne KI): Börsengang laut SEC/Nasdaq, Frühwarn-Signal.
 const IPO_TEXT = {erfolgt: "Börsengang erfolgt", bevorstehend: "Börsengang steht bevor", beantragt: "Börsengang beantragt",
   zurueckgezogen: "Börsengang zurückgezogen"};
-const STATUS_QUELLE = {sec_424b4: "SEC-Prospekt 424B4 (Preis festgelegt)", sec_rw: "SEC-Rückzug (RW)", sec_tickerliste: "SEC-Liste börsennotierter Firmen", nasdaq_ipo_kalender: "Nasdaq IPO-Kalender",
+const STATUS_QUELLE = {sec_424b4: "SEC-Prospekt 424B4 (Preis festgelegt)", sec_rw: "SEC-Rückzug (RW)", sec_tickerliste: "SEC-Liste börsennotierter Firmen", nasdaq_ipo_kalender: "Nasdaq IPO-Kalender", yahoo_ipo_kalender: "Yahoo IPO-Kalender",
   schlagzeile: "Schlagzeile", analyse: "Analyse", bewertung: "KI-Bewertung"};
 function registerHtml(key) {
   const r = (DATA.register || {})[key];

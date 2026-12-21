@@ -155,7 +155,10 @@ def score(ev: dict, p: dict, cfg: dict) -> tuple[int, str]:
     w = {**DEFAULT, **(rcfg.get("gewichte") or {})}
     full = float(rcfg.get("voll_ab_anteil", 0.25))
     tag = p["ticker"] or p["name"]
-    text = " ".join([ev["title"], ev.get("description", ""), " ".join(ev.get("actors") or [])])
+    desc = ev.get("description", "")
+    for part in ev.get("body", "").split(" – "):  # der Name des Ausschusses ("... Artificial Intelligence ...") sagt nichts über das Thema
+        desc = desc.replace(part, " ") if part else desc
+    text = " ".join([ev["title"], desc, " ".join(ev.get("actors") or [])])
     base: list[tuple[float, str]] = []   # Gründe, von denen der stärkste zählt
     bonus: list[tuple[float, str]] = []  # Zuschläge
     cat = ev["category"]

@@ -87,7 +87,7 @@ def listing_evidence(key: str, name: str, ticker: str, listings: dict, aliases=(
         if r["key"] != key and not (ticker and r["ticker"] == ticker):
             continue
         order = {"erfolgt": 3, "bevorstehend": 2, "beantragt": 1, "zurueckgezogen": 0}
-        cur = {"status": r["status"], "quelle": "nasdaq_ipo_kalender", "ticker": r["ticker"], "datum": r["datum"],
+        cur = {"status": r["status"], "quelle": f"{r.get('kalender', 'Nasdaq').lower()}_ipo_kalender", "ticker": r["ticker"], "datum": r["datum"],
                "preis": r["preis"], "boerse": r["boerse"], "gefunden_als": r["name"]}
         if best is None or (order[r["status"]], r["datum"]) > (order[best["status"]], best["datum"]):
             best = cur
@@ -132,6 +132,16 @@ def ticker_known(ticker: str, listings: dict) -> bool | None:
         return None
     all_tickers = sec.get("tickers") or [v["ticker"] for v in sec.get("index", {}).values()]
     return ticker in set(all_tickers)
+
+
+def pick_ticker(name: str, candidates: list, listings: dict) -> str:
+    """Das neueste genannte Kürzel. Kennt die SEC es nicht, zählt ein anderes genanntes, das dort zu dieser Firma gehört
+    (LIS Technologies: einmal als "LIST" gemeldet, richtig ist "LIS")."""
+    found = [t for t in candidates if t]
+    if not found or ticker_known(found[0], listings) is not False:
+        return found[0] if found else ""
+    names = (listings.get("sec") or {}).get("namen") or {}
+    return next((t for t in found[1:] if t in names and names_match(name, names[t])), found[0])
 
 
 def sector_pulse(firms: dict, assessments: list[dict], now: datetime) -> dict:
@@ -207,9 +217,9 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
     for key, rows in groups.items():
         latest, prev = rows[-1], (old.get("firmen") or {}).get(key, {})
         name = entities.display_name(rows)
-        ticker = next((r["boersenkuerzel"] for r in reversed(rows) if r.get("boersenkuerzel")), "")
         analysis = store.analyses.get(key) or {}
-        ticker = ticker or analysis.get("boersenkuerzel", "")
+        ticker = pick_ticker(name, [*(r.get("boersenkuerzel") for r in reversed(rows)), analysis.get("boersenkuerzel"),
+                                    prev.get("boersenkuerzel")], listings)
 
         status, quelle, stamp = latest["ereignis"], "bewertung", latest["bewertet_am"]
         if analysis.get("aktueller_stand") and _ts(analysis["analysiert_am"]) >= _ts(latest["bewertet_am"]):
@@ -220,6 +230,8 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         if ipo.get("quelle") == "sec_tickerliste" and (listings.get("sec") or {}).get("ok"):
             ipo = {}  # Beleg aus der SEC-Liste wird jeden Lauf neu geprüft (die Liste ist ja da), nicht festgehalten
         ev = listing_evidence(key, name, ticker, listings, (cfg.get("firmen_aliase") or {}).get(key, ()))
+        if ev and ev["quelle"] == "sec_tickerliste" and ticker_known(ticker, listings) is False:
+            ticker = ev["ticker"]  # Kürzel der KI gibt es nicht (mehr), die SEC nennt das richtige (Fiserv: FI -> FISV)
         ausland = (cfg.get("boersennotiert_ausland") or {}).get(key)
         if ausland and not (ev and ev["status"] == "erfolgt"):  # Nicht-US-Börse: die SEC-Liste kennt sie nicht
             ticker = ausland

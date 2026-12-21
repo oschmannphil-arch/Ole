@@ -8,6 +8,7 @@ from __future__ import annotations
 
 from datetime import date, datetime, timedelta
 
+from .listing import IPO_URL
 from .sources import keyword_match
 
 IPO_OFFEN = {"IPO-Gerücht", "IPO geplant", "IPO-Antrag"}
@@ -58,8 +59,8 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
         details = ", ".join(x for x in (f"Kürzel {r['ticker']}" if r.get("ticker") else "",
                                         f"Spanne {r['preis']} $" if r.get("preis") else "", r.get("boerse") or "") if x)
         entries.append(_entry(r["datum"], "Börsengang", f"Erster Handelstag erwartet{f' ({details})' if details else ''}",
-                              "Nasdaq-IPO-Kalender", key, (firms.get(key) or {}).get("name") or r["name"],
-                              "https://www.nasdaq.com/market-activity/ipos"))
+                              f"{r.get('kalender', 'Nasdaq')}-IPO-Kalender", key, (firms.get(key) or {}).get("name") or r["name"],
+                              IPO_URL[r.get("kalender", "Nasdaq")]))
     dated_ipo = {e["firma_key"] for e in entries if e["firma_key"]}
 
     # 2. Börsengang im genannten Zeitraum (aus den Meldungen, geschätzt) und Ende der Haltefrist

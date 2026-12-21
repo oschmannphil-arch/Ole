@@ -30,13 +30,13 @@ gemini:
     bewertung: low
   # Pause zwischen Anfragen in Sekunden (Gratis-Limit pro Minute).
   pause_seconds: 4
-  # Live-Faktencheck über die Google-Suche (falls im Gratis-Kontingent verfügbar).
-  web_search: true
+  # Live-Faktencheck über die Google-Suche: aus, im Gratis-Kontingent kam nie ein Ergebnis (0 von 102 Analysen, 21.12.2026).
+  web_search: false
 
 claude:
   model: claude-haiku-5-5
   effort: low              # günstigste Stufe
-  web_search: true         # Live-Faktencheck über die Claude-Websuche (10 $ pro 1.000 Suchen)
+  web_search: false        # Live-Faktencheck über die Claude-Websuche, kostet 10 $ pro 1.000 Suchen
   web_search_max_uses: 2   # höchstens so viele Suchen pro Analyse
 
 # Quellen. Jede Quelle meldet im Dashboard, ob sie funktioniert hat.
@@ -337,6 +337,7 @@ termine:
 listen:
   sec_tickerliste: true      # SEC-Liste aller börsennotierten US-Firmen: Firma schon an der Börse?
   nasdaq_ipo_kalender: true  # Nasdaq-IPO-Kalender: erfolgt / bevorstehend / beantragt / zurückgezogen
+  yahoo_ipo_kalender: true   # Ersatz, wenn Nasdaq nicht antwortet: nur künftige Termine
 
 # Sektoren, die Gemini zuordnen soll.
 sectors:
@@ -394,7 +395,7 @@ kalender:
   enabled: true
   vergangene_tage: 120          # erledigte Termine (mit Ergebnis) so lange zeigen
   # Bei widersprüchlichen Angaben gewinnt die Quelle mit der kleineren Zahl.
-  prioritaet: {manuell: 0, house: 1, senate: 1, congress: 2, congress_bills: 2, federal_register: 2, regulations_gov: 3, bls: 2, nbs: 2, europarl: 2, sec: 2, fred: 3, makro_liste: 3, yahoo: 4, termine: 4, politik_news: 8, google_news: 9}
+  prioritaet: {manuell: 0, house: 1, senate: 1, congress: 2, congress_bills: 2, federal_register: 2, regulations_gov: 3, bls: 2, bea: 2, nbs: 2, europarl: 2, sec: 2, fred: 3, makro_liste: 3, yahoo: 4, termine: 4, politik_news: 8, google_news: 9}
   quellen:                      # aktiv: false schaltet eine Quelle ab
     house: {alle_stunden: 24}
     senate: {alle_stunden: 24}
@@ -402,7 +403,8 @@ kalender:
     federal_register: {alle_stunden: 24}
     congress_bills: {alle_stunden: 24}    # Gesetzesvorhaben mit Profil-Bezug; DATA_GOV_API_KEY
     regulations_gov: {alle_stunden: 24}   # braucht DATA_GOV_API_KEY (derselbe wie Congress.gov)
-    bls: {alle_stunden: 24}
+    bls: {alle_stunden: 24}               # Terminseiten CPI, Arbeitsmarkt, PPI (bis Ende des Folgejahrs)
+    bea: {alle_stunden: 24}               # BIP und Konsumausgaben/PCE
     fred: {alle_stunden: 24}              # braucht FRED_API_KEY, sonst inaktiv
     makro_liste: {alle_stunden: 24}
     europarl: {alle_stunden: 24}          # Plenarsitzungen EU-Parlament (Open Data; 2027 sobald veröffentlicht)
@@ -437,18 +439,18 @@ kalender:
     - {gremium: "USTR", land: US, muss: "USTR|Trade Representative", suche: "USTR Section 301 tariff deadline"}
     - {gremium: "Weißes Haus (Executive Orders)", land: US, muss: "executive order|White House|Trump", suche: "executive order semiconductor OR AI OR critical minerals OR nuclear signed"}
   fr_ausschliessen: [Information Collection, Sunshine Act, Privacy Act of 1974]
-  # Wirtschaftsdaten aus BLS-Kalender und FRED (Name wie dort). global: zählt für alle börsennotierten Firmen.
+  # Wirtschaftsdaten: bls = Terminseite, bea/fred = Name wie dort. global: zählt für alle börsennotierten Firmen.
   makro:
     - {key: cpi, titel: US-Verbraucherpreise (CPI), art: cpi, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Labor Statistics,
-       bls: Consumer Price Index, fred: Consumer Price Index, fred_serie: CPIAUCSL, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
+       bls: cpi, fred: Consumer Price Index, fred_serie: CPIAUCSL, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
     - {key: nfp, titel: US-Arbeitsmarktbericht, art: jobs, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Labor Statistics,
-       bls: Employment Situation, fred: Employment Situation, fred_serie: PAYEMS, fred_einheit: chg, einheit: Tsd. Stellen ggü. Vormonat}
+       bls: empsit, fred: Employment Situation, fred_serie: PAYEMS, fred_einheit: chg, einheit: Tsd. Stellen ggü. Vormonat}
     - {key: ppi, titel: US-Erzeugerpreise (PPI), art: ppi, land: US, wichtigkeit: 2, gremium: US Bureau of Labor Statistics,
-       bls: Producer Price Index, fred: Producer Price Index}
+       bls: ppi, fred: Producer Price Index}
     - {key: gdp, titel: US-BIP, art: gdp, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Economic Analysis,
-       fred: Gross Domestic Product, fred_serie: GDPC1, fred_einheit: pca, einheit: "% annualisiert ggü. Vorquartal"}
+       bea: Gross Domestic Product, fred: Gross Domestic Product, fred_serie: GDPC1, fred_einheit: pca, einheit: "% annualisiert ggü. Vorquartal"}
     - {key: pce, titel: US-Konsumausgaben und PCE-Preise, art: pce, land: US, global: true, wichtigkeit: 3, gremium: US Bureau of Economic Analysis,
-       fred: Personal Income and Outlays, fred_serie: PCEPI, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
+       bea: Personal Income and Outlays, fred: Personal Income and Outlays, fred_serie: PCEPI, fred_einheit: pc1, einheit: "% ggü. Vorjahr"}
     - {key: retail, titel: US-Einzelhandelsumsätze, art: retail_sales, land: US, wichtigkeit: 2, gremium: US Census Bureau,
        fred: Advance Monthly Sales for Retail and Food Services, fred_serie: RSAFS, fred_einheit: pch, einheit: "% ggü. Vormonat"}
     - {key: cn_pmi, titel: China-Einkaufsmanagerindex (PMI), art: pmi, land: CN, wichtigkeit: 3, gremium: National Bureau of Statistics of China}

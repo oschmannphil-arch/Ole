@@ -395,41 +395,46 @@ def fetch_regulations(cfg: dict, now: datetime, key: str, get=None, sleep=time.s
     return parse_regulations(request(REGS, params=params, get=get, sleep=sleep).json(), cfg)
 
 
-# ---------- Makro: BLS, FRED, Zentralbanken ----------
+# ---------- Makro: BLS, BEA, FRED, Zentralbanken ----------
 
-def _ics_events(text: str) -> list[dict]:
-    text = re.sub(r"\r?\n[ \t]", "", text)  # gefaltete Zeilen zusammenfügen
+BLS_PAGE = "https://www.bls.gov/schedule/news_release/{page}.htm"
+BEA_JSON = "https://apps.bea.gov/API/signup/release_dates.json"
+_BLS_ROW = re.compile(r"<td>[^<]*</td>\s*<td>\s*([A-Z][a-z]{2})[a-z]*\.? (\d{1,2}), (\d{4})\s*</td>\s*<td>\s*(\d{1,2}:\d{2} [AP]M)\s*</td>")
+
+
+def parse_bls_page(text: str, spec: dict, today: str) -> list[dict]:
+    """Terminseite einer Statistik (reicht bis Ende des Folgejahrs; die Kalenderdatei bls.ics endet am Jahresende)."""
     out = []
-    for block in re.findall(r"BEGIN:VEVENT(.*?)END:VEVENT", text, re.S):
-        row = {}
-        for line in block.strip().splitlines():
-            if ":" in line:
-                k, v = line.split(":", 1)
-                row[k.split(";")[0].upper()] = (k, v.strip())
-        out.append(row)
+    for month, day, year, clock in _BLS_ROW.findall(text):
+        d = date(int(year), _MONTHS[month.lower()], int(day)).isoformat()
+        if d >= today:
+            at = datetime.strptime(clock, "%I:%M %p").strftime("%H:%M")
+            out.append(macro_event("bls", spec, to_utc(d, at, ET_ZONE), BLS_PAGE.format(page=spec["bls"])))
     return out
 
 
-TZ_ALIAS = {"US-EASTERN": ET_ZONE, "US/EASTERN": ET_ZONE, "EASTERN STANDARD TIME": ET_ZONE}
-
-
-def parse_bls_ics(text: str, makro: list[dict], today: str) -> list[dict]:
-    wanted = [(m, m["bls"].lower()) for m in makro if m.get("bls")]
+def parse_bea(payload: dict, makro: list[dict], today: str) -> list[dict]:
+    """Offizielle Terminliste des Bureau of Economic Analysis (BIP, Konsumausgaben), Zeiten mit UTC-Versatz."""
     out = []
-    for row in _ics_events(text):
-        summary = (row.get("SUMMARY") or ("", ""))[1].replace("\\,", ",")
-        spec = next((m for m, name in wanted if summary.lower().startswith(name)), None)
-        if not spec or "DTSTART" not in row:
-            continue
-        k, v = row["DTSTART"]
-        tzm = re.search(r"TZID=([^;:]+)", k)
-        tz = TZ_ALIAS.get(tzm.group(1).upper(), tzm.group(1)) if tzm else "UTC"
-        day = f"{v[:4]}-{v[4:6]}-{v[6:8]}"
-        if day < today:
-            continue
-        clock = f"{v[9:11]}:{v[11:13]}" if "T" in v else None
-        out.append(macro_event("bls", spec, to_utc(day, clock, tz), "https://www.bls.gov/schedule/news_release/"))
+    for spec in [m for m in makro if m.get("bea")]:
+        for stamp in sorted(set((payload.get(spec["bea"]) or {}).get("release_dates") or [])):
+            if stamp[:10] >= today:
+                start = datetime.fromisoformat(stamp).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+                out.append(macro_event("bea", spec, start, "https://www.bea.gov/news/schedule"))
     return out
+
+
+def mark_moved(events: dict, found: list[dict], source: str, today: str) -> None:
+    """Steht ein gemerkter Termin nicht mehr in der amtlichen Liste, wurde er verlegt (z. B. Shutdown): als verschoben markieren."""
+    last, keys = {}, {e["key"] for e in found}
+    for e in found:
+        mk = e["extra"]["makro_key"]
+        last[mk] = max(last.get(mk, ""), day_of(e["start"]))
+    for e in events.values():
+        mk = (e.get("extra") or {}).get("makro_key")
+        if e["source"] == source and e["status"] == "confirmed" and today <= day_of(e["start"]) <= last.get(mk, "") \
+                and not keys & set(e.get("keys") or [e.get("key")]):
+            e["status"], e["notes"] = "postponed", "Steht nicht mehr in der amtlichen Terminliste (verlegt)."
 
 
 def macro_event(source: str, spec: dict, start: str, url: str, status: str = "confirmed") -> dict:
@@ -441,11 +446,25 @@ def macro_event(source: str, spec: dict, start: str, url: str, status: str = "co
                  extra={"global": bool(spec.get("global")), "makro_key": spec["key"], "einheit": spec.get("einheit", "")})
 
 
-def fetch_bls(cfg: dict, now: datetime, user_agent: str, get=None, sleep=time.sleep) -> list[dict]:
-    resp = request("https://www.bls.gov/schedule/news_release/bls.ics", headers={"User-Agent": user_agent}, get=get, sleep=sleep)
-    if "BEGIN:VCALENDAR" not in resp.text[:200]:
-        raise RuntimeError("BLS hat keinen Kalender geliefert (Zugriff gesperrt? SEC_USER_AGENT mit Kontaktangabe setzen)")
-    return parse_bls_ics(resp.text, cfg.get("makro") or [], now.strftime("%Y-%m-%d"))
+def fetch_bls(cfg: dict, now: datetime, user_agent: str, events: dict, get=None, sleep=time.sleep) -> list[dict]:
+    today, out = now.strftime("%Y-%m-%d"), []
+    for spec in [m for m in cfg.get("makro") or [] if m.get("bls")]:
+        text = request(BLS_PAGE.format(page=spec["bls"]), headers={"User-Agent": user_agent}, get=get, sleep=sleep).text
+        found = parse_bls_page(text, spec, today)
+        if not found:  # laut melden statt still ohne Termine weiterlaufen
+            raise RuntimeError(f"BLS: keine Termine für {spec['titel']} (Zugriff gesperrt oder Seite geändert?)")
+        out += found
+    mark_moved(events, out, "bls", today)
+    return out
+
+
+def fetch_bea(cfg: dict, now: datetime, events: dict, get=None, sleep=time.sleep) -> list[dict]:
+    today = now.strftime("%Y-%m-%d")
+    out = parse_bea(request(BEA_JSON, get=get, sleep=sleep).json(), cfg.get("makro") or [], today)
+    if not out:
+        raise RuntimeError("BEA: keine künftigen Termine in der Liste")
+    mark_moved(events, out, "bea", today)
+    return out
 
 
 FRED = "https://api.stlouisfed.org/fred"
@@ -476,10 +495,22 @@ def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep
         raise Inactive("kein API-Key: Secret FRED_API_KEY (kostenlos bei fred.stlouisfed.org)")
     today = now.strftime("%Y-%m-%d")
     makro = cfg.get("makro") or []
-    payload = request(f"{FRED}/releases/dates", get=get, sleep=sleep, params={
-        "api_key": key, "file_type": "json", "realtime_start": today, "limit": 1000, "sort_order": "asc",
-        "include_release_dates_with_no_data": "true"}).json()
-    out = parse_fred_dates(payload, makro, today)
+    def call(path, **params):
+        return request(f"{FRED}/{path}", get=get, sleep=sleep, params={"api_key": key, "file_type": "json", **params}).json()
+
+    # Termine nur für Statistiken, die keine amtliche Quelle (BLS, BEA) schon liefert
+    covered = {(e.get("extra") or {}).get("makro_key") for e in events.values()
+               if e["source"] in ("bls", "bea") and day_of(e["start"]) >= today}
+    open_specs = [m for m in makro if m.get("fred") and m["key"] not in covered]
+    ids = {r["name"].lower(): r["id"] for r in call("releases", limit=1000).get("releases") or []} if open_specs else {}
+    out = []
+    for spec in open_specs:
+        rid = ids.get(spec["fred"].lower())
+        if rid is None:
+            continue
+        rows = call("release/dates", release_id=rid, sort_order="desc", limit=60,
+                    include_release_dates_with_no_data="true").get("release_dates") or []
+        out += parse_fred_dates({"release_dates": [dict(r, release_name=spec["fred"]) for r in rows]}, [spec], today)
     # Vorwert und Ist-Wert je Reihe: einmal abrufen, an die Termine dieser Reihe hängen (vor dem Termin: nur Vorwert)
     for spec in [m for m in makro if m.get("fred_serie")]:
         try:
@@ -771,7 +802,8 @@ def news_subtype(text: str) -> str:
 
 
 def find_date(text: str, published: str) -> str:
-    """Erstes Datum im Text, das nicht vor der Meldung liegt (Jahr fehlt: Jahr der Meldung bzw. das folgende)."""
+    """Erstes Datum im Text, das nicht vor der Meldung liegt. Fehlt das Jahr, zählt das nächste solche Datum, aber höchstens
+    270 Tage voraus: "Dec. 3" in einer Meldung vom 16. Dezember ist ein Rückblick und kein Termin im nächsten Jahr."""
     try:
         pub = datetime.fromisoformat(published.replace("Z", "+00:00")).date()
     except ValueError:
@@ -783,7 +815,7 @@ def find_date(text: str, published: str) -> str:
                 d = date(year, month, day)
             except ValueError:
                 break
-            if d >= pub:
+            if d >= pub and (m.group(3) or (d - pub).days <= 270):
                 return d.isoformat()
     return ""
 
@@ -865,7 +897,46 @@ def policy_news(items, body: str, land: str, terms: re.Pattern | None, now: date
     return list(out.values())
 
 
-def fetch_policy_news(cfg: dict, now: datetime, profiles: dict, fetch_items=None) -> list[dict]:
+_STORY_SYNONYMS = {"probe": "investi", "investigate": "investi", "reviews": "weigh", "review": "weigh", "studies": "weigh", "weighs": "weigh"}
+_STORY_STOP = set("the of on and a an to for in at with over as after by from its amid new will other us taiwan taiwanese china "
+                  "chinese eu european commission korea korean japan japanese dutch netherlands".split())
+
+
+def _stems(title: str) -> set[str]:
+    return {_STORY_SYNONYMS.get(w, w)[:7].rstrip("s") for w in re.findall(r"[a-z0-9]+", title.lower())
+            if len(w) > 1 and w not in _STORY_STOP}
+
+
+def same_story(a: dict, b: dict) -> bool:
+    """Dieselbe Nachricht in anderen Worten: gleiche Behörde, höchstens 5 Tage auseinander, mindestens 3 gemeinsame Wortstämme."""
+    if a["body"] != b["body"] or a["status"] != b["status"] or \
+            abs((date.fromisoformat(day_of(a["start"])) - date.fromisoformat(day_of(b["start"]))).days) > 5:
+        return False
+    x, y = _stems(a["title"]), _stems(b["title"])
+    return x == y or (len(x & y) >= 3 and len(x & y) / min(len(x), len(y)) >= 0.4)
+
+
+def merge_stories(events: dict, found: list[dict]) -> list[dict]:
+    """Fasst gleiche Politik-Meldungen zusammen, auch schon gespeicherte. Die früheste bleibt, die anderen werden ihre Quellen."""
+    kept: list[dict] = []
+
+    def absorb(ev):
+        old = next((k for k in kept if same_story(k, ev)), None)
+        if old is None:
+            kept.append(ev)
+            return False
+        known = {x["url"] for x in old["sources"]}
+        old["sources"] += [x for x in ev["sources"] if x["url"] not in known]
+        return True
+
+    stored = [e for e in events.values() if e["source"] == "politik_news"]
+    for ev in sorted(stored, key=lambda e: (e["start"], e["title"])):
+        if absorb(ev):
+            del events[ev["id"]]
+    return [ev for ev in sorted(found, key=lambda e: (e["start"], e["title"])) if not absorb(ev)]
+
+
+def fetch_policy_news(cfg: dict, now: datetime, profiles: dict, events: dict, fetch_items=None) -> list[dict]:
     def default(q):
         return parse_feed(request(google_news_url(q, int(cfg.get("news_tage", 7)))).content, "google_news")
     fetch_items = fetch_items or default
@@ -875,7 +946,7 @@ def fetch_policy_news(cfg: dict, now: datetime, profiles: dict, fetch_items=None
             out += policy_news(fetch_items(src["suche"]), src["gremium"], src["land"], terms, now, src.get("muss", ""))
         except Exception:  # noqa: BLE001 – eine Suche darf die anderen nicht stoppen
             continue
-    return out
+    return merge_stories(events, out)
 
 
 # ---------- Zusammenstellung ----------
@@ -936,7 +1007,9 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("federal_register"):
         out["federal_register"] = (hours("federal_register"), lambda now, ev, pr: fetch_federal_register(kcfg, now))
     if on("bls"):
-        out["bls"] = (hours("bls"), lambda now, ev, pr: only_relevant_countries(fetch_bls(kcfg, now, ua), pr))
+        out["bls"] = (hours("bls"), lambda now, ev, pr: only_relevant_countries(fetch_bls(kcfg, now, ua, ev), pr))
+    if on("bea"):
+        out["bea"] = (hours("bea"), lambda now, ev, pr: only_relevant_countries(fetch_bea(kcfg, now, ev), pr))
     if on("fred"):
         out["fred"] = (hours("fred"), (lambda now, ev, pr: only_relevant_countries(fetch_fred(kcfg, now, fred_key, ev), pr))
                        if fred_key else None)
@@ -950,7 +1023,7 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
     if on("sec"):
         out["sec"] = (hours("sec"), lambda now, ev, pr: fetch_sec_meetings(pr, now, ua))
     if on("politik_news"):
-        out["politik_news"] = (hours("politik_news"), lambda now, ev, pr: fetch_policy_news(kcfg, now, pr))
+        out["politik_news"] = (hours("politik_news"), lambda now, ev, pr: fetch_policy_news(kcfg, now, pr, ev))
     if on("news"):
         out["news"] = (hours("news"), lambda now, ev, pr: fetch_news(pr, now, ev, kcfg))
     return out

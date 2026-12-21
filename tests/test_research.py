@@ -9,6 +9,8 @@ from ole import analyze, main, market, research
 from ole.store import Store
 
 CFG = main.load_config()
+# In config.yaml ist die Websuche aus (kostenlos); der Weg mit Websuche bleibt getestet.
+MIT_SUCHE = dict(CFG, gemini=dict(CFG["gemini"], web_search=True), claude=dict(CFG["claude"], web_search=True))
 
 
 def series(n=900, seed=0, drift=0.0005, start="2022-01-03"):
@@ -204,7 +206,7 @@ def test_analyze_company_reads_current_status_and_ticker():
         seen.update(kw)
         return SimpleNamespace(text=json.dumps({"analysen": [dict(reply, id="1")]}))
 
-    an = analyze.GeminiAnalyzer("k", "m", CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen)),
+    an = analyze.GeminiAnalyzer("k", "m", MIT_SUCHE, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen)),
                                 sleep=lambda s: None)
     out = an.analyze_company({"firma": {"firma": "Anthropic"}})
     assert out["faktencheck"] == "- seit 2026 an der Nasdaq (ANTH)" and not out["websuche_fehler"]
@@ -293,7 +295,7 @@ def test_claude_analyze_company_with_web_search():
     final = {"aktueller_stand": "Börsengang erfolgt", "boersenkuerzel": "ANTH", "urteil": "positiv", "fazit": "f", "kursanalyse": "k",
              "mustervergleich": "m", "nachrichtenlage": "n", "chancen": ["c"], "risiken": ["r"], "beobachten": ["b"]}
     fake = FakeClaude([search, SimpleNamespace(stop_reason="end_turn", content=[block("text", text=json.dumps(final))])])
-    out = claude_llm.ClaudeAnalyzer(CFG, client=fake).analyze_company({"firma": {"firma": "Anthropic"}, "kurse": {}})
+    out = claude_llm.ClaudeAnalyzer(MIT_SUCHE, client=fake).analyze_company({"firma": {"firma": "Anthropic"}, "kurse": {}})
     assert out["aktueller_stand"] == "Börsengang erfolgt" and out["web_quellen"][0]["url"] == "https://news.example/ipo"
     assert fake.calls[0]["tools"][0]["type"] == "web_search_20260318"
     ctx = json.loads(fake.calls[1]["messages"][0]["content"])
@@ -317,6 +319,7 @@ def test_repeated_story_does_not_trigger_reanalysis_but_real_change_does():
 def test_registered_ticker_is_used_when_rows_have_none():
     assert research.own_ticker([A("X", 80, NOW)], None, "QNTM") == "QNTM"
     assert research.own_ticker([A("X", 80, NOW, boersenkuerzel="ABC")], None, "QNTM") == "ABC"
+    assert research.own_ticker([A("X", 80, NOW, boersenkuerzel="ABC")], None, "QNTM", proven=True) == "QNTM"  # SEC-geprüft
 
 
 def test_young_ipo_with_few_trading_days_is_analysed():

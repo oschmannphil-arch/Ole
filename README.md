@@ -56,8 +56,8 @@ eine ausführliche Analyse, sichtbar in der Detailansicht des Dashboards:
 - **Nach dem Börsengang:** Für nicht börsennotierte Firmen zeigt Ole, wie sich junge Vergleichsfirmen ab ihrem
   ersten Handelstag entwickelt haben.
 - **Aktuelle News:** Schlagzeilen der letzten 7 Tage (Google News).
-- **Live-Faktencheck:** Vor jeder Analyse eine Websuche von heute (Börsennotiz, Kürzel, Neuigkeiten der letzten
-  14 Tage). Sie hat Vorrang vor allem anderen, damit nichts veraltet ist – z. B. ein Börsengang, der gestern war.
+- **Live-Faktencheck (aus):** Eine Websuche vor jeder Analyse. Die Google-Suche lieferte im Gratis-Kontingent nie ein
+  Ergebnis, die Claude-Websuche kostet Geld. Einschalten: `web_search: true` in `config.yaml`.
 - **Aktualität:** Jede Analyse ist höchstens 24 Stunden alt; bei neuen Meldungen wird nach 3 Stunden neu analysiert.
 - **Gemini** fasst alles zu Urteil (positiv/neutral/negativ), Fazit, Kursanalyse, Mustervergleich,
   Nachrichtenlage, Chancen, Risiken und „Worauf achten“ zusammen. Alle Zahlen rechnet Python, nicht die KI.
@@ -74,6 +74,8 @@ Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
   zurückgezogen, inkl. Termin und Preisspanne) und Schlagzeilen („shares soar in debut“). Ein erfolgter Börsengang ist
   „klebrig“: ein späterer, älterer Bericht macht ihn nicht rückgängig. Die neueste Bewertung wird korrigiert, das
   Original steht in `ereignis_modell`.
+- **Ersatz für Nasdaq:** Antwortet Nasdaq nicht, kommen künftige Börsentermine aus dem Yahoo-IPO-Kalender (ohne ETFs, Mäntel
+  und Börsenwechsel; ohne Preisspanne). Erfolgte Börsengänge belegen dann nur SEC-Liste und 424B4.
 - **IPO-Kalender als Quelle:** Themenbezogene Einträge des Nasdaq-Kalenders (Name enthält z. B. quantum, AI, energy)
   gehen als Meldungen in die Bewertung – oft früher als Nachrichten. Jede Statusänderung ist eine neue Meldung.
 - **Frühwarn-Signal:** Neuheit, Erwähnungen und unabhängige Quellen der letzten 7 Tage, Aufstieg in der IPO-Leiter
@@ -89,7 +91,7 @@ Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
 | | Gemini | Claude Haiku 5.5 |
 |---|---|---|
 | Kosten | 0 € (Gratis-Kontingent) | ca. 0,10 $ / 0,50 $ pro Mio. Token + 10 $ pro 1.000 Websuchen |
-| Live-Faktencheck | Google-Suche, falls im Gratis-Kontingent verfügbar | Claude-Websuche (zuverlässig) |
+| Live-Faktencheck (Standard: aus) | Google-Suche, im Gratis-Kontingent bisher ohne Ergebnis | Claude-Websuche (kostet extra) |
 | Einschalten | Secret `GEMINI_API_KEY` | Secret `ANTHROPIC_API_KEY` (Claude Console, nicht im Claude-Abo enthalten) |
 
 Standard ist `auto`: Ist `ANTHROPIC_API_KEY` gesetzt, arbeitet Claude Haiku auf der günstigsten Stufe („low“),
@@ -116,8 +118,7 @@ zwei Tagen mit dem echten Code ergibt **etwa 16–18 Gemini-Anfragen pro Tag**:
 - Quellen werden stündlich abgerufen. Neue Meldungen werden gesammelt und alle 2 Stunden in **einer** Anfrage
   bewertet (bis 150 Meldungen, das große Kontextfenster macht's möglich): 8 Anfragen am Tag.
   Läufe von Hand bewerten sofort. Mit `sofort_quellen: [edgar_ipo]` auch IPO-Anträge (ca. 5 Anfragen mehr).
-- Analysen laufen gebündelt alle 6 Stunden: bis zu 12 Firmen mit **2 Anfragen** (1× Google-Suche für alle,
-  1× Analyse für alle): 8–10 Anfragen am Tag. Keine Analyse ist älter als 24 Stunden.
+- Analysen laufen gebündelt alle 6 Stunden: bis zu 12 Firmen mit **1 Anfrage** (mit eingeschaltetem Faktencheck: 2). Keine Analyse ist älter als 24 Stunden.
 - Die Bewertung läuft mit niedriger Denktiefe (`thinking: bewertung: low`), Faktencheck und Analyse mit voller.
 - Ist das Tageskontingent eines Modells leer, merkt sich die App das in `data/quota.json` und fragt das Modell
   bis zum Reset (Mitternacht pazifische Zeit, 9 Uhr deutscher Winterzeit) nicht mehr. Das Dashboard zeigt oben,
@@ -182,13 +183,14 @@ Termine in den nächsten 24 Stunden (wichtig oder Watchlist) stehen zusätzlich 
 | senate.gov | Anhörungsplan des Senats | – |
 | Congress.gov API | Ausschusssitzungen mit Zeugenlisten | `CONGRESS_API_KEY` oder `DATA_GOV_API_KEY` (kostenlos, api.data.gov) |
 | Federal Register | Kommentarfristen, Inkrafttreten, Public Inspection (BIS, USTR, FTC, DOJ, NRC, DOE, FERC) | – |
-| BLS | Release-Kalender (CPI, Arbeitsmarkt, PPI) | – (`SEC_USER_AGENT` als Kontaktangabe) |
-| FRED/ALFRED | Release-Termine (BIP, PCE, Einzelhandel …), Vorwert und Ist-Wert | `FRED_API_KEY` (kostenlos) |
+| BLS | Terminseiten für CPI, Arbeitsmarkt, PPI, bis Ende des Folgejahrs | – (`SEC_USER_AGENT` als Kontaktangabe) |
+| BEA | Termine für BIP und Konsumausgaben/PCE, bis Ende des Folgejahrs | – |
+| FRED/ALFRED | Termine für Einzelhandel (und alles, was BLS/BEA gerade nicht liefern), Vorwert und Ist-Wert | `FRED_API_KEY` (kostenlos) |
 | `kalender/makro.yaml` | Zentralbanken (Fed, EZB, BoJ), ifo, ZEW, Euroraum-Inflation – gepflegt, mit Quellenlink | – |
 | Statistikamt China (NBS) | PMI, CPI, PPI, Konjunkturdaten mit Uhrzeit; Jahreskalender, das neue Jahr automatisch, sobald veröffentlicht | – |
 | SEC (DEF 14A) | Hauptversammlungen der börsennotierten Firmen (Datum aus der Einladung) | – |
 | Google News | Vorschläge für nicht-öffentliche Befragungen (tentativ, unbestätigt) | – |
-| Börsengänge, Lock-up-Ende | Nasdaq-IPO-Kalender bzw. Zeitraum aus Meldungen; Haltefrist üblich 180 Tage (geschätzt) | – |
+| Börsengänge, Lock-up-Ende | Nasdaq-IPO-Kalender (Ersatz: Yahoo) bzw. Zeitraum aus Meldungen; Haltefrist üblich 180 Tage (geschätzt) | – |
 | `kalender/manuell.yaml` | eigene Termine (Vorrang vor allen Quellen), Konferenzen (GTC, CES, Computex, SEMICON West), DFARS-Stichtag | – |
 | Congress.gov (Gesetze) | Gesetzesvorhaben mit Profil-Bezug: letzter Schritt (Überweisung, Abstimmung, Gesetz) | `DATA_GOV_API_KEY` |
 | EU-Parlament (Open Data) | Plenartagungen (Folgejahr automatisch, sobald veröffentlicht) | – |

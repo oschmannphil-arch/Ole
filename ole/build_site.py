@@ -83,6 +83,19 @@ def phase_firma(liste: list[dict], analyse: dict | None, reg: dict | None) -> st
     return "IPO-Pipeline" if phase == "Börse" and reg is not None else phase  # "erfolgt" ohne Beleg im Register
 
 
+def chance_basis(liste: list[dict], phase: str) -> tuple[float, str]:
+    """(Wahrscheinlichkeit, Sicherheit) für den Chancen-Wert. Eine Nebenmeldung (Kredit-Gerücht) soll ihn nicht kippen:
+    börsennotiert = 100 % (der Börsengang ist erfolgt) und die beste Sicherheit der letzten 30 Tage; sonst zählt die
+    neueste Meldung, die eine Phase ergibt (Börsengang, Finanzierung, Gründung)."""
+    neu = liste[-1]
+    if phase == "Börse":
+        ende = parse_zeit(neu.get("bewertet_am"))
+        frisch = [a for a in liste if ende and (t := parse_zeit(a.get("bewertet_am"))) and ende - t <= timedelta(days=30)] or [neu]
+        return 100, max((a.get("sicherheit") or "" for a in frisch), key=lambda s: SICHERHEIT_FAKTOR.get(s, 0))
+    basis = next((a for a in reversed(liste) if PHASEN.get(a.get("ereignis", ""))), neu)
+    return basis.get("eintrittswahrscheinlichkeit") or 0, basis.get("sicherheit") or ""
+
+
 def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | None = None) -> list[dict]:
     """Pro Firma: Chancen-Wert, Phase, Frische, Score-Entwicklung, Bestätigung durch mehrere Quellen."""
     gruppen: dict[str, list[dict]] = defaultdict(list)
@@ -101,10 +114,14 @@ def firmen_kennzahlen(bewertungen: list[dict], analysen: dict, register: dict | 
         analyse = analysen.get(key)
         urls = {a.get("url") for a in liste if a.get("url")}
         quellen = {a.get("quelle") for a in liste if a.get("quelle")}
+        phase = phase_firma(liste, analyse, (register or {}).get(key) if register is not None else None)
+        wahrscheinlich, sicher = chance_basis(liste, phase)
         out.append({
             "key": key,
-            "chancen_wert": chancen_wert(neu.get("score", 0), neu.get("eintrittswahrscheinlichkeit", 0), neu.get("sicherheit", "")),
-            "phase": phase_firma(liste, analyse, (register or {}).get(key) if register is not None else None),
+            "chancen_wert": chancen_wert(neu.get("score", 0), wahrscheinlich, sicher),
+            "wahrscheinlichkeit": wahrscheinlich,
+            "sicherheit": sicher,
+            "phase": phase,
             "staat": any(STAAT in (a.get("ereignis"), a.get("ereignis_modell")) for a in liste) or (analyse or {}).get("aktueller_stand") == STAAT,
             "erste_meldung": min(zeiten).isoformat() if zeiten else "",
             "neueste_meldung": max(zeiten).isoformat() if zeiten else "",

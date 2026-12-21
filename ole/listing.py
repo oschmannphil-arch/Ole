@@ -111,6 +111,40 @@ def parse_nasdaq_calendar(payload: dict) -> list[dict]:
     return out
 
 
+_KEIN_IPO = re.compile(r"\b(ETFs?|ETN|Trust|Funds?|SPDR|Portfolio|Acquisition|SPAC|Units?|Warrants?|Rights?)\b", re.I)
+_AKTIENART = re.compile(r"\s+(?:Class [A-Z]\b.*|Common (?:Stock|Shares?)|Ordinary Shares?|American Depositary Shares?)\s*$", re.I)
+
+
+def _yahoo_ipo(now: datetime) -> list[dict]:
+    """Zeilen des Yahoo-IPO-Kalenders der nächsten 60 Tage (höchstens 300)."""
+    import yfinance as yf
+
+    cal, out = yf.Calendars(start=now, end=now + timedelta(days=60)), []
+    for offset in (0, 100, 200):
+        df = cal.get_ipo_info_calendar(limit=100, offset=offset)
+        out += df.reset_index().to_dict("records")
+        if len(df) < 100:
+            break
+    return out
+
+
+def parse_yahoo_ipo(records: list[dict], sec_index: dict, now: datetime) -> list[dict]:
+    """Nur künftige Börsengänge. Yahoo führt auch ETFs, Mäntel (SPACs) und Firmen, die bloß die Börse wechseln: alle raus.
+    Vergangene Einträge bleiben bei Yahoo auf "Expected" stehen und belegen keinen erfolgten Börsengang."""
+    listed = {r["ticker"] for r in sec_index.values() if r.get("boerse")}
+    out = []
+    for r in records:
+        name, ticker = str(r.get("Company") or "").strip(), str(r.get("Symbol") or "").strip().upper()
+        datum = str(r.get("Date") or "")[:10]
+        if str(r.get("Action")) != "Expected" or not name or _KEIN_IPO.search(name) or ticker in listed \
+                or not re.fullmatch(r"\d{4}-\d\d-\d\d", datum) or datum < now.strftime("%Y-%m-%d"):
+            continue
+        name = _AKTIENART.sub("", name)
+        out.append({"name": name, "key": canonical_key(name), "ticker": ticker, "status": "bevorstehend", "datum": datum, "preis": "",
+                    "boerse": str(r["Exchange"]) if isinstance(r.get("Exchange"), str) else "", "kalender": "Yahoo"})
+    return out
+
+
 def fetch_listings(cfg: dict, now: datetime) -> dict:
     """{"sec": {"ok", "fehler", "index"}, "nasdaq": {"ok", "fehler", "zeilen"}} – nie eine Ausnahme."""
     lcfg = cfg.get("listen") or {}
@@ -143,6 +177,12 @@ def fetch_listings(cfg: dict, now: datetime) -> dict:
                     break  # Server nicht erreichbar: nicht noch zweimal 30 Sekunden warten
         rows = list({(r["key"], r["status"], r["datum"]): r for r in rows}.values())
         out["nasdaq"] = {"ok": bool(rows) or not errors, "fehler": "; ".join(errors)[:200], "zeilen": rows}
+        if errors and not rows and lcfg.get("yahoo_ipo_kalender", True):
+            try:
+                rows = parse_yahoo_ipo(_yahoo_ipo(now), out["sec"]["index"], now)
+                out["nasdaq"] = {"ok": True, "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)", "zeilen": rows}
+            except Exception as exc:  # noqa: BLE001 – dann bleibt der Nasdaq-Fehler stehen
+                out["nasdaq"]["fehler"] = f"{out['nasdaq']['fehler']}; Yahoo: {str(exc)[:60]}"
     return out
 
 
@@ -170,6 +210,7 @@ def headline_says_listed(title: str) -> bool:
 
 # ---------- Nasdaq-IPO-Kalender als Quelle für neue Kandidaten ----------
 
+IPO_URL = {"Nasdaq": "https://www.nasdaq.com/market-activity/ipos", "Yahoo": "https://finance.yahoo.com/calendar/ipo"}
 STATUS_TEXT = {"bevorstehend": "IPO angesetzt", "beantragt": "IPO beantragt", "erfolgt": "Börsengang erfolgt (zu Kurs festgelegt)"}
 
 
@@ -187,9 +228,9 @@ def calendar_items(listings: dict, keywords: list[str], now: datetime) -> list[I
                                         f"Termin {r['datum']}" if r["datum"] else "") if x)
         items.append(Item(
             id=make_id("nasdaq_ipo", f"{r['key']}|{r['status']}|{r['datum']}"), source="nasdaq_ipo",
-            title=f"IPO-Kalender (Nasdaq): {r['name']} – {STATUS_TEXT[r['status']]}",
-            text=f"Der Nasdaq-IPO-Kalender führt {r['name']} mit Status \"{STATUS_TEXT[r['status']]}\". {details}.",
-            url="https://www.nasdaq.com/market-activity/ipos", published=(r["datum"] + "T00:00:00+00:00") if r["datum"] else now.isoformat(timespec="seconds")))
+            title=f"IPO-Kalender ({r.get('kalender', 'Nasdaq')}): {r['name']} – {STATUS_TEXT[r['status']]}",
+            text=f"Der {r.get('kalender', 'Nasdaq')}-IPO-Kalender führt {r['name']} mit Status \"{STATUS_TEXT[r['status']]}\". {details}.",
+            url=IPO_URL[r.get("kalender", "Nasdaq")], published=(r["datum"] + "T00:00:00+00:00") if r["datum"] else now.isoformat(timespec="seconds")))
     return items
 
 

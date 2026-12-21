@@ -125,3 +125,16 @@ def test_phase_falls_back_to_last_phase_event_and_staat_flag():
     only = [dict(base, ereignis="Sonstiges", bewertet_am="2026-12-10T00:00:00+00:00")]
     out = bs.firmen_kennzahlen(only, {}, {"x": {"boersennotiert": False}})[0]
     assert out["phase"] == "" and not out["staat"]                # ohne Phase: eigene Liste im Dashboard
+
+
+def test_side_news_does_not_sink_the_chance_value():
+    base = {"firma": "Anthropic", "firma_key": "a", "score": 82, "url": "u", "quelle": "q"}
+    rows = [dict(base, ereignis="Börsengang erfolgt", eintrittswahrscheinlichkeit=100, sicherheit="hoch", bewertet_am="2026-12-16T00:00:00+00:00"),
+            dict(base, ereignis="Finanzierungsrunde", eintrittswahrscheinlichkeit=45, sicherheit="niedrig", bewertet_am="2026-12-17T00:00:00+00:00")]
+    out = bs.firmen_kennzahlen(rows, {}, {"a": {"boersennotiert": True}})[0]
+    assert (out["chancen_wert"], out["wahrscheinlichkeit"], out["sicherheit"]) == (82, 100, "hoch")
+    rows[0]["bewertet_am"] = "2026-10-01T00:00:00+00:00"                                      # älter als 30 Tage: zählt nicht mehr
+    assert bs.firmen_kennzahlen(rows, {}, {"a": {"boersennotiert": True}})[0]["sicherheit"] == "niedrig"
+    rows = [dict(base, ereignis="Finanzierungsrunde", eintrittswahrscheinlichkeit=60, sicherheit="hoch", bewertet_am="2026-12-10T00:00:00+00:00"),
+            dict(base, ereignis="Sonstiges", eintrittswahrscheinlichkeit=10, sicherheit="niedrig", bewertet_am="2026-12-17T00:00:00+00:00")]
+    assert bs.firmen_kennzahlen(rows, {}, {"a": {"boersennotiert": False}})[0]["chancen_wert"] == 49

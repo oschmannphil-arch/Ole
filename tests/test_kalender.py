@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from types import SimpleNamespace
 
+import pytest
 import yaml
 
 from ole import kalender, kalender_quellen as kq, profile
@@ -79,11 +80,40 @@ def test_congress_without_key_is_inactive():
         assert "API-Key" in str(exc)
 
 
-def test_bls_ics_eastern_time_to_utc():
-    evs = kq.parse_bls_ics((FIX / "bls.ics").read_text(), KCFG["makro"], "2026-12-01")
-    cpi = [e for e in evs if e["extra"]["makro_key"] == "cpi"]
-    assert cpi and cpi[0]["start"] == "2026-12-10T13:30:00Z"                   # 8:30 ET
-    assert all(e["category"] == "macro" and e["jurisdiction"] == "US" for e in evs)
+def test_bls_page_covers_next_year_and_converts_eastern_time():
+    spec = next(m for m in KCFG["makro"] if m["key"] == "cpi")
+    evs = kq.parse_bls_page((FIX / "bls_cpi.htm").read_text(), spec, "2026-12-21")
+    assert len(evs) == 12 and evs[0]["start"] == "2027-01-13T13:30:00Z"          # 8:30 ET, Winterzeit
+    assert next(e for e in evs if e["start"].startswith("2027-07"))["start"] == "2027-07-14T12:30:00Z"  # Sommerzeit
+
+
+class _Resp:
+    def __init__(self, text="", data=None):
+        self.text, self._data, self.status_code, self.headers = text, data, 200, {}
+
+    def json(self):
+        return self._data
+
+    def raise_for_status(self):
+        pass
+
+
+def test_bls_without_dates_is_an_error_not_silence():
+    with pytest.raises(RuntimeError, match="keine Termine"):
+        kq.fetch_bls(KCFG, NOW, "ua", {}, get=lambda *a, **k: _Resp("<html>Access Denied</html>"), sleep=lambda s: None)
+
+
+def test_bea_dates_and_moved_release_is_marked():
+    payload = json.loads((FIX / "bea_release_dates.json").read_text())
+    evs = kq.parse_bea(payload, KCFG["makro"], "2026-12-21")
+    assert {e["extra"]["makro_key"] for e in evs} == {"gdp", "pce"} and len(evs) == 26
+    assert evs[0]["start"] == "2026-12-23T13:30:00Z" and evs[0]["status"] == "confirmed"
+    spec = next(m for m in KCFG["makro"] if m["key"] == "gdp")
+    moved = kq.macro_event("bea", spec, "2027-01-20T13:30:00Z", "")
+    same = next(e for e in evs if e["start"].startswith("2027-01-28") and e["extra"]["makro_key"] == "gdp")
+    later = kq.macro_event("bea", spec, "2028-02-01T13:30:00Z", "")               # hinter dem Ende der Liste: keine Aussage
+    kq.mark_moved({"a": moved, "b": same, "c": later}, evs, "bea", "2026-12-21")
+    assert (moved["status"], same["status"], later["status"]) == ("postponed", "confirmed", "confirmed")
 
 
 def test_federal_register_deadlines_skip_paperwork():
@@ -92,6 +122,24 @@ def test_federal_register_deadlines_skip_paperwork():
     q = [e for e in evs if "Quantum and Semiconductor" in e["title"]]
     assert q and q[0]["subtype"] == "comment_deadline" and q[0]["start"] == "2027-02-16"
     assert "Industry and Security Bureau" in q[0]["body"]
+
+
+def test_fred_asks_per_release_and_skips_what_official_sources_cover():
+    calls = []
+
+    def get(url, params, headers):
+        calls.append((url.rsplit("/fred/", 1)[1], params))
+        if url.endswith("/releases"):
+            return _Resp(data={"releases": [{"id": 9, "name": "Advance Monthly Sales for Retail and Food Services"},
+                                            {"id": 10, "name": "Consumer Price Index"}]})
+        if url.endswith("release/dates"):
+            return _Resp(data={"release_dates": [{"release_id": 9, "date": "2027-01-15"}, {"release_id": 9, "date": "2026-11-17"}]})
+        return _Resp(data={"observations": []})
+
+    cpi = kq.macro_event("bls", next(m for m in KCFG["makro"] if m["key"] == "cpi"), "2027-01-13T13:30:00Z", "")
+    evs = kq.fetch_fred(KCFG, NOW, "k", {"x": cpi}, get=get, sleep=lambda s: None)
+    assert [(e["start"], e["extra"]["makro_key"]) for e in evs] == [("2027-01-15", "retail")]
+    assert [p["release_id"] for u, p in calls if u == "release/dates"] == [9]
 
 
 def test_fred_dates_and_values():
@@ -134,7 +182,33 @@ def test_news_suggestion_needs_hearing_word_name_and_date():
              Item("3", "google_news", "Nvidia shares rise", "", "u3", "2027-01-05T10:00:00+00:00")]
     evs = kq.news_suggestions(items, p, {})
     assert {e["start"] for e in evs} == {"2027-01-14"} and all(e["vorschlag"] and e["status"] == "tentative" for e in evs)
-    assert kq.find_date("hearing on Dec. 3", "2026-12-20T00:00:00Z") == "2027-12-03"   # ohne Jahr: nächstes passendes
+    assert kq.find_date("hearing on January 5", "2026-12-20T00:00:00Z") == "2027-01-05"  # ohne Jahr: nächstes passendes
+    assert kq.find_date("Huang to testify Dec. 3", "2026-12-16T00:00:00Z") == ""         # Rückblick, kein Termin 2027
+    assert kq.find_date("trial on December 3, 2027", "2026-12-16T00:00:00Z") == "2027-12-03"
+
+
+def test_same_story_from_many_outlets_becomes_one_event():
+    def ev(day, title, body="MOEA (Taiwan)"):
+        return kalender.event("politik_news", title, day, category="policy", body=body, status="done", source_url=title, key=title)
+    old = [ev("2026-12-17", "Taiwan Studies New Export Controls for Advanced Chips and Other Goods"),
+           ev("2026-12-19", "Taiwan To Probe Local Firms Blacklisted By US Over AI Chip Diversion"),
+           ev("2026-12-19", "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling")]
+    events = {e["id"]: e for e in old}
+    new = [ev("2026-12-21", "Taiwan will probe firms blacklisted by U.S. for AI chip smuggling"),
+           ev("2026-12-21", "Taiwan approves subsidies for semiconductor packaging plants"),
+           ev("2026-12-21", "Taiwan To Probe Local Firms Blacklisted By US Over AI Chip Diversion", "MOFCOM")]
+    out = kq.merge_stories(events, new)
+    assert len(events) == 2 and {e["title"][:15] for e in out} == {"Taiwan approves", "Taiwan To Probe"}  # andere Geschichte, andere Behörde
+    assert len(next(e for e in events.values() if "Probe" in e["title"])["sources"]) == 3
+
+
+def test_committee_name_is_not_a_topic():
+    body = "House Committee on the Judiciary – Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
+    def hearing(title):
+        return kalender.event("house", title, "2026-12-01", category="hearing", body=body, description=body.split(" – ")[1] + " · Meeting Date: x")
+    p = dict(nvda_profiles()["NVDA"], stichwoerter=[{"wort": "artificial intelligence", "sektor": "KI"}])
+    assert profile.score(hearing("Renewal of USPTO Fee Setting Authority"), p, CFG)[0] == 0
+    assert profile.score(hearing("The Current State of Artificial Intelligence Policy"), p, CFG)[0] > 0
 
 
 # ---------- Zusammenführen ----------
@@ -417,7 +491,7 @@ def test_failed_source_retries_next_run_and_user_agent_is_cleaned():
     fetchers = kq.default_fetchers(CFG, {"SEC_USER_AGENT": "Ole-Monitor \n x@example.com"}, SimpleNamespace(agenda={}, companies={}), {})
     import ole.kalender_quellen as m
     orig = m.fetch_bls
-    m.fetch_bls = lambda cfg, now, ua, **k: seen.setdefault("ua", ua) and []
+    m.fetch_bls = lambda cfg, now, ua, ev, **k: seen.setdefault("ua", ua) and []
     try:
         fetchers["bls"][1](NOW, {}, {})
     finally:

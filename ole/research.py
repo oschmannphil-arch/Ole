@@ -69,7 +69,9 @@ def select_companies(assessments: list[dict], analyses: dict, acfg: dict, now: d
     return due[: acfg["max_per_run"]]
 
 
-def own_ticker(rows: list[dict], old_analysis: dict | None = None, registered: str = "") -> str | None:
+def own_ticker(rows: list[dict], old_analysis: dict | None = None, registered: str = "", proven: bool = False) -> str | None:
+    if proven and valid_ticker(registered):  # gegen die SEC-Liste geprüft: geht dem Kürzel der KI vor
+        return registered
     for r in reversed(rows):
         if valid_ticker(r.get("boersenkuerzel", "")):
             return r["boersenkuerzel"]
@@ -100,7 +102,7 @@ def listing_fact(entry: dict | None) -> dict | None:
     ipo = (entry or {}).get("ipo") or {}
     if ipo.get("status") != "erfolgt":
         return None
-    quelle = {"sec_tickerliste": "SEC company_tickers.json", "nasdaq_ipo_kalender": "Nasdaq-IPO-Kalender",
+    quelle = {"sec_tickerliste": "SEC company_tickers.json", "nasdaq_ipo_kalender": "Nasdaq-IPO-Kalender", "yahoo_ipo_kalender": "Yahoo-IPO-Kalender",
               "schlagzeile": "Schlagzeile"}.get(ipo.get("quelle", ""), ipo.get("quelle", ""))
     fact = {"ticker": (entry or {}).get("boersenkuerzel") or ipo.get("ticker", ""), "quelle": quelle}
     for k in ("boerse", "datum", "beleg"):
@@ -192,8 +194,9 @@ def run_research(cfg: dict, store, analyzer, cache: PriceCache | None = None,
             break
         if paused.get(key, "") > now.isoformat():
             continue
-        own = own_ticker(rows, store.analyses.get(key), ((getattr(store, "companies", None) or {}).get("firmen", {})
-                                                         .get(key) or {}).get("boersenkuerzel", ""))
+        reg = (getattr(store, "companies", None) or {}).get("firmen", {}).get(key) or {}
+        own = own_ticker(rows, store.analyses.get(key), reg.get("boersenkuerzel", ""),
+                         bool(reg.get("ticker_belegt")) or (reg.get("ipo") or {}).get("quelle") == "liste_ausland")
         try:
             report = market_report(own, peers_for(rows, own, cfg), cache, acfg.get("benchmark", "QQQ"))
         except Exception as exc:  # noqa: BLE001 – seltsame Kursdaten dürfen nicht alle Analysen verhindern

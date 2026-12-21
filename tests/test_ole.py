@@ -9,6 +9,8 @@ from ole.store import Store
 
 FIX = Path(__file__).parent / "fixtures"
 CFG = main.load_config()
+# In config.yaml ist die Websuche aus (kostenlos); der Weg mit Websuche bleibt getestet.
+MIT_SUCHE = dict(CFG, gemini=dict(CFG["gemini"], web_search=True), claude=dict(CFG["claude"], web_search=True))
 
 
 # ---------- Quellen ----------
@@ -391,7 +393,7 @@ def test_analyze_companies_two_requests_for_many_firms():
             for f in reversed(firmen)]}))
 
     models = SimpleNamespace(generate_content=gen, list=lambda: [])
-    an = analyze.GeminiAnalyzer("k", ["m"], CFG, client=SimpleNamespace(models=models), sleep=lambda s: None)
+    an = analyze.GeminiAnalyzer("k", ["m"], MIT_SUCHE, client=SimpleNamespace(models=models), sleep=lambda s: None)
     out = an.analyze_companies([{"firma": {"firma": "A"}}, {"firma": {"firma": "B"}}])
     assert calls == ["suche", "analyse"]
     assert [o["fazit"] for o in out] == ["- A neu", "- B neu"] and out[1]["faktencheck"] == "- B neu"
@@ -452,7 +454,7 @@ def test_search_quota_pauses_search_but_analysis_continues():
             "mustervergleich": "", "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [],
             "risiken": [], "beobachten": []}]}))
 
-    an = analyze.GeminiAnalyzer("k", ["m"], CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
+    an = analyze.GeminiAnalyzer("k", ["m"], MIT_SUCHE, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
                                 quota=qmod.QuotaBook({}), sleep=lambda s: None)
     out = an.analyze_companies([{"firma": {"firma": "A"}}])
     assert calls == ["suche", "analyse"] and out[0]["fazit"] == "f"
@@ -478,7 +480,7 @@ def test_model_day_quota_during_search_switches_model_not_search():
             "mustervergleich": "", "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [],
             "risiken": [], "beobachten": []}]}))
 
-    an = analyze.GeminiAnalyzer("k", ["m1", "m2"], CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
+    an = analyze.GeminiAnalyzer("k", ["m1", "m2"], MIT_SUCHE, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
                                 quota=qmod.QuotaBook({}), sleep=lambda s: None)
     out = an.analyze_companies([{"firma": {"firma": "A"}}])
     assert calls == [("m1", "suche"), ("m2", "suche"), ("m2", "analyse")]
@@ -524,3 +526,18 @@ def test_analysis_window_is_caught_up_after_overload(tmp_path):
     main.run(CFG, Store(tmp_path), an, results=_results(3), sleep=lambda s: None, research=research,
              now=datetime(2026, 12, 15, 12, 29, tzinfo=timezone.utc))  # Analyse-Fenster, Bewertung scheitert
     assert calls == [] and an.quota.catch_up("analyse")  # übersprungen, aber zum Nachholen vorgemerkt
+
+
+def test_default_config_never_calls_the_web_search():
+    """Kostenlos: keine Suchanfrage, die Analyse läuft trotzdem."""
+    calls = []
+
+    def gen(model, contents, config):
+        calls.append(bool(config.tools))
+        return SimpleNamespace(text=json.dumps({"analysen": [{"id": "1", "urteil": "neutral", "fazit": "f", "kursanalyse": "",
+            "mustervergleich": "", "nachrichtenlage": "", "aktueller_stand": "", "boersenkuerzel": "", "chancen": [],
+            "risiken": [], "beobachten": []}]}))
+    an = analyze.GeminiAnalyzer("k", ["m"], CFG, client=SimpleNamespace(models=SimpleNamespace(generate_content=gen, list=lambda: [])),
+                                sleep=lambda s: None)
+    out = an.analyze_companies([{"firma": {"firma": "A"}}])
+    assert calls == [False] and out[0]["fazit"] == "f" and out[0]["websuche_fehler"] == "Websuche ausgeschaltet"
