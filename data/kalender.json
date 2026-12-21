@@ -1,20 +1,20 @@
 {
  "yahoo_stand": {
-  "AMD": "2026-12-20T13:29:43+00:00",
-  "ANT": "2026-12-20T13:29:43+00:00",
-  "CRWV": "2026-12-20T13:29:43+00:00",
-  "FRVO": "2026-12-20T13:29:43+00:00",
-  "GFS": "2026-12-20T13:29:43+00:00",
-  "INTC": "2026-12-20T13:29:43+00:00",
-  "LAES": "2026-12-20T13:29:43+00:00",
-  "LIS": "2026-12-20T13:29:43+00:00",
-  "LPTH": "2026-12-20T13:29:43+00:00",
-  "NVDA": "2026-12-20T13:29:43+00:00",
-  "ORCL": "2026-12-20T13:29:43+00:00",
-  "SMCI": "2026-12-20T13:29:43+00:00",
-  "SMR": "2026-12-20T13:29:43+00:00",
-  "TSM": "2026-12-20T13:29:43+00:00",
-  "USAR": "2026-12-20T13:29:43+00:00",
+  "AMD": "2026-12-21T13:29:58+00:00",
+  "ANT": "2026-12-21T13:29:58+00:00",
+  "CRWV": "2026-12-21T13:29:58+00:00",
+  "FRVO": "2026-12-21T13:29:58+00:00",
+  "GFS": "2026-12-21T13:29:58+00:00",
+  "INTC": "2026-12-21T13:29:58+00:00",
+  "LAES": "2026-12-21T13:29:58+00:00",
+  "LIS": "2026-12-21T13:29:58+00:00",
+  "LPTH": "2026-12-21T13:29:58+00:00",
+  "NVDA": "2026-12-21T13:29:58+00:00",
+  "ORCL": "2026-12-21T13:29:58+00:00",
+  "SMCI": "2026-12-21T13:29:58+00:00",
+  "SMR": "2026-12-21T13:29:58+00:00",
+  "TSM": "2026-12-21T13:29:58+00:00",
+  "USAR": "2026-12-21T13:29:58+00:00",
   "UUUU": "2026-12-20T14:29:42+00:00",
   "XE": "2026-12-20T14:29:42+00:00",
   "NSCL": "2026-12-18T13:29:34+00:00",
@@ -84,7 +84,7 @@
   "QNT": "2026-12-21T02:29:33+00:00",
   "QSPC": "2026-12-21T11:29:35+00:00"
  },
- "aktualisiert": "2026-12-21T12:29:42+00:00",
+ "aktualisiert": "2026-12-21T13:29:58+00:00",
  "events": [
   {
    "id": "401cf8b25be2",
@@ -305,14 +305,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
-     "berechnet": true
-    },
-    {
      "ticker": "ORCL",
      "firma_key": "oracle",
      "name": "Oracle",
@@ -341,7 +333,7 @@
     "umsatz_ist": 96221000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -628,14 +620,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Gremium House Energy & Commerce",
-     "berechnet": true
-    },
-    {
      "ticker": "XE",
      "firma_key": "x energy",
      "name": "X-Energy",
@@ -841,6 +825,14 @@
      "name": "Neuralwatt",
      "score": 35,
      "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 35,
+     "relevance_reason": "LIST – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -1411,7 +1403,7 @@
     "umsatz_ist": 21162352.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1466,7 +1458,7 @@
     "umsatz_ist": 19345000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1753,14 +1745,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Gremium House Energy & Commerce",
-     "berechnet": true
-    },
-    {
      "ticker": "XE",
      "firma_key": "x energy",
      "name": "X-Energy",
@@ -1966,6 +1950,14 @@
      "name": "Neuralwatt",
      "score": 35,
      "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 35,
+     "relevance_reason": "LIST – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -3153,14 +3145,6 @@
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -3183,7 +3167,7 @@
     "umsatz_ist": 1494243284000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4290,7 +4274,7 @@
     "umsatz_ist": 16513000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4821,7 +4805,7 @@
     "umsatz_ist": 13377000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4876,7 +4860,7 @@
     "umsatz_ist": 19945832000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4932,14 +4916,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
      "berechnet": true
     },
     {
@@ -5148,14 +5124,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
-     "berechnet": true
-    },
-    {
      "ticker": "NVDA",
      "firma_key": "nvidia",
      "name": "NVIDIA",
@@ -5184,7 +5152,7 @@
     "umsatz_ist": 1899000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5527,6 +5495,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -5591,14 +5567,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Energie: SMR (SMR)",
-     "berechnet": true
-    },
-    {
      "ticker": "USAR",
      "firma_key": "usa rare earth",
      "name": "USA Rare Earth",
@@ -5643,7 +5611,7 @@
     "umsatz_ist": 281000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5828,6 +5796,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -5881,14 +5857,6 @@
      "name": "Fervo Energy",
      "score": 30,
      "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
      "berechnet": true
     },
     {
@@ -6090,6 +6058,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -6143,14 +6119,6 @@
      "name": "Fervo Energy",
      "score": 30,
      "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: CEG (CEG)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Energie: CEG (CEG)",
      "berechnet": true
     },
     {
@@ -6269,7 +6237,7 @@
     "umsatz_ist": 116000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6490,7 +6458,7 @@
     "umsatz_ist": 3002000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6557,6 +6525,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -6618,14 +6594,6 @@
      "name": "Fervo Energy",
      "score": 30,
      "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: VST (VST)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -6713,14 +6681,6 @@
      "name": "Fervo Energy",
      "score": 58,
      "relevance_reason": "FRVO – Branchenbegriff: Transmission · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -6946,6 +6906,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Transmission (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Transmission (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -7045,14 +7013,6 @@
      "name": "Fervo Energy",
      "score": 50,
      "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -7277,6 +7237,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -7557,7 +7525,7 @@
     "umsatz_ist": 3661000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7612,7 +7580,7 @@
     "umsatz_ist": 20762654.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7926,14 +7894,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
-    {
      "ticker": "SMR",
      "firma_key": "nuscale power",
      "name": "NuScale Power",
@@ -8155,6 +8115,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -9101,14 +9069,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
-     "berechnet": true
-    },
-    {
      "ticker": "ORCL",
      "firma_key": "oracle",
      "name": "Oracle",
@@ -9137,7 +9097,7 @@
     "umsatz_ist": 115844000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9169,14 +9129,6 @@
      "name": "Fervo Energy",
      "score": 50,
      "relevance_reason": "FRVO – Branchenbegriff: Grid (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Grid (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -9401,6 +9353,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -10128,6 +10088,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIST – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -10189,14 +10157,6 @@
      "name": "Fervo Energy",
      "score": 30,
      "relevance_reason": "FRVO – Vergleichsfirma im Sektor Energie: NNE (NNE)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Energie: NNE (NNE)",
      "berechnet": true
     },
     {
@@ -10398,7 +10358,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11173,7 +11133,7 @@
     "ticker": "NVDA"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11382,7 +11342,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11818,14 +11778,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Grid (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
-    {
      "ticker": "USAR",
      "firma_key": "usa rare earth",
      "name": "USA Rare Earth",
@@ -12048,6 +12000,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -12218,7 +12178,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12308,14 +12268,6 @@
      "name": "Fervo Energy",
      "score": 50,
      "relevance_reason": "FRVO – Branchenbegriff: nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -12541,6 +12493,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: nuclear (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: nuclear (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -12630,14 +12590,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     }
    ],
@@ -13558,14 +13510,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Grid (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
-    {
      "ticker": "USAR",
      "firma_key": "usa rare earth",
      "name": "USA Rare Earth",
@@ -13787,6 +13731,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -14548,7 +14500,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14686,14 +14638,6 @@
    "body": "MOFCOM (China, Handelsministerium)",
    "actors": [],
    "affected": [
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 81,
-     "relevance_reason": "LIS – direkt genannt: list · Branchenbegriff: export control (Sektor Halbleiter)",
-     "berechnet": true
-    },
     {
      "ticker": "NVDA",
      "firma_key": "nvidia",
@@ -14925,6 +14869,14 @@
      "score": 32,
      "relevance_reason": "RayNeo – Branchenbegriff: export control (Sektor KI)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "momentive",
+     "name": "Momentive",
+     "score": 32,
+     "relevance_reason": "Momentive – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -14995,7 +14947,7 @@
     "umsatz_ist": 22089000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15239,7 +15191,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -15565,14 +15517,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
-    {
      "ticker": "SMR",
      "firma_key": "nuscale power",
      "name": "NuScale Power",
@@ -15794,6 +15738,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -16585,7 +16537,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -16685,7 +16637,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -16733,7 +16685,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -16839,7 +16791,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 58,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Reactor (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -17006,14 +16958,6 @@
      "name": "Fervo Energy",
      "score": 58,
      "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Branchenbegriff: Transmission · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 40,
-     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -17453,7 +17397,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-20T13:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -18029,11 +17973,291 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-20T13:29:43Z",
    "aenderungen": [],
    "keys": [
     "politik|moea taiwan|2026-12-19|taiwan investigate u s blacklisted firms over alleged ai chi"
+   ]
+  },
+  {
+   "id": "1d2c5def425e",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-19|taiwan investigate firms after us adds 12 taiwanese entities export control list",
+   "key": "politik|moea taiwan|2026-12-19|taiwan investigate firms after us adds 12 taiwanese entities",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan to investigate firms after US adds 12 Taiwanese entities to export control list",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-19",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: export control · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: export control · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 58,
+     "relevance_reason": "TSM – Branchenbegriff: export control · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: export control · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: export control · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 40,
+     "relevance_reason": "LAES – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 40,
+     "relevance_reason": "LPTH – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 40,
+     "relevance_reason": "ORCL – Branchenbegriff: export control",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "atomcrest",
+     "name": "AtomCrest",
+     "score": 32,
+     "relevance_reason": "AtomCrest – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: export control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "momentive",
+     "name": "Momentive",
+     "score": 32,
+     "relevance_reason": "Momentive – Branchenbegriff: export control (Sektor Halbleiter)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREg4Mm8tX185ekxoQmhYUHFMTXY3R19aVjJHaHV5T01nMEFpQTF6dE9XZkw0QWdSai1NUHVZd1VjcTFVeWphZEpVTG5wMFZ5V3pSakxHNGFKdnVZamh4cTJraHg0XzM1STN2RjNLTVFxeXRQYlpRQXZ1WDM0Z21LdTExY3FPdjhPZHZpTkpzM0pMNWFZYVJCaDRjamY5a2o2UTd1N2hLeE5DTWp6UnJRNEZRTmpiLThnU25NVkk5M01nWlp6c0dKY2w0ZVVMVm5lbGJn?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOREg4Mm8tX185ekxoQmhYUHFMTXY3R19aVjJHaHV5T01nMEFpQTF6dE9XZkw0QWdSai1NUHVZd1VjcTFVeWphZEpVTG5wMFZ5V3pSakxHNGFKdnVZamh4cTJraHg0XzM1STN2RjNLTVFxeXRQYlpRQXZ1WDM0Z21LdTExY3FPdjhPZHZpTkpzM0pMNWFZYVJCaDRjamY5a2o2UTd1N2hLeE5DTWp6UnJRNEZRTmpiLThnU25NVkk5M01nWlp6c0dKY2w0ZVVMVm5lbGJn?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-21T13:29:58Z",
+   "last_changed": "2026-12-21T13:29:58Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-19|taiwan investigate firms after us adds 12 taiwanese entities"
    ]
   },
   {
@@ -18054,16 +18278,7 @@
    "jurisdiction": "TW",
    "body": "MOEA (Taiwan)",
    "actors": [],
-   "affected": [
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 81,
-     "relevance_reason": "LIS – direkt genannt: List",
-     "berechnet": true
-    }
-   ],
+   "affected": [],
    "importance": 2,
    "source": "politik_news",
    "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSbUlwdGI3eVFEU29KczJXVkEtZXZYdG53TVF3RExEZWtncFhZQVlmMVIteHFTdWVSaXF2RUhBejAxQ2wzN0xRbE1zNUtQeklQU05XbnlTQUlUeTEyZTc3RWZMeFdCOTlHZ19BOVJXX1A?oc=5",
@@ -18173,7 +18388,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -18335,6 +18550,566 @@
    ]
   },
   {
+   "id": "52bfdd443993",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-20|taiwan investigates firms blacklisted by us ai chip diversion china",
+   "key": "politik|moea taiwan|2026-12-20|taiwan investigates firms blacklisted by us ai chip diversio",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan Investigates Firms Blacklisted by US for AI Chip Diversion to China",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-20",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: AI Chip · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: AI Chip · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: AI Chip · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 50,
+     "relevance_reason": "TSM – Branchenbegriff: AI Chip (Sektor KI) · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: AI Chip",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 40,
+     "relevance_reason": "SMCI – Branchenbegriff: AI Chip (Sektor KI) · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "langchain",
+     "name": "LangChain",
+     "score": 32,
+     "relevance_reason": "LangChain – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zutacore",
+     "name": "ZutaCore",
+     "score": 32,
+     "relevance_reason": "ZutaCore – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "ceres",
+     "name": "Ceres",
+     "score": 32,
+     "relevance_reason": "Ceres – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "hercules",
+     "name": "Hercules",
+     "score": 32,
+     "relevance_reason": "Hercules – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12bUlOWC1uNi01c19reV9RYm1tZ2NxRHk1RG1tQk10VHdQVUY2allZd0dYSWNXWFVvck0waHBMbm16YWVFWUJLQ0JEbjJLQ29EQlV6d2k3OA?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12bUlOWC1uNi01c19reV9RYm1tZ2NxRHk1RG1tQk10VHdQVUY2allZd0dYSWNXWFVvck0waHBMbm16YWVFWUJLQ0JEbjJLQ29EQlV6d2k3OA?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-21T13:29:58Z",
+   "last_changed": "2026-12-21T13:29:58Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-20|taiwan investigates firms blacklisted by us ai chip diversio"
+   ]
+  },
+  {
+   "id": "6c4b5c0ded9e",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-21|bis adds 10 taiwanese companies entity list ai chip probe",
+   "key": "politik|moea taiwan|2026-12-21|bis adds 10 taiwanese companies entity list ai chip probe",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "BIS Adds 10 Taiwanese Companies to Entity List in AI Chip Probe",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: AI Chip · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: AI Chip · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: AI Chip · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 50,
+     "relevance_reason": "TSM – Branchenbegriff: AI Chip (Sektor KI) · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: AI Chip",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 40,
+     "relevance_reason": "SMCI – Branchenbegriff: AI Chip (Sektor KI) · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "langchain",
+     "name": "LangChain",
+     "score": 32,
+     "relevance_reason": "LangChain – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zutacore",
+     "name": "ZutaCore",
+     "score": 32,
+     "relevance_reason": "ZutaCore – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "ceres",
+     "name": "Ceres",
+     "score": 32,
+     "relevance_reason": "Ceres – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "hercules",
+     "name": "Hercules",
+     "score": 32,
+     "relevance_reason": "Hercules – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUkhsZzRzMzRPeFVENGhNTDgzOEJ2eHg3LXhqSWxpSHJMOVRTdmNMai1MUUJsTHN2OUoxWUZYaS1XRHlsS244YldwMVlKVjRITHdrRzRhNzlsc0U?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUkhsZzRzMzRPeFVENGhNTDgzOEJ2eHg3LXhqSWxpSHJMOVRTdmNMai1MUUJsTHN2OUoxWUZYaS1XRHlsS244YldwMVlKVjRITHdrRzRhNzlsc0U?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-21T13:29:58Z",
+   "last_changed": "2026-12-21T13:29:58Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-21|bis adds 10 taiwanese companies entity list ai chip probe"
+   ]
+  },
+  {
    "id": "d7f8167d5925",
    "dedupe_key": "regulations_gov|federal energy regulatory commission|2026-12-21|ende kommentarfrist authorizations certain activities liquefied natural gas plants",
    "key": "fr|2026-21443|comment_deadline",
@@ -18438,7 +19213,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -18726,7 +19501,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -19102,7 +19877,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -19362,6 +20137,382 @@
    ]
   },
   {
+   "id": "50894c4fa7e3",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-21|taiwan reviews wider export controls advanced chips amid scrutiny over nvidia chip smuggling",
+   "key": "politik|moea taiwan|2026-12-21|taiwan reviews wider export controls advanced chips amid scr",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan Reviews Wider Export Controls on Advanced Chips Amid Scrutiny Over Nvidia Chip Smuggling",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 99,
+     "relevance_reason": "NVDA – direkt genannt: Nvidia · Branchenbegriff: Export Controls · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: Export Controls · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 58,
+     "relevance_reason": "TSM – Branchenbegriff: Export Controls · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: Export Controls · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: Export Controls · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: Export Controls",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: Export Controls",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzlCNWR2TERxQ0puWlBQc25XNWxtcm8yMGFGcFNSdmtVeVpJaktPc2hjSU52WDRUdklIZU01aUNLUjg1dU9tVU1icGt0cjFNWW9GNjZBY2FVY0loWHVuTTNWV041WTlzMG5NaFJDbjBRUEVhQlZPbWwtZmhrSzZnQzNPeHNzd0RtNTlIaXB3VzMwLWsxeDZNWkFyUFg0ZUp0YUx3aGFR?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSzlCNWR2TERxQ0puWlBQc25XNWxtcm8yMGFGcFNSdmtVeVpJaktPc2hjSU52WDRUdklIZU01aUNLUjg1dU9tVU1icGt0cjFNWW9GNjZBY2FVY0loWHVuTTNWV041WTlzMG5NaFJDbjBRUEVhQlZPbWwtZmhrSzZnQzNPeHNzd0RtNTlIaXB3VzMwLWsxeDZNWkFyUFg0ZUp0YUx3aGFR?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-21T13:29:58Z",
+   "last_changed": "2026-12-21T13:29:58Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-21|taiwan reviews wider export controls advanced chips amid scr"
+   ]
+  },
+  {
+   "id": "9211b4db5423",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-21|taiwan will probe firms blacklisted by u s ai chip smuggling",
+   "key": "politik|moea taiwan|2026-12-21|taiwan will probe firms blacklisted by u s ai chip smuggling",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Taiwan will probe firms blacklisted by U.S. for AI chip smuggling",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: AI chip · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: AI chip · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: AI chip · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: chip smuggling · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc arizona",
+     "name": "TSMC",
+     "score": 50,
+     "relevance_reason": "TSM – Branchenbegriff: AI chip (Sektor KI) · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: AI chip",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "langchain",
+     "name": "LangChain",
+     "score": 32,
+     "relevance_reason": "LangChain – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zutacore",
+     "name": "ZutaCore",
+     "score": 32,
+     "relevance_reason": "ZutaCore – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "ceres",
+     "name": "Ceres",
+     "score": 32,
+     "relevance_reason": "Ceres – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "hercules",
+     "name": "Hercules",
+     "score": 32,
+     "relevance_reason": "Hercules – Branchenbegriff: AI chip (Sektor KI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Z1Fac1g4STJGMlNSd3JLcUhhellFVkdoM2sxajl5TVJkRWRxSmNWZmdENzN5c25CRVJvX01rNi1aeXgxci1kOG1ZQ0JkWW42NmZjb2dUd2R1ZUFSS2pLNVVUbXJBRTJjaFdLY181eDRrclZyZDZCU29DMA?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16Z1Fac1g4STJGMlNSd3JLcUhhellFVkdoM2sxajl5TVJkRWRxSmNWZmdENzN5c25CRVJvX01rNi1aeXgxci1kOG1ZQ0JkWW42NmZjb2dUd2R1ZUFSS2pLNVVUbXJBRTJjaFdLY181eDRrclZyZDZCU29DMA?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-21T13:29:58Z",
+   "last_changed": "2026-12-21T13:29:58Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-21|taiwan will probe firms blacklisted by u s ai chip smuggling"
+   ]
+  },
+  {
    "id": "c8baa68433f1",
    "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-21|veröffentlichung im federal register combined filings",
    "key": "frpi|2026-25850",
@@ -19451,7 +20602,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 58,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -19905,14 +21056,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 40,
-     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
-    {
      "ticker": "USAR",
      "firma_key": "usa rare earth",
      "name": "USA Rare Earth",
@@ -20000,7 +21143,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 58,
-     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -20222,7 +21365,7 @@
     "ticker": "GFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20289,14 +21432,6 @@
    "body": "Industry and Security Bureau",
    "actors": [],
    "affected": [
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 79,
-     "relevance_reason": "LIS – direkt genannt: List · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
@@ -20752,6 +21887,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -20789,14 +21932,6 @@
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -21040,6 +22175,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -21077,14 +22220,6 @@
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -21140,7 +22275,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -22079,7 +23214,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -22667,7 +23802,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -23275,7 +24410,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -23323,7 +24458,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23529,7 +24664,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23845,6 +24980,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -23882,14 +25025,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -23973,7 +25108,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -24093,14 +25228,6 @@
      "name": "Fervo Energy",
      "score": 50,
      "relevance_reason": "FRVO – Branchenbegriff: grid (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 50,
-     "relevance_reason": "LIS – Branchenbegriff: grid (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -24238,6 +25365,14 @@
      "score": 32,
      "relevance_reason": "TerraWave Energy – Branchenbegriff: grid (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: grid (Sektor Energie) · zuständige Behörde: Industry and Security Bureau – Sektor KI",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -24337,7 +25472,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -24759,7 +25894,7 @@
     "ticker": "ORCL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -25173,8 +26308,8 @@
      "ticker": "LIS",
      "firma_key": "lis",
      "name": "LIS Technologies",
-     "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "score": 72,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -25461,8 +26596,8 @@
      "ticker": "LIS",
      "firma_key": "lis",
      "name": "LIS Technologies",
-     "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "score": 72,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -25812,7 +26947,7 @@
     "umsatz_konsens": 1711868195920.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26240,7 +27375,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -27045,6 +28180,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -27082,14 +28225,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -27446,7 +28581,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -27910,7 +29045,7 @@
     "umsatz_konsens": 15617278600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28069,7 +29204,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Reactor (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -28352,7 +29487,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Reactor (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -29034,6 +30169,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -29071,14 +30214,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -29209,7 +30344,7 @@
     "umsatz_konsens": 17056738549.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29262,7 +30397,7 @@
     "umsatz_konsens": 20453681600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29318,14 +30453,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
      "berechnet": true
     },
     {
@@ -29616,6 +30743,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -29757,14 +30892,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -30082,7 +31209,7 @@
     "umsatz_konsens": 2003506390.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30179,7 +31306,7 @@
     "umsatz_konsens": 25100000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30293,14 +31420,6 @@
    "body": "Commerce Department, Industry and Security Bureau",
    "actors": [],
    "affected": [
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · Branchenbegriff: Semiconductor (Sektor Halbleiter) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
@@ -30531,6 +31650,14 @@
      "name": "Runlayer",
      "score": 32,
      "relevance_reason": "Runlayer – Branchenbegriff: Export Control (Sektor KI) · zuständige Behörde: Industry and Security Bureau – Sektor KI",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: Export Control (Sektor KI) · zuständige Behörde: Industry and Security Bureau – Sektor KI",
      "berechnet": true
     }
    ],
@@ -30862,6 +31989,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -30899,14 +32034,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -31640,7 +32767,7 @@
     "umsatz_konsens": 130265250480.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31693,7 +32820,7 @@
     "umsatz_konsens": 4844696150.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31868,7 +32995,7 @@
     "umsatz_konsens": 310200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32136,8 +33263,8 @@
      "ticker": "LIS",
      "firma_key": "lis",
      "name": "LIS Technologies",
-     "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "score": 72,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -32846,6 +33973,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -32883,14 +34018,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -32984,14 +34111,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     }
    ],
@@ -33221,7 +34340,7 @@
     "ticker": "TSM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33274,7 +34393,7 @@
     "umsatz_konsens": 5272400.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33327,7 +34446,7 @@
     "umsatz_konsens": 23832221470.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33403,7 +34522,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33816,6 +34935,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -33853,14 +34980,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -34094,6 +35213,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -34235,14 +35362,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -34660,7 +35779,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34992,7 +36111,7 @@
     "umsatz_konsens": 29278000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-20T13:29:43Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35054,7 +36173,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35326,6 +36445,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -35363,14 +36490,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -35655,6 +36774,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -35692,14 +36819,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -36229,6 +37348,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -36266,14 +37393,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -36407,6 +37526,14 @@
      "name": "ParaZero Technologies",
      "score": 40,
      "relevance_reason": "PRZO – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -36551,14 +37678,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -36852,6 +37971,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -36889,14 +38016,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -37054,7 +38173,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37273,6 +38392,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -37310,14 +38437,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -37565,7 +38684,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37968,6 +39087,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -38005,14 +39132,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -38253,6 +39372,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -38290,14 +39417,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -38431,6 +39550,14 @@
      "name": "ParaZero Technologies",
      "score": 40,
      "relevance_reason": "PRZO – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -38575,14 +39702,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -39212,6 +40331,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -39249,14 +40376,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -39550,6 +40669,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -39587,14 +40714,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -39932,6 +41051,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -40073,14 +41200,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -40365,6 +41484,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -40402,14 +41529,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -40703,6 +41822,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -40740,14 +41867,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -41032,6 +42151,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -41069,14 +42196,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -41483,6 +42602,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -41520,14 +42647,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -41708,6 +42827,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -41849,14 +42976,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -42141,6 +43260,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -42178,14 +43305,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -42680,6 +43799,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -42717,14 +43844,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -43009,6 +44128,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -43046,14 +44173,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -43539,6 +44658,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -43576,14 +44703,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -43717,6 +44836,14 @@
      "name": "ParaZero Technologies",
      "score": 40,
      "relevance_reason": "PRZO – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -43861,14 +44988,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -44206,6 +45325,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -44243,14 +45370,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -44579,6 +45698,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -44616,14 +45743,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -44864,6 +45983,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -44901,14 +46028,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -45403,6 +46522,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -45440,14 +46567,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -45501,8 +46620,7 @@
      "name": "NVIDIA",
      "score": 72,
      "relevance_reason": "NVDA – direkt genannt: Nvidia · CEO Jensen Huang beteiligt",
-     "berechnet": true,
-     "zusatz": "NVDA – in Nachrichten genannt (unbestätigt)"
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -45737,6 +46855,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 32,
+     "relevance_reason": "LIST – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -45774,14 +46900,6 @@
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -46006,6 +47124,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIST",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIST – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "NANO",
      "firma_key": "forge nano",
      "name": "Forge Nano",
@@ -46147,14 +47273,6 @@
      "name": "Anthropic",
      "score": 40,
      "relevance_reason": "ANT – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 40,
-     "relevance_reason": "CRWV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -46424,7 +47542,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46472,7 +47590,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -46520,7 +47638,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46568,7 +47686,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-19T18:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -46616,7 +47734,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -46663,7 +47781,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46711,7 +47829,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46759,7 +47877,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -46815,7 +47933,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-21T13:29:58Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46854,7 +47972,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -47137,7 +48255,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -47420,7 +48538,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 72,
-     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -47678,14 +48796,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 12,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-21T13:29:58+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 32,
+   "abgerufen_am": "2026-12-21T13:29:58+00:00"
   },
   "house": {
    "ok": true,
@@ -47782,15 +48900,15 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 10,
-   "abgerufen_am": "2026-12-20T13:29:43+00:00"
+   "anzahl": 12,
+   "abgerufen_am": "2026-12-21T13:29:58+00:00"
   },
   "manuell": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-21T13:29:58+00:00"
   }
  },
  "log": [
@@ -48904,68 +50022,7 @@
      ]
     }
    ],
-   "partner": [
-    {
-     "ticker": "OKLO",
-     "name": "OKLO",
-     "rolle": "Vergleichsfirma im Sektor Energie",
-     "sektor": true
-    },
-    {
-     "ticker": "SMR",
-     "name": "SMR",
-     "rolle": "Vergleichsfirma im Sektor Energie",
-     "sektor": true
-    },
-    {
-     "ticker": "CEG",
-     "name": "CEG",
-     "rolle": "Vergleichsfirma im Sektor Energie",
-     "sektor": true
-    },
-    {
-     "ticker": "VST",
-     "name": "VST",
-     "rolle": "Vergleichsfirma im Sektor Energie",
-     "sektor": true
-    },
-    {
-     "ticker": "NNE",
-     "name": "NNE",
-     "rolle": "Vergleichsfirma im Sektor Energie",
-     "sektor": true
-    },
-    {
-     "ticker": "TSM",
-     "name": "TSM",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "NVDA",
-     "name": "NVDA",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "AVGO",
-     "name": "AVGO",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "ARM",
-     "name": "ARM",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "GFS",
-     "name": "GFS",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    }
-   ],
+   "partner": [],
    "personen": [
     {
      "name": "Jay Jiang Yu",
