@@ -20012,7 +20012,7 @@
   "item_id": "159c2a25cd89f076",
   "firma": "Quantinuum",
   "firma_key": "quantinuum",
-  "ereignis": "Sonstiges",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Quantencomputing"
   ],
@@ -20031,7 +20031,7 @@
   "sicherheit": "mittel",
   "begruendung": "Quantinuum ist einer der führenden Entwickler von Quantenhardware und treibt die Skalierbarkeit seiner Systeme voran.",
   "risiken": "Kommerzielle Durchbrüche im Quantencomputing lassen weiter auf sich warten und erfordern immense Investitionen.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "QNT",
   "vergleichsfirmen": [
    "IONQ",
    "QBTS",
@@ -20046,7 +20046,11 @@
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hNG9KbFBLUXh1Q1E1QXZkRzcwdURWTjFkeEVYdlBBNEc0ZFp0c05WTTNmUmN0bGlKRk1ySkhTaFp4X1p1Y2p6c0RkQmpxWktYcHRXejV1Z3IwTXQ2UGZDZzBxN2JUaHl2d2QxSDM2MVl4aDd1QkxtRU5iN3AxUQ?oc=5",
   "veroeffentlicht": "2026-12-20T04:43:00+00:00",
   "bewertet_am": "2026-12-21T02:30:52+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "Sonstiges",
+  "wahrscheinlichkeit_modell": 100,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "c7d7f5d945337b23",
@@ -20128,6 +20132,46 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRjFIS192VHEzemh4VXlpYkUwNkNQQ3JXMjFib2M2ZTJsdkUxc1h2c1NWeDVVVlRTUzRwY0NMQWhKMllwWGxjSERVazdsUUJPTktwaVFqdFZScEEyNkRqVkhrdlJTSTNyeTNDSDgyZ1RVNThQNlE?oc=5",
   "veroeffentlicht": "2026-12-21T03:30:40+00:00",
   "bewertet_am": "2026-12-21T04:30:55+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4c7011a9acc73260",
+  "firma": "IonQ",
+  "firma_key": "ionq",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "IonQ's SkyWater unit has secured a framework deal with the Pentagon, leading a rally in quantum computing stocks.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Pentagon-Rahmenvertrag stärkt die Position von IonQ im Bereich Quantencomputing erheblich und validiert die Technologie für staatliche Anwendungen.",
+  "risiken": "Hohe Bewertung und anhaltende Verluste bei der Kommerzialisierung der Quantenhardware.",
+  "boersenkuerzel": "IONQ",
+  "vergleichsfirmen": [
+   "QBTS",
+   "RGTI",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "IonQ's SkyWater Unit Lands Pentagon Framework Deal as Quantum Stocks Rally - AD HOC NEWS",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1NXTWVJV0hpbG9DR2I3Z3M2cjNVSzRlRldMTlUtWjU5RUNUZ0Q4NlZvQ3FubC1tMVl5aERxQ1ppdDUwaDVpaHVuelFHN0JtNmhiUWJia1loamtqYzd1aVcxUkowcWplQ3RfWHVFYnpuWVBDMW8wcTNaT29DcVFkdFdqTXpZTkRBVE1RcENmUjBIaWx0ajdELUZZc3hVQ0E4ZjRBd3FHeVJKNmJSM1NqdTR5NE9EVmlHXzJIcjEwWk5pWTNna2tVam9zXzFtcEljajMzc1pFaXBUWkY2QzRv?oc=5",
+  "veroeffentlicht": "2026-12-21T05:52:03+00:00",
+  "bewertet_am": "2026-12-21T06:07:02+00:00",
   "modell": "gemini-3.5-flash-lite"
  }
 ]

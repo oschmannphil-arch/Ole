@@ -9963,5 +9963,155 @@
     "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
    }
   ]
+ },
+ "ionq": {
+  "cik": 1824920,
+  "abgerufen_am": "2026-12-21T06:05:46+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: de Masi Niccolo (President and CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001193125-26-498120",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498120/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "de Masi Niccolo",
+     "rolle": "President and CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-15",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: DACIER PAUL T (CAO, CLO and Secretary) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001193125-26-498118",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498118/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "DACIER PAUL T",
+     "rolle": "CAO, CLO and Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-11",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Raymond John w (Aufsichtsrat), 2.406 Aktien für 74.995 $",
+    "acc": "0001193125-26-495029",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526495029/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Raymond John w",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 2406,
+     "verkauf_usd": 74995
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Merrill Gary (CFO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001560814-26-000022",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000156081426000022/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Merrill Gary",
+     "rolle": "CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Aktien ohne Registrierung verkauft, Wechsel in Vorstand/Aufsichtsrat, sonstiges Ereignis",
+    "acc": "0001193125-26-461016",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461016/ionq-20261110.htm",
+    "dokument": "ionq-20261110.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001193125-26-449829",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449829/ionq-20260930.htm",
+    "dokument": "ionq-20260930.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Kauf/Verkauf abgeschlossen, Geschäftszahlen, Aktien ohne Registrierung verkauft, Mitteilung an Investoren",
+    "acc": "0001193125-26-449779",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526449779/ionq-20261103.htm",
+    "dokument": "ionq-20261103.htm"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0002100119-26-001617",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000210011926001617/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-10-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001193125-26-424230",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526424230/ionq-20261014.htm",
+    "dokument": "ionq-20261014.htm"
+   },
+   {
+    "datum": "2026-10-14",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001193125-26-421074",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421074/d165327dexfilingfees.htm",
+    "dokument": "d165327dexfilingfees.htm"
+   },
+   {
+    "datum": "2026-10-14",
+    "form": "424B5",
+    "art": "kapital",
+    "titel": "Wertpapier-Angebot / Kapitalerhöhung (424B5)",
+    "acc": "0001193125-26-421072",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526421072/d162787d424b5.htm",
+    "dokument": "d162787d424b5.htm"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft, Mitteilung an Investoren",
+    "acc": "0001193125-26-419609",
+    "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526419609/ionq-20261009.htm",
+    "dokument": "ionq-20261009.htm"
+   }
+  ]
  }
 }
