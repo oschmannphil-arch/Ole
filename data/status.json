@@ -1,28 +1,26 @@
 {
- "letzter_lauf": "2026-12-21T19:29:44+00:00",
- "ende": "2026-12-21T19:31:23+00:00",
+ "letzter_lauf": "2026-12-21T20:30:03+00:00",
+ "ende": "2026-12-21T20:35:19+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 19,
- "uebersprungen": 22,
- "verarbeitet": 0,
- "offen": 19,
- "neue_bewertungen": 0,
+ "neue_meldungen": 36,
+ "uebersprungen": 18,
+ "verarbeitet": 36,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
-   "gemini-4-hydrogen": 13,
+   "gemini-4-hydrogen": 14,
    "gemini-3.5-flash-lite": 18
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-21T19:31+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -30,13 +28,15 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 142.0,
+  "analysen_veraltet": [
+   "all purpose"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [
@@ -57,25 +57,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "firmen": 39
+  "abgerufen": 20,
+  "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 7,
+  "fehler": "FI: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max ",
+  "abgerufen": 13,
   "kuerzel": 37
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 16
+  "eintraege": 17
  },
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 474,
-  "neu": 0
+  "eintraege": 475,
+  "neu": 1
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -83,7 +83,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 12,
+   "anzahl": 15,
    "fehler": ""
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 261,
+   "anzahl": 268,
    "fehler": ""
   },
   {
@@ -113,7 +113,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 39,
+   "anzahl": 38,
    "fehler": ""
   },
   {

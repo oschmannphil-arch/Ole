@@ -21237,5 +21237,128 @@
   "veroeffentlicht": "2026-12-21T18:27:57+00:00",
   "bewertet_am": "2026-12-21T18:30:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "cf31d58ec2a7948d",
+  "firma": "All Purpose",
+  "firma_key": "all purpose",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "All Purpose startet mit einer Finanzierungsrunde über 180 Millionen US-Dollar unter Führung von NEA bei einer berichteten Bewertung von einer Milliarde US-Dollar. Das Unternehmen entwickelt Teams von KI-Agenten für Unternehmen und öffentliche Einrichtungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Startfinanzierung von 180 Millionen US-Dollar bei einer Bewertung von einer Milliarde US-Dollar unter Führung eines Top-Investors wie NEA signalisiert starkes Vertrauen in das Team und das Marktpotenzial für unternehmensweite KI-Agenten. Da das Unternehmen jedoch gerade erst öffentlich auftritt, sind Umsatzkennzahlen und technologische Differenzierung noch nicht unabhängig belegt.",
+  "risiken": "Der Markt für KI-Agenten ist extrem umkämpft und die hohe Anfangsbewertung von einer Milliarde US-Dollar setzt schnelles kommerzielles Wachstum voraus.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "NOW",
+   "CRM",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.0,
+  "finanzierung_mio_usd": 180.0,
+  "quelle": "google_news",
+  "titel": "All Purpose debuts with $180 million led by NEA to build teams of AI agents for enterprises and public institutions: who is behind it, what it builds, and the reported $1 billion valuation - OpenTools",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPazctZ0lKdWlvejlZcERGTDdQdXB6eHBPTTB1anJ2ZFFkclVyTmRWTW9idlNYdld1ZFMzcmpLM3FaT2tzbVhoX3RBMWNIZjhNX3gydEx1b1ZLbTN5elFrNWlhM3piUGVhQS1hajNTVDNfMWlXTkdGOUJseGxhZ3k0Vk5LTU5uZ21NUTBkSC1xWEdIWlpxTkg5UGZB?oc=5",
+  "veroeffentlicht": "2026-12-21T19:14:42+00:00",
+  "bewertet_am": "2026-12-21T20:32:48+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b90165537d8d523f",
+  "firma": "Fort Robotics",
+  "firma_key": "fort robotics",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fort Robotics plant den Börsengang über eine Fusion mit dem SPAC Newbury Street II, wobei die Abstimmung der Aktionäre für den 11. Januar angesetzt ist.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Mit dem angesetzten Abstimmungstermin am 11. Januar befindet sich der SPAC-Börsengang von Fort Robotics in der finalen Phase. Sicherheits- und Steuerungslösungen für autonome Roboter sind ein wichtiger Baustein in der industriellen Robotik-Wertschöpfungskette.",
+  "risiken": "SPAC-Fusionen unterliegen oft hohen Rückgabequoten durch Aktionäre und anschließender Kursvolatilität nach dem Börsenstart.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "ROK",
+   "ISRG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "Q1 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11 - Quantisnow",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMVhUeVFsTXU4a1NoaWFMYlZrdXlRSjZfZ3JGalBWVTdwQ3JoSlBjbmJTZjJtamhOTWgzWW5CbExCLWgydlhHQnY0aktuU2NTSjZKZ2Q1bVA1bExKR1pFZGt2WW9KM015UHJmVWJnN0tTb000ZExVM3UySmptMGRpaFJtR0JQdDFLcUZCTTNnNmk0QkRDajZheGdkNlRXMFJmdC1R?oc=5",
+  "veroeffentlicht": "2026-12-21T17:34:49+00:00",
+  "bewertet_am": "2026-12-21T20:32:48+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "34b5260499fd1c52",
+  "firma": "Exa",
+  "firma_key": "exa",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Exa hat eine neue Finanzierungsrunde per SEC-Formular D gemeldet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Exa entwickelt spezialisierte Such-Infrastruktur für KI-Modelle und Agenten, was eine zentrale Rolle in der KI-Wertschöpfungskette einnimmt. Da das Formular D in der Meldung keine Angaben zur Höhe der Runde oder Bewertung enthält, bleibt die finanzielle Einschätzung vorsichtig.",
+  "risiken": "Starker Wettbewerb durch große Suchmaschinen- und KI-Plattformen sowie fehlende Transparenz zu den genauen Konditionen dieser Finanzierungsrunde.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "ESTC",
+   "SNOW"
+  ],
+  "aliase": [
+   "Exa Labs"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Exa Labs Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/0002024864-26-000005-index.htm",
+  "veroeffentlicht": "2026-12-21T19:42:23+00:00",
+  "bewertet_am": "2026-12-21T20:32:48+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
