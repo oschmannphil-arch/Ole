@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-21T23:30:39+00:00",
- "ende": "2026-12-21T23:32:41+00:00",
+ "letzter_lauf": "2026-12-21T23:34:20+00:00",
+ "ende": "2026-12-21T23:35:34+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
+ "neue_meldungen": 12,
  "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 10,
+ "offen": 12,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 23,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 46
  },
  "termine": {
@@ -70,10 +70,10 @@
   "eintraege": 17
  },
  "kalender": {
-  "ok": true,
-  "fehler": "",
+  "ok": false,
+  "fehler": "fred: FRED: US-Einzelhandelsumsätze: kein künftiger Termin, letzter 2026-12-16",
   "eintraege": 526,
-  "neu": 64
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -81,11 +81,11 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 6
+  "neu": 0
  },
  "mail": {
   "ok": true,
-  "faellig": true
+  "faellig": false
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -111,8 +111,8 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 240,
-   "fehler": "https://news.google.com/rss/search?q=Trump+administration+stake+company+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Trump+administration+stake+company+when%3A2d&hl=en-US&gl=US&ceid=US:en"
+   "anzahl": 278,
+   "fehler": ""
   },
   {
    "name": "startup_news",
