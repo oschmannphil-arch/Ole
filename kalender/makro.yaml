@@ -14,6 +14,20 @@ termine:
   stand: 2026-12-18
   hinweis: Zweitägige Sitzung, eingetragen ist der Entscheidungstag (2. Tag)
   daten: [2027-01-27, 2027-03-17, 2027-04-28, 2027-06-09, 2027-07-28, 2027-09-15, 2027-10-27, 2027-11-17]
+- key: retail
+  titel: US-Einzelhandelsumsätze
+  gremium: US Census Bureau
+  land: US
+  art: retail_sales
+  wichtigkeit: 2
+  einheit: "% ggü. Vormonat"
+  status: tentative   # die Seite war nicht direkt abrufbar, die Daten stammen aus Suchauszügen der Census-Seite
+  quelle: https://www.census.gov/retail/release_schedule.html
+  stand: 2026-12-21
+  uhrzeit: "08:30"
+  zeitzone: America/New_York
+  hinweis: Vorabbericht (Advance Monthly Sales) für den Vormonat
+  daten: [2027-01-15, 2027-02-17, 2027-03-16, 2027-04-16, 2027-05-14, 2027-06-16, 2027-07-16, 2027-08-16, 2027-09-16, 2027-10-15, 2027-11-16, 2027-12-15]
 - key: ezb
   titel: EZB-Zinsentscheid mit Pressekonferenz
   gremium: EZB-Rat

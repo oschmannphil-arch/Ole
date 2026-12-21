@@ -498,9 +498,9 @@ def fetch_fred(cfg: dict, now: datetime, key: str, events: dict, get=None, sleep
     def call(path, **params):
         return request(f"{FRED}/{path}", get=get, sleep=sleep, params={"api_key": key, "file_type": "json", **params}).json()
 
-    # Termine nur für Statistiken, die keine amtliche Quelle (BLS, BEA) schon liefert
+    # Termine nur für Statistiken, die weder BLS, BEA noch die gepflegte Liste (kalender/makro.yaml) schon liefern
     covered = {(e.get("extra") or {}).get("makro_key") for e in events.values()
-               if e["source"] in ("bls", "bea") and day_of(e["start"]) >= today}
+               if e["source"] in ("bls", "bea", "makro_liste") and day_of(e["start"]) >= today}
     open_specs = [m for m in makro if m.get("fred") and m["key"] not in covered]
     ids = {r["name"].lower(): r["id"] for r in call("releases", limit=1000).get("releases") or []} if open_specs else {}
     out, missing = [], []
@@ -1016,12 +1016,12 @@ def default_fetchers(cfg: dict, env, store, data: dict) -> dict:
         out["bls"] = (hours("bls"), lambda now, ev, pr: only_relevant_countries(fetch_bls(kcfg, now, ua, ev), pr))
     if on("bea"):
         out["bea"] = (hours("bea"), lambda now, ev, pr: only_relevant_countries(fetch_bea(kcfg, now, ev), pr))
-    if on("fred"):
-        out["fred"] = (hours("fred"), (lambda now, ev, pr: only_relevant_countries(fetch_fred(kcfg, now, fred_key, ev), pr))
-                       if fred_key else None)
     if on("makro_liste"):
         out["makro_liste"] = (hours("makro_liste"), lambda now, ev, pr: only_relevant_countries(
             curated_macro(load_curated(), now.strftime("%Y-%m-%d")), pr))
+    if on("fred"):
+        out["fred"] = (hours("fred"), (lambda now, ev, pr: only_relevant_countries(fetch_fred(kcfg, now, fred_key, ev), pr))
+                       if fred_key else None)
     if on("europarl"):
         out["europarl"] = (hours("europarl"), lambda now, ev, pr: fetch_ep(kcfg, now))
     if on("nbs"):

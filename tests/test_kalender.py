@@ -540,3 +540,18 @@ def test_profile_terms_ignore_auto_profile_names():
     r = kq.profile_terms({"conduct": {"namen": ["Conduct"], "detailliert": False, "stichwoerter": [{"wort": "reactor", "sektor": "Energie"}]},
                           "NVDA": {"namen": ["NVIDIA"], "detailliert": True, "stichwoerter": []}})
     assert not r.search("A bill to conduct a study") and r.search("new reactor rules") and r.search("Nvidia export")
+
+
+def test_curated_retail_dates_are_kept_and_fred_is_not_asked_for_them():
+    entries = yaml.safe_load((Path(__file__).parent.parent / "kalender" / "makro.yaml").read_text(encoding="utf-8"))["termine"]
+    retail = [e for e in kq.curated_macro(entries, "2026-12-21") if e["extra"]["makro_key"] == "retail"]
+    assert retail[0]["start"] == "2027-01-15T13:30:00Z" and retail[0]["status"] == "tentative"      # 8:30 Uhr New York
+    calls = []
+
+    def get(url, params, headers):
+        calls.append(url)
+        return _Resp(data={"observations": []})
+
+    spec = next(m for m in KCFG["makro"] if m["key"] == "retail")
+    assert kq.fetch_fred(dict(KCFG, makro=[spec]), NOW, "k", {"r": retail[-1]}, get=get, sleep=lambda s: None) == []
+    assert calls and not any("release" in u for u in calls)
