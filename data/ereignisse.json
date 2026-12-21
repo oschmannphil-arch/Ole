@@ -9897,5 +9897,20 @@
     "signal": "verkauf"
    }
   ]
+ },
+ "beacon photonics": {
+  "cik": 2164417,
+  "abgerufen_am": "2026-12-21T01:29:34+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-15",
+    "form": "D",
+    "art": "kapital",
+    "titel": "Finanzierungsrunde gemeldet (Form D)",
+    "acc": "0002164417-26-000001",
+    "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX08/primary_doc.xml",
+    "dokument": "xslFormDX08/primary_doc.xml"
+   }
+  ]
  }
 }
