@@ -281,8 +281,12 @@ firmen_aliase:
   spacex: ["space exploration technologies", "space x"]   # SEC-Name: Space Exploration Technologies Corp (SPCX)
   alphabet: ["google", "alphabet inc"]
 
+# Töchter und Projekte, die unter dem Namen der börsennotierten Mutter laufen sollen
+firmen_umbenennen:
+  tsmc arizona: TSMC
+
 # Fest beobachtete Firmen: stehen immer in der Liste. Eigene Google-News-Suche, sobald die letzte KI-Bewertung älter als
-# `stunden` ist (höchstens 3 Meldungen je Firma); ihre Bewertungen und Analysen werden nie gelöscht.
+# `stunden` ist (3 Schlagzeilen zusammen = eine Bewertung). Je Tag bleibt eine Bewertung, die wird nie gelöscht.
 feste_firmen:
   stunden: 20
   firmen:

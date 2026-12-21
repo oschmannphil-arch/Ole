@@ -83,6 +83,12 @@ class Store:
                 out.append(a)
             self.assessments = out
 
+    def one_per_day(self, keys: set[str]) -> None:
+        """Von den festen Firmen bleibt je Tag nur die neueste Bewertung: Sie werden täglich bewertet und nie gelöscht."""
+        newest = {(a["firma_key"], a["bewertet_am"][:10]): i for i, a in enumerate(self.assessments) if a.get("firma_key") in keys}
+        self.assessments = [a for i, a in enumerate(self.assessments)
+                            if a.get("firma_key") not in keys or newest[a["firma_key"], a["bewertet_am"][:10]] == i]
+
     def prune_seen(self) -> None:
         cutoff = datetime.now(timezone.utc) - timedelta(days=SEEN_DAYS)
         self.seen = {k: v for k, v in self.seen.items() if datetime.fromisoformat(v) >= cutoff}

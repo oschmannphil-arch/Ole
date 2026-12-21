@@ -594,3 +594,16 @@ def test_unknown_ticker_is_replaced_by_the_one_the_sec_lists(tmp_path):
     assert firms["fiserv"]["boersenkuerzel"] == "FISV" and firms["fiserv"]["ticker_belegt"]
     assert firms["lis"]["boersenkuerzel"] == "LIS" and firms["lis"]["boersennotiert"]
     assert registry.pick_ticker("Foo", ["XXXX", "LIS"], {"sec": sec}) == "XXXX"             # fremdes Kürzel wird nicht übernommen
+
+
+def test_subsidiary_runs_under_the_listed_parent(tmp_path):
+    sec = {"ok": True, "fehler": "", "mit_boerse": True, "tickers": ["TSM"], "namen": {"TSM": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD"},
+           "index": listing.parse_sec_tickers({"fields": ["cik", "name", "ticker", "exchange"],
+                                               "data": [[1046179, "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD", "TSM", "NYSE"]]})}
+    old = row("TSMC Arizona", "Staatsbeteiligung/-auftrag", ticker="TSM")
+    del old["aliase"]                                                    # ältere Bewertungen haben das Feld nicht
+    store = build(tmp_path, [old], {"sec": sec, "nasdaq": {"ok": True, "zeilen": []}},
+                  {"tsmc arizona": {"firma": "TSMC Arizona", "analysiert_am": "2026-12-10T00:00:00+00:00"}})
+    firm = store.companies["firmen"]["tsmc"]
+    assert firm["name"] == "TSMC" and firm["boersennotiert"] and "TSMC Arizona" in firm["aliase"]
+    assert set(store.analyses) == {"tsmc"} and store.companies["zuordnung"]["tsmc arizona"] == "tsmc"   # Watchlist zieht mit um

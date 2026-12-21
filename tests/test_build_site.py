@@ -138,3 +138,12 @@ def test_side_news_does_not_sink_the_chance_value():
     rows = [dict(base, ereignis="Finanzierungsrunde", eintrittswahrscheinlichkeit=60, sicherheit="hoch", bewertet_am="2026-12-10T00:00:00+00:00"),
             dict(base, ereignis="Sonstiges", eintrittswahrscheinlichkeit=10, sicherheit="niedrig", bewertet_am="2026-12-17T00:00:00+00:00")]
     assert bs.firmen_kennzahlen(rows, {}, {"a": {"boersennotiert": False}})[0]["chancen_wert"] == 49
+
+
+def test_analyses_are_split_into_files(tmp_path):
+    an = {"a/b ö": {"urteil": "positiv", "fazit": "lang", "analysiert_am": "2026-12-20",
+                    "markt": {"eigener_ticker": "AB", "kennzahlen": {"AB": {"kurs": 5}, "QQQ": {"kurs": 1}}}},
+          "ohne": {"urteil": "neutral", "analysiert_am": "2026-12-20"}}
+    light = bs.write_analyses(an, tmp_path)
+    assert light["a/b ö"]["kennzahlen"] == {"kurs": 5} and "fazit" not in light["a/b ö"] and light["ohne"]["kennzahlen"] is None
+    assert json.loads((tmp_path / "analysen" / f"{light['a/b ö']['datei']}.json").read_text(encoding="utf-8")) == an["a/b ö"]

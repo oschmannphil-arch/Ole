@@ -34,7 +34,7 @@ const port = process.argv[2], label = process.argv[3];
     if (await pg.locator('#list tbody tr').count()) { await pg.locator('#list tbody tr').first().click(); await pg.waitForTimeout(150); await check('politik-detail'); await pg.keyboard.press('Escape'); }
     await pg.click('[data-tab=firmen]');
     // alle Firmen-Details öffnen (auch die mit Analyse)
-    const n = await pg.locator('#list tbody tr').count(); let opened = 0;
+    const n = await pg.locator('#list tbody tr').count(); let opened = 0, analysen = 0;
     for (let i = 0; i < Math.min(n, 60); i++) {
       await pg.locator('#list tbody tr .namebtn').nth(i).click(); await pg.waitForTimeout(40);
       if (i === 0) {  // Kerzen-Chart: Zeiträume wechseln und Werte anzeigen
@@ -43,12 +43,15 @@ const port = process.argv[2], label = process.argv[3];
         const kc = pg.locator('#kurschart .chart');
         if (await kc.count()) { const bb = await kc.boundingBox(); await pg.mouse.move(bb.x + bb.width * 0.7, bb.y + 40); await check('kerzen-hover'); }
       }
+      if (await pg.locator('#anbox').count()) { await pg.waitForSelector('#anbox', {state: 'detached', timeout: 5000}); analysen++; }
       if (i % 4 === 0) await check('detail ' + i);
       if (await pg.locator('#detail [data-peer]').count()) { await pg.locator('#detail [data-peer]').first().click(); }
       if (await pg.locator('#detail #cmpbtn').count()) { await pg.locator('#detail #cmpbtn').click(); }
       await pg.keyboard.press('Escape'); opened++;
     }
     await check('nach allen Details');
+    analysen += await pg.evaluate(() => ANALYSEN.size);
+    if (!analysen) { fail++; console.log('FAIL keine Analyse geladen'); }
     // Vergleich zweier Firmen
     if (await pg.locator('#cmpclear').count()) await pg.click('#cmpclear');  // Zustand aus der Detail-Schleife verwerfen
     await pg.locator('#list tbody tr .namebtn').nth(0).click(); await pg.click('#cmpbtn'); await pg.keyboard.press('Escape');

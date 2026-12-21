@@ -21,11 +21,12 @@ def test_fixed_firm_result_only_when_stale():
 
     def news(query, ticker, **kw):
         calls.append((query, ticker, kw["limit"]))
-        return [{"titel": f"{query} news", "quelle": "X", "datum": "2026-12-19", "url": f"https://x/{len(calls)}"}]
+        return [{"titel": f"{query} news {n}", "quelle": "X", "datum": "2026-12-19", "url": f"https://x/{n}"} for n in (1, 2, 3)]
 
     recent = [{"firma_key": "nvidia", "bewertet_am": (NOW - timedelta(hours=2)).isoformat()}]
     r = sources.fixed_firm_result(CFG, recent, NOW, news=news)
     assert calls == [('"Alphabet" OR "Google"', None, 3)]  # NVIDIA frisch bewertet, Alphabet ohne Bewertung
+    assert "news 2 (X)" in r.items[0].text and "news 3 (X)" in r.items[0].text                # drei Schlagzeilen, eine Bewertung
     assert r.count == 1 and r.items[0].source == "google_news" and "Fest beobachtete Firma: Alphabet" in r.items[0].text
     assert sources.fixed_firm_result({"feste_firmen": {"firmen": []}}, [], NOW, news=news) is None
 
@@ -43,6 +44,15 @@ def test_cap_never_drops_protected(tmp_path, monkeypatch):
     st.assessments = [{"firma_key": "nvidia"}, {"firma_key": "a"}, {"firma_key": "b"}]
     st.add_assessments([{"firma_key": "c"}, {"firma_key": "d"}], {"nvidia"})
     assert [a["firma_key"] for a in st.assessments] == ["nvidia", "c", "d"]
+
+
+def test_fixed_firms_keep_one_assessment_per_day(tmp_path):
+    st = Store(tmp_path)
+    st.assessments = [{"firma_key": k, "bewertet_am": t, "n": n} for n, (k, t) in enumerate([
+        ("nvidia", "2026-12-19T01:00"), ("a", "2026-12-19T01:00"), ("nvidia", "2026-12-19T09:00"), ("a", "2026-12-19T09:00"),
+        ("nvidia", "2026-12-20T01:00")])]
+    st.one_per_day(sources.fixed_keys(CFG))
+    assert [a["n"] for a in st.assessments] == [1, 2, 3, 4]           # andere Firmen behalten alle
 
 
 def test_prune_keeps_protected():

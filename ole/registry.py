@@ -204,6 +204,7 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             an["aktueller_stand"] = an.pop("aktueller_stand_modell")
             if an.pop("ticker_ergaenzt", False):
                 an["boersenkuerzel"] = ""
+    entities.rename(store, cfg.get("firmen_umbenennen"))
     mapping = entities.apply(store, cfg.get("firmen_aliase"), known=old.get("zuordnung"))
     registry["zuordnung"] = {**(old.get("zuordnung") or {}), **mapping}
 

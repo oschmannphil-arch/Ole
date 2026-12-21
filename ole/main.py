@@ -19,7 +19,7 @@ from . import agenda, entities, events, kalender, listing, quotes, registry
 from .analyze import GeminiAnalyzer, QuotaExhausted
 from .quota import QuotaBook
 from .research import run_research
-from .sources import Item, SourceResult, dedupe_similar, fetch_all, fixed_firm_result, prefilter, prioritize, protected_keys
+from .sources import Item, SourceResult, dedupe_similar, fetch_all, fixed_firm_result, fixed_keys, prefilter, prioritize, protected_keys
 from .store import Store, now_iso
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -194,6 +194,7 @@ def run(cfg: dict, store: Store, analyzer=None, results=None, sleep=time.sleep, 
             registry.build(store, cfg, listings, now)
         except Exception:  # noqa: BLE001
             entities.apply(store, cfg.get("firmen_aliase"), known=(store.companies or {}).get("zuordnung"))
+        store.one_per_day(fixed_keys(cfg))
 
     research_status = {"analysen": 0, "analyse_hinweis": ""}
     acfg = cfg.get("analysis", {})

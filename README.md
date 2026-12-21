@@ -69,7 +69,7 @@ Vergleichsfirmen: Gemini schlägt pro Meldung 2–4 vor, dazu kommen feste Liste
 Jeder Lauf prüft nach der Bewertung rein mit Python (`data/firmen.json`):
 
 - **Eine Firma, ein Eintrag:** „Exa“ und „Exa Labs“, „Open AI“ und „OpenAI“ werden zusammengeführt
-  (`ole/entities.py`; Sonderfälle unter `firmen_aliase` in `config.yaml`).
+  (`ole/entities.py`; Sonderfälle unter `firmen_aliase` in `config.yaml`, Töchter wie TSMC Arizona unter `firmen_umbenennen`).
 - **IPO-Status gegen Belege prüfen:** SEC-Tickerliste, Nasdaq-IPO-Kalender (erfolgt / bevorstehend / beantragt /
   zurückgezogen, inkl. Termin und Preisspanne) und Schlagzeilen („shares soar in debut“). Ein erfolgter Börsengang ist
   „klebrig“: ein späterer, älterer Bericht macht ihn nicht rückgängig. Die neueste Bewertung wird korrigiert, das
@@ -138,7 +138,7 @@ python -m ole.main --dry-run          # nur Quellen abrufen, ohne Gemini
 GEMINI_API_KEY=... python -m ole.main # ein echter Lauf, schreibt nach data/
 python -m ole.build_site              # Dashboard nach site/ bauen
 python -m http.server -d site         # → http://localhost:8000
-python -m pytest                      # Tests
+python -m pytest                      # Tests (laufen auf GitHub bei jedem Push, Workflow „tests“)
 ```
 
 ## Tageskerzen und Volumen (ohne KI-Anfragen)
@@ -152,7 +152,7 @@ python -m pytest                      # Tests
 ## Feste Firmen und Watchlist
 
 - **Fest beobachtet** (`feste_firmen` in `config.yaml`, aktuell NVIDIA, Alphabet, Palantir): Ist die letzte KI-Bewertung
-  älter als 20 Stunden, holt der Lauf die 3 neuesten Schlagzeilen und lässt sie bewerten. Die KI wird angewiesen, diese
+  älter als 20 Stunden, holt der Lauf die 3 neuesten Schlagzeilen und lässt sie zusammen bewerten (eine Bewertung pro Tag). Die KI wird angewiesen, diese
   Firmen immer zu bewerten, auch als großer Konzern. Ihre Bewertungen und Analysen werden nie gelöscht.
 - **Watchlist (★)**: liegt im Browser. Fällt eine Watchlist-Firma aus den Daten, zeigt das Dashboard sie weiter mit
   ihrem letzten Stand, markiert als „archiviert“. Damit sie auch auf dem Server nie gelöscht wird (und auf allen
@@ -246,7 +246,7 @@ ole/gov.py         Federal Register (DOE, NRC, Handelsministerium)
 ole/events.py      SEC-Pflichtmeldungen je Firma (8-K, Form 4, 424B4 ...)
 ole/agenda.py      Börsengänge, Lock-up, Behördenfristen – Quelle für den Ereigniskalender
 ole/kalender.py    Ereigniskalender: Event-Modell, Zusammenführen, Änderungsprotokoll, ein Lauf
-ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, FRED, NBS, SEC, News)
+ole/kalender_quellen.py  Quellen des Kalenders (Yahoo, House, Senat, Congress.gov, Federal Register, BLS, BEA, FRED, NBS, SEC, News)
 ole/profile.py     Exposure-Profile je Firma und Relevanz-Scoring
 ole/kalender_cli.py  Termine von Hand pflegen
 profile/           ausführliche Profile (17 Firmen)
@@ -259,6 +259,7 @@ ole/build_site.py  Dashboard bauen
 web/index.html     das Dashboard
 .github/workflows/monitor.yml  stündlicher Lauf + Veröffentlichung
 .github/workflows/termin.yml   Formular für manuelle Termine
+.github/workflows/tests.yml    Tests bei jeder Code-Änderung
 ```
 
 ## Hinweise

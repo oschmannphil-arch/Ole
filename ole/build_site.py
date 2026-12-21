@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import shutil
 import sys
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
@@ -230,6 +231,22 @@ def write_calendars(kal: dict, out_dir: Path, alarms: list[int]) -> int:
     return len(by_firm)
 
 
+def write_analyses(analysen: dict, out_dir: Path) -> dict:
+    """Jede Analyse in eine eigene Datei (lädt erst beim Öffnen der Firma). Zurück kommt das Wenige, das Liste und
+    Vergleich brauchen; `datei` ist ein Hash, weil Firmenschlüssel beliebige Zeichen enthalten können."""
+    folder = out_dir / "analysen"
+    shutil.rmtree(folder, ignore_errors=True)
+    folder.mkdir(parents=True)
+    light = {}
+    for key, an in analysen.items():
+        datei = hashlib.sha1(key.encode()).hexdigest()[:16]
+        (folder / f"{datei}.json").write_text(json.dumps(an, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        markt = an.get("markt") or {}
+        light[key] = {**{k: an.get(k) for k in ("urteil", "analysiert_am", "aktueller_stand", "boersenkuerzel")}, "datei": datei,
+                      "kennzahlen": (markt.get("kennzahlen") or {}).get(markt.get("eigener_ticker"))}
+    return light
+
+
 def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path:
     cfg = load_config()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -252,7 +269,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
         "app_version": version,
         "status": load("status.json", {}),
         "bewertungen": bewertungen,
-        "analysen": analysen,
+        "analysen": write_analyses(analysen, out_dir),
         "firmen": firmen,
         "sektor_uebersicht": sektor_uebersicht(bewertungen, firmen, cfg["sectors"]),
         "kriterien": CRITERIA,
@@ -275,7 +292,7 @@ def build(data_dir: Path = ROOT / "data", out_dir: Path = ROOT / "site") -> Path
                                                 "boersennotiert", "aliase")}
                      for k, v in (register.get("firmen") or {}).items()},
     }
-    (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "data.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (out_dir / "kurse.json").write_text(json.dumps({t: {k: q.get(k) for k in ("firma_key", "stand", "kerzen", "volumen", "hat_volumen", "unfertig")}
                                                     for t, q in load("kurse.json", {}).items() if q.get("kerzen")},
                                                    ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

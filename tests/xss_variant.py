@@ -3,6 +3,7 @@
 Aufruf: python tests/xss_variant.py <site> <ziel> keep|all   (keep = Datumsfelder bleiben gültig)
 """
 import json, re, shutil, sys, zlib
+from pathlib import Path
 
 keep_dates = True  # wird in make_variant gesetzt
 PAY = ['<img src=x onerror=window.__xss=1>', '"><script>window.__xss=1</script>', "'-window.__xss=1-'",
@@ -13,7 +14,7 @@ def pay(s, url=False):
     return (f"javascript:window.__xss=1#{n}" if url else PAY[n % len(PAY)] + f"#{n}")
 def walk(o, url=False):
     if isinstance(o, dict):
-        return {(pay(k) if k not in STRUKTUR else k): walk(v, k in ("url", "source_url")) for k, v in o.items()}
+        return {(pay(k) if k not in STRUKTUR else k): v if k == "datei" else walk(v, k in ("url", "source_url")) for k, v in o.items()}
     if isinstance(o, list): return [walk(v, url) for v in o]
     if isinstance(o, str):
         if keep_dates and DATE.search(o): return o
@@ -35,14 +36,14 @@ STRUKTUR = {"erstellt","status","bewertungen","analysen","firmen","sektor_uebers
   "jurisdiction","body","actors","affected","importance","source","source_url","sources","retrieved_at","last_changed","aenderungen",
   "outcome","notes","extra","vorschlag","relevance_reason","zusatz","berechnet","inaktiv","abgerufen_am","zeit","feld","alt","neu",
   "zeitpunkt","eps_konsens","umsatz_konsens","eps_ist","ueberraschung","vorwert","ist","einheit","werte_quelle","werte_stand","manuell_id",
-  "global","makro_key","prognose"}
+  "global","makro_key","prognose","datei"}
 
 
 def make_variant(src, dst, keep=True):
     global keep_dates
     keep_dates = keep
     shutil.copytree(src, dst, dirs_exist_ok=True)
-    for name in ("data.json", "kurse.json"):
+    for name in ("data.json", "kurse.json", *(f"analysen/{p.name}" for p in Path(src, "analysen").glob("*.json"))):
         try:
             d = json.load(open(f"{src}/{name}", encoding="utf-8"))
         except FileNotFoundError:

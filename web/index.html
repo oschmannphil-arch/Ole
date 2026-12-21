@@ -921,6 +921,23 @@ function analysisHtml(an) {
 
 
 
+// Ausführliche Analysen liegen einzeln unter analysen/ und werden erst beim Öffnen einer Firma geladen.
+const ANALYSEN = new Map();
+async function fillAnalysis(key) {
+  const box = $("#anbox"), light = (DATA.analysen || {})[key];
+  if (!box || !light) return;
+  const id = light.datei + "|" + light.analysiert_am;
+  if (!ANALYSEN.has(id)) {
+    try {
+      const r = await fetch(`analysen/${encodeURIComponent(light.datei)}.json`, {cache: "no-cache"});
+      if (r.ok) ANALYSEN.set(id, await r.json());
+    } catch { /* offline: Hinweis unten */ }
+  }
+  if ($("#anbox") !== box) return;  // inzwischen andere Firma geöffnet
+  if (ANALYSEN.has(id)) box.outerHTML = analysisHtml(ANALYSEN.get(id));
+  else box.innerHTML = `<p class="muted">Die Analyse konnte nicht geladen werden. Bitte Seite neu laden.</p>`;
+}
+
 function openCompany(key) {
   const c = COMPANIES.find((x) => x.key === key);
   if (c) openDetail(c.latest, c.history);
@@ -1301,7 +1318,7 @@ function openCompare() {
   const cs = cmpSet.map((k) => COMPANIES.find((c) => c.key === k)).filter(Boolean);
   if (cs.length < 2) return;
   const [A, B] = cs;
-  const kk = (c) => { const m = ((DATA.analysen || {})[c.key] || {}).markt || {}; return (m.kennzahlen || {})[m.eigener_ticker] || null; };
+  const kk = (c) => ((DATA.analysen || {})[c.key] || {}).kennzahlen || null;
   const rows = [];
   const win = (x, y) => (x > y ? [1, 0] : y > x ? [0, 1] : [0, 0]);
   const num2 = (label, fx, fmt = (v) => v, bar = false, higherBetter = true) => {
@@ -1477,7 +1494,7 @@ function openDetail(a, history) {
     ${peersHtml(c)}
     <h4>Meldungen (${history.length})</h4><table class="hist">${hist}</table>
     ${!isPolicy ? firmAgendaHtml(key) + firmFilingsHtml(key) : ""}
-    ${analysisHtml((DATA.analysen || {})[key])}`;
+    ${(DATA.analysen || {})[key] ? `<div id="anbox" class="analysis"><p class="muted">Analyse wird geladen …</p></div>` : ""}`;
   const wasOpen = $("#detail").classList.contains("open");
   if (!wasOpen) lastFocus = document.activeElement;
   $("#detail").classList.add("open"); $("#overlay").classList.add("open");
@@ -1487,6 +1504,7 @@ function openDetail(a, history) {
   $("#detail").scrollTop = 0;
   $("#detail .close").onclick = closeDetail;
   if (!isPolicy) fillKursbox(key);
+  fillAnalysis(key);
   document.querySelectorAll("#detail [data-peer]").forEach((b) => b.onclick = () => openCompany(b.dataset.peer));
   $("#detail .close").focus({preventScroll: true});
   const cb = $("#cmpbtn");

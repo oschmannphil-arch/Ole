@@ -165,11 +165,14 @@ def fetch_company_news(name: str, ticker: str | None = None, days: int = 7, limi
     return out[:limit]
 
 
+def fixed_keys(cfg: dict) -> set[str]:
+    from .listing import canonical_key
+    return {canonical_key(f["firma"]) for f in (cfg.get("feste_firmen") or {}).get("firmen") or []}
+
+
 def protected_keys(cfg: dict) -> set[str]:
     """Firmenschlüssel, deren Bewertungen und Analysen nie gelöscht werden: feste Firmen und die gesicherte Watchlist."""
-    from .listing import canonical_key
-    fixed = ((cfg.get("feste_firmen") or {}).get("firmen")) or []
-    return {canonical_key(f["firma"]) for f in fixed} | {str(k).strip() for k in cfg.get("watchlist") or [] if str(k).strip()}
+    return fixed_keys(cfg) | {str(k).strip() for k in cfg.get("watchlist") or [] if str(k).strip()}
 
 
 def fixed_firm_result(cfg: dict, assessments: list[dict], now: datetime, news=None) -> SourceResult | None:
@@ -194,8 +197,12 @@ def fixed_firm_result(cfg: dict, assessments: list[dict], now: datetime, news=No
             continue
         hint = f"Fest beobachtete Firma: {f['firma']} ({f.get('ticker', '')}). Meldung zu dieser Firma bewerten."
         # ID mit Datum: bleibt eine Firma unbewertet, kommen dieselben Schlagzeilen am nächsten Tag erneut an die KI
-        items += [Item(make_id("feste_firmen", f"{r['url'] or r['titel']}|{now:%Y-%m-%d}"), "google_news", r["titel"],
-                       f"{hint} Quelle: {r['quelle']}", r["url"], r["datum"]) for r in rows]
+        if not rows:
+            continue
+        r, more = rows[0], "; ".join(f"{x['titel']} ({x['quelle']})" for x in rows[1:])
+        text = f"{hint} Quelle: {r['quelle']}" + (f". Weitere Schlagzeilen: {more}" if more else "")  # zusammen eine Bewertung
+        items.append(Item(make_id("feste_firmen", f"{r['url'] or r['titel']}|{now:%Y-%m-%d}"), "google_news", r["titel"],
+                          text, r["url"], r["datum"]))
     if not items and not errors:
         return None
     return SourceResult("feste_firmen", not errors, len(items), "; ".join(errors), items)

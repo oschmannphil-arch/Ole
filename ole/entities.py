@@ -141,6 +141,17 @@ def apply(store, config_aliases: dict | None = None, known: dict | None = None) 
     return {k: v for k, v in mapping.items() if k != v}
 
 
+def rename(store, names: dict | None) -> None:
+    """Töchter und Projekte unter dem Namen der Firma führen (config: firmen_umbenennen). Der alte Name bleibt als Alias."""
+    names = {canonical_key(k): v for k, v in (names or {}).items()}
+    for row in store.assessments:
+        old = row.get("firma") or ""
+        if canonical_key(old) in names and row.get("ereignis") != "Politik-Signal":
+            row["firma"], row["aliase"] = names[canonical_key(old)], [*(row.get("aliase") or []), old]
+    for an in store.analyses.values():
+        an["firma"] = names.get(canonical_key(an.get("firma") or ""), an.get("firma"))
+
+
 def display_name(rows: list[dict]) -> str:
     """Schönster Name einer Firma: der häufigste, bei Gleichstand der kürzeste (ohne Zusätze)."""
     counts: dict[str, int] = {}
