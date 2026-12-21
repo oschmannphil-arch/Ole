@@ -1,21 +1,27 @@
 {
- "letzter_lauf": "2026-12-21T09:29:44+00:00",
- "ende": "2026-12-21T09:31:00+00:00",
+ "letzter_lauf": "2026-12-21T10:29:56+00:00",
+ "ende": "2026-12-21T10:31:15+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 12,
- "uebersprungen": 9,
+ "neue_meldungen": 35,
+ "uebersprungen": 7,
  "verarbeitet": 0,
- "offen": 12,
+ "offen": 35,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
-   "gemini-4-hydrogen": 1,
-   "gemini-3.5-flash-lite": 1
+   "gemini-4-hydrogen": 2,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -23,16 +29,16 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": false
+   "bewertung": true
   },
   "bewertung_fehler": 0
  },
- "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 131.0,
+  "aelteste_analyse_stunden": 132.0,
   "analysen_veraltet": [
    "dzyne",
    "karman industries"
@@ -57,13 +63,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 20,
   "firmen": 38
  },
  "kurse": {
   "ok": true,
-  "fehler": "FI: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 14,
+  "fehler": "",
+  "abgerufen": 15,
   "kuerzel": 37
  },
  "termine": {
@@ -101,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 190,
+   "anzahl": 201,
    "fehler": ""
   },
   {
@@ -113,7 +119,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {
