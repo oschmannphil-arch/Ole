@@ -20748,5 +20748,253 @@
   "veroeffentlicht": "2026-12-21T12:35:04+00:00",
   "bewertet_am": "2026-12-21T13:31:20+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e501d6ee24ae01e2",
+  "firma": "DALPHA",
+  "firma_key": "dalpha",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "DALPHA hat in einer Series-A-Finanzierungsrunde 35 Mio. US-Dollar eingesammelt, um eine KI zur Vorhersage menschlichen Verhaltens zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Series-A-Runde über 35 Mio. US-Dollar zeigt solides Investoreninteresse im KI-Bereich. Die Technologie zur Verhaltensvorhersage ist jedoch stark umkämpft und ein möglicher Börsengang noch weit entfernt.",
+  "risiken": "Hoher Wettbewerb im Bereich KI-gestützter Verhaltensanalyse sowie Datenschutz- und Regulierungsrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 35.0,
+  "quelle": "google_news",
+  "titel": "DALPHA Raises $35 Million Series A To Develop AI That Predicts Human Behavior - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEs4a3dua3ZrQWZFU0M5YlI0aHFmM2hIT0E1SHFRVWN2dmN1MUJTOEQtMTYyb1laTDhJRW1XbFBaMmxpRVdJSjctZ2dfbklENnZzb3FtOFQwNUlQc0F0OV9OWHRMUG83NUlLTE5scHptNVVRUWtNTU00cmtYVURmdkZvcDlGZmtuUk9PckV1SlJrRFIweVB0clNuOWM?oc=5",
+  "veroeffentlicht": "2026-12-21T13:35:45+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ed2698c4f6ca0a91",
+  "firma": "Desert Ant Labs",
+  "firma_key": "desert ant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Desert Ant Labs hat eine Seed-Finanzierungsrunde über 21 Mio. Euro abgeschlossen, um KI-Modelle für Routineaufgaben direkt auf Smartphones und Laptops auszuführen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 1
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "mittel",
+  "begruendung": "Edge-KI und lokale Modelle auf Endgeräten sind ein stark wachsender Trend, der Cloud-Kosten senkt. Eine Seed-Runde von 21 Mio. Euro ist für diese frühe Phase bemerkenswert groß.",
+  "risiken": "Starke Konkurrenz durch große Plattformanbieter wie Apple, Google und Qualcomm, die eigene On-Device-KI-Modelle integrieren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QCOM",
+   "ARM",
+   "AAPL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Desert Ant Labs raises €21M seed to move routine AI work onto phones - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0x2c1d4UUFIUEJ0aVNCREYyUDFXSUdMQTZDZlliTk11OEw0S1Q1OE5iSEs4Ylh6TXhzMmV5MzQ5YzRXQlU5Wnp6RTB4VGZQWHdZZ3lrTWs3M3pncE5DR05nZjRIeGpxSVdOMVRRRW5JcVNOT2Z3bjlFZUstSzlVU2UzSDRsRTF0RE9Bc0E3cEM2QQ?oc=5",
+  "veroeffentlicht": "2026-12-21T16:07:30+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f9676af8098a6934",
+  "firma": "GoodVision AI",
+  "firma_key": "goodvision",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "GoodVision AI hat eine SPAC-Vereinbarung über 37 Mio. US-Dollar abgeschlossen, um den Ausbau von Rechenzentren zu finanzieren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Durch den SPAC-Deal strebt das Unternehmen an die Börse und adressiert mit dem Ausbau von Rechenzentren einen zentralen Engpass der KI-Infrastruktur. Das Volumen von 37 Mio. US-Dollar ist jedoch vergleichsweise klein.",
+  "risiken": "SPAC-Transaktionen bergen hohe Verwässerungs- und Ausführungsrisiken; zudem ist der Kapitalbedarf für Rechenzentren enorm.",
+  "boersenkuerzel": "GVAI",
+  "vergleichsfirmen": [
+   "APLD",
+   "IREN",
+   "VRT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 37.0,
+  "quelle": "google_news",
+  "titel": "GoodVision AI's $37M SPAC deal fuels data center expansion plans - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYVdjSXpzak9ETUVId3A1bGYwc3djSERfYkJJZVUxWDQ2UzRPY3I4a3NoYzgtQUlKR1pRUmZuQ0xQdUkxX1BXVGtXVkRjY0swTXBqN04tR1ZnSC1WVFp4XzVoWFFCS19CR3l3N2NRZUtYOWdyR2FOWmRMNG9DLXUyMGZCTl9Xem1xS1BSLUlNU0hpUVJwcnRlWjBRbGwyRlp0dU1DUkQtRQ?oc=5",
+  "veroeffentlicht": "2026-12-21T13:59:00+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "79270d515b6d1711",
+  "firma": "Freebuff",
+  "firma_key": "freebuff",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Freebuff hat in einer Series-A-Runde 15 Mio. US-Dollar eingesammelt, um seine KI-Tools werbefinanziert kostenlos anzubieten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 4,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 1
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "mittel",
+  "begruendung": "Das werbefinanzierte Geschäftsmodell für kostenlose KI-Tools ist ein interessanter Ansatz zur Nutzergewinnung. Die Series-A-Finanzierung über 15 Mio. US-Dollar ermöglicht weiteres Wachstum, ein Börsengang ist aber noch nicht absehbar.",
+  "risiken": "Geringe Eintrittsbarrieren und Abhängigkeit von Werbeeinnahmen bei gleichzeitig hohen Inferenzkosten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "APP",
+   "TTD",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Freebuff raises $15 million to keep its AI tools free, funded by ads: the Series A, user and revenue figures, how the ad model works, and what the money is for - OpenTools",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1JSVkg2YlcyTG1BVEZJdDhJd1hHTk5ObmJKbDlEUnlkRTZENVhORk9qSFRlNVRVZUxZTkdYamhISGtPLXhseGR0TXAxZG5nR0FMaHI3WG5nLTRkNzlMbkF5Y051VHB6WjJ0X1Rra2RjSl9KemV5VHpPb3YwNXRwaU40eG9NejhSeTdTMEExdEFNVFFNWmEwVWVFTjhQaWd2?oc=5",
+  "veroeffentlicht": "2026-12-21T13:51:13+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1101cd8d997b80ed",
+  "firma": "Ondas",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Ondas-Tochter DZYNE hat einen Auftrag der US-Armee zur Drohnenabwehr im Wert von bis zu 500 Mio. US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Ein potenzieller 500-Mio.-Dollar-Auftrag der US-Armee ist für ein kleineres Verteidigungs- und Drohnentechnikunternehmen ein massiver Meilenstein. Das Unternehmen ist bereits börsennotiert.",
+  "risiken": "Die Aktie liegt trotz des Kurssprungs im Jahresverlauf deutlich im Minus, und der Abruf des maximalen Auftragsvolumens ist nicht garantiert.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas Stock Jumps 12% as $500 Million Army Counter-Drone Contract Revives Interest in Battered Defense Play - International Business Times Australia",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1RodmlnX3dPSVhMMllBZjNQU1dqb0JyLXFZZ24wWjkwOHNyRjhBTF96b3BGd0kwQWg4YUYySDhVc29HaTZnVUVqMi12MHAtMzUzdGNWQVFOdjZ1QjMwZl96Vy1FMDNlcTgzdFB6TFhaeWlWNDZUTFJwQXpfcWVKNHcyNWJWWk41UlNn?oc=5",
+  "veroeffentlicht": "2026-12-21T15:05:15+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5ab2c2e10cd943ab",
+  "firma": "US-Programm für Militärchip-Foundries",
+  "firma_key": "us programm für militärchip foundries",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die USA haben sechs heimische Halbleiter-Foundries für die Produktion vertrauenswürdiger Militärchips ausgewählt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "Die gezielte Auswahl von sechs heimischen Foundries durch das US-Militär unterstreicht den starken politischen Rückenwind für die US-Halbleiterfertigung und sichere Lieferketten.",
+  "risiken": "Haushaltsverzögerungen im US-Kongress könnten die Auszahlung von Verteidigungs- und Fördermitteln verlangsamen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "INTC",
+   "GFS",
+   "TXN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "US Lines Up Six Domestic Foundries to Make Trusted Military Chips - The Defense Post",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLTRJX01CLVMxZjRLVEZHaEZTc1lZem1yell1M2t6UFdQSUkzd2NnS2RPcEZEcThVaENjN3VCTVdKcjQ1X3lnSjFaSWxJMkNVMzBmbDd4MEVVXzQzb2lYNDRZZWhpRGE4X1p2VU42dXlwTzMtY1Q4U1RsOERhOTZ3aUl1UW1tcHJ6WnJkZ1dYVU81U3JDOFRxd2g2cmFCT2hreG50VTR4bw?oc=5",
+  "veroeffentlicht": "2026-12-20T04:40:02+00:00",
+  "bewertet_am": "2026-12-21T16:33:10+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
