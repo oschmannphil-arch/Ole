@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-21T23:13:02+00:00",
- "ende": "2026-12-21T23:14:17+00:00",
+ "letzter_lauf": "2026-12-21T23:30:39+00:00",
+ "ende": "2026-12-21T23:32:41+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 9,
+ "neue_meldungen": 10,
+ "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 8,
+ "offen": 10,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,20 +28,18 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 86,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 144.7,
+  "aelteste_analyse_stunden": 145.0,
   "analysen_veraltet": [
    "all purpose"
   ],
   "grenze_stunden": 26
  },
- "quellen_ausfall": [
-  "nasdaq_ipo"
- ],
+ "quellen_ausfall": [],
  "listen": {
   "sec": {
    "ok": true,
@@ -49,22 +47,22 @@
    "anzahl": 7921
   },
   "nasdaq": {
-   "ok": false,
-   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
-   "anzahl": 0
+   "ok": true,
+   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
+   "anzahl": 1
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 37
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 23,
+  "kuerzel": 46
  },
  "termine": {
   "ok": true,
@@ -74,8 +72,20 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 474,
-  "neu": 0
+  "eintraege": 526,
+  "neu": 64
+ },
+ "trefferquote": {
+  "ok": true,
+  "gemessen": 27
+ },
+ "meldungen": {
+  "ok": true,
+  "neu": 6
+ },
+ "mail": {
+  "ok": true,
+  "faellig": true
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -101,8 +111,8 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 268,
-   "fehler": ""
+   "anzahl": 240,
+   "fehler": "https://news.google.com/rss/search?q=Trump+administration+stake+company+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Trump+administration+stake+company+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "name": "startup_news",
@@ -136,9 +146,9 @@
   },
   {
    "name": "nasdaq_ipo",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
+   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
   }
  ]
 }
