@@ -20412,5 +20412,135 @@
   "veroeffentlicht": "2026-12-21T08:01:25+00:00",
   "bewertet_am": "2026-12-21T08:30:58+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ff20ec612cfcc998",
+  "firma": "Quantum Space",
+  "firma_key": "quantum space",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Quantum Space hat ein S-1-Registrierungsformular bei der SEC eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen hat offiziell den S-1-Antrag eingereicht, was den bevorstehenden Börsengang stark untermauert. Der Fokus liegt auf Raumfahrtinfrastruktur, einem wachsenden Markt.",
+  "risiken": "Hohe Kapitalintensität und Abhängigkeit von langfristigen Raumfahrtprogrammen.",
+  "boersenkuerzel": "QSPC",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "LUNR"
+  ],
+  "aliase": [
+   "Quantum Space, Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Quantum Space, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026131070/0001213900-26-131070-index.htm",
+  "veroeffentlicht": "2026-12-19T01:32:58+00:00",
+  "bewertet_am": "2026-12-21T11:30:48+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "5deed35f64df859b",
+  "firma": "Alphabet (GOOGL)",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fest beobachtete Firma: Alphabet verzeichnet signifikante Netto-ETF-Käufe.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 9,
+   "staat": 6
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist als etablierter Technologieriese und führender KI-Akteur permanent börsennotiert.",
+  "risiken": "Wste Kartellverfahren und intensiver Wettbewerb im KI-Bereich.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Alphabet (GOOGL) Sees $630.3M Net ETF Buying on Friday - GuruFocus",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeE9LZV9sa1hKYUZOLWRuLVlHb1VpR0tXb2daS3B6YjV5SWEzRTBMckJaY2hScGRBWWhScDVPTFQ3TDBYdUxpcTZhLXZacHZ3ajJZRFU3UVhfNTN3bGJDUzR2dU9MRC1nd1ViN3c2STBPazhSdmlGUF9ROVhwMDFKR0k2ZFhPc0lkeWcwR2JWWHlpeTA?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T11:30:48+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "98fbe21a060fe0d3",
+  "firma": "Palantir (PLTR)",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fest beobachtete Firma: Diskussionen über die Bewertung und den Kursverlauf von Palantir zum Jahresende 2026.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist seit Jahren fest an der Börse etabliert und profitiert stark von KI- und Regierungsaufträgen.",
+  "risiken": "Sehr hohe Bewertung im Vergleich zu aktuellen Umsätzen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PATH",
+   "MSFT"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Will Palantir Be the Comeback Stock of the Year in 2027? - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXV0U3d5aU5LbnMwb0NGd1NyMll5X1I2TXoxTlhoelY0TVNncWNxU2JUMXlJUmFiLXItUmpMMHAycWZkZG5iTUFsQnFQb2p6ZmtCUm9GOC16YmNZSGNLcFAwVlc1VFlOOTBEMWxvdE5QanJ0cDdaTmdGVmhoV0NaZnJMaVpqRUllS0RQYVVCTmdINXJpdTNhZXJFbDZGZ0k?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T11:30:48+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
