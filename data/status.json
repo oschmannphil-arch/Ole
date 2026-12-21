@@ -1,29 +1,27 @@
 {
- "letzter_lauf": "2026-12-21T16:29:45+00:00",
- "ende": "2026-12-21T16:34:38+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 66,
- "uebersprungen": 15,
- "verarbeitet": 66,
- "offen": 0,
- "neue_bewertungen": 6,
+ "letzter_lauf": "2026-12-21T17:29:45+00:00",
+ "ende": "2026-12-21T17:32:48+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 21,
+ "uebersprungen": 18,
+ "verarbeitet": 0,
+ "offen": 21,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "Google-Suche: Minutenlimit, Pause 1 Std.",
   "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen (Google-Suche): 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-",
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 4,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 12,
+   "gemini-3.5-flash-lite": 13
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -38,35 +36,25 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "21 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 85,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 138.0,
+  "aelteste_analyse_stunden": 29.0,
   "analysen_veraltet": [
-   "amd",
-   "anthropic",
-   "blue origin",
    "clickhouse",
    "coreweave",
-   "databricks",
    "deep fission",
    "disa uranium",
    "energy fuels",
    "exa",
-   "fervo energy",
    "fireworks",
-   "hyperaccel",
-   "karman industries",
    "kepler",
    "last energy",
    "lucidean",
-   "mistral",
    "mtar",
    "nord quantique",
-   "nvidia",
-   "openai",
    "orca computing",
    "physical intelligence",
    "prologium",
@@ -74,10 +62,8 @@
    "runlayer",
    "sb energy",
    "shine",
-   "spacex",
    "tae",
    "tylsemi",
-   "xeonova",
    "zainar"
   ],
   "grenze_stunden": 26
@@ -100,13 +86,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 37
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "FI: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq; LIST: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 13,
   "kuerzel": 36
  },
  "termine": {
@@ -120,13 +106,13 @@
   "eintraege": 474,
   "neu": 0
  },
- "analysen": 0,
+ "analysen": 12,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 9,
    "fehler": ""
   },
   {
@@ -144,7 +130,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 233,
+   "anzahl": 250,
    "fehler": ""
   },
   {
@@ -156,7 +142,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -168,7 +154,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 5,
+   "anzahl": 6,
    "fehler": ""
   },
   {
