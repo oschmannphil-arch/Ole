@@ -42384,32 +42384,31 @@
  "x energy": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "XE",
-  "urteil": "positiv",
-  "fazit": "X-energy rückt durch Berichte über ein geplantes Großprojekt mit Amazon und Vistra (12 Reaktoren am Standort Beaver Valley) ins Zentrum der Aufmerksamkeit für emissionsfreie KI-Energie. Trotz starker Kursrückgänge seit dem Börsengang bietet die Kombination aus Big-Tech-Nachfrage und SMR-Technologie erhebliches Potenzial.",
-  "kursanalyse": "Die Aktie von X-energy (XE) steht bei 9.51 USD (Stand: 18.12.2026). Da das Unternehmen erst am 24.04.2026 an die Börse ging, wird die Historie als zu kurz eingestuft. Die Volatilität ist mit 96.0 % extrem hoch, und der Abstand zum 1-Jahres-Hoch beträgt -73.6 %.",
-  "mustervergleich": "Der Mustervergleich (basierend auf 5 ähnlichen Treffern) zeigt einen 20-Tage-Median von 25.7 % (60 % positiv) und einen 60-Tage-Median von -16.6 % (40 % positiv), verglichen mit Grundraten von 0.5 % bzw. 2.0 %. Die Fallzahl ist gering.",
-  "nachrichtenlage": "Bloomberg und POWER Magazine berichteten, dass Amazon plant, 12 X-energy-Reaktoren am Standort von Vistra in Pennsylvania einzusetzen, um den enormen Strombedarf von Rechenzentren zu decken. Gleichzeitig gab es eine SEC-Meldung über einen größeren Insider-Verkauf (CEO Jeffrey Clay sell 350.000 shares) im Dezember 2026.",
+  "urteil": "neutral",
+  "fazit": "X-energy profitiert stark vom wachsenden Energiebedarf von KI-Rechenzentren durch strategische Partnerschaften wie die geplante Reaktor-Belieferung für Amazon. Dennoch sorgen hohe Volatilität, negative Kursrenditen und Insiderverkäufe für ein gemischtes Bild.",
+  "kursanalyse": "Die Aktie XE verzeichnet einen Kurs von 9,51 USD mit einer Rendite von -5,7 % im letzten Monat und -39,7 % über 3 Monate, bei einer sehr hohen Volatilität von 96,0 %. Vergleichbare Unternehmen wie OKLO und SMR befinden sich im Abwärtstrend, während etablierte Energieversorger wie CEG stabiler agieren.",
+  "mustervergleich": "Der Vergleich ähnlicher Kursmuster (60-Fenster-Tage) zeigt einen Median von 25,7 % nach 20 Tagen und -16,6 % nach 60 Tagen (verglichen mit einer Grundrate von 0,5 % bzw. 2,0 %). Aufgrund der geringen Fallzahl und der stark schwankenden historischen Treffer ist dieses Signal mit Vorsicht zu interpretieren.",
+  "nachrichtenlage": "Berichten zufolge plant Amazon den Einsatz von 12 X-energy-Reaktoren am Standort Beaver Valley, um Rechenzentren mit emissionsfreier Energie zu versorgen. Gleichzeitig zeigt Form-4-Meldung einen Insider-Verkauf von CEO Jeffrey Clay (350.000 Aktien für 2,9 Mio. USD) am 18.12.2026.",
   "chancen": [
-   "Strategische Partnerschaft bzw. Nachfrage durch Big Tech (Amazon) für KI-Rechenzentren",
-   "Fortschrittliche Small Modular Reactor (SMR) Technologie (Xe-100)",
-   "Hohes Potenzial für skalierbare, saubere Grundlastenergie"
+   "Enorme Nachfrage von Big-Tech-Konzernen wie Amazon für CO2-freie Rechenzentrumsenergie",
+   "Fortschrittliche Small Modular Reactor (SMR) Technologie",
+   "Starke strategische Relevanz im Bereich der Kernenergie für KI"
   ],
   "risiken": [
-   "Signifikante Insider-Verkäufe im Dezember 2026 (CEO)",
-   "Sehr hohe Volatilität (96.0 %) und starker Kursverlust seit dem IPO",
-   "Lange Genehmigungs- und Bauzeiten für Kernkraftprojekte"
+   "Sehr hohe Volatilität und anhaltender Abwärtstrend bzw. kurze Kurshistorie",
+   "Lange und komplexe atomrechtliche Genehmigungsverfahren",
+   "Insiderverkäufe auf Führungsebene"
   ],
   "beobachten": [
-   "Ende der Kommentarfristen für nukleare Regulierungen am 21.12.2026",
-   "Offizielle Bestätigung und Details zum Amazon/Vistra-Großprojekt",
-   "Weitere Insider-Transaktionen laut SEC-Form 4"
+   "Fortschritte bei der Umsetzung des Amazon-Projekts",
+   "Kommende regulatorische Entscheidungen der Nuklearbehörden"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "X-energy",
   "score_bei_analyse": 82,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "XE",
@@ -43671,7 +43670,7 @@
      [
       "2026-05-01",
       205.5,
-      327.9852
+      327.9851
      ],
      [
       "2026-05-08",
@@ -43681,7 +43680,7 @@
      [
       "2026-05-15",
       232.2,
-      370.5729
+      370.573
      ],
      [
       "2026-05-22",
@@ -43711,7 +43710,7 @@
      [
       "2026-06-26",
       190.3,
-      303.7124
+      303.7125
      ],
      [
       "2026-07-03",
@@ -43731,7 +43730,7 @@
      [
       "2026-07-24",
       181.8,
-      290.133
+      290.1331
      ],
      [
       "2026-07-31",
@@ -44115,27 +44114,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -44466,68 +44465,68 @@
     "grundrate_positiv_60t": 58
    },
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
    {
-    "titel": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania - POWER Magazine",
-    "quelle": "POWER Magazine",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkRaSzRRd2QtUThxbndSdVdnOUx4QUZoQ1pVTTFCVXdJaF9aZFMtaDE2SEpIZ2xMdTVDeHdVWmlwT2lTS0RZQ29DcTNpV1BPUE1OVTVvc29TVi13bjJOc3ViMmxSSTVYcm8td0x2ak5YN2hfWGdEbVVTMFVFd3NNVjY0R1BkNVRLd0lRMno2S1FSMG5JSktUQ2F3UW4?oc=5"
+    "titel": "XE Dec 2026 10.500 put (XE261224P00010500) stock price, news, quote and history - Yahoo Finance UK",
+    "quelle": "Yahoo Finance UK",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jRVNsNDQtbURKT2FwdmtEMzNGb0puTlpuY195RTd0X05BenVDVVdEOW9ERmFjcVAtU2FnQzlkVnRfdDZzVFBmS2t5Yng4OEZWWWFYSFJXekJMNU5lOWl1cktzNA?oc=5"
    },
    {
-    "titel": "A Single-Track Hero Made For Kids, But Plenty Fun For Adults: 2026 Zero XE Review - RideApart.com",
-    "quelle": "RideApart.com",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFVYTVpnSndsa01OdTRJeWlSdkcwRHlNQzQ2RlJta1BKYk5XcTJDa05iTkFuaG9UMmxDMVRmQVBRX2NNdnlmUmhfeEplRXZWQ1ZoVWZlWEVSQThFMlN6S1ZyRmdCbXNfM1p2eDYwR09xcXpMTTFtYUxVYmRYbXkzanI2VW8tLW51Tm5MVC1sWUJUTXY0WTRqemFFTWZQMER1QzRYMXV3WVBtTl84VjNRd0lmVWs?oc=5"
-   },
-   {
-    "titel": "X-Energy (Nasdaq:XE) - Stock Analysis - Simply Wall St",
-    "quelle": "Simply Wall St",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1c3pHNG9SVVhYSGNWM2pjWVYxdDltSHR6blBpb3Qta25SampYekN3bHRxWHZacEJsdzBhNGlvLUtlM09nUDM5T251MDJaRGQ1UWpRSEtDcWxiSXVoRnJ5TGhIM1UyMm9BUXBIcE5yMEVtUQ?oc=5"
-   },
-   {
-    "titel": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania - Bloomberg",
-    "quelle": "Bloomberg",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5"
-   },
-   {
-    "titel": "XE Dec 2026 17.000 put (XE261231P00017000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "titel": "XE Dec 2026 6.000 call (XE261224C00006000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xN25IUjBHUnExc0hBOXVqNExxU3FlWV84dllSbXdxWmVwSENMSk1kLWNlbEhMTE56cWx4eFRfeHIwWEp5NkpqTmlWVjJlTTh3WDh3aUN4WE9oQXh5YnN5QlM5TQ?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNM3lFajE1aG96eXNhcXVYWXZWMERRcUpfOFpzUHFESTZBakVYWHktdlI4dFZJMFhIUjBBWTJyVVdaSTNSREh4OVpqNWtKd29fX3ZIWFBrQnQxcjBPcDRRRm1pdw?oc=5"
    },
    {
-    "titel": "XE Dec 2026 17.500 put (XE261218P00017500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "titel": "XE Dec 2026 6.000 call (XE261224C00006000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
     "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tMVQyOWRkdmVmOXZKRzM1Y1VwbFFHSzdFTloya0w2RGJiQnVqakhTVjF4UkhzTDI4cE1fU2pVSi1ac0FoZ2s1a0p2U3JFY0FfSHRCOHpzY2N6MnhoQzR6MUtFaw?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzODU3aXpFaVEzVXlSWFRlbzNENlFoSk1IYWYxUDlMbjdXcE1qYzJmUVZwNEptamJjZEhvWTduSTB2VnNDT05UUVB3dUdjY3N4OGMyWGlkYkQ0SzZobExCMkVPcmlEc1ZqQmlR?oc=5"
    },
    {
-    "titel": "XE Dec 2026 18.000 put (XE261218P00018000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "titel": "XE Dec 2026 5.500 call (XE261224C00005500) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
     "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41TlBmUi1CTS1QYkFpcS1aNDJTaFVLRnk0QjNxRXBCb0dOUlVEalF0aEhoRlJaZXM4aU1kM2NYRnhRempzMkM1dW9mRl9TeUdPSmRYbzRDa3huRWZPdU1JS0lXZ2lyM1owV3I4?oc=5"
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mV2VWSUl6NXpaZ0t6Z3FBOW5BemlsZVhPenNBSlluZzBGZU9GNFhzLVFXd0ZBU25LcG9tNTkzWTA0eF8tWWhZY1NwQ0ZXMmlSM2VtcXRkUlNOdFI1YlA0aGkzbmMtaUd1M0lj?oc=5"
    },
    {
-    "titel": "Amazon Plans to Invest in Vistra’s Pennsylvania Nuclear Project - TradingView",
-    "quelle": "TradingView",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjVPUW5ybWZUamdabU5KOGNkSk92NUJEN1N2Wl9mTzFfc0V0WDlrLXhZYWNfYzVPd1c4VFk1TW9UTV9iOW5yS01POF9EU21pZi1aV3FjUjFqYjBzZi10cnFxSHZsdE53aVA0SzlzQVNVMXRJem5MaDhYS0tlN1FEUFJUblEwTXlLUlRQcWdoemJNU2sxUXFmSHROQzNhaTlMU3FWb01MLURYaWpuenlWQnhKamdITXRiR1BxbFh2ZXlMLWhv?oc=5"
+    "titel": "XE261224P00007000 Interactive Stock Chart | XE Dec 2026 7.000 put Stock - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Eb2x1LWhLMEQ3TkhBb3hnd2ppMldSTEM0ZS1TWmVSNTZxRzVNLWxiTGFBQlZpWXZlWHpBeEFpRUdTcnFzcklLakJsRVBrUlliU1dEdzdjZkMxRlJFaWc?oc=5"
    },
    {
-    "titel": "Amazon reportedly plans 12 X-energy reactors at Vistra's Beaver Valley - MLQ.ai",
-    "quelle": "MLQ.ai",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREhGRzA4NFozTU5tbldsX3VrUGllYkNfcHpPdjJrOTZYSkVtX3VCanlFQktQU3BuZHdlbjRZb05HMUdGQk9SblJJbm9keWJwQks4NkpTdTNyUk12dTlKWFhBdzdDaWM2c2JPTXY5MnI4Y3hzcDh0a19nQzFCUmdVRFRmX25yeVo0a1ZFZU5XZ0llTTV1?oc=5"
+    "titel": "XE261224C00007500 Interactive Stock Chart | XE Dec 2026 7.500 call Stock - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lZnFBMWp4MDNjQUxOeVktYTE2dmZUSU9sR2ktQW8xZDVRVjltRU5Hdi1UcEMxbWJob0wtSGViS2FPOGdQTktjYXBockZrYTBCOGdFYml6S2MxZ2xkMnc?oc=5"
    },
    {
-    "titel": "US data centre developer to evaluate Xe-100 deployment - World Nuclear News",
-    "quelle": "World Nuclear News",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWZid241RlBfX3RWSDJaY1hmeHR2VmgxT3VZM01MbmxrMUZDQWxuTFRxU3FENU0zekdxbGNmbG5CYVlabmg5cm9qblgzdUZjbmxhcndnRE9lQjdwVkdtWEE2aGtudkExSzNjS0xPYWFIbENSXzZLNVdYWmljT21TWkJFcklINm85UXNnRzBRYzR0dDBSRXJ5NlhR?oc=5"
+    "titel": "XE Dec 2026 7.000 put (XE261224P00007000) stock price, news, quote and history - Yahoo Finance Australia",
+    "quelle": "Yahoo Finance Australia",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ROVRCUG5uTmRUM0lKVTZnSkpBbW4wbXY5bUdmal9TSi1xT1E2bGVSRTV4NjJRQkpiU3k2cGtFTDBSMklYNlVRdmZxa2xPLTZ6T1pBaFJmekFSRFBtSUJSWW9ITQ?oc=5"
+   },
+   {
+    "titel": "XE Dec 2026 17.000 put (XE261224P00017000) interactive stock chart - Yahoo Finance Australia",
+    "quelle": "Yahoo Finance Australia",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5PMERiX3Jpc2Joam1XZ0JVMkZZaHZMUFYxd0tRbWE5cmh0U3RmNDJnWnNhbUdEYTZEdG9GTUF2bGlmM09JdEJ5LW04ekxEWDYySzl5bllZVmhFU295bzlfWVlZOWhYNXpUbVdN?oc=5"
+   },
+   {
+    "titel": "XE Dec 2026 6.000 call (XE261224C00006000) interactive stock chart - Yahoo Finance Australia",
+    "quelle": "Yahoo Finance Australia",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9jZFRKMWd0TW5uUnRFcjVsQ2diN2lkRWNDY252U3BuTE92aG9SU19FZ0o5clJZTjNYcTlVNmI3c2hfWnQtWUFVWWdKa1pnNi1Od1hsVWpQY3pWMXFGdFU1MXBIMnNMTHVraExv?oc=5"
+   },
+   {
+    "titel": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVUVRWElfQkFXcDhDUHA2MUtPRHRwQjFjSmJQeTJKT3Jnd3UwNzdobEkyRF9zbHZRTjA4aVU0Sl95UjBqZlVyVDN4WTdLWkRObG1SVDhyMkgwb1VVZzAtbW5zbW9RUU1DM2lkWU9WVHZOdG56c3NlNG5ISW9Xc2dwQzlBOFNodEstenNsODM0RmwyN1hJTHlUUXV4M2pJMkwwbG1pUXVDdkVHS2M1d0JoU3M0VUJCWmZHdjl2bjVHcm5yam02Nk1Ldm52M1AzSmE3SUZ1MzY0aGJudm8?oc=5"
    }
   ]
  },
@@ -70617,31 +70616,30 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "positiv",
-  "fazit": "Anduril befindet sich in fortgeschrittenen Gesprächen für eine neue Finanzierungsrunde bei einer massiven Bewertung von über 105 bis 120 Milliarden US-Dollar. Die Nachfrage des Pentagons nach autonomen Systemen und Drohnenflotten treibt das Wachstum rasant voran.",
-  "kursanalyse": "Als privates Unternehmen verfügt Anduril über kein eigenes Börsenkürzel. Vergleichbare Defense- und KI-Firmen wie Palantir (PLTR) zeigen starke Aufwärtstrends mit einer 6-Monats-Rendite von 59.0 %, während AeroVironment (AVAV) im letzten Monat um 35.8 % zulegte.",
-  "mustervergleich": "Ein direkter Mustervergleich ist nicht verfügbar. Die historische Entwicklung vergleichbarer Startups wie Palantir nach dem Börsengang zeigt jedoch langfristig extreme Outperformance-Muster.",
-  "nachrichtenlage": "Medienberichte (u.a. 24/7 Wall St., Business Insider) bestätigen, dass das Verteidigungs- und KI-Startup Anduril eine Kapitalrunde bei einer Bewertung von über 105 Milliarden US-Dollar anstrebt. Zudem erhielt das Unternehmen gemeinsam mit SpaceX und Palantir Aufträge zur Steuerung kompletter Drohnenflotten des Pentagons.",
+  "fazit": "Anduril positioniert sich als führendes Verteidigungs- und KI-Unternehmen mit massiven staatlichen Aufträgen und verhandelt über eine Bewertung von über 105 Mrd. USD. Die starken Partnerschaften mit dem Pentagon und technologische Weiterentwicklungen untermauern das wirtschaftliche Potenzial.",
+  "kursanalyse": "Da Anduril nicht börsennotiert ist, erfolgt die Einordnung über börsennotierte Vergleichsunternehmen wie Palantir (PLTR) und Lockheed Martin (LMT). Palantir verzeichnet einen starken Aufwärtstrend mit einer Rendite von 30,4 % im letzten Monat und 59,0 % über 6 Monate, was die hohe Nachfrage nach KI-Verteidigungslösungen widerspiegelt.",
+  "mustervergleich": "Keine historischen Kursmuster für die Aktie verfügbar, da das Unternehmen privat geführt wird. Die Entwicklung ähnlicher börsennotierter Branchenpioniere wie Palantir nach dem Börsengang zeigt jedoch ein langfristig massives Renditepotenzial (z.B. PLTR mit 2050,1 % Rendite bis heute seit dem ersten Handelstag).",
+  "nachrichtenlage": "Aktuelle Schlagzeilen berichten, dass Anduril eine neue Finanzierungsrunde bei einer Bewertung zwischen 105 und 120 Mrd. USD anpeilt (erwartet im Q1 2027) und gemeinsam mit Palantir und SpaceX vom Pentagon den Zuschlag zur Kontrolle kompletter Drohnenflotten erhalten hat.",
   "chancen": [
-   "Hervorragende Positionierung bei autonomen militärischen Systemen und KI",
-   "Enorme Bewertung von über 105 Mrd. USD bestätigt das Vertrauen der Investoren",
-   "Feste Einbindung in offizielle US-Verteidigungsstrukturen (Pentagon-Aufträge)"
+   "Führende Marktposition bei autonomen Systemen und KI für die Verteidigung",
+   "Massive staatliche Nachfrage und Verträge mit dem US-Militär",
+   "Enormes Wachstumspotenzial durch neue Produktintegrationen"
   ],
   "risiken": [
-   "Starke Abhängigkeit von staatlichen Verteidigungshaushalten",
-   "Extrem hohe Bewertungsansprüche lassen wenig Raum für operative Fehler",
+   "Sehr hohe Bewertungsansprüche von über 105 Mrd. USD",
+   "Starke Abhängigkeit von öffentlichen Verteidigungshaushalten",
    "Langwierige behördliche Beschaffungsprozesse"
   ],
   "beobachten": [
-   "Abschluss der angekündigten Finanzierungsrunde im Q1 2027",
-   "Weitere Verträge und Integrationen von autonomen Drohnensystemen",
-   "Geopolitische Entwicklungen und Verteidigungsetats"
+   "Abschluss der Finanzierungsrunde im Q1 2027",
+   "Weitere Regierungs- und Pentagon-Großaufträge"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Anduril",
   "score_bei_analyse": 88,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -71608,7 +71606,7 @@
      [
       "2026-01-02",
       104.8,
-      485.3501
+      485.35
      ],
      [
       "2026-01-09",
@@ -71628,22 +71626,22 @@
      [
       "2026-01-30",
       133.8,
-      619.2662
+      619.2663
      ],
      [
       "2026-02-06",
       131.5,
-      608.8772
+      608.8773
      ],
      [
       "2026-02-13",
       137.6,
-      637.1934
+      637.1935
      ],
      [
       "2026-02-20",
       138.8,
-      642.7395
+      642.7396
      ],
      [
       "2026-02-27",
@@ -71673,7 +71671,7 @@
      [
       "2026-04-03",
       132.0,
-      611.3105
+      611.3106
      ],
      [
       "2026-04-10",
@@ -71708,7 +71706,7 @@
      [
       "2026-05-22",
       113.1,
-      523.4113
+      523.4112
      ],
      [
       "2026-05-29",
@@ -71865,7 +71863,7 @@
      [
       "2025-12-19",
       100.0,
-      180.2793
+      180.2794
      ],
      [
       "2025-12-26",
@@ -71915,7 +71913,7 @@
      [
       "2026-02-27",
       97.9,
-      176.4942
+      176.4943
      ],
      [
       "2026-03-06",
@@ -72015,7 +72013,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -72035,7 +72033,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -72137,27 +72135,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -72409,7 +72407,7 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
    {
@@ -72467,10 +72465,10 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEkxbmlnVGlvY2t2MmpBUnV2Y1A2N04yMVYzQjZmM05yXzJJR3RLNW1HZS1ic1h3MTQ4THdPOTZJaXpSdFFhcDJkS1dybVhydE1kQnJGU0huMGpEMXEwbDlteHJEcWoxcEpMNWVWOHNmOE0xSnhDV2pOR0Z4RGIwanBlYmt3UEVOc1h5YlJVeE1VRUx3VTNsNDN3WQ?oc=5"
    },
    {
-    "titel": "Anduril backer Lux Capital is opening an Israel office, in talks with former Mossad chief Yossi Cohen - CTech",
-    "quelle": "CTech",
+    "titel": "Anduril HQ sells for $375M in what may be SoCal’s top office deal of the year - The Real Deal",
+    "quelle": "The Real Deal",
     "datum": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wVG5tc3dvT0ZtSkVaWnJaYVlBNkdsSVd1amJhR0RWUGJudzc5eTl4anU1MFJhM0FRSXZlUFJVeGhwSnQ5LWFrenB2c0pjSi1HV09PLURMUTRDRDJoaHJSeTZOSGtfUm42bmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnhzSGtaeFhVb2dnRjJJN2VQRjFlOWlHcTk2aERleFVjUEg1d1N5R2lKRVFSWGVKeklMTWQtcmFydVNNQXJMN2lrazBlY1R5VnpobFlmaDVCeV9NR1FGWVFWU21feWZ6cDlSMjlCV1pkNU95Rk16ZlZFeXh1REFRWm11SHpqc1VrYjFFZ1Uxd05BODJPWmQ1d0RjWnpXNGpMQkw2RnBnQzZfNG9ISEpXZUJ3Z2g?oc=5"
    }
   ]
  },
@@ -110389,32 +110387,30 @@
  "hyperlight": {
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
-  "urteil": "neutral",
-  "fazit": "Der Halbleitergigant Broadcom hat das Photonik-Startup Hyperlight mit einer strategischen Investition von 5 Millionen US-Dollar unterstützt. Dies validiert die Technologie für hocheffiziente optische Datenübertragung in KI-Rechenzentren, wobei das Unternehmen in einer sehr frühen Phase bleibt.",
-  "kursanalyse": "Kein eigener Ticker vorhanden. Vergleichbare Photonik- und Halbleiterwerte wie Coherent (COHR), Lumentum (LITE) und Marvell (MRVL) zeigen im letzten Monat starke Kursgewinne von über 20-37 %, spiegeln aber gleichzeitig eine hohe historische Volatilität wider.",
-  "mustervergleich": "Keine historischen Muster vorhanden. Vergleichsfirmen nach Börsengang sind nicht anwendbar, da Hyperlight privat agiert.",
-  "nachrichtenlage": "Dealroom und MarketScreener berichteten im Dezember 2026, dass Broadcom sich leise mit 5 Millionen US-Dollar an dem Photonik-Startup Hyperlight beteiligt hat, um optische Schalter und Rechenzentrumsverbindungen zu verbessern.",
+  "urteil": "positiv",
+  "fazit": "Der Halbleiterkonzern Broadcom hat sich mit 5 Millionen US-Dollar an dem Photonik-Startup Hyperlight beteiligt. Diese strategische Investition unterstreicht die wachsende Bedeutung von optischen Komponenten für ultraschnelle KI-Rechenzentren.",
+  "kursanalyse": "Hyperlight ist nicht börsennotiert; vergleichbare Hardware- und Halbleiterwerte wie Coherent (COHR) und Lumentum (LITE) zeigen starke monatliche Zuwächse (COHR +37,8 % im letzten Monat, LITE +25,4 %), gestützt durch den KI-Infrastruktur-Boom.",
+  "mustervergleich": "Keine historischen Muster oder Börsenkursdaten für Hyperlight verfügbar. Die Beteiligung durch Broadcom dient jedoch als starkes industrielles Gütesiegel in einer ansonsten frühen Finanzierungsphase.",
+  "nachrichtenlage": "Broadcom hat sich mit 5 Millionen US-Dollar an Hyperlight beteiligt, um photonische Chip-Technologien voranzutreiben, die für die Reduzierung von optischen Verlusten in Rechenzentren entscheidend sind.",
   "chancen": [
-   "Strategische Rückendeckung und Validierung durch Broadcom",
-   "Enormes Potenzial von Photonik-Chips zur Reduzierung des Energieverbrauchs in KI-Rechenzentren",
-   "Wichtige Durchbrüche bei der Reduzierung optischer Verluste"
+   "Strategische Validierung durch die direkte Beteiligung von Broadcom",
+   "Schlüsseltechnologie für photonische Chips in KI-Rechenzentren",
+   "Potenzial zur Lösung von Engpässen bei der Datenübertragungsgeschwindigkeit"
   ],
   "risiken": [
-   "Sehr frühe Unternehmensphase mit geringem Finanzierungsvolumen (5 Mio. USD)",
-   "Hoher Wettbewerbsdruck durch etablierte Optoelektronik-Konzerne",
-   "Müssen kommerzielle Marktreife erst noch in großem Stil unter Beweis stellen"
+   "Sehr frühe Unternehmensphase mit geringem Finanzierungsvolumen im Vergleich zu Großkonzernen",
+   "Hoher Konkurrenzdruck im Halbleiter- und Photoniksegment"
   ],
   "beobachten": [
-   "Weitere Partnerschaften und kommerzielle Produktankündigungen",
-   "Fortschritte bei der Integration von Photonik in Broadcoms Plattformen",
-   "Allgemeine Entwicklung der Halbleiter- und Photonikmärkte"
+   "Kommerzialisierungserfolge der photonischen Switches",
+   "Ausbau der Partnerschaft mit Broadcom"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Hyperlight",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -110612,7 +110608,7 @@
      [
       "2026-01-23",
       94.2,
-      318.2958
+      318.2957
      ],
      [
       "2026-01-30",
@@ -110652,7 +110648,7 @@
      [
       "2026-03-20",
       91.4,
-      308.8081
+      308.808
      ],
      [
       "2026-03-27",
@@ -111443,7 +111439,7 @@
      [
       "2026-03-06",
       106.6,
-      89.4836
+      89.4835
      ],
      [
       "2026-03-13",
@@ -111655,7 +111651,7 @@
      [
       "2025-12-19",
       100.0,
-      180.2793
+      180.2794
      ],
      [
       "2025-12-26",
@@ -111705,7 +111701,7 @@
      [
       "2026-02-27",
       97.9,
-      176.4942
+      176.4943
      ],
      [
       "2026-03-06",
@@ -111805,7 +111801,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -111825,7 +111821,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -111927,27 +111923,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -112189,7 +112185,7 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
    {
@@ -112215,12 +112211,6 @@
     "quelle": "Moomoo",
     "datum": "2026-12-16",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZFlBODVBZ3hfaXlIcVgzd1U2cm1LZEtWY1FlVmxXUDFEZ2U5c2dhbHl0ajF2ekxmSlJqb3JmejBydmhPeXhLMEZhYlNBbEV6dGs4aWtLRkY0YUNERnkyZEdncENWaVpHdkZlTXUzaGxFUVZtQzd0R0c4NUVycDJKeF9EMS1CaW5PS012LXVwQW8tZzEtal9WXzJwdWlVUDFHYTF4MllRb1JQM2RXa2Fz?oc=5"
-   },
-   {
-    "titel": "Broadcom (AVGO) Quietly Backs Photonics Startup Hyperlight - GuruFocus",
-    "quelle": "GuruFocus",
-    "datum": "2026-12-16",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWVpdjROcHgzSXhwS1Z3enlMcmRudzRGU1lJWkNQcDNzTkM1VWV5RVQ4UF9JZ2REYVVURlUzVXhJS0huOHFvMDRJVVJWeV9ZYVVjOExUMFlKOEZDSl96MUdTbWRSNFM0aFVpREJpS2E4RVNJaEV2eWVyMm95TTFiZkl1cHdyYm9kOXN2RHdsUk5RTjFyZzFvdWZWRQ?oc=5"
    },
    {
     "titel": "Broadcom Invests $5 Million in Photonic Chip Startup Hyperlight - marketscreener.com",
@@ -137589,31 +137579,29 @@
   "aktueller_stand": "Sonstiges",
   "boersenkuerzel": "",
   "urteil": "positiv",
-  "fazit": "Stripe hat die KI-Infrastrukturplattform OpenRouter in einem massiven 7,5-Milliarden-US-Dollar-Deal übernommen. Dies unterstreicht den enormen Wert von API-Routing und Infrastruktur im aktuellen KI-Boom.",
-  "kursanalyse": "OpenRouter ist privat übernommen worden und hat kein eigenes Kürzel. Vergleichbare Infrastruktur- und Cloud-Werte wie Cloudflare (NET) und Datadog (DDOG) zeigen starke Aufwärtstrends mit einer 1-Jahres-Rendite von 93.4 % bzw. 46.9 %.",
-  "mustervergleich": "Keine historischen Kursmuster für OpenRouter vorhanden. Die Kursentwicklung vergleichbarer Börsenneulinge nach dem IPO (wie NET oder DDOG) unterstreicht das hohe langfristige Potenzial von Infrastrukturanbietern.",
-  "nachrichtenlage": "Zahlreiche Berichte (darunter Fortune und FF News) bestätigen die Übernahme von OpenRouter durch Stripe für 7,5 Milliarden US-Dollar. OpenRouter hatte sich als zentraler Aggregator für verschiedene KI-Modelle etabliert.",
+  "fazit": "Stripe übernimmt die KI-Infrastruktur- und Routing-Plattform OpenRouter in einem milliardenschweren Deal über 7,5 Mrd. USD. Dies unterstreicht die enorme strategische Bedeutung von Aggregatoren im KI-Ökosystem.",
+  "kursanalyse": "OpenRouter ist nicht börsennotiert; vergleichbare Infrastruktur- und Cloud-Firmen wie Cloudflare (NET) verzeichnen starke Zuwächse mit einer 6-Monats-Rendite von 67,3 % und einer 12-Monats-Rendite von 93,4 %, was den starken Sektor-Trend widerspiegelt.",
+  "mustervergleich": "Keine eigenen Kursmuster verfügbar. Vergleichbare Firmen nach dem Börsengang wie Cloudflare (NET) oder Datadog (DDOG) zeigen langfristig solide Kursrenditen (NET mit 1982,4 % bis heute), auch wenn kurzfristige Schwankungen üblich sind.",
+  "nachrichtenlage": "Stripe hat die Übernahme von OpenRouter für 7,5 Mrd. US-Dollar bekannt gegeben. Berichte zeigen zudem, dass OpenRouter stark von großen Modellanbietern wie DeepSeek und Anthropic frequentiert wird.",
   "chancen": [
-   "Sehr lukratives Exit-Ergebnis für Investoren (Übernahmepreis von 7,5 Mrd. USD)",
-   "Starke strategische Passung zur Zahlungs- und Infrastrukturplattform von Stripe",
-   "Bewährte Position als führender Routing-Dienst für diverse KI-Modelle"
+   "Zentrale Rolle als Routing- und Aggregationsplattform für LLMs",
+   "Starke Validierung und finanzielle Power durch die Übernahme von Stripe",
+   "Hohe Wachstumsraten im Bereich der KI-API-Infrastruktur"
   ],
   "risiken": [
-   "Integrations- und Reibungsverluste bei der Übernahme durch Stripe",
-   "Wettbewerbsdruck durch direkte API-Angebote großer Modellanbieter",
-   "Abhängigkeit von der Stabilität der zugrundeliegenden KI-Modelle"
+   "Integrationsrisiken im Stripe-Konzern",
+   "Intensiver Wettbewerb durch direkte API-Angebote großer KI-Labore"
   ],
   "beobachten": [
-   "Details zur Integration von OpenRouter in das Stripe-Ökosystem",
-   "Entwicklung der Token-Marktanteile verschiedener LLMs (Anthropic, DeepSeek)",
-   "Reaktionen von Wettbewerbern im Infrastruktursegment"
+   "Vollzug der Stripe-Übernahme und organisatorische Eingliederung",
+   "Entwicklung der Token-Volumina auf der Plattform"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "OpenRouter",
   "score_bei_analyse": 74,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -138612,7 +138600,7 @@
      [
       "2025-12-19",
       100.0,
-      180.2793
+      180.2794
      ],
      [
       "2025-12-26",
@@ -138662,7 +138650,7 @@
      [
       "2026-02-27",
       97.9,
-      176.4942
+      176.4943
      ],
      [
       "2026-03-06",
@@ -138762,7 +138750,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -138782,7 +138770,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -139151,27 +139139,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -139450,20 +139438,32 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "Best Unified LLM APIs in 2026: OpenRouter Alternatives Compared - Craving Tech",
+    "quelle": "Craving Tech",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTZ1YW93b2JzbXlhVkI3cTd3ZjJQdWJOTVRfRTJrRmNvSnAyLVM4d2dIMXhvSmFURlZUT19ZeldfMFczblN4Snpzek10Y2U2MFpZazAtM1pqdG13eDdrMUNDN1BqYU02dFkxamtPOFpCSTBXM2gxNldSd1IybGhNVHEzQlFWN3RJbWJpU1VPSkctQUItZnJ0Vk9jaw?oc=5"
+   },
+   {
+    "titel": "Perplexity Guardian Arrives on OpenRouter - remio",
+    "quelle": "remio",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1cDFYZWhBY0ZuX1RNWmFJeVRqZnBpaU9rM0R2RFcybU9kR0JkWXVJZHFodGkyV041bUVtcGI4MkpxbmZYaVhLamtRTHViMC13U2JpaHpNeWJHdGJmU0dpak5aazFTZkhqVjI1dDVkMnNwU1VRRUhDekpkcw?oc=5"
+   },
+   {
+    "titel": "This Week in AI (Dec 13-19): DeepSeek's record OpenRouter share; Nvidia's revenue sharing GPU terms - Smartkarma",
+    "quelle": "Smartkarma",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHB6Unc1MWVEaTlnRDRsSjZndTY5eGVsMFF3SFlrYkNTY3k0eXhDY2VMMzNZYlFJWTBMTVg3RHM5R0paV3U5c2ZCNU1Wa1V3emdUYWZWb3FWWDJKNGR0MVQxUktUdXV3T05scV85bEpTdXRUaDdGWnVJNHc2NWpXWGgxQTd3TG83SW9YUnJSX0V6SElhUnNOaGlsMmZOM1hPanFId0lqb3dEZGJBUXBTSTdnMWY0OU03XzU3Nkk5WHhVOXBTRkJWaHhFdw?oc=5"
+   },
    {
     "titel": "OpenRouter Stripe acquisition gateway - Startup Fortune",
     "quelle": "Startup Fortune",
     "datum": "2026-12-19",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZY2RfMk1BVHJZM3lHeW1Bd2ZMVExhRENmNmlxMi15YmR2bWFHMXozV2lCT0hMOEJsaXJnZ3cxcmZzWHdQLVNtVGNUMEdPaWhZVHh0SmZHcDhzZFJyYUxRTG9GZUNmaUxWMEVLNlRpLXkteklBSWt2Uw?oc=5"
-   },
-   {
-    "titel": "Prime Intellect releases Intellect-4 with MIT weights, free on OpenRouter - Pasquale Pillitteri",
-    "quelle": "Pasquale Pillitteri",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclFnemFxcDYzcDV5SXpObHZuYl9zQlB6RmstMThoeXBtUlVlZVZQZm1sRDd6YXRrdGZPZFV4cEtQczc0T29Zb1dMWDVxSUxKLWVNV21URHpUYVBjMENKZThPZm9NTUhNQlk5MUxiY1dMRnNfekZpMldKXzNFRjFLTGZlWW45SXprQUltLWdRNVpaRHVwMkkwZjFqU1Bmak5L?oc=5"
    },
    {
     "titel": "Anthropic Took 31% of OpenRouter Spend on 6% of Tokens - FourWeekMBA",
@@ -139478,6 +139478,12 @@
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1VYLWFMUWc4QUJTdWg5LUpiSjVtS2pfQ1g0RTV0eWtyWU02aHFPMmF4NVhBZlpsVmZqcG90a1NxZmZ5emMwc2pTcE5iREoyOHNST29RNmhTalNha0ZZQ1JRNDhzblV1dkEyU3ZvajNQd29DaHJSblJ0Q1o1d2E2ZFhQYV9uZw?oc=5"
    },
    {
+    "titel": "Prime Intellect releases Intellect-4 with MIT weights, free on OpenRouter - Pasquale Pillitteri",
+    "quelle": "Pasquale Pillitteri",
+    "datum": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPclFnemFxcDYzcDV5SXpObHZuYl9zQlB6RmstMThoeXBtUlVlZVZQZm1sRDd6YXRrdGZPZFV4cEtQczc0T29Zb1dMWDVxSUxKLWVNV21URHpUYVBjMENKZThPZm9NTUhNQlk5MUxiY1dMRnNfekZpMldKXzNFRjFLTGZlWW45SXprQUltLWdRNVpaRHVwMkkwZjFqU1Bmak5L?oc=5"
+   },
+   {
     "titel": "OpenRouter has two uncensored models and neither is abliterated - Pasquale Pillitteri",
     "quelle": "Pasquale Pillitteri",
     "datum": "2026-12-19",
@@ -139490,28 +139496,10 @@
     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9xZTlaUThWVF9xbF9vcW15czdfanE2bWpQV0J6bnZrY1FWOFNnQUVZNU95cy1RbjZSQzZGQWduMEZ1dw?oc=5"
    },
    {
-    "titel": "Google’s Fund Won on OpenRouter. Both Bidders Were Its Own Bets - Business Model Analyst",
-    "quelle": "Business Model Analyst",
+    "titel": "Prime Intellect launches INTELLECT-4, built to call itself for backup - Digg",
+    "quelle": "Digg",
     "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWFsSnE1UEdscnNISThZejNLTnlqb0RweTBwS3p2aXZrdlFXM3Q3WlZ1aUs1YnVEcTB5RnUySnlaNTU4aHBpSWVnLXpWcHhudVdjQjdnQm9oMGE1SVNEZl96NEgyVzB4S19HNjBvTU1BSFBNUUsyWERuLVFmWUpUbUg0YTRuMGstX3RReQ?oc=5"
-   },
-   {
-    "titel": "CapitalG’s Mo Jomaa says he’s most proud of taking a ‘contrarian’ narrative when leading a $113 million investment in OpenRouter. Months later, it was acquired for $7.5 billion - Fortune",
-    "quelle": "Fortune",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbHRSbXNYeUxnak80dmdqNjlOdmRsMmRaTW5nSTVDVDdXMTluSU5tRG1sSHZUNkNOTEFVVDFtemZlN01MTUVmcmxfaGRHd2dJdC02MXVsZ1pZNV9pR1E1RHhhbzlpNllLNHdBV1YyWUZZX2dFTExaUU8xTE9pUWx3MXBmUThjVzA0SnhlZFpJckZvY2dFa3FEMC1ZS2xIVVVTd0FBRjRQT2E?oc=5"
-   },
-   {
-    "titel": "Top Brands Awards Names OpenCheap Best OpenRouter Alternative Worldwide for 2026 - The Courier-Journal",
-    "quelle": "The Courier-Journal",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWjZNWTBYaVNsOGtWTGF5anpuV3NLU1J5VGhZZXZ2RUVhb05BSDZaOTBMWXQtc210ams2WGdraHJOeFF2RVVNS3hfUU9hU1Y3RkVqWEdFVnZBcWhHaEo3cThYQW5IcjhlZzRHZlA1cUlneFFvX2RXSXd5ajVSUmw1aDJmVjBENzB6cVBvekhsTGJTNnVSTmRzQjJfekdJcHNsNzA0ZTFzOWJ3ODhNSDRpSU1vdHUyUHV1ekVkTEVHNEMxSlpDZWh6dFFUeVhTNTZNazJ1WGVyaw?oc=5"
-   },
-   {
-    "titel": "Stripe Acquires AI Infrastructure Platform OpenRouter in Massive $7.5 Billion Deal - FF News",
-    "quelle": "FF News",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa18zZlFMQzNvd0tDaVNfZ3pyNzJDa0RDOTdGNmp1eUdsUmdiLW1idDcyYkZEamoyeXpFUkU1Y081QlQ1bU1QS2tKTWM0TVNvTENycENLNVpWRFR5MVNEYnJnUXhPUXZXUzBIU3FIUlV1TFF6OWRzb0pIWU83YU9Ja3pvRWVCUDFGN3JzejlzSUJ1WTNJVG5KTFVtYjQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pSzRMcmlWSlhjYkY0ZllyNkVybkdkWG1ZeHItNTlKR3dnZlVkR19UQTZWSjRvbF9xY3VZWlRVUi1qQQ?oc=5"
    }
   ]
  },
@@ -159417,34 +159405,32 @@
   ]
  },
  "constellation energy": {
-  "aktueller_stand": "Börsengang erfolgt",
+  "aktueller_stand": "Sonstiges",
   "boersenkuerzel": "CEG",
   "urteil": "positiv",
-  "fazit": "Constellation Energy profitiert massiv von der steigenden Nachfrage nach CO2-freier Grundlastenergie für Rechenzentren und künstliche Intelligenz. Die Einführung von Project Atlas und eine positive Kursserie unterstreichen das starke wirtschaftliche Potenzial des größten US-Kernkraftwerksbetreibers.",
-  "kursanalyse": "Die Aktie von Constellation Energy (CEG) notiert bei 273.67 USD (Stand: 18.12.2026). Sie verzeichnet eine Rendite von 4.2 % im letzten Monat und 7.6 % über drei Monate, trotz einer Jahressendkorrektur (-23.7 % auf Jahressicht). Der RSI liegt bei soliden 60.3, und es gab einen signifikanten Volumen-Ausreißer am 06.10.2026 mit dem 5.0-fachen des Normalvolumens und einem Kursplus von 12.2 %.",
-  "mustervergleich": "Der Vergleich ähnlicher Kursmuster (basierend auf 5 Treffern, darunter VST und VRT) zeigt einen Median von 14.5 % nach 20 Handelstagen (60 % positiv) und 26.7 % nach 60 Handelstagen (60 % positiv). Dies liegt über der jeweiligen Grundrate, allerdings ist die geringe Fallzahl zu beachten.",
-  "nachrichtenlage": "Aktuelle Berichte heben hervor, dass Constellation Energy weit mehr als nur ein KI-Stromgeschäft ist. Das Unternehmen rollt das 'Project Atlas' für seine Nuklearflotte aus und verzeichnet eine starke Gewinnserie mit einem Kursplus von 21 % in fünf Tagen.",
+  "fazit": "Constellation Energy festigt seine Position als führender Betreiber CO2-freier Kernkraftwerke durch den Start von Project Atlas und massive Partnerschaften wie den 3,6-GW-Leistungsvertrag mit Google. Das Unternehmen profitiert direkt von der Nachfrage der Tech-Giganten nach Grundlaststrom.",
+  "kursanalyse": "CEG notiert bei 273,67 USD mit einer positiven 1-Monats-Rendite von 4,2 % und einer 3-Monats-Rendite von 7,6 %. Der Volumenfaktor von 2,8 und ein Volumen-Ausreißer am 06.10.2026 (Faktor 5,0) unterstreichen das anhaltende institutionelle Kaufinteresse.",
+  "mustervergleich": "Ähnliche Kursmuster zeigen einen positiven Median von 14,5 % nach 20 Tagen (Grundrate 0,9 %) und 26,7 % nach 60 Tagen (Grundrate 3,2 %) bei einer Trefferquote von 60 %. Die geringe Fallzahl relativiert das Bild, stützt jedoch den übergeordneten Trend.",
+  "nachrichtenlage": "Aktuelle Meldungen berichten über einen massiven 3,6-GW-Leistungsvertrag mit Google sowie den Rollout von Project Atlas zur Optimierung der nuklearen Flotte für industrielle Großabnehmer und Rechenzentren.",
   "chancen": [
-   "Monopol- und Marktführerschaft bei US-Kernkraftwerken",
-   "Enormer Rückenwind durch Direktverträge mit KI-Rechenzentren",
-   "Projekt Atlas optimiert die Stromerzeugung für industrielle Großabnehmer"
+   "Größter Betreiber von Kernkraftwerken in den USA mit exzellenter Infrastruktur",
+   "Direkte Profiteursposition durch Großverträge mit Tech-Giganten (Google)",
+   "Stabile fundamentale Nachfrage nach CO2-freier Grundlastenergie"
   ],
   "risiken": [
-   "Hohe Kapitalintensität und komplexe atomrechtliche Regulierung",
-   "Volatilität im breiteren Energiesektor und makroökonomische Schwankungen",
-   "Starke Kursrückgänge im Jahresverlauf zeigen zwischenzeitliche Verwundbarkeit"
+   "Strikte atomrechtliche Regulierung und hohe Kapitalintensität",
+   "Zyklische Schwankungen an den Energiemärkten"
   ],
   "beobachten": [
-   "Quartalszahlen CEG am 24.02.2027",
-   "Fortschritte beim 'Project Atlas'",
-   "Weiteres Volumenverhalten und institutionelles Kaufinteresse"
+   "Quartalszahlen am 24.02.2027",
+   "Weitere Integration von Rechenzentren in das Stromnetz"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Constellation Energy",
   "score_bei_analyse": 80,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "CEG",
@@ -159900,7 +159886,7 @@
      [
       "2026-01-02",
       101.5,
-      164.5048
+      164.5047
      ],
      [
       "2026-01-09",
@@ -159940,7 +159926,7 @@
      [
       "2026-02-27",
       106.8,
-      173.1268
+      173.1267
      ],
      [
       "2026-03-06",
@@ -161053,7 +161039,7 @@
      [
       "2026-05-01",
       205.5,
-      327.9852
+      327.9851
      ],
      [
       "2026-05-08",
@@ -161063,7 +161049,7 @@
      [
       "2026-05-15",
       232.2,
-      370.5729
+      370.573
      ],
      [
       "2026-05-22",
@@ -161093,7 +161079,7 @@
      [
       "2026-06-26",
       190.3,
-      303.7124
+      303.7125
      ],
      [
       "2026-07-03",
@@ -161113,7 +161099,7 @@
      [
       "2026-07-24",
       181.8,
-      290.133
+      290.1331
      ],
      [
       "2026-07-31",
@@ -161230,27 +161216,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -161563,9 +161549,45 @@
     "grundrate_positiv_60t": 61
    },
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "MASSIVE POWER DEAL: Google Enters Massive 3.6-GW Power Deal with Constellation Energy - EnergyNow.com",
+    "quelle": "EnergyNow.com",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXRoQ2ZLWk1oemNaN2ozYkdBdTAyV2VjbGNEOGZxMDEyVTBCQndvTmxWQU5ESkdKcVBGSTVmcHhBOWwxbzRGZFpmekF0YzVhNnVDcnhIcHFQUjNhcWVMZWlmNXQydUlsQU5kMnFjejVnODJnaHhBLU83MThTbzByTVFJdXFkR1dTTzdhcExFVURkUm5BYV84dWlFUWI?oc=5"
+   },
+   {
+    "titel": "Constellation Energy Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events - CryptoRank",
+    "quelle": "CryptoRank",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbEc5dWhIZWk1TFZxOGpEVG1iSER5Z1VpWWFPMkk0dXN6MldSUGNDWXpTTFF2Und5dGQtZlJYWmMwdHdNMEtKUlpUWkpuZ2hiemc5MzhXN1VDQms4NU04ZGN2NTd5U3JXM0I2cHU4dUpJcGRBS3hKa2NnRkJFR2NYcXZOenR1RUxSSDVjdA?oc=5"
+   },
+   {
+    "titel": "CEG Jan 2027 235.000 call (CEG270122C00235000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIaEZTODNFN3hNZnhyUXhidHI5R3k5S24wWkJPay10cW55NkxsaUZZVm9lZFdxbUFzMHl0UzZKLXRRZnUyOGJYUVhzQmRFR19tTjlqRG9Mdk1yRDJTOGxIVGVxa2Y?oc=5"
+   },
+   {
+    "titel": "CEG Dec 2026 210.000 call (CEG261224C00210000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QZ2FPaHB3RGY2VzdGdE5lbUI4dVRoWEtId1MySTFzWUJTTnM1Q0ZMM1U0REQyWWFRRUlVdW9BNlFnMmllQ3RDWVF0bzZwUndjeEU4WkNrWUFfVnBaNk1pQ3AzeUs?oc=5"
+   },
+   {
+    "titel": "CEG Dec 2026 252.500 put (CEG261224P00252500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51aWFfRkk1aDZTOUR3eGNZZ1JuR3U0X2JaN1haR2NkajVoSW8wc2F2aXFsV0hEOU8ySkdSbnRYSzh2XzNfT1Azc2dhM19GY2lDZHY0ZlJpRWtING54ZmU2bm9RVzU?oc=5"
+   },
+   {
+    "titel": "CEG Dec 2026 247.500 call (CEG261224C00247500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MTTJoTmVBak9pQWJDV1F4WW9mRm95c1JkRk1hX016ZlV2YkxvWjFRRTRsQnJlUXY5X0Nfb2lOSFVHcTB3TjNVNUg3RmI3T2puV1JIRnE3TDloNm4yV3BGZ2xMTHE?oc=5"
+   },
    {
     "titel": "Constellation Energy Stock Climbs 21% On A 5-Day Winning Streak - Trefis",
     "quelle": "Trefis",
@@ -161585,46 +161607,10 @@
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zZEQ5ZHdJVzg0X1k2SHQ0SHFQaTJiNEtlQjlqU1NCeVhkSVhCSTBFaDhaei11cnVBWkRIeDk4b1pzQ3hrTmpFYUNCZ0hwbkgzcEZNd0tuSXlVUFFOREFDTy04dWw?oc=5"
    },
    {
-    "titel": "CEG Dec 2026 277.500 call (CEG261224C00277500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "titel": "CEG Dec 2026 300.000 put (CEG261224P00300000) Stock Price, News, Quote & History - Yahoo! Finance Canada",
     "quelle": "Yahoo! Finance Canada",
     "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yT2QwME5tczBLYjNTMHhvR3VSMG1sZjNEbjZ3bXdFTy16eW5MSDFWSjZrVXdHVFlaLVowYlh2S1VUMzZwMndRb0NGTXBJb3BGdDV0XzBNV3gtZ3RnT0NkMVV1Skw?oc=5"
-   },
-   {
-    "titel": "CEG Dec 2026 242.500 call (CEG261224C00242500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hM0J0cDRBbGoteVpING56N3o1X2hLZjZrUHFHQWtnWm5wOTNXdWR3VFc3MnB3elI1cjlMdS00UmdkUTg5WXZjbVV2YjZjcmlQdTNxVHZXRTVSay1iMVVBZjNGZUY?oc=5"
-   },
-   {
-    "titel": "CEG Dec 2026 287.500 call (CEG261224C00287500) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPVXh6RnJFVHdBSlRrUTVBZVZBLURJZjBTX0xWd3N4Um9jWnRoYzh3RUk1SFJweWsxRXR0U0Z3NkM2TGxJMk1QRmwwd0l5bk9PQncxWk9LWnJZY1ZydVhUUndaYWU?oc=5"
-   },
-   {
-    "titel": "CEG Dec 2026 287.500 call (CEG261224C00287500) stock price, news, quote and history - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mT00tWFh6WGh4Zm85emE2OUppM2lhRURLQWJFTDhFX3RKX24tRUZ6OVZrUDVUQzI3SHh0elB6RmhESVl6U1VhckhJMkJsZ2RtMjdxdFB4Q01XMzdWM2g4U0FHM0k?oc=5"
-   },
-   {
-    "titel": "Constellation Energy is more than an AI power play. Why I'm buying the stock - CNBC",
-    "quelle": "CNBC",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmE5SExqYlBnZlI2WnNmTUFPTVdGRG5PcGZaMHdIZ0twRWJ4azMtZ0RYdnUtNGNUOENkdTNKR0FtUW1YNmI2ek5iU1Vjd3ViNTBrZVF1M2QyR2hLWW5QMV9FaDRGQk1DczctaXBDYVplQkNKU05adGZkM2I5Z2Fob3RUbXl6QXdDZ1JVV3o2VEFTZmhfZHBnQXJuZEpDWnQtdEVZOC1BRXNEbTJhQmdCZA?oc=5"
-   },
-   {
-    "titel": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer. - The Motley Fool",
-    "quelle": "The Motley Fool",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOEJLRFZBYjNmYUNSTV9LekdhTmZLVW1TeGo0RThIN19jUTU3amhtZUhqcG1tQ2dNZF9TUjA0bzRqNkNKdjktNUxKU3lqY0hJdHN6d0tMZnVWS1l3Z3NyT2s0amMtTG5PWGhxOHhnZUFqdHhjNlhWR3ZXOXVRaEFkWEQyQlpfdmpXNGhXbjFBR1NFcUc4ejY0RmhvN2F2WjFtMmZLQ05FQVVfeUtYaEdIejFPLWtlUXpUQ05mQm1samxZRVlIeGczQ0g4aGo?oc=5"
-   },
-   {
-    "titel": "Where Will Constellation Energy Stock Be in 5 Years? These 3 Nuclear Deals Hold the Answer. - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWVNIX3AzRXB6bHBrVzdJaHBZc0ZxR1lkbkxON0tyTVJoNnVkMVFqN1UteEVnQmxNdHVMVFZGT2ltZ1lZdldtQV9JMG5rNEwwN3dOeUo0dkRhcExrZHJvS1ZLQVpWX3dvLThfbDB4dk03UVJyckxlQUM4UUJjOHpYS0NaOWo1TmNUMEVFSjVBcHJjUWM0ck41cmZGSndxQzVl?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PQ0RLTkd1OTNjTVhuVW84TFVPWDg1UkRwQ2tQVHQ3RFlVR0lITWNHUk9pcWFQVVd5NXpOd0g5RlRhamFicXNsS0FiUUdOanAyaDA2Z0o1Z1IzSXRuX3ZZbVB4Wlc?oc=5"
    }
   ]
  },
@@ -163772,32 +163758,30 @@
  "instinct": {
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
-  "urteil": "positiv",
-  "fazit": "Das KI-Startup Instinct hat in einer enormen Finanzierungsrunde 1 Milliarde US-Dollar bei einer Bewertung von 10 Milliarden US-Dollar eingesammelt. Dies unterstreicht das hohe Vertrauen von Investoren in fortgeschrittene KI-Assistenten und -Infrastrukturen.",
-  "kursanalyse": "Da es sich um ein privates Unternehmen handelt, liegen keine direkten Börsenkurse vor. Vergleichbare börsennotierte KI-Giganten und Softwarewerte wie Palantir (PLTR) verzeichnen starke Aufwärtstrends (Rendite 1m: 30.4 %), während andere Halbleiter- und Technologiewerte gemischte bis volatile Phasen durchlaufen.",
-  "mustervergleich": "Es liegen keine Mustervergleiche für das private Unternehmen vor. Die Entwicklung vergleichbarer Unternehmen nach dem Börsengang (wie PLTR oder CRWV) zeigt historisch enorme Renditechancen, aber auch ausgeprägte Risiken.",
-  "nachrichtenlage": "Berichten von Fortune zufolge hat das KI-Startup Instinct 1 Milliarde USD bei einer Bewertung von 10 Milliarden USD eingesammelt. Das Unternehmen konkurriert im Bereich viraler KI-Assistenten.",
+  "urteil": "neutral",
+  "fazit": "Das KI-Startup Instinct hat in einer Finanzierungsrunde 1 Milliarde US-Dollar bei einer Bewertung von 10 Milliarden US-Dollar eingesammelt. Das hohe Kapitalinteresse spiegelt den Boom von KI-Assistenten wider, trifft jedoch auf einen hart umkämpften Markt.",
+  "kursanalyse": "Da Instinct privat ist, erfolgt die Einordnung über Tech-Schwergewichte und KI-Werte. Microsoft (MSFT) und Google (GOOGL) zeigen zuletzt einen eher verhaltenen Trend (MSFT 1-Monats-Rendite von -10,9 %), während KI-Infrastrukturwerte gemischte Signale senden.",
+  "mustervergleich": "Keine historischen Kursmuster für das Unternehmen vorhanden. Die Entwicklung vergleichbarer Firmen nach dem Börsengang (wie Palantir) zeigt hohes Potenzial, jedoch ist die Fallzahl für dieses private Startup nicht direkt übertragbar.",
+  "nachrichtenlage": "Das Startup Instinct hat laut Berichten 1 Mrd. USD bei einer Bewertung von 10 Mrd. USD eingesammelt, angetrieben durch den Erfolg seines viralen KI-Assistenten, der in Konkurrenz zu etablierten Marktteilnehmern steht.",
   "chancen": [
-   "Hohe frische Kapitalausstattung von 1 Milliarde US-Dollar zur Skalierung",
-   "Starke Positionierung im stark nachgefragten KI-Assistenten-Segment",
-   "Hohe Bewertung von 10 Milliarden US-Dollar spiegelt großes Marktpotenzial wider"
+   "Hohe Finanzierungssumme von 1 Mrd. USD sichert Liquidität für die Entwicklung",
+   "Starkes virales Wachstum des KI-Assistenten",
+   "Hohes Bewertungsniveau spiegelt Investorenvertrauen wider"
   ],
   "risiken": [
-   "Intensiver globaler Wettbewerb gegen etablierte Tech-Giganten (wie Meta)",
-   "Hoher Kapitalbedarf für Modelltraining und Weiterentwicklung",
-   "Bislang keine börsennotierte Transparenz"
+   "Extremer Wettbewerb im Bereich von KI-Agenten und -Assistenten gegen Tech-Giganten",
+   "Hoher Kapitalbedarf für Modelltraining und Betrieb"
   ],
   "beobachten": [
-   "Produktveröffentlichungen und Marktanteile im KI-Agenten-Bereich",
-   "Mögliche weitere Partnerschaften oder strategische Übernahmen",
-   "Entwicklung des breiteren KI-Finanzierungsumfelds"
+   "Markteinführungen und Produktupdates von Instinct",
+   "Reaktionen der Konkurrenz (z.B. Meta)"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Google-Suche: Tageskontingent aufgebraucht",
   "firma": "Instinct",
   "score_bei_analyse": 74,
-  "analysiert_am": "2026-12-20T00:38:48+00:00",
+  "analysiert_am": "2026-12-21T00:31:12+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -164014,7 +163998,7 @@
      [
       "2026-02-06",
       82.6,
-      397.8427
+      397.8426
      ],
      [
       "2026-02-13",
@@ -164034,7 +164018,7 @@
      [
       "2026-03-06",
       84.4,
-      406.5241
+      406.524
      ],
      [
       "2026-03-13",
@@ -164099,7 +164083,7 @@
      [
       "2026-06-05",
       86.1,
-      415.0853
+      415.0852
      ],
      [
       "2026-06-12",
@@ -164311,7 +164295,7 @@
      [
       "2026-03-20",
       98.1,
-      300.3954
+      300.3953
      ],
      [
       "2026-03-27",
@@ -164341,7 +164325,7 @@
      [
       "2026-05-01",
       125.7,
-      384.9152
+      384.9153
      ],
      [
       "2026-05-08",
@@ -164371,7 +164355,7 @@
      [
       "2026-06-12",
       117.3,
-      359.1719
+      359.1718
      ],
      [
       "2026-06-19",
@@ -164426,7 +164410,7 @@
      [
       "2026-08-28",
       113.0,
-      346.1003
+      346.1004
      ],
      [
       "2026-09-04",
@@ -164513,7 +164497,7 @@
      [
       "2025-12-19",
       100.0,
-      180.2793
+      180.2794
      ],
      [
       "2025-12-26",
@@ -164563,7 +164547,7 @@
      [
       "2026-02-27",
       97.9,
-      176.4942
+      176.4943
      ],
      [
       "2026-03-06",
@@ -164663,7 +164647,7 @@
      [
       "2026-07-17",
       112.2,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -164683,7 +164667,7 @@
      [
       "2026-08-14",
       124.6,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -165319,27 +165303,27 @@
      [
       "2025-12-26",
       101.2,
-      621.7724
+      621.7725
      ],
      [
       "2026-01-02",
       99.5,
-      611.039
+      611.0389
      ],
      [
       "2026-01-09",
       101.7,
-      624.523
+      624.5231
      ],
      [
       "2026-01-16",
       100.8,
-      619.1513
+      619.1514
      ],
      [
       "2026-01-23",
       101.0,
-      620.6063
+      620.6064
      ],
      [
       "2026-01-30",
@@ -165600,14 +165584,56 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-20"
+   "stand": "2026-12-21"
   },
   "news": [
+   {
+    "titel": "Meta backs down, allows rival AI agent back on WhatsApp in Israel - Ynetnews",
+    "quelle": "Ynetnews",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzTVZpZy1JS1ZVN1QzVVBTbldRMlN5T2FiaFNod19hUUNQUWdQNDRBU2xJaGZPSnZsMlZieVBva05qcWZwc29xbUVWSnhndkZrQXRFUUZvOE5JTW9BWUhHV2tpX3I1WVdCMVlHVTFn?oc=5"
+   },
    {
     "titel": "Harry Potter’s New Celebrity Cameos Spark Backlash - Instinct Magazine",
     "quelle": "Instinct Magazine",
     "datum": "2026-12-20",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFcy1FTDJVeGZ1VENTLVI0bjBmd3JHaEViVC1jaFRwUDFFNUJIRk5acjZpM3FaM196SlBsZXRGbHZ2R2xaVXN5alpYZW1sYS1xRm9WcWtfenZjcjRpY2ZBR2k1RUpacDFrd2ZxOWxOaw?oc=5"
+   },
+   {
+    "titel": "Muse vs Instinct: When tech giants force us to switch, sticking with the underdog becomes an act of rebellion - Livemint",
+    "quelle": "Livemint",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUDNvUUt1WTBFaVZnMXpUM0UtakljNDBucHVLcTUzN3NoQ2o0VmJYbmdOZmZTY3hTc2puNDlwOE8zQ1NEYmpHRHJJZ3o2bkNJeElza0ZQdy1RQnVMckVJaEVCbXhpeXBnbmlrUHJMMkEwRGVlakNQNjlOaEpMZ3JoWmJaaWl3d2Y3cWl3dURBdGxNLXkyb2d0NGN5bGV5UWlOQXpYU3hLblh2TE1DYmF1R2I0ekw5SVZW0gG-AUFVX3lxTE9ldVFyX0hRdWV4b2ZtY0wzbzVNR0RpdFhOMG56QXhGdlJzTlZqMFNNanp0RzgxXzVoYXBfTWQ4NVQyMC1TMm9OcmZsMlZuSF9VTUlhZXRpcUdIRW43SjkwazhTVG5talBjbTNfMUxQWEM0a1VxRmd1RHVfbkdrX2xkUXhQbFctZTEzNWt4bmd0TnAwcnVEbGdpV1NDSFFsRDZBc3NvekNna1Y0WGNsTlFRNzlVUkw5UExETm96RWc?oc=5"
+   },
+   {
+    "titel": "Billie Eilish and the Freedom of Wearing What You Want - Instinct Magazine",
+    "quelle": "Instinct Magazine",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MNDcwWFppZ28yOHRuWTJLN2RmZDQ5Yk14ekZXQktWeVpNSURNeU5idnlqSzJmQXRmN1dxeEx3UWo2NVRBVmE2N29tSm5FUVA4RDB6cnYxOEVqeThJLVhiTUtEZ3pvdXFZV3dva2dOcWpzWERnd3Rn?oc=5"
+   },
+   {
+    "titel": "Concert Tickets Markup: Your Fave’s Tour Shouldn’t Cost a Kidney - Instinct Magazine",
+    "quelle": "Instinct Magazine",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zb2JPdV9OaTZDeXhxS0NqYkpiZmZrdlhFVThuSlN6YUtqU3UyZG04WTlnMTJMQUFOQUdHV2xQV1RpZDF0VWFTMFltYVJCUjViX2FTdmwxeE9IVnQ4ZjV0eVF3?oc=5"
+   },
+   {
+    "titel": "Instinct’s WhatsApp return in Israel is still expected - NeoTeo",
+    "quelle": "NeoTeo",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOFFKVHhoN0lTN0NlRnBQajVZc2ZpZmViSURUWU9zMlhxRThVX2V3bEU3RnZSR1NBclFoc2F1N290amVYZDR1TkdDZ1otUjJ5a0I5c0Jpa2hMa0Z1U1hLTllqR3JmOWMzZ3Q3RjZac0djbVE2c2p1ZURROTlGbzJRejlpazBOQ0NKZ3dCUFZHVHBBN1lQZnc?oc=5"
+   },
+   {
+    "titel": "Vets agree on the German Shepherd: “These dogs tend to guard the house because they have a strong protective instinct” - TheCoolist",
+    "quelle": "TheCoolist",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdS1HdUZPQXM2UmJMMWZwWVdZMURNZjZ5M3QwUWpvOHNsZEhGbDlmemJxekdVY0RMMVREMmNXLVowNFdHLUpsVHhYQjBna1FCQWIzVDNUTW9XLVFaY2xiYVd6QTUzaklHdkhXSE1rWTJlbmRObHBkRndjRHRGbFFJMlZyU1ozNW55Q2VqZ3dpeGdYZHp4VmdrTnB0QVdVNlVncWtiOG5lN3RoOVJycXFzcFRfYlE?oc=5"
+   },
+   {
+    "titel": "Instinct Bio Technical Co. Holdings Inc. Stock Price Today | BIOT Live Chart & News - Traders Union",
+    "quelle": "Traders Union",
+    "datum": "2026-12-20",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IelV5dWZyOGlFRXNBLWdESmFtRDBwcUxMb3BSamNjN2Z5MmFtTk1nWGFMN0JmMm01dWtxTWhfYzRVeWR2ZFZILVg3YVdIc01CVThDa19JZDdOcHBXSWZvRg?oc=5"
    },
    {
     "titel": "Meet Noah Shinn: The 24-year-old college dropout whose viral AI assistant is taking on Meta’s Muse - Fortune",
@@ -165616,52 +165642,10 @@
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQamxJcFhPQ3BfNWVsbzgzeFhNQnY0VXNJV284TzQwc1lGRmtNek9tbG9NVmlWSDBIZGRtWnEwdlJiRE5PMEsyaExWcy1FUnNRUkk5T25xVDloemMwYVNwX0UtM2w2TDdFYnZzMTd3MkN5OEFOVlcxekY0dzNFdHZHWHV5WWNMTmpVeGprUUpNWGN1VVpmSFZxQkJqdUJoUlVDcW5vUlB3QVphNGViTmg3b0w1R1RhaXpwaV9PTHZxZU1abjVSTTJ6bnpqZjBoa0ZfbzFYbm9rWHRtT2hidE1tTUNjaGk5TmRuVVBXa2lB?oc=5"
    },
    {
-    "titel": "‘He has that killer instinct’ – Aston Martin chief Mike Krack on signing Alonso and his mission to make success ‘the norm’ - Formula 1",
-    "quelle": "Formula 1",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT2FIeElXdkNGMkVKSm11UHJFVlBXVjUzVWRJUTF4dno3M0xNUDJMalNDbVA1YTB6TFQtS3ZLQURFd09sOVctaml3RWRQMWFMSUlIb0UtOVBESFltdF9NRmoyaTZLRHlaVmVpeFIzbllRRHMxd0ZxMHk3UTk5QWdkSE44TDZOMENZekVmeDVvQ2hxSnZWRzU2VkZSR0V5eG5yYnR1S3lGcjBscVNkc2lvSmhrT2VreE5lYncxeXZUdXh5RzlUaHVzNmJuZ2VCVXVHNjFsOGVyZzI4UDQ?oc=5"
-   },
-   {
     "titel": "Dana White Praises Ian Machado Garry’s Killer Instinct - Heavy.com",
     "quelle": "Heavy.com",
     "datum": "2026-12-19",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13WXpvZnlacktfWG5jMHlwUzdHSEF0RWwyYnBuYnZBNUd0V1hpOGZUWklTQnQ2VXBTTHNWb2dMWXBwRVl2WlpBdklMTlhiNmVLRmxDTHpWeXJlX2NDTGdKOTI3cXpCd2E3NHp0V25tbHJUVDBB?oc=5"
-   },
-   {
-    "titel": "Deepwater ranks SpaceX’s Grok first among AI agents, ahead of Instinct and Meta’s Muse - Crypto Briefing",
-    "quelle": "Crypto Briefing",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fc1RQQlhERUZCck55RF9ZLUl0QkJQNGNsaEVCX0dHMFhTMlNtb2MxZjVwVjIxNWRrTDlkMGh6N3VEczZYdXI0OHVCaENwQ1VNUmYwamoyUXBvQ25IOUNJeVFsNWI3a3RlSkR0WHdHbV9WUQ?oc=5"
-   },
-   {
-    "titel": "Gay, Loved, But There’s More: Let’s Talk About Partner Abuse - Instinct Magazine",
-    "quelle": "Instinct Magazine",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VZUF1UFhoaU1MbEdtdWh2ZFdZOGoyM0lXQlJYQUJ0anNiWGxHYzFEbUdJeGFGT0F0S0F1cW95cTVfMFBfYTZqT3FiM2pXb0c3aTlLQUFVLWNPVEhYNTluUmdIbkxIZ0M1?oc=5"
-   },
-   {
-    "titel": "5 Dog Breeds That Can Help Keep Mice Out of Your Home - ParadePets",
-    "quelle": "ParadePets",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEeGxGZklsS2JsSk16WTV4d1NjdExOaXotNnNlZUhsTHdObjRXczN3SlFYbzNuRkQtUWUwTi1XdVMzMW1YdTRfUHdPMktEdS1rcWNqOWp1WTNDdUl1VWEwRmJvN0Y?oc=5"
-   },
-   {
-    "titel": "Russell Tovey Is Playing Alexander McQueen After Years of Manifesting - Instinct Magazine",
-    "quelle": "Instinct Magazine",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53cHh2cmJGZm5zbENqZXI0UmlfYUhsWG1UWWVRdUJpbFRqQUM1Q0xDQ0ctMllFVzdJbTAybUpJZGVKMV9OT21mNUVSWTBhSHNaSUxaUGZDRUhFWlNESm55cFZHRWxXalFjMlRHSGh6TDcyN0ZNc3NpOQ?oc=5"
-   },
-   {
-    "titel": "AI startup Instinct raises $1 billion at a $10 billion valuation — Fortune - UA.NEWS",
-    "quelle": "UA.NEWS",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnVTY1NGR1VtbmY2cTRpdFoxVklVR3BtOURWRGsydm9mUDJOTnRFalZ5UkRpUFhHVzdYUDRpRVRkQWQzMEZhclI3UkFQaUotLXZYTFBNX2ZhMThVd1lwcjRxdHNiTlRnOS1rdG5oZWFNaVlzRE5aRjN4ZHI0TDJVeEhvdkpCcTVpaG9uWHZpTktkVHlsS2E4Qy1IVGQ?oc=5"
-   },
-   {
-    "titel": "First Look at the HD Fan Remasters of Mortal Kombat 2, Trilogy, and Killer Instinct - DSOGaming",
-    "quelle": "DSOGaming",
-    "datum": "2026-12-19",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd1NEdkF5RkFCM19oWndkRmdlUjQ2cHFKMVJaMlJ2VFFjUnB2OXJ4NjRfWjBQYTNILWotMlc2c0tuakhjSkV6TUVnRkVEa2h6Y2R4RjhlZ056Z01aZFhtSW9KeXE4YTZ6dmdFZDZHejZhU2ZqbGwyWV81MWxBdGZKYWFIX3d3UWd2S0JxV3UwTkZMTFEwWUJqRDVTZS1ySkdFcldDYjRJRjloY3hocklrVVZZdWpIU2R6VWZsWVVGS2thRVJZZThN?oc=5"
    }
   ]
  },

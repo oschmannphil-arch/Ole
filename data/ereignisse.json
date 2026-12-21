@@ -1,7 +1,7 @@
 {
  "tsmc arizona": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -727,7 +727,7 @@
  },
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -877,7 +877,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -1207,7 +1207,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -1564,7 +1564,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -2029,7 +2029,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -2227,7 +2227,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2368,7 +2368,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -2378,15 +2378,6 @@
     "acc": "0001628280-26-075026",
     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
     "dokument": "sbenergy-sx1a3.htm"
-   },
-   {
-    "datum": "2026-09-21",
-    "form": "S-1/A",
-    "art": "ipo",
-    "titel": "IPO-Antrag aktualisiert (S-1/A)",
-    "acc": "0001628280-26-062846",
-    "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026062846/sbenergy-sx1a2.htm",
-    "dokument": "sbenergy-sx1a2.htm"
    }
   ]
  },
@@ -2407,7 +2398,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3400,7 +3391,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4795,7 +4786,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -5230,7 +5221,7 @@
  },
  "supermicro": {
   "cik": 1375365,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -5941,7 +5932,7 @@
  },
  "prologium": {
   "cik": 2137754,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": []
  },
  "deep fission": {
@@ -6190,21 +6181,12 @@
     "acc": "0001104659-26-117389",
     "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926117389/tm2627978d1_8k.htm",
     "dokument": "tm2627978d1_8k.htm"
-   },
-   {
-    "datum": "2026-09-21",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
-    "acc": "0001104659-26-109201",
-    "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926109201/tm2625786d1_8k.htm",
-    "dokument": "tm2625786d1_8k.htm"
    }
   ]
  },
  "jabil": {
   "cik": 898293,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -6985,21 +6967,12 @@
     "acc": "0001493152-26-045978",
     "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226045978/form8-k.htm",
     "dokument": "form8-k.htm"
-   },
-   {
-    "datum": "2026-09-21",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
-    "acc": "0001493152-26-043574",
-    "url": "https://www.sec.gov/Archives/edgar/data/2026767/000149315226043574/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
  "spacex": {
   "cik": 1181412,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-11",
@@ -7095,7 +7068,7 @@
  },
  "palantir": {
   "cik": 1321655,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -7569,7 +7542,7 @@
  },
  "nvidia": {
   "cik": 1045810,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -7944,7 +7917,7 @@
  },
  "alphabet": {
   "cik": 1652044,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -8616,7 +8589,7 @@
  },
  "constellation energy": {
   "cik": 1868275,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -8685,7 +8658,7 @@
  },
  "oklo": {
   "cik": 1849056,
-  "abgerufen_am": "2026-12-20T21:29:44+00:00",
+  "abgerufen_am": "2026-12-21T00:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",

@@ -19667,5 +19667,305 @@
   "veroeffentlicht": "2026-12-20T21:05:38+00:00",
   "bewertet_am": "2026-12-20T22:30:55+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "dfb0e717a200eca8",
+  "firma": "Hypersonix",
+  "firma_key": "hypersonix",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Hypersonix hat nach einem erfolgreichen Mach 5+ Flug und einem zweiten US-Verteidigungsauftrag das US-Hauptquartier in den USA eröffnet und namhafte Führungskräfte wie den ehemaligen Pentagon-Chef berufen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 4,
+   "staat": 8
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das australische Hyperschall-Unternehmen expandiert stark in die USA und sichert sich staatliche US-Verteidigungsaufträge sowie hochkarätige Führungspersönlichkeiten, was die Relevanz im Bereich militärischer und luftfahrttechnischer Infrastruktur unterstreicht.",
+  "risiken": "Hoher Kapitalbedarf, strenge regulatorische Hürden im Rüstungsbereich und starker internationaler Wettbewerb.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "KTOS"
+  ],
+  "aliase": [
+   "Hypersonix Launch Systems"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Australian hypersonic pioneer appoints former Pentagon chief and US CEO as it opens American headquarters",
+  "url": "https://www.prnewswire.com/news-releases/australian-hypersonic-pioneer-appoints-former-pentagon-chief-and-us-ceo-as-it-opens-american-headquarters-302972385.html",
+  "veroeffentlicht": "2026-12-20T23:54:00+00:00",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5d69ea6808224a92",
+  "firma": "SCX",
+  "firma_key": "scx",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das australische KI-Infrastrukturunternehmen SCX.ai hat SCX Cyber mit fünf neuen Cybersecurity-KI-Modellen und sechs Partnern gelauncht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "SCX.ai ist bereits an der ASX notiert und baut sein Produktportfolio im schnell wachsenden Segment der KI-gestützten Cybersicherheit aus.",
+  "risiken": "Intensiver Wettbewerb im Bereich Cyber-KI und hohe Erwartungen an das kommerzielle Wachstum.",
+  "boersenkuerzel": "SCX",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "PLTR"
+  ],
+  "aliase": [
+   "SCX.ai"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "SCX.ai arms cyber defenders with advanced AI as hacking crisis escalates",
+  "url": "https://www.prnewswire.com/news-releases/scxai-arms-cyber-defenders-with-advanced-ai-as-hacking-crisis-escalates-302972379.html",
+  "veroeffentlicht": "2026-12-20T23:12:00+00:00",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "06f28877e87e6399",
+  "firma": "Beacon Photonics",
+  "firma_key": "beacon photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Beacon Photonics hat in einer Finanzierungsrunde 20 Millionen US-Dollar eingesammelt, um chipbasierte Laser zu skalieren.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Technologie chipbasierter Laser ist entscheidend für optische Datenübertragung in Rechenzentren und KI-Infrastruktur.",
+  "risiken": "Skalierung der Produktion und Kommerzialisierung in einem von etablierten Halbleiterkonzernen dominierten Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LITE",
+   "AAOI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 20.0,
+  "quelle": "google_news",
+  "titel": "Beacon Photonics Raises US$20 Million to Scale Chip-Based Lasers - Optics & Photonics News",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTlnaTlfXzR4emFzT0ZScllDZEZ1TlpZdmtvYjBDT01JOWkzVzM1bWZOWkJXRjhDSzRuQXhpUC16MWtaT3FkbEgyYW5wTHlCX19rSTlWY1VEWmJXVno4czNRX0VPaDBFTXZsY3I4aEg3dG93MnpSSU94NDZudGN4cmV2amdTOFlrU29rSnN4SDhiaGxVNTJ4eEY3VFdROVIxMTFCaXVDRzNtb19tUEVHbDV0YVB4eHZBb3dpNw?oc=5",
+  "veroeffentlicht": "2026-12-20T20:43:44+00:00",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "674439f63f29e928",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der US-Senat verabschiedet Exportkontrollgesetze im Zusammenhang mit Diskussionen rund um Nvidia-Chips.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der weltweite Marktführer für KI-Hardware und GPUs, stark betroffen von geopolitischen Exportregulierungen.",
+  "risiken": "Geopolitische Risiken, Exportbeschränkungen in wichtige Märkte und hohe Bewertung.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "US Senate passes export-control bill amid Nvidia concerns - The Guardian",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "82304ccf372d75e3",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Senat billigt neue Exportkontrollgesetze für KI-Chips, was im Fokus der Märkte bezüglich Nvidia steht.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als dominanter Akteur bei KI-Chips steht Nvidia im Zentrum regulatorischer Maßnahmen.",
+  "risiken": "Verschärfte Handelsbeschränkungen und regulatorischer Druck.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "MSFT"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Senate approves AI chip export control laws amid Nvidia scandal - FXStreet",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0FQcDI4T0g5MVFNRkZpeTZ5bnc2MVlHaUVzVWNSLUpLREc4TTE5OWM2QkdLRmxoUWQ0ajVOT3R1bnBaOHZkX0czckdlaVBqQTlBV1JHWmNjb3Mzc0gzMG51clFKUjBuY1JuVng3dGVGMGxPQ0ZTR1pRTF9hY3Z0bVlyeTcxZHc3UDk0bTA5dHY1YmxfTi14dUdhWWdybTY1dlBsbTNXVEpPUQ?oc=5",
+  "veroeffentlicht": "2026-12-21",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f2db039654750896",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Finanzmarktberichterstattung im Fokus der fest beobachteten Firma Nvidia.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Regelmäßige Kurs- und Marktbeobachtung des wertvollsten Halbleiterunternehmens im KI-Sektor.",
+  "risiken": "Marktschwankungen und zyklische Nachfrage.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "TSM",
+   "QCOM"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "META_TITLE_QUOTE - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+  "veroeffentlicht": "2026-12-20",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "446ff291a4fe39d4",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Senat verabschiedet Exportkontrollgesetze für KI-Chips und leitet diese an das Repräsentantenhaus weiter.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist direkt von den Gesetzgebungsverfahren betroffen, da US-Exportregeln den Chip-Vertrieb beeinflussen.",
+  "risiken": "Politische und regulatorische Einschnitte im internationalen Geschäft.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "MRVL"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+  "veroeffentlicht": "2026-12-20",
+  "bewertet_am": "2026-12-21T00:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
