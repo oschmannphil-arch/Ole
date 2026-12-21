@@ -607,3 +607,13 @@ def test_subsidiary_runs_under_the_listed_parent(tmp_path):
     firm = store.companies["firmen"]["tsmc"]
     assert firm["name"] == "TSMC" and firm["boersennotiert"] and "TSMC Arizona" in firm["aliase"]
     assert set(store.analyses) == {"tsmc"} and store.companies["zuordnung"]["tsmc arizona"] == "tsmc"   # Watchlist zieht mit um
+
+
+def test_listing_claimed_only_by_the_analysis_is_ignored(tmp_path):
+    an = {"natrium": {"firma": "Natrium", "analysiert_am": "2026-12-11T00:00:00+00:00", "aktueller_stand": "Börsengang erfolgt", "news": []}}
+    store = build(tmp_path, [row("Natrium", "Staatsbeteiligung/-auftrag")], analyses=an)
+    for _ in range(2):                                                   # bleibt über mehrere Läufe stabil
+        firm = store.companies["firmen"]["natrium"]
+        assert firm["status"] == "Staatsbeteiligung/-auftrag" and not firm["boersennotiert"]
+        assert store.analyses["natrium"]["aktueller_stand"] == "Staatsbeteiligung/-auftrag"
+        registry.build(store, CFG, listings(), NOW)

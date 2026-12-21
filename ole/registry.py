@@ -274,6 +274,10 @@ def build(store, cfg: dict, listings: dict, now: datetime, results=None) -> dict
             status, quelle, stamp = "IPO-Antrag", "sec_tickerliste", now.isoformat(timespec="seconds")
         if ipo.get("ticker") and not ticker:
             ticker = ipo["ticker"]
+        # Nur die Analyse sagt "erfolgt", ohne Kürzel und ohne Beleg (Natrium, Hermeus): es gilt der Stand der letzten Meldung
+        if status == ERFOLGT and quelle == "analyse" and ipo.get("status") != "erfolgt" and not ticker and latest["ereignis"] != ERFOLGT:
+            analysis["aktueller_stand_modell"], analysis["aktueller_stand"] = ERFOLGT, latest["ereignis"]
+            status, quelle, stamp = latest["ereignis"], "bewertung", latest["bewertet_am"]
 
         corrected = status != latest["ereignis"] and quelle not in ("bewertung", "analyse")
         if corrected:  # neueste Bewertung korrigieren, damit auch die Tabelle im Dashboard stimmt
