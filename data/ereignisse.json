@@ -2089,7 +2089,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -2185,7 +2185,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3088,7 +3088,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -3676,7 +3676,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3745,7 +3745,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3994,7 +3994,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -4333,7 +4333,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -4690,7 +4690,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4963,7 +4963,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
@@ -5686,7 +5686,7 @@
  },
  "sharon": {
   "cik": 2068385,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -5764,7 +5764,7 @@
  },
  "dzyne": {
   "cik": 1646188,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -5937,7 +5937,7 @@
  },
  "deep fission": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -6885,7 +6885,7 @@
  },
  "goodvision": {
   "cik": 2026767,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -9348,7 +9348,7 @@
  },
  "lockheed martin": {
   "cik": 936468,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -9534,7 +9534,7 @@
  },
  "amazon": {
   "cik": 1018724,
-  "abgerufen_am": "2026-12-20T22:29:46+00:00",
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-04",
@@ -9910,6 +9910,57 @@
     "acc": "0002164417-26-000001",
     "url": "https://www.sec.gov/Archives/edgar/data/2164417/000216441726000001/xslFormDX08/primary_doc.xml",
     "dokument": "xslFormDX08/primary_doc.xml"
+   }
+  ]
+ },
+ "quantinuum": {
+  "cik": 2110105,
+  "abgerufen_am": "2026-12-21T02:29:33+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-04",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001628280-26-077513",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm",
+    "dokument": "qnt-20261204.htm"
+   },
+   {
+    "datum": "2026-12-04",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
+    "acc": "0001628280-26-077449",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077449/qnt-20261201.htm",
+    "dokument": "qnt-20261201.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001628280-26-072454",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm",
+    "dokument": "qnt-20260930.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001628280-26-071000",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026071000/qnt-20261105.htm",
+    "dokument": "qnt-20261105.htm"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001104659-26-114121",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000110465926114121/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
    }
   ]
  }

@@ -1,28 +1,30 @@
 {
- "letzter_lauf": "2026-12-21T01:29:34+00:00",
- "ende": "2026-12-21T01:30:37+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 8,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-21T02:29:33+00:00",
+ "ende": "2026-12-21T02:31:10+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 18,
+ "uebersprungen": 7,
+ "verarbeitet": 18,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-20",
   "anfragen": {
-   "gemini-4-hydrogen": 13,
-   "gemini-3.5-flash-lite": 16
+   "gemini-4-hydrogen": 14,
+   "gemini-3.5-flash-lite": 17
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "google-suche": "2026-12-21T01:31+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
    "bewertung": false
@@ -30,12 +32,15 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 80,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "firmen_mit_analyse_pflicht": 82,
+  "ohne_analyse": [
+   "fiserv",
+   "quantinuum"
+  ],
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,14 +62,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
-  "firmen": 36
+  "abgerufen": 16,
+  "firmen": 37
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 34
+  "fehler": "FI: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 14,
+  "kuerzel": 36
  },
  "termine": {
   "ok": true,
@@ -74,8 +79,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 463,
-  "neu": 0
+  "eintraege": 466,
+  "neu": 3
  },
  "analysen": 0,
  "analyse_hinweis": "",
@@ -101,7 +106,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 154,
+   "anzahl": 158,
    "fehler": ""
   },
   {
@@ -113,7 +118,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 35,
    "fehler": ""
   },
   {
@@ -125,7 +130,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 4,
    "fehler": ""
   },
   {

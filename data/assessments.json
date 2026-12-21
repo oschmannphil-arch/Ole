@@ -19967,5 +19967,85 @@
   "veroeffentlicht": "2026-12-20",
   "bewertet_am": "2026-12-21T00:31:08+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a6bfd6ad3a908c83",
+  "firma": "Fiserv",
+  "firma_key": "fiserv",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fiserv hat eine neue Praxis für post-quanten-Sicherheit (PQC) speziell für Banken und Kreditgenossenschaften eingeführt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Fiserv reagiert proaktiv auf kommende Bedrohungen durch Quantencomputer im Finanzsektor, indem es Sicherheitslösungen für Banken anbietet.",
+  "risiken": "Die tatsächliche Bedrohung durch Quantencomputer ist noch einige Jahre entfernt, was die sofortige Monetarisierung erschweren könnte.",
+  "boersenkuerzel": "FI",
+  "vergleichsfirmen": [
+   "FIS",
+   "PYPL",
+   "MA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Fiserv Launches Post-Quantum Security Practice For Banks And Credit Unions - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcWNCQ3hFcWdfWVlzUWFJRGNPNFNmVHlnV0xISHY2MXFBNEhXUUQ3enVGTS1feHU3c2xJSHBtN0F0MTU1Mzc1N3BXM1JDOHVSNjJPY3RtU19ESWI5RzBDQ3ZmRnZieHZjc0h3emtfMm5NRVlXZFBINWlMVWxuVTRjcnBLeUFiNW9maVVGak50ZFRrNlJsT3diTFZ3?oc=5",
+  "veroeffentlicht": "2026-12-21T01:12:20+00:00",
+  "bewertet_am": "2026-12-21T02:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "159c2a25cd89f076",
+  "firma": "Quantinuum",
+  "firma_key": "quantinuum",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Quantinuum vermeldet Fortschritte bei seinem Quantencomputer Helios mit einer Umstellung auf 3D-Architektur.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 81,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Quantinuum ist einer der führenden Entwickler von Quantenhardware und treibt die Skalierbarkeit seiner Systeme voran.",
+  "risiken": "Kommerzielle Durchbrüche im Quantencomputing lassen weiter auf sich warten und erfordern immense Investitionen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "[Weekly QIS] Microsoft Pulls PQC Deadline to 2027, Quantinuum Helios Goes 3D - 사이언스모니터",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hNG9KbFBLUXh1Q1E1QXZkRzcwdURWTjFkeEVYdlBBNEc0ZFp0c05WTTNmUmN0bGlKRk1ySkhTaFp4X1p1Y2p6c0RkQmpxWktYcHRXejV1Z3IwTXQ2UGZDZzBxN2JUaHl2d2QxSDM2MVl4aDd1QkxtRU5iN3AxUQ?oc=5",
+  "veroeffentlicht": "2026-12-20T04:43:00+00:00",
+  "bewertet_am": "2026-12-21T02:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
