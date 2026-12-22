@@ -21134,5 +21134,45 @@
   "veroeffentlicht": "2026-12-21T06:33:42+00:00",
   "bewertet_am": "2026-12-22T02:31:09+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a62a14e75c0b01e4",
+  "firma": "PhiWorks",
+  "firma_key": "phiworks",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "PhiWorks hat 2 Millionen US-Dollar eingesammelt, um ein fehlertolerantes Betriebssystem für Quantencomputer zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "PhiWorks adressiert mit einem fehlertoleranten Quanten-Betriebssystem eine zentrale Herausforderung für skalierbare Quantencomputer. Die Finanzierungsrunde von 2 Mio. USD zeigt erstes Investoreninteresse, allerdings befindet sich das Unternehmen noch in einer sehr frühen Entwicklungsphase.",
+  "risiken": "Es besteht ein hohes technologisches Risiko bei der Umsetzung fehlertoleranter Quantensoftware. Zudem ist der kommerzielle Erfolg stark vom Fortschritt der Quantenhardware-Hersteller abhängig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.0,
+  "quelle": "google_news",
+  "titel": "PhiWorks Raises $2 Million to Develop Fault-Tolerant Quantum Operating System - Israel Defense",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zNmctNW84aC11MnNuTWdkQVdPVi1aLUpKancwLUt4VHI1bTJlcEVZXzdvMHppZk9BemhLcDVlZDVQWDVmRTJ5X29FejREQ0lZNmVGcms0S1M?oc=5",
+  "veroeffentlicht": "2026-12-21T16:01:30+00:00",
+  "bewertet_am": "2026-12-22T04:06:50+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
