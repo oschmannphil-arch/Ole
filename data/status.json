@@ -1,21 +1,27 @@
 {
- "letzter_lauf": "2026-12-22T21:29:38+00:00",
- "ende": "2026-12-22T21:32:18+00:00",
+ "letzter_lauf": "2026-12-22T22:29:47+00:00",
+ "ende": "2026-12-22T22:31:54+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 19,
+ "neue_meldungen": 26,
+ "uebersprungen": 18,
  "verarbeitet": 0,
- "offen": 11,
+ "offen": 26,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 20,
-   "gemini-3.5-flash-lite": 27
+   "gemini-4-hydrogen": 21,
+   "gemini-3.5-flash-lite": 28
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -23,17 +29,17 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": false
+   "bewertung": true
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 92,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 13.0,
+  "aelteste_analyse_stunden": 14.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 18,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 24,
   "kuerzel": 51
  },
  "termine": {
@@ -75,7 +81,7 @@
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 28
+  "gemessen": 35
  },
  "meldungen": {
   "ok": true,
@@ -85,13 +91,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 8,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 16,
    "fehler": ""
   },
   {
@@ -109,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 327,
+   "anzahl": 329,
    "fehler": ""
   },
   {
