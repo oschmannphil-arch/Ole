@@ -65,7 +65,7 @@
   "DOW": "2026-12-21T19:29:44+00:00",
   "CNA.L": "2026-12-21T19:29:44+00:00",
   "GVAI": "2026-12-21T23:30:39+00:00",
-  "FISN": "2026-12-21T04:29:41+00:00",
+  "FISN": "2026-12-22T05:29:47+00:00",
   "PRLG": "2026-12-19T02:29:49+00:00",
   "JBL": "2026-12-21T07:29:48+00:00",
   "SPCX": "2026-12-21T14:29:46+00:00",
@@ -79,14 +79,14 @@
   "RR.L": "2026-12-21T14:29:46+00:00",
   "005380.KS": "2026-12-21T15:29:40+00:00",
   "ONDS": "2026-12-21T16:29:45+00:00",
-  "LMT": "2026-12-21T05:29:46+00:00",
+  "LMT": "2026-12-22T05:29:47+00:00",
   "FI": "2026-12-21T02:29:33+00:00",
   "QNT": "2026-12-22T02:29:44+00:00",
   "QSPC": "2026-12-21T11:29:35+00:00",
   "QXL": "2026-12-21T18:29:45+00:00",
   "FISV": "2026-12-21T23:30:39+00:00"
  },
- "aktualisiert": "2026-12-22T04:29:38+00:00",
+ "aktualisiert": "2026-12-22T05:29:47+00:00",
  "events": [
   {
    "id": "a5fe999e1731",
@@ -2931,7 +2931,7 @@
     "umsatz_ist": 20711000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T05:29:46Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -4514,7 +4514,7 @@
     "umsatz_ist": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T04:29:41Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-19T02:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9895,7 +9895,7 @@
     "ticker": "LMT"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T05:29:46Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -9950,7 +9950,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10693,7 +10693,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11529,7 +11529,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13851,7 +13851,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20995,7 +20995,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -21043,7 +21043,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21249,7 +21249,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21693,7 +21693,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -24591,7 +24591,7 @@
     "umsatz_konsens": 22654193310.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T05:29:46Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -33775,7 +33775,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35579,7 +35579,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35627,7 +35627,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -40533,7 +40533,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41620,7 +41620,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60315,7 +60315,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60363,7 +60363,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -60411,7 +60411,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -60459,7 +60459,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60507,7 +60507,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-19T18:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -60555,7 +60555,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -60602,7 +60602,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60650,7 +60650,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60698,7 +60698,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -60754,7 +60754,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T04:29:38Z",
+   "retrieved_at": "2026-12-22T05:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61617,14 +61617,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 14,
-   "abgerufen_am": "2026-12-22T04:29:38+00:00"
+   "abgerufen_am": "2026-12-22T05:29:47+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-22T04:29:38+00:00"
+   "anzahl": 4,
+   "abgerufen_am": "2026-12-22T05:29:47+00:00"
   },
   "house": {
    "ok": true,
@@ -61729,7 +61729,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-22T04:29:38+00:00"
+   "abgerufen_am": "2026-12-22T05:29:47+00:00"
   },
   "bea": {
    "ok": true,
