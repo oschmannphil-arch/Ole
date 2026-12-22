@@ -21174,5 +21174,168 @@
   "veroeffentlicht": "2026-12-21T16:01:30+00:00",
   "bewertet_am": "2026-12-22T04:06:50+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "cd127ff614d4bb9c",
+  "firma": "X-Energy",
+  "firma_key": "x energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das börsennotierte Nuklearunternehmen X-Energy hat einen neuen großen Atomkraft-Deal abgeschlossen, was die Aktie deutlich steigen ließ.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "X-Energy entwickelt kleine modulare Reaktoren (SMR), die für die energieintensive KI- und Rechenzentrumsinfrastruktur stark nachgefragt werden. Der neue Großauftrag bestätigt die kommerzielle Traktion.",
+  "risiken": "Hohe regulatorische Hürden, lange Bauzeiten und erheblicher Kapitalbedarf bei der Umsetzung von Nuklearprojekten.",
+  "boersenkuerzel": "XE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbC1lRGRYY3BVQy1CVWVDNFZuYnZZdGpKYnd5cWtpSGVrdHUyS3gxNkRQN1RsZzNfSy1sblRzMlZIaF9Namx2ZGZtU3c3d0lxOG43WG4xUzc5TVd0NDNUX3ZUTFdqWVlVX1hHUVBZbGt4dGdHb053VTBlMW1ZWG12NHpWTWZzS2ptMURFMkctODZOWmJi?oc=5",
+  "veroeffentlicht": "2026-12-22T04:22:00+00:00",
+  "bewertet_am": "2026-12-22T06:30:47+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0ce9c1eca9e169af",
+  "firma": "US-Staatsbeteiligungsprogramm (42 Firmen)",
+  "firma_key": "us staatsbeteiligungsprogramm 42 firmen",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Energie",
+   "Halbleiter",
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Die US-Regierung plant direkte Beteiligungen an 42 Unternehmen im Gesamtumfang von 31 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 75,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "niedrig",
+  "begruendung": "Direkte staatliche Kapitalbeteiligungen in dieser Größenordnung sind ein starkes politisches Signal für strategische US-Industrien. Konkrete Details zu allen 42 Zielunternehmen liegen in der Meldung jedoch nicht vor.",
+  "risiken": "Politische Widerstände, Haushaltsbeschränkungen und mögliche Verzögerungen bei der Kapitalvergabe.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "INTC",
+   "MP",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Washington Is Buying Stakes in 42 Companies. $31 Billion of Taxpayers' Money Is on the Table - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kNG5MaTBnZVVjcFZ3ei03ZkJZX2J1dmdpYW9zSjZ2ZnVNRUhNbEZWdmFNNnhGeGljSmlpZktKc3ZRREFhVGg5Tk8ySXJhTlhtYjA5R0RsYnFiUTlNLU15NTdFa0VMamhiYldHUEpnZmxGMTNxRVE?oc=5",
+  "veroeffentlicht": "2026-12-22T04:35:00+00:00",
+  "bewertet_am": "2026-12-22T06:30:47+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "842f15b3cdc30450",
+  "firma": "BluGlass",
+  "firma_key": "bluglass",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Halbleiter",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das australische Halbleiter- und Laserunternehmen BluGlass hat einen Börsengang an der US-Technologiebörse Nasdaq beantragt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "BluGlass entwickelt Galliumnitrid-Laserdioden (GaN), die unter anderem in der Quantentechnologie, Industrie und Verteidigung eingesetzt werden. Ein Nasdaq-Listing soll den Zugang zu US-Kapital und -Kunden verbessern.",
+  "risiken": "Starker Wettbewerb im Lasermarkt sowie mögliche Verwässerung und Ausführungsrisiken bei der Skalierung der Fertigung.",
+  "boersenkuerzel": "BLG.AX",
+  "vergleichsfirmen": [
+   "COHR",
+   "IPGP",
+   "LITE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "ASX 200's BluGlass (ASX:BLG) Files for a Nasdaq IPO - Kalkine Media",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHNEOWF4VkZfYVZvS0w1eWpzVHNLUEE1bC1nMFE4d3BpUmdNTTI4TFlXZEZxMXVmUnpjSHBvWXlKaE5xMGIwN1Ryendjc2VRREN5UVRoVmM1WXhoVWs2UlBpdlVKamVGdGdSSTh0SjlhRWxiR2pFN3c2SWZoc21QZGNtbFRaM0FSNmQzZmRXUEhpbjA?oc=5",
+  "veroeffentlicht": "2026-12-22T05:48:00+00:00",
+  "bewertet_am": "2026-12-22T06:30:47+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "cffbe458d218cf09",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der KI-Agenten-Entwickler Pickle hat in einer Finanzierungsrunde 73 Millionen US-Dollar eingesammelt, um sein Wachstum in Korea und darüber hinaus auszubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierungsrunde über 73 Millionen US-Dollar zeigt starkes Investoreninteresse an spezialisierten KI-Agenten. Weitere Details zu Umsatz oder Bewertung nennt die Meldung nicht.",
+  "risiken": "Sehr intensiver Wettbewerb im Bereich KI-Agenten durch große Plattformanbieter und zahlreiche Startups.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "CRM",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "AI Agent Creator Pickle Raises $73 Million to Grow Korea Success - Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZiTklUVUY1cUg1c2hxUXpiYVlXeXlPQnR2a0hBV3ROMkRMc0twT1p5a2hxR3JobkdCMWdSWXJLVU1pTXdWNC1hMF8xUXJ5TWNicUcxcktpZUhFZWdzWkgtblJRamdiSzVrWDVIeEhlZHFGaHlpQWxpWW91U3E3eVNpVms3RnFrdVVkR1NwX2hFR2lpcEgtSjhuM0hmYU83clRvM1hIOExKeHNGT0E?oc=5",
+  "veroeffentlicht": "2026-12-22T05:31:00+00:00",
+  "bewertet_am": "2026-12-22T06:30:47+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
