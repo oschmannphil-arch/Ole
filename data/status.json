@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-22T18:29:36+00:00",
- "ende": "2026-12-22T18:33:05+00:00",
+ "letzter_lauf": "2026-12-22T19:29:37+00:00",
+ "ende": "2026-12-22T19:33:21+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 35,
- "uebersprungen": 19,
- "verarbeitet": 35,
- "offen": 0,
- "neue_bewertungen": 5,
+ "neue_meldungen": 10,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 20
+   "gemini-4-hydrogen": 17,
+   "gemini-3.5-flash-lite": 23
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,7 +34,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 92,
@@ -59,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 18,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 24,
   "kuerzel": 51
  },
  "termine": {
@@ -85,19 +85,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 12,
+ "analysen": 24,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -115,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 324,
+   "anzahl": 331,
    "fehler": ""
   },
   {
@@ -127,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -153,6 +153,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
