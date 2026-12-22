@@ -89,6 +89,15 @@
    "firma": "Yijia Holdings",
    "text": "hat einen Börsengang beantragt",
    "url": ""
+  },
+  {
+   "id": "antrag|fort robotics",
+   "zeit": "2026-12-22T18:29:36+00:00",
+   "art": "antrag",
+   "firma_key": "fort robotics",
+   "firma": "FORT Robotics",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
   }
  ],
  "stand": {
@@ -135,7 +144,7 @@
   "goodvision": "Börse",
   "power upp": "IPO geplant",
   "zincfive": "IPO-Antrag",
-  "fort robotics": "IPO geplant",
+  "fort robotics": "IPO-Antrag",
   "zutacore": "Finanzierungsrunde",
   "beebop": "Finanzierungsrunde",
   "exponential": "Finanzierungsrunde",
@@ -347,7 +356,10 @@
   "lumina": "IPO geplant",
   "helio": "IPO geplant",
   "trayverify": "Finanzierungsrunde",
-  "nebius": "Börse"
+  "nebius": "Börse",
+  "khazna": "Finanzierungsrunde",
+  "aurelius systems": "Staatsbeteiligung/-auftrag",
+  "agility robotics": "Börse"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }

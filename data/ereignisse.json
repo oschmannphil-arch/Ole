@@ -11361,5 +11361,353 @@
     "signal": ""
    }
   ]
+ },
+ "agility robotics": {
+  "cik": 2074973,
+  "abgerufen_am": "2026-12-22T18:29:36+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-21",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: DCVC V GP, LLC (Großaktionär >10 %), 400.000 Aktien für 5,0 Mio. $",
+    "acc": "0001104659-26-139762",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926139762/xslF345X06/tm2632494-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2632494-1_4seq1.xml",
+    "details": {
+     "insider": "DCVC V GP, LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 400000,
+     "verkauf_usd": 5028000
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001437749-26-040038",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000143774926040038/agil20261216_8k.htm",
+    "dokument": "agil20261216_8k.htm"
+   },
+   {
+    "datum": "2026-12-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: DCVC V GP, LLC (Großaktionär >10 %), 600.000 Aktien für 5,0 Mio. $",
+    "acc": "0001104659-26-133926",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926133926/xslF345X06/tm2631134-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2631134-1_4seq1.xml",
+    "details": {
+     "insider": "DCVC V GP, LLC",
+     "rolle": "Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 600000,
+     "verkauf_usd": 5046000
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001213900-26-120842",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026120842/ea0312344-s1a1_agility.htm",
+    "dokument": "ea0312344-s1a1_agility.htm"
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "S-1/A",
+    "art": "ipo",
+    "titel": "IPO-Antrag aktualisiert (S-1/A)",
+    "acc": "0001213900-26-120832",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026120832/ea0312345-s1a1_agility.htm",
+    "dokument": "ea0312345-s1a1_agility.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001213900-26-119801",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026119801/ea0311936-10q_agility.htm",
+    "dokument": "ea0311936-10q_agility.htm"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "SCHEDULE 13D",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, aktiv (13D)",
+    "acc": "0001213900-26-118976",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026118976/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13D_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001104659-26-126255",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926126255/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001104659-26-125556",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000110465926125556/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001213900-26-118037",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026118037/ea0311221-s1_agility.htm",
+    "dokument": "ea0311221-s1_agility.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "S-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (S-1)",
+    "acc": "0001213900-26-118025",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026118025/ea0311220-s1_agility.htm",
+    "dokument": "ea0311220-s1_agility.htm"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Hunter Jennifer (Chief Operating Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117134",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117134/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Hunter Jennifer",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Lang Anastasia (See Remarks) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117132",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117132/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Lang Anastasia",
+     "rolle": "See Remarks",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Shelton Damion (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117130",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117130/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Shelton Damion",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Velagapudi Prasanna (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117129",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117129/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Velagapudi Prasanna",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Beer Michael Thomas (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117127",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117127/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Beer Michael Thomas",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Johnson Margaret L (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117125",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117125/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Johnson Margaret L",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Hurst Jonathan (Chief Robot Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117123",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117123/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Hurst Jonathan",
+     "rolle": "Chief Robot Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Marroquin Marco (Chief Hardware Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117121",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117121/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Marroquin Marco",
+     "rolle": "Chief Hardware Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Diez Daniel (President) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-117119",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026117119/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Diez Daniel",
+     "rolle": "President",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Kauf/Verkauf abgeschlossen, Aktien ohne Registrierung verkauft, Kontrollwechsel, Wechsel in Vorstand/Aufsichtsrat, Satzungsänderung, sonstiges Ereignis",
+    "acc": "0001213900-26-116898",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116898/ea0311204-8k_churchill11.htm",
+    "dokument": "ea0311204-8k_churchill11.htm"
+   },
+   {
+    "datum": "2026-11-04",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Klein Michael Stuart (See Remarks, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-116087",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026116087/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Klein Michael Stuart",
+     "rolle": "See Remarks, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-02",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Hauptversammlung, Mitteilung an Investoren, sonstiges Ereignis",
+    "acc": "0001213900-26-115034",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026115034/ea0310517-8k425_church11.htm",
+    "dokument": "ea0310517-8k425_church11.htm"
+   },
+   {
+    "datum": "2026-10-30",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001213900-26-114063",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026114063/ea0310303-8k425_church11.htm",
+    "dokument": "ea0310303-8k425_church11.htm"
+   },
+   {
+    "datum": "2026-10-13",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001213900-26-109077",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026109077/ea0308496-8k425_church11.htm",
+    "dokument": "ea0308496-8k425_church11.htm"
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001213900-26-107259",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026107259/ea0307842-8k425_church11.htm",
+    "dokument": "ea0307842-8k425_church11.htm"
+   }
+  ]
  }
 }

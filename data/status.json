@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-22T17:29:38+00:00",
- "ende": "2026-12-22T17:31:56+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 26,
- "uebersprungen": 17,
- "verarbeitet": 0,
- "offen": 26,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-22T18:29:36+00:00",
+ "ende": "2026-12-22T18:33:05+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 35,
+ "uebersprungen": 19,
+ "verarbeitet": 35,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 14,
-   "gemini-3.5-flash-lite": 18
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 20
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,21 +34,13 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "26 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 90,
-  "ohne_analyse": [
-   "nebius"
-  ],
-  "aelteste_analyse_stunden": 35.4,
-  "analysen_veraltet": [
-   "ceres",
-   "iqm",
-   "langchain",
-   "lionsbot",
-   "marlowe"
-  ],
+  "firmen_mit_analyse_pflicht": 92,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 25.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -74,7 +66,7 @@
   "ok": true,
   "fehler": "",
   "abgerufen": 1,
-  "kuerzel": 50
+  "kuerzel": 51
  },
  "termine": {
   "ok": true,
@@ -93,19 +85,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 12,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 13,
+   "anzahl": 14,
    "fehler": ""
   },
   {
@@ -123,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 340,
+   "anzahl": 324,
    "fehler": ""
   },
   {
@@ -135,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 40,
    "fehler": ""
   },
   {

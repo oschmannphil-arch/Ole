@@ -1477,7 +1477,7 @@
   "item_id": "9e95e88ddb8f082b",
   "firma": "SpaceX",
   "firma_key": "spacex",
-  "ereignis": "IPO geplant",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Raumfahrt",
    "Energie"
@@ -1493,17 +1493,21 @@
    "staat": 9
   },
   "score": 95,
-  "eintrittswahrscheinlichkeit": 75,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "hoch",
   "begruendung": "SpaceX dominiert die globale Raumfahrtinfrastruktur und Satellitenkommunikation. Berichte deuten auf fortgeschrittene IPO-Schritte hin.",
   "risiken": "Regulatorische Hürden und hohe Kapitalintensität.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "SPCX",
   "quelle": "google_news",
   "titel": "SpaceX and Anthropic set IPO records ahead of Momentive filing - qz.com",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzl2Y2tBX183VThVbk5pemdaTWxuWEkxVUVrbFN5R2wtV3NFNkc4aTNYRTg0MktDRGFZZFYxel9DblVVdTI2VTBiM3NNMFFmOG9hZlE5VHY3UVB6aVlpS0hPSERZS0UxRXJBVDVJQjhjTWh2Rm5wVV9QeGlEcVpNTklTYkdkWTlsQzZwV2hR?oc=5",
   "veroeffentlicht": "Thu, 10 Dec 2026 19:34:49 GMT",
   "bewertet_am": "2026-12-11T11:52:05+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "9e95e88ddb8f082b",
@@ -22287,6 +22291,211 @@
   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1J0UmxSNUdobEFydnM2MDJ1V0tBZHJ1c1ZuV1NjSURMVEVpSEtzYUpyWmkzVnhzUnBZSVhHTTJHZzJQV0I0Uzl3aEJkLTdqVjF1RGxETDdaaW12T3lqUjdrU0hkeXZNV2pIVnBIaTRjRkxtU080bDNvMHBMYTZ3ZE8wLVpHanJKUVY2WjRPS3h5QnhPemZUb04xMENRMEkwNWRadnczTXppNzFzeVh1UHhMaFVPaTZfUVNkcEpSZWFWek0td0VMT1Vfd19XcWNrdmfSAdIBQVVfeXFMUDNSdFJsUjVHaGxBcnZzNjAydVdLQWRydXNWbldTY0lETFRFaUhLc2FKclppM1Z4c1JwWUlYR00yR2cyUFdCNFM5d2hCZC03alYxdURsREw3Wmltdk95alI3a1NIZHl2TVdqSFZwSGk0Y0ZMbVNPNGwzbzBwTGE2d2RPMC1aR2pySlFWNlo0T0t4eUJ4T3pmVG9OMTBDUTBJMDVkWnZ3M016aTcxc3lYdVB4TGhVT2k2X1FTZHBKUmVhVnpNLXdFTE9VX3dfV3Fja3Zn?oc=5",
   "veroeffentlicht": "2026-12-22T13:58:00+00:00",
   "bewertet_am": "2026-12-22T16:31:01+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7b7001b675e9c358",
+  "firma": "Khazna",
+  "firma_key": "khazna",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Khazna hat 1,33 Milliarden US-Dollar an Finanzmitteln für den Ausbau seiner KI-Rechenzentren in Ajman und Abu Dhabi gesichert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 8
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Khazna ist ein zentraler Betreiber von Rechenzentrumsinfrastruktur im Nahen Osten und profitiert massiv vom regionalen und globalen Ausbau von KI-Kapazitäten. Die enorme Finanzierungssumme von 1,33 Mrd. USD unterstreicht die Kapitalstärke und strategische Bedeutung.",
+  "risiken": "Hohe Kapitalintensität und Abhängigkeit von der Energieversorgung sowie geopolitischen Rahmenbedingungen in der Region.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "IREN"
+  ],
+  "aliase": [
+   "Khazna Data Centers"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1330.0,
+  "quelle": "google_news",
+  "titel": "Khazna Lands $1.33B to Fund Its AI Data Centres in Ajman and Abu Dhabi - Arageek",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWG5mY2RlVUtXN2V0X1J6dHBld3NCdExIQXRPdC14c0dZZlBuQmxMa1pEUTRId0NQSTZib2NCcDQ1VmRLNm9zVTlWR2ZwcTFZTlZ6cjYxSGRveVJmRnNhWHk4clYxSWRVWGE3aElrU1hfbW5XdWxmRlM1alB0N0JjbDg5MzhabFlEQmJJb3dHMW4tZG1iUkFMeERuV0o?oc=5",
+  "veroeffentlicht": "2026-12-22T16:41:39+00:00",
+  "bewertet_am": "2026-12-22T18:30:59+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f06c538694c1d705",
+  "firma": "Lumina AI",
+  "firma_key": "lumina",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Lumina AI plant den Börsengang über eine SPAC-Fusion mit FMAC im Wert von 500 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine vereinbarte SPAC-Fusion ist ein konkreter Schritt an die Börse, auch wenn Details zur Technologie und den Finanzkennzahlen von Lumina AI aus der Kurzmeldung nicht hervorgehen. Der KI-Sektor bietet grundsätzlich starken Rückenwind.",
+  "risiken": "SPAC-Transaktionen unterliegen häufig hohen Rückgabequoten (Redemptions) und regulatorischen Hürden; zudem ist wenig über den technologischen Burggraben bekannt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lumina AI to go public via $500M SPAC merger with FMAC - Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUl5a0VlTzd0YXFYNXllRXpUNnU5Z3FVTVkyNGZJSDlEemV0MEZnSEF2WmRxdDhGMmZucGozYUpiaEpvRFpxY2hfSUFBZHV3cUxlZnB1c2lKbzVYQmZzcFRLcjlDSWNPV0g0ZDRibEZZNEk1ZGZ4RXp1bm1DWU1NVk5BUmh1aUplQTVheUpYLUtvT0l1Zi12dFFwQmpOX0cxbHc5R2RCRTZCbWh2VGpN?oc=5",
+  "veroeffentlicht": "2026-12-22T14:16:35+00:00",
+  "bewertet_am": "2026-12-22T18:30:59+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "31457cc34765193d",
+  "firma": "Aurelius Systems",
+  "firma_key": "aurelius systems",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Aurelius Systems hat nach dem Erfolg beim Directed Energy Gauntlet einen Auftrag über 1 Million US-Dollar vom US-Verteidigungsministerium erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 3,
+   "staat": 7
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Gerichtete Energie (Directed Energy / Lasersysteme) ist ein wachsendes Technologiefeld für Verteidigung und Drohnenabwehr. Der Auftrag des US-Verteidigungsministeriums validiert die Technologie, auch wenn das Volumen mit 1 Mio. USD noch ein frühes Stadium markiert.",
+  "risiken": "Sehr frühe Unternehmensphase, kleine Auftragsgröße und lange Beschaffungszyklen im Verteidigungssektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "LHX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Aurelius Systems Awarded $1 Million Department of War Contract Following Directed Energy Gauntlet - 01net",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWsxa1R4ejJfN3hQSHREUHFzMk9MZVgta25oaG1MT1BWckUycm5McmZNeVQ3TnZ2QksycFg2OExoeHlrU1BMTXk2WEE5YW9QYllwSjB5OVJVU3lYUThTaXRZWVRSOHhJMW5XQmZMMzY3enF6UmhlSmZoTi1wdU1uOEJjR2I0OWRfZWxWSDJuQXV4TkJIQWR0TTAzT2tsQTVUSzNiRmVZaHF4NklVdjBvUUYtSGFybGVRbWc?oc=5",
+  "veroeffentlicht": "2026-12-22T17:05:00+00:00",
+  "bewertet_am": "2026-12-22T18:30:59+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a80173af4f133f94",
+  "firma": "FORT Robotics",
+  "firma_key": "fort robotics",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "FORT Robotics hat mit einer SEC-Einreichung den Weg für eine Nasdaq-Notierung über eine SPAC-Fusion geebnet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "FORT Robotics liefert sicherheitskritische Steuerungs- und Kommunikationslösungen für autonome Systeme und Roboter. Die Einreichung bei der SEC macht den bevorstehenden Börsengang an der Nasdaq sehr wahrscheinlich.",
+  "risiken": "Typische SPAC-Risiken wie Verwässerung und Kapitalabflüsse sowie die Abhängigkeit von der Adaptionsgeschwindigkeit autonomer Robotik in der Industrie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "SERV",
+   "ISRG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FORT Robotics SEC filing clears path for Nasdaq listing via SPAC deal - Investing.com Canada",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTG9FRk04cHZZVDVaa0pHblBaU2tvNEtFZE12WHBwUUxRUWh5eDZhT2ZvLUVjTmtfQ2F6QzNLSG5vakhzdGFkS09zSjBSRUhMUXY4d2Nka2FjTXNCRXFRVjdONHRWRVJwOFNJeWVDS0RQU0t6X2laR25mbC1nd1plMjVsVkxsdHVURFpwdHFpV3RoOGQwbllTUDRlX2FtenAxS3R3Y2tINXRZc2tNbmJHSXdqREx6c05WcG5tckJHNFVNTnNpXzFJdy1B?oc=5",
+  "veroeffentlicht": "2026-12-22T13:24:16+00:00",
+  "bewertet_am": "2026-12-22T18:30:59+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d715f1836a06f124",
+  "firma": "Agility Robotics",
+  "firma_key": "agility robotics",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Agility Robotics peilt für 2027 die Auslieferung seines humanoiden Roboters Digit 5 an und verweist auf verbindliche Aufträge im Wert von 300 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Agility Robotics gehört zu den führenden Entwicklern humanoider Logistikroboter. Ein verbindlicher Auftragsbestand von 300 Mio. USD belegt die kommerzielle Nachfrage und erhöht die Wahrscheinlichkeit eines künftigen Börsengangs erheblich.",
+  "risiken": "Skalierung der Serienfertigung bis 2027, hohe Hardwarekosten und intensiver Wettbewerb im Bereich humanoider Robotik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "SYM",
+   "TER"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Agility Robotics Targets 2027 Digit 5 Deliveries With $300 Million in Committed Orders - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbC1uQXpaRHJGUDZmMGh5aDBnLTE4Q3hWWGlndXp4TmM1QTUwMjNCalFRNHFRMmI0RUIwMHhBTkRONU45ZWFLOHdnY2M3Rk5VVG9jVTB2djA5LUhtRlpEbDBUblU3VDNHVXhXYzNZUzdVMDJlRHd4VEJWTnJldWw0OHZoNXZvQWVRaVp1TUE0X1RoOEVReU9PNjUxV1RTaWZsQ2szbUVUSXI1NUt5b0E?oc=5",
+  "veroeffentlicht": "2026-12-20T22:12:00+00:00",
+  "bewertet_am": "2026-12-22T18:30:59+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
