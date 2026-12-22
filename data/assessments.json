@@ -22245,5 +22245,48 @@
   "veroeffentlicht": "2026-12-22T15:07:28+00:00",
   "bewertet_am": "2026-12-22T15:31:17+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "715c306a322eb11f",
+  "firma": "Nebius",
+  "firma_key": "nebius",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Israel hat einen Vertrag im Wert von 780 Millionen US-Dollar mit dem KI-Infrastrukturanbieter Nebius über die Bereitstellung von KI-Rechenleistung unterzeichnet.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Ein Staatsauftrag über 780 Millionen US-Dollar unterstreicht die strategische Bedeutung von Nebius als Anbieter von KI-Rechenkapazitäten und Rechenzentrumsinfrastruktur. Der Deal sichert langfristige Umsätze und stärkt die Positionierung im wachsenden Markt für souveräne KI-Infrastruktur.",
+  "risiken": "Hoher Kapitalbedarf für den weiteren Ausbau der Rechenzentren sowie starke Konkurrenz durch US-Hyperscaler und spezialisierte GPU-Cloud-Anbieter. Zudem bestehen geopolitische Risiken bei Großaufträgen.",
+  "boersenkuerzel": "NBIS",
+  "vergleichsfirmen": [
+   "IREN",
+   "APLD",
+   "NVDA"
+  ],
+  "aliase": [
+   "Nebius Group"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Israel signs $780 million deal with Nebius for AI computing power - The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1J0UmxSNUdobEFydnM2MDJ1V0tBZHJ1c1ZuV1NjSURMVEVpSEtzYUpyWmkzVnhzUnBZSVhHTTJHZzJQV0I0Uzl3aEJkLTdqVjF1RGxETDdaaW12T3lqUjdrU0hkeXZNV2pIVnBIaTRjRkxtU080bDNvMHBMYTZ3ZE8wLVpHanJKUVY2WjRPS3h5QnhPemZUb04xMENRMEkwNWRadnczTXppNzFzeVh1UHhMaFVPaTZfUVNkcEpSZWFWek0td0VMT1Vfd19XcWNrdmfSAdIBQVVfeXFMUDNSdFJsUjVHaGxBcnZzNjAydVdLQWRydXNWbldTY0lETFRFaUhLc2FKclppM1Z4c1JwWUlYR00yR2cyUFdCNFM5d2hCZC03alYxdURsREw3Wmltdk95alI3a1NIZHl2TVdqSFZwSGk0Y0ZMbVNPNGwzbzBwTGE2d2RPMC1aR2pySlFWNlo0T0t4eUJ4T3pmVG9OMTBDUTBJMDVkWnZ3M016aTcxc3lYdVB4TGhVT2k2X1FTZHBKUmVhVnpNLXdFTE9VX3dfV3Fja3Zn?oc=5",
+  "veroeffentlicht": "2026-12-22T13:58:00+00:00",
+  "bewertet_am": "2026-12-22T16:31:01+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

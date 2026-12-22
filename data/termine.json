@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T15:29:51+00:00",
+ "aktualisiert": "2026-12-22T16:29:46+00:00",
  "eintraege": [
   {
    "datum": "2026-12-30",
@@ -22,18 +22,6 @@
    "geschaetzt": true
   },
   {
-   "datum": "2027-01-05",
-   "art": "Behördenfrist",
-   "unterart": "Inkrafttreten",
-   "titel": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
-   "firma_key": "",
-   "firma": "Commerce Department, Industry and Security Bureau",
-   "quelle": "Federal Register",
-   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
-   "dokument": "2026-26073",
-   "geschaetzt": false
-  },
-  {
    "datum": "2027-01-06",
    "art": "Behördenfrist",
    "unterart": "Kommentarfrist",
@@ -43,6 +31,18 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25552/notice-of-request-for-public-comments-on-section-232-national-security-investigation-of-imports-of",
    "dokument": "2026-25552",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-01-21",
+   "art": "Behördenfrist",
+   "unterart": "Inkrafttreten",
+   "titel": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "firma_key": "",
+   "firma": "Commerce Department, Industry and Security Bureau",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "dokument": "2026-26073",
    "geschaetzt": false
   },
   {
@@ -100,6 +100,18 @@
    "firma": "Anthropic",
    "url": "",
    "geschaetzt": true
+  },
+  {
+   "datum": "2027-06-21",
+   "art": "Behördenfrist",
+   "unterart": "Inkrafttreten",
+   "titel": "Inkrafttreten: Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+   "dokument": "2026-26017",
+   "geschaetzt": false
   },
   {
    "datum": "2027-12-31",
@@ -302,7 +314,7 @@
    "geschaetzt": false
   },
   "2026-26073|Inkrafttreten": {
-   "datum": "2027-01-05",
+   "datum": "2027-01-21",
    "art": "Behördenfrist",
    "unterart": "Inkrafttreten",
    "titel": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
@@ -311,6 +323,18 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
    "dokument": "2026-26073",
+   "geschaetzt": false
+  },
+  "2026-26017|Inkrafttreten": {
+   "datum": "2027-06-21",
+   "art": "Behördenfrist",
+   "unterart": "Inkrafttreten",
+   "titel": "Inkrafttreten: Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+   "dokument": "2026-26017",
    "geschaetzt": false
   }
  }
