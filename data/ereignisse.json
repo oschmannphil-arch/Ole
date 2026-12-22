@@ -5523,7 +5523,7 @@
  },
  "jabil": {
   "cik": 898293,
-  "abgerufen_am": "2026-12-22T13:29:45+00:00",
+  "abgerufen_am": "2026-12-22T17:29:38+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -11292,37 +11292,73 @@
     "datum": "2026-10-05",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Korolenko Andrey (Chief Infrastructure Officer), 29.090 Aktien für 6,8 Mio. $",
     "acc": "0001513845-26-000124",
     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000124/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Korolenko Andrey",
+     "rolle": "Chief Infrastructure Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 29090,
+     "verkauf_usd": 6811714
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-05",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Shtan Danila (Chief Technology Officer), 14.546 Aktien für 3,4 Mio. $",
     "acc": "0001513845-26-000122",
     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000122/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Shtan Danila",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 14546,
+     "verkauf_usd": 3406091
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-05",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Volozh Arkadiy (CEO, Aufsichtsrat, Großaktionär >10 %), 37.778 Aktien für 8,8 Mio. $",
     "acc": "0001513845-26-000120",
     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000120/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Volozh Arkadiy",
+     "rolle": "CEO, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 37778,
+     "verkauf_usd": 8846096
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: Boynton John Wilson IV (Aufsichtsrat), 50 Aktien für 11.750 $",
     "acc": "0001513845-26-000118",
     "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000118/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml"
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Boynton John Wilson IV",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 50,
+     "verkauf_usd": 11750
+    },
+    "signal": ""
    }
   ]
  }
