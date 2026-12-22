@@ -1363,7 +1363,7 @@
  },
  "nuscale power": {
   "cik": 1822966,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -1459,7 +1459,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -1642,7 +1642,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -1672,7 +1672,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2362,7 +2362,7 @@
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2665,8 +2665,26 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-21",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: SCHWAB MICHAEL B (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001437749-26-040467",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926040467/xslF345X06/rdgdoc.xml",
+    "dokument": "xslF345X06/rdgdoc.xml",
+    "details": {
+     "insider": "SCHWAB MICHAEL B",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-18",
     "form": "4",
@@ -2950,7 +2968,7 @@
  },
  "safe pro": {
   "cik": 2011208,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -3019,7 +3037,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3268,7 +3286,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3607,7 +3625,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -3964,7 +3982,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4237,7 +4255,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
@@ -4495,8 +4513,44 @@
  },
  "supermicro": {
   "cik": 1375365,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-21",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Malyala Vikranth (SVP, Chief Business Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002135314-26-000021",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000213531426000021/xslF345X06/wk-form4_1797889357.xml",
+    "dokument": "xslF345X06/wk-form4_1797889357.xml",
+    "details": {
+     "insider": "Malyala Vikranth",
+     "rolle": "SVP, Chief Business Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-21",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Thauberger Matthew (Chief Revenue Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0002148161-26-000019",
+    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000214816126000019/xslF345X06/wk-form4_1797889288.xml",
+    "dokument": "xslF345X06/wk-form4_1797889288.xml",
+    "details": {
+     "insider": "Thauberger Matthew",
+     "rolle": "Chief Revenue Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-11-19",
     "form": "4",
@@ -5206,12 +5260,12 @@
  },
  "prologium": {
   "cik": 2137754,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": []
  },
  "deep fission": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -9165,7 +9219,7 @@
  },
  "beacon photonics": {
   "cik": 2164417,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -9429,7 +9483,7 @@
  },
  "exa": {
   "cik": 2024864,
-  "abgerufen_am": "2026-12-21T21:29:49+00:00",
+  "abgerufen_am": "2026-12-22T01:29:48+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -10410,19 +10464,37 @@
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Shedlin Gary (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001572242-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000157224226000012/xslF345X06/wk-form4_1790894101.xml",
-    "dokument": "xslF345X06/wk-form4_1790894101.xml"
+    "dokument": "xslF345X06/wk-form4_1790894101.xml",
+    "details": {
+     "insider": "Shedlin Gary",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Yarkoni Charlotte (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001987329-26-000018",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000198732926000018/xslF345X06/wk-form4_1790894066.xml",
-    "dokument": "xslF345X06/wk-form4_1790894066.xml"
+    "dokument": "xslF345X06/wk-form4_1790894066.xml",
+    "details": {
+     "insider": "Yarkoni Charlotte",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  },
