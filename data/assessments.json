@@ -22497,5 +22497,49 @@
   "veroeffentlicht": "2026-12-20T22:12:00+00:00",
   "bewertet_am": "2026-12-22T18:30:59+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d716a4be9c4557bf",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia steht unter Druck durch neue US-Chipkontrollen für den Export nach China und eine Herabstufung der Kreditwürdigkeit durch S&P.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Nvidia ist der dominierende Marktführer für KI-Hardware und GPUs. Die aktuelle Berichterstattung über regulatorische Hürden in China und Kreditratings beeinträchtigt den Kurs, ändert aber nichts an der fundamentalen Marktposition.",
+  "risiken": "Geopolitische Spannungen, Exportbeschränkungen für Schlüsselmärkte und scharfer Wettbewerb durch eigene Chips der Hyperscaler.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia Stock Is Getting Hit by New Chip Controls—It’s Not the Only Drag on the Stock - Barron's",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mTjY2MW9lM1hiVFpBMnVVZTVSWUdmdTc5a3JscDEyV2JBMk8yQ2V0UjgzbGFuU3VoSkRua2FPSVdyVmxHaElZRml0eG1lbVlKcFVDZi1mWC1uVmZDLUcwMGpYUkxGRFlTWGctV3Q3NDlGRzkyaXg0?oc=5",
+  "veroeffentlicht": "2026-12-22",
+  "bewertet_am": "2026-12-22T20:31:39+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
