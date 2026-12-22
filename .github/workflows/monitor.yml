@@ -73,7 +73,8 @@ jobs:
           done
           exit 1
 
-      # Ein gesperrtes Issue, dem Besitzer zugewiesen: Jeder Kommentar kommt bei ihm als Mail an. Abschalten: config.yaml, meldungen.mail
+      # Ein gesperrtes Issue, dem Besitzer zugewiesen: Jeder Kommentar kommt bei ihm als Mail an. Der Text steht immer im
+      # Kommentar, denn zu einem neuen Issue schickt GitHub nur "Assigned". Abschalten: config.yaml, meldungen.mail
       - name: Tagesüberblick verschicken
         if: github.event_name != 'push'
         continue-on-error: true
@@ -83,13 +84,13 @@ jobs:
           MAIL: ${{ runner.temp }}/mail.md
         run: |
           [ -s "$MAIL" ] || exit 0
-          nr=$(gh issue list --state open --author "app/github-actions" --json number,title --jq '[.[] | select(.title == "Ole: Tagesüberblick")][0].number // empty')
-          if [ -n "$nr" ]; then
-            gh issue comment "$nr" --body-file "$MAIL"
-          else
-            url=$(gh issue create --title "Ole: Tagesüberblick" --body-file "$MAIL" --assignee "$GITHUB_REPOSITORY_OWNER")
-            gh issue lock "${url##*/}"
+          nr=$(gh api "repos/$GH_REPO/issues?state=open&per_page=100" --jq '[.[] | select(.title == "Ole: Tagesüberblick" and .user.login == "github-actions[bot]")][0].number // empty')
+          if [ -z "$nr" ]; then
+            url=$(gh issue create --title "Ole: Tagesüberblick" --body "Hier erscheint einmal am Tag der Überblick als Kommentar." --assignee "$GITHUB_REPOSITORY_OWNER")
+            nr=${url##*/}
+            gh issue lock "$nr"
           fi
+          gh issue comment "$nr" --body-file "$MAIL"
 
       - name: Dashboard bauen
         run: python -m ole.build_site
