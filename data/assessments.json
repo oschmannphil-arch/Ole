@@ -20889,5 +20889,250 @@
   "veroeffentlicht": "2026-12-21T23:13:00+00:00",
   "bewertet_am": "2026-12-22T00:31:30+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c60ab588014b6cf2",
+  "firma": "UBIX",
+  "firma_key": "ubix",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "UBIX hat eine Series-A-Finanzierungsrunde über 80 Mio. RMB (ca. 11 Mio. USD) abgeschlossen, um seine Lösungen für KI-Speicher und -Inferenz auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Speicher- und Inferenzlösungen sind ein zentraler Engpass beim Ausbau von KI-Rechenzentren. Die Meldung nennt jedoch kaum Details zu Investoren, Kunden oder der genauen technologischen Differenzierung.",
+  "risiken": "Starker Wettbewerb durch etablierte Speicher- und KI-Infrastrukturanbieter sowie geopolitische Hürden für chinesische KI-Firmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PSTG",
+   "NTAP",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 11.0,
+  "quelle": "google_news",
+  "titel": "UBIX Raises RMB 80M Series A to Expand AI Storage and Inference - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTNmYldleVFnOTJiRU5Tbk03NTdQUWkyUHhzQV9vWlZ4RGF2Q1lTTWs4aW9qNDBBUi1CbzY4TFFzeHJ4bUF3OG9TeGNKaHU2a0x5MG00S0RfclgwWDdOZG5EU2xFdmMtNGQ0VlV3SEMwVGhwZXJwcWV2VEU4YzVXUlhQTmZOQmdIazQzTnhn?oc=5",
+  "veroeffentlicht": "2026-12-21T16:16:03+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "02d8ae1bedf1eadd",
+  "firma": "Dalpha",
+  "firma_key": "dalpha",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das südkoreanische KI-Startup Dalpha hat 47 Mrd. Won (ca. 33 Mio. USD) eingesammelt, womit sich die Gesamtfinanzierung auf 60,3 Mrd. Won erhöht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierungsrunde von rund 33 Mio. USD zeigt solides Investorenvertrauen in das Wachstum von Dalpha im asiatischen KI-Markt. Nähere Angaben zu Produkt, Umsatz und Investoren fehlen in der kurzen Meldung.",
+  "risiken": "Hohe Wettbewerbsdichte im Bereich KI-Software und fehlende Transparenz über die langfristige Skalierbarkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 33.0,
+  "quelle": "google_news",
+  "titel": "AI Startup Dalpha Raises 47 Billion Won, Lifting Total to 60.3 Billion - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXd3UHBvUmRoMWJaVWhqaC1KRVc3Q1dVTnpwS3JGWDVEMXpTVk1uMzJfNllXRk4wV09GcjB4dDJ0OUtXblV6S3g4MGZxLVhiQ0JfekcxWHg4Y1dFc2ltdVVIZ0ExOHl0NDBRbUlqa2w4Rm5vNXg2UHNRRFJDcjc1Rmp5NU1ybDh6SV96RE03U0pNajEycUFJQkVYUF9Dc1k?oc=5",
+  "veroeffentlicht": "2026-12-22T01:18:36+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "102e9b0038a66aa9",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Giga Energy hat eine Finanzierungsrunde über 465 Mio. USD abgeschlossen, um den Energiebedarf für den Boom bei KI-Rechenzentren zu decken.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Die Stromversorgung ist einer der größten Engpässe für den Ausbau von KI-Rechenzentren, was Giga Energy direkt adressiert. Eine Finanzierungsrunde von 465 Mio. USD verleiht dem Unternehmen erhebliche Schlagkraft.",
+  "risiken": "Hohe Kapitalintensität und finanzielle Risiken, falls sich der Ausbau von KI-Rechenzentren verzögert oder Überkapazitäten entstehen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "ETN",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Giga Energy’s $465 million raise highlights the financial risks behind the AI data center boom - Techli",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQczZ5X1VxaWoxbjlwZFVIejNHNlR0ZGFXNTRWdFRKWHBGZTdld2ZPVjctQXcyYURoYUNrazk4Vnd2Qk4yQW9WbTZYZU1wRWg2b3VuVExCamlGOHVlbzc3bHN4RG5iMFRSV3NaRENsOENuZmFFY0gzbUVmOWRkSHA3TGpNVElmTFl5S0VGNHFyWUtYaF8zWngwWmx0YS1HR2xUc2pKY2oyQjFBR1pLN2pNTmoyUEdsNkZrM0E?oc=5",
+  "veroeffentlicht": "2026-12-22T00:35:35+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6d6f389e30ba99f3",
+  "firma": "Sygaldry Technology",
+  "firma_key": "sygaldry",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Sygaldry Technology hat eine Series-A-Finanzierungsrunde über 105 Mio. USD bei einer Mitarbeiterzahl von 45 Personen erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-A-Runde über 105 Mio. USD bei nur 45 Mitarbeitern deutet auf eine sehr kapitalintensive, potenziell tiefgreifende Technologieentwicklung hin. Da die Meldung keine Details zum genauen Geschäftsfeld nennt, bleibt die Bewertung vorsichtig.",
+  "risiken": "Unklare Produktreife und fehlende Informationen zu Kunden, Umsätzen und Investoren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "IONQ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 105.0,
+  "quelle": "google_news",
+  "titel": "Sygaldry Technology: $105M Series A, 45 Staff - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY09sZEUxakMtc2wzNFBMcVMxcnBCWnRaaDFrcXc0SVZNV3puQm1xazhYaEFvSzNhUDY0amtQNDZ0ZDZ1VUc5QVA1MS1UZ21SMGIxbjlSYmd0dWk0QnN0dFpTbkRfNkVsMjlialdYeHZ1YUZReTRiLW9GZ29kblFWcXdkdlNYUlNRUUZhSVM5b2xHb2VVUHJ3?oc=5",
+  "veroeffentlicht": "2026-12-22T01:08:25+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1edb41edc352f228",
+  "firma": "Hermeus",
+  "firma_key": "hermeus",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das US-Unternehmen Hermeus hat einen Auftrag des Pentagons im Wert von über 900 Mio. USD für die Entwicklung von Hyperschalldrohnen erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Ein Auftrag des US-Verteidigungsministeriums über mehr als 900 Mio. USD validiert die Hyperschalltechnologie von Hermeus und sichert langfristige Einnahmen. Damit positioniert sich das Startup als wichtiger neuer Verteidigungs- und Raumfahrtlieferant.",
+  "risiken": "Hohe technische Hürden bei der Umsetzung von Hyperschallflugzeugen sowie Abhängigkeit von staatlichen Verteidigungsbudgets.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "AVAV",
+   "RKLB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "El Segundo's Hermeus Lands $900M-Plus Pentagon Deal for Hypersonic Drones - Hoodline",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSG5CSHFVWlIxUEpFRHR2UDhyQVpqNXVvNDZpeEx1TGtIRnQ1SlNhQnJlTlZ1VTh0M3lmdF8tOVhYSm9NOVR5RE8ySFhBcHhTMkVuTlI0ZDNfTTZXcVpFZnFYejVKTzFGNjBRbzc1c0h0SVBQNUtkTnpGSmx5NGhSNGxxT0RqRnlmckwzV2I2LXcxcGJDUFZITUJtQXBEc0RaLW1RWA?oc=5",
+  "veroeffentlicht": "2026-12-22T00:54:36+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "087010f307ce9ca8",
+  "firma": "SHINE",
+  "firma_key": "shine",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "SHINE hat über 300 Mio. USD eingesammelt, um die Produktion medizinischer Isotope auf Basis seiner Fusionstechnologie auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "SHINE monetarisiert Fusionstechnologie bereits über die Produktion medizinischer Isotope, bevor kommerzielle Fusionskraftwerke marktreif sind. Die große Finanzierungsrunde über 300 Mio. USD unterstreicht das Vertrauen in dieses Geschäftsmodell.",
+  "risiken": "Hohe regulatorische Anforderungen in der Kerntechnik und Medizin sowie kapitalintensive Produktionsanlagen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "BWXT"
+  ],
+  "aliase": [
+   "SHINE Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 300.0,
+  "quelle": "google_news",
+  "titel": "SHINE raises more than $300 million to expand medical isotope production - DOTmed",
+  "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJemtKcEg0alJhZjJsaFNIQklGcWswN1BQdmJCU29SVU1WN01PaS1vd0kzTms1SXZZUDVxUlh3NGpoYUxHYVdaVVJ1TmNSWFlZ?oc=5",
+  "veroeffentlicht": "2026-12-21T06:33:42+00:00",
+  "bewertet_am": "2026-12-22T02:31:09+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
