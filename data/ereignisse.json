@@ -7177,24 +7177,6 @@
      "verkauf_usd": 6786533
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-22",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: STEVENS MARK A (Aufsichtsrat), 1.366.000 Aktien für 300,1 Mio. $",
-    "acc": "0001199039-26-000016",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/xslF345X06/wk-form4_1790110579.xml",
-    "dokument": "xslF345X06/wk-form4_1790110579.xml",
-    "details": {
-     "insider": "STEVENS MARK A",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 1366000,
-     "verkauf_usd": 300147095
-    },
-    "signal": "verkauf"
    }
   ]
  },
@@ -9418,15 +9400,6 @@
     "acc": "0001493152-26-053069",
     "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226053069/form10-q.htm",
     "dokument": "form10-q.htm"
-   },
-   {
-    "datum": "2026-09-22",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
-    "acc": "0001493152-26-043718",
-    "url": "https://www.sec.gov/Archives/edgar/data/797542/000149315226043718/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
@@ -10230,19 +10203,37 @@
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Best Kenneth (Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001407947-26-000010",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000140794726000010/xslF345X06/wk-form4_1795122456.xml",
-    "dokument": "xslF345X06/wk-form4_1795122456.xml"
+    "dokument": "xslF345X06/wk-form4_1795122456.xml",
+    "details": {
+     "insider": "Best Kenneth",
+     "rolle": "Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-19",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: NELSON ERIC CHRISTIAN (EVP and Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002157375-26-000005",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000215737526000005/xslF345X06/wk-form4_1795122436.xml",
-    "dokument": "xslF345X06/wk-form4_1795122436.xml"
+    "dokument": "xslF345X06/wk-form4_1795122436.xml",
+    "details": {
+     "insider": "NELSON ERIC CHRISTIAN",
+     "rolle": "EVP and Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-04",
@@ -10275,73 +10266,145 @@
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: COHEN STEPHANIE (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002061446-26-000008",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000206144626000008/xslF345X06/wk-form4_1790894358.xml",
-    "dokument": "xslF345X06/wk-form4_1790894358.xml"
+    "dokument": "xslF345X06/wk-form4_1790894358.xml",
+    "details": {
+     "insider": "COHEN STEPHANIE",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: DE CASTRO HENRIQUE (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001562331-26-000010",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000156233126000010/xslF345X06/wk-form4_1790894330.xml",
-    "dokument": "xslF345X06/wk-form4_1790894330.xml"
+    "dokument": "xslF345X06/wk-form4_1790894330.xml",
+    "details": {
+     "insider": "DE CASTRO HENRIQUE",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: DiSimone Harry (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001732108-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000173210826000012/xslF345X06/wk-form4_1790894304.xml",
-    "dokument": "xslF345X06/wk-form4_1790894304.xml"
+    "dokument": "xslF345X06/wk-form4_1790894304.xml",
+    "details": {
+     "insider": "DiSimone Harry",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Dufetel Celine S (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001731465-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000173146526000012/xslF345X06/wk-form4_1790894274.xml",
-    "dokument": "xslF345X06/wk-form4_1790894274.xml"
+    "dokument": "xslF345X06/wk-form4_1790894274.xml",
+    "details": {
+     "insider": "Dufetel Celine S",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: FRITZ LANCE M (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0000798354-26-000035",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000035/xslF345X06/wk-form4_1790894252.xml",
-    "dokument": "xslF345X06/wk-form4_1790894252.xml"
+    "dokument": "xslF345X06/wk-form4_1790894252.xml",
+    "details": {
+     "insider": "FRITZ LANCE M",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Gopal Ajei (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001302712-26-000010",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000130271226000010/xslF345X06/wk-form4_1790894179.xml",
-    "dokument": "xslF345X06/wk-form4_1790894179.xml"
+    "dokument": "xslF345X06/wk-form4_1790894179.xml",
+    "details": {
+     "insider": "Gopal Ajei",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Mamilli Wafaa (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001800960-26-000012",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000180096026000012/xslF345X06/wk-form4_1790894156.xml",
-    "dokument": "xslF345X06/wk-form4_1790894156.xml"
+    "dokument": "xslF345X06/wk-form4_1790894156.xml",
+    "details": {
+     "insider": "Mamilli Wafaa",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Nixon Gordon M. (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001655046-26-000016",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000165504626000016/xslF345X06/wk-form4_1790894128.xml",
-    "dokument": "xslF345X06/wk-form4_1790894128.xml"
+    "dokument": "xslF345X06/wk-form4_1790894128.xml",
+    "details": {
+     "insider": "Nixon Gordon M.",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-10-01",
@@ -10360,15 +10423,189 @@
     "acc": "0001987329-26-000018",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000198732926000018/xslF345X06/wk-form4_1790894066.xml",
     "dokument": "xslF345X06/wk-form4_1790894066.xml"
-   },
+   }
+  ]
+ },
+ "vistra": {
+  "cik": 1692819,
+  "abgerufen_am": "2026-12-22T00:29:43+00:00",
+  "ereignisse": [
    {
-    "datum": "2026-09-22",
+    "datum": "2026-12-21",
     "form": "8-K",
     "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Wechsel in Vorstand/Aufsichtsrat",
-    "acc": "0001193125-26-397250",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526397250/d215103d8k.htm",
-    "dokument": "d215103d8k.htm"
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001140361-26-048913",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+    "dokument": "ef20088225_8k.htm"
+   },
+   {
+    "datum": "2026-11-27",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: BURKE JAMES A (President and CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001268406-26-000011",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000126840626000011/xslF345X06/wk-form4_1795814799.xml",
+    "dokument": "xslF345X06/wk-form4_1795814799.xml",
+    "details": {
+     "insider": "BURKE JAMES A",
+     "rolle": "President and CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-25",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Moldovan Kristopher E. (EVP and CFO) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001940494-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000010/xslF345X06/wk-form4_1795613333.xml",
+    "dokument": "xslF345X06/wk-form4_1795613333.xml",
+    "details": {
+     "insider": "Moldovan Kristopher E.",
+     "rolle": "EVP and CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Montemayor Margaret (SVP, Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001602114-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000160211426000010/xslF345X06/wk-form4_1794955762.xml",
+    "dokument": "xslF345X06/wk-form4_1794955762.xml",
+    "details": {
+     "insider": "Montemayor Margaret",
+     "rolle": "SVP, Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-16",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
+    "acc": "0001140361-26-044139",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126044139/ef20085745_8k.htm",
+    "dokument": "ef20085745_8k.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001140361-26-042795",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm",
+    "dokument": "ef20085053_8k.htm"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001692819-26-000025",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
+    "dokument": "vistra-20260930.htm"
+   },
+   {
+    "datum": "2026-11-06",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001692819-26-000023",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000023/vistra-20261106.htm",
+    "dokument": "vistra-20261106.htm"
+   },
+   {
+    "datum": "2026-11-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Kauf/Verkauf abgeschlossen, neue Verbindlichkeit, Aktien ohne Registrierung verkauft, Mitteilung an Investoren",
+    "acc": "0001140361-26-042013",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042013/ef20084950_8k.htm",
+    "dokument": "ef20084950_8k.htm"
+   },
+   {
+    "datum": "2026-10-08",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Moldovan Kristopher E. (EVP and CFO), 20.000 Aktien für 3,3 Mio. $",
+    "acc": "0001940494-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000194049426000008/xslF345X06/wk-form4_1791503079.xml",
+    "dokument": "xslF345X06/wk-form4_1791503079.xml",
+    "details": {
+     "insider": "Moldovan Kristopher E.",
+     "rolle": "EVP and CFO",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 20000,
+     "verkauf_usd": 3300000
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: HUDSON SCOTT A (EVP & President Vistra Retail), 22.222 Aktien für 3,6 Mio. $",
+    "acc": "0001728553-26-000008",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000172855326000008/xslF345X06/wk-form4_1791416355.xml",
+    "dokument": "xslF345X06/wk-form4_1791416355.xml",
+    "details": {
+     "insider": "HUDSON SCOTT A",
+     "rolle": "EVP & President Vistra Retail",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 22222,
+     "verkauf_usd": 3558631
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, neue Verbindlichkeit",
+    "acc": "0001140361-26-038468",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
+    "dokument": "ef20083016_8k.htm"
+   },
+   {
+    "datum": "2026-09-24",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, sonstiges Ereignis",
+    "acc": "0001140361-26-037577",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
+    "dokument": "ef20082680_8k.htm"
+   }
+  ]
+ },
+ "bluglass": {
+  "cik": 2005295,
+  "abgerufen_am": "2026-12-22T00:29:43+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-21",
+    "form": "F-1",
+    "art": "ipo",
+    "titel": "IPO-Antrag eingereicht (F-1)",
+    "acc": "0001213900-26-131464",
+    "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/ea0307798-04.htm",
+    "dokument": "ea0307798-04.htm"
    }
   ]
  }

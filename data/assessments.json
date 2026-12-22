@@ -20721,5 +20721,173 @@
   "veroeffentlicht": "2026-12-21",
   "bewertet_am": "2026-12-21T22:31:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0e92abe490fdf12a",
+  "firma": "BluGlass",
+  "firma_key": "bluglass",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der australische Laserdiodenhersteller BluGlass hat ein F-1-Formular bei der US-Börsenaufsicht SEC eingereicht, um einen Börsengang in den USA vorzubereiten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Einreichen des F-1-Formulars ist ein offizieller und fortgeschrittener Schritt für einen US-Börsenang. BluGlass ist im Bereich Speziallaser und Halbleitertechnologien tätig.",
+  "risiken": "Risiken liegen in der geringen Größe im Vergleich zu Branchenriesen sowie der allgemeinen Volatilität am US-IPO-Markt für ausländische Micro-Cap-Technologiefirmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LITE",
+   "COHERENT",
+   "IPGP"
+  ],
+  "aliase": [
+   "BluGlass Ltd"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 23.0,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): BluGlass Ltd",
+  "url": "https://www.sec.gov/Archives/edgar/data/2005295/000121390026131464/0001213900-26-131464-index.htm",
+  "veroeffentlicht": "2026-12-21T22:30:02+00:00",
+  "bewertet_am": "2026-12-22T00:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6e16282aba6c17f5",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies hat erfolgreich einen Börsengang im Volumen von 18,6 Millionen US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Börsengang wurde laut Berichten erfolgreich abgeschlossen.",
+  "risiken": "Hohe regulatorische Anforderungen im Nuklear- und Urananreicherungssektor sowie geringe Kapitaldecke nach kleiner IPO-Summe.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "UEC"
+  ],
+  "aliase": [
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 18.6,
+  "quelle": "google_news",
+  "titel": "LIS Technologies closes $18.6 million IPO - Teknovation.biz",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tanVnX2lDVXpSLW5BUTVSWUFjaDR1ajdHM1VKU0hVZ3lKUnRUNkZBTlEtc3dLVDF4ZVNFYzdGWTdVOHVaX3hKV0tQUWN3SjdFb0V1bTV0dV9VNDdVRENENG5vdl9GMUxzQmhVcjZqOGsyMHBNelVhSQ?oc=5",
+  "veroeffentlicht": "2026-12-21T15:06:56+00:00",
+  "bewertet_am": "2026-12-22T00:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "752596a12f8a602b",
+  "firma": "Vistra",
+  "firma_key": "vistra",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Vistra verzeichnete einen starken Kursanstieg nach dem Abschluss eines 20-jährigen Nuklearliefervertrags mit Amazon für Rechenzentren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Deal mit Amazon zeigt die wachsende Bedeutung von Nuklearenergie zur Versorgung von KI-Rechenzentren.",
+  "risiken": "Abhängigkeit von langfristigen Strompreisen und strenger regulatorischer Aufsicht über Kernkraftwerke.",
+  "boersenkuerzel": "VST",
+  "vergleichsfirmen": [
+   "CEG",
+   "NEE",
+   "SO"
+  ],
+  "aliase": [
+   "Vistra Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Vistra Jumped Nearly 7% on a 20-Year Amazon Nuclear Deal. The Stock Makes Up About 3% of the Utilities ETF XLU - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWVLU21QMXRKSmU2UF9vc3lfSGNFeFI1VXNXSkIzakM4QkYyWFFSbmtaTTdkT0t6a0tNWU9rUWdOYkR6RVJsQ05qRkxfTEdRdkdZQ0ZtVUpfeHNwcE5FOU55TE5NTXlWWUdqY1NpS2RpTlNkRFRpVGlKaGJUNWxUamFhZUt6MHhTc3hJSUV1NGREX0Rf?oc=5",
+  "veroeffentlicht": "2026-12-21T18:43:32+00:00",
+  "bewertet_am": "2026-12-22T00:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "bad4b85f317af663",
+  "firma": "BluGlass",
+  "firma_key": "bluglass",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der australische Laserdiodenhersteller BluGlass strebt einen US-Börsengang im Volumen von 23 Millionen US-Dollar an.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Konkrete Details zum geplanten Emissionsvolumen von 23 Millionen US-Dollar wurden bekannt gegeben.",
+  "risiken": "Marktschwankungen und geringes Handelsvolumen bei kleineren internationalen Micro-Caps.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LITE",
+   "IPGP"
+  ],
+  "aliase": [
+   "BluGlass Ltd"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 23.0,
+  "quelle": "google_news",
+  "titel": "BLSR IPO News - Australia-based laser diode producer BluGlass files for a $23 million US IPO - Renaissance Capital",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcTBYRmo0MFVmUkpaaTRRcHVLS2ZhVEVhQ1hIM19XdWFyM291Y2J5WDdBS2dQVkVFQTNVX0c0QklYYnV1R1JJbUxHa0t6RlI0RDFIbFg4S201Z25ZLWFEN29Ec05xMmFCXzdFVnAzYW8xc2NtOXVXUVhJeDRmSVlJMUtmQTIyQ3paU3dnc2tkN2NPZXJCUGR4OGtCMmd2QnFQeThRQUpCeldLT3ZNWHZGYjdpN2VKeGxjNFFqTnJTaTR1UERaeTQ4c1o3MkVzZw?oc=5",
+  "veroeffentlicht": "2026-12-21T23:13:00+00:00",
+  "bewertet_am": "2026-12-22T00:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

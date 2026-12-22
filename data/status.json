@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-21T23:37:57+00:00",
- "ende": "2026-12-21T23:39:06+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 12,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 12,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-22T00:29:43+00:00",
+ "ende": "2026-12-22T00:32:09+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 20,
+ "uebersprungen": 4,
+ "verarbeitet": 20,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-21",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
-   "gemini-3.5-flash-lite": 19
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 21
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,15 +32,13 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 86,
+  "firmen_mit_analyse_pflicht": 87,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 145.1,
-  "analysen_veraltet": [
-   "all purpose"
-  ],
+  "aelteste_analyse_stunden": 18.4,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -55,25 +57,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 2,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 46
+  "abgerufen": 1,
+  "kuerzel": 47
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 17
+  "eintraege": 18
  },
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 536,
-  "neu": 10
+  "eintraege": 537,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -81,13 +83,13 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 7,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -111,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 268,
+   "anzahl": 265,
    "fehler": ""
   },
   {
@@ -141,7 +143,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 2,
    "fehler": ""
   },
   {
