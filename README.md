@@ -153,9 +153,9 @@ python -m pytest                      # Tests (laufen auf GitHub bei jedem Push,
 
 - **Heute im Überblick** (oben im Dashboard): wichtige Ereignisse der letzten 48 Stunden, neue Firmen, Termine heute und morgen.
   Als wichtig gelten IPO-Antrag, Börsengang, Insiderkauf ab 1 Mio. $ und Handelsvolumen ab dem Fünffachen des Üblichen.
-- **Mail einmal am Tag:** Der erste Lauf ab 5 Uhr UTC schreibt denselben Überblick als Kommentar in das Issue „Ole: Tagesüberblick“.
+- **Mail einmal am Tag (ausgeschaltet, `meldungen.mail: true` schaltet sie ein):** Der erste Lauf ab 5 Uhr UTC schreibt denselben Überblick als Kommentar in das Issue „Ole: Tagesüberblick“.
   Es ist dem Besitzer des Repos zugewiesen, deshalb schickt GitHub ihm eine Mail. Ist nichts los, kommt keine. Das Issue ist
-  öffentlich wie das Repo. Schwellen und Abschalten: `meldungen` in `config.yaml`.
+  öffentlich wie das Repo. Schwellen: `meldungen` in `config.yaml`.
 - **Trefferquote:** Kurs seit der ersten Bewertung gegen den Nasdaq-100 (QQQ), getrennt nach hohen und niedrigen Scores
   (`data/trefferquote.json`). Start ist der erste Schlusskurs nach dem Tag der Bewertung, nach 60 Handelstagen steht das Ergebnis fest.
 - **Geglätteter Score:** Liste und Chancen-Wert nutzen das Mittel der letzten höchstens 5 Bewertungen aus 14 Tagen.

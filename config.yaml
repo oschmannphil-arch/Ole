@@ -339,9 +339,9 @@ trefferquote:
   grenze_score: 75    # hohe gegen niedrige Scores
   min_firmen: 30      # je Gruppe; darunter steht im Dashboard „noch nicht aussagekräftig“
 
-# Wichtige Ereignisse: Dashboard („Heute im Überblick“) und einmal am Tag eine Mail über ein GitHub-Issue
+# Wichtige Ereignisse: Dashboard („Heute im Überblick“), auf Wunsch auch einmal am Tag als Mail
 meldungen:
-  mail: true          # false = keine Mail
+  mail: false         # true = einmal am Tag eine Mail über ein GitHub-Issue
   ab_stunde_utc: 5    # erster Lauf ab 5 Uhr UTC (6 Uhr deutscher Winterzeit)
   insider_usd: 1000000
   volumen_faktor: 5   # Handelsvolumen gegenüber dem Median von 50 Tagen

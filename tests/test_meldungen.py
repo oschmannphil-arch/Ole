@@ -5,6 +5,7 @@ from ole import main, meldungen, trefferquote
 from ole.store import Store
 
 CFG = main.load_config()
+CFG["meldungen"]["mail"] = True  # im Betrieb ausgeschaltet
 NOW = datetime(2026, 12, 22, 6, 30, tzinfo=timezone.utc)
 
 
