@@ -1,9 +1,9 @@
 {
- "letzter_lauf": "2026-12-22T19:29:37+00:00",
- "ende": "2026-12-22T19:33:21+00:00",
- "modell": "gemini-3.5-flash-lite",
+ "letzter_lauf": "2026-12-22T19:34:45+00:00",
+ "ende": "2026-12-22T19:38:05+00:00",
+ "modell": "gemini-4-hydrogen",
  "neue_meldungen": 10,
- "uebersprungen": 20,
+ "uebersprungen": 2,
  "verarbeitet": 0,
  "offen": 10,
  "neue_bewertungen": 0,
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 4,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 17,
-   "gemini-3.5-flash-lite": 23
+   "gemini-4-hydrogen": 18,
+   "gemini-3.5-flash-lite": 24
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,7 +39,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 92,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 25.1,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,12 +59,12 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
   "abgerufen": 24,
   "kuerzel": 51
  },
@@ -91,7 +91,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 24,
+ "analysen": 0,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
@@ -115,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 331,
+   "anzahl": 323,
    "fehler": ""
   },
   {
@@ -127,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 38,
    "fehler": ""
   },
   {
