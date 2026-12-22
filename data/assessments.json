@@ -22541,5 +22541,133 @@
   "veroeffentlicht": "2026-12-22",
   "bewertet_am": "2026-12-22T20:31:39+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "04bc9e3d749b670e",
+  "firma": "WhiteFiber",
+  "firma_key": "whitefiber",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "WhiteFiber hat eine Finanzierung über ein initiales Term Loan von 200 Millionen US-Dollar von Stonepeak Credit für das Rechenzentrum NC-1 erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierung für das NC-1 Rechenzentrum durch Stonepeak Credit ist abgeschlossen und vertraglich fixiert. WhiteFiber profitiert direkt von der massiv steigenden Nachfrage nach KI-Infrastruktur und Rechenzentrumskapazitäten.",
+  "risiken": "Hohe Kapitalintensität und Verschuldung beim Bau von KI-Rechenzentren sowie starke Abhängigkeit von wenigen Großkunden.",
+  "boersenkuerzel": "WYFI",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "COR"
+  ],
+  "aliase": [
+   "WhiteFiber, Inc.",
+   "Enovum NC-1 Bidco, LLC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "pressemitteilungen",
+  "titel": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
+  "url": "https://www.prnewswire.com/news-releases/whitefiber-announces-funding-of-200-million-initial-term-loan-from-stonepeak-credit-for-nc-1-data-center-302973960.html",
+  "veroeffentlicht": "2026-12-22T21:30:00+00:00",
+  "bewertet_am": "2026-12-22T23:33:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d29a6cbec0d22ba8",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "X-energy hat zusammen mit Amazon und Vistra ein Gemeinschaftsprojekt für kleine modulare Reaktoren (SMR) am Kernkraftwerk Beaver Valley angekündigt.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 8
+  },
+  "score": 89,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Projekt verbindet einen führenden SMR-Entwickler mit starken Partnern wie Amazon und Vistra, um saubere Energie direkt für Rechenzentren bereitzustellen. Die Technologie gilt als vielversprechend für die künftige Stromversorgung von KI-Infrastruktur.",
+  "risiken": "Lange Genehmigungsverfahren, hohe regulatorische Hürden und potenzielle Verzögerungen beim Bau von Kernkraftwerken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SMR",
+   "OKLO",
+   "CEG"
+  ],
+  "aliase": [
+   "X Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-energy, Amazon, Vistra announce joint project for small modular reactor at Beaver Valley Nuclear Plant - Pennsylvania Business Report -",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcEFzbkRQc2xCTnRidnJlVEVMaDkxZzdvcTN3MllMcElwNVNYbkpqOTloWWZxRTR2REZHNzRKdUQ4VUZiTzJXV3poWmxCQXh6elZpWHBod3pEUzJSNzRlbmlfbEJ5NUw4dWZKMFlHNDZsVXN4Y3B2MXQ5cVZCdVhIYmN6ODJRakVsQkFIQk1yYjVlOVdYaGhTSGNWY05Oa0pxWFVUaEsyWERVWVd4ZTd0MWx3RXJKS1BmaEIwazRiTTNXc29IQWVUZ0ZQa3hzMkFHeGdyTGZrcw?oc=5",
+  "veroeffentlicht": "2026-12-22T22:22:07+00:00",
+  "bewertet_am": "2026-12-22T23:33:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6f9cfcb781c6d640",
+  "firma": "Lone Star Semiconductor",
+  "firma_key": "lone star semiconductor",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Lone Star Semiconductor hat ein Form D bei der SEC eingereicht und damit eine neue Finanzierungsrunde formalisiert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das SEC-Formular D belegt den erfolgreichen Vollzug oder die Durchführung einer geschlossenen Finanzierungsrunde. Halbleiter-Startups in den USA profitieren stark von der Halbleiterförderung und dem Bedarf an heimischer Chip-Produktion.",
+  "risiken": "Frühphasen-Risiko, hoher Kapitalbedarf für die Entwicklung und Produktion von Halbleitern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TXN",
+   "ADI",
+   "MRVL"
+  ],
+  "aliase": [
+   "Lone Star Semiconductor, LP"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Lone Star Semiconductor, LP",
+  "url": "https://www.sec.gov/Archives/edgar/data/2165329/000216532926000001/0002165329-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-22T21:06:05+00:00",
+  "bewertet_am": "2026-12-22T23:33:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

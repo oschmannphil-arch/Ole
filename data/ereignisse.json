@@ -1,7 +1,7 @@
 {
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -151,7 +151,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -481,7 +481,7 @@
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -838,7 +838,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1303,7 +1303,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -1501,7 +1501,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4087,7 +4087,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -6318,7 +6318,7 @@
  },
  "spacex": {
   "cik": 1181412,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -6432,7 +6432,7 @@
  },
  "palantir": {
   "cik": 1321655,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -6924,7 +6924,7 @@
  },
  "nvidia": {
   "cik": 1045810,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -7281,7 +7281,7 @@
  },
  "alphabet": {
   "cik": 1652044,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -7953,8 +7953,17 @@
  },
  "constellation energy": {
   "cik": 1868275,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001868275-26-000134",
+    "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000134/ceg-20261222.htm",
+    "dokument": "ceg-20261222.htm"
+   },
    {
     "datum": "2026-12-09",
     "form": "8-K",
@@ -8022,8 +8031,26 @@
  },
  "oklo": {
   "cik": 1849056,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 88 Aktien für 2.002 $",
+    "acc": "0002146790-26-000043",
+    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000043/xslF345X06/wk-form4_1797974386.xml",
+    "dokument": "xslF345X06/wk-form4_1797974386.xml",
+    "details": {
+     "insider": "Narayanadas Vivek",
+     "rolle": "General Counsel & Secretary",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 88,
+     "verkauf_usd": 2002
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-21",
     "form": "4",
@@ -8689,30 +8716,12 @@
      "verkauf_usd": 21156
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-10-13",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Narayanadas Vivek (General Counsel & Secretary), 364 Aktien für 12.627 $",
-    "acc": "0002146790-26-000019",
-    "url": "https://www.sec.gov/Archives/edgar/data/1849056/000214679026000019/xslF345X06/wk-form4_1791923982.xml",
-    "dokument": "xslF345X06/wk-form4_1791923982.xml",
-    "details": {
-     "insider": "Narayanadas Vivek",
-     "rolle": "General Counsel & Secretary",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 364,
-     "verkauf_usd": 12627
-    },
-    "signal": ""
    }
   ]
  },
  "lockheed martin": {
   "cik": 936468,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -8898,7 +8907,7 @@
  },
  "amazon": {
   "cik": 1018724,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-04",
@@ -9279,8 +9288,26 @@
  },
  "quantinuum": {
   "cik": 2110105,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Hazra Rajeeb (President & CEO, Aufsichtsrat), 21.625 Aktien für 1,3 Mio. $",
+    "acc": "0001628280-26-080954",
+    "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026080954/xslF345X06/wk-form4_1797977388.xml",
+    "dokument": "xslF345X06/wk-form4_1797977388.xml",
+    "details": {
+     "insider": "Hazra Rajeeb",
+     "rolle": "President & CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 21625,
+     "verkauf_usd": 1297500
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-04",
     "form": "S-1",
@@ -9330,7 +9357,7 @@
  },
  "ionq": {
   "cik": 1824920,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -9561,7 +9588,7 @@
  },
  "tsmc": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -10554,8 +10581,35 @@
  },
  "vistra": {
   "cik": 1692819,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Moore Stephanie Zapata (EVP and General Counsel), 200 Aktien für 30.001 $",
+    "acc": "0001703634-26-000010",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000170363426000010/xslF345X06/wk-form4_1797978705.xml",
+    "dokument": "xslF345X06/wk-form4_1797978705.xml",
+    "details": {
+     "insider": "Moore Stephanie Zapata",
+     "rolle": "EVP and General Counsel",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 200,
+     "verkauf_usd": 30001
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-22",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001140361-26-049274",
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126049274/ef20088413_8k.htm",
+    "dokument": "ef20088413_8k.htm"
+   },
    {
     "datum": "2026-12-21",
     "form": "8-K",
@@ -11007,7 +11061,7 @@
  },
  "nebius": {
   "cik": 1513845,
-  "abgerufen_am": "2026-12-22T19:34:45+00:00",
+  "abgerufen_am": "2026-12-22T23:29:58+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-03",

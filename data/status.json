@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-22T22:29:47+00:00",
- "ende": "2026-12-22T22:31:54+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 26,
- "uebersprungen": 18,
- "verarbeitet": 0,
- "offen": 26,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-22T23:29:58+00:00",
+ "ende": "2026-12-22T23:39:31+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 27,
+ "uebersprungen": 13,
+ "verarbeitet": 27,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 21,
-   "gemini-3.5-flash-lite": 28
+   "gemini-4-hydrogen": 22,
+   "gemini-3.5-flash-lite": 29
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -29,17 +27,20 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 92,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 14.0,
+  "firmen_mit_analyse_pflicht": 94,
+  "ohne_analyse": [
+   "lone star semiconductor",
+   "whitefiber"
+  ],
+  "aelteste_analyse_stunden": 15.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,14 +60,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
   "abgerufen": 24,
-  "kuerzel": 51
+  "kuerzel": 52
  },
  "termine": {
   "ok": true,
@@ -76,12 +77,12 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 566,
-  "neu": 0
+  "eintraege": 568,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 35
+  "gemessen": 40
  },
  "meldungen": {
   "ok": true,
@@ -114,9 +115,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 329,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -127,7 +128,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 40,
    "fehler": ""
   },
   {
