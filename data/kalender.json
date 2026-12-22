@@ -84,9 +84,10 @@
   "QNT": "2026-12-22T02:29:44+00:00",
   "QSPC": "2026-12-22T11:29:41+00:00",
   "QXL": "2026-12-21T18:29:45+00:00",
-  "FISV": "2026-12-21T23:30:39+00:00"
+  "FISV": "2026-12-21T23:30:39+00:00",
+  "NTH": "2026-12-22T12:29:44+00:00"
  },
- "aktualisiert": "2026-12-22T11:59:07+00:00",
+ "aktualisiert": "2026-12-22T12:29:44+00:00",
  "events": [
   {
    "id": "a5fe999e1731",
@@ -228,6 +229,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
+     "berechnet": true
+    },
+    {
      "ticker": "GFS",
      "firma_key": "globalfoundries",
      "name": "GlobalFoundries",
@@ -314,7 +323,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -356,7 +365,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -398,7 +407,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -440,7 +449,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -482,7 +491,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -524,7 +533,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -807,7 +816,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -849,7 +858,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -933,7 +942,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -975,7 +984,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1198,7 +1207,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1240,7 +1249,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1282,7 +1291,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1324,7 +1333,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1366,7 +1375,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1408,7 +1417,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1691,7 +1700,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1733,7 +1742,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1775,7 +1784,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1817,7 +1826,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1859,7 +1868,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1901,7 +1910,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1943,7 +1952,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1985,7 +1994,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2027,7 +2036,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2069,7 +2078,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2111,7 +2120,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2153,7 +2162,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2195,7 +2204,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2237,7 +2246,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2279,7 +2288,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2480,7 +2489,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2601,6 +2610,14 @@
      "name": "Alphabet",
      "score": 30,
      "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
     },
     {
@@ -4407,6 +4424,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -4641,6 +4666,14 @@
      "name": "Alphabet",
      "score": 30,
      "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
      "berechnet": true
     },
     {
@@ -5119,6 +5152,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -5420,6 +5461,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -5687,6 +5736,14 @@
      "name": "Vistra",
      "score": 30,
      "relevance_reason": "VST – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Energie: CEG (CEG)",
      "berechnet": true
     },
     {
@@ -6186,6 +6243,14 @@
      "name": "Amazon",
      "score": 30,
      "relevance_reason": "AMZN – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -8218,7 +8283,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8693,6 +8758,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
+     "berechnet": true
+    },
+    {
      "ticker": "GFS",
      "firma_key": "globalfoundries",
      "name": "GlobalFoundries",
@@ -9061,7 +9134,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9144,7 +9217,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9241,7 +9314,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9283,7 +9356,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9325,7 +9398,7 @@
     "status_quelle": "postponed"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9367,7 +9440,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9409,7 +9482,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9784,6 +9857,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -9998,7 +10079,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10093,7 +10174,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10144,7 +10225,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10482,7 +10563,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10741,7 +10822,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10838,7 +10919,7 @@
     "zeugen": 5
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10890,7 +10971,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11051,7 +11132,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11101,7 +11182,7 @@
     "zeugen": 2
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11470,7 +11551,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-18T12:29:49Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11577,7 +11658,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11640,6 +11721,288 @@
    ],
    "keys": [
     "exdiv|GOOGL|2026-12-07"
+   ]
+  },
+  {
+   "id": "33a045fd162a",
+   "dedupe_key": "congress_bills|us kongress|2026-12-08|hr 11262 nuclear nonproliferation improvement act referred house committee financial services",
+   "key": "bill|119|HR|11262|2026-12-08",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11262: Nuclear Nonproliferation Improvement Act – Referred to the House Committee on Financial Services.",
+   "description": "Letzter Schritt: Referred to the House Committee on Financial Services.",
+   "start": "2026-12-08",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 50,
+     "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 50,
+     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 50,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 50,
+     "relevance_reason": "UUUU – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zap energy",
+     "name": "Zap Energy",
+     "score": 32,
+     "relevance_reason": "Zap Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "earthen",
+     "name": "EarthEn",
+     "score": 32,
+     "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
+     "score": 32,
+     "relevance_reason": "ZincFive – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "beebop",
+     "name": "Beebop",
+     "score": 32,
+     "relevance_reason": "Beebop – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "karman industries",
+     "name": "Karman Industries",
+     "score": 32,
+     "relevance_reason": "Karman Industries – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "drogue",
+     "name": "Drogue",
+     "score": 32,
+     "relevance_reason": "Drogue – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 32,
+     "relevance_reason": "SB Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "terrawave energy",
+     "name": "TerraWave Energy",
+     "score": 32,
+     "relevance_reason": "TerraWave Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rivan",
+     "name": "Rivan",
+     "score": 32,
+     "relevance_reason": "Rivan – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "disa uranium",
+     "name": "DISA Uranium",
+     "score": 32,
+     "relevance_reason": "DISA Uranium – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "antares",
+     "name": "Antares",
+     "score": 32,
+     "relevance_reason": "Antares – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "risercloud",
+     "name": "Risercloud",
+     "score": 32,
+     "relevance_reason": "Risercloud – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "shine",
+     "name": "SHINE",
+     "score": 32,
+     "relevance_reason": "SHINE – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "calcore",
+     "name": "Calcore",
+     "score": 32,
+     "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11262",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11262"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11262"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11262|2026-12-08"
    ]
   },
   {
@@ -11925,6 +12288,288 @@
    ]
   },
   {
+   "id": "9ecba2ea88ba",
+   "dedupe_key": "congress_bills|us kongress|2026-12-09|hr 11287 ctep reauthorization nuclear technologies act referred house committee financial services",
+   "key": "bill|119|HR|11287|2026-12-09",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11287: CTEP Reauthorization and Nuclear Technologies Act – Referred to the House Committee on Financial Services.",
+   "description": "Letzter Schritt: Referred to the House Committee on Financial Services.",
+   "start": "2026-12-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 50,
+     "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 50,
+     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 50,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 50,
+     "relevance_reason": "UUUU – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zap energy",
+     "name": "Zap Energy",
+     "score": 32,
+     "relevance_reason": "Zap Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "earthen",
+     "name": "EarthEn",
+     "score": 32,
+     "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
+     "score": 32,
+     "relevance_reason": "ZincFive – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "beebop",
+     "name": "Beebop",
+     "score": 32,
+     "relevance_reason": "Beebop – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "karman industries",
+     "name": "Karman Industries",
+     "score": 32,
+     "relevance_reason": "Karman Industries – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "drogue",
+     "name": "Drogue",
+     "score": 32,
+     "relevance_reason": "Drogue – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 32,
+     "relevance_reason": "SB Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "terrawave energy",
+     "name": "TerraWave Energy",
+     "score": 32,
+     "relevance_reason": "TerraWave Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rivan",
+     "name": "Rivan",
+     "score": 32,
+     "relevance_reason": "Rivan – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "disa uranium",
+     "name": "DISA Uranium",
+     "score": 32,
+     "relevance_reason": "DISA Uranium – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "antares",
+     "name": "Antares",
+     "score": 32,
+     "relevance_reason": "Antares – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "risercloud",
+     "name": "Risercloud",
+     "score": 32,
+     "relevance_reason": "Risercloud – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "shine",
+     "name": "SHINE",
+     "score": 32,
+     "relevance_reason": "SHINE – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "calcore",
+     "name": "Calcore",
+     "score": 32,
+     "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11287",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11287"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11287"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11287|2026-12-09"
+   ]
+  },
+  {
    "id": "21905c04e809",
    "dedupe_key": "yahoo||2026-12-09|quartalszahlen avgo",
    "key": "earnings|AVGO|2026-12-09",
@@ -11973,6 +12618,14 @@
      "name": "Alphabet",
      "score": 30,
      "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -12166,7 +12819,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12305,7 +12958,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12616,7 +13269,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13396,7 +14049,7 @@
     "zeugen": 13
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13447,7 +14100,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13740,7 +14393,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13801,7 +14454,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13923,7 +14576,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13977,7 +14630,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14515,6 +15168,338 @@
    ]
   },
   {
+   "id": "456bf0c65a95",
+   "dedupe_key": "congress_bills|us kongress|2026-12-15|hr 11449 ctep reauthorization russian nuclear energy act referred house committee financial services",
+   "key": "bill|119|HR|11449|2026-12-15",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11449: CTEP Reauthorization and Russian Nuclear Energy Act – Referred to the House Committee on Financial Services.",
+   "description": "Letzter Schritt: Referred to the House Committee on Financial Services.",
+   "start": "2026-12-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 50,
+     "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 50,
+     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 50,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 50,
+     "relevance_reason": "UUUU – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zap energy",
+     "name": "Zap Energy",
+     "score": 32,
+     "relevance_reason": "Zap Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "earthen",
+     "name": "EarthEn",
+     "score": 32,
+     "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
+     "score": 32,
+     "relevance_reason": "ZincFive – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "beebop",
+     "name": "Beebop",
+     "score": 32,
+     "relevance_reason": "Beebop – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "karman industries",
+     "name": "Karman Industries",
+     "score": 32,
+     "relevance_reason": "Karman Industries – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "drogue",
+     "name": "Drogue",
+     "score": 32,
+     "relevance_reason": "Drogue – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 32,
+     "relevance_reason": "SB Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "terrawave energy",
+     "name": "TerraWave Energy",
+     "score": 32,
+     "relevance_reason": "TerraWave Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rivan",
+     "name": "Rivan",
+     "score": 32,
+     "relevance_reason": "Rivan – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "disa uranium",
+     "name": "DISA Uranium",
+     "score": 32,
+     "relevance_reason": "DISA Uranium – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "antares",
+     "name": "Antares",
+     "score": 32,
+     "relevance_reason": "Antares – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "risercloud",
+     "name": "Risercloud",
+     "score": 32,
+     "relevance_reason": "Risercloud – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "shine",
+     "name": "SHINE",
+     "score": 32,
+     "relevance_reason": "SHINE – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "calcore",
+     "name": "Calcore",
+     "score": 32,
+     "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11449",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11449"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11449"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11449|2026-12-15"
+   ]
+  },
+  {
+   "id": "71eca453a901",
+   "dedupe_key": "congress_bills|us kongress|2026-12-15|hr 11453 ai safety commission act referred committee energy commerce addition committees oversight government reform",
+   "key": "bill|119|HR|11453|2026-12-15",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11453: AI Safety Commission Act – Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform,",
+   "description": "Letzter Schritt: Referred to the Committee on Energy and Commerce, and in addition to the Committees on Oversight and Government Reform, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "start": "2026-12-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: AI Safety",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11453"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11453"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11453|2026-12-15"
+   ]
+  },
+  {
    "id": "60a7db4b0420",
    "dedupe_key": "congress||2026-12-15|industry perspectives congress s efforts improve aviation",
    "key": "house|119579",
@@ -14823,7 +15808,7 @@
     "zeugen": 2
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14915,7 +15900,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15258,7 +16243,7 @@
    "fenster_tage": 0,
    "category": "policy",
    "subtype": "bill_action",
-   "title": "HR 11554: To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes. – Referred to the House Committee on Energy and Commerce.",
+   "title": "HR 11554: Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 – Referred to the House Committee on Energy and Commerce.",
    "description": "Letzter Schritt: Referred to the House Committee on Energy and Commerce.",
    "start": "2026-12-17",
    "end": "",
@@ -15270,19 +16255,35 @@
    "actors": [],
    "affected": [
     {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 58,
+     "relevance_reason": "CRWV – Branchenbegriff: Data Center · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 58,
+     "relevance_reason": "SMCI – Branchenbegriff: Data Center · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
      "score": 50,
-     "relevance_reason": "AMD – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (32,8 % Umsatz, GJ 2025)",
+     "relevance_reason": "AMD – Branchenbegriff: Artificial Intelligence (Sektor KI) · Absatzmarkt USA (32,8 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
      "score": 50,
-     "relevance_reason": "CRWV – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
+     "relevance_reason": "FRVO – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
      "berechnet": true
     },
     {
@@ -15290,15 +16291,7 @@
      "firma_key": "nvidia",
      "name": "NVIDIA",
      "score": 50,
-     "relevance_reason": "NVDA – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMCI",
-     "firma_key": "supermicro",
-     "name": "Supermicro",
-     "score": 50,
-     "relevance_reason": "SMCI – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "relevance_reason": "NVDA – Branchenbegriff: Artificial Intelligence (Sektor KI) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
      "berechnet": true
     },
     {
@@ -15306,7 +16299,7 @@
      "firma_key": "tsmc",
      "name": "TSMC",
      "score": 50,
-     "relevance_reason": "TSM – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (75,0 % Umsatz, GJ 2025)",
+     "relevance_reason": "TSM – Branchenbegriff: Artificial Intelligence (Sektor KI) · Absatzmarkt USA (75,0 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
@@ -15314,7 +16307,15 @@
      "firma_key": "anthropic",
      "name": "Anthropic",
      "score": 40,
-     "relevance_reason": "ANT – Branchenbegriff: artificial intelligence",
+     "relevance_reason": "ANT – Branchenbegriff: Artificial Intelligence",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 40,
+     "relevance_reason": "ORCL – Branchenbegriff: Data Center",
      "berechnet": true
     },
     {
@@ -15322,7 +16323,7 @@
      "firma_key": "openai",
      "name": "OpenAI",
      "score": 32,
-     "relevance_reason": "OpenAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "OpenAI – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15330,7 +16331,7 @@
      "firma_key": "deepseek",
      "name": "DeepSeek",
      "score": 32,
-     "relevance_reason": "DeepSeek – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "DeepSeek – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15338,7 +16339,7 @@
      "firma_key": "qpiai",
      "name": "QpiAI",
      "score": 32,
-     "relevance_reason": "QpiAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "QpiAI – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15346,7 +16347,7 @@
      "firma_key": "lucidean",
      "name": "Lucidean",
      "score": 32,
-     "relevance_reason": "Lucidean – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Lucidean – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15354,7 +16355,7 @@
      "firma_key": "chipagents",
      "name": "ChipAgents",
      "score": 32,
-     "relevance_reason": "ChipAgents – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "ChipAgents – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15362,7 +16363,7 @@
      "firma_key": "zainar",
      "name": "ZaiNar",
      "score": 32,
-     "relevance_reason": "ZaiNar – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "ZaiNar – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15370,7 +16371,7 @@
      "firma_key": "exa",
      "name": "Exa",
      "score": 32,
-     "relevance_reason": "Exa – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Exa – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15378,7 +16379,7 @@
      "firma_key": "rogo",
      "name": "Rogo",
      "score": 32,
-     "relevance_reason": "Rogo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Rogo – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15386,7 +16387,7 @@
      "firma_key": "nscale",
      "name": "Nscale",
      "score": 32,
-     "relevance_reason": "Nscale – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Nscale – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15394,7 +16395,7 @@
      "firma_key": "conduct",
      "name": "Conduct",
      "score": 32,
-     "relevance_reason": "Conduct – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Conduct – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15402,7 +16403,7 @@
      "firma_key": "valkai",
      "name": "Valkai",
      "score": 32,
-     "relevance_reason": "Valkai – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Valkai – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15410,7 +16411,7 @@
      "firma_key": "logicorigin",
      "name": "LogicOrigin",
      "score": 32,
-     "relevance_reason": "LogicOrigin – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "LogicOrigin – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15418,7 +16419,7 @@
      "firma_key": "runlayer",
      "name": "Runlayer",
      "score": 32,
-     "relevance_reason": "Runlayer – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Runlayer – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15426,7 +16427,7 @@
      "firma_key": "latentworlds",
      "name": "LatentWorlds",
      "score": 32,
-     "relevance_reason": "LatentWorlds – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "LatentWorlds – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15434,7 +16435,7 @@
      "firma_key": "agentphone",
      "name": "AgentPhone",
      "score": 32,
-     "relevance_reason": "AgentPhone – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "AgentPhone – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15442,7 +16443,7 @@
      "firma_key": "astrocade",
      "name": "Astrocade",
      "score": 32,
-     "relevance_reason": "Astrocade – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Astrocade – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15450,7 +16451,7 @@
      "firma_key": "rayneo",
      "name": "RayNeo",
      "score": 32,
-     "relevance_reason": "RayNeo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "RayNeo – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15458,7 +16459,7 @@
      "firma_key": "giga energy",
      "name": "Giga Energy",
      "score": 32,
-     "relevance_reason": "Giga Energy – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Giga Energy – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15466,7 +16467,7 @@
      "firma_key": "langchain",
      "name": "LangChain",
      "score": 32,
-     "relevance_reason": "LangChain – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "LangChain – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15474,7 +16475,7 @@
      "firma_key": "goodvision",
      "name": "GoodVision AI",
      "score": 32,
-     "relevance_reason": "GVAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "GVAI – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
@@ -15482,31 +16483,15 @@
      "firma_key": "power upp",
      "name": "Power Upp",
      "score": 32,
-     "relevance_reason": "Power Upp – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "Power Upp – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     },
     {
      "ticker": "",
-     "firma_key": "zutacore",
-     "name": "ZutaCore",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
      "score": 32,
-     "relevance_reason": "ZutaCore – Branchenbegriff: artificial intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "exponential",
-     "name": "Exponential Technologies",
-     "score": 32,
-     "relevance_reason": "Exponential Technologies – Branchenbegriff: artificial intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "ceres",
-     "name": "Ceres",
-     "score": 32,
-     "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "relevance_reason": "ZincFive – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -15525,9 +16510,17 @@
     "gesetz": "HR 11554"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T12:29:38Z",
-   "last_changed": "2026-12-19T12:29:38Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-22T12:29:44Z",
+     "feld": "title",
+     "alt": "HR 11554: To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes. – Referred to the House Committee on Energy and Commerce.",
+     "neu": "HR 11554: Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 – Referred to the House Committee on Energy and Commerce.",
+     "quelle": "congress_bills"
+    }
+   ],
    "keys": [
     "bill|119|HR|11554|2026-12-17"
    ]
@@ -15540,7 +16533,7 @@
    "fenster_tage": 0,
    "category": "policy",
    "subtype": "bill_action",
-   "title": "HR 11568: To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for oth – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a",
+   "title": "HR 11568: Data Center Tax Accountability and Disclosure Act of 2026 – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be",
    "description": "Letzter Schritt: Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
    "start": "2026-12-17",
    "end": "",
@@ -15556,7 +16549,7 @@
      "firma_key": "coreweave",
      "name": "CoreWeave",
      "score": 58,
-     "relevance_reason": "CRWV – Branchenbegriff: data center · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
+     "relevance_reason": "CRWV – Branchenbegriff: Data Center · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
      "berechnet": true
     },
     {
@@ -15564,7 +16557,7 @@
      "firma_key": "supermicro",
      "name": "Supermicro",
      "score": 58,
-     "relevance_reason": "SMCI – Branchenbegriff: data center · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "relevance_reason": "SMCI – Branchenbegriff: Data Center · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
      "berechnet": true
     },
     {
@@ -15572,7 +16565,7 @@
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
      "score": 50,
-     "relevance_reason": "FRVO – Branchenbegriff: data center (Sektor Rechenzentren) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "relevance_reason": "FRVO – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
      "berechnet": true
     },
     {
@@ -15580,7 +16573,7 @@
      "firma_key": "anthropic",
      "name": "Anthropic",
      "score": 40,
-     "relevance_reason": "ANT – Branchenbegriff: data center",
+     "relevance_reason": "ANT – Branchenbegriff: Data Center",
      "berechnet": true
     },
     {
@@ -15588,7 +16581,7 @@
      "firma_key": "oracle",
      "name": "Oracle",
      "score": 40,
-     "relevance_reason": "ORCL – Branchenbegriff: data center",
+     "relevance_reason": "ORCL – Branchenbegriff: Data Center",
      "berechnet": true
     },
     {
@@ -15596,7 +16589,7 @@
      "firma_key": "lucidean",
      "name": "Lucidean",
      "score": 32,
-     "relevance_reason": "Lucidean – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Lucidean – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15604,7 +16597,7 @@
      "firma_key": "nscale",
      "name": "Nscale",
      "score": 32,
-     "relevance_reason": "Nscale – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Nscale – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15612,7 +16605,7 @@
      "firma_key": "giga energy",
      "name": "Giga Energy",
      "score": 32,
-     "relevance_reason": "Giga Energy – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Giga Energy – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15620,7 +16613,7 @@
      "firma_key": "goodvision",
      "name": "GoodVision AI",
      "score": 32,
-     "relevance_reason": "GVAI – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "GVAI – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15628,7 +16621,7 @@
      "firma_key": "power upp",
      "name": "Power Upp",
      "score": 32,
-     "relevance_reason": "Power Upp – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Power Upp – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15636,7 +16629,7 @@
      "firma_key": "zincfive",
      "name": "ZincFive",
      "score": 32,
-     "relevance_reason": "ZincFive – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "ZincFive – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15644,7 +16637,7 @@
      "firma_key": "zutacore",
      "name": "ZutaCore",
      "score": 32,
-     "relevance_reason": "ZutaCore – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "ZutaCore – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15652,7 +16645,7 @@
      "firma_key": "poin2",
      "name": "Poin2 Technology",
      "score": 32,
-     "relevance_reason": "Poin2 Technology – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Poin2 Technology – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15660,7 +16653,7 @@
      "firma_key": "perimeter compute",
      "name": "Perimeter Compute",
      "score": 32,
-     "relevance_reason": "Perimeter Compute – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Perimeter Compute – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15668,7 +16661,7 @@
      "firma_key": "karman industries",
      "name": "Karman Industries",
      "score": 32,
-     "relevance_reason": "Karman Industries – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Karman Industries – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15676,7 +16669,7 @@
      "firma_key": "drogue",
      "name": "Drogue",
      "score": 32,
-     "relevance_reason": "Drogue – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Drogue – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15684,7 +16677,7 @@
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15692,7 +16685,7 @@
      "firma_key": "sb energy",
      "name": "SB Energy",
      "score": 32,
-     "relevance_reason": "SB Energy – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "SB Energy – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15700,7 +16693,7 @@
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
      "score": 32,
-     "relevance_reason": "GRRR – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "GRRR – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15708,7 +16701,7 @@
      "firma_key": "constl",
      "name": "Constl",
      "score": 32,
-     "relevance_reason": "Constl – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Constl – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15716,7 +16709,7 @@
      "firma_key": "plural",
      "name": "Plural",
      "score": 32,
-     "relevance_reason": "Plural – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Plural – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15724,7 +16717,7 @@
      "firma_key": "kara",
      "name": "Kara",
      "score": 32,
-     "relevance_reason": "Kara – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Kara – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15732,7 +16725,7 @@
      "firma_key": "clickhouse",
      "name": "ClickHouse",
      "score": 32,
-     "relevance_reason": "ClickHouse – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "ClickHouse – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15740,7 +16733,7 @@
      "firma_key": "risercloud",
      "name": "Risercloud",
      "score": 32,
-     "relevance_reason": "Risercloud – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Risercloud – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15748,7 +16741,7 @@
      "firma_key": "netbox",
      "name": "NetBox Labs",
      "score": 32,
-     "relevance_reason": "NetBox Labs – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "NetBox Labs – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15756,7 +16749,7 @@
      "firma_key": "calcore",
      "name": "Calcore",
      "score": 32,
-     "relevance_reason": "Calcore – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Calcore – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15764,7 +16757,7 @@
      "firma_key": "neuralwatt",
      "name": "Neuralwatt",
      "score": 32,
-     "relevance_reason": "Neuralwatt – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15772,7 +16765,7 @@
      "firma_key": "mistral",
      "name": "Mistral",
      "score": 32,
-     "relevance_reason": "Mistral – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Mistral – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15780,7 +16773,7 @@
      "firma_key": "stag",
      "name": "Stag",
      "score": 32,
-     "relevance_reason": "Stag – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Stag – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15788,7 +16781,7 @@
      "firma_key": "hyperlight",
      "name": "Hyperlight",
      "score": 32,
-     "relevance_reason": "Hyperlight – Branchenbegriff: data center (Sektor Rechenzentren)",
+     "relevance_reason": "Hyperlight – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -15807,9 +16800,17 @@
     "gesetz": "HR 11568"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-19T12:29:38Z",
-   "last_changed": "2026-12-19T12:29:38Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-22T12:29:44Z",
+     "feld": "title",
+     "alt": "HR 11568: To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for oth – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a",
+     "neu": "HR 11568: Data Center Tax Accountability and Disclosure Act of 2026 – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be",
+     "quelle": "congress_bills"
+    }
+   ],
    "keys": [
     "bill|119|HR|11568|2026-12-17"
    ]
@@ -17850,6 +18851,1257 @@
    ]
   },
   {
+   "id": "ec66d7e788d7",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11580 prevent foreign adversaries from threatening national security united states by extracting key technical features closed source american owned artificial intellig referred house committee foreign affairs",
+   "key": "bill|119|HR|11580|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11580: To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intellig – Referred to the House Committee on Foreign Affairs.",
+   "description": "Letzter Schritt: Referred to the House Committee on Foreign Affairs.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11580"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11580"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11580|2026-12-21"
+   ]
+  },
+  {
+   "id": "46baa593e249",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11592 make permanent program titled assessing security quality u s military health system pharmaceutical supply chain direct secretary defense prio referred house committee armed services",
+   "key": "bill|119|HR|11592|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11592: To make permanent the program titled \"Assessing the Security and Quality of the U.S. Military Health System Pharmaceutical Supply Chain\", to direct the Secretary of Defense to prio – Referred to the House Committee on Armed Services.",
+   "description": "Letzter Schritt: Referred to the House Committee on Armed Services.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11592",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11592"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11592"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11592|2026-12-21"
+   ]
+  },
+  {
+   "id": "0bf561e10cb9",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11595 amend national defense authorization act fiscal year 2023 extend assessments reports comptroller general united states relating compliance wi referred house committee armed services",
+   "key": "bill|119|HR|11595|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11595: To amend the National Defense Authorization Act for Fiscal Year 2023 to extend the assessments and reports of the Comptroller General of the United States relating to compliance wi – Referred to the House Committee on Armed Services.",
+   "description": "Letzter Schritt: Referred to the House Committee on Armed Services.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11595",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11595"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11595"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11595|2026-12-21"
+   ]
+  },
+  {
+   "id": "aef8027ade7c",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11598 grid resiliency tax credit act referred house committee ways means",
+   "key": "bill|119|HR|11598|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11598: Grid Resiliency Tax Credit Act – Referred to the House Committee on Ways and Means.",
+   "description": "Letzter Schritt: Referred to the House Committee on Ways and Means.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 50,
+     "relevance_reason": "FRVO – Branchenbegriff: Grid (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 50,
+     "relevance_reason": "LIS – Branchenbegriff: Grid (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 50,
+     "relevance_reason": "USAR – Branchenbegriff: Grid (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 50,
+     "relevance_reason": "UUUU – Branchenbegriff: Grid (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Grid (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 40,
+     "relevance_reason": "SMR – Branchenbegriff: Grid (Sektor Energie) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zap energy",
+     "name": "Zap Energy",
+     "score": 32,
+     "relevance_reason": "Zap Energy – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "earthen",
+     "name": "EarthEn",
+     "score": 32,
+     "relevance_reason": "EarthEn – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
+     "score": 32,
+     "relevance_reason": "ZincFive – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "beebop",
+     "name": "Beebop",
+     "score": 32,
+     "relevance_reason": "Beebop – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "karman industries",
+     "name": "Karman Industries",
+     "score": 32,
+     "relevance_reason": "Karman Industries – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "drogue",
+     "name": "Drogue",
+     "score": 32,
+     "relevance_reason": "Drogue – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 32,
+     "relevance_reason": "SB Energy – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "terrawave energy",
+     "name": "TerraWave Energy",
+     "score": 32,
+     "relevance_reason": "TerraWave Energy – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rivan",
+     "name": "Rivan",
+     "score": 32,
+     "relevance_reason": "Rivan – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "disa uranium",
+     "name": "DISA Uranium",
+     "score": 32,
+     "relevance_reason": "DISA Uranium – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "antares",
+     "name": "Antares",
+     "score": 32,
+     "relevance_reason": "Antares – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "risercloud",
+     "name": "Risercloud",
+     "score": 32,
+     "relevance_reason": "Risercloud – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "shine",
+     "name": "SHINE",
+     "score": 32,
+     "relevance_reason": "SHINE – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "calcore",
+     "name": "Calcore",
+     "score": 32,
+     "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11598",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11598"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11598"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11598|2026-12-21"
+   ]
+  },
+  {
+   "id": "fa8898cd4be5",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11600 cold war nuclear weapons technician veteran act 2026 referred house committee veterans affairs",
+   "key": "bill|119|HR|11600|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11600: Cold War Nuclear Weapons Technician Veteran Act of 2026 – Referred to the House Committee on Veterans' Affairs.",
+   "description": "Letzter Schritt: Referred to the House Committee on Veterans' Affairs.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 50,
+     "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 50,
+     "relevance_reason": "LIS – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 50,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 50,
+     "relevance_reason": "UUUU – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zap energy",
+     "name": "Zap Energy",
+     "score": 32,
+     "relevance_reason": "Zap Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "earthen",
+     "name": "EarthEn",
+     "score": 32,
+     "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zincfive",
+     "name": "ZincFive",
+     "score": 32,
+     "relevance_reason": "ZincFive – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "beebop",
+     "name": "Beebop",
+     "score": 32,
+     "relevance_reason": "Beebop – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "karman industries",
+     "name": "Karman Industries",
+     "score": 32,
+     "relevance_reason": "Karman Industries – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "drogue",
+     "name": "Drogue",
+     "score": 32,
+     "relevance_reason": "Drogue – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "sb energy",
+     "name": "SB Energy",
+     "score": 32,
+     "relevance_reason": "SB Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "terrawave energy",
+     "name": "TerraWave Energy",
+     "score": 32,
+     "relevance_reason": "TerraWave Energy – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rivan",
+     "name": "Rivan",
+     "score": 32,
+     "relevance_reason": "Rivan – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "disa uranium",
+     "name": "DISA Uranium",
+     "score": 32,
+     "relevance_reason": "DISA Uranium – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "antares",
+     "name": "Antares",
+     "score": 32,
+     "relevance_reason": "Antares – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "risercloud",
+     "name": "Risercloud",
+     "score": 32,
+     "relevance_reason": "Risercloud – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "shine",
+     "name": "SHINE",
+     "score": 32,
+     "relevance_reason": "SHINE – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "calcore",
+     "name": "Calcore",
+     "score": 32,
+     "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11600",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11600"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11600"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11600|2026-12-21"
+   ]
+  },
+  {
+   "id": "7ff38b780a3e",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11604 provide retraining support workers displaced by automation technologies or artificial intelligence require federal action during periods elevated unemploym referred committee education workforce addition committees ways means energy co",
+   "key": "bill|119|HR|11604|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11604: To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemploym – Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, ",
+   "description": "Letzter Schritt: Referred to the Committee on Education and Workforce, and in addition to the Committees on Ways and Means, Energy and Commerce, Small Business, and Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 50,
+     "relevance_reason": "AMD – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (32,8 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 50,
+     "relevance_reason": "CRWV – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 50,
+     "relevance_reason": "NVDA – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 50,
+     "relevance_reason": "TSM – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (75,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: artificial intelligence",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "langchain",
+     "name": "LangChain",
+     "score": 32,
+     "relevance_reason": "LangChain – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zutacore",
+     "name": "ZutaCore",
+     "score": 32,
+     "relevance_reason": "ZutaCore – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "ceres",
+     "name": "Ceres",
+     "score": 32,
+     "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11604",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11604"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11604"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11604|2026-12-21"
+   ]
+  },
+  {
+   "id": "7b3a56b28f55",
+   "dedupe_key": "congress_bills|us kongress|2026-12-21|hr 11607 require agencies disclose grant applicants if agency uses artificial intelligence provide human review if requested other purposes referred house committee oversight government reform",
+   "key": "bill|119|HR|11607|2026-12-21",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "bill_action",
+   "title": "HR 11607: To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes. – Referred to the House Committee on Oversight and Government Reform.",
+   "description": "Letzter Schritt: Referred to the House Committee on Oversight and Government Reform.",
+   "start": "2026-12-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "US",
+   "body": "US-Kongress",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 50,
+     "relevance_reason": "AMD – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (32,8 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 50,
+     "relevance_reason": "CRWV – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Rechenzentren (88 % des Anlagevermögens), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 50,
+     "relevance_reason": "NVDA – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: artificial intelligence (Sektor KI) · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 50,
+     "relevance_reason": "TSM – Branchenbegriff: artificial intelligence (Sektor KI) · Absatzmarkt USA (75,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: artificial intelligence",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "giga energy",
+     "name": "Giga Energy",
+     "score": 32,
+     "relevance_reason": "Giga Energy – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "langchain",
+     "name": "LangChain",
+     "score": 32,
+     "relevance_reason": "LangChain – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "power upp",
+     "name": "Power Upp",
+     "score": 32,
+     "relevance_reason": "Power Upp – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zutacore",
+     "name": "ZutaCore",
+     "score": 32,
+     "relevance_reason": "ZutaCore – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exponential",
+     "name": "Exponential Technologies",
+     "score": 32,
+     "relevance_reason": "Exponential Technologies – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "ceres",
+     "name": "Ceres",
+     "score": 32,
+     "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "congress_bills",
+   "source_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+   "sources": [
+    {
+     "source": "congress_bills",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11607"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "gesetz": "HR 11607"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "bill|119|HR|11607|2026-12-21"
+   ]
+  },
+  {
    "id": "ac347065a36a",
    "dedupe_key": "federal_register|nuclear regulatory commission|2026-12-21|inkrafttreten exemptions from materials licensing",
    "key": "fr|2026-20336|rule_effective",
@@ -19182,11 +21434,158 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
     "frpi|2026-26009"
+   ]
+  },
+  {
+   "id": "098d2a187272",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-22|veröffentlichung im federal register application establishing intervention deadline wbi energy transmission inc",
+   "key": "frpi|2026-26051",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Application and Establishing Intervention Deadline: WBI Energy Transmission, Inc.",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Branchenbegriff: Transmission · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 40,
+     "relevance_reason": "UUUU – Branchenbegriff: Transmission (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 32,
+     "relevance_reason": "SMR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26051/application-and-establishing-intervention-deadline-wbi-energy-transmission-inc",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26051/application-and-establishing-intervention-deadline-wbi-energy-transmission-inc"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26051",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26051"
+   ]
+  },
+  {
+   "id": "574c1e6d2826",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-22|veröffentlichung im federal register combined filings",
+   "key": "frpi|2026-26047",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Combined Filings",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26048/combined-filings",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26047/combined-filings"
+    },
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26048/combined-filings"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26048",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26047",
+    "frpi|2026-26048"
    ]
   },
   {
@@ -19313,11 +21712,678 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
     "frpi|2026-26073"
+   ]
+  },
+  {
+   "id": "a14f702e3811",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-22|veröffentlichung im federal register environmental assessments availability etc eastern shore natural gas co delmar regional enhancement project",
+   "key": "frpi|2026-26049",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Environmental Assessments; Availability, etc.: Eastern Shore Natural Gas Co., Delmar Regional Enhancement Project",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26049/environmental-assessments-availability-etc-eastern-shore-natural-gas-co-delmar-regional-enhancement",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26049/environmental-assessments-availability-etc-eastern-shore-natural-gas-co-delmar-regional-enhancement"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26049",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26049"
+   ]
+  },
+  {
+   "id": "598c4f5d8f90",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-22|veröffentlichung im federal register environmental impact statements availability etc eastern gas transmission storage inc proposed stratum project",
+   "key": "frpi|2026-26050",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Environmental Impact Statements; Availability, etc.: Eastern Gas Transmission and Storage, Inc., Proposed Stratum Project",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Branchenbegriff: Transmission · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 40,
+     "relevance_reason": "UUUU – Branchenbegriff: Transmission (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 32,
+     "relevance_reason": "SMR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26050/environmental-impact-statements-availability-etc-eastern-gas-transmission-and-storage-inc-proposed",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26050/environmental-impact-statements-availability-etc-eastern-gas-transmission-and-storage-inc-proposed"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26050",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26050"
+   ]
+  },
+  {
+   "id": "af88f2166bc3",
+   "dedupe_key": "federal_register|nuclear regulatory commission|2026-12-22|veröffentlichung im federal register facility operating licenses applications amendments involving proposed no significant hazards considerations etc",
+   "key": "frpi|2026-25967",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Facility Operating Licenses: Applications and Amendments Involving Proposed No Significant Hazards Considerations, etc.",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Nuclear Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 58,
+     "relevance_reason": "UUUU – zuständige Behörde: NRC (Uran) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: NRC (Genehmigung Reaktoren und Brennstoff) – Prospekt: Zulassung durch die NRC · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: NRC (Zulassung (Standard Design Approval)) – 10-K: Design-Zulassung durch die NRC · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-25967/facility-operating-licenses-applications-and-amendments-involving-proposed-no-significant-hazards",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-25967/facility-operating-licenses-applications-and-amendments-involving-proposed-no-significant-hazards"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-25967",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-25967"
+   ]
+  },
+  {
+   "id": "1d32735ad903",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-22|veröffentlichung im federal register hearings meetings proceedings etc market barriers hydropower technical conference",
+   "key": "frpi|2026-26067",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Hearings, Meetings, Proceedings, etc.: Market Barriers to Hydropower; Technical Conference",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26067/hearings-meetings-proceedings-etc-market-barriers-to-hydropower-technical-conference",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26067/hearings-meetings-proceedings-etc-market-barriers-to-hydropower-technical-conference"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26067",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26067"
+   ]
+  },
+  {
+   "id": "2adc01a43f75",
+   "dedupe_key": "federal_register|nuclear regulatory commission|2026-12-22|veröffentlichung im federal register permits applications issuances etc blue energy global inc blue energy center port victoria nuclear unit 1",
+   "key": "frpi|2026-25980",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Permits; Applications, Issuances, etc.: Blue Energy Global, Inc; Blue Energy Center - Port of Victoria Nuclear Unit 1",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Nuclear Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "blue energy global",
+     "name": "Blue Energy Global",
+     "score": 65,
+     "relevance_reason": "Blue Energy Global – direkt genannt: Blue Energy Global · Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 58,
+     "relevance_reason": "UUUU – zuständige Behörde: NRC (Uran) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: NRC (Genehmigung Reaktoren und Brennstoff) – Prospekt: Zulassung durch die NRC · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: NRC (Zulassung (Standard Design Approval)) – 10-K: Design-Zulassung durch die NRC · Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 40,
+     "relevance_reason": "FRVO – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-25980/permits-applications-issuances-etc-blue-energy-global-inc-blue-energy-center---port-of-victoria",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-25980/permits-applications-issuances-etc-blue-energy-global-inc-blue-energy-center---port-of-victoria"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-25980",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-25980"
+   ]
+  },
+  {
+   "id": "9766a98e2e32",
+   "dedupe_key": "federal_register|energy department|2026-12-22|veröffentlichung im federal register rescinding new construction requirements related nondiscrimination federally assisted programs or activities",
+   "key": "frpi|2026-26018",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Rescinding New Construction Requirements Related to Nondiscrimination in Federally Assisted Programs or Activities",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26018/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26018/rescinding-new-construction-requirements-related-to-nondiscrimination-in-federally-assisted-programs"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26018",
+    "dokumenttyp": "Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26018"
+   ]
+  },
+  {
+   "id": "a9476c15e98e",
+   "dedupe_key": "federal_register|energy department|2026-12-22|veröffentlichung im federal register rescinding regulations related nondiscrimination federally assisted programs or activities general provisions",
+   "key": "frpi|2026-26015",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Rescinding Regulations Related to Nondiscrimination in Federally Assisted Programs or Activities (General Provisions)",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26015/rescinding-regulations-related-to-nondiscrimination-in-federally-assisted-programs-or-activities",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26015/rescinding-regulations-related-to-nondiscrimination-in-federally-assisted-programs-or-activities"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26015",
+    "dokumenttyp": "Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26015"
+   ]
+  },
+  {
+   "id": "a30a9f1468ed",
+   "dedupe_key": "federal_register|energy department|2026-12-22|veröffentlichung im federal register rescinding regulations related nondiscrimination basis sex education programs or activities receiving federal financial assistance",
+   "key": "frpi|2026-26016",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Rescinding Regulations Related to Nondiscrimination on the Basis of Sex in Education Programs or Activities Receiving Federal Financial Assistance",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26016/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26016/rescinding-regulations-related-to-nondiscrimination-on-the-basis-of-sex-in-education-programs-or"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26016",
+    "dokumenttyp": "Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26016"
+   ]
+  },
+  {
+   "id": "018b537f699e",
+   "dedupe_key": "federal_register|energy department|2026-12-22|veröffentlichung im federal register rescinding regulations loans minority business enterprises seeking doe contracts assistance",
+   "key": "frpi|2026-26017",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+   "description": "",
+   "start": "2026-12-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26017",
+    "dokumenttyp": "Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26017"
    ]
   },
   {
@@ -20021,7 +23087,7 @@
     "docket": "NRC-2026-5380"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20101,7 +23167,7 @@
     "docket": "NRC-2026-5546"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20176,7 +23242,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20256,7 +23322,7 @@
     "docket": "NRC-2026-5446"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20331,7 +23397,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20406,7 +23472,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20481,7 +23547,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20556,7 +23622,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20636,7 +23702,7 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20716,7 +23782,7 @@
     "docket": "NRC-2026-5182"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -20804,8 +23870,8 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
-   "last_changed": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [
     {
      "zeit": "2026-12-18T12:29:49Z",
@@ -20851,6 +23917,20 @@
     },
     {
      "zeit": "2026-12-21T12:29:42Z",
+     "feld": "title",
+     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+     "quelle": "federal_register"
+    },
+    {
+     "zeit": "2026-12-22T12:29:44Z",
+     "feld": "title",
+     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+     "quelle": "federal_register"
+    },
+    {
+     "zeit": "2026-12-22T12:29:44Z",
      "feld": "title",
      "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
      "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
@@ -20943,7 +24023,7 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21019,7 +24099,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21067,7 +24147,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -21115,7 +24195,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21175,7 +24255,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21321,7 +24401,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -21711,6 +24791,145 @@
    ]
   },
   {
+   "id": "af73c16c0540",
+   "dedupe_key": "federal_register|commerce department industry security bureau|2027-01-05|inkrafttreten dpas directive allocation order additional requirements recoverable critical minerals materials correction",
+   "key": "fr|2026-26073|rule_effective",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "rule_effective",
+   "title": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "description": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, an",
+   "start": "2027-01-05",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Commerce Department, Industry and Security Bureau",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 99,
+     "relevance_reason": "LIS – direkt genannt: list · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 72,
+     "relevance_reason": "AMD – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 10-K: Exportkontrollen (16 Erwähnungen) · Absatzmarkt USA (32,8 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 72,
+     "relevance_reason": "GFS – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 20-F: Exportkontrollen · Absatzmarkt USA (50,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 72,
+     "relevance_reason": "INTC – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 10-K: Exportkontrollen · Fertigung eigene Fabs und Packaging (New Mexico), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 72,
+     "relevance_reason": "LPTH – zuständige Behörde: US Commerce / BIS (Exportkontrolle, Germanium aus China) · Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 72,
+     "relevance_reason": "NVDA – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 10-K beschreibt Exportkontrollen der US-Regierung für Rechenzentrums-Chips (China, D:1/D:4/D:5-Länder) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 72,
+     "relevance_reason": "SMCI – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 10-K: Export- und Handelskontrollen · Fertigung Silicon Valley (San Jose), Hauptstandort, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 72,
+     "relevance_reason": "TSM – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 20-F: Exportlizenz für Nanjing · Absatzmarkt USA (75,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 72,
+     "relevance_reason": "USAR – zuständige Behörde: US Commerce / BIS (Section 232, Exportkontrollen) · Branchenbegriff: Critical Minerals · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 72,
+     "relevance_reason": "UUUU – zuständige Behörde: US Commerce / BIS (Section 232 (kritische Mineralien)) · Branchenbegriff: Critical Minerals · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 54,
+     "relevance_reason": "ANT – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – Prospekt: Exportkontrollen für Chips betreffen die verfügbare Rechenleistung",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 54,
+     "relevance_reason": "LAES – zuständige Behörde: US Commerce / BIS (Exportkontrolle) – 20-F: Exportkontrollen",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26073",
+    "dokumenttyp": "Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "fr|2026-26073|rule_effective"
+   ]
+  },
+  {
    "id": "e3689ca4c9cc",
    "dedupe_key": "manuell|consumer technology association|2027-01-06|ces 2027 las vegas messe 06 09 01 pressetage 04 05 01",
    "key": "manuell|ces-2027",
@@ -21765,7 +24984,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22053,7 +25272,7 @@
     "docket": "BIS-2026-0199"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22178,7 +25397,7 @@
     "docket": "NRC-2026-5644"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22246,7 +25465,7 @@
     "docket": "DOD-2026-OS-2542"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22293,7 +25512,7 @@
     "docket": "FTC-2026-2014"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22711,7 +25930,7 @@
     "docket": "NRC-2026-2906"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22763,7 +25982,7 @@
     "docket": "BLM-2026-0298"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22887,7 +26106,7 @@
     "docket": "NRC-2026-3566"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -22967,7 +26186,7 @@
     "docket": "NRC-2026-3566"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23543,7 +26762,7 @@
     "docket": "FTC-2026-2113"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23590,7 +26809,7 @@
     "docket": "FTC-2026-1915"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23637,7 +26856,7 @@
     "docket": "FTC-2026-2080"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23705,7 +26924,7 @@
     "docket": "DOD-2026-OS-2641"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -23994,7 +27213,7 @@
     "docket": "BIS-2026-0628"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -24312,16 +27531,21 @@
     {
      "source": "federal_register",
      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor"
+    },
+    {
+     "source": "regulations_gov",
+     "url": "https://www.regulations.gov/document/DOE_FRDOC_0001-5496"
     }
    ],
    "outcome": "",
    "notes": "",
    "extra": {
     "dokument": "2026-25906",
-    "dokumenttyp": "Proposed Rule"
+    "dokumenttyp": "Proposed Rule",
+    "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -24395,6 +27619,81 @@
    "aenderungen": [],
    "keys": [
     "makro|tw_exportauftraege|2027-01-20"
+   ]
+  },
+  {
+   "id": "c59f0519124f",
+   "dedupe_key": "federal_register|nuclear regulatory commission|2027-01-21|ende kommentarfrist biweekly notice applications amendments facility operating licenses combined licenses involving no significant hazards considerations",
+   "key": "fr|2026-25967|comment_deadline",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "comment_deadline",
+   "title": "Ende der Kommentarfrist: Biweekly Notice; Applications and Amendments to Facility Operating Licenses and Combined Licenses Involving No Significant Hazards Considerations",
+   "description": "Pursuant to section 189a.(2) of the Atomic Energy Act of 1954, as amended (the Act), the U.S. Nuclear Regulatory Commission (NRC) is publishing this regular biweekly notice. The Act requires the NRC to publish notice of any amendments issued, or proposed to be issued, and grants the NRC the authority to issue and make immediately effective any amendment to an operating license or combined license, as applicable, upon a determination by the NRC that such amendment involves no significant hazards consideration (NSHC), notwithstanding the pendency before the NRC of a request for a hearing from any person.",
+   "start": "2027-01-21",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Nuclear Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 72,
+     "relevance_reason": "LIS – zuständige Behörde: NRC (Genehmigung Anreicherung) – Prospekt: NRC genehmigte im Oktober 2026 den Sicherheitsplan (SPPP) für Oak Ridge · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 72,
+     "relevance_reason": "UUUU – zuständige Behörde: NRC (Uran) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 72,
+     "relevance_reason": "XE – zuständige Behörde: NRC (Genehmigung Reaktoren und Brennstoff) – Prospekt: Zulassung durch die NRC · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 63,
+     "relevance_reason": "SMR – zuständige Behörde: NRC (Zulassung (Standard Design Approval)) – 10-K: Design-Zulassung durch die NRC · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-25967/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25967/biweekly-notice-applications-and-amendments-to-facility-operating-licenses-and-combined-licenses"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-25967",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "fr|2026-25967|comment_deadline"
    ]
   },
   {
@@ -25540,7 +28839,7 @@
     "docket": "NRC-2008-0476"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26451,7 +29750,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26734,7 +30033,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27017,7 +30316,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27710,6 +31009,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
@@ -28181,11 +31488,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -29753,7 +33060,7 @@
     "docket": "BIS-2026-0265"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30548,16 +33855,21 @@
     {
      "source": "federal_register",
      "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr"
+    },
+    {
+     "source": "regulations_gov",
+     "url": "https://www.regulations.gov/document/BIS_FRDOC_0001-0729"
     }
    ],
    "outcome": "",
    "notes": "",
    "extra": {
     "dokument": "2026-25903",
-    "dokumenttyp": "Rule"
+    "dokumenttyp": "Rule",
+    "docket": "BIS_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -32117,7 +35429,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32696,6 +36008,14 @@
      "name": "Alphabet",
      "score": 30,
      "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
+     "score": 30,
+     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -33863,7 +37183,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34851,11 +38171,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -35667,7 +38987,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35715,7 +39035,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -38668,11 +41988,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -40621,7 +43941,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41708,7 +45028,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-22T11:59:07Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41839,7 +45159,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -43009,11 +46329,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -46549,11 +49869,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -50642,11 +53962,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -54553,11 +57873,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -59553,11 +62873,11 @@
      "berechnet": true
     },
     {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
+     "ticker": "NTH",
+     "firma_key": "nth cycle",
+     "name": "Nth Cycle Holdings",
      "score": 40,
-     "relevance_reason": "AMD – globaler Taktgeber (EZB-Rat)",
+     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -60403,7 +63723,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60451,11 +63771,59 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|acko"
+   ]
+  },
+  {
+   "id": "5d80d0ee1115",
+   "dedupe_key": "termine||2027-12-31|börsengang beauty star",
+   "key": "agenda|Börsengang|beauty star",
+   "serie": "agenda|Börsengang|beauty star",
+   "fenster_tage": 400,
+   "category": "corporate",
+   "subtype": "ipo",
+   "title": "Börsengang: Beauty Star",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "beauty star",
+     "name": "Beauty Star",
+     "score": 100,
+     "relevance_reason": "Beauty Star – eigener Termin (Börsengang, Quelle: Meldungen)",
+     "zusatz": "Beauty Star – direkt genannt: Beauty Star"
+    }
+   ],
+   "importance": 2,
+   "source": "termine",
+   "source_url": "",
+   "sources": [
+    {
+     "source": "termine",
+     "url": ""
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-22T12:29:44Z",
+   "last_changed": "2026-12-22T12:29:44Z",
+   "aenderungen": [],
+   "keys": [
+    "agenda|Börsengang|beauty star"
    ]
   },
   {
@@ -60499,7 +63867,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -60547,7 +63915,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -60595,7 +63963,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60643,7 +64011,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T18:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -60691,7 +64059,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -60738,7 +64106,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60786,7 +64154,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60834,7 +64202,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -60890,7 +64258,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-22T11:29:41Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61173,7 +64541,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61456,7 +64824,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61739,7 +65107,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-21T12:29:42Z",
+   "retrieved_at": "2026-12-22T12:29:44Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61752,57 +65120,57 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 15,
-   "abgerufen_am": "2026-12-22T11:29:41+00:00"
+   "anzahl": 16,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-22T11:59:07+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "house": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 58,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "senate": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "congress": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 1,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "congress_bills": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 4,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 14,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "regulations_gov": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 28,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 26,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "federal_register": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 61,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 57,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "bls": {
    "ok": true,
@@ -61830,14 +65198,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "nbs": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 1,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "sec": {
    "ok": true,
@@ -61850,8 +65218,8 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 1,
-   "abgerufen_am": "2026-12-21T12:29:42+00:00"
+   "anzahl": 0,
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "politik_news": {
    "ok": true,
@@ -61865,7 +65233,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-22T11:59:07+00:00"
+   "abgerufen_am": "2026-12-22T12:29:44+00:00"
   },
   "bea": {
    "ok": true,
@@ -62082,6 +65450,42 @@
    "alt": false,
    "neu": true,
    "quelle": "bea"
+  },
+  {
+   "id": "1e7e8398c914",
+   "titel": "HR 11554: To require reporting to the Energy Information Administration of energy and water consumption by artificial in",
+   "zeit": "2026-12-22T12:29:44Z",
+   "feld": "title",
+   "alt": "HR 11554: To require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes. – Referred to the House Committee on Energy and Commerce.",
+   "neu": "HR 11554: Artificial Intelligence Data Center Energy and Water Transparency Act of 2026 – Referred to the House Committee on Energy and Commerce.",
+   "quelle": "congress_bills"
+  },
+  {
+   "id": "63d30e59241d",
+   "titel": "HR 11568: To exempt AI data centers from bonus depreciation and require data center operators to submit certain informat",
+   "zeit": "2026-12-22T12:29:44Z",
+   "feld": "title",
+   "alt": "HR 11568: To exempt AI data centers from bonus depreciation and require data center operators to submit certain information relating to electricity and water use by data centers, and for oth – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a",
+   "neu": "HR 11568: Data Center Tax Accountability and Disclosure Act of 2026 – Referred to the Committee on Ways and Means, and in addition to the Committee on Energy and Commerce, for a period to be",
+   "quelle": "congress_bills"
+  },
+  {
+   "id": "82524b8fe7d2",
+   "titel": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "zeit": "2026-12-22T12:29:44Z",
+   "feld": "title",
+   "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "quelle": "federal_register"
+  },
+  {
+   "id": "82524b8fe7d2",
+   "titel": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "zeit": "2026-12-22T12:29:44Z",
+   "feld": "title",
+   "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "quelle": "federal_register"
   }
  ],
  "profile": {

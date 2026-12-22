@@ -21737,5 +21737,134 @@
   "veroeffentlicht": "2026-12-22T08:04:29+00:00",
   "bewertet_am": "2026-12-22T10:44:58+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3e758f16dd49afac",
+  "firma": "Beauty Star",
+  "firma_key": "beauty star",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Beauty Star hat ein S-1-Registrierungsformular für einen Börsengang bei der US-Börsenaufsicht SEC eingereicht.",
+  "kriterien": {
+   "markt": 3,
+   "technologie": 2,
+   "wertschoepfung": 2,
+   "team": 3,
+   "finanzen": 4,
+   "staat": 0
+  },
+  "score": 24,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Einreichen des S-1-Formulars ist ein offizieller und rechtlich bindender Schritt im IPO-Prozess. Da es sich jedoch um ein Konsumgüterunternehmen im Bereich Beauty handelt, ist die Technologie- und KI-Relevanz sehr gering.",
+  "risiken": "Marktvolatilität und schwankende Konsumstimmung können den Börsengang verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ELF",
+   "COTY"
+  ],
+  "aliase": [
+   "Beauty Star Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Beauty Star Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2165147/000121390026131505/0001213900-26-131505-index.htm",
+  "veroeffentlicht": "2026-12-21T23:49:26+00:00",
+  "bewertet_am": "2026-12-22T12:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "21a288bbbc43339f",
+  "firma": "Nth Cycle Holdings",
+  "firma_key": "nth cycle",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Nth Cycle hat ein S-1-Formular bei der SEC eingereicht, um den Börsengang vorzubereiten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen ist im Bereich kritischer Mineralien und Recycling (wichtig für Batterien und Elektronik) tätig, was stark von staatlichen Förderungen und dem Energiemarkt profitiert. Die Einreichung des S-1 zeigt fortgeschrittene IPO-Pläne.",
+  "risiken": "Abhängigkeit von Rohstoffpreisen und regulatorischen Vorgaben für Recyclingverfahren.",
+  "boersenkuerzel": "NTH",
+  "vergleichsfirmen": [
+   "ABML",
+   "LAC"
+  ],
+  "aliase": [
+   "NTH CYCLE HOLDINGS, INC."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): NTH CYCLE HOLDINGS, INC.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526505865/0001193125-26-505865-index.htm",
+  "veroeffentlicht": "2026-12-21T23:30:29+00:00",
+  "bewertet_am": "2026-12-22T12:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "7a2e872a51cd844e",
+  "firma": "Blue Energy Global",
+  "firma_key": "blue energy global",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Atomaufsichtsbehörde NRC hat den Antrag für eine eingeschränkte Baugenehmigung für das geplante Atomkraftwerk von Blue Energy in Texas zur Prüfung angenommen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Das Projekt nutzt moderne SMR-Technologie (BWRX-300) und ist eng mit staatlichen Genehmigungsverfahren der NRC verknüpft. Der Energiebedarf für Rechenzentren und KI treibt diesen Markt massiv an.",
+  "risiken": "Hohe regulatorische Hürden, lange Bauzeiten und enorme Kapitalanforderungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SMR",
+   "OKLO",
+   "CCJ"
+  ],
+  "aliase": [
+   "Blue Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "federal_register",
+  "titel": "Nuclear Regulatory Commission: Blue Energy Global, Inc; Blue Energy Center-Port of Victoria Nuclear Unit 1; Phased Construction Permit Application-Limited Work Authorization",
+  "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25980/blue-energy-global-inc-blue-energy-center-port-of-victoria-nuclear-unit-1-phased-construction-permit",
+  "veroeffentlicht": "2026-12-22T00:00:00+00:00",
+  "bewertet_am": "2026-12-22T12:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
