@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-22T10:43:39+00:00",
+ "aktualisiert": "2026-12-22T11:29:41+00:00",
  "eintraege": [
   {
    "datum": "2026-12-30",
@@ -20,6 +20,18 @@
    "firma": "Dabeeo",
    "url": "",
    "geschaetzt": true
+  },
+  {
+   "datum": "2027-01-05",
+   "art": "Behördenfrist",
+   "unterart": "Inkrafttreten",
+   "titel": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "firma_key": "",
+   "firma": "Commerce Department, Industry and Security Bureau",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "dokument": "2026-26073",
+   "geschaetzt": false
   },
   {
    "datum": "2027-01-06",
@@ -247,6 +259,18 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
    "dokument": "2026-25733",
+   "geschaetzt": false
+  },
+  "2026-26073|Inkrafttreten": {
+   "datum": "2027-01-05",
+   "art": "Behördenfrist",
+   "unterart": "Inkrafttreten",
+   "titel": "Inkrafttreten: DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+   "firma_key": "",
+   "firma": "Commerce Department, Industry and Security Bureau",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+   "dokument": "2026-26073",
    "geschaetzt": false
   }
  }
