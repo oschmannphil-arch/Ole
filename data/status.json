@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-22T12:29:44+00:00",
- "ende": "2026-12-22T12:33:27+00:00",
+ "letzter_lauf": "2026-12-22T13:29:45+00:00",
+ "ende": "2026-12-22T13:32:30+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 38,
- "uebersprungen": 11,
- "verarbeitet": 38,
- "offen": 0,
- "neue_bewertungen": 3,
+ "neue_meldungen": 17,
+ "uebersprungen": 16,
+ "verarbeitet": 0,
+ "offen": 17,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 9,
+   "gemini-3.5-flash-lite": 13
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,31 +34,18 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "17 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 89,
-  "ohne_analyse": [
-   "blue energy global",
-   "decart",
-   "quantum systems"
-  ],
-  "aelteste_analyse_stunden": 30.4,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 31.4,
   "analysen_veraltet": [
-   "aras",
    "ceres",
-   "d fend",
-   "etched",
-   "fiserv",
-   "group14",
    "iqm",
    "langchain",
    "lionsbot",
-   "marlowe",
-   "san francisco robot startup",
-   "supermicro",
-   "zap energy",
-   "zutacore"
+   "marlowe"
   ],
   "grenze_stunden": 26
  },
@@ -78,13 +65,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 23,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 48
  },
  "termine": {
@@ -96,7 +83,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 563,
-  "neu": 26
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -104,19 +91,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 12,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 10,
+   "anzahl": 11,
    "fehler": ""
   },
   {
@@ -134,7 +121,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 302,
+   "anzahl": 303,
    "fehler": ""
   },
   {
@@ -146,7 +133,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 37,
    "fehler": ""
   },
   {
