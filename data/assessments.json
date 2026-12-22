@@ -19326,7 +19326,7 @@
   "item_id": "159c2a25cd89f076",
   "firma": "Quantinuum",
   "firma_key": "quantinuum",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "Sonstiges",
   "sektoren": [
    "Quantencomputing"
   ],
@@ -19345,7 +19345,7 @@
   "sicherheit": "mittel",
   "begruendung": "Quantinuum ist einer der führenden Entwickler von Quantenhardware und treibt die Skalierbarkeit seiner Systeme voran.",
   "risiken": "Kommerzielle Durchbrüche im Quantencomputing lassen weiter auf sich warten und erfordern immense Investitionen.",
-  "boersenkuerzel": "QNT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "IONQ",
    "QBTS",
@@ -19360,11 +19360,7 @@
   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hNG9KbFBLUXh1Q1E1QXZkRzcwdURWTjFkeEVYdlBBNEc0ZFp0c05WTTNmUmN0bGlKRk1ySkhTaFp4X1p1Y2p6c0RkQmpxWktYcHRXejV1Z3IwTXQ2UGZDZzBxN2JUaHl2d2QxSDM2MVl4aDd1QkxtRU5iN3AxUQ?oc=5",
   "veroeffentlicht": "2026-12-20T04:43:00+00:00",
   "bewertet_am": "2026-12-21T02:30:52+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "Sonstiges",
-  "wahrscheinlichkeit_modell": 100,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "c7d7f5d945337b23",
@@ -21336,6 +21332,133 @@
   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRkZiTklUVUY1cUg1c2hxUXpiYVlXeXlPQnR2a0hBV3ROMkRMc0twT1p5a2hxR3JobkdCMWdSWXJLVU1pTXdWNC1hMF8xUXJ5TWNicUcxcktpZUhFZWdzWkgtblJRamdiSzVrWDVIeEhlZHFGaHlpQWxpWW91U3E3eVNpVms3RnFrdVVkR1NwX2hFR2lpcEgtSjhuM0hmYU83clRvM1hIOExKeHNGT0E?oc=5",
   "veroeffentlicht": "2026-12-22T05:31:00+00:00",
   "bewertet_am": "2026-12-22T06:30:47+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "94e34e7e0d62d0a9",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das südkoreanische KI-Agenten-Startup Pickle hat eine Finanzierungsrunde über 73 Mio. US-Dollar abgeschlossen und die Marke von 1 Million monatlichen Nutzern in Korea überschritten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Finanzierungsrunde von 73 Mio. US-Dollar zeigt starkes Investoreninteresse im wachsenden Markt für KI-Agenten. Über eine Million monatliche Nutzer in Südkorea belegen eine frühe Marktakzeptanz. Zur genauen Technologie, dem Team und der internationalen Skalierbarkeit liegen aus der Meldung jedoch nur wenige Details vor.",
+  "risiken": "Der Markt für KI-Agenten ist extrem wettbewerbsintensiv und wird stark von großen Tech-Konzernen dominiert. Zudem ist die regionale Konzentration auf Südkorea ein Risiko für die globale Skalierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRM",
+   "NOW",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "AI Agent Startup Pickle Raises USD 73M and Passes 1 Million Monthly Users in Korea - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIRjdIazBzWEtaNEZSbTdxTWZONUJPMElRSmJKektvbEhPa0w5WlhRazVaWFpSMXdjM2JGZ0ZhMUkyM180ekM2YlkxSXJ4bW96cmw4?oc=5",
+  "veroeffentlicht": "2026-12-22T08:10:53+00:00",
+  "bewertet_am": "2026-12-22T08:31:14+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c26db2bb603f82f5",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Googles KI-Modell Gemini hat in einem KI-Test mit Claude Opus gleichgezogen, verursachte dabei jedoch nur etwa ein Drittel der Kosten. Zudem testet Google neue KI-gestützte Suchanzeigen zur Umsatzsteigerung.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 5
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet zählt zu den weltweit führenden Technologiekonzernen mit enormer Marktmacht in der Suche, Cloud-Infrastruktur und KI-Entwicklung. Die hohe Kosteneffizienz von Gemini stärkt die Wettbewerbsposition gegenüber Konkurrenten erheblich. Eigene Chips (TPUs) und globale Rechenzentren sichern einen tiefen technologischen Burggraben.",
+  "risiken": "Zunehmende kartellrechtliche Verfahren in den USA und Europa sowie der intensive Wettbewerb im Bereich generativer KI könnten die Margen und das Kerngeschäft belasten.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost? - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZE1xLThVNWlLdHF2Sk04OTNRYWdQbHRJaXYxU1RNMjFrM0dQY1I5OFllOTgxSHNxVGNKSjYxMzVkeHlnRHR5MF9LOTF1YWF4YnRZTUI2WWhLaE1IQ2N1Ukhid0lwRk56cTRacHFNVGlRc29TVktVTmNMTDlTcW9IV0hxNXVycGlLTk9wc1BOSDJyaEFuWGFEN2UxN1NReTR2MDc3RzR2ZEh4SVFPMTdzTEg0bw?oc=5",
+  "veroeffentlicht": "2026-12-22",
+  "bewertet_am": "2026-12-22T08:31:14+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0d9d7124b3b06276",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Palantir wird in aktuellen Marktberichten als eine der führenden KI-Aktien für das Jahr 2027 gehandelt, während einzelne Großinvestoren wie ARK Invest zuletzt Anteile reduzierten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir hat sich als zentraler Anbieter für KI-gestützte Datenanalyse im Verteidigungs- und Unternehmenssektor etabliert. Die tiefen Verflechtungen mit US-Regierungsbehörden und wachsende kommerzielle Umsätze sorgen für starke Planbarkeit. Die Plattform-Architektur bildet einen schwer kopierbaren Burggraben.",
+  "risiken": "Die Aktie weist traditionell eine sehr hohe Bewertung auf, was bei nachlassendem Wachstum zu starken Kursrückschlägen führen kann. Zudem besteht eine Abhängigkeit von staatlichen Budgets.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "AI",
+   "DDOG"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Why Is Palantir Technologies (PLTR) Being Seen As A Top AI Stock For 2027? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMi1sVGhwOTBlYXZjWEtrcEhqamh6enVBSjVyMHNSU1gzNmZlYmZ0R0NodmtqdUZMUmFmQndneF9tc2FZNEQ1b2d0R2YxVW5Wd1FxOURSVTRZOU84QlhVcG1FUTQ1aG1UV01yY2k3SUlJMUhmRURhVVNHTUcwMEZEaWxXMG8xZWdDT0JBaEg3RkxDcWU4TlgwTzB6bjdzYUlKMmc?oc=5",
+  "veroeffentlicht": "2026-12-22",
+  "bewertet_am": "2026-12-22T08:31:14+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
