@@ -21866,5 +21866,384 @@
   "veroeffentlicht": "2026-12-22T00:00:00+00:00",
   "bewertet_am": "2026-12-22T12:31:17+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "b6db86fd7d090892",
+  "firma": "Talawar Tx",
+  "firma_key": "talawar tx",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Talawar Tx hat ein SEC-Formular S-1 für einen geplanten Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 5,
+   "wertschoepfung": 4,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 0
+  },
+  "score": 40,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen hat offiziell das SEC-Formular S-1 eingereicht, was einen fortgeschrittenen Schritt im IPO-Prozess darstellt. Genaue Finanzdaten müssen aus dem Bericht entnommen werden.",
+  "risiken": "Marktvolatilität und regulatorische Hürden könnten den Börsengang verzögern oder verhindern.",
+  "boersenkuerzel": "TLWR",
+  "vergleichsfirmen": [
+   "ABBV",
+   "PFE",
+   "MRK"
+  ],
+  "aliase": [
+   "Talawar Tx Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Talawar Tx Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2140859/000119312526506235/0001193125-26-506235-index.htm",
+  "veroeffentlicht": "2026-12-22T14:23:51+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "8725dd1c4420a73b",
+  "firma": "Yijia Holdings",
+  "firma_key": "yijia",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "YIJIA HOLDINGS INC. hat offiziell ein S-1 Dokument bei der SEC eingereicht.",
+  "kriterien": {
+   "markt": 4,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 0
+  },
+  "score": 34,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die Einreichung des Formulars S-1 bei der US-Börsenaufsicht SEC belegt den konkreten Schritt Richtung Börsengang.",
+  "risiken": "Unklarheit über das genaue Geschäftsmodell und die künftige Marktpositionierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BABA",
+   "JD",
+   "PDD"
+  ],
+  "aliase": [
+   "YIJIA HOLDINGS INC."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): YIJIA HOLDINGS INC.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2171217/000217121726000002/0002171217-26-000002-index.htm",
+  "veroeffentlicht": "2026-12-22T12:30:17+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1c8d2908279152de",
+  "firma": "Bridge Green Upcycle",
+  "firma_key": "bridge green upcycle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Bridge Green Upcycle hat Ampersand Power Systems übernommen, um die Energiespeichertechnik für Rechenzentren zu verbessern, und SER Capital Partners neu in die Investorenliste aufgenommen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Die Übernahme und der neue Partner zielen auf den stark wachsenden Markt für Rechenzentren und Energiespeicher ab. Ein IPO ist derzeit nicht direkt angekündigt.",
+  "risiken": "Hoher Wettbewerb im Bereich Energiespeicher und Integrationrisiken der übernommenen Technologie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "FLNC",
+   "NEE"
+  ],
+  "aliase": [
+   "Bridge Green"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Bridge Green Upcycle acquires Ampersand Power Systems to advance energy storage with low-cost, domestically repurposed batteries",
+  "url": "https://www.prnewswire.com/news-releases/bridge-green-upcycle-acquires-ampersand-power-systems-to-advance-energy-storage-with-low-cost-domestically-repurposed-batteries-302973057.html",
+  "veroeffentlicht": "2026-12-22T13:30:00+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8504a89a9186798c",
+  "firma": "RunYoung Tech",
+  "firma_key": "runyoung",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "RunYoung Tech hat in einer Frühphasenfinanzierung über 300 Millionen RMB eingesammelt, angeführt von Ant Group und Legend Capital.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "hoch",
+  "begruendung": "Hohes Investmentvolumen und namhafte Investoren wie die Ant Group unterstreichen das Potenzial im Bereich Gehirn-Computer-Schnittstellen (BCI).",
+  "risiken": "Frühe Phase der Technologie und strenge regulatorische Anforderungen im Medizintechnik- und KI-Sektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AAPL",
+   "MDT",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 42.0,
+  "quelle": "pressemitteilungen",
+  "titel": "RunYoung Tech Closes Over RMB 300 Million in Early-Stage Funding, Led by Ant Group, as China's BCI Sector Shifts from Decoding Signals to Understanding the Brain",
+  "url": "https://www.prnewswire.com/news-releases/runyoung-tech-closes-over-rmb-300-million-in-early-stage-funding-led-by-ant-group-as-chinas-bci-sector-shifts-from-decoding-signals-to-understanding-the-brain-302973500.html",
+  "veroeffentlicht": "2026-12-22T14:13:00+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "907bb4ff0c8555d0",
+  "firma": "California startup’s lasers",
+  "firma_key": "california startup s lasers",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ein kalifornisches Startup entwickelt Speziallaser, die Quantencomputer aus dem Labor in die kommerzielle Anwendung bringen sollen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Schlüsselkomponenten wie Speziallaser sind für skalierbare Quantencomputer unerlässlich, wodurch die Technologie einen hohen Burggraben besitzen kann.",
+  "risiken": "Technisches Risiko bei der Skalierung und hoher Kapitalbedarf.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QUBT",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "California startup’s lasers could help bring quantum computers out of the lab - SiliconValley.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVhfOHpGci1JRi1fUzJhdTYzYnlPY1lNcFVzbG5xYndmR2QtTTItaVRoY1NSWGFaa0EtUXdfMWlFYjRJbS03Y3UzeC1BWEhHc1phRFNhakhwa2sxdThjZm5ha0lTMExqQmxRYmFDaUYzQ29STjIwZjk2OXBBR19hbU1obHF2Zm9EWWdWdmlpNTNNZnYtY2ZyelVDY2RIWU93Vzc2M2dTaklvcHBqZkIwSjZVNTJDTUU20gG-AUFVX3lxTE11T0J2V2RxWFluWEl5VU1hQzJOQklEdXJGWkZNSUJjY3BLQjh4aDd2a29yQlJWdHZCN0U1ci1uQ1gzaG9md2VBb1l0cWxROWFJYkRqUkdJSmlWeDBwM3RHb3NoSEkxTG5aVUxqbktWbHQ5dWlVa3MybDFheldPY3BvUlluSWRTMFVVblVFYllUOVVra01WYmFFcnF6VU41aTQ2ekRkVktuay1iT3l5UDNtZmpMb04tRDlaeFlZanc?oc=5",
+  "veroeffentlicht": "2026-12-22T15:07:32+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d69e1c835adf3d66",
+  "firma": "Lumina AI Group",
+  "firma_key": "lumina",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Lumina AI Group hat sich auf eine SPAC-Merger-Transaktion mit Future Money SPAC (FMAC) mit einem Nettowert von 500 Millionen US-Dollar geeinigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Die Vereinbarung zur Fusion mit einer Zweckgesellschaft (SPAC) ist ein formaler Schritt zum Gang an die Börse mit einer festen Bewertung.",
+  "risiken": "SPAC-Transaktionen unterliegen häufig behördlicher Prüfung und der Zustimmung der Aktionäre.",
+  "boersenkuerzel": "FMAC",
+  "vergleichsfirmen": [
+   "AI",
+   "PLTR",
+   "SNOW"
+  ],
+  "aliase": [
+   "Lumina AI",
+   "Lumina AI Group Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lumina AI Group Inc. Agrees to SPAC Merger at $500M Net Value - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWDVEb0pqaVcxdmJERThQV281aUFFVXNvOWZCM0lzVC1xbElzajhEVXNMNHQwU1hoVkwydG1yaHN0WEJzSkxfTm4tWkFaeFdwTlpScWZxT254V2k4U1FuSDVFa1AwVFoxM3V0U05ZOHJWNGNYTExLRjNrdGJJMjdPaDMzZXVoUGhjSkNoUWpPNVRqa3Jid3BNTEM0aFctc2ZRZGoySXRPdDZFblNVY3BJeThCa2xqSmo2WWRvUmpB?oc=5",
+  "veroeffentlicht": "2026-12-22T13:00:00+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0332c3d6e73cec92",
+  "firma": "Helio",
+  "firma_key": "helio",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Helio Genomics plant den Gang an die Börse durch eine Fusion mit der SPAC East West Ave Acquisition Corp. mit einem Transaktionswert von 480 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Die vertragliche Einigung über den SPAC-Zusammenschluss mit East West Ave ist offiziell verkündet.",
+  "risiken": "Marktrisiken und mögliche Verzögerungen beim Abschluss der Fusion.",
+  "boersenkuerzel": "EWAV",
+  "vergleichsfirmen": [
+   "NVTA",
+   "PACB",
+   "ILMN"
+  ],
+  "aliase": [
+   "Helio Genomics",
+   "East West Ave"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.48,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Helio to Combine With East West Ave in $480 Million SPAC Merger - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMkN2aGxxSW9CbWVoRWJiRkVmenFxSVgyQ2U0UllOTVBtM3VUZkdscUpNN1FkY3VvOWx5V1NUT2dmNW54dmd3TDlhTGNBdWFqcm43RUp0ZU9pVUU0Ym5WVGNsNXhaX1R5a1dJRWVxOTM2OVFFLXZtVXZzcGtEdTZMSU1zUEhzX3ltRC1EVVpFempSd3JIVE5fU2NPZ09qbjBwbHN3dlpnUk53ZXlkWHhLanJDUGg0WG8xTlBlak5yTjNuUQ?oc=5",
+  "veroeffentlicht": "2026-12-22T13:45:56+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "66345b9ed6e8d2d1",
+  "firma": "Karman Industries",
+  "firma_key": "karman industries",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Karman Industries hat 320 Millionen US-Dollar eingesammelt, um die Produktion von CO2-Kühlanlagen für Rechenzentren zu beschleunigen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "hoch",
+  "begruendung": "Das enorme Finanzierungsvolumen spiegelt den extremen Bedarf an effizienten Kühlsystemen für daten- und KI-intensivere Rechenzentren wider.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Klimatechnikkonzerne wie Trane oder Vertiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "TT",
+   "JCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 320.0,
+  "quelle": "google_news",
+  "titel": "Karman Industries Raises $320 Million to Accelerate the Production of Its Packaged CO₂ Chiller for Data Centers - NaturalRefrigerants.com",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcjM0bnVLWDUxbFExenVFV25ScFBka3A1X2haR0pndUhsUGM2bnVHY1lfemhYczZFVUtnNFJkeFU0WU5ZanVMMTJsdGx2UXV3RGd2TWpGYURaMWVERnFHc3o1ZFlaSzQ4TkxNWEVva0xuaWRSUmpyek5SY1drWVR4WEtIV1paemhsMDFEWi1TelVLNEpaUHpXd0dSZWUzbVFXaGJCalFkSEpoZWVhZDhQUjFXdUJfbF8zNnZQTnhiLXY2cnhyOV93?oc=5",
+  "veroeffentlicht": "2026-12-22T12:00:00+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "71bb1aa2613b7465",
+  "firma": "TrayVerify AI",
+  "firma_key": "trayverify",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "TrayVerify AI hat ein Formular D bei der SEC eingereicht, um eine neue Finanzierungsrunde zu melden.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Form D-Einreichungen belegen frisches Kapital von Investoren, genaue Summen sind jedoch im Auszug oft nicht direkt beziffert.",
+  "risiken": "Frühphasen-Startup mit unbestätigter Marktdurchdringung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "TrayVerify AI, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): TrayVerify AI, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2147318/000214731826000002/0002147318-26-000002-index.htm",
+  "veroeffentlicht": "2026-12-22T15:07:28+00:00",
+  "bewertet_am": "2026-12-22T15:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
