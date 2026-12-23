@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-23T00:40:35+00:00",
- "ende": "2026-12-23T00:42:16+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 4,
- "uebersprungen": 0,
- "verarbeitet": 4,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2026-12-23T01:29:46+00:00",
+ "ende": "2026-12-23T01:31:31+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
+ "uebersprungen": 13,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 2,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
@@ -30,12 +30,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 94,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 16.2,
+  "aelteste_analyse_stunden": 17.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -87,7 +87,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 1,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 332,
+   "anzahl": 334,
    "fehler": ""
   },
   {
@@ -123,14 +123,14 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
    "name": "behoerden_news",
-   "ok": true,
-   "anzahl": 10,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://www.energy.gov/rss/energygov/2193718: HTTPSConnectionPool(host='www.energy.gov', port=443): Read timed out. (read timeout=30)"
   },
   {
    "name": "bluesky",
