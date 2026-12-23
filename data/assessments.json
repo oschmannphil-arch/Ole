@@ -23748,5 +23748,88 @@
   "veroeffentlicht": "2026-12-23",
   "bewertet_am": "2026-12-23T18:31:18+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dcdad34bbb161e05",
+  "firma": "Cohere",
+  "firma_key": "cohere",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Cohere hat die Fusion mit dem deutschen KI-Unternehmen Aleph Alpha abgeschlossen und stärkt damit seine Präsenz in Europa.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Übernahme und Fusion von Aleph Alpha durch Cohere ist ein bedeutender Schritt zur Konsolidierung des europäischen KI-Marktes und schafft einen starken Anbieter im Bereich Enterprise-KI.",
+  "risiken": "Hohe Konkurrenz durch etablierte US-Hyperscaler und OpenAI; Integration verschiedener Unternehmenskulturen und Technologien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "IBM"
+  ],
+  "aliase": [
+   "Cohere Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Cohere completes merger with Germany’s Aleph Alpha, establishing foothold in Europe - The Globe and Mail",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXJWVDNETjlHSUk2ZWs0YmEtczEtNVJ4QUdaS2tERkFVYlJFUGwybzJUR1JVel9FNlRac05Bd3BOQzMwYTZndEJhNWVURlNzS3NnSTQ5RGlyZm9iRTJ6RVBPUEtiT0NWR3l3VzBFMXBEb3Nxa1YtZmhYVHpFUDIwNFp3ZlFVbG9VczI1YU4zYnJVUVp4aVRNU1o1YlBERHlDb1Rv?oc=5",
+  "veroeffentlicht": "2026-12-23T20:07:32+00:00",
+  "bewertet_am": "2026-12-23T20:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "73c3a78ec4eb3b0f",
+  "firma": "BluePond Ai",
+  "firma_key": "bluepond",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "BluePond Ai hat offiziell ein SEC-Formular D eingereicht und damit eine neue Finanzierungsrunde gemeldet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Einreichen des Formulars D bestätigt den Abschluss einer Kapitalerhöhung. Das Unternehmen positioniert sich im stark wachsenden KI-Sektor.",
+  "risiken": "Geringe öffentliche Bekanntheit und frühe Phase; hohes Risiko des Scheiterns.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI"
+  ],
+  "aliase": [
+   "BluePond Ai Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): BluePond Ai, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2167580/000216758026000001/0002167580-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-23T19:00:51+00:00",
+  "bewertet_am": "2026-12-23T20:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
