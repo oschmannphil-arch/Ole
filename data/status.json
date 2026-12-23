@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-23T05:29:54+00:00",
- "ende": "2026-12-23T05:31:18+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 3,
- "verarbeitet": 0,
- "offen": 8,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-23T06:29:45+00:00",
+ "ende": "2026-12-23T06:32:21+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 15,
+ "uebersprungen": 6,
+ "verarbeitet": 15,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
    "gemini-4-hydrogen": 24,
-   "gemini-3.5-flash-lite": 34
+   "gemini-3.5-flash-lite": 36
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -24,20 +28,20 @@
    "gemini-4-hydrogen": "2026-12-23T08:05+00:00"
   },
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [
    "eigenq"
   ],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,12 +61,12 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 16,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
   "abgerufen": 24,
   "kuerzel": 52
  },
@@ -90,7 +94,7 @@
   "faellig": false
  },
  "analysen": 0,
- "analyse_hinweis": "",
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
@@ -113,7 +117,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 342,
+   "anzahl": 337,
    "fehler": ""
   },
   {
@@ -125,7 +129,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 35,
    "fehler": ""
   },
   {
@@ -154,9 +158,9 @@
   },
   {
    "name": "feste_firmen",
-   "ok": false,
-   "anzahl": 1,
-   "fehler": "Alphabet: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%22Alphabet%22+OR+%22Goog"
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }

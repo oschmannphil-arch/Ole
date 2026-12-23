@@ -22841,5 +22841,134 @@
   "veroeffentlicht": "2026-12-22T22:25:55+00:00",
   "bewertet_am": "2026-12-23T04:30:46+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a5fc3509ef785b98",
+  "firma": "Nebius",
+  "firma_key": "nebius",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Israel hat einen Vertrag im Wert von 780 Millionen US-Dollar mit Nebius über KI-Rechenleistung und Cloud-Infrastruktur abgeschlossen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Großenauftrag der israelischen Regierung unterstreicht die starke Nachfrage nach spezialisierter KI-Infrastruktur. Nebius profitiert massiv vom globalen Ausbau von Rechenzentren für generative KI.",
+  "risiken": "Hohe Kapitalintensität und Abhängigkeit von kontinuierlichen Hardware-Lieferungen (GPUs).",
+  "boersenkuerzel": "NBIS",
+  "vergleichsfirmen": [
+   "SMCI",
+   "CRSR",
+   "ANET"
+  ],
+  "aliase": [
+   "Nebius Group"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 4.5,
+  "finanzierung_mio_usd": 780.0,
+  "quelle": "google_news",
+  "titel": "Israel signs $780 million deal with Nebius for AI computing power - The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdEVLa3hDM293XzJuRVduWWtjNloycTBEMm5mU3Z0b0dteE1YaXdYR01va3I1T3VrckZvY05rM09mWmZOQk5ONnNCb3lVSFNLWlJZbE40dEdoVDduTnlOVEVWMFM5dy1aZGc4cmdFZXpTM25hVnNUMDg3TlZkS1I5cWl1TzhqbW9fd3JYQk1xS3ZOcUlfcmFhUTl1M1hhZms1T0wtN2QtRXFUTHdNYW5zaGJXUThDNDNTN3NWTkdCT3R2RmdibXVjTlRnVnTSAdIBQVVfeXFMUDNSdFJsUjVHaGxBcnZzNjAydVdLQWRydXNWbldTY0lETFRFaUhLc2FKclppM1Z4c1JwWUlYR00yR2cyUFdCNFM5d2hCZC03alYxdURsREw3Wmltdk95alI3a1NIZHl2TVdqSFZwSGk0Y0ZMbVNPNGwzbzBwTGE2d2RPMC1aR2pySlFWNlo0T0t4eUJ4T3pmVG9OMTBDUTBJMDVkWnZ3M016aTcxc3lYdVB4TGhVT2k2X1FTZHBKUmVhVnpNLXdFTE9VX3dfV3Fja3Zn?oc=5",
+  "veroeffentlicht": "2026-12-22T13:58:14+00:00",
+  "bewertet_am": "2026-12-23T06:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c36d3c46c19d4f97",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Alphabet expandiert weiter im Cloud-Bereich und verzeichnet starke Nutzung ihrer KI-Modelle wie Gemini durch Entwickler.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 8
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet gehört zu den absoluten Technologieführern im Bereich KI und Cloud-Infrastruktur mit enormer Finanzkraft.",
+  "risiken": "Intensiver Wettbewerb im KI-Bereich durch OpenAI, Anthropic und Microsoft.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Google Cloud names Australia, NZ VP after 26 years - grafa.com",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUDNtZjM2OTl1bW1WdzdpVkdZY214VGw0MjZ6SXM3Y0NsSHRQRmtwdS1oWjF5czgzbExYRHFsS0c0NkpMSmZwNGlRd3A1WEVrVXVTaUcxdjBpa3J5WlpXUDNmdTZ2bHpwRzc2RW52WHJBbDRDQ29LeVhxckpoT1pWb1VPZkdzS3VoVnc?oc=5",
+  "veroeffentlicht": "2026-12-23",
+  "bewertet_am": "2026-12-23T06:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "272f3d8bb70d015a",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Palantir bleibt ein zentraler Akteur im Bereich KI-gestützte Datenanalyse für Unternehmen und Regierungen, während institutionelle Investoren ihre Portfolios anpassen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir profitiert stark von staatlichen und militärischen Aufträgen sowie der wachsenden kommerziellen Nachfrage nach der Artificial Intelligence Platform (AIP).",
+  "risiken": "Sehr hohe Bewertung und starker Wettbewerbsdruck bei Enterprise-KI-Anwendungen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PATH",
+   "MSFT"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 150.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Cathie Wood Picks Flying Taxis Over Palantir as Archer Aviation Buying Spree Continues - Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOckNMTld5NW13TXhMWjQ3Si10dEd5OGl5ZlNVMTd5VVo0UGN6WFhPWFUtQWExOTJwamZwMjhoWWUwMW1oZkVqQll4VC0wQk50V0hkWDhSYnM1RUlFOGxJV3QxU3dVSHpuV0ZWb0hzTC1WMHFkTjZtQkY5WHh6aU16TWs3VXhYTWNYM0g4Qi1PYWtrVWQyT05TXzF4Rkhxdm9rT1pYRDlYcXNDSS1VSVo5Z0NFQkxWQXQ4dVhnLXc4VWdHQQ?oc=5",
+  "veroeffentlicht": "2026-12-23",
+  "bewertet_am": "2026-12-23T06:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
