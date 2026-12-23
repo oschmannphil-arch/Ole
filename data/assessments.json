@@ -23422,5 +23422,169 @@
   "veroeffentlicht": "2026-12-23T00:07:27+00:00",
   "bewertet_am": "2026-12-23T12:30:57+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "db539fb308d474f9",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies, ein Unternehmen im Bereich Laser-Urananreicherung, erhält im Vorfeld seines geplanten Börsengangs Unterstützung durch den pensionierten General Paxton.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Kernenergie und heimische Urananreicherung gewinnen durch den steigenden Strombedarf von Rechenzentren stark an Bedeutung. Die Meldung liefert jedoch kaum finanzielle Details oder einen konkreten Zeitplan für den Börsengang.",
+  "risiken": "Strenge regulatorische Hürden in der Nuklearbranche sowie hohe Kapitalanforderungen und technologische Skalierungsrisiken.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Gets IPO Salute From Retired Gen. Paxton - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjIyWjBOUVRhb19SZFlKbmpWVTVxa3RCajNycmtBM3VRZjMzVkJnOHplRlR3amRPdDF0NHNyMUhPb21RbzM2Ym4xQXpMVlF4R2xhWG5aYk1hNW5Za2tNWGhmUmtUZmtDV2pMeXNTeFZMVTZTSk9pa1hFa2lnQlVlNTNOUTNCOEhvSE5RckhzbXBYZnU0X3dmOWxmSUpGOUNSM1dIMVRCWHBQZkRLWDB2aDJzRGhOd045bFlvbjNB?oc=5",
+  "veroeffentlicht": "2026-12-23T13:30:00+00:00",
+  "bewertet_am": "2026-12-23T14:31:11+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 45,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "138d4fc1aaa5f925",
+  "firma": "Qilimanjaro Quantum Tech",
+  "firma_key": "qilimanjaro quantum",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die katalanische Regierung unterstützt das spanische Quantencomputing-Startup Qilimanjaro Quantum Tech mit 4,5 Millionen Euro zum Aufbau heimischer Quantenkapazitäten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Staatliche Förderungen unterstreichen die strategische Bedeutung von Quantencomputing in Europa. Die Fördersumme ist jedoch vergleichsweise klein, und ein Börsengang in den nächsten drei Jahren ist noch ungewiss.",
+  "risiken": "Quantencomputing befindet sich noch in einem frühen Stadium mit hohem Kapitalbedarf und starker Konkurrenz durch US-Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities - EU-Startups",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZl9JNkt5MkMtVU1raUFNcmpGU2hsMDJtOVFTWXZPel9Bc0MyZzBpZ0h6WDZLVGpIelphNzdFTW56cl9rS28tTU9qakVVM19vWnJRbVlSd3RPTFJ5NFRUQmx0YmJKcDk2ZGhpV1p0dlF4eUJmUWZCcVhXZFIzNHdINHhZTGd1VnJ2NW9vOWtBN2V1Rkx4ZTdubmc5MFUtWnZNUkFuanVMcnlpUG80NXRfQXlBQ1U1RnpkT2wxTjAya3lSSnBzc1g0OFZXZTVuZlNpdTlCUWlZVHA?oc=5",
+  "veroeffentlicht": "2026-12-23T13:48:05+00:00",
+  "bewertet_am": "2026-12-23T14:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b202c3488c6e0644",
+  "firma": "Terra Quantum",
+  "firma_key": "terra quantum",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Quantencomputing-Unternehmen Terra Quantum hat seine Pläne für einen Börsengang mit einer angestrebten Bewertung von 3,5 Milliarden US-Dollar auf das Jahr 2027 verschoben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Terra Quantum zählt zu den bekannteren europäischen Quanten-Unternehmen und strebt eine hohe Bewertung an. Die Verschiebung auf 2027 zeigt jedoch, dass das Marktumfeld oder die interne Vorbereitung noch Zeit benötigen.",
+  "risiken": "Eine Bewertung von 3,5 Milliarden US-Dollar ist ambitioniert; Verzögerungen bei der Kommerzialisierung könnten den Börsengang weiter nach hinten verschieben.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "QUBT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 3.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Terra Quantum IPO: Why Its $3.5B Listing Plan Moved to 2027 - Admirals",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE04ck81bkJLZjluOE5mOUg4dVktZXM0a3lsVlNMUXlfeURSUU1qSXl3NGZTVHJJYldWTTBOaUJYM3dMZFZ5bnVDZDVmTldUdl9WNXdwMGdzUFY5dmVlaDFpbEZCV2ZpRU1uZWpvRGlKZHhNMUJ0WkJMb1hn?oc=5",
+  "veroeffentlicht": "2026-12-22T19:49:09+00:00",
+  "bewertet_am": "2026-12-23T14:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "26324d6d9a7b6e05",
+  "firma": "Polar Semiconductor",
+  "firma_key": "polar semiconductor",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Polar Semiconductor hat einen Vertrag der Defense Microelectronics Activity (DMEA) erhalten, um den schnellen und gesicherten Zugang zur US-Halbleiterfertigung zu gewährleisten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Als US-basierte Halbleiter-Foundry profitiert Polar Semiconductor direkt von den Bestrebungen der US-Regierung, kritische Lieferketten im Verteidigungssektor abzusichern.",
+  "risiken": "Hohe Kapitalintensität in der Chipfertigung und Abhängigkeit von staatlichen Aufträgen sowie der Konkurrenz durch größere Foundries.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSM",
+   "GFS",
+   "INTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Polar Semiconductor Awarded Defense Microelectronics Activity Contract for Rapid Assured Access to U.S. Semiconductor Manufacturing - Business Wire",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQQUgyU0VtaXFVcmdjekUyOFJ2bnZaV0VTMHV2UGpHVlpyRWV3R2NoTzRjV242VlJ0LWVBa3pWOTVSNkgxcjlIVUdKa2MzdXozOGQxd3VNOFNNaVQzaGNfMVZtN2d2Ti1hcWhXZzgzazdUSUQ3bERNaGdvOUFqRlUxcktiZFBlUDROck85NEk0S2FDZU9PVkF4WC1pT2pOZDFNcEw4NXh4TVAyR0lvTlQzajRMUUZZa04wekY1NnVxUzVVR09KY19zemdfdm9FWTR2cV9oVW5VOFlVUUtteVNEUnJoX3JIbXd2a0JJTWlUcXc0aEMzWVZJN1JrTVc3ck9mVld5R3BLWk9wcklxdlhtbVJvOHhXdnc?oc=5",
+  "veroeffentlicht": "2026-12-23T13:01:00+00:00",
+  "bewertet_am": "2026-12-23T14:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
