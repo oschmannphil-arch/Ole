@@ -23831,5 +23831,258 @@
   "veroeffentlicht": "2026-12-23T19:00:51+00:00",
   "bewertet_am": "2026-12-23T20:30:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7ed3d6379a329f23",
+  "firma": "SOAR AI",
+  "firma_key": "soar",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "SOAR AI hat ein SEC-Formular S-1 für einen geplanten Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 43,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Einreichung des S-1-Formulars belegt konkrete Börsengangspläne im KI-Sektor. Da aus der reinen SEC-Meldung keine Details zu Umsatz, Technologie oder Kunden hervorgehen, erfolgt die Bewertung vorsichtig.",
+  "risiken": "Fehlende Transparenz über das genaue Geschäftsmodell, die Profitabilität und den Wettbewerbsvorteil im stark umkämpften KI-Markt.",
+  "boersenkuerzel": "SOAR",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [
+   "SOAR AI, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): SOAR AI, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226058184/0001493152-26-058184-index.htm",
+  "veroeffentlicht": "2026-12-23T21:45:52+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "32c9e991efc3d090",
+  "firma": "IntelliCloud Warehouse",
+  "firma_key": "intellicloud warehouse",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "IntelliCloud Warehouse Holdings hat ein SEC-Formular F-1 für einen Börsengang als ausländisches Unternehmen eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 4,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 44,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen hat mit dem F-1-Antrag einen offiziellen Schritt Richtung US-Börsengang unternommen. Cloud- und Rechenzentrumsinfrastruktur profitiert vom KI-Boom, genauere Finanz- und Technologiedaten liegen jedoch nicht vor.",
+  "risiken": "Regulatorische Risiken bei ausländischen Emittenten sowie hoher Kapitalbedarf im Infrastrukturgeschäft.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [
+   "IntelliCloud Warehouse Holdings Ltd."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): IntelliCloud Warehouse Holdings Ltd.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2151855/000121390026132543/0001213900-26-132543-index.htm",
+  "veroeffentlicht": "2026-12-23T21:41:59+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b388e6b26a6e5d79",
+  "firma": "International Battery Company",
+  "firma_key": "international battery",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Batteriehersteller International Battery Company (IBC) plant den Börsengang über eine SPAC-Fusion im Wert von 600 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Eine vereinbarte SPAC-Fusion mit einem Volumen von 600 Millionen US-Dollar zeigt ein konkretes Börsengangsvorhaben im wachsenden Energiesektor. Batterietechnologie ist zentral für Energiespeicher und Elektrifizierung.",
+  "risiken": "SPAC-Deals unterliegen häufig Verzögerungen, hohen Rückgabequoten der Aktionäre und anschließender Kursvolatilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "SLDP"
+  ],
+  "aliase": [
+   "IBC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.6,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Battery maker IBC to go public in $600M SPAC merger - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaE1wUHRTOXBoeFByNWo1bk1KdjdMNTRxckZzQ2xaS1RZTkhudGQycWJrcmRDZS1aMklhU1VXUFFDdVdCeVFmX0tnMHNlZWFqS1RnMG42WFJqNGhnbUpmdmRwQTNvWjJ0WE8xVWR4eDVVbHJHWEMyYll2dGNLWUtZT0lQSF84ZFBDalVaMQ?oc=5",
+  "veroeffentlicht": "2026-12-23T21:56:40+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9e27a9a7bfc20017",
+  "firma": "NANO Nuclear Energy",
+  "firma_key": "nano nuclear energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die US-Atomaufsichtsbehörde NRC hat die Prüfung des Mikroreaktor-Projekts KRONOS von NANO Nuclear Energy vorgezogen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 6
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Eine beschleunigte Prüfung durch die NRC ist ein wichtiger regulatorischer Meilenstein für Mikroreaktoren, die künftig Rechenzentren und Industrie mit CO2-freiem Strom versorgen sollen.",
+  "risiken": "Langwierige Genehmigungsverfahren, hoher Kapitalbedarf bis zur Kommerzialisierung und technologische Entwicklungsrisiken.",
+  "boersenkuerzel": "NNE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "NANO Nuclear Energy (NNE) says NRC moves up KRONOS review - Mugglehead Investment Magazine",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlNyU0xqTGhzbHJjV041RmIybEZJc2dBWkVieFBzVHVwTmNKTXdFNkxpZ2dIMTJ5X0hTNXBBM3I2UlVHWnhqdlVPTlcwUXZrUUM0ckNQTlM2b1Q5dzl6NmVXcnNQVzctRTZHYS1qYWk4VHR3bEkzVEF5aG54ck9fd3BCcE1nbmxuVlJlZXRKRk0?oc=5",
+  "veroeffentlicht": "2026-12-23T21:22:07+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3e537b4c21c7635b",
+  "firma": "Atomic47",
+  "firma_key": "atomic47",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das kanadische Unternehmen Atomic47 hat einen staatlichen Zuschuss der kanadischen Regierung für KI-Rechenleistung erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 6
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Staatliche Förderung für KI-Rechenleistung unterstreicht die politische Unterstützung für lokale KI-Entwicklung, auch wenn Details zur Höhe des Zuschusses und zur Technologie fehlen.",
+  "risiken": "Geringe Sichtbarkeit über Unternehmensgröße, Umsatzmodell und langfristige Wettbewerbsfähigkeit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "BBAI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Kelowna's Atomic47 wins Canadian government AI compute grant - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0N3QWZUWXZYZDFKaDhfdFFBbnQ0eEdnX0hOajNTV2IwYkdvc1luTGxLOXctYXFiUnhvSEVtTXhnWUMxMVRJeTdqLWV3ejA1U2dPYlY3MktqaHhlcE1rdU1keHAwRU1wcERwRWNGcl85aUZRMGh3b0pmdXpKaHdGRUJkZ3p3Xzk0R3RNMFRJU1JubzdaTnpMOFhR?oc=5",
+  "veroeffentlicht": "2026-12-23T20:12:31+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "82cf971fbe64d41e",
+  "firma": "Cuanto AI",
+  "firma_key": "cuanto",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Cuanto AI hat eine Finanzierungsrunde über das SEC-Formular D gemeldet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 43,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Form-D-Einreichung belegt eine Kapitalaufnahme im KI-Sektor. Ohne Angaben zu Investoren, Volumen und Produkt ist keine tiefere Bewertung möglich.",
+  "risiken": "Frühphasenrisiko, fehlende Informationen zu Produktreife und Markttraktion.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [
+   "Cuanto AI Inc"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Cuanto AI Inc",
+  "url": "https://www.sec.gov/Archives/edgar/data/2170451/000217045126000001/0002170451-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-23T20:52:37+00:00",
+  "bewertet_am": "2026-12-23T22:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-23T21:31:09+00:00",
- "ende": "2026-12-23T21:33:48+00:00",
+ "letzter_lauf": "2026-12-23T22:29:41+00:00",
+ "ende": "2026-12-23T22:31:51+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 16,
- "uebersprungen": 5,
- "verarbeitet": 0,
- "offen": 16,
- "neue_bewertungen": 0,
+ "neue_meldungen": 34,
+ "uebersprungen": 15,
+ "verarbeitet": 34,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 21,
+   "gemini-4-hydrogen": 22,
    "gemini-3.5-flash-lite": 15
   },
   "limits": {
@@ -28,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "16 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 96,
   "ohne_analyse": [
    "cohere"
   ],
-  "aelteste_analyse_stunden": 24.0,
+  "aelteste_analyse_stunden": 25.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,14 +55,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
-  "abgerufen": 24,
-  "kuerzel": 54
+  "fehler": "",
+  "abgerufen": 2,
+  "kuerzel": 56
  },
  "termine": {
   "ok": true,
@@ -72,7 +72,7 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 592,
+  "eintraege": 591,
   "neu": 0
  },
  "trefferquote": {
@@ -93,7 +93,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 18,
+   "anzahl": 23,
    "fehler": ""
   },
   {
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 281,
+   "anzahl": 279,
    "fehler": ""
   },
   {
@@ -123,7 +123,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 35,
    "fehler": ""
   },
   {
