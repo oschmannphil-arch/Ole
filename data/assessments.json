@@ -23622,5 +23622,131 @@
   "veroeffentlicht": "2026-12-23T14:06:35+00:00",
   "bewertet_am": "2026-12-23T16:30:58+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "21124793096ebb55",
+  "firma": "Daedal Systems",
+  "firma_key": "daedal systems",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Daedal Systems bietet Plasma-Messtechnik als Service (Plasma Measurement-as-a-Service) für die Fusionsenergie-Industrie an.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen liefert spezialisierte Messtechnik-Infrastruktur für den wachsenden Fusionsenergie-Sektor. Da nur wenige Fakten zu Team, Finanzierung und Kundenstamm vorliegen, bleibt die Einschätzung konservativ.",
+  "risiken": "Der Fusionsenergie-Markt befindet sich noch in einem frühen Stadium, wodurch die Nachfrage nach spezialisierten Messdiensten zeitlich verzögert oder begrenzt sein kann.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "NNE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Daedal Systems offers plasma measurement-as-a-service for fusion energy industry - Laser Focus World",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVFVCM1QyREpHVUM5dEJnVlhCM0pueDB4TGNwZHRxU1JIUmg2alhaZml2ZF8zTzY5SHlMY3B6bGVXb0JOV2ppd2RBeFZWSXJ0dXZkb2FOa1l2ZExBYUlVWGRUeE1BMXZTTVliRy1yX3BoLWJtLWRqTHlvVXpaQ3ZpaTlkN3RYbmhlLVZLWWRCZ3JXbF9IbnhaeGxra21YU0dhSzM1cWlGaXdlNldpRWFUMVB0WXNwcHhFcFBTOHJxWndiU2NVM0NsRzhrdE9rTWNiZXdmRmV0RXJNNFpudzg0?oc=5",
+  "veroeffentlicht": "2026-12-23T17:54:43+00:00",
+  "bewertet_am": "2026-12-23T18:31:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "22a6a1d4d3b460e4",
+  "firma": "Ondas",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ondas hat einen Großauftrag im Bereich der Drohnenabwehr (Counter-Drone) gewonnen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Gewinn eines Großauftrags zur Drohnenabwehr stärkt die Positionierung von Ondas im Bereich Sicherheitstechnik und unbemannter Systeme. Die Nachfrage nach Counter-Drone-Lösungen wächst aufgrund geopolitischer Spannungen deutlich.",
+  "risiken": "Abhängigkeit von staatlichen Vergabeprozessen und Budgetentscheidungen sowie starker Wettbewerb durch etablierte Rüstungskonzerne.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Drone Stock Tracker: Ondas Lands Counter-Drone Mega Contract and More Sector News - Benzinga",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSW0wLV95VmdxMnBWNG5BQWdQZmRMblJNRF94VlRtRGcwMUhQbklsUExXa1RmZnB6Qk9IWlQ1WXpPVFctVUxjeGN0QWFsd0JUSllGbFI4RHpLcGhWaHJUam1HTmxWZl9PdmluV1pRU3BfN2JQVWJxbGdMY2JYN3VMeHRIRVZKM003LU9qNUNfLVFPX19qMmVfN1hWVWFLbmNmbGYwbnJIdVl5QnNBNWVHZDBSS09fMFBFamZwZzM3azgtWE1GZUlsRVNGS2hfSk9jUFZvVDMxYjc?oc=5",
+  "veroeffentlicht": "2026-12-23T16:14:34+00:00",
+  "bewertet_am": "2026-12-23T18:31:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f5852acc14c35018",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Halbleiter",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Finanzbericht und Kursprognose zur weiteren Wertentwicklung einer Investition in NVIDIA bis Ende 2027.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der dominierende Anbieter von KI-Beschleunigern und Rechenzentrums-Hardware mit einem tiefen Software-Burggraben durch CUDA. Die Finanzkennzahlen und das Wachstum im KI-Sektor sind herausragend.",
+  "risiken": "Hohe Bewertung, zunehmender Wettbewerb durch eigene Chips der großen Cloud-Anbieter sowie mögliche Exportbeschränkungen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbk5rV2NYSVNmeW5IOG80SndBaFQtVXFUYmpaY1h1QjRud0cyYzIwcEtFOS1oUzU0OXEwQVV0RklLbVB3VjV1c2pEeHplTW9MMFljRGF2Z1JRcWFyS2pDbFZWRnpLQUhPRlZjMW5iUGZuMml5ci1ZUVl5cTRGaDZfU05adEI2Z19wMWpGTTRRMXNELXVHYVRWekpLd2diM1V1MFdNcFFPbEVRM1Z5RGZDcHFJdjJyZlQtVW5yT0hsc0FzOGFFaG1qeVF1bGhDM1ppQ01TeQ?oc=5",
+  "veroeffentlicht": "2026-12-23",
+  "bewertet_am": "2026-12-23T18:31:18+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

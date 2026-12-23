@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-23T17:29:35+00:00",
- "ende": "2026-12-23T17:36:20+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 13,
- "verarbeitet": 0,
- "offen": 11,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-23T18:29:46+00:00",
+ "ende": "2026-12-23T18:35:37+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 29,
+ "uebersprungen": 12,
+ "verarbeitet": 29,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 3,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 17,
-   "gemini-3.5-flash-lite": 12
+   "gemini-4-hydrogen": 20,
+   "gemini-3.5-flash-lite": 14
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,12 +57,12 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 16,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
   "abgerufen": 24,
   "kuerzel": 54
  },
@@ -70,8 +74,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 591,
-  "neu": 0
+  "eintraege": 592,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -91,7 +95,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 13,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -109,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 297,
+   "anzahl": 298,
    "fehler": ""
   },
   {
@@ -121,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -139,8 +143,8 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 7,
-   "fehler": "nuclear-regulatory-commission: 503 Server Error: Service Temporarily Unavailable for url: https://www.federalregister.gov/api/v1/documents.json?per_pag"
+   "anzahl": 9,
+   "fehler": ""
   },
   {
    "name": "nasdaq_ipo",
