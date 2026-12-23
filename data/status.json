@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-23T10:29:51+00:00",
- "ende": "2026-12-23T10:34:09+00:00",
+ "letzter_lauf": "2026-12-23T11:29:40+00:00",
+ "ende": "2026-12-23T11:31:24+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 22,
- "uebersprungen": 7,
- "verarbeitet": 22,
- "offen": 0,
- "neue_bewertungen": 3,
+ "neue_meldungen": 10,
+ "uebersprungen": 11,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 5,
-   "gemini-3.5-flash-lite": 4
+   "gemini-4-hydrogen": 6,
+   "gemini-3.5-flash-lite": 5
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,13 +34,27 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 94,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 26.0,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 27.0,
+  "analysen_veraltet": [
+   "anax power",
+   "atom computing",
+   "atomic industries",
+   "auterion",
+   "carnegie robotics",
+   "deepseek",
+   "discovery loop",
+   "intel",
+   "jabil",
+   "oracle",
+   "perplexity",
+   "plaid",
+   "quantinuum"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -59,13 +73,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 4,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 3,
   "kuerzel": 52
  },
  "termine": {
@@ -97,7 +111,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 12,
+   "anzahl": 14,
    "fehler": ""
   },
   {
@@ -115,7 +129,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 313,
+   "anzahl": 310,
    "fehler": ""
   },
   {
@@ -127,7 +141,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 33,
    "fehler": ""
   },
   {
@@ -139,7 +153,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 8,
    "fehler": ""
   },
   {
