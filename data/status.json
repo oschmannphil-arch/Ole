@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-23T04:29:40+00:00",
- "ende": "2026-12-23T04:30:52+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 19,
- "uebersprungen": 33,
- "verarbeitet": 19,
- "offen": 0,
- "neue_bewertungen": 1,
+ "letzter_lauf": "2026-12-23T05:29:54+00:00",
+ "ende": "2026-12-23T05:31:18+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 8,
+ "uebersprungen": 3,
+ "verarbeitet": 0,
+ "offen": 8,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
@@ -30,14 +30,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [
    "eigenq"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 16,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
+  "abgerufen": 24,
   "kuerzel": 52
  },
  "termine": {
@@ -113,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 339,
+   "anzahl": 342,
    "fehler": ""
   },
   {
@@ -151,6 +151,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": false,
+   "anzahl": 1,
+   "fehler": "Alphabet: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%22Alphabet%22+OR+%22Goog"
   }
  ]
 }
