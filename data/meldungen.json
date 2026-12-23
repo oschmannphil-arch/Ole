@@ -125,6 +125,24 @@
    "firma": "IntelliCloud Warehouse",
    "text": "hat einen Börsengang beantragt",
    "url": ""
+  },
+  {
+   "id": "volumen|trump media|2026-12-23",
+   "zeit": "2026-12-23T23:29:45+00:00",
+   "art": "volumen",
+   "firma_key": "trump media",
+   "firma": "Trump Media",
+   "text": "Handelsvolumen am 23.12. 6-mal so hoch wie üblich, Kurs -21,5 %",
+   "url": ""
+  },
+  {
+   "id": "volumen|robo|2026-12-23",
+   "zeit": "2026-12-23T23:29:45+00:00",
+   "art": "volumen",
+   "firma_key": "robo",
+   "firma": "Robo.ai",
+   "text": "Handelsvolumen am 23.12. 39-mal so hoch wie üblich, Kurs -10,2 %",
+   "url": ""
   }
  ],
  "stand": {

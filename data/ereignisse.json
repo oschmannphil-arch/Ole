@@ -1351,7 +1351,7 @@
  },
  "axiom international": {
   "cik": 2130999,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -1534,7 +1534,7 @@
  },
  "sb energy": {
   "cik": 2133037,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -1564,8 +1564,26 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-23",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Agrawal Nitin (Chief Financial Officer), 57.483 Aktien für 3,0 Mio. $",
+    "acc": "0001769628-26-000504",
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000504/xslF345X06/form4.xml",
+    "dokument": "xslF345X06/form4.xml",
+    "details": {
+     "insider": "Agrawal Nitin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 57483,
+     "verkauf_usd": 3000024
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-18",
     "form": "4",
@@ -2231,30 +2249,12 @@
      "verkauf_usd": 438
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Intrator Michael N (CEO and President, Aufsichtsrat, Großaktionär >10 %), 307.692 Aktien für 26,7 Mio. $",
-    "acc": "0001769628-26-000437",
-    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000437/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Intrator Michael N",
-     "rolle": "CEO and President, Aufsichtsrat, Großaktionär >10 %",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 307692,
-     "verkauf_usd": 26661770
-    },
-    "signal": "verkauf"
    }
   ]
  },
  "usa rare earth": {
   "cik": 1970622,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2557,7 +2557,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -2938,7 +2938,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3187,7 +3187,7 @@
  },
  "lightpath": {
   "cik": 889971,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-14",
@@ -3526,7 +3526,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -3883,7 +3883,7 @@
  },
  "lis": {
   "cik": 1973276,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -4156,7 +4156,7 @@
  },
  "forge nano": {
   "cik": 2101833,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-25",
@@ -4414,7 +4414,7 @@
  },
  "supermicro": {
   "cik": 1375365,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -5143,12 +5143,12 @@
  },
  "prologium": {
   "cik": 2137754,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": []
  },
  "deep fission": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -7887,7 +7887,7 @@
  },
  "oklo": {
   "cik": 1849056,
-  "abgerufen_am": "2026-12-23T19:29:42+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -10170,7 +10170,7 @@
  },
  "fiserv": {
   "cik": 798354,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -10647,7 +10647,7 @@
  },
  "nth cycle": {
   "cik": 2102713,
-  "abgerufen_am": "2026-12-23T20:29:44+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -10884,7 +10884,7 @@
  },
  "helio": {
   "cik": 2100704,
-  "abgerufen_am": "2026-12-23T19:29:42+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -11274,7 +11274,7 @@
  },
  "agility robotics": {
   "cik": 2074973,
-  "abgerufen_am": "2026-12-23T19:29:42+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -11622,8 +11622,17 @@
  },
  "whitefiber": {
   "cik": 2042022,
-  "abgerufen_am": "2026-12-23T19:29:42+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-23",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
+    "acc": "0001213900-26-132512",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026132512/ea0316414-8k_whitefiber.htm",
+    "dokument": "ea0316414-8k_whitefiber.htm"
+   },
    {
     "datum": "2026-12-22",
     "form": "8-K",
@@ -11781,7 +11790,7 @@
  },
  "lone star semiconductor": {
   "cik": 2165329,
-  "abgerufen_am": "2026-12-23T19:29:42+00:00",
+  "abgerufen_am": "2026-12-23T23:29:45+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
