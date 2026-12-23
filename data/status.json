@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-23T14:29:46+00:00",
- "ende": "2026-12-23T14:37:31+00:00",
+ "letzter_lauf": "2026-12-23T15:29:36+00:00",
+ "ende": "2026-12-23T15:31:49+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 32,
- "uebersprungen": 20,
- "verarbeitet": 32,
- "offen": 0,
- "neue_bewertungen": 4,
+ "neue_meldungen": 15,
+ "uebersprungen": 18,
+ "verarbeitet": 0,
+ "offen": 15,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
-   "gemini-3.5-flash-lite": 9
+   "gemini-4-hydrogen": 11,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,14 +34,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "15 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [
    "polar semiconductor"
   ],
-  "aelteste_analyse_stunden": 30.0,
+  "aelteste_analyse_stunden": 31.0,
   "analysen_veraltet": [
    "anax power",
    "atom computing",
@@ -75,13 +75,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 4,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 5,
   "kuerzel": 54
  },
  "termine": {
@@ -113,7 +113,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 12,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -131,7 +131,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 309,
+   "anzahl": 303,
    "fehler": ""
   },
   {
@@ -143,7 +143,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 38,
    "fehler": ""
   },
   {
