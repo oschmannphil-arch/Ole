@@ -1,21 +1,21 @@
 {
- "letzter_lauf": "2026-12-23T01:29:46+00:00",
- "ende": "2026-12-23T01:31:31+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 13,
- "verarbeitet": 0,
- "offen": 7,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-23T02:29:39+00:00",
+ "ende": "2026-12-23T02:31:03+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 17,
+ "uebersprungen": 10,
+ "verarbeitet": 17,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
    "gemini-4-hydrogen": 24,
-   "gemini-3.5-flash-lite": 32
+   "gemini-3.5-flash-lite": 33
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -30,12 +30,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 94,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.0,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 16,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 24,
   "kuerzel": 52
  },
  "termine": {
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 334,
+   "anzahl": 331,
    "fehler": ""
   },
   {
@@ -123,19 +123,19 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {
    "name": "behoerden_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://www.energy.gov/rss/energygov/2193718: HTTPSConnectionPool(host='www.energy.gov', port=443): Read timed out. (read timeout=30)"
+   "ok": true,
+   "anzahl": 10,
+   "fehler": ""
   },
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 8,
    "fehler": ""
   },
   {

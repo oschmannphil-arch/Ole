@@ -22756,5 +22756,48 @@
   "veroeffentlicht": "2026-12-22T18:06:52+00:00",
   "bewertet_am": "2026-12-23T00:42:03+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7a5d30c80e86b9d3",
+  "firma": "Vistra",
+  "firma_key": "vistra",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Amazon hat einen 20-Jahres-Vertrag über 1.872 MW Kernenergie mit Vistra unterzeichnet, was die Vistra-Aktie um 5 Prozent steigen ließ.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der enorme Strombedarf von KI-Rechenzentren treibt langfristige Energieabnahmeverträge mit Nuklearanbietern voran. Vistra profitiert direkt als einer der führenden US-Stromerzeuger von diesem strukturellen Trend.",
+  "risiken": "Regulatorische Hürden für Atomkraft und steigende Betriebskosten könnten Margen belasten.",
+  "boersenkuerzel": "VST",
+  "vergleichsfirmen": [
+   "CEG",
+   "NEE",
+   "DUK"
+  ],
+  "aliase": [
+   "Vistra Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbGFFYXBpa0lUVjc4UlIwTEV6azZIazJQQUtNVjNuUFY1anJ0UXhPVVVZeWhHOVR2LUJSV1Y3RzF6cV93U1JvT2JnOHl4Vm9ia1NLcmgtTW50NGZrQUpyLTAwRms1aXZMZEMyYVpuaUhkRmdZOGJCdFhLaUtNek9VX1RaZUQ?oc=5",
+  "veroeffentlicht": "2026-12-21T19:26:34+00:00",
+  "bewertet_am": "2026-12-23T02:30:45+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
