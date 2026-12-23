@@ -23216,5 +23216,211 @@
   "veroeffentlicht": "2026-12-23T08:53:56+00:00",
   "bewertet_am": "2026-12-23T10:31:14+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8d281f33821323a6",
+  "firma": "Forest One Network Enterprise",
+  "firma_key": "forest one network enterprise",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Forest One Network Enterprise hat ein Formular F-1 für einen IPO bei der SEC eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 44,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen ist eine digitale Zahlungs- und Treueplattform und strebt einen NASDAQ-Börsengang an. Die F-1 Einreichung bei der US-Börsenaufsicht SEC belegt den offiziellen Schritt.",
+  "risiken": "Intensiver Wettbewerb im Bereich digitaler Zahlungsplattformen und regulatorische Hürden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PYPL",
+   "SQ"
+  ],
+  "aliase": [
+   "Forest One Network Enterprise Sdn. Bhd.",
+   "Forest One"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): Forest One Network Enterprise Sdn. Bhd.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407/0001539497-26-003407-index.htm",
+  "veroeffentlicht": "2026-12-23T02:24:10+00:00",
+  "bewertet_am": "2026-12-23T12:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "dca1c11735faed13",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "EigenQ hat einen neuen OEM-Beschaffungsvertrag zur Unterstützung von US-bundesstaatlichen Cybersicherheitsinitiativen unterzeichnet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "EigenQ positioniert sich stark im Bereich der quantensicheren Cybersicherheit für den US-Behördenmarkt. Der Vertrag stärkt die Beschaffungs- und Kommerzialisierungsstrategie.",
+  "risiken": "Hoher technischer Druck und Abhängigkeit von öffentlichen US-Haushaltsentscheidungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI"
+  ],
+  "aliase": [
+   "EigenQ, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "EigenQ Signs New OEM Purchasing Agreement to Support U.S. Federal Cybersecurity Initiatives",
+  "url": "https://www.prnewswire.com/news-releases/eigenq-signs-new-oem-purchasing-agreement-to-support-us-federal-cybersecurity-initiatives-302974189.html",
+  "veroeffentlicht": "2026-12-23T12:00:00+00:00",
+  "bewertet_am": "2026-12-23T12:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "05c6717adcca5221",
+  "firma": "Solidion Technology",
+  "firma_key": "solidion",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Solidion Technology hat die vollständige Bar-Übernahme des Lithium-Eisenphosphat-Batteriegeschäfts von Expion Energy abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Akquisition beschleunigt die Kommerzialisierungsstrategie von Solidion im Bereich fortschrittlicher Batterietechnologien und erweitert das Portfolio.",
+  "risiken": "Integrationsrisiken und starker Wettbewerb im Batteriemarkt.",
+  "boersenkuerzel": "STI",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX"
+  ],
+  "aliase": [
+   "Solidion Technology, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
+  "url": "https://www.prnewswire.com/news-releases/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energys-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy-302974052.html",
+  "veroeffentlicht": "2026-12-23T11:00:00+00:00",
+  "bewertet_am": "2026-12-23T12:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "21fdf126a3ba5bff",
+  "firma": "Robo.ai",
+  "firma_key": "robo",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Robo.ai hat über seine Tochtergesellschaft Alif Composites einen millionenschweren internationalen Erstauftrag eines europäischen Autoherstellers erhalten.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "Der erste internationale Industrieauftrag öffnet das Auftragsbuch für 2027 und markiert einen wichtigen Meilenstein für die globale Expansion.",
+  "risiken": "Abhängigkeit von der zyklischen Automobilindustrie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYS"
+  ],
+  "aliase": [
+   "Alif Composites"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "ROBO.AI'S ALIF COMPOSITES SECURES FIRST INTERNATIONAL ORDER: MULTI-MILLION-DOLLAR CONTRACT WITH RENOWNED EUROPEAN AUTOMOTIVE MANUFACTURER",
+  "url": "https://www.prnewswire.com/news-releases/roboais-alif-composites-secures-first-international-order-multi-million-dollar-contract-with-renowned-european-automotive-manufacturer-302974305.html",
+  "veroeffentlicht": "2026-12-23T10:59:00+00:00",
+  "bewertet_am": "2026-12-23T12:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5ac5b057a96ec0ae",
+  "firma": "Springphy AI",
+  "firma_key": "springphy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Springphy AI hat ein Formular D bei der SEC für eine neue Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Die offizielle SEC-Einreichung Form D belegt die Durchführung einer neuen Kapitalbeschaffung für das KI-Startup.",
+  "risiken": "Frühphasen-Risiken und hoher Kapitalbedarf im KI-Sektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "PLTR"
+  ],
+  "aliase": [
+   "Springphy AI, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Springphy AI, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/0002171700-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-23T00:07:27+00:00",
+  "bewertet_am": "2026-12-23T12:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
