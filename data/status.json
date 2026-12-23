@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-23T15:29:36+00:00",
- "ende": "2026-12-23T15:31:49+00:00",
+ "letzter_lauf": "2026-12-23T15:56:51+00:00",
+ "ende": "2026-12-23T16:00:06+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 15,
- "uebersprungen": 18,
+ "neue_meldungen": 18,
+ "uebersprungen": 11,
  "verarbeitet": 0,
- "offen": 15,
+ "offen": 18,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 12,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,28 +34,40 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "15 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "18 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [
    "polar semiconductor"
   ],
-  "aelteste_analyse_stunden": 31.0,
+  "aelteste_analyse_stunden": 31.4,
   "analysen_veraltet": [
    "anax power",
+   "aras",
    "atom computing",
    "atomic industries",
    "auterion",
+   "blue energy global",
    "carnegie robotics",
+   "d fend",
+   "decart",
    "deepseek",
    "discovery loop",
+   "etched",
+   "fiserv",
+   "group14",
    "intel",
    "jabil",
    "oracle",
    "perplexity",
    "plaid",
-   "quantinuum"
+   "quantinuum",
+   "quantum systems",
+   "san francisco robot startup",
+   "supermicro",
+   "zap energy",
+   "zutacore"
   ],
   "grenze_stunden": 26
  },
@@ -75,13 +87,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 4,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 5,
+  "abgerufen": 0,
   "kuerzel": 54
  },
  "termine": {
@@ -92,8 +104,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 590,
-  "neu": 0
+  "eintraege": 591,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -131,7 +143,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 303,
+   "anzahl": 299,
    "fehler": ""
   },
   {
