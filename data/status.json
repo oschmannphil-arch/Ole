@@ -1,26 +1,20 @@
 {
- "letzter_lauf": "2026-12-23T16:29:43+00:00",
- "ende": "2026-12-23T16:32:25+00:00",
+ "letzter_lauf": "2026-12-23T17:29:35+00:00",
+ "ende": "2026-12-23T17:36:20+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 26,
- "uebersprungen": 14,
- "verarbeitet": 26,
- "offen": 0,
- "neue_bewertungen": 1,
+ "neue_meldungen": 11,
+ "uebersprungen": 13,
+ "verarbeitet": 0,
+ "offen": 11,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
+ "modell_fehler": [],
+ "modell_fehler_text": [],
  "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 14,
+   "gemini-4-hydrogen": 17,
    "gemini-3.5-flash-lite": 12
   },
   "limits": {
@@ -28,47 +22,19 @@
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
-  "ohne_analyse": [
-   "polar semiconductor"
-  ],
-  "aelteste_analyse_stunden": 32.0,
-  "analysen_veraltet": [
-   "anax power",
-   "aras",
-   "atom computing",
-   "atomic industries",
-   "auterion",
-   "blue energy global",
-   "carnegie robotics",
-   "d fend",
-   "decart",
-   "deepseek",
-   "discovery loop",
-   "etched",
-   "fiserv",
-   "group14",
-   "intel",
-   "jabil",
-   "oracle",
-   "perplexity",
-   "plaid",
-   "quantinuum",
-   "quantum systems",
-   "san francisco robot startup",
-   "supermicro",
-   "zap energy",
-   "zutacore"
-  ],
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 23.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -87,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 16,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 24,
   "kuerzel": 54
  },
  "termine": {
@@ -119,13 +85,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analysen": 36,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 14,
+   "anzahl": 13,
    "fehler": ""
   },
   {
@@ -143,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 300,
+   "anzahl": 297,
    "fehler": ""
   },
   {
@@ -167,20 +133,26 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 6,
+   "anzahl": 5,
    "fehler": ""
   },
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 9,
-   "fehler": ""
+   "anzahl": 7,
+   "fehler": "nuclear-regulatory-commission: 503 Server Error: Service Temporarily Unavailable for url: https://www.federalregister.gov/api/v1/documents.json?per_pag"
   },
   {
    "name": "nasdaq_ipo",
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }

@@ -1477,7 +1477,7 @@
   "item_id": "9e95e88ddb8f082b",
   "firma": "SpaceX",
   "firma_key": "spacex",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Raumfahrt",
    "Energie"
@@ -1493,21 +1493,17 @@
    "staat": 9
   },
   "score": 95,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 75,
   "sicherheit": "hoch",
   "begruendung": "SpaceX dominiert die globale Raumfahrtinfrastruktur und Satellitenkommunikation. Berichte deuten auf fortgeschrittene IPO-Schritte hin.",
   "risiken": "Regulatorische Hürden und hohe Kapitalintensität.",
-  "boersenkuerzel": "SPCX",
+  "boersenkuerzel": "",
   "quelle": "google_news",
   "titel": "SpaceX and Anthropic set IPO records ahead of Momentive filing - qz.com",
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbzl2Y2tBX183VThVbk5pemdaTWxuWEkxVUVrbFN5R2wtV3NFNkc4aTNYRTg0MktDRGFZZFYxel9DblVVdTI2VTBiM3NNMFFmOG9hZlE5VHY3UVB6aVlpS0hPSERZS0UxRXJBVDVJQjhjTWh2Rm5wVV9QeGlEcVpNTklTYkdkWTlsQzZwV2hR?oc=5",
   "veroeffentlicht": "Thu, 10 Dec 2026 19:34:49 GMT",
   "bewertet_am": "2026-12-11T11:52:05+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 75,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "9e95e88ddb8f082b",
