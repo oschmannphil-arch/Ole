@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-23T15:56:51+00:00",
- "ende": "2026-12-23T16:00:06+00:00",
+ "letzter_lauf": "2026-12-23T16:29:43+00:00",
+ "ende": "2026-12-23T16:32:25+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 18,
- "uebersprungen": 11,
- "verarbeitet": 0,
- "offen": 18,
- "neue_bewertungen": 0,
+ "neue_meldungen": 26,
+ "uebersprungen": 14,
+ "verarbeitet": 26,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 14,
+   "gemini-3.5-flash-lite": 12
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,14 +34,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "18 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
   "ohne_analyse": [
    "polar semiconductor"
   ],
-  "aelteste_analyse_stunden": 31.4,
+  "aelteste_analyse_stunden": 32.0,
   "analysen_veraltet": [
    "anax power",
    "aras",
@@ -105,7 +105,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 591,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -125,7 +125,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 13,
+   "anzahl": 14,
    "fehler": ""
   },
   {
@@ -143,7 +143,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 299,
+   "anzahl": 300,
    "fehler": ""
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 7,
+   "anzahl": 9,
    "fehler": ""
   },
   {

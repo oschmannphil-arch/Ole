@@ -23586,5 +23586,45 @@
   "veroeffentlicht": "2026-12-23T13:01:00+00:00",
   "bewertet_am": "2026-12-23T14:31:11+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e7d8513d57ab0cfd",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Ein Medienbericht spekuliert über die größten erwarteten Börsengänge des Jahres 2027 und thematisiert dabei einen möglichen Börsengang von OpenAI.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "OpenAI ist eines der führenden Unternehmen im Bereich künstlicher Intelligenz mit enormem Marktrückenwind. Die Meldung selbst ist jedoch nur ein spekulativer Ausblick auf mögliche IPOs im Jahr 2027 ohne offizielle Bestätigung oder konkrete Details.",
+  "risiken": "Hoher Kapitalbedarf für Rechenleistung, intensiver Wettbewerb durch Tech-Giganten und unklare regulatorische Rahmenbedingungen könnten einen Börsengang verzögern oder die Bewertung belasten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Biggest Expected IPOs of 2027: Is OpenAI Next in Line? - Admirals",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMUl6YjAzX1Z4N01Jem5tVktnLWRtV1lNTEhTWkRfTnpFbUhKeC1RU0wyT0trdUIzUTJ6dE1VWmxweEVlcnZDXzNhcTNOUloyWkdxZFF1dkI1cjAzalhxN05BeTNrN29GUFhMQmdoLTBLRDFFanQ3dlJmTGM3VmUyTlN3?oc=5",
+  "veroeffentlicht": "2026-12-23T14:06:35+00:00",
+  "bewertet_am": "2026-12-23T16:30:58+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
