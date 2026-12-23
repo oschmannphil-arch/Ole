@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-23T03:29:43+00:00",
+ "aktualisiert": "2026-12-23T04:29:40+00:00",
  "eintraege": [
   {
    "datum": "2026-12-30",
@@ -80,6 +80,16 @@
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
    "dokument": "2026-25733",
    "geschaetzt": false
+  },
+  {
+   "datum": "2027-03-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: Q1 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "eigenq",
+   "firma": "EigenQ",
+   "url": "",
+   "geschaetzt": true
   },
   {
    "datum": "2027-03-31",
@@ -170,16 +180,6 @@
    "quelle": "Meldungen",
    "firma_key": "deepseek",
    "firma": "DeepSeek",
-   "url": "",
-   "geschaetzt": true
-  },
-  {
-   "datum": "2027-12-31",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
-   "firma_key": "eigenq",
-   "firma": "EigenQ",
    "url": "",
    "geschaetzt": true
   },

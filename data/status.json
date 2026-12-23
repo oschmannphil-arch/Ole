@@ -1,21 +1,21 @@
 {
- "letzter_lauf": "2026-12-23T03:29:43+00:00",
- "ende": "2026-12-23T03:31:17+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 10,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-23T04:29:40+00:00",
+ "ende": "2026-12-23T04:30:52+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 19,
+ "uebersprungen": 33,
+ "verarbeitet": 19,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-22",
   "anfragen": {
    "gemini-4-hydrogen": 24,
-   "gemini-3.5-flash-lite": 33
+   "gemini-3.5-flash-lite": 34
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -30,12 +30,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 94,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "firmen_mit_analyse_pflicht": 95,
+  "ohne_analyse": [
+   "eigenq"
+  ],
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 4,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 3,
   "kuerzel": 52
  },
  "termine": {
@@ -93,7 +95,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 16,
+   "anzahl": 12,
    "fehler": ""
   },
   {
@@ -111,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 336,
+   "anzahl": 339,
    "fehler": ""
   },
   {
@@ -123,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 34,
    "fehler": ""
   },
   {
@@ -135,7 +137,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 8,
+   "anzahl": 9,
    "fehler": ""
   },
   {
