@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-23T21:28:28+00:00",
- "ende": "2026-12-23T21:29:36+00:00",
+ "letzter_lauf": "2026-12-23T21:31:09+00:00",
+ "ende": "2026-12-23T21:33:48+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 9,
+ "neue_meldungen": 16,
+ "uebersprungen": 5,
  "verarbeitet": 0,
- "offen": 13,
+ "offen": 16,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "16 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 96,
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
+  "abgerufen": 24,
   "kuerzel": 54
  },
  "termine": {
@@ -81,7 +81,7 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 281,
    "fehler": ""
   },
   {
