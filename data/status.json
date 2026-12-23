@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-23T09:29:42+00:00",
- "ende": "2026-12-23T09:31:40+00:00",
+ "letzter_lauf": "2026-12-23T10:29:51+00:00",
+ "ende": "2026-12-23T10:34:09+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 5,
- "verarbeitet": 0,
- "offen": 11,
- "neue_bewertungen": 0,
+ "neue_meldungen": 22,
+ "uebersprungen": 7,
+ "verarbeitet": 22,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 3,
-   "gemini-3.5-flash-lite": 3
+   "gemini-4-hydrogen": 5,
+   "gemini-3.5-flash-lite": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,12 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 95,
+  "firmen_mit_analyse_pflicht": 94,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 26.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,12 +59,12 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 16,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
   "abgerufen": 24,
   "kuerzel": 52
  },
@@ -115,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 318,
+   "anzahl": 313,
    "fehler": ""
   },
   {
@@ -127,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {

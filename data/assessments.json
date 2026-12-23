@@ -23093,5 +23093,128 @@
   "veroeffentlicht": "2026-12-21T10:39:25+00:00",
   "bewertet_am": "2026-12-23T08:31:02+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "94006034cddad81f",
+  "firma": "Kara",
+  "firma_key": "kara",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Startup Kara hat eine Seed-Finanzierungsrunde über 8,2 Millionen US-Dollar abgeschlossen, um KI-Chips mithilfe von Diamant-Technologie zu kühlen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die thermische Kühlung von Hochleistungs-KI-Chips ist einer der größten Engpässe in modernen Rechenzentren, weshalb der Markt stark wächst. Die Nutzung von Diamant als Wärmeleiter ist technologisch vielversprechend, befindet sich aber mit einer Seed-Runde noch in einem sehr frühen Stadium.",
+  "risiken": "Hohe Herstellungskosten bei Diamant-Substraten und Herausforderungen bei der Skalierung für die Massenproduktion. Zudem ist der Zeithorizont bis zu einem möglichen Börsengang noch sehr lang.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVDA",
+   "SMCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 8.2,
+  "quelle": "google_news",
+  "titel": "Kara Secures $8.2M Seed Round to Cool AI Chips With Diamond - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZExYQk5mcmRKY29PRWFTWU4weGQwczJKVUtkYlZvbWpyTURYMjJRTGcyeVl2bXE2RXo0Ym9lbmxjZFhrd0VzMElBMXBJN2FnRXk0TkFuekx5dEJyZVlaRnJjcDlfa3hJczBIMjZpVUtRSnU5V0JtWklnVDE0OGZoWnJrMENPU2NMRHV5QUJhTXJlUVh6N2loTmlNRWs?oc=5",
+  "veroeffentlicht": "2026-12-23T09:43:59+00:00",
+  "bewertet_am": "2026-12-23T10:31:14+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "38a4ead8dcf3f261",
+  "firma": "Dalpha",
+  "firma_key": "dalpha",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das südkoreanische KI-Unternehmen Dalpha hat 47 Milliarden Won für die Entwicklung eines sogenannten Human-Behavior World Models eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "World Models zur Simulation menschlichen Verhaltens sind ein aktuelles Forschungs- und Anwendungsfeld in der KI. Die Finanzierung von 47 Milliarden Won zeigt solides Investoreninteresse in Südkorea, allerdings liegen keine weiteren Details zu Umsatz oder Investoren vor.",
+  "risiken": "Starker Wettbewerb durch große internationale KI-Labore mit deutlich höheren Rechenkapazitäten. Die Kommerzialisierung von spezialisierten World Models ist noch nicht abschließend bewiesen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "PATH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Dalpha Raises 47 Billion Won for Human-Behavior World Model - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1AzbE5pbHlGbEtaZFV4VmItQ2RDd2dmUWVTbVNXZXdnS0RzWkwwU2l2QURYZVZXSzFTX1VscGZCaGNwTHQzR0pqZ1Z2WjlQWUZFWFNHVHZta1RpOVNId19QUG9UZTV0dEhzaDl3ZWFlbVZfcjVINU9seDE5dGJQeDJNWXdWZnlOM21EbEkyOEpsN0hYT1JRVlFLVm5zdFh6WFdkag?oc=5",
+  "veroeffentlicht": "2026-12-23T08:52:56+00:00",
+  "bewertet_am": "2026-12-23T10:31:14+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c643be8b47f6b367",
+  "firma": "Lucidean",
+  "firma_key": "lucidean",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Lucidean hat 44 Millionen US-Dollar Kapital aufgenommen, um Datenengpässe innerhalb von KI-Rechenzentren zu lösen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Überwindung von Daten- und Netzwerkengpässen ist entscheidend für die Skalierung großer KI-Cluster. Eine Finanzierungsrunde über 44 Millionen US-Dollar deutet auf eine fortgeschrittenere Entwicklungsphase hin, auch wenn konkrete technische Details in der Meldung fehlen.",
+  "risiken": "Intensive Konkurrenz durch etablierte Netzwerk- und Halbleiterkonzerne. Die Integration neuer Infrastrukturkomponenten in bestehende Rechenzentrumsarchitekturen erfordert lange Qualifizierungszyklen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ANET",
+   "COHR",
+   "ALAB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 44.0,
+  "quelle": "google_news",
+  "titel": "Lucidean Raises $44M to Break the Data Bottleneck Inside AI Data Centers - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVcyaTlTNXBQcFNGRzZ2cXhfbXRtYWhHRUtUS1owWHZMWmllRjBHS1oyUERuSVZaNGVLbDloZjhBWWpuMko4TXY3a084WkpmOER3RnFxWDJuMU1wQU5aN21oZ0YyMkYyQ3FyQ2MtemVWcElNRDF5N2g1Q1B5NnZkd2FmNEZnSElSTWhYZWZDTTR5OGVNdWw4Ri1fZkxmUGExQV9KVVdYcEZHcUV3aW95RQ?oc=5",
+  "veroeffentlicht": "2026-12-23T08:53:56+00:00",
+  "bewertet_am": "2026-12-23T10:31:14+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
