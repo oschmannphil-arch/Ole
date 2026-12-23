@@ -1190,114 +1190,6 @@
      "verkauf_usd": 0
     },
     "signal": "kauf"
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Smith Maria (EVP, Chief  Accounting Officer), 2.631 Aktien für 399.123 $",
-    "acc": "0001341439-26-000096",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000096/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Smith Maria",
-     "rolle": "EVP, Chief  Accounting Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 2631,
-     "verkauf_usd": 399123
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Sicilia Michael D. (Chief Executive Officer), 22.562 Aktien für 3,4 Mio. $",
-    "acc": "0001341439-26-000094",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000094/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Sicilia Michael D.",
-     "rolle": "Chief Executive Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 22562,
-     "verkauf_usd": 3420174
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Magouyrk Clayton M. (Chief Executive Officer) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000092",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000092/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Magouyrk Clayton M.",
-     "rolle": "Chief Executive Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Levey Stuart (EVP, Chief Legal Officer) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000090",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000090/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Levey Stuart",
-     "rolle": "EVP, Chief Legal Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Hura Mark (Pres., Global Field Operations) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000088",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000088/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Hura Mark",
-     "rolle": "Pres., Global Field Operations",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: HENLEY JEFFREY (Vice Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001341439-26-000086",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000086/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "HENLEY JEFFREY",
-     "rolle": "Vice Chairman, Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -5087,15 +4979,6 @@
     "acc": "0001493152-26-044154",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226044154/form8-k.htm",
     "dokument": "form8-k.htm"
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K)",
-    "acc": "0001493152-26-043802",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226043802/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
@@ -5255,15 +5138,6 @@
      "verkauf_usd": 38328
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Aktien ohne Registrierung verkauft, sonstiges Ereignis",
-    "acc": "0001213900-26-102458",
-    "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026102458/ea0306273-8k_ondas.htm",
-    "dokument": "ea0306273-8k_ondas.htm"
    }
   ]
  },
@@ -5523,7 +5397,7 @@
  },
  "jabil": {
   "cik": 898293,
-  "abgerufen_am": "2026-12-22T20:29:41+00:00",
+  "abgerufen_am": "2026-12-23T00:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -7258,24 +7132,6 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-23",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Teter Timothy S. (EVP, General Counsel and Sec), 30.460 Aktien für 6,8 Mio. $",
-    "acc": "0001696841-26-000014",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000014/xslF345X06/wk-form4_1790196985.xml",
-    "dokument": "xslF345X06/wk-form4_1790196985.xml",
-    "details": {
-     "insider": "Teter Timothy S.",
-     "rolle": "EVP, General Counsel and Sec",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 30460,
-     "verkauf_usd": 6786533
-    },
-    "signal": "verkauf"
    }
   ]
  },
@@ -11418,7 +11274,7 @@
  },
  "agility robotics": {
   "cik": 2074973,
-  "abgerufen_am": "2026-12-22T21:29:38+00:00",
+  "abgerufen_am": "2026-12-23T00:29:44+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -11761,6 +11617,180 @@
     "acc": "0001213900-26-107259",
     "url": "https://www.sec.gov/Archives/edgar/data/2074973/000121390026107259/ea0307842-8k425_church11.htm",
     "dokument": "ea0307842-8k425_church11.htm"
+   }
+  ]
+ },
+ "whitefiber": {
+  "cik": 2042022,
+  "abgerufen_am": "2026-12-23T00:29:44+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): neue Verbindlichkeit, Mitteilung an Investoren",
+    "acc": "0001213900-26-131969",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026131969/ea0316357-8k_whitefiber.htm",
+    "dokument": "ea0316357-8k_whitefiber.htm"
+   },
+   {
+    "datum": "2026-12-02",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Hauptversammlung",
+    "acc": "0001213900-26-126093",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026126093/ea0314198-8k_whitefiber.htm",
+    "dokument": "ea0314198-8k_whitefiber.htm"
+   },
+   {
+    "datum": "2026-11-13",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Sanfilippo Thomas (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-119667",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026119667/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Sanfilippo Thomas",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Krassakopoulos Billy (President, Data Centers) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-118218",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026118218/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Krassakopoulos Billy",
+     "rolle": "President, Data Centers",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001213900-26-117728",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117728/ea0310427-10q_whitefiber.htm",
+    "dokument": "ea0310427-10q_whitefiber.htm"
+   },
+   {
+    "datum": "2026-11-10",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, neue Verbindlichkeit",
+    "acc": "0001213900-26-117723",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026117723/ea0311622-8k_whitefiber.htm",
+    "dokument": "ea0311622-8k_whitefiber.htm"
+   },
+   {
+    "datum": "2026-11-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Sanfilippo Thomas (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-115645",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026115645/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Sanfilippo Thomas",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-03",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Kauf/Verkauf abgeschlossen, Mitteilung an Investoren",
+    "acc": "0001213900-26-115575",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026115575/ea0310639-8k_whitefiber.htm",
+    "dokument": "ea0310639-8k_whitefiber.htm"
+   },
+   {
+    "datum": "2026-10-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Sanfilippo Thomas (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-110436",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026110436/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Sanfilippo Thomas",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Tabar Samir (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-110434",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026110434/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Tabar Samir",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Zhu Justin (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001213900-26-110433",
+    "url": "https://www.sec.gov/Archives/edgar/data/2042022/000121390026110433/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Zhu Justin",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   }
+  ]
+ },
+ "lone star semiconductor": {
+  "cik": 2165329,
+  "abgerufen_am": "2026-12-23T00:29:44+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-22",
+    "form": "D",
+    "art": "kapital",
+    "titel": "Finanzierungsrunde gemeldet (Form D)",
+    "acc": "0002165329-26-000001",
+    "url": "https://www.sec.gov/Archives/edgar/data/2165329/000216532926000001/xslFormDX08/primary_doc.xml",
+    "dokument": "xslFormDX08/primary_doc.xml"
    }
   ]
  }

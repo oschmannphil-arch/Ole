@@ -42690,53 +42690,53 @@
   ]
  },
  "x energy": {
-  "aktueller_stand": "Sonstiges",
+  "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "XE",
   "urteil": "neutral",
-  "fazit": "X-Energy verzeichnet nach dem Großauftrag mit Amazon und Vistra einen kräftigen Kursanstieg, wird jedoch durch erhebliche Insider-Verkäufe und regulatorische sowie kapitalintensive Risiken gedämpft. Mangels ausreichender historischer Kursdaten und weiterer rein positiver Belege bleibt das Urteil neutral.",
-  "kursanalyse": "Die Aktie steht bei 9,94 $ mit einer Volatilität von 97,8 % und einem Volumen-Faktor von 3,7 beim jüngsten Ausreißer. Die Historie ist zu kurz für langfristige Renditeaussagen.",
-  "mustervergleich": "Mustervergleiche weisen einen 20-Tage-Median von 25,7 % (60 % positiv) und einen 60-Tage-Median von -16,6 % auf (5 Treffer, geringe Fallzahl, deutlich unter Grundrate im längerfristigen Verlauf).",
-  "nachrichtenlage": "Amazon und Vistra haben ein 960-MW-Projekt mit Xe-100-Reaktoren vereinbart, was die Aktie stark steigen ließ; gleichzeitig gab es signifikante Insider-Verkäufe des CEOs.",
+  "fazit": "Trotz des bedeutenden Gemeinschaftsprojekts mit Amazon und Vistra überwiegen die regulatorischen Risiken und Insiderverkäufe. Ein positives Urteil wird durch die kurze Kurshistorie und das ungelöste Genehmigungsverfahren verhindert.",
+  "kursanalyse": "X-energy zeigt mit einer Einmonatsrendite von 11.9% und einer Volatilität von 98.0% ein sehr dynamisches Kursgeschehen nach dem Börsengang am 2026-04-24. Der Kurs steht bei 9.84 USD, befindet sich aber aufgrund der zu kurzen Historie noch in einer Findungsphase.",
+  "mustervergleich": "Der Mustervergleich mit 5 Treffern zeigt einen Median von 25.7% nach 20 Handelstagen (Grundrate 0.3%) und -16.6% nach 60 Handelstagen (Grundrate 1.5%), bei einer geringen Fallzahl und hoher Streuung.",
+  "nachrichtenlage": "X-energy hat ein großes Gemeinschaftsprojekt für kleine modulare Reaktoren (SMR) mit Amazon und Vistra am Kernkraftwerk Beaver Valley angekündigt, was den Aktienkurs angetrieben hat. Gleichzeitig gab es am 2026-12-18 einen Insider-Verkauf von CEO Jeffrey Clay über 350.000 Aktien im Wert von 2,9 Mio. USD.",
   "chancen": [
-   "Großauftrag von Amazon und Vistra für SMR-Projekt in Pennsylvania",
-   "Hohe Nachfrage nach sauberer Energie für Rechenzentren",
-   "Fortschritte beim regulatorischen NRC-Verfahren"
+   "Großauftrag und Partnerschaft mit Amazon und Vistra für ein 960-MW-SMR-Projekt",
+   "Hoher Bedarf an sauberer Energie für Rechenzentren im KI-Sektor",
+   "Starke Kursreaktion und hohes Handelsvolumen nach Bekanntgabe des Deals"
   ],
   "risiken": [
-   "Massive Insider-Verkäufe des Chief Executive Officers",
-   "Sehr hohe Volatilität und kurze Börsenhistorie",
-   "Hoher Kapitalbedarf und lange Bauzeiten für Atomprojekte"
+   "Insider-Verkauf des CEOs (Jeffrey Clay) über 2,9 Mio. USD im Dezember 2026",
+   "Lange Genehmigungsverfahren und regulatorische Hürden bei Kernkraftprojekten",
+   "Sehr hohe Volatilität von 98.0% und zu kurze Handelshistorie"
   ],
   "beobachten": [
-   "Umsetzung des Amazon-Vistra-Deals",
-   "Weitere regulatorische Meilensteine bei der Reaktorlizenzierung",
-   "Verhalten der Insider bei den Aktienbeständen"
+   "Entscheidungen der Regulierungsbehörde (NRC) zum SMR-Projekt",
+   "Kommentarfristen und behördliche Fristen im Dezember 2026",
+   "Weitere Insider-Transaktionen und Quartalszahlen"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
-  "firma": "X-Energy",
-  "score_bei_analyse": 78,
-  "analysiert_am": "2026-12-22T19:30:58+00:00",
+  "firma": "X-energy",
+  "score_bei_analyse": 89,
+  "analysiert_am": "2026-12-23T00:31:22+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "XE",
    "kennzahlen": {
     "XE": {
-     "kurs": 9.94,
+     "kurs": 9.84,
      "stand": "2026-12-22",
-     "rendite_1m": 13.1,
-     "rendite_3m": -39.2,
-     "rendite_6m": -52.9,
+     "rendite_1m": 11.9,
+     "rendite_3m": -39.9,
+     "rendite_6m": -53.3,
      "rendite_1j": null,
      "rendite_ytd": null,
-     "volatilitaet": 97.8,
+     "volatilitaet": 98.0,
      "max_rueckgang_1j": -79.4,
-     "abstand_hoch_1j": -72.4,
+     "abstand_hoch_1j": -72.7,
      "trend": "zu kurze Historie",
-     "rsi14": 55.1,
+     "rsi14": 54.4,
      "erster_handelstag": "2026-04-24",
-     "volumen_faktor": 3.7,
+     "volumen_faktor": 1.5,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-12-21",
@@ -42745,55 +42745,55 @@
       }
      ]
     },
-    "OKLO": {
-     "kurs": 20.57,
+    "SMR": {
+     "kurs": 2.73,
      "stand": "2026-12-22",
-     "rendite_1m": 3.6,
-     "rendite_3m": -49.2,
-     "rendite_6m": -64.0,
-     "rendite_1j": -75.4,
-     "rendite_ytd": -71.3,
-     "volatilitaet": 93.7,
-     "max_rueckgang_1j": -82.8,
-     "abstand_hoch_1j": -80.5,
+     "rendite_1m": -18.7,
+     "rendite_3m": -69.3,
+     "rendite_6m": -74.9,
+     "rendite_1j": -83.4,
+     "rendite_ytd": -80.7,
+     "volatilitaet": 92.6,
+     "max_rueckgang_1j": -87.2,
+     "abstand_hoch_1j": -86.8,
      "trend": "Abwärtstrend",
-     "rsi14": 47.3,
-     "erster_handelstag": "2021-07-08",
-     "volumen_faktor": 1.9,
+     "rsi14": 33.5,
+     "erster_handelstag": "2022-03-01",
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": []
     },
-    "SMR": {
-     "kurs": 2.83,
+    "OKLO": {
+     "kurs": 20.39,
      "stand": "2026-12-22",
-     "rendite_1m": -15.9,
-     "rendite_3m": -68.2,
-     "rendite_6m": -74.0,
-     "rendite_1j": -82.8,
-     "rendite_ytd": -80.1,
-     "volatilitaet": 91.6,
-     "max_rueckgang_1j": -87.2,
-     "abstand_hoch_1j": -86.3,
+     "rendite_1m": 2.7,
+     "rendite_3m": -49.6,
+     "rendite_6m": -64.3,
+     "rendite_1j": -75.6,
+     "rendite_ytd": -71.6,
+     "volatilitaet": 93.9,
+     "max_rueckgang_1j": -82.8,
+     "abstand_hoch_1j": -80.6,
      "trend": "Abwärtstrend",
-     "rsi14": 34.8,
-     "erster_handelstag": "2022-03-01",
-     "volumen_faktor": 1.6,
+     "rsi14": 46.7,
+     "erster_handelstag": "2021-07-08",
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": []
     },
     "CEG": {
-     "kurs": 278.33,
+     "kurs": 279.81,
      "stand": "2026-12-22",
-     "rendite_1m": 17.2,
-     "rendite_3m": 5.8,
-     "rendite_6m": 3.3,
-     "rendite_1j": -21.7,
-     "rendite_ytd": -20.7,
+     "rendite_1m": 17.9,
+     "rendite_3m": 6.4,
+     "rendite_6m": 3.9,
+     "rendite_1j": -21.3,
+     "rendite_ytd": -20.3,
      "volatilitaet": 60.9,
      "max_rueckgang_1j": -37.9,
-     "abstand_hoch_1j": -23.6,
+     "abstand_hoch_1j": -23.1,
      "trend": "seitwärts/gemischt",
-     "rsi14": 61.4,
+     "rsi14": 62.2,
      "erster_handelstag": "2022-01-19",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 0.8,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-10-06",
@@ -42803,18 +42803,18 @@
      ]
     },
     "CCJ": {
-     "kurs": 67.35,
+     "kurs": 66.69,
      "stand": "2026-12-22",
-     "rendite_1m": 16.4,
-     "rendite_3m": -28.6,
-     "rendite_6m": -38.0,
-     "rendite_1j": -26.4,
-     "rendite_ytd": -26.2,
+     "rendite_1m": 15.3,
+     "rendite_3m": -29.3,
+     "rendite_6m": -38.6,
+     "rendite_1j": -27.1,
+     "rendite_ytd": -26.9,
      "volatilitaet": 50.1,
      "max_rueckgang_1j": -56.7,
-     "abstand_hoch_1j": -49.6,
+     "abstand_hoch_1j": -50.1,
      "trend": "Abwärtstrend",
-     "rsi14": 50.9,
+     "rsi14": 49.1,
      "erster_handelstag": "1996-03-14",
      "volumen_faktor": 0.6,
      "volumen_ausreisser_90t": [
@@ -42831,20 +42831,20 @@
      ]
     },
     "QQQ": {
-     "kurs": 667.75,
+     "kurs": 669.19,
      "stand": "2026-12-22",
-     "rendite_1m": 9.9,
-     "rendite_3m": -10.5,
-     "rendite_6m": -6.2,
-     "rendite_1j": 8.4,
-     "rendite_ytd": 9.3,
-     "volatilitaet": 34.3,
+     "rendite_1m": 10.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -6.0,
+     "rendite_1j": 8.6,
+     "rendite_ytd": 9.5,
+     "volatilitaet": 34.2,
      "max_rueckgang_1j": -19.9,
-     "abstand_hoch_1j": -11.9,
+     "abstand_hoch_1j": -11.8,
      "trend": "Abwärtstrend",
-     "rsi14": 52.9,
+     "rsi14": 53.4,
      "erster_handelstag": "1999-03-10",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 0.8,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-05",
@@ -43038,275 +43038,8 @@
      ],
      [
       "2026-12-25",
-      34.0,
-      9.94
-     ]
-    ],
-    "OKLO": [
-     [
-      "2025-12-26",
-      100.0,
-      76.92
-     ],
-     [
-      "2026-01-02",
-      101.1,
-      77.8
-     ],
-     [
-      "2026-01-09",
-      136.9,
-      105.31
-     ],
-     [
-      "2026-01-16",
-      123.4,
-      94.95
-     ],
-     [
-      "2026-01-23",
-      113.9,
-      87.63
-     ],
-     [
-      "2026-01-30",
-      103.5,
-      79.62
-     ],
-     [
-      "2026-02-06",
-      92.4,
-      71.1
-     ],
-     [
-      "2026-02-13",
-      85.4,
-      65.69
-     ],
-     [
-      "2026-02-20",
-      83.0,
-      63.83
-     ],
-     [
-      "2026-02-27",
-      81.8,
-      62.95
-     ],
-     [
-      "2026-03-06",
-      75.7,
-      58.25
-     ],
-     [
-      "2026-03-13",
-      75.9,
-      58.37
-     ],
-     [
-      "2026-03-20",
-      70.2,
-      53.97
-     ],
-     [
-      "2026-03-27",
-      65.3,
-      50.23
-     ],
-     [
-      "2026-04-03",
-      62.6,
-      48.13
-     ],
-     [
-      "2026-04-10",
-      65.3,
-      50.25
-     ],
-     [
-      "2026-04-17",
-      86.9,
-      66.81
-     ],
-     [
-      "2026-04-24",
-      92.3,
-      71.0
-     ],
-     [
-      "2026-05-01",
-      91.5,
-      70.4
-     ],
-     [
-      "2026-05-08",
-      94.3,
-      72.51
-     ],
-     [
-      "2026-05-15",
-      80.9,
-      62.25
-     ],
-     [
-      "2026-05-22",
-      85.6,
-      65.88
-     ],
-     [
-      "2026-05-29",
-      86.9,
-      66.88
-     ],
-     [
-      "2026-06-05",
-      75.5,
-      58.09
-     ],
-     [
-      "2026-06-12",
-      74.7,
-      57.49
-     ],
-     [
-      "2026-06-19",
-      79.5,
-      61.17
-     ],
-     [
-      "2026-06-26",
-      65.0,
-      50.0
-     ],
-     [
-      "2026-07-03",
-      68.1,
-      52.36
-     ],
-     [
-      "2026-07-10",
-      63.5,
-      48.85
-     ],
-     [
-      "2026-07-17",
-      53.4,
-      41.11
-     ],
-     [
-      "2026-07-24",
-      52.3,
-      40.25
-     ],
-     [
-      "2026-07-31",
-      50.5,
-      38.83
-     ],
-     [
-      "2026-08-07",
-      62.9,
-      48.42
-     ],
-     [
-      "2026-08-14",
-      57.7,
-      44.38
-     ],
-     [
-      "2026-08-21",
-      54.7,
-      42.09
-     ],
-     [
-      "2026-08-28",
-      52.2,
-      40.14
-     ],
-     [
-      "2026-09-04",
-      53.7,
-      41.27
-     ],
-     [
-      "2026-09-11",
-      47.1,
-      36.22
-     ],
-     [
-      "2026-09-18",
-      49.4,
-      38.0
-     ],
-     [
-      "2026-09-25",
-      49.5,
-      38.04
-     ],
-     [
-      "2026-10-02",
-      46.6,
-      35.87
-     ],
-     [
-      "2026-10-09",
-      45.1,
-      34.7
-     ],
-     [
-      "2026-10-16",
-      36.4,
-      27.97
-     ],
-     [
-      "2026-10-23",
-      34.3,
-      26.35
-     ],
-     [
-      "2026-10-30",
-      32.8,
-      25.25
-     ],
-     [
-      "2026-11-06",
-      30.6,
-      23.55
-     ],
-     [
-      "2026-11-13",
-      31.1,
-      23.92
-     ],
-     [
-      "2026-11-20",
-      25.8,
-      19.85
-     ],
-     [
-      "2026-11-27",
-      27.1,
-      20.85
-     ],
-     [
-      "2026-12-04",
-      25.7,
-      19.76
-     ],
-     [
-      "2026-12-11",
-      23.6,
-      18.13
-     ],
-     [
-      "2026-12-18",
-      28.5,
-      21.89
-     ],
-     [
-      "2026-12-25",
-      26.7,
-      20.565
+      33.7,
+      9.84
      ]
     ],
     "SMR": [
@@ -43572,8 +43305,275 @@
      ],
      [
       "2026-12-25",
-      19.0,
-      2.825
+      18.4,
+      2.73
+     ]
+    ],
+    "OKLO": [
+     [
+      "2025-12-26",
+      100.0,
+      76.92
+     ],
+     [
+      "2026-01-02",
+      101.1,
+      77.8
+     ],
+     [
+      "2026-01-09",
+      136.9,
+      105.31
+     ],
+     [
+      "2026-01-16",
+      123.4,
+      94.95
+     ],
+     [
+      "2026-01-23",
+      113.9,
+      87.63
+     ],
+     [
+      "2026-01-30",
+      103.5,
+      79.62
+     ],
+     [
+      "2026-02-06",
+      92.4,
+      71.1
+     ],
+     [
+      "2026-02-13",
+      85.4,
+      65.69
+     ],
+     [
+      "2026-02-20",
+      83.0,
+      63.83
+     ],
+     [
+      "2026-02-27",
+      81.8,
+      62.95
+     ],
+     [
+      "2026-03-06",
+      75.7,
+      58.25
+     ],
+     [
+      "2026-03-13",
+      75.9,
+      58.37
+     ],
+     [
+      "2026-03-20",
+      70.2,
+      53.97
+     ],
+     [
+      "2026-03-27",
+      65.3,
+      50.23
+     ],
+     [
+      "2026-04-03",
+      62.6,
+      48.13
+     ],
+     [
+      "2026-04-10",
+      65.3,
+      50.25
+     ],
+     [
+      "2026-04-17",
+      86.9,
+      66.81
+     ],
+     [
+      "2026-04-24",
+      92.3,
+      71.0
+     ],
+     [
+      "2026-05-01",
+      91.5,
+      70.4
+     ],
+     [
+      "2026-05-08",
+      94.3,
+      72.51
+     ],
+     [
+      "2026-05-15",
+      80.9,
+      62.25
+     ],
+     [
+      "2026-05-22",
+      85.6,
+      65.88
+     ],
+     [
+      "2026-05-29",
+      86.9,
+      66.88
+     ],
+     [
+      "2026-06-05",
+      75.5,
+      58.09
+     ],
+     [
+      "2026-06-12",
+      74.7,
+      57.49
+     ],
+     [
+      "2026-06-19",
+      79.5,
+      61.17
+     ],
+     [
+      "2026-06-26",
+      65.0,
+      50.0
+     ],
+     [
+      "2026-07-03",
+      68.1,
+      52.36
+     ],
+     [
+      "2026-07-10",
+      63.5,
+      48.85
+     ],
+     [
+      "2026-07-17",
+      53.4,
+      41.11
+     ],
+     [
+      "2026-07-24",
+      52.3,
+      40.25
+     ],
+     [
+      "2026-07-31",
+      50.5,
+      38.83
+     ],
+     [
+      "2026-08-07",
+      62.9,
+      48.42
+     ],
+     [
+      "2026-08-14",
+      57.7,
+      44.38
+     ],
+     [
+      "2026-08-21",
+      54.7,
+      42.09
+     ],
+     [
+      "2026-08-28",
+      52.2,
+      40.14
+     ],
+     [
+      "2026-09-04",
+      53.7,
+      41.27
+     ],
+     [
+      "2026-09-11",
+      47.1,
+      36.22
+     ],
+     [
+      "2026-09-18",
+      49.4,
+      38.0
+     ],
+     [
+      "2026-09-25",
+      49.5,
+      38.04
+     ],
+     [
+      "2026-10-02",
+      46.6,
+      35.87
+     ],
+     [
+      "2026-10-09",
+      45.1,
+      34.7
+     ],
+     [
+      "2026-10-16",
+      36.4,
+      27.97
+     ],
+     [
+      "2026-10-23",
+      34.3,
+      26.35
+     ],
+     [
+      "2026-10-30",
+      32.8,
+      25.25
+     ],
+     [
+      "2026-11-06",
+      30.6,
+      23.55
+     ],
+     [
+      "2026-11-13",
+      31.1,
+      23.92
+     ],
+     [
+      "2026-11-20",
+      25.8,
+      19.85
+     ],
+     [
+      "2026-11-27",
+      27.1,
+      20.85
+     ],
+     [
+      "2026-12-04",
+      25.7,
+      19.76
+     ],
+     [
+      "2026-12-11",
+      23.6,
+      18.13
+     ],
+     [
+      "2026-12-18",
+      28.5,
+      21.89
+     ],
+     [
+      "2026-12-25",
+      26.5,
+      20.39
      ]
     ],
     "CEG": [
@@ -43630,7 +43630,7 @@
      [
       "2026-03-06",
       88.5,
-      317.1664
+      317.1663
      ],
      [
       "2026-03-13",
@@ -43655,7 +43655,7 @@
      [
       "2026-04-10",
       79.6,
-      285.1812
+      285.1813
      ],
      [
       "2026-04-17",
@@ -43839,8 +43839,8 @@
      ],
      [
       "2026-12-25",
-      77.7,
-      278.33
+      78.1,
+      279.81
      ]
     ],
     "CCJ": [
@@ -44106,8 +44106,8 @@
      ],
      [
       "2026-12-25",
-      72.7,
-      67.35
+      72.0,
+      66.69
      ]
     ],
     "QQQ": [
@@ -44174,7 +44174,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -44373,21 +44373,12 @@
      ],
      [
       "2026-12-25",
-      107.6,
-      667.75
+      107.8,
+      669.19
      ]
     ]
    },
    "nach_boersengang": {
-    "OKLO": {
-     "erster_handelstag": "2021-07-08",
-     "erster_kurs": 9.98,
-     "rendite_1m": -0.9,
-     "rendite_3m": -1.7,
-     "rendite_6m": -1.0,
-     "rendite_12m": -2.9,
-     "rendite_bis_heute": 106.1
-    },
     "SMR": {
      "erster_handelstag": "2022-03-01",
      "erster_kurs": 10.06,
@@ -44395,7 +44386,16 @@
      "rendite_3m": -2.7,
      "rendite_6m": 31.8,
      "rendite_12m": 1.8,
-     "rendite_bis_heute": -71.9
+     "rendite_bis_heute": -72.9
+    },
+    "OKLO": {
+     "erster_handelstag": "2021-07-08",
+     "erster_kurs": 9.98,
+     "rendite_1m": -0.9,
+     "rendite_3m": -1.7,
+     "rendite_6m": -1.0,
+     "rendite_12m": -2.9,
+     "rendite_bis_heute": 104.3
     },
     "CEG": {
      "erster_handelstag": "2022-01-19",
@@ -44404,7 +44404,7 @@
      "rendite_3m": 56.2,
      "rendite_6m": 29.5,
      "rendite_12m": 94.2,
-     "rendite_bis_heute": 589.5
+     "rendite_bis_heute": 593.1
     }
    },
    "muster": {
@@ -44461,26 +44461,26 @@
     "grundrate_positiv_60t": 54
    },
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
    {
     "titel": "X-energy to explore siting Xe-100 plants in Pennsylvania, western U.S. - American Nuclear Society -- ANS",
     "quelle": "American Nuclear Society -- ANS",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnlMWGlpdXFUSEQ2dXd1UUc0dE5DYkJtQXFOLUI2WURZel9UajNxX2c4TFdyOVZXaEVSaGlFZ2xlQ2s1bklhNUtCbEI5RnJnZmlCYjUzWU5XdlJjM3lUQ0Y3dmlKOGRrN0pCb056UEZqMHdFOXIyQ09yZWlCNlFsMklyVlpXUnJaQlZma3JORlpzWS1Qb1lXSFZZYVdQX081UXVYREZlQQ?oc=5"
-   },
-   {
-    "titel": "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbC1lRGRYY3BVQy1CVWVDNFZuYnZZdGpKYnd5cWtpSGVrdHUyS3gxNkRQN1RsZzNfSy1sblRzMlZIaF9Namx2ZGZtU3c3d0lxOG43WG4xUzc5TVd0NDNUX3ZUTFdqWVlVX1hHUVBZbGt4dGdHb053VTBlMW1ZWG12NHpWTWZzS2ptMURFMkctODZOWmJi?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnQ5YW5RdzN6MW1WNlRUamxfSUtfZWl2TVh2S2pGdXpfY2FrRFpWV2d0UDBQZVlESUFKdi0wTUp3blM2RE96Z1lWQ0s3N2Foa2F0dHFIMVptZC13eVBBRlBVOTdscWNQMzhjR0pVN2tyd0FFZHNMSFptbGZRbzFoVkR4V0M1aU11UldqTnZtdGhETmJUUGd1RWNKS1JRRUJ5MXVWQ1dn?oc=5"
    },
    {
     "titel": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project - POWER Magazine",
     "quelle": "POWER Magazine",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGxKcUV3WTlLOE4yQnRUM2lzNmZUeTdXSm9Ud2haNW53VlY0VG5JSzY4V0J3eWI5LVpkU01OcVR6ZUZPZTlQT2tHb3FLWUllS1d5Vmdja0c2TEpad1JJb2hLUklTTGJ3UW1VTjAtbVdHY1pDRUN2Z1JNclgwWFRQZmprWmc0OTZDVjREa29vck5acklVVHFlR29mSkVGbnc3eGppbENodzU?oc=5"
+   },
+   {
+    "titel": "X-Energy (XE) Powers Higher After Landing New Major Nuclear Deal - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbC1lRGRYY3BVQy1CVWVDNFZuYnZZdGpKYnd5cWtpSGVrdHUyS3gxNkRQN1RsZzNfSy1sblRzMlZIaF9Namx2ZGZtU3c3d0lxOG43WG4xUzc5TVd0NDNUX3ZUTFdqWVlVX1hHUVBZbGt4dGdHb053VTBlMW1ZWG12NHpWTWZzS2ptMURFMkctODZOWmJi?oc=5"
    },
    {
     "titel": "What Moved X-Energy Stock Higher? - Yahoo Finance",
@@ -44501,10 +44501,10 @@
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGRqV2RRV0E2SjlVRWR6MTl4TDIzR1RlX1NoNUNSWWY3TXhyNE5uTHFZWTZXZUQwSmRrM2FFS21mS2dKQjFGRzZIWDYtOGZieDlnN2JSWjFnWUtVT29mM1dvLWdTM01MQ1dtQjFzZDdxWkl5czNVVzBuOHhxelItdWdqdFgxMTlaOEVlVE5CMkJES3BVWFRkYlg5UG9Zck9kVm5zOEtB?oc=5"
    },
    {
-    "titel": "The One Number X-Energy Stock Investors Should Watch - Trefis",
-    "quelle": "Trefis",
+    "titel": "Amazon inks agreements to support new nuclear development at Pennsylvania facility - ESG Dive",
+    "quelle": "ESG Dive",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQckQ4Y1Jxb3BwSUdHSnlDaEo2VGh2TV9UZHB5TnpLN3dlOVQ1U1VLV0pyREFTMkVPMDlWaS1wbzBJX1VuZS1YV1V3cWQzQ2Z6c1g5ekxaTExrSEFXcG9UVTl6YzN3UFJ4TFhrUG94eVBnZGZhdUxJWDdoaWR0QlhqNzVaN0g1ZUxJQ3dSQllsRTNtY212UUlRbHJXOTl3SWlTX3piVFdSMEFmb2k4a2Y0bw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXlrSGUzdDRCUmJkQ3BHMVkwOWhyU1hwc2RDNlNibUNiZUUycjdZYXBJai1VY3BvcjdzNzhwYzJvelNERGtobWhiYklISVN5eS12bjFpeUx4aWFDR3B2U2xfaUhQbnVHSUc3NUotTGlmc0NMYW02dVBURFp0RThnNkZNZmhvMnk4UVBZakZrbkhvVTU4MGRrdkotdGNGMU1OVDBXZTFXSDRPQUJRdnFuQXRiZEg?oc=5"
    },
    {
     "titel": "X-Energy CEO J. Clay Sell: Amazon and Vistra deal advances nuclear expansion - CNBC",
@@ -44519,10 +44519,10 @@
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcnQ3RFNJQW4tc2RWNS1VNG5UX0hmWVMyM2ZRN1hrdHBYd1BTN3h5dlZoejlrTXcwVmNpaGQ5S1pJM2llRkhLNjBEMlBtNzJyMUtBaXBYRG1TdU9mWWZLcGlocTFYVVI0a2FhNVdjQ0NlRnBtZ2UxeHBFMVVDY3FfQ1lLQkhsdmw2dVNDT2QzUlFLTThJVUMwYnVxRnJBM1JSX0J5ZTNpMFVuTzNRdWZhNTJRLWpnb01KZnc?oc=5"
    },
    {
-    "titel": "Amazon inks agreements to support new nuclear development at Pennsylvania facility - ESG Dive",
-    "quelle": "ESG Dive",
+    "titel": "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley - Yahoo Finance",
+    "quelle": "Yahoo Finance",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRXlrSGUzdDRCUmJkQ3BHMVkwOWhyU1hwc2RDNlNibUNiZUUycjdZYXBJai1VY3BvcjdzNzhwYzJvelNERGtobWhiYklISVN5eS12bjFpeUx4aWFDR3B2U2xfaUhQbnVHSUc3NUotTGlmc0NMYW02dVBURFp0RThnNkZNZmhvMnk4UVBZakZrbkhvVTU4MGRrdkotdGNGMU1OVDBXZTFXSDRPQUJRdnFuQXRiZEg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUW5DaWVhM3hqS181ZVVPRHMxaTBBMTczRkR3MDZoTWdXSzNfS1JHMDU1QzNEWEZfN3dWdU42UzhsZnVKY1l5YnVHTlNoSjN2aXhBMHF4aXItMllxOUR1R2tKclJkd1ZOcmgwS0hwbS0wRmNxWlBVSUF3WEpYd0tSTS16aGg?oc=5"
    }
   ]
  },
@@ -197955,5 +197955,4048 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JT0xxWkxzZlpvNC1hbENuN0paRGExcm1SNWQ3bWhHMXUyMDNPTExXbnZjcmduQ290ZGdKYjBqdjZoT0NuQVZqbnZ2ZUN4WDk3RldoeDJ2eENtampReldBbmZn?oc=5"
    }
   ]
+ },
+ "whitefiber": {
+  "aktueller_stand": "Finanzierungsrunde",
+  "boersenkuerzel": "WYFI",
+  "urteil": "neutral",
+  "fazit": "Hohe Volatilität und schlechte historische Renditen überwiegen trotz der frischen Finanzierung. Die Aktie leidet unter einem generellen Sektorrücksetzer, während die gesicherte Finanzierung allein nicht für ein positives Urteil ausreicht.",
+  "kursanalyse": "WhiteFiber (WYFI) verzeichnete in den letzten 6 Monaten einen starken Kursrückgang von -80.2% und liegt 80.2% unter dem 52-Wochen-Hoch. Die Einmonatsrendite zeigt mit 39.8% eine deutliche Erholung, jedoch bleibt die Volatilität mit 134.3 extrem hoch bei einem Abwärtstrend.",
+  "mustervergleich": "Der Mustervergleich mit 5 ähnlichen historischen Mustern zeigt einen Median nach 20 Handelstagen von 12.9% (gegenüber einer Grundrate von 2.2%) und nach 60 Handelstagen von 9.0% (gegenüber 4.5%). Allerdings ist die Fallzahl gering und bietet keine absolute Garantie.",
+  "nachrichtenlage": "WhiteFiber hat eine Finanzierung über ein initiales Term Loan von 200 Millionen US-Dollar von Stonepeak Credit für das Rechenzentrum NC-1 erhalten. Gleichzeitig sorgte ein Sektorrücksetzer für einen Kursrückgang von 11% am selben Tag.",
+  "chancen": [
+   "Sicherung von 200 Millionen US-Dollar Fristdarlehen für das NC-1 Rechenzentrum",
+   "Direkte Profiteurin der steigenden Nachfrage nach KI-Infrastruktur",
+   "Historische Muster zeigen tendenziell positive Renditen nach 20 und 60 Tagen"
+  ],
+  "risiken": [
+   "Sehr hohe Volatilität von 134.3 und anhaltender Abwärtstrend",
+   "Hohe Kapitalintensität und Verschuldung beim Bau von Rechenzentren",
+   "Starke Abhängigkeit von wenigen Großkunden"
+  ],
+  "beobachten": [
+   "Veröffentlichung der Quartalszahlen am 2027-03-25",
+   "Entwicklung des Handelsvolumens und Erholung aus dem Abwärtstrend",
+   "Fortschritte beim Bau des NC-1 Rechenzentrums"
+  ],
+  "faktencheck": "",
+  "web_quellen": [],
+  "websuche_fehler": "Websuche ausgeschaltet",
+  "firma": "WhiteFiber",
+  "score_bei_analyse": 74,
+  "analysiert_am": "2026-12-23T00:31:22+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "markt": {
+   "eigener_ticker": "WYFI",
+   "kennzahlen": {
+    "WYFI": {
+     "kurs": 8.88,
+     "stand": "2026-12-22",
+     "rendite_1m": 39.8,
+     "rendite_3m": -56.1,
+     "rendite_6m": -80.2,
+     "rendite_1j": -51.5,
+     "rendite_ytd": -43.8,
+     "volatilitaet": 134.3,
+     "max_rueckgang_1j": -85.8,
+     "abstand_hoch_1j": -80.2,
+     "trend": "Abwärtstrend",
+     "rsi14": 46.7,
+     "erster_handelstag": "2025-08-07",
+     "volumen_faktor": 0.7,
+     "volumen_ausreisser_90t": []
+    },
+    "EQIX": {
+     "kurs": 1054.42,
+     "stand": "2026-12-22",
+     "rendite_1m": 8.9,
+     "rendite_3m": 0.0,
+     "rendite_6m": -4.6,
+     "rendite_1j": 41.9,
+     "rendite_ytd": 40.4,
+     "volatilitaet": 32.5,
+     "max_rueckgang_1j": -14.2,
+     "abstand_hoch_1j": -4.6,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 60.0,
+     "erster_handelstag": "2000-08-11",
+     "volumen_faktor": 0.7,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-30",
+       "faktor": 4.2,
+       "veraenderung": -0.2
+      }
+     ]
+    },
+    "DLR": {
+     "kurs": 171.11,
+     "stand": "2026-12-22",
+     "rendite_1m": 6.1,
+     "rendite_3m": -7.1,
+     "rendite_6m": -11.0,
+     "rendite_1j": 14.6,
+     "rendite_ytd": 13.7,
+     "volatilitaet": 34.5,
+     "max_rueckgang_1j": -20.0,
+     "abstand_hoch_1j": -14.3,
+     "trend": "Abwärtstrend",
+     "rsi14": 52.6,
+     "erster_handelstag": "2004-10-29",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-04",
+       "faktor": 3.4,
+       "veraenderung": 2.6
+      },
+      {
+       "datum": "2026-11-30",
+       "faktor": 4.9,
+       "veraenderung": -1.8
+      }
+     ]
+    },
+    "COR": {
+     "kurs": 359.46,
+     "stand": "2026-12-22",
+     "rendite_1m": 6.0,
+     "rendite_3m": 14.5,
+     "rendite_6m": 28.4,
+     "rendite_1j": 6.5,
+     "rendite_ytd": 7.3,
+     "volatilitaet": 25.3,
+     "max_rueckgang_1j": -32.2,
+     "abstand_hoch_1j": -2.9,
+     "trend": "Aufwärtstrend",
+     "rsi14": 58.0,
+     "erster_handelstag": "1995-04-04",
+     "volumen_faktor": 1.2,
+     "volumen_ausreisser_90t": []
+    },
+    "NVDA": {
+     "kurs": 134.93,
+     "stand": "2026-12-22",
+     "rendite_1m": 7.7,
+     "rendite_3m": -41.0,
+     "rendite_6m": -32.4,
+     "rendite_1j": -26.3,
+     "rendite_ytd": -27.4,
+     "volatilitaet": 84.2,
+     "max_rueckgang_1j": -50.1,
+     "abstand_hoch_1j": -43.5,
+     "trend": "Abwärtstrend",
+     "rsi14": 42.6,
+     "erster_handelstag": "1999-01-22",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-18",
+       "faktor": 3.4,
+       "veraenderung": -2.9
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 5.5,
+       "veraenderung": -14.0
+      },
+      {
+       "datum": "2026-11-23",
+       "faktor": 6.6,
+       "veraenderung": 31.5
+      },
+      {
+       "datum": "2026-11-24",
+       "faktor": 3.3,
+       "veraenderung": -5.9
+      },
+      {
+       "datum": "2026-11-25",
+       "faktor": 3.1,
+       "veraenderung": -3.9
+      }
+     ]
+    },
+    "PLTR": {
+     "kurs": 205.75,
+     "stand": "2026-12-22",
+     "rendite_1m": 43.4,
+     "rendite_3m": 11.2,
+     "rendite_6m": 76.3,
+     "rendite_1j": 6.1,
+     "rendite_ytd": 15.8,
+     "volatilitaet": 57.1,
+     "max_rueckgang_1j": -44.8,
+     "abstand_hoch_1j": -1.6,
+     "trend": "Aufwärtstrend",
+     "rsi14": 67.5,
+     "erster_handelstag": "2020-09-30",
+     "volumen_faktor": 0.9,
+     "volumen_ausreisser_90t": []
+    },
+    "QQQ": {
+     "kurs": 669.19,
+     "stand": "2026-12-22",
+     "rendite_1m": 10.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -6.0,
+     "rendite_1j": 8.6,
+     "rendite_ytd": 9.5,
+     "volatilitaet": 34.2,
+     "max_rueckgang_1j": -19.9,
+     "abstand_hoch_1j": -11.8,
+     "trend": "Abwärtstrend",
+     "rsi14": 53.4,
+     "erster_handelstag": "1999-03-10",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.0,
+       "veraenderung": -6.5
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.6,
+       "veraenderung": -5.7
+      }
+     ]
+    }
+   },
+   "verlauf": {
+    "WYFI": [
+     [
+      "2025-12-26",
+      100.0,
+      16.57
+     ],
+     [
+      "2026-01-02",
+      101.6,
+      16.83
+     ],
+     [
+      "2026-01-09",
+      106.9,
+      17.72
+     ],
+     [
+      "2026-01-16",
+      117.5,
+      19.47
+     ],
+     [
+      "2026-01-23",
+      121.4,
+      20.11
+     ],
+     [
+      "2026-01-30",
+      117.7,
+      19.51
+     ],
+     [
+      "2026-02-06",
+      112.0,
+      18.565
+     ],
+     [
+      "2026-02-13",
+      117.2,
+      19.42
+     ],
+     [
+      "2026-02-20",
+      101.9,
+      16.89
+     ],
+     [
+      "2026-02-27",
+      101.7,
+      16.85
+     ],
+     [
+      "2026-03-06",
+      93.5,
+      15.5
+     ],
+     [
+      "2026-03-13",
+      95.1,
+      15.75
+     ],
+     [
+      "2026-03-20",
+      83.6,
+      13.85
+     ],
+     [
+      "2026-03-27",
+      65.1,
+      10.78
+     ],
+     [
+      "2026-04-03",
+      70.1,
+      11.62
+     ],
+     [
+      "2026-04-10",
+      87.5,
+      14.5
+     ],
+     [
+      "2026-04-17",
+      99.0,
+      16.41
+     ],
+     [
+      "2026-04-24",
+      99.9,
+      16.55
+     ],
+     [
+      "2026-05-01",
+      100.5,
+      16.65
+     ],
+     [
+      "2026-05-08",
+      128.2,
+      21.25
+     ],
+     [
+      "2026-05-15",
+      146.0,
+      24.2
+     ],
+     [
+      "2026-05-22",
+      182.2,
+      30.19
+     ],
+     [
+      "2026-05-29",
+      179.5,
+      29.74
+     ],
+     [
+      "2026-06-05",
+      140.4,
+      23.27
+     ],
+     [
+      "2026-06-12",
+      149.1,
+      24.7
+     ],
+     [
+      "2026-06-19",
+      232.3,
+      38.49
+     ],
+     [
+      "2026-06-26",
+      231.0,
+      38.27
+     ],
+     [
+      "2026-07-03",
+      189.7,
+      31.44
+     ],
+     [
+      "2026-07-10",
+      232.3,
+      38.5
+     ],
+     [
+      "2026-07-17",
+      151.8,
+      25.15
+     ],
+     [
+      "2026-07-24",
+      142.6,
+      23.63
+     ],
+     [
+      "2026-07-31",
+      143.0,
+      23.7
+     ],
+     [
+      "2026-08-07",
+      148.6,
+      24.63
+     ],
+     [
+      "2026-08-14",
+      178.2,
+      29.52
+     ],
+     [
+      "2026-08-21",
+      125.0,
+      20.72
+     ],
+     [
+      "2026-08-28",
+      107.1,
+      17.75
+     ],
+     [
+      "2026-09-04",
+      117.9,
+      19.54
+     ],
+     [
+      "2026-09-11",
+      115.5,
+      19.14
+     ],
+     [
+      "2026-09-18",
+      114.5,
+      18.97
+     ],
+     [
+      "2026-09-25",
+      118.4,
+      19.62
+     ],
+     [
+      "2026-10-02",
+      108.2,
+      17.93
+     ],
+     [
+      "2026-10-09",
+      94.7,
+      15.69
+     ],
+     [
+      "2026-10-16",
+      71.0,
+      11.76
+     ],
+     [
+      "2026-10-23",
+      60.2,
+      9.98
+     ],
+     [
+      "2026-10-30",
+      62.5,
+      10.36
+     ],
+     [
+      "2026-11-06",
+      53.6,
+      8.88
+     ],
+     [
+      "2026-11-13",
+      56.9,
+      9.43
+     ],
+     [
+      "2026-11-20",
+      38.3,
+      6.35
+     ],
+     [
+      "2026-11-27",
+      39.7,
+      6.58
+     ],
+     [
+      "2026-12-04",
+      60.5,
+      10.03
+     ],
+     [
+      "2026-12-11",
+      51.4,
+      8.51
+     ],
+     [
+      "2026-12-18",
+      65.4,
+      10.84
+     ],
+     [
+      "2026-12-25",
+      53.6,
+      8.88
+     ]
+    ],
+    "EQIX": [
+     [
+      "2025-12-26",
+      100.0,
+      748.0848
+     ],
+     [
+      "2026-01-02",
+      100.1,
+      748.8787
+     ],
+     [
+      "2026-01-09",
+      104.9,
+      784.3962
+     ],
+     [
+      "2026-01-16",
+      105.0,
+      785.7978
+     ],
+     [
+      "2026-01-23",
+      103.7,
+      775.4973
+     ],
+     [
+      "2026-01-30",
+      107.6,
+      804.566
+     ],
+     [
+      "2026-02-06",
+      111.1,
+      831.2141
+     ],
+     [
+      "2026-02-13",
+      125.3,
+      937.1298
+     ],
+     [
+      "2026-02-20",
+      121.6,
+      909.6095
+     ],
+     [
+      "2026-02-27",
+      128.3,
+      960.0438
+     ],
+     [
+      "2026-03-06",
+      123.5,
+      923.5246
+     ],
+     [
+      "2026-03-13",
+      127.8,
+      955.7474
+     ],
+     [
+      "2026-03-20",
+      126.3,
+      945.1641
+     ],
+     [
+      "2026-03-27",
+      126.9,
+      948.9481
+     ],
+     [
+      "2026-04-03",
+      131.8,
+      985.7728
+     ],
+     [
+      "2026-04-10",
+      135.7,
+      1015.2069
+     ],
+     [
+      "2026-04-17",
+      143.4,
+      1072.7351
+     ],
+     [
+      "2026-04-24",
+      146.1,
+      1092.5813
+     ],
+     [
+      "2026-05-01",
+      142.9,
+      1069.1975
+     ],
+     [
+      "2026-05-08",
+      141.2,
+      1056.4364
+     ],
+     [
+      "2026-05-15",
+      139.6,
+      1043.9808
+     ],
+     [
+      "2026-05-22",
+      142.9,
+      1069.2966
+     ],
+     [
+      "2026-05-29",
+      141.4,
+      1057.6608
+     ],
+     [
+      "2026-06-05",
+      143.1,
+      1070.4452
+     ],
+     [
+      "2026-06-12",
+      139.8,
+      1045.5892
+     ],
+     [
+      "2026-06-19",
+      144.6,
+      1081.576
+     ],
+     [
+      "2026-06-26",
+      144.5,
+      1080.6947
+     ],
+     [
+      "2026-07-03",
+      132.6,
+      992.2824
+     ],
+     [
+      "2026-07-10",
+      139.2,
+      1040.9943
+     ],
+     [
+      "2026-07-17",
+      135.0,
+      1010.0876
+     ],
+     [
+      "2026-07-24",
+      143.5,
+      1073.7032
+     ],
+     [
+      "2026-07-31",
+      134.9,
+      1009.3747
+     ],
+     [
+      "2026-08-07",
+      138.0,
+      1032.4878
+     ],
+     [
+      "2026-08-14",
+      145.9,
+      1091.3898
+     ],
+     [
+      "2026-08-21",
+      141.7,
+      1060.0776
+     ],
+     [
+      "2026-08-28",
+      138.9,
+      1039.2023
+     ],
+     [
+      "2026-09-04",
+      137.8,
+      1030.8142
+     ],
+     [
+      "2026-09-11",
+      138.0,
+      1032.5455
+     ],
+     [
+      "2026-09-18",
+      135.8,
+      1016.2473
+     ],
+     [
+      "2026-09-25",
+      134.1,
+      1003.0534
+     ],
+     [
+      "2026-10-02",
+      136.4,
+      1020.6053
+     ],
+     [
+      "2026-10-09",
+      136.5,
+      1020.9438
+     ],
+     [
+      "2026-10-16",
+      131.1,
+      981.0635
+     ],
+     [
+      "2026-10-23",
+      127.0,
+      950.2679
+     ],
+     [
+      "2026-10-30",
+      134.8,
+      1008.6453
+     ],
+     [
+      "2026-11-06",
+      134.7,
+      1007.6603
+     ],
+     [
+      "2026-11-13",
+      140.2,
+      1048.5355
+     ],
+     [
+      "2026-11-20",
+      129.4,
+      968.22
+     ],
+     [
+      "2026-11-27",
+      131.7,
+      984.87
+     ],
+     [
+      "2026-12-04",
+      135.6,
+      1014.52
+     ],
+     [
+      "2026-12-11",
+      131.8,
+      985.81
+     ],
+     [
+      "2026-12-18",
+      140.9,
+      1054.3101
+     ],
+     [
+      "2026-12-25",
+      140.9,
+      1054.42
+     ]
+    ],
+    "DLR": [
+     [
+      "2025-12-26",
+      100.0,
+      150.7485
+     ],
+     [
+      "2026-01-02",
+      100.0,
+      150.7679
+     ],
+     [
+      "2026-01-09",
+      102.3,
+      154.1912
+     ],
+     [
+      "2026-01-16",
+      105.5,
+      159.1023
+     ],
+     [
+      "2026-01-23",
+      102.7,
+      154.7844
+     ],
+     [
+      "2026-01-30",
+      107.1,
+      161.3877
+     ],
+     [
+      "2026-02-06",
+      110.7,
+      166.9018
+     ],
+     [
+      "2026-02-13",
+      116.7,
+      175.9948
+     ],
+     [
+      "2026-02-20",
+      113.3,
+      170.8502
+     ],
+     [
+      "2026-02-27",
+      114.3,
+      172.3284
+     ],
+     [
+      "2026-03-06",
+      113.7,
+      171.3462
+     ],
+     [
+      "2026-03-13",
+      116.7,
+      175.8615
+     ],
+     [
+      "2026-03-20",
+      112.6,
+      169.6832
+     ],
+     [
+      "2026-03-27",
+      113.9,
+      171.7589
+     ],
+     [
+      "2026-04-03",
+      118.0,
+      177.8981
+     ],
+     [
+      "2026-04-10",
+      122.7,
+      184.9282
+     ],
+     [
+      "2026-04-17",
+      132.3,
+      199.3704
+     ],
+     [
+      "2026-04-24",
+      129.9,
+      195.826
+     ],
+     [
+      "2026-05-01",
+      130.4,
+      196.5114
+     ],
+     [
+      "2026-05-08",
+      126.9,
+      191.2338
+     ],
+     [
+      "2026-05-15",
+      122.4,
+      184.5757
+     ],
+     [
+      "2026-05-22",
+      124.7,
+      188.0223
+     ],
+     [
+      "2026-05-29",
+      123.4,
+      186.0347
+     ],
+     [
+      "2026-06-05",
+      121.3,
+      182.8916
+     ],
+     [
+      "2026-06-12",
+      119.6,
+      180.3557
+     ],
+     [
+      "2026-06-19",
+      123.0,
+      185.4516
+     ],
+     [
+      "2026-06-26",
+      126.2,
+      190.232
+     ],
+     [
+      "2026-07-03",
+      113.3,
+      170.8145
+     ],
+     [
+      "2026-07-10",
+      118.0,
+      177.8226
+     ],
+     [
+      "2026-07-17",
+      113.7,
+      171.3862
+     ],
+     [
+      "2026-07-24",
+      130.2,
+      196.2248
+     ],
+     [
+      "2026-07-31",
+      123.3,
+      185.8163
+     ],
+     [
+      "2026-08-07",
+      126.7,
+      191.0205
+     ],
+     [
+      "2026-08-14",
+      130.9,
+      197.2794
+     ],
+     [
+      "2026-08-21",
+      124.6,
+      187.8861
+     ],
+     [
+      "2026-08-28",
+      121.3,
+      182.81
+     ],
+     [
+      "2026-09-04",
+      123.2,
+      185.6881
+     ],
+     [
+      "2026-09-11",
+      123.3,
+      185.8754
+     ],
+     [
+      "2026-09-18",
+      119.9,
+      180.7389
+     ],
+     [
+      "2026-09-25",
+      117.6,
+      177.2555
+     ],
+     [
+      "2026-10-02",
+      117.5,
+      177.196
+     ],
+     [
+      "2026-10-09",
+      117.7,
+      177.4044
+     ],
+     [
+      "2026-10-16",
+      115.8,
+      174.6356
+     ],
+     [
+      "2026-10-23",
+      113.5,
+      171.0629
+     ],
+     [
+      "2026-10-30",
+      119.0,
+      179.3297
+     ],
+     [
+      "2026-11-06",
+      114.7,
+      172.879
+     ],
+     [
+      "2026-11-13",
+      118.5,
+      178.6251
+     ],
+     [
+      "2026-11-20",
+      107.0,
+      161.228
+     ],
+     [
+      "2026-11-27",
+      110.0,
+      165.8924
+     ],
+     [
+      "2026-12-04",
+      111.5,
+      168.1352
+     ],
+     [
+      "2026-12-11",
+      107.1,
+      161.4166
+     ],
+     [
+      "2026-12-18",
+      114.7,
+      172.85
+     ],
+     [
+      "2026-12-25",
+      113.5,
+      171.11
+     ]
+    ],
+    "COR": [
+     [
+      "2025-12-26",
+      100.0,
+      338.3869
+     ],
+     [
+      "2026-01-02",
+      99.4,
+      336.2239
+     ],
+     [
+      "2026-01-09",
+      98.4,
+      333.0688
+     ],
+     [
+      "2026-01-16",
+      104.0,
+      352.0792
+     ],
+     [
+      "2026-01-23",
+      103.6,
+      350.7198
+     ],
+     [
+      "2026-01-30",
+      105.3,
+      356.415
+     ],
+     [
+      "2026-02-06",
+      105.3,
+      356.4448
+     ],
+     [
+      "2026-02-13",
+      106.0,
+      358.6254
+     ],
+     [
+      "2026-02-20",
+      106.1,
+      358.8738
+     ],
+     [
+      "2026-02-27",
+      109.3,
+      369.8663
+     ],
+     [
+      "2026-03-06",
+      105.3,
+      356.2698
+     ],
+     [
+      "2026-03-13",
+      102.8,
+      347.8119
+     ],
+     [
+      "2026-03-20",
+      96.0,
+      324.9126
+     ],
+     [
+      "2026-03-27",
+      91.8,
+      310.541
+     ],
+     [
+      "2026-04-03",
+      95.4,
+      322.8155
+     ],
+     [
+      "2026-04-10",
+      94.2,
+      318.8598
+     ],
+     [
+      "2026-04-17",
+      96.2,
+      325.5587
+     ],
+     [
+      "2026-04-24",
+      90.5,
+      306.307
+     ],
+     [
+      "2026-05-01",
+      89.3,
+      302.1426
+     ],
+     [
+      "2026-05-08",
+      76.7,
+      259.4848
+     ],
+     [
+      "2026-05-15",
+      75.9,
+      256.7253
+     ],
+     [
+      "2026-05-22",
+      80.9,
+      273.8596
+     ],
+     [
+      "2026-05-29",
+      79.3,
+      268.3308
+     ],
+     [
+      "2026-06-05",
+      81.0,
+      273.9891
+     ],
+     [
+      "2026-06-12",
+      82.9,
+      280.5938
+     ],
+     [
+      "2026-06-19",
+      80.0,
+      270.7914
+     ],
+     [
+      "2026-06-26",
+      84.2,
+      285.0368
+     ],
+     [
+      "2026-07-03",
+      87.3,
+      295.3771
+     ],
+     [
+      "2026-07-10",
+      89.3,
+      302.2806
+     ],
+     [
+      "2026-07-17",
+      90.6,
+      306.7236
+     ],
+     [
+      "2026-07-24",
+      91.2,
+      308.706
+     ],
+     [
+      "2026-07-31",
+      91.7,
+      310.1504
+     ],
+     [
+      "2026-08-07",
+      94.3,
+      319.2356
+     ],
+     [
+      "2026-08-14",
+      92.6,
+      313.2272
+     ],
+     [
+      "2026-08-21",
+      93.8,
+      317.4392
+     ],
+     [
+      "2026-08-28",
+      95.0,
+      321.4217
+     ],
+     [
+      "2026-09-04",
+      97.6,
+      330.3248
+     ],
+     [
+      "2026-09-11",
+      94.9,
+      320.9626
+     ],
+     [
+      "2026-09-18",
+      91.1,
+      308.1967
+     ],
+     [
+      "2026-09-25",
+      90.5,
+      306.3402
+     ],
+     [
+      "2026-10-02",
+      91.2,
+      308.4662
+     ],
+     [
+      "2026-10-09",
+      95.5,
+      323.2383
+     ],
+     [
+      "2026-10-16",
+      100.6,
+      340.276
+     ],
+     [
+      "2026-10-23",
+      97.6,
+      330.3747
+     ],
+     [
+      "2026-10-30",
+      97.6,
+      330.215
+     ],
+     [
+      "2026-11-06",
+      98.4,
+      332.9299
+     ],
+     [
+      "2026-11-13",
+      106.1,
+      359.03
+     ],
+     [
+      "2026-11-20",
+      100.2,
+      339.09
+     ],
+     [
+      "2026-11-27",
+      104.7,
+      354.34
+     ],
+     [
+      "2026-12-04",
+      106.0,
+      358.81
+     ],
+     [
+      "2026-12-11",
+      106.9,
+      361.72
+     ],
+     [
+      "2026-12-18",
+      104.0,
+      351.93
+     ],
+     [
+      "2026-12-25",
+      106.2,
+      359.46
+     ]
+    ],
+    "NVDA": [
+     [
+      "2025-12-26",
+      100.0,
+      189.7819
+     ],
+     [
+      "2026-01-02",
+      99.1,
+      188.1085
+     ],
+     [
+      "2026-01-09",
+      97.0,
+      184.1341
+     ],
+     [
+      "2026-01-16",
+      97.7,
+      185.4988
+     ],
+     [
+      "2026-01-23",
+      98.5,
+      186.9331
+     ],
+     [
+      "2026-01-30",
+      100.3,
+      190.3795
+     ],
+     [
+      "2026-02-06",
+      97.3,
+      184.682
+     ],
+     [
+      "2026-02-13",
+      95.9,
+      182.0922
+     ],
+     [
+      "2026-02-20",
+      99.6,
+      189.0747
+     ],
+     [
+      "2026-02-27",
+      93.0,
+      176.4942
+     ],
+     [
+      "2026-03-06",
+      93.3,
+      177.1218
+     ],
+     [
+      "2026-03-13",
+      94.6,
+      179.552
+     ],
+     [
+      "2026-03-20",
+      90.6,
+      172.0312
+     ],
+     [
+      "2026-03-27",
+      87.9,
+      166.8713
+     ],
+     [
+      "2026-04-03",
+      93.1,
+      176.703
+     ],
+     [
+      "2026-04-10",
+      99.0,
+      187.8995
+     ],
+     [
+      "2026-04-17",
+      105.9,
+      200.899
+     ],
+     [
+      "2026-04-24",
+      109.3,
+      207.4634
+     ],
+     [
+      "2026-05-01",
+      104.2,
+      197.6815
+     ],
+     [
+      "2026-05-08",
+      113.0,
+      214.3666
+     ],
+     [
+      "2026-05-15",
+      118.3,
+      224.4474
+     ],
+     [
+      "2026-05-22",
+      113.0,
+      214.4961
+     ],
+     [
+      "2026-05-29",
+      110.8,
+      210.3223
+     ],
+     [
+      "2026-06-05",
+      107.8,
+      204.5438
+     ],
+     [
+      "2026-06-12",
+      107.8,
+      204.6336
+     ],
+     [
+      "2026-06-19",
+      110.7,
+      210.1187
+     ],
+     [
+      "2026-06-26",
+      101.2,
+      192.0079
+     ],
+     [
+      "2026-07-03",
+      102.4,
+      194.3017
+     ],
+     [
+      "2026-07-10",
+      110.9,
+      210.388
+     ],
+     [
+      "2026-07-17",
+      106.6,
+      202.26
+     ],
+     [
+      "2026-07-24",
+      108.7,
+      206.2791
+     ],
+     [
+      "2026-07-31",
+      105.5,
+      200.2056
+     ],
+     [
+      "2026-08-07",
+      117.7,
+      223.3527
+     ],
+     [
+      "2026-08-14",
+      118.3,
+      224.5495
+     ],
+     [
+      "2026-08-21",
+      112.8,
+      214.1378
+     ],
+     [
+      "2026-08-28",
+      114.3,
+      216.9601
+     ],
+     [
+      "2026-09-04",
+      121.1,
+      229.7353
+     ],
+     [
+      "2026-09-11",
+      114.8,
+      217.9417
+     ],
+     [
+      "2026-09-18",
+      116.9,
+      221.9153
+     ],
+     [
+      "2026-09-25",
+      118.4,
+      224.7109
+     ],
+     [
+      "2026-10-02",
+      123.1,
+      233.5767
+     ],
+     [
+      "2026-10-09",
+      120.6,
+      228.9141
+     ],
+     [
+      "2026-10-16",
+      112.6,
+      213.7883
+     ],
+     [
+      "2026-10-23",
+      111.0,
+      210.6234
+     ],
+     [
+      "2026-10-30",
+      107.7,
+      204.3134
+     ],
+     [
+      "2026-11-06",
+      98.2,
+      186.3422
+     ],
+     [
+      "2026-11-13",
+      85.7,
+      162.5901
+     ],
+     [
+      "2026-11-20",
+      66.0,
+      125.3297
+     ],
+     [
+      "2026-11-27",
+      79.2,
+      150.2499
+     ],
+     [
+      "2026-12-04",
+      73.1,
+      138.81
+     ],
+     [
+      "2026-12-11",
+      67.2,
+      127.53
+     ],
+     [
+      "2026-12-18",
+      74.4,
+      141.22
+     ],
+     [
+      "2026-12-25",
+      71.1,
+      134.93
+     ]
+    ],
+    "PLTR": [
+     [
+      "2025-12-26",
+      100.0,
+      188.71
+     ],
+     [
+      "2026-01-02",
+      89.0,
+      167.86
+     ],
+     [
+      "2026-01-09",
+      94.1,
+      177.49
+     ],
+     [
+      "2026-01-16",
+      90.6,
+      170.96
+     ],
+     [
+      "2026-01-23",
+      89.9,
+      169.6
+     ],
+     [
+      "2026-01-30",
+      77.7,
+      146.59
+     ],
+     [
+      "2026-02-06",
+      72.0,
+      135.9
+     ],
+     [
+      "2026-02-13",
+      69.6,
+      131.41
+     ],
+     [
+      "2026-02-20",
+      71.7,
+      135.24
+     ],
+     [
+      "2026-02-27",
+      72.7,
+      137.19
+     ],
+     [
+      "2026-03-06",
+      83.3,
+      157.16
+     ],
+     [
+      "2026-03-13",
+      80.0,
+      150.95
+     ],
+     [
+      "2026-03-20",
+      79.8,
+      150.68
+     ],
+     [
+      "2026-03-27",
+      75.8,
+      143.06
+     ],
+     [
+      "2026-04-03",
+      78.7,
+      148.46
+     ],
+     [
+      "2026-04-10",
+      67.9,
+      128.06
+     ],
+     [
+      "2026-04-17",
+      77.6,
+      146.39
+     ],
+     [
+      "2026-04-24",
+      75.8,
+      143.09
+     ],
+     [
+      "2026-05-01",
+      76.3,
+      144.07
+     ],
+     [
+      "2026-05-08",
+      73.0,
+      137.8
+     ],
+     [
+      "2026-05-15",
+      71.0,
+      133.99
+     ],
+     [
+      "2026-05-22",
+      72.5,
+      136.88
+     ],
+     [
+      "2026-05-29",
+      83.0,
+      156.54
+     ],
+     [
+      "2026-06-05",
+      71.8,
+      135.53
+     ],
+     [
+      "2026-06-12",
+      67.8,
+      127.99
+     ],
+     [
+      "2026-06-19",
+      68.1,
+      128.47
+     ],
+     [
+      "2026-06-26",
+      59.8,
+      112.93
+     ],
+     [
+      "2026-07-03",
+      68.5,
+      129.3
+     ],
+     [
+      "2026-07-10",
+      67.2,
+      126.79
+     ],
+     [
+      "2026-07-17",
+      70.1,
+      132.38
+     ],
+     [
+      "2026-07-24",
+      65.1,
+      122.92
+     ],
+     [
+      "2026-07-31",
+      65.2,
+      123.06
+     ],
+     [
+      "2026-08-07",
+      91.2,
+      172.01
+     ],
+     [
+      "2026-08-14",
+      92.2,
+      174.04
+     ],
+     [
+      "2026-08-21",
+      95.4,
+      179.94
+     ],
+     [
+      "2026-08-28",
+      98.7,
+      186.29
+     ],
+     [
+      "2026-09-04",
+      92.4,
+      174.33
+     ],
+     [
+      "2026-09-11",
+      88.6,
+      167.23
+     ],
+     [
+      "2026-09-18",
+      94.1,
+      177.64
+     ],
+     [
+      "2026-09-25",
+      100.5,
+      189.67
+     ],
+     [
+      "2026-10-02",
+      100.0,
+      188.75
+     ],
+     [
+      "2026-10-09",
+      110.8,
+      209.05
+     ],
+     [
+      "2026-10-16",
+      98.6,
+      186.03
+     ],
+     [
+      "2026-10-23",
+      104.3,
+      196.75
+     ],
+     [
+      "2026-10-30",
+      97.6,
+      184.11
+     ],
+     [
+      "2026-11-06",
+      85.0,
+      160.38
+     ],
+     [
+      "2026-11-13",
+      89.0,
+      167.99
+     ],
+     [
+      "2026-11-20",
+      76.0,
+      143.49
+     ],
+     [
+      "2026-11-27",
+      91.2,
+      172.17
+     ],
+     [
+      "2026-12-04",
+      94.3,
+      177.92
+     ],
+     [
+      "2026-12-11",
+      95.3,
+      179.83
+     ],
+     [
+      "2026-12-18",
+      108.2,
+      204.26
+     ],
+     [
+      "2026-12-25",
+      109.0,
+      205.75
+     ]
+    ],
+    "QQQ": [
+     [
+      "2025-12-26",
+      100.0,
+      620.6893
+     ],
+     [
+      "2026-01-02",
+      98.3,
+      609.9744
+     ],
+     [
+      "2026-01-09",
+      100.4,
+      623.4351
+     ],
+     [
+      "2026-01-16",
+      99.6,
+      618.0728
+     ],
+     [
+      "2026-01-23",
+      99.8,
+      619.5252
+     ],
+     [
+      "2026-01-30",
+      99.7,
+      618.6795
+     ],
+     [
+      "2026-02-06",
+      97.7,
+      606.5223
+     ],
+     [
+      "2026-02-13",
+      96.5,
+      598.8319
+     ],
+     [
+      "2026-02-20",
+      97.6,
+      605.6866
+     ],
+     [
+      "2026-02-27",
+      97.3,
+      604.1744
+     ],
+     [
+      "2026-03-06",
+      96.1,
+      596.673
+     ],
+     [
+      "2026-03-13",
+      95.2,
+      590.674
+     ],
+     [
+      "2026-03-20",
+      93.3,
+      579.0739
+     ],
+     [
+      "2026-03-27",
+      90.3,
+      560.3995
+     ],
+     [
+      "2026-04-03",
+      93.9,
+      582.7126
+     ],
+     [
+      "2026-04-10",
+      98.1,
+      608.7015
+     ],
+     [
+      "2026-04-17",
+      104.1,
+      646.335
+     ],
+     [
+      "2026-04-24",
+      106.5,
+      661.3068
+     ],
+     [
+      "2026-05-01",
+      108.2,
+      671.5371
+     ],
+     [
+      "2026-05-08",
+      114.1,
+      708.4733
+     ],
+     [
+      "2026-05-15",
+      113.8,
+      706.1822
+     ],
+     [
+      "2026-05-22",
+      115.2,
+      714.7589
+     ],
+     [
+      "2026-05-29",
+      118.5,
+      735.4483
+     ],
+     [
+      "2026-06-05",
+      113.2,
+      702.3272
+     ],
+     [
+      "2026-06-12",
+      115.8,
+      718.5442
+     ],
+     [
+      "2026-06-19",
+      118.9,
+      737.7495
+     ],
+     [
+      "2026-06-26",
+      113.5,
+      704.5551
+     ],
+     [
+      "2026-07-03",
+      114.5,
+      710.618
+     ],
+     [
+      "2026-07-10",
+      116.6,
+      723.4922
+     ],
+     [
+      "2026-07-17",
+      111.7,
+      693.3961
+     ],
+     [
+      "2026-07-24",
+      109.9,
+      682.327
+     ],
+     [
+      "2026-07-31",
+      110.5,
+      686.0765
+     ],
+     [
+      "2026-08-07",
+      116.2,
+      721.0191
+     ],
+     [
+      "2026-08-14",
+      117.5,
+      729.0367
+     ],
+     [
+      "2026-08-21",
+      114.6,
+      711.4558
+     ],
+     [
+      "2026-08-28",
+      115.1,
+      714.4374
+     ],
+     [
+      "2026-09-04",
+      115.5,
+      716.9604
+     ],
+     [
+      "2026-09-11",
+      114.9,
+      712.8917
+     ],
+     [
+      "2026-09-18",
+      115.9,
+      719.4435
+     ],
+     [
+      "2026-09-25",
+      119.7,
+      743.203
+     ],
+     [
+      "2026-10-02",
+      120.6,
+      748.2742
+     ],
+     [
+      "2026-10-09",
+      120.8,
+      749.9612
+     ],
+     [
+      "2026-10-16",
+      114.2,
+      708.5634
+     ],
+     [
+      "2026-10-23",
+      113.3,
+      703.1729
+     ],
+     [
+      "2026-10-30",
+      111.1,
+      689.287
+     ],
+     [
+      "2026-11-06",
+      105.5,
+      654.957
+     ],
+     [
+      "2026-11-13",
+      109.3,
+      678.7056
+     ],
+     [
+      "2026-11-20",
+      97.9,
+      607.39
+     ],
+     [
+      "2026-11-27",
+      104.7,
+      649.8559
+     ],
+     [
+      "2026-12-04",
+      105.2,
+      653.2699
+     ],
+     [
+      "2026-12-11",
+      103.0,
+      639.454
+     ],
+     [
+      "2026-12-18",
+      109.0,
+      676.7191
+     ],
+     [
+      "2026-12-25",
+      107.8,
+      669.19
+     ]
+    ]
+   },
+   "nach_boersengang": {
+    "PLTR": {
+     "erster_handelstag": "2020-09-30",
+     "erster_kurs": 9.5,
+     "rendite_1m": 6.6,
+     "rendite_3m": 164.2,
+     "rendite_6m": 145.2,
+     "rendite_12m": 153.1,
+     "rendite_bis_heute": 2065.8
+    }
+   },
+   "muster": {
+    "fenster_tage": 60,
+    "treffer": [
+     {
+      "ticker": "EQIX",
+      "von": "2024-03-07",
+      "bis": "2024-05-31",
+      "aehnlichkeit": 0.91,
+      "danach_20t": -0.4,
+      "danach_60t": 7.8
+     },
+     {
+      "ticker": "EQIX",
+      "von": "2021-12-20",
+      "bis": "2022-03-16",
+      "aehnlichkeit": 0.9,
+      "danach_20t": 6.8,
+      "danach_60t": -7.4
+     },
+     {
+      "ticker": "DLR",
+      "von": "2020-10-15",
+      "bis": "2021-01-11",
+      "aehnlichkeit": 0.9,
+      "danach_20t": 12.9,
+      "danach_60t": 9.0
+     },
+     {
+      "ticker": "NVDA",
+      "von": "2018-10-31",
+      "bis": "2019-01-29",
+      "aehnlichkeit": 0.9,
+      "danach_20t": 18.1,
+      "danach_60t": 42.2
+     },
+     {
+      "ticker": "NVDA",
+      "von": "2022-08-17",
+      "bis": "2022-11-09",
+      "aehnlichkeit": 0.9,
+      "danach_20t": 24.7,
+      "danach_60t": 61.0
+     }
+    ],
+    "median_20t": 12.9,
+    "anteil_positiv_20t": 80,
+    "grundrate_median_20t": 2.2,
+    "grundrate_positiv_20t": 61,
+    "median_60t": 9.0,
+    "anteil_positiv_60t": 80,
+    "grundrate_median_60t": 4.5,
+    "grundrate_positiv_60t": 64
+   },
+   "fehler": {},
+   "stand": "2026-12-23"
+  },
+  "news": [
+   {
+    "titel": "Sector retreat sends WhiteFiber lower by 11% (WYFI) - Seeking Alpha",
+    "quelle": "Seeking Alpha",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaG0zNHlWamZXX3FoOEpnU1k1azAtampfcVQ4RUstQjlRZW9BWlY2MnVLQ3d1NUtZNnVEYXpqcWpuNEY4RTRKalRsNDB6cG8zdmJxSFZ3OExuaHlpX0ZuOTNNcFFvS0FQWURpUzREbS1QeGs2UTV1SkFKYUNlNVZPdlNUMW5Wb0Rp?oc=5"
+   },
+   {
+    "titel": "WhiteFiber, Inc. (WYFI) Receives $200M Initial Loan Funding for NC-1 - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2lLNUhJUkM4ZW1YMmpTM0hNaG4xejdnNVFsQjZtS1huaFBlYnEzZkNpdEcyUkpIcjlZNUF4WlQxQ0pHS09aODJFWXp6dGdsYnlWemNRb01Dd3NieW9FQXRNZmhSYWRaNUhNbW5LcGFIT3llTmpGUjYwODd0eGYyeGJyTnIwYVd5LWtqSTNoc2tranVyRVFUeDVnZ3lEbnVkb0RoZmd0cXlNbHRWNlBzTDV0UnBYLU5ScDZCeFhKOTE0MTg?oc=5"
+   },
+   {
+    "titel": "Whitefiber Inc (WYFI-Q) Stock Price and News - The Globe and Mail",
+    "quelle": "The Globe and Mail",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ETWdUN1RwQTZFS1RzNUNPUVRidExtT2NWZE5YaGdBQm5ZVUF3RkNXMTdNbkM0YTlmVnZMNXAxOUZnOXFyVzNFWFQ2ZzJLVXFYbmFCWnhWaFdaM3l4ZjF0aDhiUlRraVlSNWJ1dGlNNA?oc=5"
+   },
+   {
+    "titel": "Cantor Fitzgerald downgraded the stock rating of its small-cap competitor, Nebius. What happened? - Oninvest",
+    "quelle": "Oninvest",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSnlLNVE5WHowZXFoTFlhZEs5OHd5dEtRR2xZRVd1U0JrN1J3MElxQkd4WHlabFc0UlQ0TVlhenR3MzRBYjQ3M2tnUmQyVmtDUzV1NDZaS1Nhb0xScnF0WTBVQ0J6d0RQdWVxUUg5cEI3NnFnbDQxaE1PeUN3UFh5dXJ0Z3F5Q0ZrSjBWcG9sQ2RqMFoyam1KNWxjTmZKaHJJMWppNHdQSEhsblB3VmdJdGRGZjBNaWF0TnIwVDhBY2tlQW5H?oc=5"
+   },
+   {
+    "titel": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center - www.marketscreener.com",
+    "quelle": "www.marketscreener.com",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNMF9FREZxLXhleTAzWVRrY3hJOEJtQWhyRjJUT1Iwc1FmZ204UEdnc1VNUFktaE9LcGpTN21rNFJIMEtrMnhQMW1fUUFaYmtFV1Q5VHJlU0Rhd2FGWlZqQkhmX1lsVmN2YXBaUi12SW9SdEROdms0SGJhTXFJVUx2ODZXQ0ZjMVpIQTYxRzNlRFIzb3I5ZUZkQ21IQ1VrUEFTdUY3enlfX2h2cmJJVDB2TnNyMkpoWVdjZTJtd1Q5bHpOelIwM0p2LW1JSmtnbFhHOU5YMlMtb1FYZHZuTnJKN2k2UnVNdHZkOHN2dE9vbXprb0stSlFyMzZWWlF1V0JKNk84Tk93bV94Wjl4RGxjNzg3RGwzMnpkX2dveDRDeGpXcHJhRW1iWnhVd1JqTC1xWmFQaDdrYmxfejA5Z0pCYld5OFV2T0x1TWxaLXQ3aDdKd3FtUU13OWtsTzk?oc=5"
+   },
+   {
+    "titel": "Whitefiber Inc (WYFI-Q) Statistics - The Globe and Mail",
+    "quelle": "The Globe and Mail",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa0diOGJzcWxyV0JSZ0NVWjZ0aUtjZnlNbk9mZkVuMTI0dzVzU2xDTTJVRlVTTUd3MHpneW1sdmtFazlZal9hRWRkZDBUU2YyUThlWV9QbFA5TG1URmJSUzFLSUk3c08tN0JMd2xWcXFBRkl1SXBiV1pMR29CLUVVYw?oc=5"
+   },
+   {
+    "titel": "Cantor Fitzgerald downgrades Nebius’s small-cap competitor. What happened? - Oninvest",
+    "quelle": "Oninvest",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU1dNeHo4VHhqWnJhbXFYOEk2bjFrR21aX1FFbHJwUE9xOWNPTFl6UUhaUU1raVJpM1VJeVBndktybkt0UndWR1ZmbjZ6NGh4QWZLUDJOZzhBS3h3MnZCNkpCZk5MSC1VQTMwZW1jLXAtdzdmaURicWt1ZWpNRVBVZnJ2YWlOZl9tMzE2a0Z6ZE5FTFJleUsxS2FIM294dmZLcXBtOGNhQQ?oc=5"
+   },
+   {
+    "titel": "WhiteFiber secures $200M term loan from Stonepeak Credit for NC-1 data center - StreetInsider",
+    "quelle": "StreetInsider",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTmZHQkNfNFVST1ZQYlhMLVpwT04tbXFkVUpxOXoxcmZnZk9Ba3AwcTNhbkE3Umhmal96bG1YNC1OVlRxbmhNTUxwVm5uUGxxQ3VmQUd2Q2s4WDhyUkVhcjdZNXJGQXg5eWhVb245NFFSbGVJNmFMQkRvLWh5RmpyczJJMDRtR3lWSklVT3Qxb3ZkUGwtVmNITm15aVZUblhwYWpUeHBzU3lOekFuaGZVV3k3enNDb19iNFE1dndMd3c3M3NhRGpRQmRXYlhESGVZU21Rbw?oc=5"
+   },
+   {
+    "titel": "WYFI Jan 2027 25.000 put (WYFI270115P00025000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YVzVBc3VLU01qUmlwY09jWDg1aEc3TVNSbzM4ZFBONVJiaFJ0MURBRHJDRTgwLXduS0RVUGp0TGFaOUs4QWRHSWNkVldnbW5UWTVYbmVpNm1wM25PM2pqSGR5Q2Job2Z2bUNCd2RR?oc=5"
+   },
+   {
+    "titel": "WYFI261218C00012500 Interactive Stock Chart | WYFI Dec 2026 12.500 call Stock - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KZDdzbWxHdDhuZUZYZF9zSWxPa01sZjktZG4wZE1LQUJ5X3pIMGVZSHc4dGtzM3BkLS1WVzZmdUxrampYZzViVThXWVlQbkJNS0h2cGc1b3NHVS1ZSDcxSw?oc=5"
+   }
+  ]
+ },
+ "lone star semiconductor": {
+  "aktueller_stand": "Finanzierungsrunde",
+  "boersenkuerzel": "",
+  "urteil": "neutral",
+  "fazit": "Wegen fehlender eigener Börsenkurse und Kennzahlen ist eine detaillierte Kursanalyse nicht möglich. Das eingereichte Form D belegt zwar eine Finanzierungsrunde, bietet jedoch keine ausreichenden firmenspezifischen Kennzahlen für eine positive Bewertung.",
+  "kursanalyse": "Keine eigenen Börsenkurse oder Kennzahlen verfügbar, da die Firma nicht börsennotiert ist. Die verglichenen Halbleiterwerte wie TXN, ADI, MRVL und TSM zeigen gemischte Trends mit starken Einmonatsrenditen (z. B. MRVL mit 32.1%), aber auch anhaltenden Abwärtstrends über 6 Monate.",
+  "mustervergleich": "Es liegen keine ähnlichen Kursmuster oder Vergleichsdaten nach dem Börsengang für Lone Star Semiconductor vor.",
+  "nachrichtenlage": "Lone Star Semiconductor hat ein Form D bei der SEC eingereicht und damit eine neue Finanzierungsrunde formalisiert. Nachrichten und Kursdaten sind ansonsten kaum abrufbar.",
+  "chancen": [
+   "Erfolgreiche Formalisierung einer neuen Finanzierungsrunde über Form D",
+   "Starker Rückenwind für Halbleiter-Startups durch staatliche Förderung in den USA",
+   "Hoher strategischer Bedarf an heimischer Chip-Produktion"
+  ],
+  "risiken": [
+   "Typische Frühphasen-Risiken und hoher Kapitalbedarf",
+   "Keine eigene Kurshistorie oder Finanzkennzahlen zur Überprüfung",
+   "Abhängigkeit von makroökonomischen Bedingungen im Halbleitersektor"
+  ],
+  "beobachten": [
+   "Weitere SEC-Meldungen zu Finanzierungstranchen",
+   "Entwicklung des Halbleitersektors und vergleichbarer Chip-Werte",
+   "Mögliche Pläne für einen zukünftigen Börsengang"
+  ],
+  "faktencheck": "",
+  "web_quellen": [],
+  "websuche_fehler": "Websuche ausgeschaltet",
+  "firma": "Lone Star Semiconductor",
+  "score_bei_analyse": 70,
+  "analysiert_am": "2026-12-23T00:31:22+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "markt": {
+   "eigener_ticker": null,
+   "kennzahlen": {
+    "TXN": {
+     "kurs": 291.86,
+     "stand": "2026-12-22",
+     "rendite_1m": 10.7,
+     "rendite_3m": 8.1,
+     "rendite_6m": -3.1,
+     "rendite_1j": 66.8,
+     "rendite_ytd": 71.9,
+     "volatilitaet": 61.4,
+     "max_rueckgang_1j": -23.4,
+     "abstand_hoch_1j": -11.3,
+     "trend": "Aufwärtstrend",
+     "rsi14": 53.2,
+     "erster_handelstag": "1972-06-01",
+     "volumen_faktor": 0.7,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 3.4,
+       "veraenderung": -10.7
+      },
+      {
+       "datum": "2026-12-18",
+       "faktor": 4.0,
+       "veraenderung": 3.1
+      }
+     ]
+    },
+    "ADI": {
+     "kurs": 356.59,
+     "stand": "2026-12-22",
+     "rendite_1m": 3.4,
+     "rendite_3m": -8.4,
+     "rendite_6m": -11.9,
+     "rendite_1j": 30.9,
+     "rendite_ytd": 33.1,
+     "volatilitaet": 71.3,
+     "max_rueckgang_1j": -29.5,
+     "abstand_hoch_1j": -19.5,
+     "trend": "Abwärtstrend",
+     "rsi14": 49.9,
+     "erster_handelstag": "1980-03-17",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.1,
+       "veraenderung": -11.1
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.2,
+       "veraenderung": -8.4
+      },
+      {
+       "datum": "2026-11-24",
+       "faktor": 4.0,
+       "veraenderung": -17.4
+      }
+     ]
+    },
+    "MRVL": {
+     "kurs": 161.53,
+     "stand": "2026-12-22",
+     "rendite_1m": 32.1,
+     "rendite_3m": -38.4,
+     "rendite_6m": -42.1,
+     "rendite_1j": 90.8,
+     "rendite_ytd": 90.4,
+     "volatilitaet": 102.8,
+     "max_rueckgang_1j": -61.3,
+     "abstand_hoch_1j": -48.9,
+     "trend": "Abwärtstrend",
+     "rsi14": 50.1,
+     "erster_handelstag": "2000-06-30",
+     "volumen_faktor": 1.0,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-02",
+       "faktor": 3.3,
+       "veraenderung": -12.7
+      },
+      {
+       "datum": "2026-11-05",
+       "faktor": 3.5,
+       "veraenderung": -16.4
+      }
+     ]
+    },
+    "TSM": {
+     "kurs": 347.09,
+     "stand": "2026-12-22",
+     "rendite_1m": 9.2,
+     "rendite_3m": -23.0,
+     "rendite_6m": -20.0,
+     "rendite_1j": 19.6,
+     "rendite_ytd": 15.5,
+     "volatilitaet": 62.5,
+     "max_rueckgang_1j": -34.5,
+     "abstand_hoch_1j": -28.3,
+     "trend": "Abwärtstrend",
+     "rsi14": 47.0,
+     "erster_handelstag": "1997-10-09",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.4,
+       "veraenderung": -10.8
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.4,
+       "veraenderung": -9.5
+      }
+     ]
+    },
+    "NVDA": {
+     "kurs": 134.93,
+     "stand": "2026-12-22",
+     "rendite_1m": 7.7,
+     "rendite_3m": -41.0,
+     "rendite_6m": -32.4,
+     "rendite_1j": -26.3,
+     "rendite_ytd": -27.4,
+     "volatilitaet": 84.2,
+     "max_rueckgang_1j": -50.1,
+     "abstand_hoch_1j": -43.5,
+     "trend": "Abwärtstrend",
+     "rsi14": 42.6,
+     "erster_handelstag": "1999-01-22",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-18",
+       "faktor": 3.4,
+       "veraenderung": -2.9
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 5.5,
+       "veraenderung": -14.0
+      },
+      {
+       "datum": "2026-11-23",
+       "faktor": 6.6,
+       "veraenderung": 31.5
+      },
+      {
+       "datum": "2026-11-24",
+       "faktor": 3.3,
+       "veraenderung": -5.9
+      },
+      {
+       "datum": "2026-11-25",
+       "faktor": 3.1,
+       "veraenderung": -3.9
+      }
+     ]
+    },
+    "QQQ": {
+     "kurs": 669.19,
+     "stand": "2026-12-22",
+     "rendite_1m": 10.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -6.0,
+     "rendite_1j": 8.6,
+     "rendite_ytd": 9.5,
+     "volatilitaet": 34.2,
+     "max_rueckgang_1j": -19.9,
+     "abstand_hoch_1j": -11.8,
+     "trend": "Abwärtstrend",
+     "rsi14": 53.4,
+     "erster_handelstag": "1999-03-10",
+     "volumen_faktor": 0.8,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.0,
+       "veraenderung": -6.5
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.6,
+       "veraenderung": -5.7
+      }
+     ]
+    }
+   },
+   "verlauf": {
+    "TXN": [
+     [
+      "2025-12-26",
+      100.0,
+      173.109
+     ],
+     [
+      "2026-01-02",
+      100.4,
+      173.7354
+     ],
+     [
+      "2026-01-09",
+      107.6,
+      186.2526
+     ],
+     [
+      "2026-01-16",
+      108.3,
+      187.4956
+     ],
+     [
+      "2026-01-23",
+      109.3,
+      189.1887
+     ],
+     [
+      "2026-01-30",
+      122.7,
+      212.3315
+     ],
+     [
+      "2026-02-06",
+      126.0,
+      218.1335
+     ],
+     [
+      "2026-02-13",
+      128.7,
+      222.7831
+     ],
+     [
+      "2026-02-20",
+      125.0,
+      216.4491
+     ],
+     [
+      "2026-02-27",
+      120.7,
+      208.9429
+     ],
+     [
+      "2026-03-06",
+      110.0,
+      190.3448
+     ],
+     [
+      "2026-03-13",
+      108.6,
+      187.9313
+     ],
+     [
+      "2026-03-20",
+      106.5,
+      184.395
+     ],
+     [
+      "2026-03-27",
+      108.3,
+      187.4881
+     ],
+     [
+      "2026-04-03",
+      110.9,
+      191.9603
+     ],
+     [
+      "2026-04-10",
+      122.2,
+      211.5237
+     ],
+     [
+      "2026-04-17",
+      130.8,
+      226.3884
+     ],
+     [
+      "2026-04-24",
+      157.7,
+      273.0019
+     ],
+     [
+      "2026-05-01",
+      159.9,
+      276.8239
+     ],
+     [
+      "2026-05-08",
+      164.6,
+      284.9431
+     ],
+     [
+      "2026-05-15",
+      173.1,
+      299.725
+     ],
+     [
+      "2026-05-22",
+      176.8,
+      306.1407
+     ],
+     [
+      "2026-05-29",
+      174.8,
+      302.6457
+     ],
+     [
+      "2026-06-05",
+      163.0,
+      282.2304
+     ],
+     [
+      "2026-06-12",
+      172.2,
+      298.131
+     ],
+     [
+      "2026-06-19",
+      184.7,
+      319.6551
+     ],
+     [
+      "2026-06-26",
+      163.2,
+      282.5967
+     ],
+     [
+      "2026-07-03",
+      167.6,
+      290.1707
+     ],
+     [
+      "2026-07-10",
+      178.1,
+      308.3683
+     ],
+     [
+      "2026-07-17",
+      162.4,
+      281.2007
+     ],
+     [
+      "2026-07-24",
+      159.9,
+      276.8048
+     ],
+     [
+      "2026-07-31",
+      158.5,
+      274.4007
+     ],
+     [
+      "2026-08-07",
+      164.5,
+      284.6904
+     ],
+     [
+      "2026-08-14",
+      160.7,
+      278.222
+     ],
+     [
+      "2026-08-21",
+      152.0,
+      263.0759
+     ],
+     [
+      "2026-08-28",
+      148.7,
+      257.3838
+     ],
+     [
+      "2026-09-04",
+      148.6,
+      257.1847
+     ],
+     [
+      "2026-09-11",
+      154.5,
+      267.3949
+     ],
+     [
+      "2026-09-18",
+      153.3,
+      265.3449
+     ],
+     [
+      "2026-09-25",
+      159.9,
+      276.7194
+     ],
+     [
+      "2026-10-02",
+      168.9,
+      292.373
+     ],
+     [
+      "2026-10-09",
+      163.1,
+      282.3618
+     ],
+     [
+      "2026-10-16",
+      158.9,
+      275.1371
+     ],
+     [
+      "2026-10-23",
+      163.7,
+      283.3072
+     ],
+     [
+      "2026-10-30",
+      173.8,
+      300.84
+     ],
+     [
+      "2026-11-06",
+      160.2,
+      277.36
+     ],
+     [
+      "2026-11-13",
+      175.4,
+      303.6
+     ],
+     [
+      "2026-11-20",
+      152.4,
+      263.75
+     ],
+     [
+      "2026-11-27",
+      162.8,
+      281.85
+     ],
+     [
+      "2026-12-04",
+      163.0,
+      282.19
+     ],
+     [
+      "2026-12-11",
+      159.4,
+      275.85
+     ],
+     [
+      "2026-12-18",
+      173.2,
+      299.9
+     ],
+     [
+      "2026-12-25",
+      168.6,
+      291.86
+     ]
+    ],
+    "ADI": [
+     [
+      "2025-12-26",
+      100.0,
+      273.5239
+     ],
+     [
+      "2026-01-02",
+      98.9,
+      270.461
+     ],
+     [
+      "2026-01-09",
+      108.7,
+      297.3253
+     ],
+     [
+      "2026-01-16",
+      108.5,
+      296.6535
+     ],
+     [
+      "2026-01-23",
+      110.4,
+      301.9394
+     ],
+     [
+      "2026-01-30",
+      112.3,
+      307.1561
+     ],
+     [
+      "2026-02-06",
+      115.8,
+      316.6116
+     ],
+     [
+      "2026-02-13",
+      121.8,
+      333.0621
+     ],
+     [
+      "2026-02-20",
+      128.2,
+      350.7773
+     ],
+     [
+      "2026-02-27",
+      128.5,
+      351.5282
+     ],
+     [
+      "2026-03-06",
+      114.4,
+      313.0041
+     ],
+     [
+      "2026-03-13",
+      110.9,
+      303.3506
+     ],
+     [
+      "2026-03-20",
+      112.1,
+      306.6808
+     ],
+     [
+      "2026-03-27",
+      111.4,
+      304.7085
+     ],
+     [
+      "2026-04-03",
+      115.4,
+      315.5116
+     ],
+     [
+      "2026-04-10",
+      126.9,
+      347.0291
+     ],
+     [
+      "2026-04-17",
+      134.6,
+      368.1497
+     ],
+     [
+      "2026-04-24",
+      144.8,
+      396.0199
+     ],
+     [
+      "2026-05-01",
+      144.1,
+      394.1566
+     ],
+     [
+      "2026-05-08",
+      150.9,
+      412.8193
+     ],
+     [
+      "2026-05-15",
+      151.3,
+      413.7807
+     ],
+     [
+      "2026-05-22",
+      143.9,
+      393.5421
+     ],
+     [
+      "2026-05-29",
+      150.0,
+      410.173
+     ],
+     [
+      "2026-06-05",
+      145.8,
+      398.9134
+     ],
+     [
+      "2026-06-12",
+      151.8,
+      415.2122
+     ],
+     [
+      "2026-06-19",
+      157.9,
+      431.7794
+     ],
+     [
+      "2026-06-26",
+      140.6,
+      384.5228
+     ],
+     [
+      "2026-07-03",
+      137.0,
+      374.8329
+     ],
+     [
+      "2026-07-10",
+      143.8,
+      393.2088
+     ],
+     [
+      "2026-07-17",
+      136.4,
+      373.044
+     ],
+     [
+      "2026-07-24",
+      135.1,
+      369.5656
+     ],
+     [
+      "2026-07-31",
+      133.5,
+      365.1431
+     ],
+     [
+      "2026-08-07",
+      141.7,
+      387.5241
+     ],
+     [
+      "2026-08-14",
+      141.5,
+      386.9875
+     ],
+     [
+      "2026-08-21",
+      135.6,
+      370.788
+     ],
+     [
+      "2026-08-28",
+      131.5,
+      359.5478
+     ],
+     [
+      "2026-09-04",
+      132.0,
+      361.1118
+     ],
+     [
+      "2026-09-11",
+      138.0,
+      377.5898
+     ],
+     [
+      "2026-09-18",
+      136.9,
+      374.5395
+     ],
+     [
+      "2026-09-25",
+      143.4,
+      392.3633
+     ],
+     [
+      "2026-10-02",
+      152.0,
+      415.8393
+     ],
+     [
+      "2026-10-09",
+      148.0,
+      404.9137
+     ],
+     [
+      "2026-10-16",
+      144.1,
+      394.1975
+     ],
+     [
+      "2026-10-23",
+      142.5,
+      389.8412
+     ],
+     [
+      "2026-10-30",
+      152.0,
+      415.7994
+     ],
+     [
+      "2026-11-06",
+      132.5,
+      362.4177
+     ],
+     [
+      "2026-11-13",
+      145.0,
+      396.7195
+     ],
+     [
+      "2026-11-20",
+      126.1,
+      344.8331
+     ],
+     [
+      "2026-11-27",
+      126.1,
+      344.9128
+     ],
+     [
+      "2026-12-04",
+      127.6,
+      348.99
+     ],
+     [
+      "2026-12-11",
+      123.8,
+      338.61
+     ],
+     [
+      "2026-12-18",
+      134.2,
+      367.15
+     ],
+     [
+      "2026-12-25",
+      130.4,
+      356.59
+     ]
+    ],
+    "MRVL": [
+     [
+      "2025-12-26",
+      100.0,
+      86.1946
+     ],
+     [
+      "2026-01-02",
+      103.5,
+      89.2395
+     ],
+     [
+      "2026-01-09",
+      96.5,
+      83.1397
+     ],
+     [
+      "2026-01-16",
+      93.3,
+      80.3823
+     ],
+     [
+      "2026-01-23",
+      93.0,
+      80.1526
+     ],
+     [
+      "2026-01-30",
+      91.5,
+      78.8438
+     ],
+     [
+      "2026-02-06",
+      93.0,
+      80.2025
+     ],
+     [
+      "2026-02-13",
+      91.1,
+      78.5341
+     ],
+     [
+      "2026-02-20",
+      92.1,
+      79.4033
+     ],
+     [
+      "2026-02-27",
+      94.7,
+      81.6112
+     ],
+     [
+      "2026-03-06",
+      103.8,
+      89.4836
+     ],
+     [
+      "2026-03-13",
+      101.8,
+      87.7752
+     ],
+     [
+      "2026-03-20",
+      101.9,
+      87.8252
+     ],
+     [
+      "2026-03-27",
+      110.0,
+      94.7884
+     ],
+     [
+      "2026-04-03",
+      124.1,
+      107.0066
+     ],
+     [
+      "2026-04-10",
+      149.0,
+      128.4303
+     ],
+     [
+      "2026-04-17",
+      162.0,
+      139.625
+     ],
+     [
+      "2026-04-24",
+      190.5,
+      164.2336
+     ],
+     [
+      "2026-05-01",
+      191.3,
+      164.8733
+     ],
+     [
+      "2026-05-08",
+      197.3,
+      170.0509
+     ],
+     [
+      "2026-05-15",
+      205.1,
+      176.8077
+     ],
+     [
+      "2026-05-22",
+      227.7,
+      196.2387
+     ],
+     [
+      "2026-05-29",
+      237.7,
+      204.9047
+     ],
+     [
+      "2026-06-05",
+      305.5,
+      263.3475
+     ],
+     [
+      "2026-06-12",
+      324.3,
+      279.5699
+     ],
+     [
+      "2026-06-19",
+      360.2,
+      310.4355
+     ],
+     [
+      "2026-06-26",
+      309.4,
+      266.6459
+     ],
+     [
+      "2026-07-03",
+      284.4,
+      245.1759
+     ],
+     [
+      "2026-07-10",
+      273.5,
+      235.7585
+     ],
+     [
+      "2026-07-17",
+      218.9,
+      188.6388
+     ],
+     [
+      "2026-07-24",
+      225.3,
+      194.1876
+     ],
+     [
+      "2026-07-31",
+      217.6,
+      187.519
+     ],
+     [
+      "2026-08-07",
+      253.7,
+      218.6722
+     ],
+     [
+      "2026-08-14",
+      257.5,
+      221.9715
+     ],
+     [
+      "2026-08-21",
+      274.9,
+      236.9882
+     ],
+     [
+      "2026-08-28",
+      251.3,
+      216.5727
+     ],
+     [
+      "2026-09-04",
+      259.3,
+      223.5012
+     ],
+     [
+      "2026-09-11",
+      273.9,
+      236.0484
+     ],
+     [
+      "2026-09-18",
+      283.3,
+      244.1966
+     ],
+     [
+      "2026-09-25",
+      303.8,
+      261.8828
+     ],
+     [
+      "2026-10-02",
+      315.8,
+      272.2305
+     ],
+     [
+      "2026-10-09",
+      319.4,
+      275.28
+     ],
+     [
+      "2026-10-16",
+      264.3,
+      227.83
+     ],
+     [
+      "2026-10-23",
+      265.1,
+      228.51
+     ],
+     [
+      "2026-10-30",
+      227.9,
+      196.4
+     ],
+     [
+      "2026-11-06",
+      163.8,
+      141.2
+     ],
+     [
+      "2026-11-13",
+      181.9,
+      156.76
+     ],
+     [
+      "2026-11-20",
+      141.9,
+      122.28
+     ],
+     [
+      "2026-11-27",
+      163.0,
+      140.54
+     ],
+     [
+      "2026-12-04",
+      176.2,
+      151.91
+     ],
+     [
+      "2026-12-11",
+      172.7,
+      148.86
+     ],
+     [
+      "2026-12-18",
+      203.3,
+      175.2
+     ],
+     [
+      "2026-12-25",
+      187.4,
+      161.53
+     ]
+    ],
+    "TSM": [
+     [
+      "2025-12-26",
+      100.0,
+      299.5445
+     ],
+     [
+      "2026-01-02",
+      105.5,
+      316.132
+     ],
+     [
+      "2026-01-09",
+      106.9,
+      320.1083
+     ],
+     [
+      "2026-01-16",
+      113.1,
+      338.674
+     ],
+     [
+      "2026-01-23",
+      110.6,
+      331.226
+     ],
+     [
+      "2026-01-30",
+      109.2,
+      326.9629
+     ],
+     [
+      "2026-02-06",
+      115.2,
+      345.0539
+     ],
+     [
+      "2026-02-13",
+      121.0,
+      362.3734
+     ],
+     [
+      "2026-02-20",
+      122.4,
+      366.5078
+     ],
+     [
+      "2026-02-27",
+      123.7,
+      370.5039
+     ],
+     [
+      "2026-03-06",
+      111.9,
+      335.2023
+     ],
+     [
+      "2026-03-13",
+      111.7,
+      334.6285
+     ],
+     [
+      "2026-03-20",
+      109.0,
+      326.5749
+     ],
+     [
+      "2026-03-27",
+      108.2,
+      324.0951
+     ],
+     [
+      "2026-04-03",
+      112.3,
+      336.2956
+     ],
+     [
+      "2026-04-10",
+      122.7,
+      367.6001
+     ],
+     [
+      "2026-04-17",
+      122.7,
+      367.5009
+     ],
+     [
+      "2026-04-24",
+      133.3,
+      399.2022
+     ],
+     [
+      "2026-05-01",
+      131.7,
+      394.451
+     ],
+     [
+      "2026-05-08",
+      136.3,
+      408.3476
+     ],
+     [
+      "2026-05-15",
+      133.9,
+      401.0769
+     ],
+     [
+      "2026-05-22",
+      134.0,
+      401.2455
+     ],
+     [
+      "2026-05-29",
+      138.6,
+      415.0628
+     ],
+     [
+      "2026-06-05",
+      137.5,
+      411.8093
+     ],
+     [
+      "2026-06-12",
+      140.7,
+      421.4832
+     ],
+     [
+      "2026-06-19",
+      153.4,
+      459.4527
+     ],
+     [
+      "2026-06-26",
+      143.5,
+      429.8546
+     ],
+     [
+      "2026-07-03",
+      144.1,
+      431.6541
+     ],
+     [
+      "2026-07-10",
+      144.1,
+      431.6044
+     ],
+     [
+      "2026-07-17",
+      132.2,
+      396.0707
+     ],
+     [
+      "2026-07-24",
+      133.9,
+      401.0816
+     ],
+     [
+      "2026-07-31",
+      134.2,
+      401.9167
+     ],
+     [
+      "2026-08-07",
+      139.4,
+      417.6156
+     ],
+     [
+      "2026-08-14",
+      141.5,
+      423.8892
+     ],
+     [
+      "2026-08-21",
+      139.1,
+      416.5319
+     ],
+     [
+      "2026-08-28",
+      138.6,
+      415.1101
+     ],
+     [
+      "2026-09-04",
+      142.4,
+      426.4344
+     ],
+     [
+      "2026-09-11",
+      143.8,
+      430.7394
+     ],
+     [
+      "2026-09-18",
+      144.7,
+      433.3206
+     ],
+     [
+      "2026-09-25",
+      150.0,
+      449.211
+     ],
+     [
+      "2026-10-02",
+      157.3,
+      471.3122
+     ],
+     [
+      "2026-10-09",
+      150.9,
+      451.9027
+     ],
+     [
+      "2026-10-16",
+      137.3,
+      411.329
+     ],
+     [
+      "2026-10-23",
+      139.3,
+      417.2107
+     ],
+     [
+      "2026-10-30",
+      135.2,
+      404.8691
+     ],
+     [
+      "2026-11-06",
+      124.9,
+      374.2744
+     ],
+     [
+      "2026-11-13",
+      132.7,
+      397.4921
+     ],
+     [
+      "2026-11-20",
+      106.1,
+      317.7205
+     ],
+     [
+      "2026-11-27",
+      117.6,
+      352.243
+     ],
+     [
+      "2026-12-04",
+      119.3,
+      357.2973
+     ],
+     [
+      "2026-12-11",
+      110.5,
+      330.97
+     ],
+     [
+      "2026-12-18",
+      118.5,
+      355.06
+     ],
+     [
+      "2026-12-25",
+      115.9,
+      347.09
+     ]
+    ],
+    "NVDA": [
+     [
+      "2025-12-26",
+      100.0,
+      189.7819
+     ],
+     [
+      "2026-01-02",
+      99.1,
+      188.1085
+     ],
+     [
+      "2026-01-09",
+      97.0,
+      184.1341
+     ],
+     [
+      "2026-01-16",
+      97.7,
+      185.4988
+     ],
+     [
+      "2026-01-23",
+      98.5,
+      186.9331
+     ],
+     [
+      "2026-01-30",
+      100.3,
+      190.3795
+     ],
+     [
+      "2026-02-06",
+      97.3,
+      184.682
+     ],
+     [
+      "2026-02-13",
+      95.9,
+      182.0922
+     ],
+     [
+      "2026-02-20",
+      99.6,
+      189.0747
+     ],
+     [
+      "2026-02-27",
+      93.0,
+      176.4942
+     ],
+     [
+      "2026-03-06",
+      93.3,
+      177.1218
+     ],
+     [
+      "2026-03-13",
+      94.6,
+      179.552
+     ],
+     [
+      "2026-03-20",
+      90.6,
+      172.0312
+     ],
+     [
+      "2026-03-27",
+      87.9,
+      166.8713
+     ],
+     [
+      "2026-04-03",
+      93.1,
+      176.703
+     ],
+     [
+      "2026-04-10",
+      99.0,
+      187.8995
+     ],
+     [
+      "2026-04-17",
+      105.9,
+      200.899
+     ],
+     [
+      "2026-04-24",
+      109.3,
+      207.4634
+     ],
+     [
+      "2026-05-01",
+      104.2,
+      197.6815
+     ],
+     [
+      "2026-05-08",
+      113.0,
+      214.3666
+     ],
+     [
+      "2026-05-15",
+      118.3,
+      224.4474
+     ],
+     [
+      "2026-05-22",
+      113.0,
+      214.4961
+     ],
+     [
+      "2026-05-29",
+      110.8,
+      210.3223
+     ],
+     [
+      "2026-06-05",
+      107.8,
+      204.5438
+     ],
+     [
+      "2026-06-12",
+      107.8,
+      204.6336
+     ],
+     [
+      "2026-06-19",
+      110.7,
+      210.1187
+     ],
+     [
+      "2026-06-26",
+      101.2,
+      192.0079
+     ],
+     [
+      "2026-07-03",
+      102.4,
+      194.3017
+     ],
+     [
+      "2026-07-10",
+      110.9,
+      210.388
+     ],
+     [
+      "2026-07-17",
+      106.6,
+      202.26
+     ],
+     [
+      "2026-07-24",
+      108.7,
+      206.2791
+     ],
+     [
+      "2026-07-31",
+      105.5,
+      200.2056
+     ],
+     [
+      "2026-08-07",
+      117.7,
+      223.3527
+     ],
+     [
+      "2026-08-14",
+      118.3,
+      224.5495
+     ],
+     [
+      "2026-08-21",
+      112.8,
+      214.1378
+     ],
+     [
+      "2026-08-28",
+      114.3,
+      216.9601
+     ],
+     [
+      "2026-09-04",
+      121.1,
+      229.7353
+     ],
+     [
+      "2026-09-11",
+      114.8,
+      217.9417
+     ],
+     [
+      "2026-09-18",
+      116.9,
+      221.9153
+     ],
+     [
+      "2026-09-25",
+      118.4,
+      224.7109
+     ],
+     [
+      "2026-10-02",
+      123.1,
+      233.5767
+     ],
+     [
+      "2026-10-09",
+      120.6,
+      228.9141
+     ],
+     [
+      "2026-10-16",
+      112.6,
+      213.7883
+     ],
+     [
+      "2026-10-23",
+      111.0,
+      210.6234
+     ],
+     [
+      "2026-10-30",
+      107.7,
+      204.3134
+     ],
+     [
+      "2026-11-06",
+      98.2,
+      186.3422
+     ],
+     [
+      "2026-11-13",
+      85.7,
+      162.5901
+     ],
+     [
+      "2026-11-20",
+      66.0,
+      125.3297
+     ],
+     [
+      "2026-11-27",
+      79.2,
+      150.2499
+     ],
+     [
+      "2026-12-04",
+      73.1,
+      138.81
+     ],
+     [
+      "2026-12-11",
+      67.2,
+      127.53
+     ],
+     [
+      "2026-12-18",
+      74.4,
+      141.22
+     ],
+     [
+      "2026-12-25",
+      71.1,
+      134.93
+     ]
+    ],
+    "QQQ": [
+     [
+      "2025-12-26",
+      100.0,
+      620.6893
+     ],
+     [
+      "2026-01-02",
+      98.3,
+      609.9744
+     ],
+     [
+      "2026-01-09",
+      100.4,
+      623.4351
+     ],
+     [
+      "2026-01-16",
+      99.6,
+      618.0728
+     ],
+     [
+      "2026-01-23",
+      99.8,
+      619.5252
+     ],
+     [
+      "2026-01-30",
+      99.7,
+      618.6795
+     ],
+     [
+      "2026-02-06",
+      97.7,
+      606.5223
+     ],
+     [
+      "2026-02-13",
+      96.5,
+      598.8319
+     ],
+     [
+      "2026-02-20",
+      97.6,
+      605.6866
+     ],
+     [
+      "2026-02-27",
+      97.3,
+      604.1744
+     ],
+     [
+      "2026-03-06",
+      96.1,
+      596.673
+     ],
+     [
+      "2026-03-13",
+      95.2,
+      590.674
+     ],
+     [
+      "2026-03-20",
+      93.3,
+      579.0739
+     ],
+     [
+      "2026-03-27",
+      90.3,
+      560.3995
+     ],
+     [
+      "2026-04-03",
+      93.9,
+      582.7126
+     ],
+     [
+      "2026-04-10",
+      98.1,
+      608.7015
+     ],
+     [
+      "2026-04-17",
+      104.1,
+      646.335
+     ],
+     [
+      "2026-04-24",
+      106.5,
+      661.3068
+     ],
+     [
+      "2026-05-01",
+      108.2,
+      671.5371
+     ],
+     [
+      "2026-05-08",
+      114.1,
+      708.4733
+     ],
+     [
+      "2026-05-15",
+      113.8,
+      706.1822
+     ],
+     [
+      "2026-05-22",
+      115.2,
+      714.7589
+     ],
+     [
+      "2026-05-29",
+      118.5,
+      735.4483
+     ],
+     [
+      "2026-06-05",
+      113.2,
+      702.3272
+     ],
+     [
+      "2026-06-12",
+      115.8,
+      718.5442
+     ],
+     [
+      "2026-06-19",
+      118.9,
+      737.7495
+     ],
+     [
+      "2026-06-26",
+      113.5,
+      704.5551
+     ],
+     [
+      "2026-07-03",
+      114.5,
+      710.618
+     ],
+     [
+      "2026-07-10",
+      116.6,
+      723.4922
+     ],
+     [
+      "2026-07-17",
+      111.7,
+      693.3961
+     ],
+     [
+      "2026-07-24",
+      109.9,
+      682.327
+     ],
+     [
+      "2026-07-31",
+      110.5,
+      686.0765
+     ],
+     [
+      "2026-08-07",
+      116.2,
+      721.0191
+     ],
+     [
+      "2026-08-14",
+      117.5,
+      729.0367
+     ],
+     [
+      "2026-08-21",
+      114.6,
+      711.4558
+     ],
+     [
+      "2026-08-28",
+      115.1,
+      714.4374
+     ],
+     [
+      "2026-09-04",
+      115.5,
+      716.9604
+     ],
+     [
+      "2026-09-11",
+      114.9,
+      712.8917
+     ],
+     [
+      "2026-09-18",
+      115.9,
+      719.4435
+     ],
+     [
+      "2026-09-25",
+      119.7,
+      743.203
+     ],
+     [
+      "2026-10-02",
+      120.6,
+      748.2742
+     ],
+     [
+      "2026-10-09",
+      120.8,
+      749.9612
+     ],
+     [
+      "2026-10-16",
+      114.2,
+      708.5634
+     ],
+     [
+      "2026-10-23",
+      113.3,
+      703.1729
+     ],
+     [
+      "2026-10-30",
+      111.1,
+      689.287
+     ],
+     [
+      "2026-11-06",
+      105.5,
+      654.957
+     ],
+     [
+      "2026-11-13",
+      109.3,
+      678.7056
+     ],
+     [
+      "2026-11-20",
+      97.9,
+      607.39
+     ],
+     [
+      "2026-11-27",
+      104.7,
+      649.8559
+     ],
+     [
+      "2026-12-04",
+      105.2,
+      653.2699
+     ],
+     [
+      "2026-12-11",
+      103.0,
+      639.454
+     ],
+     [
+      "2026-12-18",
+      109.0,
+      676.7191
+     ],
+     [
+      "2026-12-25",
+      107.8,
+      669.19
+     ]
+    ]
+   },
+   "nach_boersengang": {},
+   "muster": {},
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Lone+Star+Semiconductor%22+when%3A7"
+   },
+   "stand": "2026-12-23"
+  },
+  "news": []
  }
 }
