@@ -3,29 +3,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "TSM",
   "urteil": "positiv",
-  "fazit": "Die starke politische Unterstützung durch die US-Regierung für die Chip-Expansion sowie umfangreiche Insiderkäufe der Führungsebene sprechen für eine positive Einschätzung, obwohl geopolitische Risiken bestehen.",
-  "kursanalyse": "TSMC verzeichnet einen Kurs von 358,04 USD, eine 1-Monats-Rendite von 12,7 % und eine 1-Jahres-Rendite von 25,3 %, während der RSI mit 50,6 neutral notiert.",
-  "mustervergleich": "Der Mustervergleich zeigt bei 5 Treffern einen Median nach 20 Handelstagen von 15,7 % (Grundrate 2,8 %) und nach 60 Handelstagen von 29,2 % (Grundrate 8,6 %), jedoch bei geringer Fallzahl.",
-  "nachrichtenlage": "Präsident Trump nahm am Spatenstich für die Chip-Fabrik in Arizona teil, und TSMC plant Berichten zufolge weitere Fabriken in Texas.",
+  "fazit": "TSMC profitiert stark von massiven staatlichen Investitionen und Expansionsplänen in den USA, flankiert von belegten Insiderkäufen im Dezember 2026. Da zudem positive historische Muster auf eine robuste Weiterentwicklung hindeuten, ist das Setup konstruktiv.",
+  "kursanalyse": "TSM notiert bei 358,04 USD mit einer Rendite von 12,7% im letzten Monat und 25,3% auf Jahressicht. Die Volatilität liegt bei moderaten 62,3%, während der RSI mit 50,6 neutral ausfällt. Vergleichbare Branchenwerte wie AVGO und PLTR zeigen ebenfalls starke Aufwärtstrends.",
+  "mustervergleich": "Ähnliche historische Kursmuster bei TSM und NVDA zeigen in 80% der Fälle nach 20 Handelstagen einen positiven Median von 15,7% (gegenüber einer Grundrate von 2,8%) und nach 60 Handelstagen von 29,2% (gegenüber 8,6%). Die Fallzahl ist mit 5 historischen Treffern allerdings gering.",
+  "nachrichtenlage": "Aktuelle Schlagzeilen berichten über Fortschritte bei der 2nm-Produktion, den Ausbau des Texas-Campus und den Besuch des Weißen Hauses, was die strategische Marktführerschaft im Halbleiterbereich untermauert.",
   "chancen": [
-   "Enorme staatliche und politische Unterstützung in den USA",
-   "Führende Rolle bei fortschrittlichen Verpackungs- und Chip-Technologien wie CoWoS",
-   "Signifikante Insiderkäufe von Vorstand und Management"
+   "Starke staatliche Unterstützung und Subventionen für den US-Ausbau (CHIPS Act)",
+   "Fortschritte bei der 2nm-Technologie (N4A und Arizona-Standort)",
+   "Signifikante Insiderkäufe von Vorstand und Managern im Dezember 2026"
   ],
   "risiken": [
-   "Geopolitische Spannungen rund um Taiwan",
-   "Hohe Volatilität und potenzielle Lieferkettenprobleme bei Fabrikbauten"
+   "Geopolitische Spannungen und Handelsbeschränkungen bezüglich China",
+   "Lokale Herausforderungen und Bedenken bezüglich der Infrastruktur (z.B. Wasserversorgung in Texas)",
+   "Zyklische Risiken und Margendruck bei neuen Fertigungsknoten"
   ],
   "beobachten": [
-   "Veröffentlichungen im Federal Register bezüglich der Entity List",
-   "US-BIP-Zahlen und PCE-Preisindizes"
+   "Inkrafttreten neuer US-Handelsgesetze und Halbleiter-Regulierungen",
+   "Fortschritte beim Bau des Texas-Chip-Campus",
+   "Entwicklung der Nachfrage nach 2nm-Chips"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "TSMC",
   "score_bei_analyse": 96,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "TSM",
@@ -72,7 +74,7 @@
      "trend": "Abwärtstrend",
      "rsi14": 46.3,
      "erster_handelstag": "1999-01-22",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-18",
@@ -115,7 +117,7 @@
      "trend": "seitwärts/gemischt",
      "rsi14": 69.5,
      "erster_handelstag": "2009-08-06",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 1.1,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-12-18",
@@ -138,7 +140,7 @@
      "trend": "Aufwärtstrend",
      "rsi14": 68.8,
      "erster_handelstag": "2020-09-30",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 1.1,
      "volumen_ausreisser_90t": []
     },
     "CRWV": {
@@ -258,12 +260,12 @@
      [
       "2026-02-20",
       122.4,
-      366.5078
+      366.5079
      ],
      [
       "2026-02-27",
       123.7,
-      370.5039
+      370.5038
      ],
      [
       "2026-03-06",
@@ -500,7 +502,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -530,7 +532,7 @@
      [
       "2026-02-27",
       93.0,
-      176.4943
+      176.4942
      ],
      [
       "2026-03-06",
@@ -570,7 +572,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -630,7 +632,7 @@
      [
       "2026-07-17",
       106.6,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -650,7 +652,7 @@
      [
       "2026-08-14",
       118.3,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -797,12 +799,12 @@
      [
       "2026-02-27",
       90.7,
-      317.2134
+      317.2133
      ],
      [
       "2026-03-06",
       93.9,
-      328.0635
+      328.0634
      ],
      [
       "2026-03-13",
@@ -832,7 +834,7 @@
      [
       "2026-04-17",
       115.7,
-      404.4138
+      404.4139
      ],
      [
       "2026-04-24",
@@ -842,12 +844,12 @@
      [
       "2026-05-01",
       119.9,
-      419.0767
+      419.0768
      ],
      [
       "2026-05-08",
       122.4,
-      427.7512
+      427.7511
      ],
      [
       "2026-05-15",
@@ -1563,22 +1565,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -1593,7 +1595,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -1628,12 +1630,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -1643,7 +1645,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -1653,7 +1655,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -1668,12 +1670,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -1723,7 +1725,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -1891,9 +1893,45 @@
     "grundrate_positiv_60t": 67
    },
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
+   {
+    "titel": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVVOOWpFMUpfQ2VsekU2YUlCbFVPc1JuQ1ZlZEd2VFJPVDJ0Q2d6UENLTTZaaUR6c3ZEN3h4QVNUQ3dMNmpLajlRc2h5OXgzMjNKcVF2ZmJ0bndpSkxydWZqYURfYU5aOVVlak56S0o2M3FaanRlOEJoZEhTNFg3UTBOc2Zyck40T1hsY05vcWxXYXhRQUh0enRLSWNUTW1vS0FMMHI1Qzdma3pfckE?oc=5"
+   },
+   {
+    "titel": "TSMC’s Stock Market Dominance is Getting Hard to Ignore - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0tnWGN0bWpHNEdqMWRrWXpxVldOYTZ3bnp1MkFuRkhXNkFxQ2p2SnFDU1Q4NjNQa2h3NTZMb0hzelg1QmZuLVlYU3hDal9ZTUV4ZE4tSVJLR3JNV2hGTmNyUXVySEtlYnpwZUlVeWFGcGE4c3M1V1p0T2ZMbzZ4aTZrR0lteHB5ZFZ5V2FMVG1YeVJWcEVCSl85NHFBSjd1S0E?oc=5"
+   },
+   {
+    "titel": "Brazos County seeks applicants for TSMC Community Working Group - KBTX News 3",
+    "quelle": "KBTX News 3",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWxUWWJMS1JvOXRleHc5Q19lQW43bDNESFFZczNwUkg2bGpuODlFYUl4UzI2WFVoUl9BUTJ0M2hZYzRxams5b2o4NFBYbEI1MFZDWkhvX241eHhUSFZyUjE3VkRNN01jTDZvUHYyYlBuNUtqeFh1bXdQRkZUUGMwYnFHSjBNZzlwU2pqWUJ2Y1AwZXAyMzRv?oc=5"
+   },
+   {
+    "titel": "TSMC: A Strong Buy As The 2nm Ramp Defies Margin Pressure (TSM) - Seeking Alpha",
+    "quelle": "Seeking Alpha",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGFRVEtZYnctT2t6QURCOHRXVUhpbm52SjlQYno4WWxwdEJjQlNKSlBNX3dOc3hiNi1yT3l4OFFCTnAwNEpFeXkydG1fUm5mMzZNMjNOU0RUczMtSTZRb1ctVzFRQ01PQzgwWFpXQWg3YWQ5WGtNVkk0djkzZ2thTl9JbHhXNXphQTBKV201cHE0M2FZVFNrWjFSSnlFdw?oc=5"
+   },
+   {
+    "titel": "TSMC proposes 35-mile pipeline to supply water to College Station site, raising concerns among landowners - KXXV",
+    "quelle": "KXXV",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZHVIbDdiTGZlY2RDXzhSaC12WFJfU1BiUFV5ZW4tSTlxcm1TSmdDSTQtdExqSmE5U3B0a1Vic2Z1M0UwY0dSTWo1QnVmOVhjVThTM29jNkpwczdjNXdRNmpkRTlqNUptSUZmYm1NMHVkeE52djJ0U1BKNEgzSTBsYU5RRGlkc0J5TllxUEN6N0NHcDBIcW5kMG81cmVBeV9wSHpZUkxnSHpPNFZpbzFjMWhFMWJzYzVyUW9xU2p1bUdvdjZURGV5M2dRMnhOR2dZTXlvTmZsVE1KRWhtWTJ3UE1xLUdXOXBlRmlYellFdGp5LU1wR2g0Q19TLV9veHdnZmRHLXdNWQ?oc=5"
+   },
+   {
+    "titel": "Samsung reportedly teams up with Broadcom to challenge TSMC in AI packaging - digitimes",
+    "quelle": "digitimes",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZy0xRXUtbzVDay1fQ1hzMFdnVXFIdVpBWm16OEplbVlJS3pyUFVjdnYtU1Mxa010aE0wQjNpUnZPV3JEdFlnMmhSTzN6YXdJeng1X2N5UHZVb2VhcXRqanBxM1Jtc0s3UXdwY0hLMHp2ckQzeGlOMXQ2Z09oazJsNG1nenUtUzM5TXhpZWdLX1RBbU5IYk5WMw?oc=5"
+   },
    {
     "titel": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock - The Motley Fool",
     "quelle": "The Motley Fool",
@@ -1901,58 +1939,22 @@
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTdtMVRBY1lDQ192NTFrNjV1dkxZMEduRGdMaWxKUndCckpzbUl1Y2IzMXB2b1BfbUlZN1g0eGpZdFByN0Z1d09nUnc1T3RvSkI2dktfM3ZnTlFzTnFVdWpOeFBSVXFvR1B1aFlnbE9tdDNoWVJRQzVGRGgyUi1rQ2VlZnJGekd3VW5qbEo2MmRKd2dDU0FJaVZJbktpTHNnUURSZW1LVnhvSF9kWjg0ZFBwQlhadw?oc=5"
    },
    {
+    "titel": "TSMC buys Brazos County land for $22.6B plant as Texas semiconductor industry gears up - The Business Journals",
+    "quelle": "The Business Journals",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVNld0JwazQzSW51TVo2T0lCZFI5LVd3Z1BGdWQ0Y1gwVThYYk15UHhqZVZndXBadG5xVndpa1ljcmtzM3RYbVNBZG05YnB5bEN4a1pNeGs1N3ctbnN1eEtfMWpuWHEyLUtYVlB3UmRuOTJJVmwwSDJwYm5mR085RFJwMHNEUHdxM1JoNWE1MEpGRWkxZHpJMQ?oc=5"
+   },
+   {
+    "titel": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5"
+   },
+   {
     "titel": "TSMC's Roger Luo: N4A expected to be ready by end of 2026 - Gasgoo",
     "quelle": "Gasgoo",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjRsWjdQR1h1N085Y29LdHBUYWtodXpzSjJrcER4RnZGdXR3U0VwZHBzUHlPRm42V1EzSkF0SGRDYzlrZmhwaXZDLXdZM0tDZUlDWkctUFl6bTJQVWVfWGdHVzdVZzFOVm5HNlg0Vk5XRFJJYkhMQ1Z5azY0QTAzS3B3dllvRnBxRm55MXJaT2hVaDVzOTFYSmFSYnRuYkFIbktjUUFBbkV2Rjhvb21CenpvZ0lhb25r?oc=5"
-   },
-   {
-    "titel": "Can TSM's Texas Investment Boost Its Global Chip Industry Position? - The Globe and Mail",
-    "quelle": "The Globe and Mail",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObmpqMkdDaVRyN1JTRnFodV9tWVQ5RjlpT2w3TGczNzFQWVMwYnRFbkZpaE9QV3l5OWJqR3BHcXpacHhzaGlmOFA2c3dTTWZidUxHWUVDRXo3MmJGWmpxWTM0RUpCVGZicW84T0xSZU43R0daWVNEczd0ZTNGU1k2eDRBMVBDZDNJb1FfcDhldGJjQjFVMThOdFhqVzBwbDd0NE5LTWdpblIwNXVZNy1OZzdocE1Da2l3aDdqMWtySVZ4Y0NKTGhFRGFMVzNYZ083NFRDTUlSZ2ZiR0VhTlJ3cWVyaW5zODA?oc=5"
-   },
-   {
-    "titel": "TSMC announces plans to build factory in Texas in addition to $265 billion Phoenix campus - KJZZ",
-    "quelle": "KJZZ",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWC14TEhWbHhfR0FqbmM2NmVILS10SFdISDhzY1BPWXd1aEpvb3lVaUFiOFhGOWVaX1ZTVU1vY3ZOcm1IMVZaMUoyTzFPMGtzSTRUdzJXWFpOZkFaMktzZDFpLTl3UWl4ZDJxSklWYUxwZWZkbmdCYWZIbjNDUWNwdzNqTFpHV0hQd2twYjZJY2tYOTZKd0NrSDBkRGRRanNXLVZOT1lVbUlfZkM5UC1VS3RUWGdURFZlXzgwTGQ5V2VKZVUxMXptZw?oc=5"
-   },
-   {
-    "titel": "Investors snap up north Phoenix retail as TSMC chip plant reshapes demand for shopping centers - The Business Journals",
-    "quelle": "The Business Journals",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2J5Vm5EXzAxVUhnVENXRWhCLXRGazlWRFRDY00zNUpOTVc4UWVkaHgzY3VLN2lXc0NpQXEzS2VCOWlXem1Qdzl1UXhlbzFsOHdQQ0poa3I4WG5Hb0pCVUowbWFwbjVfa2l2aDJrLUtLWUZoXzNNeUxnTWtScHdYcDl3TDl6OF9vRnlxRk9Ud3lvOXczcWJTWFk5RkpkWm04R0NCT05WX091ZFE?oc=5"
-   },
-   {
-    "titel": "[News] TSMC Reportedly Explores 3D Memory Foundry Role Through Capacitorless Designs and Vertical Stacking - TrendForce",
-    "quelle": "TrendForce",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRUtTc3hmazQxY2lTa0R5bERmTHZ2TXg4YW5lVGpwYjBROVZHR01pbU53eXhrU1ZtR3d3eDdXQWd3ZVZtV195d3BZZ1QyUzdWM0ExU3BfYmZjTmYzdm9fS2ZsVEwybFZkWXFRZUZjVWpqbVpxUERITUp0Z1lBUkpUbjBjbE43akpxYXdEMUVnLWZuWUk4OThNVUNEWWJZMDhxZU1jdFdRd0c1RkMtcXhndW1LNlgzZm1uMGU2S2NpenB0Rlp3ZTJRVUYyVjhibUFjOGEtTlduQm1xZ0Y4RGZZN3Fn?oc=5"
-   },
-   {
-    "titel": "TSMC Reportedly Leveraging Its SoIC 3D Packaging Expertise To Pursue New Memory Foundry Model That Stacks Custom DRAM & SRAM Directly Onto AI Chips - Wccftech",
-    "quelle": "Wccftech",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzR3diNmwzOUxMcERJVWRkdUh0T0xYTkJqTmZTVElPcTM4blBQSnFHeXJaeXk0MWxqdkJPSjNidk5aNWJ3VTRURnVBc1dZNVZSYVAxTm5xVXdZNzJJNkFUQ21JdllmdHNSWS1idnJycms2OEdXekNj0gF8QVVfeXFMTS13aVpNNDAxTGRUOTQ5MS1JeDVuaHVsQVZOMUprODR2LU1DaTROTDh2U1NBSVRjX3pWRWM1Nks3OW96aExUU29PUmtrc1RJU0RudzhZM25fdUoxc1pTZzdRQTEycGFSdURiNVRqMGFYYm94VmhYTGJVR1ZOYw?oc=5"
-   },
-   {
-    "titel": "What Is TSMC CoWoS Packaging and Why Is It an AI Chip Bottleneck? - I/O Fund",
-    "quelle": "I/O Fund",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtazV4VnFaYlJCQWdBdC1iNDN0YmtNRGxkdVZZaDRGSWxtWW92RGJ1WGNPUVRwcGk4Zjg3YkFyN0ZaSDFLUC1EWDkxMzlVWk5Nd2h1N1Q0Y1NTSVBHbWJJVFdNenJ5TUF5MWlUNS1ubXJ0MExuV0NLMg?oc=5"
-   },
-   {
-    "titel": "Bryan Business Council backs proposed $22.6 billion TSMC chip factory in Brazos County - KBTX News 3",
-    "quelle": "KBTX News 3",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeEFOWlY1aUtNdjNuNEY1MHJzaUxQRUpPNmpNcWZELXNaWllacXRUMzdxbnZKWHNxTUJJRkRlNG9yYThDb3h5OGc5NFFUNWtERV9aQnExVm9BX3pUNjh5Q3VKNkZ6UmxBVEVKTXBvNGRnM2JpNzF2em9FcU1yWHlKLU92ME1ON1djRmtnbkFPd3J5cklNV0xzTlhPTmFoSHR0VnR2RC1SNHhzMG9RcjhtM2ZWOVNfWEM1OURxcg?oc=5"
-   },
-   {
-    "titel": "Trump Calls TSMC’s Taiwan Chips “Made in China” - 24/7 Wall St.",
-    "quelle": "24/7 Wall St.",
-    "datum": "2026-12-20",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQclRoaEkyNVRnNHhUMWJpSkRWQ1B4MnhQSUh6cjVybEdzUHhYQmRRdFBCMmRNZ3Q1TS1aSFZBOXFqbDNZYWpIRExlNjE1OGs1NEh3VVVNOVpYMWQ2b0hpY01wQnhoQ1BBaXlCakJnTEZ6aV8tWGw0VW9Hc2pPN2VIUVh1UzBLemJzNEJmTFJsMmt0QQ?oc=5"
    }
   ]
  },
@@ -7811,28 +7813,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "GFS",
   "urteil": "neutral",
-  "fazit": "Obwohl GlobalFoundries einen CHIPS-Aktien-Zuschuss von 300 Millionen USD erhalten hat, überwiegen anhaltende Insiderverkäufe und ein übergeordneter Abwärtstrend das positive Moment.",
-  "kursanalyse": "GFS notiert bei 39,50 USD mit einer 1-Monats-Rendite von 11,1 %, aber einer Rendite von -55,8 % über 6 Monate.",
-  "mustervergleich": "Ähnliche Muster weisen einen 20-Tage-Median von 8,3 % (Grundrate 2,8 %) und einen 60-Tage-Median von 31,7 % (Grundrate 7,8 %) bei nur 5 Treffern auf.",
-  "nachrichtenlage": "Das Unternehmen hat den 300-Millionen-Dollar-CHIPS-Zuschuss zur Errichtung eines Photonik-Zentrums finalisiert.",
+  "fazit": "GlobalFoundries hat einen 300-Millionen-USD-Zuschuss im Rahmen des CHIPS Act finalisiert, was die US-Halbleiterinfrastruktur stärkt. Demgegenüber stehen anhaltende Insiderverkäufe des Chief Legal Officers, weshalb das Urteil trotz positiver historischer Muster neutral ausfällt.",
+  "kursanalyse": "GFS verzeichnet einen Kurs von 39,50 USD mit einer 1M-Rendite von 11,1% und einer 1J-Rendite von 8,3%, notiert aber mit -55,9% deutlich unter dem 52-Wochen-Hoch. Die Volatilität beträgt 67,3% bei einem RSI von 51,3.",
+  "mustervergleich": "Ähnliche historische Muster zeigen in 80% der Fälle nach 20 Handelstagen einen positiven Median von 8,3% (Grundrate 2,8%) und nach 60 Handelstagen von 31,7% (Grundrate 7,8%). Die Fallzahl von 5 Treffern ist jedoch gering.",
+  "nachrichtenlage": "Die Finalisierung des 300-Millionen-USD-Zuschusses für ein Photonik-Technologiezentrum im Dezember 2026 dominiert die Nachrichten, ergänzt durch Analystenkommentare, die GFS in Top-Picks halten.",
   "chancen": [
-   "Staatliche Subventionen durch den CHIPS Act",
-   "Strategische Kooperationen wie die MRAM-Testkollaboration mit Siemens"
+   "Gesicherte staatliche Finanzierung durch das CHIPS-Act-Programm",
+   "Strategische Expansion in den Zukunftsmarkt der Photonik",
+   "Positive Median-Renditen nach ähnlichen historischen Kursmustern"
   ],
   "risiken": [
-   "Wiederholte Insiderverkäufe des Chief Legal Officers",
-   "Deutlicher Abstand zum 52-Wochen-Hoch"
+   "Wiederholte Insiderverkäufe durch den Chief Legal Officer in den letzten Wochen",
+   "Hoher Abstand zum 52-Wochen-Hoch (-55,9%)",
+   "Abhängigkeit von makroökonomischen Halbleiterzyklen"
   ],
   "beobachten": [
-   "Entwicklung an den charttechnischen Unterstützungen und Widerständen",
-   "Ausrichtung der US-Handelspolitik"
+   "Fortschritte beim Aufbau des US-Photonik-Zentrums",
+   "Weitere Insider-Transaktionen (Käufe vs. Verkäufe)",
+   "Quartalszahlen und Margenentwicklung"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "GlobalFoundries",
   "score_bei_analyse": 86,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "GFS",
@@ -7907,7 +7912,7 @@
      "trend": "Abwärtstrend",
      "rsi14": 46.3,
      "erster_handelstag": "1999-01-22",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-18",
@@ -7950,7 +7955,7 @@
      "trend": "seitwärts/gemischt",
      "rsi14": 69.5,
      "erster_handelstag": "2009-08-06",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 1.1,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-12-18",
@@ -8053,7 +8058,7 @@
      [
       "2026-03-20",
       120.3,
-      42.9104
+      42.9103
      ],
      [
       "2026-03-27",
@@ -8300,12 +8305,12 @@
      [
       "2026-02-20",
       122.4,
-      366.5078
+      366.5079
      ],
      [
       "2026-02-27",
       123.7,
-      370.5039
+      370.5038
      ],
      [
       "2026-03-06",
@@ -8542,7 +8547,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -8572,7 +8577,7 @@
      [
       "2026-02-27",
       93.0,
-      176.4943
+      176.4942
      ],
      [
       "2026-03-06",
@@ -8612,7 +8617,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -8672,7 +8677,7 @@
      [
       "2026-07-17",
       106.6,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -8692,7 +8697,7 @@
      [
       "2026-08-14",
       118.3,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -8839,12 +8844,12 @@
      [
       "2026-02-27",
       90.7,
-      317.2134
+      317.2133
      ],
      [
       "2026-03-06",
       93.9,
-      328.0635
+      328.0634
      ],
      [
       "2026-03-13",
@@ -8874,7 +8879,7 @@
      [
       "2026-04-17",
       115.7,
-      404.4138
+      404.4139
      ],
      [
       "2026-04-24",
@@ -8884,12 +8889,12 @@
      [
       "2026-05-01",
       119.9,
-      419.0767
+      419.0768
      ],
      [
       "2026-05-08",
       122.4,
-      427.7512
+      427.7511
      ],
      [
       "2026-05-15",
@@ -9071,22 +9076,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -9101,7 +9106,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -9136,12 +9141,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -9151,7 +9156,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -9161,7 +9166,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -9176,12 +9181,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -9231,7 +9236,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -9380,68 +9385,68 @@
     "grundrate_positiv_60t": 67
    },
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
+   {
+    "titel": "Baird Leaves NVDA, MU Off 2027 Top Picks, Keeps GFS, STX, Says Report — Nvidia Chips In Iranian Drones Spark Debate - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNbVBJbjJHa242cXVqVl9zemlzRG5tN2hXTGVadElfNm9vSW5uZkxfMXdwMWlvRnZWUDdwZl9QZENsYnBWM2x2RkQ4U1lza3UtTEpoa0tVeG9JcnlPLWxKUkN3ZmFkQ2NiUGtJSTY4VU14a0xsR0tLTmVuUllWaVo0ckwzVXdtSlBvNWVza1J1UWY1QVNGbU9MUjJIUXNUY2JkWE1McEF6QThRT2hjZmtLdU80UEpSYlA1Vnhrb3FwR0ljbzVPbnRDandSWm5yczlUUkFOMGxpd2pfTDBXVFU2OW9KNnJUcWFoWngxSDc1ak9yTjZoMDQtRzJ3UF9oMGs?oc=5"
+   },
+   {
+    "titel": "‘These BFs and GFs will come and go all your life, but these 10th-grade years won't’: Mother’s parenting a - The Economic Times",
+    "quelle": "The Economic Times",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPMWE4aExldkJiaXBGYkxpQ1lVdWhhRmROb21ZVDE1LWdyWVdGMTl3clM1QV9CdXVWaWVpZ2lQcDVYT1JmSmRuaHA4cnctRnRNT3BfR0paSUhCUXJPNm1tbWd5cmRSTnV6RUxMYlhOWHpGbE00ZVpfLU1PV2R1REVEUzg4N00tOENKalBtUlIxcU1HTEpQZnI5cXpzMy1tN3duWVlrMzFnZHNqV0FTUWY4SVRlczlxUHFUZ3puUVpfSXBWN0Njc0JSUzE5TUhPN1NNZnhoZHNfSUZRYjFQZm5TdTVMY2FmWTdZNF9nZDhSRFBjM0M0WXNDQ3NLaVRJQUstbkRyQ2RsSktNUWY5OWM0Q3JzcGVGUnpGTE1STXpJaUVoN0l1Rm1PRTQ0S0RXNWJWZzlab2lqalVMQzFNNGJ1akxDOW9WM2w3YXZjQmY2U2JGWUFZVHU5S1c0WTMtVW_SAeQCQVVfeXFMUG9nQ1N5RkJha2R6NTlrSnlKWnFvd0xXbXlNVlNTYTlCYTN4cFdibXl0ajNLa3NodU5IajRSWm81SFhzZFYzYUUtMUdHNG9kTUFTMHBkUDZKUy1HWFJlQ3F1NmZqeW5pZ2hCUUhCZUVYZGRRT2JVM21Xc0pmY2hHRTEyWnpmX2RpWEU2dFRkbGYweV9oVkVYSHNVaEQwNFNVdmw3dXZFdnd2cUNKVmRQMTBFREVkRE1odnZHTkNMWWVpTkRGdWRZa285WjNKTVBXNTlRc1BOMHUtM2RuYmh0cWItTU5MUDZJWHN5cjRBUEhOVWxoM1lzMmFwMEk4WGpBNzFIZy1STWVnX1ZnbzN0dVJ3MkZLazhPS2RFdWRsb05vc2Zod1hiZk9MZ1MyWFVrTF9BWHZDLTlHQXZmM2w5S3QxNUVqZ01kZGxrR0lUOURPTjFqcnp3Vm5qbnp1ZVJTbTBKRFk?oc=5"
+   },
+   {
+    "titel": "GLOBALFOUNDRIES Inc. (GFS) stock price, news, quote and history - Yahoo Finance Australia",
+    "quelle": "Yahoo Finance Australia",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5vOFNicHQ5QjRNYkMycmNVcDBuTkkzTUphczNvV19wN2F1dUQ3UlNfMkNLYlcyUXE5V3RDTXFvZksxcWh2SUJxdWh1eER6V3pR?oc=5"
+   },
+   {
+    "titel": "GlobalFoundries Inc. Market Cap – NASDAQ:GFS - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ad0twcXNqMGJvTmNELVpNRTdtZU8zV013bXFaUGRTUF9nS0h5cEhkZk4wSnZNREpxb1ExOWNTV1hiYk15U2xwd19zSUJyRFZkRUZ3MmFjb1BwNmQwT2RzanN2QzBFa0FObkMxQ1FTWjk0UFExQWFYYg?oc=5"
+   },
+   {
+    "titel": "Podcast with Nicholas Sergeant, Vice President - General Manager Quantum Technology Solutions at GlobalFoundries - Quantum Computing Report",
+    "quelle": "Quantum Computing Report",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUGFicmhXdVdCQnh2OEVxandieWUwbURoVXk2SklkMmlxZk1PcU5lQk1hLTZFZ0lTNTU2SGpDYVpBNldkdVMxWTNNeHJ6dXlpVER4LWNVOEdDTnhRUEVmVUpMalVyY2lxYmZ0MFI2SjZQeXJINC01WVpSYWpNNHZWUk5vLXBuVDVrQ1c1anVXSURnRnZjem5lQkZ2WDc1ZjRuMFYtdzlWN21jbUFhLTE0cWFnT1NFNlBzNWVHX3dWT0cydDZqRnZSV3FKV19hckhPQTgxS1BMQTBrSTNFLVHSAeMBQVVfeXFMTUREbndRTldxWnlEX3ZKNzlwbTFuM1VxRlRtZFZYNThmMVllNWo2eDhFYnZnRk9DXzQzeXNleFVIZWtfM2JNZm5wX29DUURpbzJfV2dXQnhQYWRrM0VjeXA0VWY2bmFaYlBGVFRIVEZIaC1lQmstcnFmNW90ZUhzRWVFZXFUSjdVVjlrcjdIOVZKS2k5WTlKRHpMaHhyNnE0cTY3UHNXQ2RENi1WZHFYVWlTZV9XRmZ0bkhaQllkNnRDMUNORGRPNW1Md20zVmhZY3A1dG5HQk1hWUZrSy1TNzgtaUU?oc=5"
+   },
+   {
+    "titel": "GLOBALFOUNDRIES (GFS) Falls 4.5%, GF Score 85/100 - GuruFocus",
+    "quelle": "GuruFocus",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUWVHbGJiamZ6TV9wS2NLMThoUFNkMEsyZXpCSk91QzFuR21qZU5mNmF2OVB6M0llWTM3TlJJdVZJU1dhdVZ4UmlNYkhJQ2pZenpSa1BwcF9uakozYTFfOXR4R1hrWDA4V0hkekRCeUh1dDlnSEIxMUFOMmlKV2dlYXdHNUk3NXk3UkE?oc=5"
+   },
+   {
+    "titel": "Leverage Shares 2X Long GFS Daily ETF (GFSG) ETF Price and Holdings - Business Insider",
+    "quelle": "Business Insider",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajVpSzJGWHJfa2VmSnRWcjJ6eTQ4RWxnMk9pU0NMZHZ5Y3I5eGNyM2l2OXlMSlJmOGZHMFdEOXo0MC1vOVB3MzNVRmQ2SER1RjFyUjR5bUd6YU9JdElJaHMxZjczSHFvRjg0Mi1weDJXcXNUOGVySU9NVHIwNmg3dkktbGhSVmV1eVQ2bXdiVkpjQTdXdlptZkgxTQ?oc=5"
+   },
+   {
+    "titel": "Solactive GFS Emerging Markets Quality Style USD Index TR (DE000SL0MPC3.SG) - Yahoo! Finance Canada",
+    "quelle": "Yahoo! Finance Canada",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JNTRwQ21LaUpfMm9UWkNRY3AtdzlhS2NaNUZCYzZoN2xsblZacVkxNERoMDFtZVJialJqa2hXU3FIRU9vSzVmVnB4M2pGZDd6Qi1GNVdMNFVybWJLYnlraTU5VEo2dUU1LUlINl94dw?oc=5"
+   },
+   {
+    "titel": "Alta Park Capital, LP's GLOBALFOUNDRIES Inc(GFS) Holding History - GuruFocus",
+    "quelle": "GuruFocus",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83d1M5dmpkMHpyRVhLc3UwSWt6clR2NGMzMlRJdEx4Q0hWNlJVTVZJcDk3eGN4T0laSlJqYUN2dGRMY2lBODR4V3lUdjdOekZwdjdNeTd3TURtNUpwYmljOGl0MmVsMUp2al9HYW4ySE9sRHFtd2pqNllsMGQ?oc=5"
+   },
    {
     "titel": "GlobalFoundries Is Up 13% in 2026 but Has Lost More Than Half Its Value Since May. Time to Buy? - TIKR.com",
     "quelle": "TIKR.com",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU2F5TFIxSE1xck5vRHB5cmpFeVJLV0FyX3lzSzROUEZ2blR2SzVZNHU3cGl6UFl1Tm5INHVXajF0dnZ5OGpjVHBrbDQxVnpoT0V6YkkyNFpCR2lzeU9XNTJtT205bFczSVlaeWJrS2NDeEZWd0YxQl9QUXJKY2RhdXFfdEt4cl9CR19vWW5jdkR4S0pzdEhKN0EwUGpONEJPZGR3T0Z0SGlxN3V6cnJ1QUM1UkhxbldwVkE?oc=5"
-   },
-   {
-    "titel": "Can TSM's Texas Investment Boost Its Global Chip Industry Position? - The Globe and Mail",
-    "quelle": "The Globe and Mail",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObmpqMkdDaVRyN1JTRnFodV9tWVQ5RjlpT2w3TGczNzFQWVMwYnRFbkZpaE9QV3l5OWJqR3BHcXpacHhzaGlmOFA2c3dTTWZidUxHWUVDRXo3MmJGWmpxWTM0RUpCVGZicW84T0xSZU43R0daWVNEczd0ZTNGU1k2eDRBMVBDZDNJb1FfcDhldGJjQjFVMThOdFhqVzBwbDd0NE5LTWdpblIwNXVZNy1OZzdocE1Da2l3aDdqMWtySVZ4Y0NKTGhFRGFMVzNYZ083NFRDTUlSZ2ZiR0VhTlJ3cWVyaW5zODA?oc=5"
-   },
-   {
-    "titel": "GFS Between $33.43 Support and $48.87 Resistance - Stock Traders Daily",
-    "quelle": "Stock Traders Daily",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmtsTEdrQnp4NnBTdDJxTl8tTWhHaHp3WDBLcVB1djk3dlBEek5wSHFiRWU3bUEzTlR6bEJCTC13cVpvdEpPY21OQ0lOam80ZmRvWXByRzVXVzN4RHc5bkZtaHNOdEZuUkpPZ2YtY0k3SUFPb3NZbmhfUHg0U2tkLXU4X1JFRTB3Z1dJVmJ2Ukx6czNVbzcxcUdZX2pCNjZXaWl1YkdDWnF3LVFGejA5aGIxWnBVN0Vuc1ZqQi1LMmVSM0RTc2hfMUhtd2E2UVktc0l4bA?oc=5"
-   },
-   {
-    "titel": "Years in the making: Mike Hogan and Gregg Bartlett on GF’s next chapter - GlobalFoundries",
-    "quelle": "GlobalFoundries",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeW1Wb3J2Q3FuTzlNY0VfS1RXc3RxZTlxNDFEZDhHblhUVXNDZzBZLTIyTC1mdDdFb0doZzRPNmhEX0NNaW9EQThIWHBuc0o1UGVMSFlLeGlLX0FlN1dpank5ZDczTGh0c0tiVE02aVhuT01DR1ZZY3ZxemtvQnk3M1lUajZfZWphQTE4b1VwV1UtYkdQdVBjYWJWZy1ubXJlSGxHYjg2azZYdw?oc=5"
-   },
-   {
-    "titel": "It’s Just Business: Manufacturing moves from Samsung Electronics, GlobalFoundries and more - Plant Services",
-    "quelle": "Plant Services",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdEZwenhTWlFXUnZndXhpamw1ZnFXQ1BjSERBLXFwcDVvTllNWS1TY3A2YTI0V2E1TjVIM2xHZnFpLWV3S2pwazlXRWJZaUNwZ2RHUUJrZldVQnJPRGFvUmZlc2pQN2kxVkk3TDBXRFROUzRSdlhUTzY5aVI4aC15VEdHVnpSUUpCWFVTWENnYlVwWkZvTkN4bm9IZWxCVXNmS2s5TWNtd19QVGRQLURwNTJlUVVFNXJ3RE4wcDFGVmkxZG1jb2ZvYXpYT0tKRk5fdURVY0VVY1lnWVVoZ1E?oc=5"
-   },
-   {
-    "titel": "GFS Jan 2028 130.000 put (GFS280121P00130000) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMEJjbTJwTEZSRTMybmlOSXIycloxTnNGdExHQ1BzQzlIU18zOUNtXzNwcmtDUThnZGdvSE5WZ2Y4dkRVbU50UlVTZ205akpiQS1UR3JYUjJLWFdaQ3BZa0FYZzNBR21PWU12ag?oc=5"
-   },
-   {
-    "titel": "GFS Feb 2027 50.000 put (GFS270219P00050000) stock price, news, quote and history - Yahoo Finance Australia",
-    "quelle": "Yahoo Finance Australia",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wc1BsWUx0RDc3UmtHbDVfSmZycWVsNUFlaFlRZW83dHN0ZWNVRlh2NTh3U2x1dGVJV3B5S1RkWFVTd1RrSURodC1vdTlJT0ZpOGxGbW5vNTczM3c5eDlQQU9YUUs?oc=5"
-   },
-   {
-    "titel": "Solactive GFS Global Markets Quality USD Index PR (DE000SL0FXK4.SG) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZNEdZdVg3ZFlQb0VrRXE1cmp0WE9WM2VQbmZkZHh5Mzc1aXh6dGFHT3lJTXktVTZaZDg4VGR5VDVSZ2FQRVdXbTRHbHFyaFlrMl9UYk1SbmthTndkVEU3LQ?oc=5"
-   },
-   {
-    "titel": "GFS270219P00050000 Interactive Stock Chart | GFS Feb 2027 50.000 put Stock - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55UUlfOUQ4X0xpUThZY1luMTFJeUZLWTN0WjNlRGdxRHVfeHNBXzdMZzJvcXNsdUdjOXFrMDl2ODV3YmNvUkZBcU00MWhpWlRfRVpMUF94bUg3bVIxM0FJ?oc=5"
-   },
-   {
-    "titel": "Siemens collaborates with GlobalFoundries to deliver production-ready MRAM testing - DQ",
-    "quelle": "DQ",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS21wZ3ljbVlCdG53T2pjNEFWRnFRVW11cHk4ZWluSExJbFZzbG5ad1pTU0VINFN0QXRTRUhfazg4eWt4RjdaVTQ2UE1WUEJvUG1xc2hBT2VyRjFRQnFQcWhmbEdVVFllYmZpUTAwYkhjcm1yc0dsRzU3OVB0TmQxcGg0eThVZURaNmhQeE5sMHRHMlZsSENxUHNPc3RsWk00N3ZrV28yQXR4S1M3V2R6UmhPUjU2U0NUeGlWTnltaU5CcHBCaDR3TWln0gHKAUFVX3lxTE5LbXBneWNtWUJ0bndPamM0QVZGcVFVbXVweThlaW5ITElsVnNsblp3WlNTRUg0U3RBdFNFSF9rODh5a3hGN1pVNDZQTVZQQm9QbXFzaEFPZXJGMVFCcVBxaGZsR1VUWWViZmlRMDBiSGNybXJzR2xHNTc5UHROZDFwaDR5OFVlRFo2aFB4TmwwdEcyVmxIQ3FQc09zdGxaTTQ3dmtXbzJBdHhLUzdXZHpSaE9SNTZTQ1R4aVZOeW1pTkJwcEJoNHdNaWc?oc=5"
    }
   ]
  },
@@ -9449,28 +9454,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Die enorme Series-C-Runde von 960 Millionen USD unterstreicht das Gewicht des Startups, doch mangels eigener Börsennotierung und historischer Kursdaten bleibt das Urteil neutral.",
-  "kursanalyse": "Kein eigener Ticker oder börsennotierte Kursdaten abrufbar.",
-  "mustervergleich": "Keine historischen Kursmuster vorhanden.",
-  "nachrichtenlage": "Amca hat eine Series-C-Finanzierungsrunde in Höhe von 960 Millionen US-Dollar für die Re-Konstruktion von Verteidigungsteilen abgeschlossen.",
+  "fazit": "Amca hat eine beachtliche Series-C-Finanzierungsrunde über 960 Millionen USD für die Re-Konstruktion von Verteidigungsteilen abgeschlossen. Da das Unternehmen jedoch nicht börsennotiert ist und keine Kurskennzahlen vorliegen, bleibt eine neutrale Einschätzung angemessen.",
+  "kursanalyse": "Es stehen keine eigenen Kursdaten zur Verfügung, da Amca ein privates Startup ist. Der breitere Rüstungs- und Technologiesektor zeigt eine solide Verfassung.",
+  "mustervergleich": "Es liegen keine historischen Kursmuster oder Börsengangsdaten für Amca vor.",
+  "nachrichtenlage": "Die erfolgreiche Einwerbung von 960 Millionen USD im Dezember 2026 unterstreicht die enorme Bedeutung von Ersatzteil-Resilienz und Lieferketten im Verteidigungssektor.",
   "chancen": [
-   "Sehr hohes Finanzierungsvolumen stärkt die Entwicklungskapazitäten",
-   "Hoher Bedarf an heimischer Ersatzteilfertigung im Verteidigungssektor"
+   "Sehr hohes Finanzierungsvolumen von 960 Mio. USD in der Series-C-Runde",
+   "Hoher Bedarf an Re-Engineering von Verteidigungskomponenten",
+   "Strategische Relevanz für nationale Sicherheitsstrukturen"
   ],
   "risiken": [
-   "Vollständige Abhängigkeit von staatlichen Budgets",
-   "Keine Verifizierung durch öffentliche Börsenkurse möglich"
+   "Fehlende Börsennotierung und mangelnde Transparenz bei Finanzkennzahlen",
+   "Hohe Abhängigkeit von staatlichen Rüstungsaufträgen",
+   "Intrenger Wettbewerb im Verteidigungssektor"
   ],
   "beobachten": [
-   "Verteidigungshaushalte und Beschaffungsprogramme",
-   "Fortschritte bei der industriellen Skalierung"
+   "Verwendung der 960 Millionen USD für den Ausbau der Produktion",
+   "Mögliche Ankündigungen von Regierungsaufträgen",
+   "Langfristige IPO-Pläne des Startups"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Amca",
   "score_bei_analyse": 84,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -9519,22 +9527,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -9549,7 +9557,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -9584,12 +9592,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -9599,7 +9607,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -9609,7 +9617,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -9624,12 +9632,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -9679,7 +9687,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -9776,20 +9784,38 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
+   {
+    "titel": "The high cost of the lowest bid: Can India's private sector build a stealth fighter? - Deccan Herald",
+    "quelle": "Deccan Herald",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZS1fdWxNNkJMck5KSnZxRVo2R2lqZDBENzhjYnIwTEpEVWpkYVkxQld6RE56YVQwNktnOVdncVhHZUpTOHptX055WVpZaXRINXpzU2dnRmZVMVBmSDhFY1A5dVc4ZjQ2empkcUhJakExU3p3NlRtd0lXbVNRTms0TF9B?oc=5"
+   },
+   {
+    "titel": "Profile of a Champion – Jamie Dobson, 2026 AMCA British Vets Over 40 Motocross Champion - Dirt Hub",
+    "quelle": "Dirt Hub",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0RRRURiMHlubTdQVldsVUlubXp3aXlPMFlzUXFYTDBkLThxSk5nOTI2R2l5aUlRTlMweU9kUnYza2x6Nl85cjRveTdFNjRCQkV2ekdIVTc2RVpETVRsdmNQd3hRdy1IVFh1TS1pcHhZUTdJdlVwQkpsaVRfUmNUeFdfQVJHU1dUQTVKbld3MXREYVkycnIxOTNjVURmY1B3RnJ3RmwteFRsUHhCR3dGMg?oc=5"
+   },
+   {
+    "titel": "India's Defence Aviation Breakthroughs In 2026: HTT-40 Ankur, Tejas Mk1A, AMCA & More - NDTV",
+    "quelle": "NDTV",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYTNwaVp2OVJLOVFFeU5TaFJFQ1lsVE5IWThPclpFVUtOWTZUSW1IdnEtbWVtM21nZEtSY1dtekk3ZVlfN3BCSVJNYjVJTTZZT3lkN0hmZXB3Zk90U25oRXVHTExndHBKd1ZoZkNwZUc0SlhRTGxhSVM4cHlDTjVMUzd4R1dHeFViSm9wMEwwc0psM3FKQktBampzb1BXZTF1SXY1aF8wQTdaMW53UU5zT3dMT29teWM?oc=5"
+   },
+   {
+    "titel": "'The Gap With China Is Too Large': Ex-HAL Veteran On India's Fighter Jet Programme - NDTV",
+    "quelle": "NDTV",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWDI5RUdDWlJ6WDlPSTRMZWRiTERuM29wcXRIMW9vTkYxTW80OTlER19MOGVqSVY0Qnp0ai13TGlEcW5UcTQybW9NWDEyQnAwZHh6WU50X2lnNXpmU3dWZ0JETGMzRFFkc2FBZHEta2VGQkx6NGV2b3pmbDdzY1dhQUxnWFFIRlRLdHVfNlN4a3VEY3RBRm8yeDBxWG13aWQxMDg3eEZGbGNrRnFoMmZRSFctaGc?oc=5"
+   },
    {
     "titel": "India has 29 fighter squadrons as China's stealth jets grow - Mathrubhumi English",
     "quelle": "Mathrubhumi English",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXhaSW1ydHExZEFnd1hQeFJ1X0JseDEtSFVUWTJCNGtGLVN0WEVGMG9idl9qUE5ZdF9UN2pkRHNpRFlweUNLcE9qdVd2N3E4RE1EYTBJV1picVJFbGFKMndzc05Mclh0WTlySVNQNVpXRkZjenN2SWNXeUJsSEo0dnVjXy1XYmw2V195OXpncXlDVko4OERfS2dkbE5yVkVwcHQ4MHJtNFE5MUdEbC1Ma2o4QzhnV1dvQ2djZllMb1pNNEHSAcgBQVVfeXFMT0N4SS1wLXE5UHRlSkNLVkRrVHVuRW1hYk9yRDU1bjdBVW5QTzdDMWZ1SDNJajJ4MmltQW1mN1ByRmg2ZEIxSk54bDVocGx1UzhjWHNNdFEzYWlVRGRJNkJYcWFiWkdoTEkySTNTRlZYV1V6Z21RZERlNFBfeFBFZURwSHBfZzhfM2xwcWYxSHNjRWFoR3VvZHpKVEpHQ3pTT2dhWDQ5UklSUG92M2RUSjdKQ3NTWXZaSmxMbmpNMGhKbzl3WHcwU24?oc=5"
-   },
-   {
-    "titel": "For the Indian Air Force, the AMCA programme is the cornerstone of India's future security strategy - Meta-Defense",
-    "quelle": "Meta-Defense",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUR1Z2QwU3RENU9BSHlYQTl5MS16RXJCazFVQVlYeHRidGd0bjlQNFQ0ek5KYk81Sk1lX2lVX3ktSndCUGxZa2t2LV9oNVAzeWRHbVZMNTZqdTM2a2JXZVc3THJOMk5XeWNZVEVaTVUxVGxIeWUxSHJIZ1NVbl9YWXB3?oc=5"
    },
    {
     "titel": "Russia offers an upgraded Su-57 to India as New Delhi weighs its fighter gap and the AMCA timeline - Zona Militar",
@@ -9804,6 +9830,12 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXdEbHJGQUVJZUlldW5wTzI0MTNxdS1oa2M0SzRUVFItMExHclZ3Tk1lTmZIVk9BMngyTWdpdFV0NzE3bG94LS1BRXpZTkZVYm9qR2hHb2NWNTlqdV9uZmcwdFhwNmdfbjFFMUJxZ3J0MTdEc1VQUlZrRFlETmRKXzdrONIBiAFBVV95cUxPRGRKb1pSUy1vTWZTakFlM2hGbElzWC16NkNHTXZlWTljN29KdmdMeHFIN3F0RVo3bzBUaDBVTXE4dG5LVFplRnJJRkstZ1J0MFE2dnUwNENoR0o1NHgzSEhzd0Q3ZGhPSzg2d1JTRWwwYmlsSFp3bHlhT0d1aTBoT2pDY1ZhMWo3?oc=5"
    },
    {
+    "titel": "For the Indian Air Force, the AMCA programme is the cornerstone of India's future security strategy - Meta-Defense",
+    "quelle": "Meta-Defense",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTUR1Z2QwU3RENU9BSHlYQTl5MS16RXJCazFVQVlYeHRidGd0bjlQNFQ0ek5KYk81Sk1lX2lVX3ktSndCUGxZa2t2LV9oNVAzeWRHbVZMNTZqdTM2a2JXZVc3THJOMk5XeWNZVEVaTVUxVGxIeWUxSHJIZ1NVbl9YWXB3?oc=5"
+   },
+   {
     "titel": "Is Pakistan China's 'Live Lab'? Top Veterans On China-Pakistan Axis, Operation Sindoor, AMCA And LAC - The Times of India",
     "quelle": "The Times of India",
     "datum": "2026-12-21",
@@ -9814,30 +9846,6 @@
     "quelle": "Indian Masterminds",
     "datum": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDlsNEZLaHV6NGVBTFJsVU1WdGR0eHZMX0h0NEJxSExjRjFERFM2endHejE3MW45SE5nTzBkMWExd2lzaDVlWTEwaXo1NGNRcFpXUm1odGdHcFEwLV9fQUV6U3lFTGNkOUZBbWdObzRsVFdGQXFET3BqZnBRLU1OaWdDY1J4TGRiaF9TTkg0SDQ5TEQzdURpTWY5V2YzRzVBempLZjZzOHZpQ1ZhUXBYcXBnTkZ4cG16?oc=5"
-   },
-   {
-    "titel": "Video | China's 4th New Stealth Jet In 2 Years: How Far Behind Is India? - NDTV",
-    "quelle": "NDTV",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ2RYdFlRNkFEUXd4RVZjb0NKclpzMmk3WHZMemNTRTZ0VkVwZjVmVVB3QnZmQVZQUGlfdFJBNTlPT2w5R0lyUjB0QTQ5NmhIbzNaQjhtQU55eElkMDJtNnBTSEZkbWhOQzlNRHBVNFhpX25ZcWFLWENKWm5jNy1fbXVLTXJ5ZnIzbnBZOWZWT3hlUXQyaThKV1d2Rm5sdw?oc=5"
-   },
-   {
-    "titel": "Russia Offers Upgraded Su-57 as India Weighs Its Stealth Fighter Future - Defence Security Asia",
-    "quelle": "Defence Security Asia",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlkbjBtb1pzLXByMFhaZFFZaVZYaTYwcmJDUGhIODc2RTlYNzlBcnFMaUxmSmtwUW5XZXM2OWlzdklab2MzMlAtNm9VOWNsOGcwZkVSMFNlcVZfTFRiUGx4RDBXc1BfbjBIZ3RrMHhGdzhnendISE1WMVlNWmZ4TUljREpXZkR3ekpQSklB?oc=5"
-   },
-   {
-    "titel": "BEML Looks to Telangana for Defence Partnerships - Dailyhunt",
-    "quelle": "Dailyhunt",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWTBfZ1JtZkN6ejZlN0FsYWhEdTNVTjBSM0pTSUpldUJmMW9MZjJvcEZKVElrSlVUY2VPZGt3MDg3LUNwSk5GcF9hN1ZrZlN2aDEzeFpBY0dQby0wNmdETDZWcURsQVB1LTJtczRRMGhRaDhha1NTdC1INFl0bm9mWTZaemdTVVk4ME5XY25wdlpvMjBteXV2a09RekdBN01oLVViYlcyZ0kwTmNvWXZuUENMZTdzMHFuS0l2M29waDlIYWhiUFhzVVBOSkx5M3N5WXdBZl9Zb3hadnc?oc=5"
-   },
-   {
-    "titel": "Russia Proposes Joint Su-57 Production in India as New Delhi Weighs Fifth-Generation Fighter Option - SSBCrack",
-    "quelle": "SSBCrack",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ1RBSzZ5TVNaSExhcmZaSVBfUmJheEZkZlFuUEtBQWtUUUhIdkxoZTJUZDdHNlRxNDl4d1pQZWVmMUpOQjhuU3NzSzBaUmxSeU9WaHlpbF92VUdURnVTUFJJUHhseGtJWktGYzlvdTdFbHBCNW94TzRzQVJVMmdlbDlUMkpmU2Vta0pURVZKWDBlTlJST19NbDVTV3JmU2hGNU5FdlZzVExqZThVdmFrRWphQmZvSGc3S2RuTHdJMUsxSWRN?oc=5"
    }
   ]
  },
@@ -11673,28 +11681,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Die Verlängerung der Partnerschaft mit GlobalFoundries sichert zwar die Hardware-Basis, aber die extremen technologischen Hürden und fehlende Börsennotierung begründen eine neutrale Haltung.",
-  "kursanalyse": "Keine eigenen Kursdaten abrufbar; Vergleichswerte im Quantensektor weisen hohe Volatilität auf.",
-  "mustervergleich": "Keine Mustervergleiche verfügbar.",
-  "nachrichtenlage": "PsiQuantum und GlobalFoundries haben ihre Partnerschaft im Bereich Silizium-Photonik um drei Jahre verlängert.",
+  "fazit": "PsiQuantum hat seine strategische Partnerschaft mit GlobalFoundries im Bereich Silizium-Photonik um drei Jahre verlängert, was die technologische Basis sichert. Mangels eigener Börsennotierung und direkter Finanzkennzahlen verbleibt die Einstufung auf neutral.",
+  "kursanalyse": "Es liegen keine eigenen Kursdaten vor. Sektor-Peers wie IonQ, Rigetti und Quantum Computing zeigen eine hohe Volatilität mit starken Monatsgewinnen nach vorherigen Einbußen.",
+  "mustervergleich": "Es sind keine historischen Kursmuster für PsiQuantum verfügbar.",
+  "nachrichtenlage": "Die im Dezember 2026 bekanntgegebene dreijährige Verlängerung der Kooperation mit GlobalFoundries stellt die Bereitstellung essenzieller photonischer Hardware sicher.",
   "chancen": [
-   "Gesicherter Zugang zu etablierter Halbleiterfertigung",
-   "Fokus auf fehlertolerante, skalierbare Quantensysteme"
+   "Verlängerte Partnerschaft mit GlobalFoundries sichert Hardware-Fertigung",
+   "Fortschritte in der Silizium-Photonik für skalierbare Quantencomputer",
+   "Starke institutionelle und industrielle Vernetzung"
   ],
   "risiken": [
-   "Extrem hohe technische und physikalische Herausforderungen",
-   "Keine direkte Investitionsmöglichkeit über die Börse"
+   "Keine Börsennotierung und fehlende öffentliche Finanzkennzahlen",
+   "Extrem hohe technische Hürden bei der Skalierung von photonischen Qubits",
+   "Intrenger Wettbewerb im Quantencomputing"
   ],
   "beobachten": [
-   "Kommentarfristen zu Kontrollen kritischer Quantentechnologien im Februar 2027",
-   "Fortschritte bei der Photonik-Skalierung"
+   "Umsetzung der verlängerten Partnerschaft mit GlobalFoundries",
+   "Technische Meilensteine bei der Qubit-Skalierung",
+   "Mögliche Pläne für einen künftigen Börsengang"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "PsiQuantum",
   "score_bei_analyse": 82,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -12628,22 +12639,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -12658,7 +12669,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -12693,12 +12704,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -12708,7 +12719,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -12718,7 +12729,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -12733,12 +12744,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -12788,7 +12799,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -12912,71 +12923,12 @@
     }
    },
    "muster": {},
-   "fehler": {},
-   "stand": "2026-12-22"
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22PsiQuantum%22+when%3A7d&hl=en-US&gl"
+   },
+   "stand": "2026-12-23"
   },
-  "news": [
-   {
-    "titel": "It’s Just Business: Manufacturing moves from Samsung Electronics, GlobalFoundries and more - Plant Services",
-    "quelle": "Plant Services",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdEZwenhTWlFXUnZndXhpamw1ZnFXQ1BjSERBLXFwcDVvTllNWS1TY3A2YTI0V2E1TjVIM2xHZnFpLWV3S2pwazlXRWJZaUNwZ2RHUUJrZldVQnJPRGFvUmZlc2pQN2kxVkk3TDBXRFROUzRSdlhUTzY5aVI4aC15VEdHVnpSUUpCWFVTWENnYlVwWkZvTkN4bm9IZWxCVXNmS2s5TWNtd19QVGRQLURwNTJlUVVFNXJ3RE4wcDFGVmkxZG1jb2ZvYXpYT0tKRk5fdURVY0VVY1lnWVVoZ1E?oc=5"
-   },
-   {
-    "titel": "PsiQuantum investors split on valuation amid quantum rout - Forbes Australia",
-    "quelle": "Forbes Australia",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMVI1NXJwdHdvdzdkeWFmT0hFZndrZzdiT3B3bWtHZHBIVkd3dzRqalVDZVJlXzhUeGRMVEFrU1BickVZcjZlb2JRb0xQZmE5Z3Vjcm9ubWRROUI3TE5xM2xEeUVERTVVUVpidXMyMldQbHRNQUdNRjFMOEhWdlRoN2d1a0xScFlWZ3ZMTWlnTzkybEFmRUtuNHFFOA?oc=5"
-   },
-   {
-    "titel": "AMD - Advanced Micro Devices, Inc. | News - OTC Markets",
-    "quelle": "OTC Markets",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd1Z2Z0JPTnM3bWdoLUgtaHVicDJRbFNjX3NBWUhGQ20wSjRYZ09GNzI2T2tVdmJpNkpTWWQ3SXIydGZGakNmUTQ1RE9GN2R0VjJKUWdNazduSTF2bW9CUnlxMEZGUjJNM2lyTExNZkY4cXVUNkdhaGJaRXVEYU9FUEdPN2FDQ1dZb3UwVU9lQXhEUmkwZE1ucHVIV2R2Z1NadklBb1pYNTR5Sm1XU2wxNWJlV3lUdGlYV2xLallibHhJWkFmVEs0RWVLVnNBMENPdm5jT3dXY09KMUp5MldzRzdoeU4yMHJzTzJv?oc=5"
-   },
-   {
-    "titel": "PsiQuantum, Boggo Road Innovation Junction link up to tackle molecular biology challenges - Quantum Zeitgeist",
-    "quelle": "Quantum Zeitgeist",
-    "datum": "2026-12-16",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQlFrVzlkRTVuLVAzZ1VRbkVON2hRNVNJRDJlT25JYktYRFpZTXFURDR6ZUtuN2xfYl9wc3R1WUFOVG1GVDl6cUJfOTFwdWdja0lRajJPdm5pQTRYTXpqc3pHVU1SNzlzU1NlMFlqSHphNUNxUWxfdVhFTkNhSmoxSVBOV1lpdWVoblE?oc=5"
-   },
-   {
-    "titel": "PsiQuantum - 2026 Funding Rounds & List of Investors - Tracxn",
-    "quelle": "Tracxn",
-    "datum": "2026-12-16",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSFZDeXRPcEVxTWQwdGJNVWY3eXlRbUJYZ0tLMWl6Vk8yU2tZb05zaEp3MnVOZ2IwWGlUcjdJVnFCNXlzUlFtTzM3c1RITElvUzBsd2RGdjR5dHd6MG16TUZlRzVFbWZzRzhMbUJxU2EyTUhCeVVUa1VjSTNWS3ZNal8wNzJLUGhnZXdxVFV4OTdwMGdicTZmWjlqUThnMG9OMDczQ0VuLVlYWE1kZ0E?oc=5"
-   },
-   {
-    "titel": "PsiQuantum Says National Security Drives The Post-quantum Race - Quantum Zeitgeist",
-    "quelle": "Quantum Zeitgeist",
-    "datum": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14dWkta205WTdpVXpSQklSQmh2bzZURVlJTmxtamNaMmFBVlBMV05CNHlkbXBwT0ZmLURpZUp3c19LUTdzXzNZeEt1ZEVSTFNwNDBRNW44STNkSFVpUjRPUThSSEZDOFpyMXlxYTEyWHdDcjllNlNfWi15S09LN0U?oc=5"
-   },
-   {
-    "titel": "PsiQuantum and Brisbane's Boggo Road Innovation Junction join forces to bring quantum computing to drug discovery - PharmaDispatch",
-    "quelle": "PharmaDispatch",
-    "datum": "2026-12-15",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkx5SXZPR0VzRXZVZ3RwUWNVYlJhMENnSFcxaTFhUHB0c0ZjQlQ0ZVlKVmJESmRoMHBGZWxoYVliZDlLSUZRZHM0VlZwUWhVQThpOUpqdjNiWk5UMktNclBMX1Zxb1VvWkJWTmR2ZE1QU2NEa05Ud3pmYm96dGx3SUdIbWQzZWRTWjJBU0dkSWJhYzBBY085Z1ZDaWVPM3p5SkkyUU1EZllYNHlfRUJEdzM5LVo0bHVrS3ZoSzBIQlltWlctc3I0?oc=5"
-   },
-   {
-    "titel": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership to Advance Utility-Scale Quantum Computing - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-09",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYlQtNzNuZXRYbmduTW9tOWZHTUpya1ZMcTBQcGotV3pSdWFfN05MaUh4bHVHNEFMOGtNeE1iUWk3aDNaTk1TRTJBVnBYcl9Bd21DeHRYeGhOVTJ4azZDY2NlMlJXT2JqZG5GeDlyMS1JT0I1R0tGYW1CZTkwNWkwNDBDQmYzdHYwcUZGdDAwWXhyTWFlTEFmdmtLWjdobnFYRTctcFloakpCZ2c3ZmNMaG92VGdXdw?oc=5"
-   },
-   {
-    "titel": "PsiQuantum IPO: Status, Valuation and What to Know - Admirals",
-    "quelle": "Admirals",
-    "datum": "2026-12-02",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XUkduTUNZM3lfMW5SbUNnNV9vdEhSc0ZkZG5vQUhHSEVDZ0VSSHdOTm1HSGRHOUpEYWViSUJ0NkctTlIzdVhBZWpFVVZDSlVWM0lkTmpaaDg0QV9SRFRnQklDdWU4WF84TURNSjZzSVJkOU5nS0E?oc=5"
-   },
-   {
-    "titel": "AMD Enters the Trillion-Dollar Quantum Computing Race, Partnering with PsiQuantum to Develop Infrastructure for Fault-Tolerant, Utility-Scale Systems! - www.tmgm.com",
-    "quelle": "www.tmgm.com",
-    "datum": "2026-11-16",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYm45LXhZY2p0SlAtZ1U5RjhBNkVFS2RiN3NCLURVb3JSYVluV2ZkQWc5XzNVMVotMFlJZWNuQl9oY1Z2Q3BTWXV1d1dLQjFYWTBVWXhQRTl2bTA3VjJVU29VUHIzZGVfeGVwNG9IcXMtV1JHSkppNkpLNEl1RkVqTXZLRWJMNjEzeWc?oc=5"
-   }
-  ]
+  "news": []
  },
  "oracle": {
   "aktueller_stand": "Börsengang erfolgt",
@@ -61417,47 +61369,50 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "RR.L",
   "urteil": "positiv",
-  "fazit": "Gestützt durch einen massiven Regierungsauftrag über 773 Millionen US-Dollar und solide Kursrenditen zeigt sich Rolls-Royce robust, wobei jedoch die Abhängigkeit von Rüstungsetats besteht.",
-  "kursanalyse": "RR.L steht bei 1484,6 GBX mit einer starken 1-Monats-Rendite von 16,7 % und einer 1-Jahres-Rendite von 28,5 %.",
-  "mustervergleich": "Der Mustervergleich zeigt einen 20-Tage-Median von 1,2 % (Grundrate 0,4 %) und einen 60-Tage-Median von 7,6 % (Grundrate 2,1 %) bei 5 Treffern.",
-  "nachrichtenlage": "Die britische Regierung hat Rolls-Royce einen Großauftrag über 773 Millionen US-Dollar für U-Boot-Reaktorkerne erteilt.",
+  "fazit": "Rolls-Royce erhält einen substanziellen Rüstungsauftrag über 773 Millionen USD von der britischen Regierung für U-Boot-Reaktoren, was die starke Marktposition untermauert. Da zudem der Kurs nahe am Jahreshoch tendiert und positive historische Muster vorliegen, ist das Urteil positiv.",
+  "kursanalyse": "Die Aktie von Rolls-Royce (RR.L) steht bei 1492,0 Pence mit einer soliden Einjahresrendite von 28,6% und einer starken RSI-Bewertung von 67,4. Die Volatilität ist mit 39,2% vergleichsweise moderat.",
+  "mustervergleich": "Historische Muster zeigen in 80% der Fälle nach 20 Handelstagen eine positive Rendite (Median 7,9% gegenüber 0,4% Grundrate) sowie nach 60 Handelstagen (Median 6,7% gegenüber 2,1% Grundrate). Die Fallzahl beträgt 5 Treffer.",
+  "nachrichtenlage": "Die Vergabe des 773-Millionen-USD-Auftrags durch die britische Regierung im Dezember 2026 bestätigt die strategische Relevanz der Nuklear- und Rüstungssparte.",
   "chancen": [
-   "Langfristig gesicherte Einnahmen durch staatliche Rüstungsaufträge",
-   "Starke Marktposition bei Nukleartechnologie und Antrieben"
+   "Großauftrag über 773 Mio. USD für U-Boot-Reaktorkerne gesichert",
+   "Starke fundamentale Entwicklung im Rüstungs- und Energiesektor",
+   "Gute historische Muster mit hoher Trefferquote nach 20 und 60 Tagen"
   ],
   "risiken": [
-   "Hohe Abhängigkeit von staatlichen Budgets",
-   "Geopolitische Risiken"
+   "Hohe Abhängigkeit von staatlichen Rüstungsbudgets und geopolitischen Entscheidungen",
+   "Kurs befindet sich nahe am 52-Wochen-Hoch, begrenztes kurzfristiges Aufwärtspotenzial",
+   "Regulatorische Risiken im Nuklearbereich"
   ],
   "beobachten": [
-   "Kommentarfristen zu nuklearen Bestimmungen im Januar 2027",
-   "Makroökonomische US-Daten"
+   "Ausführung des U-Boot-Reaktorauftrags",
+   "Weitere Rüstungs- und Energieverträge der britischen Regierung",
+   "Gesamtmarkt- und Rüstungssektortrends"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Rolls-Royce",
   "score_bei_analyse": 86,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "RR.L",
    "kennzahlen": {
     "RR.L": {
-     "kurs": 1484.6,
-     "stand": "2026-12-22",
-     "rendite_1m": 16.7,
-     "rendite_3m": 0.2,
-     "rendite_6m": 6.7,
-     "rendite_1j": 28.5,
-     "rendite_ytd": 29.1,
-     "volatilitaet": 39.4,
+     "kurs": 1492.0,
+     "stand": "2026-12-23",
+     "rendite_1m": 11.7,
+     "rendite_3m": -0.7,
+     "rendite_6m": 5.1,
+     "rendite_1j": 28.6,
+     "rendite_ytd": 29.7,
+     "volatilitaet": 39.2,
      "max_rueckgang_1j": -25.9,
-     "abstand_hoch_1j": -5.5,
+     "abstand_hoch_1j": -5.0,
      "trend": "seitwärts/gemischt",
-     "rsi14": 66.6,
+     "rsi14": 67.4,
      "erster_handelstag": "1988-07-01",
-     "volumen_faktor": 1.9,
+     "volumen_faktor": 0.9,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-10-09",
@@ -61876,8 +61831,8 @@
      ],
      [
       "2026-12-25",
-      129.2,
-      1484.6
+      129.8,
+      1492.0
      ]
     ],
     "GE": [
@@ -62201,7 +62156,7 @@
      [
       "2026-03-06",
       111.0,
-      193.9487
+      193.9488
      ],
      [
       "2026-03-13",
@@ -62226,7 +62181,7 @@
      [
       "2026-04-10",
       130.7,
-      228.3782
+      228.3781
      ],
      [
       "2026-04-17",
@@ -63229,22 +63184,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -63259,7 +63214,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -63294,12 +63249,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -63309,7 +63264,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -63319,7 +63274,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -63334,12 +63289,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -63389,7 +63344,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -63517,58 +63472,82 @@
     "treffer": [
      {
       "ticker": "BWXT",
-      "von": "2020-02-21",
-      "bis": "2020-05-15",
-      "aehnlichkeit": 0.84,
-      "danach_20t": 7.9,
-      "danach_60t": 7.6
-     },
-     {
-      "ticker": "BWXT",
-      "von": "2025-10-27",
-      "bis": "2026-01-22",
-      "aehnlichkeit": 0.81,
-      "danach_20t": 0.1,
-      "danach_60t": 10.8
-     },
-     {
-      "ticker": "BWXT",
       "von": "2022-04-18",
       "bis": "2022-07-13",
-      "aehnlichkeit": 0.79,
+      "aehnlichkeit": 0.81,
       "danach_20t": 1.2,
       "danach_60t": -3.2
+     },
+     {
+      "ticker": "BWXT",
+      "von": "2025-10-30",
+      "bis": "2026-01-27",
+      "aehnlichkeit": 0.8,
+      "danach_20t": -1.9,
+      "danach_60t": 6.3
+     },
+     {
+      "ticker": "RR.L",
+      "von": "2025-03-13",
+      "bis": "2025-06-10",
+      "aehnlichkeit": 0.79,
+      "danach_20t": 9.8,
+      "danach_60t": 23.0
+     },
+     {
+      "ticker": "BWXT",
+      "von": "2020-02-21",
+      "bis": "2020-05-15",
+      "aehnlichkeit": 0.78,
+      "danach_20t": 7.9,
+      "danach_60t": 7.6
      },
      {
       "ticker": "GE",
       "von": "2018-10-31",
       "bis": "2019-01-29",
-      "aehnlichkeit": 0.79,
+      "aehnlichkeit": 0.76,
       "danach_20t": 27.1,
       "danach_60t": 6.7
-     },
-     {
-      "ticker": "GE",
-      "von": "2022-08-22",
-      "bis": "2022-11-14",
-      "aehnlichkeit": 0.76,
-      "danach_20t": -3.4,
-      "danach_60t": 21.4
      }
     ],
-    "median_20t": 1.2,
+    "median_20t": 7.9,
     "anteil_positiv_20t": 80,
     "grundrate_median_20t": 0.4,
     "grundrate_positiv_20t": 54,
-    "median_60t": 7.6,
+    "median_60t": 6.7,
     "anteil_positiv_60t": 80,
     "grundrate_median_60t": 2.1,
     "grundrate_positiv_60t": 57
    },
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
+   {
+    "titel": "This One-Off Rolls-Royce Spectre Celebrates A Couple's Love Story - Motor1.com",
+    "quelle": "Motor1.com",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1dHMXpmVjhwWG1XbFBfNnlnOU5UTFRpMXE2WS0xQ1VNVFBfNHVmXzUxSGlmWTl1RXdBWkNJTFFtX2xYM2hudzFMY0Qyd2RWSVFmS1htZkdtN3EwXzRYZUFaUG5VN1JsV1NmUFFkcnNrZUpLZDhqeW1sWXlNcE9JZg?oc=5"
+   },
+   {
+    "titel": "Rolls-Royce Built An All-Pink Cullinan For Someone With Eccentric Tastes - bmwblog",
+    "quelle": "bmwblog",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96RTY5MV9ScW5DYVNYUU9YbjI3cTUyRHViTnJGQkkxTlRaTEpEb3MyUmtSYTlkbXhYZFBhUXVHbk9BOUJIMEZabkRaYTA4Rmt4dmFWNlVXLUlNRGhiQ3N3SGtyZUF1MU1qdld4anE3X3cyZmtpTFpsVXFNbw?oc=5"
+   },
+   {
+    "titel": "This Custom Rolls-Royce Spectre Was Inspired by an Famed NYC Hotel - Robb Report",
+    "quelle": "Robb Report",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdEpxYnRVUTdpS1JHMnNlTV94TzZaanl6OHdZSURxRGFmX180OHd3bXpQYmhPNzA5MTFPT2owNXBRak92bmJFY3YzNGpMX3N0Yllyd2ZZVW82ZGhsa29XdGZ6WGNQVDlZZmNNSzJsQkpaV2hTNUtCOG81LUxWenRhY1BLSENxcGU0bnJjbHBENUtXeUtx?oc=5"
+   },
+   {
+    "titel": "The Baccarat Hotel New York-Inspired Rolls-Royce Spectre in Photos - Robb Report",
+    "quelle": "Robb Report",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRnM2c0dVcExZTGZYMDFVeGdaQ053TE5VNjdYNHlwTzhOdm9ubkFTTy1OTjlEMHpka3dFQmdId3RXVGpJRm45MTVINmhHZHhyMFluaHIxVmk0YWlrQWJSN2J0QkR1eUFnWDdkUXlSN04xUkplQmo0Tlhnd3gzczNxeUxrMXpMVk8zZWFvblk0Q3ozTmEzTnZLRG9COS0wODluQnhIdnJFeXg?oc=5"
+   },
    {
     "titel": "Here’s why Rolls-Royce shares could hit £19! - Yahoo Finance UK",
     "quelle": "Yahoo Finance UK",
@@ -63576,58 +63555,34 @@
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlZadjBSLVdXR0ZJZkxPb1g2M2NVQThSM05aVWlPVjR0Z1NoSDY2akFrR3cwY2Y4bjljcmxPUmF5Mk9wZ1VKYkNSaEhrQWlWbkVlMmdPNWYwUWF6RTlUTnV2bjR1LWllT28wdjNOazNQY2tDZUFGTTlJX2M4MHNjdjdHRQ?oc=5"
    },
    {
+    "titel": "£1,000 in Rolls-Royce or Lloyds shares for 2027? I’ve crunched the numbers and got a surprise - Yahoo Finance UK",
+    "quelle": "Yahoo Finance UK",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RU0F3RmhXdFhHNlVreWRib0FFSkI2S1c2T1g0WWU1Y1VVblhqRnp0aHh3Z2dyV0pnRW1vSlp1aUdZUk5BTVUydWF0U2NNcE1LSlpkQUdmVzZ1UTA4R0lyVnZ0OW41bU1RX3psUEZMTG5NMmhyVXNkQ09neHRYZw?oc=5"
+   },
+   {
+    "titel": "This Custom Rolls-Royce Spectre Was Inspired by an Famed NYC Hotel - Yahoo News Singapore",
+    "quelle": "Yahoo News Singapore",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMWdYQkNmVGZqLXVpQUxsYXZMNG9ZelBMMWpna3ZmWHZ3el9MNlNoNm9nakZpNEx6MklZYVliZENUZy0zVUh5UFR5RWc1clJaN3BRTzU1RFYxQ2hnT2dGclRHZm9XOEFwbkZhR3BIQndmY3NwYnZKZnJXS2hDODZTc2twVQ?oc=5"
+   },
+   {
+    "titel": "The Baccarat Hotel New York-Inspired Rolls-Royce Spectre in Photos - Yahoo News Singapore",
+    "quelle": "Yahoo News Singapore",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbmZmdTdQWFE0dlhiU2hCZWhDY1RNZ0ZJUGxCNl96YkNkWlY1UjVxSHZ0czNrS0puV08zMEc1aWIza09vemw5VDZJeDUwckxtZzNkLS11eVFzRWwyRkJ3bTlYdHdpSjdaRTFXcm45LXRNQ0lxOEY1cnVtb2t3a2tBaA?oc=5"
+   },
+   {
+    "titel": "Rolls-Royce Holdings plc Market Cap – TURQUOISE:RRL - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xanA1Tk9PVGRxYTNJS1JFWmNjZzdSZE9mbUh5aDdOZXdXQmY1Nm9BVlpja0gyS3pLSmd4TzRHdUFKUnlwMS0td1dIamZvei1lZ2RfN1pCZWNBZ21SUkpQZE9hamZGTndiQ0Rqa1dJMzdEMFZkand1Y0VNU0g?oc=5"
+   },
+   {
     "titel": "An Evening with Rolls-Royce - Modern Luxury",
     "quelle": "Modern Luxury",
     "datum": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3d3JoMXU0WWpvdGhzc2dDcWNOMVNqanIycXZCUm9fWkU0a2hCeUZLR2tQT09heHZjQk16OE9yQ3JtYTZoVUxCYmQ3NEd2UVV3QkQwcEFJY1o2QVNNdll1RktsS0pHZmdM?oc=5"
-   },
-   {
-    "titel": "Rolls-Royce Holdings rises Monday, outperforms market - MarketWatch",
-    "quelle": "MarketWatch",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0UtUkdCUmpmR3FIVHJmTXBfUXdTWTdPQ29rZWZ0Z3pwSThFSnZoSV9zbVBqaDVGSzhHYkZyM3B3OGNoZVRSYm5YV1lxSDVrZWFKcXVMWEZvdEgwYUhqNm1xZ25TdlhWZmdxWklXekdNM2hINVEzWGJhNW44LXpiZmpmWjVsVmhLOE1KbnhfeFZBTWQ5VDdJRm0zQUtvRF9Vc1JlbmphT09pNUtqYnZwQThn?oc=5"
-   },
-   {
-    "titel": "A Bespoke Rolls-Royce Spectre Inspired by Baccarat Hotel New York - duPont REGISTRY News",
-    "quelle": "duPont REGISTRY News",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc0FLbV9hNC1wWTBQSnRYNVdzOVJlWWlOaTJ6bGUyS2h4NC1PZW1aLXdRU0szVVpuTVJnQVVsa2VnTk15N1V2VFdocmp3Q0xoSjgyVjhTR0FCckNCcnhEcmZxQlhwcExoQS1VZms3YXJTSFg4T2swUWgzTTlXeDF6UUFJdDBmY3F6VTBUZFNnamFyVmVCNEY5NTVPNm15NmtUc0R5eGx1T19fMTBsYkpYNUJsZ0JQeEJoQkVLYg?oc=5"
-   },
-   {
-    "titel": "Rolls-Royce's Latest Interior Trim Has A 1,000-Year-Old Secret - Motor1.com",
-    "quelle": "Motor1.com",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwMjNMZFdzRGdhY1JhcE1aT1RlYWl4T3hSRDlhMGJycEdPV3lYWFV0Rzl6a052R2pJMm1HX250RWVNcktiWFBRaUJkVjQwMlN0ZFNQdEh2d3FtZU15UWZsV0o2OVdWb0RjRDROdGllMlg3NDl5V0s0VW9R?oc=5"
-   },
-   {
-    "titel": "Rolls-Royce Spectre and Cullinan Try Out the \"Donk\" Trend, Get Rendered on Huge Wheels - autoevolution",
-    "quelle": "autoevolution",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTW1lX2FFYy1rRFdfRnVFMm1CYUZQY3VqS0NaMWRxOENEMEhqN2tjVFNaREJfZXUzc3gyLVplYVZmOXZTUGRMblR1bW5IZklfWmQzUjFJWWxqWC0wQUx4ZGRCZ205SVlscXhnMFVBY0RvTkU2NURfRTE3Xy04d2lUSWoweVhIdjQtQXFsZDgzN3BrYlgxaENsS0kwRm81QmdEZHRCZ1oyZ19kamYtYTZwaDhvblhUWmJIY0RaU2paTm1KZm9wTkhMcWdB?oc=5"
-   },
-   {
-    "titel": "A Door on a $2.2 Million Rolls-Royce Weighs 154 Pounds—Tech Master Tested It Against a $54,000 Car - MotorBiscuit",
-    "quelle": "MotorBiscuit",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT3lYQWNLc3lieWFrM0x4NDRhNUN2eDFpdWRNRjk5V2toRlJibjhJcmpIR1NnWDVzdkF0SjdMZF9kRk10eXZXMVN5SDNWWmhwMzRndVFWSWZOQ1VSdzAzQ1Z6bGh1ZlVQZWtneGM0YjAtcVNkZ2JrUWoyVEwyWkVJNTdQWDBfQVFDRWw5elVXb0tHbmRoQlNVdlNwOUM1TGhJaG1XdzBfNE9OZEJMcXduOGctNU1HaU1CQzdLTTQxbDlEQkE?oc=5"
-   },
-   {
-    "titel": "Rolls-Royce Unveils the Cullinan Dreamland, a Bespoke Build Realizing a Father and Daughter's Dream - Hypebeast",
-    "quelle": "Hypebeast",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NVVdrZnFzSHJyT2FPYmFybXVTNU13MXlWd1Noa2RTN1o3M3BiUHlIaTM4RnNybnZTUU5pQXhybnhMZktVbHd6N0NBTkU1Y3Z1MTVYcXRrUXN4MjdmbHlPN2pnTk55R2FFQkxtX3VpVlh0TmFjMll2Y3NxLW4?oc=5"
-   },
-   {
-    "titel": "Rolls-Royce called its V8’s power ‘adequate,’ but a 1963 boat-engine deal put it at about 240 bhp - NewsBreak: Local News & Alerts",
-    "quelle": "NewsBreak: Local News & Alerts",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM1lpaUlYUG1ZTURKSnF5VUdpR1RNMldhM0ZNWm56b2ZNZkpFZkVqOU53RTNVTHcyY2JRUlZfb2JISzFjUHVOcEZGZVJVR2Z0dkt6emlpeWtCZFp2bXpCOW1sbDhuZzlnZmtWYjBkclNfajZIUVozazRKV2VOa1hSLVhEV2NrZUlLeUZTN1VlLU83ZFRLRHpaRmxUM2dTVWp0bXJtUl9ZNXdWMWpQcWtCeWRoX0stQjA0clNHdFZTVWp4Uldwc3FxM3VEaE51dllHdW9PbTM0T1R0bkdTQlZkdS13dHFBQkpYdm9fN0RoUDg?oc=5"
-   },
-   {
-    "titel": "John Lennon told how a London woman hit his psychedelic Rolls-Royce with her umbrella, yelling ‘You swine!’ - NewsBreak: Local News & Alerts",
-    "quelle": "NewsBreak: Local News & Alerts",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ3ZhYlVJcWY3LXoyR3M3MG1QRVFsREE5R2xJWmJNYmdJTWxjUnB1WnEtWVlNRjd0YUUxM0dUSExaLWxPQU9oZ3NLVFJDQTRscjNzbFRueXpjM2w0bkVPYkwwYzhuc1VnR3gyRkxlT29KSFJaRkF6RlNoWUZQUUNKc1hwMU5oYXdoaS1BT0xSSnFGUS1hQ0IzLUZub1Zhd25uMUljbmhkN29UU0dlTElZazEzaTBkWlY0RUtwOXN4LXN5akk5YWxKYmQwQmk5SkxiNTd5OHRUMER4SEF3V1R4V2FmWFdyMkNkUnNfRGZueWZzalVJcm5TczFhRm0?oc=5"
    }
   ]
  },
@@ -81837,28 +81792,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Der Großauftrag des Pentagons in Höhe von über 900 Millionen USD ist ein großer Erfolg, doch mangels eigener Börsennotierung bleibt die Bewertung neutral.",
-  "kursanalyse": "Keine eigenen Kursdaten verfügbar; Vergleichswerte im Sektor zeigen teils starke Ausschläge.",
-  "mustervergleich": "Keine Mustervergleiche verfügbar.",
-  "nachrichtenlage": "Hermeus hat vom Pentagon (DIU) einen Auftrag im Wert von über 900 Millionen USD für die Entwicklung von Hyperschalldrohnen erhalten.",
+  "fazit": "Hermeus hat einen substanziellen Pentagons-Auftrag (Defense Innovation Unit) von über 900 Millionen USD für die Entwicklung von Hyperschalldrohnen erhalten. Da das Unternehmen jedoch ein privates Startup ist und keine eigenen Börsenkurse vorliegen, ist eine neutrale Einordnung sachgerecht.",
+  "kursanalyse": "Es stehen keine direkten Kursdaten zur Verfügung. Börsennotierte Rüstungs- und Raumfahrt-Vergleichswerte wie Rocket Lab (RKLB) oder AeroVironment (AVAV) zeigen im letzten Monat starke Kursanstiege zwischen 34% und 65%, bei insgesamt hoher Volatilität.",
+  "mustervergleich": "Es gibt keine historischen Kursmuster für Hermeus. Die Entwicklung vergleichbarer Raumfahrt- und Rüstungsfirmen nach dem Börsengang zeigt langfristig hohe Ausschläge (z.B. Rocket Lab mit 527% seit IPO).",
+  "nachrichtenlage": "Die im Dezember 2026 gemeldeten Aufträge der DIU im Wert von über 900 Mio. USD bis hin zu 1,15 Mrd. USD für das Quarterhorse-Projekt validieren die Hyperschall-Technologie des Unternehmens nachhaltig.",
   "chancen": [
-   "Starke Validierung der Hyperschalltechnologie durch das US-Militär",
-   "Langfristig gesicherte Projektfinanzierung"
+   "Großauftrag des US-Verteidigungsministeriums über mehr als 900 Mio. USD",
+   "Führende Positionierung im Zukunftsbereich der Hyperschall-Luftfahrt",
+   "Starke Validierung durch staatliche Verteidigungsbehörden"
   ],
   "risiken": [
-   "Hohe technische Hürden bei Hyperschallanwendungen",
-   "Keine direkte börsliche Verfolgbarkeit"
+   "Privates Startup ohne börsennotierte Aktien",
+   "Extrem hohe technische Hürden bei Hyperschallflugzeugen",
+   "Vollständige Abhängigkeit von staatlichen Budgets und Rüstungsetats"
   ],
   "beobachten": [
-   "Meilensteine bei der Entwicklung der Quarterhorse-Drohnen",
-   "Verteidigungsbudgets"
+   "Fortschritte bei der Entwicklung der Quarterhorse-Hyperschalldrohne",
+   "Mögliche Folgeverträge mit dem Pentagon",
+   "Langfristige Finanzierungs- und Börsengangspläne"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Hermeus",
   "score_bei_analyse": 82,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -82830,22 +82788,22 @@
      [
       "2026-02-06",
       129.1,
-      608.8772
+      608.8773
      ],
      [
       "2026-02-13",
       135.1,
-      637.1934
+      637.1935
      ],
      [
       "2026-02-20",
       136.3,
-      642.7395
+      642.7396
      ],
      [
       "2026-02-27",
       136.2,
-      642.5637
+      642.5638
      ],
      [
       "2026-03-06",
@@ -82920,7 +82878,7 @@
      [
       "2026-06-12",
       113.2,
-      533.8427
+      533.8426
      ],
      [
       "2026-06-19",
@@ -82965,7 +82923,7 @@
      [
       "2026-08-14",
       127.5,
-      601.372
+      601.3719
      ],
      [
       "2026-08-21",
@@ -83344,22 +83302,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -83374,7 +83332,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -83409,12 +83367,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -83424,7 +83382,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -83434,7 +83392,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -83449,12 +83407,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -83504,7 +83462,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -83622,7 +83580,7 @@
    "fehler": {
     "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hermeus%22+when%3A7d&hl=en-US&gl=US"
    },
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": []
  },
@@ -122349,28 +122307,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Trotz der erteilten Baugenehmigung für den Natrium-Reaktor bleibt das Unternehmen wegen der immensen Kapitalintensität und langen Bauzeiten neutral bewertet.",
-  "kursanalyse": "Kein eigener Ticker vorhanden; Vergleichswerte wie OKLO und SMR verzeichnen im Abwärtstrend deutliche Rückgänge auf Jahressicht von über 70 %.",
-  "mustervergleich": "Keine ähnlichen Kursmuster oder historischen Vergleiche verfügbar.",
-  "nachrichtenlage": "Die US-Atomaufsichtsbehörde NRC hat die lang erwartete Baugenehmigung für den Natrium-Reaktor erteilt.",
+  "fazit": "Die Erteilung der Baugenehmigung durch die US-Atomaufsichtsbehörde NRC für den Natrium-Reaktor ist ein fundamentaler Meilenstein, der das Potenzial von nuklearer Energie für Rechenzentren stärkt. Da für die Firma selbst jedoch keine direkten Börsenkurse oder spezifischen Unternehmenszahlen vorliegen, bleibt eine neutrale Einordnung geboten.",
+  "kursanalyse": "Direkte Kennzahlen für Natrium liegen nicht vor. Sektor-Vergleichsunternehmen wie Oklo (OKLO) und NuScale Power (SMR) verzeichnen starke Einjahresrückgänge von -73,7% bzw. -81,3%, während etablierte Versorger wie Constellation Energy (CEG) mit einem Plus von 8,1% im letzten Monat stabiler performen.",
+  "mustervergleich": "Es liegen keine spezifischen historischen Muster vor. Die Entwicklung vergleichbarer Small-Cap-Kernkraftfirmen nach dem Börsengang zeigt eine hohe Divergenz von stark schwankenden Kursen.",
+  "nachrichtenlage": "Die offizielle Genehmigung der Baugenehmigung durch die NRC (TerraPower/Natrium) im Dezember 2026 hebt die technologische Validierung hervor, wobei die Informationslage durch Client-Errors bei News-Abfragen leicht eingeschränkt ist.",
   "chancen": [
-   "Wichtiger regulatorischer Meilenstein durch die NRC-Baugenehmigung",
-   "Hoher Bedarf an sauberer Energie für zukünftige KI-Rechenzentren"
+   "Erfolgreiche behördliche Genehmigung der NRC für den Reaktorbau",
+   "Hoher Bedarf an sauberer Energie für KI-Rechenzentren",
+   "Starke strategische Partnerschaften im Nuklearbereich"
   ],
   "risiken": [
-   "Enorme Kapitalintensität und lange Vorlaufzeiten",
-   "Hohe regulatorische Hürden und fehlende direkte Börsennotierung"
+   "Enorme Kapitalintensität und lange Bauzeiten",
+   "Hohe regulatorische Hürden und strenge Atomaufsicht",
+   "Schwache Kursentwicklung bei börsennotierten Sektor-Peers"
   ],
   "beobachten": [
-   "Fortschritte beim Bau des Natrium-Reaktors",
-   "Generelle regulatorische Reformen im US-Permitting"
+   "Baubeginn und Einhaltung des Zeitplans für den Natrium-Reaktor",
+   "Weitere regulatorische Meilensteine bei der nuklearen Zulassung",
+   "Partnerschaften mit Technologie- und Hyperscale-Rechenzentren"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Natrium",
   "score_bei_analyse": 87,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -122451,7 +122412,7 @@
      "trend": "seitwärts/gemischt",
      "rsi14": 62.8,
      "erster_handelstag": "2022-01-19",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-10-06",
@@ -123375,7 +123336,7 @@
      [
       "2026-04-17",
       82.3,
-      294.8466
+      294.8465
      ],
      [
       "2026-04-24",
@@ -123385,7 +123346,7 @@
      [
       "2026-05-01",
       85.5,
-      306.3931
+      306.3932
      ],
      [
       "2026-05-08",
@@ -123460,7 +123421,7 @@
      [
       "2026-08-14",
       78.6,
-      281.6365
+      281.6366
      ],
      [
       "2026-08-21",
@@ -123572,22 +123533,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -123602,7 +123563,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -123637,12 +123598,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -123652,7 +123613,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -123662,7 +123623,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -123677,12 +123638,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -123732,7 +123693,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -123856,80 +123817,71 @@
     }
    },
    "muster": {},
-   "fehler": {},
-   "stand": "2026-12-22"
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Natrium%22+when%3A7d&hl=en-US&gl=US"
+   },
+   "stand": "2026-12-23"
   },
-  "news": [
-   {
-    "titel": "Can You Buy TerraPower Stock in 2026? Details & Alternatives - The Motley Fool",
-    "quelle": "The Motley Fool",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd09sWlQ5YXdaSDVRTENPQmV3ZFQ1bDY2N0U1M2NnaDl0cktGbklDVEhubEwtaXhtSVZwcUtWa0tHVW5XdE1iMHI1RUItVXdBeXBscUVSNUlpQXE1NmcwSm53NmZjX2o1Zm5zci1mcjNLSlhJQXNZa3ViNGJ0WlB3UllkRTM5cUpuMWctcDlITQ?oc=5"
-   },
-   {
-    "titel": "NRC Approves the Natrium® Reactor Construction Permit - WBOC TV",
-    "quelle": "WBOC TV",
-    "datum": "2026-12-17",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYnZ6bUE5RGJCRUVjckVEd0JxT05ScjFWdkxjV0pITThxN1F4ZnRhY1kwbElaLTlwQWpqYmw3dFRSTmFFRHpxU2MtMnltZzBXZXlwZkNYd1NhU1E2cWJpNWtENlV3UDg3Mm53RnI5Y1dhdUJtVUZPQUoyN0xhSk1zVl9pb3VnSzltTkRFT0NTTkY1Y2lUd3o2QVF0aE9TaGtKQk5JQ1dZaGVFb1JfOTBBNXJVd19MUUhuZV81enQ1Nkhkb1NsUGxVZ0dkZTZzTGcxcERyYkJVTFdiOVkwQzYzUFZBVnpFTnItbWc?oc=5"
-   },
-   {
-    "titel": "Sweeping federal permitting reform law holds big implications for Wyoming, supporters and critics say - WyomingNews.com",
-    "quelle": "WyomingNews.com",
-    "datum": "2026-12-16",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNODhZcDBDS082TVBkalhrUzFwamtURzB1aFl2Z2dLaVhRX1BCU2xWdW1iN21FTHRZd0RhblAwbmV3c0FNblh0WUhtZ1VXZlRnTWZDSEdTY2NoeVZaLUFDbWMyY29vQkZYX3V4NnBZQW1rb2hfY1F3YmpEQVVDdFJ0ZVk1Z1B5T1pwdUNScFROakpCM21MajRwb0lmWXgxX2pDUUJUTmt1blJ6ekJuLUdEWm5MS0s0NUEtNXYwQ3d3SHdXekxzdFlLUDk1WGF1aWVjR0xHT2lIRXU3bl9wWlB5YmpscDc3OXNDQTFDUkNUd0Z1NVFYNnFnWmRFYVpldERkVHBBelcxd3JBVlRZclVVeXRXekZ6dDVLc0M2VGgzaw?oc=5"
-   }
-  ]
+  "news": []
  },
  "hyundai motor": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
-  "boersenkuerzel": "HYMTF",
+  "boersenkuerzel": "005380.KS",
   "urteil": "neutral",
-  "fazit": "Die Aufstockung der Investitionen in das AI-Rechenzentrum in Südkorea ist zwar strategisch bedeutsam, aber der gemischte Kurstrend und das hohe Investitionsvolumen erfordern eine neutrale Haltung.",
-  "kursanalyse": "Die Aktie (005380.KS) steht bei 316.000 KRW, zeigt eine hohe 1-Monats-Rendite von 25,1 %, aber eine negative 6-Monats-Rendite von -37,2 %.",
-  "mustervergleich": "Ähnliche Muster liefern einen negativen 20-Tage-Median von -8,5 % (Grundrate 2,3 %) und einen 60-Tage-Median von 4,1 % (Grundrate 5,7 %) bei 5 Treffern.",
-  "nachrichtenlage": "Die Hyundai Motor Group hat ihr Investment in das Saemangeum AI-Rechenzentrum auf rund 7,5 Milliarden USD erhöht.",
+  "fazit": "Die Aufstockung der Investitionen in das Saemangeum AI-Rechenzentrumsprojekt auf 10 Billionen Won unterstreicht Hyundais strategischen Fokus auf KI-Infrastruktur. Die gemischten Kursmuster und die hohe Volatilität lassen jedoch ein neutrales Fazit geboten erscheinen.",
+  "kursanalyse": "Hyundai Motor (005380.KS) notiert bei 316.500 KRW mit einer 1M-Rendite von 29,1% und einer 1J-Rendite von 13,0%. Der RSI liegt bei 68,3, und das Volumen zeigte zuletzt deutliche Ausschläge nach oben (Volumen-Faktor 3,2).",
+  "mustervergleich": "Ähnliche historische Muster zeigen eine geringe Erfolgswahrscheinlichkeit nach 20 Handelstagen (nur 40% positiv, Median -2,3% vs. 2,3% Grundrate), während sich das Bild nach 60 Tagen auf 80% positive Treffer (Median 3,9%) aufhellt (5 historische Treffer).",
+  "nachrichtenlage": "Meldungen vom Dezember 2026 belegen die Erhöhung der Investitionssumme für das AI-Rechenzentrum in Südkorea, was die Transformation des Autokonzerns hin zu Technologie- und Infrastrukturinvestitionen vorantreibt.",
   "chancen": [
-   "Massive Expansion im Bereich KI-Infrastruktur und grüne Energie",
-   "Starke Positionierung bei Robotik und autonomer Logistik"
+   "Massive Expansion im Bereich KI-Rechenzentren mit staatlicher Rückendeckung",
+   "Starke kurzfristige Kursdynamik und hohe Handelsvolumina im Dezember 2026",
+   "Langfristig positive Muster nach 60 Handelstagen"
   ],
   "risiken": [
-   "Extrem hohe Anfangsinvestitionen belasten die Bilanz",
-   "Makroökonomische und regionale Risiken"
+   "Sehr hohe Anfangsinvestitionen und Kapitalbindung",
+   "Kurzfristig negative historische Muster nach 20 Handelstagen",
+   "Makroökonomische und regionale Risiken in Südkorea"
   ],
   "beobachten": [
-   "Präsentationen und Ankündigungen zur CES 2027",
-   "Allgemeine Zinsentscheide der Fed"
+   "Baufortschritt des Saemangeum AI-Rechenzentrums",
+   "Finanzierung der 10-Billionen-Won-Investition",
+   "Entwicklung der Handelsvolumina"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Hyundai Motor Group",
   "score_bei_analyse": 86,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "005380.KS",
    "kennzahlen": {
     "005380.KS": {
-     "kurs": 316000.0,
-     "stand": "2026-12-22",
-     "rendite_1m": 25.1,
-     "rendite_3m": -11.5,
-     "rendite_6m": -37.2,
-     "rendite_1j": 12.0,
-     "rendite_ytd": 9.2,
+     "kurs": 316500.0,
+     "stand": "2026-12-23",
+     "rendite_1m": 29.1,
+     "rendite_3m": -9.6,
+     "rendite_6m": -36.8,
+     "rendite_1j": 13.0,
+     "rendite_ytd": 9.3,
      "volatilitaet": 55.6,
      "max_rueckgang_1j": -66.8,
-     "abstand_hoch_1j": -57.2,
+     "abstand_hoch_1j": -57.1,
      "trend": "seitwärts/gemischt",
-     "rsi14": 68.2,
+     "rsi14": 68.3,
      "erster_handelstag": "2000-01-04",
-     "volumen_faktor": 4.8,
+     "volumen_faktor": 3.2,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-12-21",
        "faktor": 4.8,
        "veraenderung": 15.2
+      },
+      {
+       "datum": "2026-12-22",
+       "faktor": 3.2,
+       "veraenderung": 0.6
       }
      ]
     },
@@ -123947,7 +123899,7 @@
      "trend": "Abwärtstrend",
      "rsi14": 46.3,
      "erster_handelstag": "1999-01-22",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-18",
@@ -124030,7 +123982,7 @@
      "trend": "Aufwärtstrend",
      "rsi14": 68.8,
      "erster_handelstag": "2020-09-30",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 1.1,
      "volumen_ausreisser_90t": []
     },
     "CRWV": {
@@ -124110,7 +124062,7 @@
      [
       "2025-12-26",
       100.0,
-      279201.3125
+      279201.3438
      ],
      [
       "2026-01-02",
@@ -124120,12 +124072,12 @@
      [
       "2026-01-09",
       128.0,
-      357299.5938
+      357299.625
      ],
      [
       "2026-01-16",
       144.4,
-      403182.3438
+      403182.375
      ],
      [
       "2026-01-23",
@@ -124145,12 +124097,12 @@
      [
       "2026-02-13",
       174.5,
-      487138.0
+      487137.9688
      ],
      [
       "2026-02-20",
       178.0,
-      496900.25
+      496900.2812
      ],
      [
       "2026-02-27",
@@ -124160,32 +124112,32 @@
      [
       "2026-03-06",
       194.2,
-      542224.1875
+      542224.25
      ],
      [
       "2026-03-13",
       181.6,
-      506925.6875
+      506925.7188
      ],
      [
       "2026-03-20",
       181.6,
-      506925.6875
+      506925.7188
      ],
      [
       "2026-03-27",
       173.8,
-      485354.375
+      485354.4062
      ],
      [
       "2026-04-03",
       165.4,
-      461822.0625
+      461822.0312
      ],
      [
       "2026-04-10",
       171.9,
-      479961.5312
+      479961.5938
      ],
      [
       "2026-04-17",
@@ -124200,12 +124152,12 @@
      [
       "2026-05-01",
       186.5,
-      520652.875
+      520652.9062
      ],
      [
       "2026-05-08",
       215.3,
-      601055.0
+      601055.0625
      ],
      [
       "2026-05-15",
@@ -124220,7 +124172,7 @@
      [
       "2026-05-29",
       254.8,
-      711523.625
+      711523.5625
      ],
      [
       "2026-06-05",
@@ -124235,7 +124187,7 @@
      [
       "2026-06-19",
       216.1,
-      603269.625
+      603269.6875
      ],
      [
       "2026-06-26",
@@ -124250,7 +124202,7 @@
      [
       "2026-07-10",
       161.3,
-      450237.9375
+      450237.9688
      ],
      [
       "2026-07-17",
@@ -124270,7 +124222,7 @@
      [
       "2026-08-07",
       139.4,
-      389222.125
+      389222.0938
      ],
      [
       "2026-08-14",
@@ -124369,8 +124321,8 @@
      ],
      [
       "2026-12-25",
-      113.2,
-      316000.0
+      113.4,
+      316500.0
      ]
     ],
     "NVDA": [
@@ -124392,7 +124344,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -124422,7 +124374,7 @@
      [
       "2026-02-27",
       93.0,
-      176.4943
+      176.4942
      ],
      [
       "2026-03-06",
@@ -124462,7 +124414,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -124522,7 +124474,7 @@
      [
       "2026-07-17",
       106.6,
-      202.2601
+      202.26
      ],
      [
       "2026-07-24",
@@ -124542,7 +124494,7 @@
      [
       "2026-08-14",
       118.3,
-      224.5494
+      224.5495
      ],
      [
       "2026-08-21",
@@ -124719,7 +124671,7 @@
      [
       "2026-04-10",
       76.2,
-      368.6609
+      368.661
      ],
      [
       "2026-04-17",
@@ -124734,7 +124686,7 @@
      [
       "2026-05-01",
       85.2,
-      411.9715
+      411.9714
      ],
      [
       "2026-05-08",
@@ -124941,7 +124893,7 @@
      [
       "2026-02-06",
       103.0,
-      321.9847
+      321.9848
      ],
      [
       "2026-02-13",
@@ -124971,7 +124923,7 @@
      [
       "2026-03-20",
       96.1,
-      300.3953
+      300.3954
      ],
      [
       "2026-03-27",
@@ -125001,7 +124953,7 @@
      [
       "2026-05-01",
       123.1,
-      384.9153
+      384.9152
      ],
      [
       "2026-05-08",
@@ -125722,22 +125674,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -125752,7 +125704,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -125787,12 +125739,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -125802,7 +125754,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -125812,7 +125764,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -125827,12 +125779,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -125882,7 +125834,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -126000,147 +125952,91 @@
     "fenster_tage": 60,
     "treffer": [
      {
-      "ticker": "GOOGL",
-      "von": "2019-04-17",
-      "bis": "2019-07-12",
-      "aehnlichkeit": 0.89,
-      "danach_20t": 3.8,
-      "danach_60t": 5.5
-     },
-     {
-      "ticker": "GOOGL",
-      "von": "2022-03-30",
-      "bis": "2022-06-24",
-      "aehnlichkeit": 0.89,
-      "danach_20t": -8.9,
-      "danach_60t": -14.3
-     },
-     {
       "ticker": "005380.KS",
       "von": "2022-01-14",
       "bis": "2022-04-14",
-      "aehnlichkeit": 0.89,
+      "aehnlichkeit": 0.88,
       "danach_20t": 3.7,
       "danach_60t": 3.9
      },
      {
-      "ticker": "005380.KS",
-      "von": "2023-07-04",
-      "bis": "2023-09-26",
-      "aehnlichkeit": 0.89,
-      "danach_20t": -11.0,
-      "danach_60t": 4.1
+      "ticker": "GOOGL",
+      "von": "2019-04-17",
+      "bis": "2019-07-12",
+      "aehnlichkeit": 0.87,
+      "danach_20t": 3.8,
+      "danach_60t": 5.5
      },
      {
       "ticker": "005380.KS",
       "von": "2022-09-05",
       "bis": "2022-12-01",
-      "aehnlichkeit": 0.88,
+      "aehnlichkeit": 0.86,
       "danach_20t": -8.5,
       "danach_60t": 6.9
+     },
+     {
+      "ticker": "005380.KS",
+      "von": "2023-07-07",
+      "bis": "2023-10-05",
+      "aehnlichkeit": 0.86,
+      "danach_20t": -9.0,
+      "danach_60t": 1.7
+     },
+     {
+      "ticker": "PLTR",
+      "von": "2022-03-31",
+      "bis": "2022-06-27",
+      "aehnlichkeit": 0.86,
+      "danach_20t": -2.3,
+      "danach_60t": -20.1
      }
     ],
-    "median_20t": -8.5,
+    "median_20t": -2.3,
     "anteil_positiv_20t": 40,
     "grundrate_median_20t": 2.3,
     "grundrate_positiv_20t": 61,
-    "median_60t": 4.1,
+    "median_60t": 3.9,
     "anteil_positiv_60t": 80,
     "grundrate_median_60t": 5.7,
     "grundrate_positiv_60t": 64
    },
-   "fehler": {},
-   "stand": "2026-12-22"
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Hyundai+Motor+Group%22+OR+005380.KS"
+   },
+   "stand": "2026-12-23"
   },
-  "news": [
-   {
-    "titel": "Hyundai Motor Group advances plans for major AI and renewable energy hub in South Korea - W.Media",
-    "quelle": "W.Media",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVl9janRtSEtuMmZlTWxxQnFUWS12OERwLW1DVjdsUDVlT2FhSTlBclNpOFhUZktKNEFzVEx2MnUyRFc5T1pjMXpDQW1jLW53bXo3X0l3c1M3NkFiTWVvaWJaNlU3c2xBLVNmOHNFY1RjM2VYZmhoOHhQN3VKMFVtN2ZqUjRkbVotZzBUVGQ5WGRpdzZILV80QXJzVzgyUE5XVFFIYkN5WQ?oc=5"
-   },
-   {
-    "titel": "Not Samsung Group ... Retail Investors Bought Hyundai Motor Group ETF the Most - 매일경제",
-    "quelle": "매일경제",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9MOElTNjAxMzN3bmhZX0JnUWFBVkdheXh2LVR4SnBObHJFaGpYWTNrSjJEVTNDdGR5YklLa3FNT3dfVEJMU1c4aHJIVlhnMjA?oc=5"
-   },
-   {
-    "titel": "Hyundai Motor Group shares rise on CES outlook and Mobis spinoff plan - Chosunbiz",
-    "quelle": "Chosunbiz",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUVlwRTVINDBTRXRKMHJFYlJwWVhIUXBfcEozTkdBZjV1blR6WlFKQ3k4dWF3cDNCUTRKVWFJQnFzcHZmR2YzV1RlNmowYnh0Sk13eFJDM0gzaDJ2MDBXTFU4a2RDcUl5TkJleGUwWEpkOVQ1T1JRMWpMX2RROXJwR9IBlAFBVV95cUxOUE5OZzNLd2lubURxVVE3a2NvUzFIWG1CelNuNjdYcVE0UTlQSE5aaldkVXhmRnB6TVp2akdSTW13Ny1CV2FLcjluQVV5b1Y1TnNYYjJ2aEd6N3I4b0tNUElQbXpUU3A2b2pFaDk2VUJwMVNrZ1I3V3JudU5INFlhY3AyZnZoNzBUek9VeTBKaTB6UGp2?oc=5"
-   },
-   {
-    "titel": "KOSPI retakes 5,200 as Hyundai Motor Group shares surge - Aju Press",
-    "quelle": "Aju Press",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52cHYyNUozSmNGZVZtejVUaUxMai1DSTZQc0VSa1pkSzBobjlWTzJmd29iU0lVQmNjQzVrc05kck5hTHp3QnlaRDRMdkFTdlliS19JT2hpWVFHWUE?oc=5"
-   },
-   {
-    "titel": "Hyundai Motor Group Stocks Surge on Atlas Logistics Demonstration; CES 2027 Blueprint Anticipation - BigGo Finance",
-    "quelle": "BigGo Finance",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEaV9pd2d0a1NGb0s0dmI5WmFsaE1MUDFrY1pzYjhyX0FTYmRCYmp6SlZDdmpySUNMQklRem5qNThBSzRLVDRXdXNFVkhjbmpXVFpNVEs4NmJqZlJZSVRhaGoxcWs5b2lmLVVELWdVd1NkVWJpQmc?oc=5"
-   },
-   {
-    "titel": "Hyundai Motor Group shares rally on renewed optimism over robotics - MoneyToday - 머니투데이",
-    "quelle": "머니투데이",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xX3ZNMms1bno2UGRSbFNIb3RmUTI4U25wWnNRemVRQ3NzVEdkWUN2YkVIbzB6UWJsdzg0Y3lBYjVCVFM4ZkQzb1ZXdWd5b21PMm9TMDZhNVBySzdGY1h2NmFOZXRhUXVNYnl4Ng?oc=5"
-   },
-   {
-    "titel": "Hyundai Motor Group's Guangzhou Hydrogen Fuel Cell Plant Begins Full Operations, Becomes Top-Selling Foreign Company in China - BigGo Finance",
-    "quelle": "BigGo Finance",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43NWZpV0xmdmRPOXlpaDR2QzhqNmdFOEs1QlJ2eFoyVHVHcjVja1M1bGV2cW5aRnNfRk1Vck1EZkl6UXFjZ0hVLUsyRXktQ0NrUFlDN0FCb2t1RHl3c2hQNXlaWlJDam5wVVZDR01ZdG83VzJHT1E?oc=5"
-   },
-   {
-    "titel": "Hyundai Motor Group launches supply chain task force to strengthen cost competitiveness - 머니투데이",
-    "quelle": "머니투데이",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OZlVBRTNLaDZVbFhqTUFEd21NcmdyeXR0QmJlVDMzNThwb0REZ295bWNCaUxxeUU4MGRUc2FPRl9OaUl5aVM5ZzNMNzZpQzhORUN3VGlzU3pSZzNua1hnaFM3aTdySXlfb1BVUHBnWHM?oc=5"
-   },
-   {
-    "titel": "Like a boss: Samsung chairman orders Genesis GV90, first conglomerate chief to buy Hyundai's flagship EV - Korea JoongAng Daily",
-    "quelle": "Korea JoongAng Daily",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSTNqRk1YUEswY0xwdFBHZHBncl9yc21HRlo1eWExRjhkaHIwQXFuNEptcWpTY09ObUxiYXhpZnFoQ3V3Wm5KQXNvUHpvSW9ZOU40amt4THdVV2NDWk90UGppLXhFZXRhQ2xEcnl6bkU1MjJkU1dEMHl1MEhQMFZxM3JCRjhKMlpWS2RLb3VwQXdsaUZGMGwzWEpzNnlfR0wzYVROMkY3V0ZTQTBfeEhTM2wxd2p6TG5FbnAxMzVOUmFDZTFTNkdRcmg2RGRick1BamJtWEpxaHFlXy1tVFl0NXN0OTZqODBEVXc?oc=5"
-   },
-   {
-    "titel": "“I Get Angry Just Seeing an Elantra on the Road” ... Business-Group ETFs' Popularity and Returns Diverged - 매일경제",
-    "quelle": "매일경제",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTS1lUb2Q0MXBTSkNiM1VvT2JzM2JMVU9WUGt0dmgwYng3WV9wQmZ2M2FpcXpJZ3JEYUZuZVNKdzlaSW52Yll2elAybnk5Ujg?oc=5"
-   }
-  ]
+  "news": []
  },
  "radiant": {
   "aktueller_stand": "Sonstiges",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Das Erreichen der Kritikalität des Mikroreaktors Kaleidos ist ein wichtiger technischer Meilenstein, aber mangels Börsennotierung und verfügbarer Finanzkennzahlen ist das Urteil neutral.",
-  "kursanalyse": "Kein eigener Ticker; Vergleichswerte im Nuklearbereich zeigen durchweg volatile oder rückläufige Jahrestrends.",
-  "mustervergleich": "Keine Mustervergleiche vorhanden.",
-  "nachrichtenlage": "Radiant hat bekannt gegeben, dass sein transportabler Mikroreaktor Kaleidos erfolgreich die Kritikalität erreicht hat.",
+  "fazit": "Radiant hat mit dem Erreichen der Kritikalität seines transportablen Mikroreaktors Kaleidos einen bedeutenden technischen Meilenstein vermeldet. Da das Unternehmen nicht börsennotiert ist und im Sektor stark gemischte Kursverläufe vorherrschen, ist eine neutrale Bewertung angezeigt.",
+  "kursanalyse": "Es gibt keine direkten Börsenkurse für Radiant. Sektor-Vergleichswerte wie Oklo und NuScale Power zeigen stark volatile und überwiegend rückläufige Einjahresrenditen, während Constellation Energy stabiler tendiert.",
+  "mustervergleich": "Es liegen keine historischen Kursmuster oder IPO-Daten für Radiant vor.",
+  "nachrichtenlage": "Die Meldung vom Dezember 2026 über das Erreichen der Kritikalität des transportablen Mikroreaktors Kaleidos bestätigt die technologische Fortschritt des Unternehmens für dezentrale Energieversorgung.",
   "chancen": [
-   "Erfolgreicher technischer Nachweis des Mikroreaktors",
-   "Hohes Potenzial für autarke Energieversorgung von Standorten"
+   "Erfolgreicher technischer Meilenstein (Kritikalität des Mikroreaktors)",
+   "Hoher Bedarf an mobiler, CO2-freier Energie für militärische und zivile Anwendungen",
+   "Innovative Technologie abseits traditioneller Großreaktoren"
   ],
   "risiken": [
-   "Langwierige und strenge nukleare Regulierungsverfahren",
-   "Keine börsliche Handelbarkeit"
+   "Keine Börsennotierung, daher keine direkte Investitionsmöglichkeit für Publikumsaktionäre",
+   "Strenge nukleare Regulierungen und langwierige Kommerzialisierung",
+   "Hohe regulatorische Hürden für den Betrieb transportabler Reaktoren"
   ],
   "beobachten": [
-   "Zulassungsschritte für kommerzielle Einsätze",
-   "Allgemeine regulatorische Reformen im US-Kernkraftsektor"
+   "Fortschritte bei der kommerziellen Erprobung des Kaleidos-Reaktors",
+   "Regulatorische Zulassungsschritte",
+   "Mögliche Partnerschaften für Pilotprojekte"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Radiant",
   "score_bei_analyse": 83,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -126193,7 +126089,7 @@
      "trend": "seitwärts/gemischt",
      "rsi14": 62.8,
      "erster_handelstag": "2022-01-19",
-     "volumen_faktor": 0.9,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-10-06",
@@ -126850,7 +126746,7 @@
      [
       "2026-04-17",
       82.3,
-      294.8466
+      294.8465
      ],
      [
       "2026-04-24",
@@ -126860,7 +126756,7 @@
      [
       "2026-05-01",
       85.5,
-      306.3931
+      306.3932
      ],
      [
       "2026-05-08",
@@ -126935,7 +126831,7 @@
      [
       "2026-08-14",
       78.6,
-      281.6365
+      281.6366
      ],
      [
       "2026-08-21",
@@ -127047,22 +126943,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -127077,7 +126973,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -127112,12 +127008,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -127127,7 +127023,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -127137,7 +127033,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -127152,12 +127048,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -127207,7 +127103,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -127332,20 +127228,26 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
    {
-    "titel": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview - Bloomberg.com",
-    "quelle": "Bloomberg.com",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTBMcHpnSEZkS1poSVZtYzFSX0xtMkhzNlpnazYyY0RWWnlNdFBpdXU3d0FnMmgtRER5OGktLTdHcmRIR0NoSUR3cXdremM3bHZILUtqZVd6M0Y0QWcxSWc0cHg2eDBURnhfYnI3TGN3aHRRQnQxYU9tWkFLRkttR21oVm5PYlBidHA3aml0V0g3c2xueTdqR3Rwcnp2bmNqVXZZNkgzNWp1RHBzU2taUHBNS20?oc=5"
+    "titel": "[1.0] Pohx's Radiant Grief Ritualist - Mobalytics",
+    "quelle": "Mobalytics",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0hCOGNRZFJpR0FDNXo1dkNRNk8zUUFBQXRiMDdXVGRfQVhjMlB0a0h6MVJ5elJ4MFlKSW80V1pucXlDTWtzVldzUk1NUjgyQkdqTV9Scm9KWnpscC1xX2IxQWpGbVBWYnVMU0xGUnM3dU1pRkJ2am94ZGJkMEJmR2pVbDZfMzlRY2c?oc=5"
    },
    {
-    "titel": "Radiant Black #45 Preview: Best Friends, Opposite Sides? - Bleeding Cool News",
-    "quelle": "Bleeding Cool News",
+    "titel": "[Photo] Bae Yoon-kyoung shows off radiant visuals - Chosunbiz",
+    "quelle": "Chosunbiz",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOWxVRS1MbzVUTHVRdERrQnladGNZbjBSYTZUVllJNS1DYWgtNkVCQ2VOaWNaUFowNklSeHgxODlmUEVPR1kwUnozNHpRcGdwN2FDbThlbC1SQlI4X3FBdWlWX1drNVZKSnlhRTNRVlBUb1BpNTZoY2NLUW51ZkxBYVl4NNIBlwFBVV95cUxNNXhQUkNIbUxGelA0QXY4aTFFRHFtcmtXenYyYlpuOXVMYmNwWVE5dk1pTzAyaWpzaGtPM3ZoSm83QjJ4YjQ3Z21rWVNJU2U2OXhXZjJVR1MwbGJyOWh2RzN4ZDJaenk0SEhUN1ZWVjc5Z1JYT3dZY3pfdm9ibEM2TTEzWUFITl9qTjBiNi0ySEdaN0JPRTdz?oc=5"
+   },
+   {
+    "titel": "Radiant World interim judicial managers recommend liquidation - Reuters",
+    "quelle": "Reuters",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVdBdGVRUjRXU1VPdjRZRUc3OVFHZTI1Q1NjcFRydmFZTzY1S0pSR1hRMkxYYlA3UkdwOTM4YlNmVTdlMHFuQ3JfN3RLNG1WWTNjdDNxdjkzeGJ5cXRzYkZXZTlPc1ZYbWtKck1mMjVvSTB0eGUwZXlFc2QxNlQ3UmxMSm5DOWJUNXFEckFn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnBBVGFWWU1xeHBucWp5bnpDMWpTLWdDdnMwaDBUZnI2WUY3blVUcXhOTjgtM1owZkdiZU5rVjN3dGtGcjV5ZDJxb2s4Q1hMVXBlY2xiZ2xwT0JJaTBaMjJkWE5qUkg0SzV1WjAyX3E5VVZ3RXZBcnpHejFrMkVhWkZtMTV4MG5uOXloUWt0TUxSOHNDclRkR2xVd3k2OUlhUmFycnFvblU5Q3ZJTkMwSDBwOWQ?oc=5"
    },
    {
     "titel": "Watch Radiant World Founder on Fraud Allegations - Bloomberg.com",
@@ -127354,46 +127256,40 @@
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTnlBNkNBQVh4X3BtUzJUenhNcXlrc3lRaHh1ZmRCcng5VjlpcWdqSjJqZEpQU1ZJZGlMQ0xJNHVJQ3ZHMEdXQ05QR2ZfaWVtZVA2alV4MFQzTmpuRVRaU3ZhS2drNzRjSlFCV0R0VEF3RkI4Z0ZUQ1ByNk12U3FwN0o2UHZpMWZ3dmluUVhLc09CV0pPdUR4VzdEWVNldw?oc=5"
    },
    {
-    "titel": "Shoppers “Keep Reordering” This Serum for a “Healthy Glow” Overnight—and Kylie Jenner Is a Fan of the Brand - InStyle",
-    "quelle": "InStyle",
+    "titel": "Missed Album Review: Radiant Black – Through the Valley of Decay - The Progressive Subway -",
+    "quelle": "The Progressive Subway -",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYm9yQ0lDeEhEYkRYZVZYZXVuWFQ3LTd1SHRBd29sMFNDUC1jeE45SHBqRGZ2b1JodnNFMV8wSmhSakpYdFk0b0lpekd6ejJTTkg5dVRFUk9yNmZySW5EZDN0YjBleHhpRUJNbDNrMTN5dWg3SGtsTF8yNGstcWFJYUt5MVN0QThO?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmlUNkV4SmFHTk1EMndJODN6VmVDdEFRWk02RlJWb1hJX09WWGdZM1o3Z3B1M3VwU05PSGNuUzg3ZXZMejhnRGF0eWdZNFFfMWx2T3Z2YVQ3TjA2ekVadnhHMFkzVzB3Z3pSSy1PSlNQVTljZU1odXp2cHIwdXdIU2lNM2h4bVF2OUdRNHV1VXdGQW1qM3NCMzZZdExMcWY3Y29MRWdMQkFXQQ?oc=5"
    },
    {
-    "titel": "Kim Gook-hee's Radiant Smile as Chief of Staff at 'Mission: Cross 2' Event [MK Photo] - 매일경제",
-    "quelle": "매일경제",
+    "titel": "‘Radiant Black’ #45 radically shakes up its core dynamic - AIPT",
+    "quelle": "AIPT",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qbC00Qjg3aHktMkpkbWN3REtsSjNuYmhja1RlOTdxenFXZFdaNVdIY0MtemlqSnNVWGl2UjFzUHBnRnl3OFdsaFN1aGhiUDJLVkJyTg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yRnpDQnBOMnQ5UGRubjNFNS1oNzdzOTRIREozMVlnNS15MGxwZ1BxalM2enRaelBtQTBmcS02OFFrempCdVVDcWhnN3hTUm9aMDFJaU5aM09RU1FXcjZfNmhzZkFmeG1lRUE?oc=5"
    },
    {
-    "titel": "Suzy Shows Radiant Beauty at Film Press Screening [MK Photo] - 매일경제",
-    "quelle": "매일경제",
+    "titel": "Radiant Black #45 Preview: Best Friends, Opposite Sides? - Bleeding Cool News",
+    "quelle": "Bleeding Cool News",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zZ0RVQ0tqWWlIek94cmVxNGpKTk4ySFhUVjZqYXpTdEVra2xJVDVhM3VER21zcXhGY2t2MlZma0tlTXRvWm04MlNaN2Vjd1pJSGg1Rg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVdBdGVRUjRXU1VPdjRZRUc3OVFHZTI1Q1NjcFRydmFZTzY1S0pSR1hRMkxYYlA3UkdwOTM4YlNmVTdlMHFuQ3JfN3RLNG1WWTNjdDNxdjkzeGJ5cXRzYkZXZTlPc1ZYbWtKck1mMjVvSTB0eGUwZXlFc2QxNlQ3UmxMSm5DOWJUNXFEckFn?oc=5"
    },
    {
-    "titel": "Geminids Meteor Shower - NASA Science (.gov)",
-    "quelle": "NASA Science (.gov)",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OeTdPQlF0al9NbHM1WS1SRkVHQklxRmVDNXB3OUVWMWUzcTREUk5aZW8zZTZQTXB1WGVyTHFzZ2ZoZC0yeVNid3RmQWtuRERjU1Vrcy1hZ2ppVHRvcVk0TnhHTkljc3JLZllQemRWOFFIdk01?oc=5"
+    "titel": "Radiant World Boss Says Fake Invoices Aren’t Fraud in Interview - Bloomberg",
+    "quelle": "Bloomberg",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOTBMcHpnSEZkS1poSVZtYzFSX0xtMkhzNlpnazYyY0RWWnlNdFBpdXU3d0FnMmgtRER5OGktLTdHcmRIR0NoSUR3cXdremM3bHZILUtqZVd6M0Y0QWcxSWc0cHg2eDBURnhfYnI3TGN3aHRRQnQxYU9tWkFLRkttR21oVm5PYlBidHA3aml0V0g3c2xueTdqR3Rwcnp2bmNqVXZZNkgzNWp1RHBzU2taUHBNS20?oc=5"
    },
    {
-    "titel": "Designing a Multi-Load Solar Thermal System for Radiant Floor Heating - Contracting Business",
-    "quelle": "Contracting Business",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUhhd1VQSWpnSHYtd25paG1YazFWdE5hbERpX3hoZDZjQV9jekNkTE5BV3RvZ094NHVPakVMVlNFaHNsbU1VWnhjN1AzbkFHajMyczd1UzE1WnVTRENpODhOZ2JNc01BUkFCcENZcXJfNnJZaENIUVRpT0k2ME1sU0xadEZsbzR0Tkg1b01wbFNzcmdJWmFwXzFaSVNpRWJZa3hNYVVvSnFtRlNpQWlZMXRENndxeWNqeGV6MGtnc21XU3hLYjRWQWZzb2ZoVTYwUWJqeUl3?oc=5"
+    "titel": "Radiant Logistics, Inc. Market Cap – AMEX:RLGT - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBwZ1pSb0sxa2JCcnRYUXpYR2dHbVpPYmhHeDB2c1RKQXFfN20tYmFrcmZzOXdTbGpwTGVvOWg2T3hnUXdLTk9IUnotY1FXR2VDdF9sU2lPU3MwU004SlA4WEFUM1h5VEtoMHhQN0UtZUUzdG1iNWww?oc=5"
    },
    {
-    "titel": "[PSA 10]Radiant Eevee K[S10b 055/071](Enhanced Expansion\"Pokemon GO\") - SNKRDUNK",
+    "titel": "[A]Radiant Charizard K[S10b 011/071](Enhanced Expansion Pack \"Pokemon GO\") - SNKRDUNK",
     "quelle": "SNKRDUNK",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iVkFfVnNaZWkySWVXZFNkdE12RUszMENNNkhEdHVPRFBMbndMaFRHNHl3Z2dGanMtMFVLNm1TcmlmX2RLT2p2d0dlVDRURWswN3JsVUNQRDM4b1I4X0p1Wg?oc=5"
-   },
-   {
-    "titel": "Jasmine Harman looks radiant in plunging zebra-print bikini during beach outing - Yahoo",
-    "quelle": "Yahoo",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT0Z1bDI1UGxlTms4NEpBWlBQVVVlMndSOVkwWG1nYkY3elR5WEljNkRsMWtuZ0NBc3JYcFRjVTBaTlVyN185NGt0cmpzT3JTRF9jdXZLYTdXNlB4SnozeU5GaVNPaUEzbDhfT1pCb3NqbzNCbjN5bW1UUkFZczhESW55OHp6UHBLRkM0VVhTeUJTem5DTWFJTmNua0FySDZlRFl6OTdHYzJkTm5XTDRCZ3ltd3JfZw?oc=5"
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmJKLUZ1Mjk3d0tjbVJ6dy1jd2dEd0lRUWoybDZYa0k3LU9wN3VaT3JKLVRScVFkMWktakJieDU4OFdXSFpoY0tLajhSWnNjYlp4MHE1anJmTlhFcklNaVU2ODJYb0NodVpNWm5SOW9Ya1hQc0lBX3lBRWdDY2poRWJxZlQ?oc=5"
    }
   ]
  },
@@ -166867,29 +166763,32 @@
  "lockheed martin": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "LMT",
-  "urteil": "positiv",
-  "fazit": "Lockheed Martin profitiert von erfolgreichen Lasertests und fortlaufenden Regierungsaufträgen, was in Kombination mit soliden Renditen und einem Aufwärtstrend zu einem positiven Urteil führt.",
-  "kursanalyse": "LMT notiert bei 609,81 USD mit einer stabilen 1-Jahres-Rendite von 31,7 % und einem intakten Aufwärtstrend.",
-  "mustervergleich": "Der Mustervergleich (5 Treffer) ergibt einen 20-Tage-Median von 6,3 % (Grundrate 0,8 %) und einen 60-Tage-Median von 3,5 % (Grundrate 2,1 %).",
-  "nachrichtenlage": "Das Unternehmen lieferte den 300-Kilowatt-Valkyrie-Laser an das Verteidigungsministerium aus und sicherte sich weitere F-35- sowie GPS-Aufträge.",
+  "urteil": "neutral",
+  "fazit": "Lockheed Martin hat mit der erfolgreichen Auslieferung des 300-Kilowatt-Valkyrie-Lasers einen technologischen Meilenstein im Rüstungsbereich erreicht. Angesichts einer soliden, aber weitgehend eingepreisten Kursentwicklung und neutraler Insider-Meldungen bleibt das Urteil neutral.",
+  "kursanalyse": "LMT notiert bei 609,81 USD mit einer stabilen Jahresaussicht (1J-Rendite 31,7%, YTD 29,1%). Die Volatilität ist mit 34,7% gering, und der Trend zeigt sich im Aufwärtstrend bei einem RSI von 54,9.",
+  "mustervergleich": "Ähnliche historische Muster zeigen nach 20 Handelstagen eine positive Median-Rendite von 6,3% (Grundrate 0,8%) bei einer Trefferquote von 80%, und nach 60 Tagen einen Median von 3,5% (Grundrate 2,1%) bei 5 Treffern.",
+  "nachrichtenlage": "Die offizielle Auslieferung des Valkyrie-Lasers an das Verteidigungsministerium nach erfolgreichen Tests gegen Marschflugkörper festigt die Technologieführerschaft im Bereich Hochenergie-Waffen.",
   "chancen": [
-   "Erfolgreicher Technologietransfer bei Hochenergie-Lasern",
-   "Rekordhoher Auftragsbestand (Backlog) im Rüstungsbereich"
+   "Erfolgreiche Validierung und Auslieferung des Hochenergie-Lasersystems",
+   "Konstanter Aufwärtstrend und niedrige Volatilität im Vergleich zum Gesamtmarkt",
+   "Positive historische Muster nach 20 Handelstagen"
   ],
   "risiken": [
-   "Starke Abhängigkeit von US-Haushaltsentscheidungen",
-   "Risiken durch globale Lieferketten im Rüstungssektor"
+   "Starke Abhängigkeit von US-Verteidigungsetats und Haushaltsentscheidungen",
+   "Keine signifikanten Insider-Käufe am Markt (überwiegend neutrale SEC-Meldungen)",
+   "Bewertung spiegelt die Rüstungskonjunktur bereits stark wider"
   ],
   "beobachten": [
-   "Nächste Quartalszahlen am 26. Januar 2027",
-   "Entwicklung internationaler Rüstungsverträge (z. B. Belgien)"
+   "Weitere Tests und Folgeaufträge für das Valkyrie-Lasersystem",
+   "Quartalszahlen im Januar 2027",
+   "Entwicklung der US-Verteidigungsausgaben"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Lockheed Martin",
   "score_bei_analyse": 86,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "LMT",
@@ -167066,22 +166965,22 @@
      [
       "2026-02-06",
       129.1,
-      608.8772
+      608.8773
      ],
      [
       "2026-02-13",
       135.1,
-      637.1934
+      637.1935
      ],
      [
       "2026-02-20",
       136.3,
-      642.7395
+      642.7396
      ],
      [
       "2026-02-27",
       136.2,
-      642.5637
+      642.5638
      ],
      [
       "2026-03-06",
@@ -167156,7 +167055,7 @@
      [
       "2026-06-12",
       113.2,
-      533.8427
+      533.8426
      ],
      [
       "2026-06-19",
@@ -167201,7 +167100,7 @@
      [
       "2026-08-14",
       127.5,
-      601.372
+      601.3719
      ],
      [
       "2026-08-21",
@@ -167393,7 +167292,7 @@
      [
       "2026-05-01",
       94.3,
-      172.0428
+      172.0429
      ],
      [
       "2026-05-08",
@@ -167438,7 +167337,7 @@
      [
       "2026-07-03",
       108.4,
-      197.8409
+      197.8408
      ],
      [
       "2026-07-10",
@@ -167575,7 +167474,7 @@
      [
       "2026-01-02",
       101.4,
-      576.0552
+      576.0553
      ],
      [
       "2026-01-09",
@@ -167620,7 +167519,7 @@
      [
       "2026-03-06",
       131.4,
-      746.1117
+      746.1116
      ],
      [
       "2026-03-13",
@@ -167640,7 +167539,7 @@
      [
       "2026-04-03",
       122.1,
-      693.1923
+      693.1922
      ],
      [
       "2026-04-10",
@@ -167660,12 +167559,12 @@
      [
       "2026-05-01",
       98.7,
-      560.6124
+      560.6125
      ],
      [
       "2026-05-08",
       95.5,
-      542.2391
+      542.2392
      ],
      [
       "2026-05-15",
@@ -167685,7 +167584,7 @@
      [
       "2026-06-05",
       95.0,
-      539.5512
+      539.5513
      ],
      [
       "2026-06-12",
@@ -167705,7 +167604,7 @@
      [
       "2026-07-03",
       95.8,
-      544.1202
+      544.1201
      ],
      [
       "2026-07-10",
@@ -167730,7 +167629,7 @@
      [
       "2026-08-07",
       99.8,
-      566.4891
+      566.4892
      ],
      [
       "2026-08-14",
@@ -168648,22 +168547,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -168678,7 +168577,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -168713,12 +168612,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -168728,7 +168627,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -168738,7 +168637,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -168753,12 +168652,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -168808,7 +168707,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -168975,71 +168874,12 @@
     "grundrate_median_60t": 2.1,
     "grundrate_positiv_60t": 58
    },
-   "fehler": {},
-   "stand": "2026-12-22"
+   "fehler": {
+    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Lockheed+Martin%22+OR+LMT+when%3A7d"
+   },
+   "stand": "2026-12-23"
   },
-  "news": [
-   {
-    "titel": "Lockheed Martin and its Aeronautics division secure ~$57M in U.S. Navy and Air Force contracts - Seeking Alpha",
-    "quelle": "Seeking Alpha",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORE95eV9YX3dhd0R6cUVWR2FuY3ltMUNTVTVYOGVoLXl1azVaSHhWZDFQX25vSG9oYVg1Y0N4aUhGT0xPZS1RbFYxZHk1eVdNc0NaSWR2ZXVxZDJNRWk0Snp0SUJrLWFtazYwVDRNYmhtRi15c1kxTmRqSzAzR2FzMmhpWjI2M0lybWtSaFZyOGl2U3JESkJLSnA1Q2ZSbTBVYmh6cEY2T3RPSzlSM0g5QXlwSmRYT0NmaTZRakpncGFxUEVOVkRn?oc=5"
-   },
-   {
-    "titel": "Lockheed Martin Welcomes Peruvian Delegation to Greenville F-16 Production Facility - U.S. Embassy in Peru (.gov)",
-    "quelle": "U.S. Embassy in Peru (.gov)",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1RUYWQxNGRGQ2tVTlZwSVB5eDhkbzRKRG5nRG02a1NHRlJLSHFidlZCVzViVnI5Wk9HejZzVWJCcmttbXlQUk5xQjRVOC1wMHdJcEViTFNhdUs4d0RLN0lwcTItY1VPZVg0ZDVRbmh3QzkweDVQTndYM0VBZmVmSjN6cnh0NkxacUVvNkQ2b0p5SE5oemRoLUVEeUE1UW9KMlFQUTFRZ1dmSkpfVVE?oc=5"
-   },
-   {
-    "titel": "First next-generation GPS satellite on track for mid-2027 delivery, Lockheed Martin says - Aerospace America",
-    "quelle": "Aerospace America",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeWtsbzlHYUZtNXpjTUJrZEdheTFTc2xibzItaE1mSlJGUEtJeXRDQ2k2YU1HVzBreFhWY3h1TWU0TjA4bmRvUkxWVkJLVHdWeFF4MmhVdDNpb3E1QTJZNlpCZ3NLTXBueGRLMmUtSlpJUEdrenBjR29VczEyMEdDQjVTa2s3TnEyS0NzbW9ra0JrLU9nZjFxMTczVWlGTFo0MWhGdW1aMzVRcmpDTlkzOF9qTTNtVGJHUUM1Z3FVSQ?oc=5"
-   },
-   {
-    "titel": "US Presses Belgium to Approve Lockheed Martin F-35 Purchase - Bloomberg.com",
-    "quelle": "Bloomberg.com",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObG9fX0s2eGxUclZ2MVFHSTQxaUM5dHNKMGRfaFM2VUdMMUFVb1FUVkt3ZVB6cHRJU1M0bm9OQ2IwNmx6Z0JlTnpJQU5FZ0hlUElnVXg0WEJOME02NXVkTmwwM1pfOW5EdTUxQzdlZTRtU1Z5RTBEOExob0JzNHJnS2gzMG9kTVpBVGw4ckR3bGs3NF8zaVJHQWUyT2tOWnlsekx5bTI3SWUwTXhqdFZhTFFKaGE?oc=5"
-   },
-   {
-    "titel": "UTSA set for Lockheed Martin Armed Forces Bowl matchup with Air Force - UTSA Athletics",
-    "quelle": "UTSA Athletics",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVng5MXpIZnY2dVBjRHR2SUdHaUxwU2szRWtMdnZYckRCZDFpdV9Nc0sxNUtWQ3h6SXJjUjdqN3A2VXc1RXdLNWl6TXRWYWsyLXp0Vkt4UmNqNkV4aTRXZjlGVmpxTXNYMkdTdXE4Z0hBTVh2a01oc0xUbWtOaDAzbGY2N1M1NWdRMHdiZjlhVXV5aWJaZjVNaVZqY0xiVEpBZWxRbDJobw?oc=5"
-   },
-   {
-    "titel": "Lockheed Martin wins $276.3M F-35 modification, and $31.8M GPS IIIF antenna award - Seeking Alpha",
-    "quelle": "Seeking Alpha",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVlV4ZUNrUkhQaDJtRzlfV2p3MVBMUnExUmoxVWZfTmJEdG9qb0R4TnlBTEdBSU5mMnBlWTM2Qy1oQ2IyWm1la245bUhEVU1XRVpuVlVmWWx6NTByVFB2ME40OHZRZDE3QTZzZDM0T01JWnN1VFBmaldra0hnYWVwLTFlMjE0aFllYVA0YXNBck5iajh5SFpYLW9udHp0OW5oU1VvWFlnRUNyTUw1SjV4bmdkT2I?oc=5"
-   },
-   {
-    "titel": "U.S. is said to press Belgium to approve additional Lockheed Martin F-35 purchase (LMT) - Seeking Alpha",
-    "quelle": "Seeking Alpha",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVW9nYWYtaWMzSG84YTlEdGtsN2JXRHdEYS1NalZvYnhuQU1BaW5ZUEZTN1BKVE9CX2RkTzVKT29ieEFBOThfSzBrNzh1RThBY2xSazNFei1TbktfRXYtT2lPT01RTVdMMFRiWXdOUUZoUHpRbGxKcWdVc3A3UHMtTV9yVTFub1pZamVNdEZZUVVKaFhNT25TOHBNRzBWaGpLdFNMbFZQRl9zUU5Cc0hWeFFrQUdIT2RpbVJZcHl6Q3g?oc=5"
-   },
-   {
-    "titel": "Lockheed Martin to develop C2 system prototype for Guam's IAMD architecture - Janes Defence Intelligence",
-    "quelle": "Janes Defence Intelligence",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSU9zWXE2YW95UlRGZXhqOEk1V1RmcjFNdTQtNGdUU2NzYWhaTndoSEdmQ2EyS3NlS3YyYmRBWlFSYXJRcW9TSjJha2hZaTF6WWZQa3NNVThOWERpVzh6bUN3WEJFYmdmaXVuRVNQdEpmOVQ4WEVHZkVBT2JXRmJZcHBTNmNhZnlaRmR1UW1lUkxsaG9pN1l5QmlsQ05QekNZN2Z0SzlIYkNTdS1NSG1DTXpRSnNGRmJRaFhZNGg5VmxCSzkyNlgtYy1zNnYyRFlGMWdXU3VqT2ZhOU1Qcl9ueg?oc=5"
-   },
-   {
-    "titel": "Lockheed Martin Has Finished Singapore’s First F-35 Fighter Jet - The National Interest",
-    "quelle": "The National Interest",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV1V3aExrYlpMNWNlQmlTRkdNWjU3c0d0VHNBN19lOHROb3A2TVZablg0WTFGTmVJOWdGWE1kdDJ5S3NqRTJPOHNtWlZ5UkFPYjBDSUlEbS1sX0ZqTWpBV3pGOFM3dnZDMUdnSkRZSUJ3UEVEYkVwZVU1VXRlNTJEM3ZxUnV2c0FYS1BCTlF6YTREd2RtR3E2YVR0NG42Tm8ycXotcmY4cS1tOE0?oc=5"
-   },
-   {
-    "titel": "Weekly Recap: Lockheed Martin reports record backlog and raises dividend for 24th year - TradingView",
-    "quelle": "TradingView",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeURxeVdxenV4VDhXY3lwaWN3aEZZUGEyNUtJUF9wQk1FVjg4aWhWQzR1WVBXQ1E0NFBkTDA3R3hySjdpMWVGcWR1TkhwbjVFVjlfRzBHZTV2ckEzMXFnT3c1NEdXTGJVSWVvblVlTnpqdTlZQ1RkSHFPNms2UUE4a3VjNnQ3cHJsc0Q1ZzhKZGFvdUJmek82ZlVHNDVYdjZoWWxfd2JPN2diWnJrb3I0NE5QenFsV09ka0lyanN0c0dhaFA2V2pOTjE0ZTlVZlV1OGx5RnZUNE9vcDNRa1pZMg?oc=5"
-   }
-  ]
+  "news": []
  },
  "etched": {
   "aktueller_stand": "Finanzierungsrunde",
@@ -175023,29 +174863,32 @@
  "ionq": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "IONQ",
-  "urteil": "neutral",
-  "fazit": "Der Pentagon-Rahmenvertrag sorgt zwar für starke Kursimpulse, doch die extrem hohe Volatilität und anhaltende Verwässerungen durch Kapitalmaßnahmen lassen nur ein neutrales Urteil zu.",
-  "kursanalyse": "IONQ steht bei 36,23 USD, zeigt eine starke 1-Monats-Rendite von 74,9 %, aber auf Jahressicht ein Minus von 25,3 % bei einer Volatilität von 107,6 %.",
-  "mustervergleich": "Ähnliche Muster zeigen einen 20-Tage-Median von 3,5 % (Grundrate 0,0 %) und einen 60-Tage-Median von -22,8 % (Grundrate 0,0 %) bei 5 Treffern.",
-  "nachrichtenlage": "IonQ hat über seine SkyWater-Unit einen Pentagon-Rahmenvertrag erhalten und baut seine Präsenz in Indien aus.",
+  "urteil": "negativ",
+  "fazit": "Obwohl IonQ durch einen Pentagon-Rahmenvertrag über seine SkyWater-Einheit positive operative Impulse erhalten hat, überwiegt das belegte Problem einer massiven Verwässerung durch die Registrierung von Millionen Aktien zum Wiederverkauf durch Altaktionäre. Dies führte zu einem scharfen Kursrückgang.",
+  "kursanalyse": "IONQ schließt bei 36,23 USD. Nach einer starken Monatsrendite von 74,9% sank der Kurs zuletzt um rund 8% bis 9% nach Bekanntgabe des Prospektnachtrags. Die Volatilität ist mit 107,6% extrem hoch.",
+  "mustervergleich": "Ähnliche historische Muster zeigen nach 20 Handelstagen einen Median von 3,5% (60% positiv), aber nach 60 Handelstagen einen massiven negativen Median von -22,8% bei nur 20% positiven Treffern (5 historische Treffer).",
+  "nachrichtenlage": "Aktuelle Schlagzeilen und SEC-Meldungen (Form 8-K / Prospektnachtrag) berichten über die Registrierung von 3,45 Millionen Aktien für den Wiederverkauf durch bestehende Halter, was erheblichen Verkaufsdruck und einen Kurseinbruch von rund 9% auslöste.",
   "chancen": [
-   "Wichtige Validierung durch Regierungs- und Pentagon-Verträge",
-   "Starkes Momentum im Bereich Quantensicherheit"
+   "Wichtiger Pentagon-Rahmenvertrag für die SkyWater-Einheit",
+   "Starke Nachfrage und Aufmerksamkeit im Quantencomputing-Sektor",
+   "Technologische Validierung durch staatliche Stellen"
   ],
   "risiken": [
-   "Sehr hohe Volatilität und spekulatives Marktumfeld",
-   "Zurückgegangene Kurse auf Jahressicht trotz jüngster Rally"
+   "Erhebliche Verwässerung und Verkaufsdruck durch die Registrierung von 3,45 Mio. Aktien",
+   "Extrem hohe Volatilität (107,6%) und historisch schlechte 60-Tage-Muster",
+   "Hohe Bewertung im Verhältnis zu den aktuellen Erträgen"
   ],
   "beobachten": [
-   "Kommende Quartalszahlen im Februar 2027",
-   "Umsetzung der Quantum-Politik-Vorgaben im Jahr 2027"
+   "Verlauf des Aktienverkaufs durch Altaktionäre",
+   "Umsetzung des Pentagon-Rahmenvertrags",
+   "Nächste Quartalszahlen im Februar 2027"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "IonQ",
   "score_bei_analyse": 84,
-  "analysiert_am": "2026-12-22T08:31:19+00:00",
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "IONQ",
@@ -175997,7 +175840,7 @@
      [
       "2025-12-26",
       100.0,
-      296.946
+      296.9459
      ],
      [
       "2026-01-02",
@@ -176022,7 +175865,7 @@
      [
       "2026-01-30",
       100.5,
-      298.513
+      298.5129
      ],
      [
       "2026-02-06",
@@ -176107,7 +175950,7 @@
      [
       "2026-05-29",
       98.9,
-      293.6486
+      293.6485
      ],
      [
       "2026-06-05",
@@ -176274,22 +176117,22 @@
      [
       "2026-01-09",
       100.4,
-      623.435
+      623.4351
      ],
      [
       "2026-01-16",
       99.6,
-      618.0727
+      618.0728
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -176304,7 +176147,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6865
+      605.6866
      ],
      [
       "2026-02-27",
@@ -176339,12 +176182,12 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -176354,7 +176197,7 @@
      [
       "2026-05-01",
       108.2,
-      671.537
+      671.5371
      ],
      [
       "2026-05-08",
@@ -176364,7 +176207,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1823
+      706.1822
      ],
      [
       "2026-05-22",
@@ -176379,12 +176222,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -176434,7 +176277,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -176602,68 +176445,68 @@
     "grundrate_positiv_60t": 50
    },
    "fehler": {},
-   "stand": "2026-12-22"
+   "stand": "2026-12-23"
   },
   "news": [
    {
     "titel": "Reading Between the Lines: How Quantum Policy Will Be Shaped in 2027 - IonQ",
     "quelle": "IonQ",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVF3Y1RNZlpnWnZicHd1UUtJVEp4OHlwZ09jSUh2WkVzSmdaeGx0RmhHb19CMVNhRDU4S1ZqSlZKRS1OZTlxNFQtdkFUTXV5MXJDOGpxcHMzeTBqOVl1N3d4R1BsN1ZWcHEwMVA0R1c3MWVKVnU4VEhzSjB1N2tNV0dsZURzM1BiX2tsMzV6T0E2LWk4Y19BMA?oc=5"
+   },
+   {
+    "titel": "IonQ (IONQ) Stock Looks Rich Against Its Earnings Outlook - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOTdWYjBQZEM4bl9QNG5rZUJzUmNiQjRXV3ZRSWhqT3RNOUN2Y202aVpJcUFMdEZVbVpyZFlDNWtZa3JOT3NXRnVQUXNWWXVqYU9VSzB0NndIT3BZR05aZmtjMkJHMDU2V2NaLXVncTZ0Tm5QcERJVHRZN1YtdDBsaWtObEp3cDFJOHFuVlAxSWhhc3hyNmc?oc=5"
+   },
+   {
+    "titel": "IonQ, Inc. Price (IONQc) - Coinbase",
+    "quelle": "Coinbase",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaVlpQjlSMENCOFphSE1hLWpiZzEzSHNvUC1tVVhyYXo5VmQ4eUJMTmhYTzE0T29veFNvaGc1eEIwX002clBTYlZqQk1oR1RJcXhLMlMzd3VsTUlBMnVrZnpnNmxrT05udmgtWC11SFRFWlNJblpiQk9oRFIyb044MlJZRHlTVlUzeWowTFNaYThxSjByT1lSYg?oc=5"
+   },
+   {
+    "titel": "IonQ retreats about 8% amid prospectus supplement filing - Seeking Alpha",
+    "quelle": "Seeking Alpha",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbTRuNFFFaWpRbGpfZkFuNlBUZUd4MENwLUdmRGNTb3haLUV6bkVVVUhoTzlZZ3VoaUJKMmZVTXFReUExYlZSeXUtU09oZ3o1aEdweWd3ZFZpVk1wMGVOM2YzVUFxbERGM2JESXNBVHZRMm5vRDl0bklpNWt1TnNaR2lOWHNvR1lQVWRqbmZzLXZFMmc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTIxWjFCcHNLRzRQUkhBb2R6a0p2V0dzTEVaX2JGSUp0SGpzZzYtb3kzQ1BVUmpiSC1vZzhocFhSNVZyUGpnUjNyYm92U1FhTFN5Tl9RN05NZEhuUWJ2TThiYUs4NEJyc2hDMWMwTi1XN29jbVdlcW5INDhtVEZtQmdIUGVWWWNLdTFWdWJLZ0pLTkQ3dVFDcw?oc=5"
    },
    {
     "titel": "Overheard at Reagan: Age-Old Defense Challenges, New Quantum Answers - IonQ",
     "quelle": "IonQ",
     "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX2NlSWI4U2lxRmQ2ajNMY1Vac25WSU9zQVdXV1NQRWZDRW11dk0wSHZjWUhtWDRLVXFSQ0YxY0FPTkNnakdDcV9zTHZWa3lZelNuOXV5UHFxOEdVX2NialVZd0lFWDhmaEZGbVplWFpOX1RYMzBLbkQxTFdfTFp2ZDZZdXRWcG5zeTR0aEZ0a1dTZw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZTBIUVZuaXVYZUF1cXRXQk1LLVN3c0JMSE5DMlF0Q0poR3RFeE52U25ncUhKMXhiN0ZTaFhrUUlGSVRNckRTUVRDbmlEMXVTb3p3ZkZySkRsQjBfVVBJUHFTZjFXZ3hOV2Nlby1FLWtvY3BTWVotWjV2RmFZdDZKdEhQQklKNEIycVZVSV94R0hPUldiYnBn?oc=5"
+   },
+   {
+    "titel": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklBTXZIVG9qZVBRQjZJcDQ3cUxRQ2ZoUHZMVlpqblRhdWtmcm90RGlPVTkwMi13cVhvQXBfSVJQby13RFJmSUxPUlB3S2M2LTlEaEZZaVFJaklzVkRybkU2SGdyaV9CYTRoS3JNS3BJMjJMV19lcnNuWGNtOExWRzdDZzZDaHRVLXhMZV9DTk1iZG50RUE?oc=5"
+   },
+   {
+    "titel": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQelFEVWxvY0swWUV6dTNvajJoS1pGRWhSMF90MTFtRWMxQWpzNmduTDVpbDlPbGlxQmNTRjFGQ2hhUU54RVlYcUJIc0JScUJxWFRaemJEWmsxM04yUTZLSXBBemU0RGFYOU02b2NjNVZMMExjcWJxTnZRUGYzOTE3WkhTMThieHZCSlFnaFpmUEdDcWpiS2RWZnV2UXQ3bVJXQ195endSWkVXbFB1aFJ3SVd2SXpBem5WeXo4SmtHN1dFZGxmSTgxMXJkbTVhY2E4RmVIOXhiNlIzUlY4YVNuaXBUMGoweFk5VEFfUDBDUkJOX0NH?oc=5"
+   },
+   {
+    "titel": "What to Know About the Prospectus Sending IonQ Stock Plunging - Barchart.com",
+    "quelle": "Barchart.com",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTVhVMVVpYnQ2OS1PRC1jWU8teGZHSG9WMFFValR1VGdxVExHeTRKXzA5TTZybWdnR0F6RGY1YUZJUks1aE1hUmp3NFp2bzJpbUFHTXdQenJRSG9NdFh0Rm5ieC1WaW9ITURrSnUtaVdkbDRZMFBhZTdfdzVrdnJXTWVHQ2J4aFpkb3J1Nm5oZ3d0MDV4TmhHeWpDYlBTVmZWcGFZRW9yVFk?oc=5"
+   },
+   {
+    "titel": "IonQ Stock Falls as Massive Share Resale Filing Surfaces - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbk1lSkNTZFhPNy1raU1MS3l2blEwMG5mZnk5TmVDOFYzb0tQS2g4X0VzZFNoMFR1VFl5Qm81a2NIZ2QzY1c1WFhIUDRHeGk1NW9tNE55cHRYUWRBS1o0M0ZwMXNoM292N2lMX1dtWlFRcFBWWmR3aGJhLVBKV1BIT1VLTUFTUzgyZExoMEFXVTJNYWlwZWZSNVdMeVN4SHFyTXFiMElicmZmMURkdVhtT2pla3lLMHM?oc=5"
    },
    {
     "titel": "IonQ: Can Quantum Security Disrupt the Cybersecurity Software Industry? - Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
     "quelle": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeEpIeC1ZOG5LUk0zSlpsbmZITmUwUFFEZ05kc2MxZnBIV0JyMzhjdkQ4dzB3NzdiVnQzZ2xWeU81UVRCaWZCUUNsQ1A0ZVkyOVZsc0o3YnRfb1pmanhrdjIzSWxwN3NsNzJqMjlNcHRiUWtSd1ZWTDB2ZHZnNDk5eQ?oc=5"
-   },
-   {
-    "titel": "IonQ Has Soared 55% in a Month, Yet It's Still Down 19% This Year. What Will It Take to Get IONQ Stock Back to $45? - 24/7 Wall St.",
-    "quelle": "24/7 Wall St.",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMTA1XzBJaUdETXRXVFZWSjVOX1VOdXVLeWJFdm5od2lVU1NJV2M2NG52Y1FSYXdUWVFoUm56NEtMNHc4U1Nad1JpMExMVFJ0azg3VnlSS05sZXg0dHNKamgzT0tCMnRUU1BEdnoxSnFDeDdtTF85VWVIR0xBZzZJcWY4LU9nQ1ZUM0p0RjFmUG82bTYzcDNnd2JIQndYa0FhVjdVQVlzYm14SnBMN2kybnZHWU5DVThHRno3bHhJRzhYNlVWNEpWVmRjcW5veGppOVpUYm0yN2ZVZ25UczRyNFdKRGUtT0E?oc=5"
-   },
-   {
-    "titel": "IonQ Expands Quantum Computing Push in India With New Partnerships - Nasdaq",
-    "quelle": "Nasdaq",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWFHWTI3Wnh4TEViV1c0eVVnMnpvS29TVXR4bXFFa2lRZWkxNDU5eGJTY1NJOTZ4STI2bVUwUlV1LVdEWlhCRnZxSTZyY216eEx6MVI5clJ2UktTNXJvazMwU0ZjdnJjRk5RZEIwV3ZOZkQyamNzMlljYjhYbmt5S1UzVGxlTkZXSHpHU1RFYktnSm1B?oc=5"
-   },
-   {
-    "titel": "IonQ (IONQ) Expands In India As The Bull Case Meets A Pricey Valuation - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3QyWFVZcjNOeGtKUklnU2h2OEEzeGpwN0NDd3ZGb0Y1WFBVcWVLT3Z0QUFPSTZOZmxheUxiVk9zNnhHTll5aVVBUXRhVEp1b1NUWjJlMzlnTklsVVhhYnJYaTdqRDFoMjl3SURDTnBXTURTM3RXZjlEY2tvOVc4Z0JVS0ZUWDRjN2pCSzdMM3Z5dTg5VTN0eA?oc=5"
-   },
-   {
-    "titel": "How to Play the 50%+ Rally in IonQ Stock This Month - Barchart.com",
-    "quelle": "Barchart.com",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3V0TUhVQmdXREFrdEY0dU5PN1JKY2hVcTBGcVpmZm0zc2pGXzBQd3Q2MXdwVl9QS1FCM3VZbTJPOVJqLW1jbENYRHhEdzhHWUQyM2xZaWRnNFFmcE5rWHdVeXVRRGtPMkJwaXhQMjJwbE5Ub3hXa3BYbGZPS3pyMGFXYVB6Y0VCYUJuZVZmUUJWNlRvVzBOUA?oc=5"
-   },
-   {
-    "titel": "IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69 - 24/7 Wall St.",
-    "quelle": "24/7 Wall St.",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTZEb0hwWG9VRjFJNTNBOHVNdzctdFU1eXlnQ3JtTk5mbm1EaE5EZ2pRVzlIUWVjMUxLTEUwS2hIMFV6eFdKeHVOOGtfbWNSVVI5TmRXUG9zRGM4VC1CRVk0c2xkLVZadzJHY1RyVFhZc2FoUzRYeVFBVUIzZWJ0M1dreUo3djhJVVNBQVFsWWxuWlVlYnU1Y3pnVHZuTFBFenVITzJybFRLcVhyQlYzdmVFU1Q2Q0dNUmtwYV9wMmZoM19UaWpZNi0zOTBRaTE4WkRIbEVB?oc=5"
-   },
-   {
-    "titel": "JPMorgan's Mid-2027 Quantum Security Deadline Sends IonQ (NYSE: IONQ) Stock Price Surging 11% - Foreign Policy Journal",
-    "quelle": "Foreign Policy Journal",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNndoaHRTeFd3UDhfM1RJM29aWTBxRG1XVXk5aFJhUk9FRXpJcS1wQm8zcjlRaC1Pb2x5ZlI5TUJPVWFfWmJTU1RTSzVnc3FGSHNjM3Jtd2tkYTVNWkk1R1hfZFBCMW9KZ0VyN0NmdTRxdUJRbHVlR3ZBdDQybWo0R0pmTWtuR0pqUnB6ZjRBVWp5c1VNUHFDM0pNbWhHcVF0ZTdDNnRkTk5wZHJmMENoblVHUHlxQ20yeE9jZlFFSE5BM3dHcTBJQlprMnRSbl9feDZB?oc=5"
-   },
-   {
-    "titel": "DMEA Selects 6 Domestic Foundries for $500M Rapid Assured Access Program - GovCon Wire",
-    "quelle": "GovCon Wire",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONi0xVUl2TUVuTlFTZW9ZMnJHejNkcVBiRVpRSFhQVGtLbzNSclYyMFpHVklmVnB5bzFVaEZ2NTF3bUFTWEhicVF3ejdJSGljUWo3bVNUQXJGZDlocEV6bVBOZkF4UTdJT1lNYVA1akV1T01QSklaQTRBMTBtbzRfZFhIVQ?oc=5"
    }
   ]
  },
@@ -202042,5 +201885,1616 @@
    "stand": "2026-12-23"
   },
   "news": []
+ },
+ "eigenq": {
+  "aktueller_stand": "IPO geplant",
+  "boersenkuerzel": "",
+  "urteil": "neutral",
+  "fazit": "Der bevorstehende Börsengang über eine SPAC-Transaktion mit Silicon Valley Acquisition Corp. steht kurz vor der entscheidenden Aktionärsabstimmung. Zwar bietet EigenQ Partnerschaften wie den Vertrieb über Carahsoft, jedoch bleiben die allgemeinen Risiken von SPACs hinsichtlich Verwässerung und möglicher Illiquidität bestehen.",
+  "kursanalyse": "Es liegen keine direkten Kursdaten oder Kennzahlen für EigenQ vor. Vergleichbare Unternehmen wie IonQ (IONQ), Rigetti Computing (RGTI) und Quantum Computing (QBTS) weisen eine hohe Volatilität von über 100% sowie teils stark negative Einjahresrenditen zwischen -25,3% und -60,9% auf, auch wenn sie zuletzt eine Erholung verzeichneten.",
+  "mustervergleich": "Es sind keine historischen Kursmuster für EigenQ verfügbar. Die Entwicklung vergleichbarer Unternehmen nach dem Börsengang zeigt ein gemischtes Bild, bei dem einige Titel (wie IonQ mit 235,5%) langfristig zulegen konnten, während andere stagnieren oder Verluste aufweisen.",
+  "nachrichtenlage": "Die Schlagzeilen vom Dezember 2026 bestätigen, dass die Aktionärsabstimmung der SPAC Silicon Valley Acquisition für den 23. Dezember 2026 angesetzt ist und wichtige Führungspositionen (wie CFO Martin Zinny) für die Zeit nach dem Zusammenschluss besetzt wurden.",
+  "chancen": [
+   "Bevorstehender Nasdaq-Börsengang durch SPAC-Zusammenschluss",
+   "Kooperation mit Carahsoft für den Vertrieb von quantensicherer Cybersecurity",
+   "Wachsender Markt für quantenbasierte Sicherheitslösungen"
+  ],
+  "risiken": [
+   "Typische SPAC-Risiken wie hohe Rückgabeforderungen und illiquider Handel",
+   "Hohe Volatilität im Sektor der Quantencomputing-Unternehmen",
+   "Fehlende Historie als eigenständiges börsennotiertes Unternehmen"
+  ],
+  "beobachten": [
+   "Ergebnis der Aktionärsabstimmung am 23. Dezember 2026",
+   "Erster Handelstag an der Nasdaq nach Abschluss der Transaktion",
+   "Höhe der Rückgabequoten durch SPAC-Anleger"
+  ],
+  "faktencheck": "",
+  "web_quellen": [],
+  "websuche_fehler": "Websuche ausgeschaltet",
+  "firma": "EigenQ",
+  "score_bei_analyse": 70,
+  "analysiert_am": "2026-12-23T08:31:06+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "markt": {
+   "eigener_ticker": null,
+   "kennzahlen": {
+    "IONQ": {
+     "kurs": 36.23,
+     "stand": "2026-12-21",
+     "rendite_1m": 74.9,
+     "rendite_3m": -10.6,
+     "rendite_6m": -37.9,
+     "rendite_1j": -25.3,
+     "rendite_ytd": -19.3,
+     "volatilitaet": 107.6,
+     "max_rueckgang_1j": -71.3,
+     "abstand_hoch_1j": -49.7,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 62.9,
+     "erster_handelstag": "2021-01-04",
+     "volumen_faktor": 1.1,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-09-23",
+       "faktor": 4.0,
+       "veraenderung": 4.4
+      },
+      {
+       "datum": "2026-12-03",
+       "faktor": 3.7,
+       "veraenderung": 20.3
+      },
+      {
+       "datum": "2026-12-04",
+       "faktor": 3.4,
+       "veraenderung": -10.5
+      }
+     ]
+    },
+    "RGTI": {
+     "kurs": 12.78,
+     "stand": "2026-12-21",
+     "rendite_1m": 78.5,
+     "rendite_3m": -22.7,
+     "rendite_6m": -40.2,
+     "rendite_1j": -46.2,
+     "rendite_ytd": -42.3,
+     "volatilitaet": 108.7,
+     "max_rueckgang_1j": -73.5,
+     "abstand_hoch_1j": -52.7,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 61.3,
+     "erster_handelstag": "2021-04-22",
+     "volumen_faktor": 1.2,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-12-03",
+       "faktor": 4.1,
+       "veraenderung": 16.1
+      },
+      {
+       "datum": "2026-12-04",
+       "faktor": 3.0,
+       "veraenderung": -11.3
+      }
+     ]
+    },
+    "QBTS": {
+     "kurs": 10.49,
+     "stand": "2026-12-21",
+     "rendite_1m": 60.9,
+     "rendite_3m": -40.7,
+     "rendite_6m": -57.1,
+     "rendite_1j": -60.9,
+     "rendite_ytd": -59.9,
+     "volatilitaet": 102.8,
+     "max_rueckgang_1j": -79.7,
+     "abstand_hoch_1j": -67.4,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 57.5,
+     "erster_handelstag": "2020-12-11",
+     "volumen_faktor": 1.4,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-12-03",
+       "faktor": 3.9,
+       "veraenderung": 13.4
+      }
+     ]
+    },
+    "CRWD": {
+     "kurs": 256.12,
+     "stand": "2026-12-21",
+     "rendite_1m": 11.6,
+     "rendite_3m": 2.7,
+     "rendite_6m": 51.7,
+     "rendite_1j": 112.9,
+     "rendite_ytd": 118.6,
+     "volatilitaet": 67.6,
+     "max_rueckgang_1j": -27.5,
+     "abstand_hoch_1j": -8.2,
+     "trend": "Aufwärtstrend",
+     "rsi14": 57.6,
+     "erster_handelstag": "2019-06-12",
+     "volumen_faktor": 1.1,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-23",
+       "faktor": 4.8,
+       "veraenderung": -8.9
+      }
+     ]
+    },
+    "QQQ": {
+     "kurs": 677.99,
+     "stand": "2026-12-21",
+     "rendite_1m": 11.6,
+     "rendite_3m": -8.4,
+     "rendite_6m": -7.9,
+     "rendite_1j": 10.6,
+     "rendite_ytd": 10.9,
+     "volatilitaet": 34.2,
+     "max_rueckgang_1j": -19.9,
+     "abstand_hoch_1j": -10.6,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 56.5,
+     "erster_handelstag": "1999-03-10",
+     "volumen_faktor": 1.0,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-11-05",
+       "faktor": 4.0,
+       "veraenderung": -6.5
+      },
+      {
+       "datum": "2026-11-20",
+       "faktor": 3.6,
+       "veraenderung": -5.7
+      }
+     ]
+    }
+   },
+   "verlauf": {
+    "IONQ": [
+     [
+      "2025-12-26",
+      100.0,
+      46.0
+     ],
+     [
+      "2026-01-02",
+      101.7,
+      46.77
+     ],
+     [
+      "2026-01-09",
+      107.5,
+      49.45
+     ],
+     [
+      "2026-01-16",
+      110.4,
+      50.8
+     ],
+     [
+      "2026-01-23",
+      102.7,
+      47.25
+     ],
+     [
+      "2026-01-30",
+      86.9,
+      39.98
+     ],
+     [
+      "2026-02-06",
+      76.1,
+      34.99
+     ],
+     [
+      "2026-02-13",
+      74.2,
+      34.11
+     ],
+     [
+      "2026-02-20",
+      69.3,
+      31.9
+     ],
+     [
+      "2026-02-27",
+      83.4,
+      38.37
+     ],
+     [
+      "2026-03-06",
+      77.7,
+      35.73
+     ],
+     [
+      "2026-03-13",
+      71.7,
+      32.98
+     ],
+     [
+      "2026-03-20",
+      67.8,
+      31.2
+     ],
+     [
+      "2026-03-27",
+      59.8,
+      27.51
+     ],
+     [
+      "2026-04-03",
+      63.7,
+      29.3
+     ],
+     [
+      "2026-04-10",
+      62.6,
+      28.79
+     ],
+     [
+      "2026-04-17",
+      100.2,
+      46.09
+     ],
+     [
+      "2026-04-24",
+      92.8,
+      42.69
+     ],
+     [
+      "2026-05-01",
+      100.4,
+      46.2
+     ],
+     [
+      "2026-05-08",
+      107.0,
+      49.24
+     ],
+     [
+      "2026-05-15",
+      112.9,
+      51.95
+     ],
+     [
+      "2026-05-22",
+      138.3,
+      63.64
+     ],
+     [
+      "2026-05-29",
+      156.7,
+      72.07
+     ],
+     [
+      "2026-06-05",
+      123.4,
+      56.78
+     ],
+     [
+      "2026-06-12",
+      125.8,
+      57.85
+     ],
+     [
+      "2026-06-19",
+      122.9,
+      56.55
+     ],
+     [
+      "2026-06-26",
+      107.2,
+      49.31
+     ],
+     [
+      "2026-07-03",
+      106.8,
+      49.12
+     ],
+     [
+      "2026-07-10",
+      93.2,
+      42.86
+     ],
+     [
+      "2026-07-17",
+      75.6,
+      34.78
+     ],
+     [
+      "2026-07-24",
+      71.4,
+      32.84
+     ],
+     [
+      "2026-07-31",
+      79.2,
+      36.44
+     ],
+     [
+      "2026-08-07",
+      96.6,
+      44.43
+     ],
+     [
+      "2026-08-14",
+      100.6,
+      46.26
+     ],
+     [
+      "2026-08-21",
+      97.5,
+      44.86
+     ],
+     [
+      "2026-08-28",
+      85.2,
+      39.2
+     ],
+     [
+      "2026-09-04",
+      85.9,
+      39.52
+     ],
+     [
+      "2026-09-11",
+      79.9,
+      36.75
+     ],
+     [
+      "2026-09-18",
+      85.1,
+      39.13
+     ],
+     [
+      "2026-09-25",
+      98.9,
+      45.48
+     ],
+     [
+      "2026-10-02",
+      95.2,
+      43.77
+     ],
+     [
+      "2026-10-09",
+      86.7,
+      39.89
+     ],
+     [
+      "2026-10-16",
+      68.0,
+      31.28
+     ],
+     [
+      "2026-10-23",
+      68.0,
+      31.27
+     ],
+     [
+      "2026-10-30",
+      65.3,
+      30.04
+     ],
+     [
+      "2026-11-06",
+      70.9,
+      32.62
+     ],
+     [
+      "2026-11-13",
+      62.8,
+      28.88
+     ],
+     [
+      "2026-11-20",
+      45.0,
+      20.72
+     ],
+     [
+      "2026-11-27",
+      54.3,
+      24.97
+     ],
+     [
+      "2026-12-04",
+      67.4,
+      30.99
+     ],
+     [
+      "2026-12-11",
+      63.0,
+      29.0
+     ],
+     [
+      "2026-12-18",
+      79.8,
+      36.72
+     ],
+     [
+      "2026-12-25",
+      78.8,
+      36.23
+     ]
+    ],
+    "RGTI": [
+     [
+      "2025-12-26",
+      100.0,
+      22.38
+     ],
+     [
+      "2026-01-02",
+      105.5,
+      23.6
+     ],
+     [
+      "2026-01-09",
+      110.5,
+      24.72
+     ],
+     [
+      "2026-01-16",
+      114.5,
+      25.62
+     ],
+     [
+      "2026-01-23",
+      104.8,
+      23.45
+     ],
+     [
+      "2026-01-30",
+      81.2,
+      18.17
+     ],
+     [
+      "2026-02-06",
+      79.1,
+      17.71
+     ],
+     [
+      "2026-02-13",
+      71.9,
+      16.09
+     ],
+     [
+      "2026-02-20",
+      71.1,
+      15.92
+     ],
+     [
+      "2026-02-27",
+      77.8,
+      17.42
+     ],
+     [
+      "2026-03-06",
+      76.0,
+      17.01
+     ],
+     [
+      "2026-03-13",
+      72.3,
+      16.17
+     ],
+     [
+      "2026-03-20",
+      66.5,
+      14.88
+     ],
+     [
+      "2026-03-27",
+      59.5,
+      13.32
+     ],
+     [
+      "2026-04-03",
+      63.4,
+      14.19
+     ],
+     [
+      "2026-04-10",
+      65.6,
+      14.68
+     ],
+     [
+      "2026-04-17",
+      88.5,
+      19.81
+     ],
+     [
+      "2026-04-24",
+      74.2,
+      16.61
+     ],
+     [
+      "2026-05-01",
+      78.2,
+      17.5
+     ],
+     [
+      "2026-05-08",
+      84.6,
+      18.94
+     ],
+     [
+      "2026-05-15",
+      79.8,
+      17.85
+     ],
+     [
+      "2026-05-22",
+      118.1,
+      26.42
+     ],
+     [
+      "2026-05-29",
+      114.1,
+      25.54
+     ],
+     [
+      "2026-06-05",
+      92.4,
+      20.68
+     ],
+     [
+      "2026-06-12",
+      93.7,
+      20.98
+     ],
+     [
+      "2026-06-19",
+      95.4,
+      21.36
+     ],
+     [
+      "2026-06-26",
+      82.0,
+      18.36
+     ],
+     [
+      "2026-07-03",
+      80.2,
+      17.94
+     ],
+     [
+      "2026-07-10",
+      73.9,
+      16.54
+     ],
+     [
+      "2026-07-17",
+      63.0,
+      14.11
+     ],
+     [
+      "2026-07-24",
+      63.2,
+      14.15
+     ],
+     [
+      "2026-07-31",
+      66.8,
+      14.95
+     ],
+     [
+      "2026-08-07",
+      80.2,
+      17.94
+     ],
+     [
+      "2026-08-14",
+      84.1,
+      18.82
+     ],
+     [
+      "2026-08-21",
+      80.0,
+      17.91
+     ],
+     [
+      "2026-08-28",
+      69.7,
+      15.59
+     ],
+     [
+      "2026-09-04",
+      67.9,
+      15.2
+     ],
+     [
+      "2026-09-11",
+      68.2,
+      15.27
+     ],
+     [
+      "2026-09-18",
+      70.4,
+      15.76
+     ],
+     [
+      "2026-09-25",
+      74.4,
+      16.66
+     ],
+     [
+      "2026-10-02",
+      68.1,
+      15.25
+     ],
+     [
+      "2026-10-09",
+      62.7,
+      14.03
+     ],
+     [
+      "2026-10-16",
+      52.7,
+      11.8
+     ],
+     [
+      "2026-10-23",
+      51.5,
+      11.52
+     ],
+     [
+      "2026-10-30",
+      50.3,
+      11.25
+     ],
+     [
+      "2026-11-06",
+      52.5,
+      11.75
+     ],
+     [
+      "2026-11-13",
+      43.0,
+      9.62
+     ],
+     [
+      "2026-11-20",
+      32.0,
+      7.16
+     ],
+     [
+      "2026-11-27",
+      38.1,
+      8.53
+     ],
+     [
+      "2026-12-04",
+      47.7,
+      10.675
+     ],
+     [
+      "2026-12-11",
+      45.9,
+      10.27
+     ],
+     [
+      "2026-12-18",
+      59.0,
+      13.21
+     ],
+     [
+      "2026-12-25",
+      57.1,
+      12.78
+     ]
+    ],
+    "QBTS": [
+     [
+      "2025-12-26",
+      100.0,
+      25.29
+     ],
+     [
+      "2026-01-02",
+      111.2,
+      28.13
+     ],
+     [
+      "2026-01-09",
+      111.2,
+      28.11
+     ],
+     [
+      "2026-01-16",
+      114.0,
+      28.83
+     ],
+     [
+      "2026-01-23",
+      101.3,
+      25.63
+     ],
+     [
+      "2026-01-30",
+      83.9,
+      21.22
+     ],
+     [
+      "2026-02-06",
+      81.9,
+      20.72
+     ],
+     [
+      "2026-02-13",
+      77.8,
+      19.67
+     ],
+     [
+      "2026-02-20",
+      71.4,
+      18.06
+     ],
+     [
+      "2026-02-27",
+      74.3,
+      18.78
+     ],
+     [
+      "2026-03-06",
+      73.5,
+      18.59
+     ],
+     [
+      "2026-03-13",
+      69.4,
+      17.55
+     ],
+     [
+      "2026-03-20",
+      62.2,
+      15.73
+     ],
+     [
+      "2026-03-27",
+      55.0,
+      13.9
+     ],
+     [
+      "2026-04-03",
+      56.6,
+      14.32
+     ],
+     [
+      "2026-04-10",
+      56.3,
+      14.25
+     ],
+     [
+      "2026-04-17",
+      85.8,
+      21.69
+     ],
+     [
+      "2026-04-24",
+      73.1,
+      18.49
+     ],
+     [
+      "2026-05-01",
+      81.0,
+      20.49
+     ],
+     [
+      "2026-05-08",
+      89.2,
+      22.57
+     ],
+     [
+      "2026-05-15",
+      80.5,
+      20.35
+     ],
+     [
+      "2026-05-22",
+      116.3,
+      29.4
+     ],
+     [
+      "2026-05-29",
+      119.2,
+      30.14
+     ],
+     [
+      "2026-06-05",
+      94.3,
+      23.85
+     ],
+     [
+      "2026-06-12",
+      92.4,
+      23.37
+     ],
+     [
+      "2026-06-19",
+      97.6,
+      24.69
+     ],
+     [
+      "2026-06-26",
+      90.0,
+      22.76
+     ],
+     [
+      "2026-07-03",
+      89.1,
+      22.53
+     ],
+     [
+      "2026-07-10",
+      79.4,
+      20.09
+     ],
+     [
+      "2026-07-17",
+      66.2,
+      16.73
+     ],
+     [
+      "2026-07-24",
+      64.1,
+      16.21
+     ],
+     [
+      "2026-07-31",
+      71.5,
+      18.08
+     ],
+     [
+      "2026-08-07",
+      82.1,
+      20.76
+     ],
+     [
+      "2026-08-14",
+      83.7,
+      21.17
+     ],
+     [
+      "2026-08-21",
+      80.6,
+      20.39
+     ],
+     [
+      "2026-08-28",
+      67.2,
+      16.99
+     ],
+     [
+      "2026-09-04",
+      65.6,
+      16.58
+     ],
+     [
+      "2026-09-11",
+      66.4,
+      16.8
+     ],
+     [
+      "2026-09-18",
+      67.7,
+      17.11
+     ],
+     [
+      "2026-09-25",
+      68.8,
+      17.41
+     ],
+     [
+      "2026-10-02",
+      62.4,
+      15.77
+     ],
+     [
+      "2026-10-09",
+      57.6,
+      14.57
+     ],
+     [
+      "2026-10-16",
+      46.6,
+      11.78
+     ],
+     [
+      "2026-10-23",
+      46.1,
+      11.66
+     ],
+     [
+      "2026-10-30",
+      42.1,
+      10.65
+     ],
+     [
+      "2026-11-06",
+      42.2,
+      10.68
+     ],
+     [
+      "2026-11-13",
+      37.8,
+      9.56
+     ],
+     [
+      "2026-11-20",
+      25.8,
+      6.52
+     ],
+     [
+      "2026-11-27",
+      30.0,
+      7.58
+     ],
+     [
+      "2026-12-04",
+      37.6,
+      9.51
+     ],
+     [
+      "2026-12-11",
+      34.2,
+      8.64
+     ],
+     [
+      "2026-12-18",
+      41.2,
+      10.42
+     ],
+     [
+      "2026-12-25",
+      41.5,
+      10.49
+     ]
+    ],
+    "CRWD": [
+     [
+      "2025-12-26",
+      100.0,
+      120.2975
+     ],
+     [
+      "2026-01-02",
+      94.3,
+      113.395
+     ],
+     [
+      "2026-01-09",
+      97.8,
+      117.6525
+     ],
+     [
+      "2026-01-16",
+      94.3,
+      113.47
+     ],
+     [
+      "2026-01-23",
+      94.0,
+      113.1225
+     ],
+     [
+      "2026-01-30",
+      91.7,
+      110.3512
+     ],
+     [
+      "2026-02-06",
+      82.2,
+      98.875
+     ],
+     [
+      "2026-02-13",
+      89.3,
+      107.41
+     ],
+     [
+      "2026-02-20",
+      80.8,
+      97.15
+     ],
+     [
+      "2026-02-27",
+      77.3,
+      92.995
+     ],
+     [
+      "2026-03-06",
+      89.2,
+      107.2475
+     ],
+     [
+      "2026-03-13",
+      91.8,
+      110.445
+     ],
+     [
+      "2026-03-20",
+      85.0,
+      102.25
+     ],
+     [
+      "2026-03-27",
+      76.8,
+      92.395
+     ],
+     [
+      "2026-04-03",
+      82.9,
+      99.78
+     ],
+     [
+      "2026-04-10",
+      78.8,
+      94.755
+     ],
+     [
+      "2026-04-17",
+      88.1,
+      105.9875
+     ],
+     [
+      "2026-04-24",
+      93.1,
+      112.0325
+     ],
+     [
+      "2026-05-01",
+      94.7,
+      113.91
+     ],
+     [
+      "2026-05-08",
+      109.7,
+      131.9425
+     ],
+     [
+      "2026-05-15",
+      123.5,
+      148.52
+     ],
+     [
+      "2026-05-22",
+      137.9,
+      165.865
+     ],
+     [
+      "2026-05-29",
+      151.9,
+      182.75
+     ],
+     [
+      "2026-06-05",
+      139.5,
+      167.755
+     ],
+     [
+      "2026-06-12",
+      141.9,
+      170.7
+     ],
+     [
+      "2026-06-19",
+      142.3,
+      171.215
+     ],
+     [
+      "2026-06-26",
+      145.7,
+      175.2725
+     ],
+     [
+      "2026-07-03",
+      161.3,
+      193.98
+     ],
+     [
+      "2026-07-10",
+      155.6,
+      187.18
+     ],
+     [
+      "2026-07-17",
+      168.8,
+      203.08
+     ],
+     [
+      "2026-07-24",
+      152.4,
+      183.28
+     ],
+     [
+      "2026-07-31",
+      158.7,
+      190.86
+     ],
+     [
+      "2026-08-07",
+      178.2,
+      214.42
+     ],
+     [
+      "2026-08-14",
+      180.3,
+      216.95
+     ],
+     [
+      "2026-08-21",
+      159.6,
+      191.95
+     ],
+     [
+      "2026-08-28",
+      181.5,
+      218.4
+     ],
+     [
+      "2026-09-04",
+      177.1,
+      213.1
+     ],
+     [
+      "2026-09-11",
+      171.9,
+      206.74
+     ],
+     [
+      "2026-09-18",
+      197.6,
+      237.65
+     ],
+     [
+      "2026-09-25",
+      209.6,
+      252.13
+     ],
+     [
+      "2026-10-02",
+      224.5,
+      270.04
+     ],
+     [
+      "2026-10-09",
+      228.6,
+      275.04
+     ],
+     [
+      "2026-10-16",
+      189.0,
+      227.39
+     ],
+     [
+      "2026-10-23",
+      214.1,
+      257.57
+     ],
+     [
+      "2026-10-30",
+      208.2,
+      250.43
+     ],
+     [
+      "2026-11-06",
+      180.3,
+      216.9
+     ],
+     [
+      "2026-11-13",
+      188.4,
+      226.61
+     ],
+     [
+      "2026-11-20",
+      190.7,
+      229.44
+     ],
+     [
+      "2026-11-27",
+      180.6,
+      217.2
+     ],
+     [
+      "2026-12-04",
+      222.2,
+      267.31
+     ],
+     [
+      "2026-12-11",
+      192.4,
+      231.4
+     ],
+     [
+      "2026-12-18",
+      212.1,
+      255.14
+     ],
+     [
+      "2026-12-25",
+      212.9,
+      256.12
+     ]
+    ],
+    "QQQ": [
+     [
+      "2025-12-26",
+      100.0,
+      620.6892
+     ],
+     [
+      "2026-01-02",
+      98.3,
+      609.9745
+     ],
+     [
+      "2026-01-09",
+      100.4,
+      623.4351
+     ],
+     [
+      "2026-01-16",
+      99.6,
+      618.0728
+     ],
+     [
+      "2026-01-23",
+      99.8,
+      619.5252
+     ],
+     [
+      "2026-01-30",
+      99.7,
+      618.6796
+     ],
+     [
+      "2026-02-06",
+      97.7,
+      606.5223
+     ],
+     [
+      "2026-02-13",
+      96.5,
+      598.8319
+     ],
+     [
+      "2026-02-20",
+      97.6,
+      605.6866
+     ],
+     [
+      "2026-02-27",
+      97.3,
+      604.1744
+     ],
+     [
+      "2026-03-06",
+      96.1,
+      596.673
+     ],
+     [
+      "2026-03-13",
+      95.2,
+      590.674
+     ],
+     [
+      "2026-03-20",
+      93.3,
+      579.0738
+     ],
+     [
+      "2026-03-27",
+      90.3,
+      560.3995
+     ],
+     [
+      "2026-04-03",
+      93.9,
+      582.7126
+     ],
+     [
+      "2026-04-10",
+      98.1,
+      608.7015
+     ],
+     [
+      "2026-04-17",
+      104.1,
+      646.3351
+     ],
+     [
+      "2026-04-24",
+      106.5,
+      661.3068
+     ],
+     [
+      "2026-05-01",
+      108.2,
+      671.5371
+     ],
+     [
+      "2026-05-08",
+      114.1,
+      708.4733
+     ],
+     [
+      "2026-05-15",
+      113.8,
+      706.1822
+     ],
+     [
+      "2026-05-22",
+      115.2,
+      714.7589
+     ],
+     [
+      "2026-05-29",
+      118.5,
+      735.4483
+     ],
+     [
+      "2026-06-05",
+      113.2,
+      702.3272
+     ],
+     [
+      "2026-06-12",
+      115.8,
+      718.5442
+     ],
+     [
+      "2026-06-19",
+      118.9,
+      737.7495
+     ],
+     [
+      "2026-06-26",
+      113.5,
+      704.5551
+     ],
+     [
+      "2026-07-03",
+      114.5,
+      710.618
+     ],
+     [
+      "2026-07-10",
+      116.6,
+      723.4922
+     ],
+     [
+      "2026-07-17",
+      111.7,
+      693.3961
+     ],
+     [
+      "2026-07-24",
+      109.9,
+      682.327
+     ],
+     [
+      "2026-07-31",
+      110.5,
+      686.0765
+     ],
+     [
+      "2026-08-07",
+      116.2,
+      721.0191
+     ],
+     [
+      "2026-08-14",
+      117.5,
+      729.0367
+     ],
+     [
+      "2026-08-21",
+      114.6,
+      711.4557
+     ],
+     [
+      "2026-08-28",
+      115.1,
+      714.4374
+     ],
+     [
+      "2026-09-04",
+      115.5,
+      716.9604
+     ],
+     [
+      "2026-09-11",
+      114.9,
+      712.8917
+     ],
+     [
+      "2026-09-18",
+      115.9,
+      719.4435
+     ],
+     [
+      "2026-09-25",
+      119.7,
+      743.203
+     ],
+     [
+      "2026-10-02",
+      120.6,
+      748.2742
+     ],
+     [
+      "2026-10-09",
+      120.8,
+      749.9612
+     ],
+     [
+      "2026-10-16",
+      114.2,
+      708.5634
+     ],
+     [
+      "2026-10-23",
+      113.3,
+      703.1729
+     ],
+     [
+      "2026-10-30",
+      111.1,
+      689.287
+     ],
+     [
+      "2026-11-06",
+      105.5,
+      654.957
+     ],
+     [
+      "2026-11-13",
+      109.3,
+      678.7056
+     ],
+     [
+      "2026-11-20",
+      97.9,
+      607.39
+     ],
+     [
+      "2026-11-27",
+      104.7,
+      649.8559
+     ],
+     [
+      "2026-12-04",
+      105.2,
+      653.2699
+     ],
+     [
+      "2026-12-11",
+      103.0,
+      639.454
+     ],
+     [
+      "2026-12-18",
+      109.0,
+      676.7191
+     ],
+     [
+      "2026-12-25",
+      109.2,
+      677.99
+     ]
+    ]
+   },
+   "nach_boersengang": {
+    "IONQ": {
+     "erster_handelstag": "2021-01-04",
+     "erster_kurs": 10.8,
+     "rendite_1m": 11.1,
+     "rendite_3m": -1.0,
+     "rendite_6m": -2.5,
+     "rendite_12m": 52.2,
+     "rendite_bis_heute": 235.5
+    },
+    "RGTI": {
+     "erster_handelstag": "2021-04-22",
+     "erster_kurs": 9.9,
+     "rendite_1m": -1.0,
+     "rendite_3m": -0.5,
+     "rendite_6m": 1.7,
+     "rendite_12m": -43.1,
+     "rendite_bis_heute": 29.1
+    },
+    "QBTS": {
+     "erster_handelstag": "2020-12-11",
+     "erster_kurs": 10.15,
+     "rendite_1m": 3.4,
+     "rendite_3m": 1.8,
+     "rendite_6m": -2.4,
+     "rendite_12m": -3.2,
+     "rendite_bis_heute": 3.3
+    },
+    "CRWD": {
+     "erster_handelstag": "2019-06-12",
+     "erster_kurs": 14.5,
+     "rendite_1m": 26.7,
+     "rendite_3m": 19.2,
+     "rendite_6m": -17.7,
+     "rendite_12m": 63.9,
+     "rendite_bis_heute": 1666.3
+    }
+   },
+   "muster": {},
+   "fehler": {},
+   "stand": "2026-12-23"
+  },
+  "news": [
+   {
+    "titel": "Silicon Valley Acquisition Updates EigenQ Deal Presentation Ahead of Dec. 23 Vote - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSHZKclRETGpnRWhpQ3JNazVhY0JaMDA2MXZ2MktDSWV0STdQd3VsSEVsenQxdEhqMGJlUlhFZU1IUk5UMzctOEJ0UnYwQ2wzaGc0d2lFV3hTcEFxN1hKeTZCV0tDblQtLWpMem15STROeURaRm5lTGZGTWJFZ3RCcFFLV2x3cndhTlNPUDd4U1o2QV80YmplU3ZqSE5iRXk0WFZ5dGdMYXdGZjM0Wm1LWG54enZ3RzBWRzUyY0IzWjU2WU1IdE1qXy1EQXVQa1FFaThzU2VYaTJXUQ?oc=5"
+   },
+   {
+    "titel": "Silicon Valley Acquisition Sets EigenQ Merger Vote - StockTitan",
+    "quelle": "StockTitan",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa0tpb3VEbjFOUy1xTDllUXNLMWIxOEF4R1RXY04tQnJkX1RyUnB3TnVhOGhFYld6OVJXd0lwVEhkVkE1ekpwNzBzMHFrR2ZIVU1wQlZEd1RvTGxuc2VzRGRYVWRqUzdqcVRRb0FsclFwSnNsYjc4VVl2TGJiR0NUenM2blZUZEljLVNZRjZaekp2bXZLMTdEaEs1MTNzTVRZaGNESm9WbFVDY1B4M19PWmhiYXhrMmRBNWtIcA?oc=5"
+   },
+   {
+    "titel": "Silicon Valley Acquisition Corp. Files EigenQ Investor Deck Ahead of Dec. 23 Vote - kalkine.com",
+    "quelle": "kalkine.com",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXFZdEFiMmdTNVFnd25MUkdmYVhjVlduUzZoaUstNHAwd0ZFWW96QzJFYXFDZElldTF2eWNyckpUUVFrNWdVRXZ2djJSNE9KNWRoNnRac0FlQkFMT3dvYVZEa28zNm5ObUJtY2J6QUdzT0lNdWcxMm1ONERZNmlmNUtrQVF5U0VwaWI4bHBfNDN3N1ZhR0lDcE1QUzRBN3ZFdzFEY2xFaWVOUzZobXJmZW5NcHJpRVQ5V0E?oc=5"
+   },
+   {
+    "titel": "Carahsoft To Distribute EigenQ's Quantum-safe Cybersecurity Solutions - Quantum Zeitgeist",
+    "quelle": "Quantum Zeitgeist",
+    "datum": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHNzMlEwdWVJaENWMjA4b1psblpDdXg3N0VqQXY0VUIzUFZmMUllTWJXY0twUUd6S1ZCWExSMWJYQ19nY0wwR2xCOTduUXdGZUVpXzI3clo2bkNxem5WV0UzRW4tMVlYV3pOeFZSNWY2WUpBcmJ1OUpWeWJLaU9LZzFHNmxzODNLU2dMUw?oc=5"
+   },
+   {
+    "titel": "Nasdaq Listing Nears For Quantum Firm EigenQ, It Confirms - Quantum Zeitgeist",
+    "quelle": "Quantum Zeitgeist",
+    "datum": "2026-12-19",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rY1dram9ReEZIUGZHVm1JN0NiVGFxNVU4ZktWcWN4ZGJwVDMzTFhqNnFWcEFoNF9vdkp0WHRZMFRCeWh6Rnl0eHh2VTU1N2dudlhha21WUEo4R2RYVlpwaVFzc2ktYXY5aU5KaE40NWhGWkk4VXlMdEhR?oc=5"
+   },
+   {
+    "titel": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence - The Quantum Insider",
+    "quelle": "The Quantum Insider",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOFladmlRck82WkU0NzhVdnBSZy1hd1FSay1RY1lMZkl4dW1SZ1loX0l5UVU0eDFhbUZ3VWV2dUlFOEk3UEwyU3l4UTVkbE0yN3QwZGV3SU5uTGZrbEkzUlFZVlNseUdkUHpydDRpUGRyeXFkUUJDRVlhZ2s1SWtRSFRONThRVmZvVnYyaDdOa0tOckRRN1lpdEVmWWNjTWF0SUE?oc=5"
+   },
+   {
+    "titel": "EigenQ Taps Carahsoft for Quantum-Safe Security - Briefs Finance",
+    "quelle": "Briefs Finance",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNEVxWjE0THNRb0k2V1dWbHVEYjdUTzJCSGtBbnIxYWdxckNvMlNVR1dFbk95Z3FfMGg0X0Q2c0tqWjBJRW1jVEU1QTZTcjl1a1pFNy1zNzdLS3FMZ2JKNkg4TFU3N0N3eGcxSS1aanNXLVpRYkFQcWdHWEQ2RmJ2c0pkc3hiaHZ1T1VEbnd3Zkdxdw?oc=5"
+   },
+   {
+    "titel": "EigenQ Says Martin Zinny Will Continue as CFO After Closing - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaURtaUdoZC1fU21yWWhHbHJKXzNxMHU3TnhRT3U2NjlFOFhEYVc5bXduSnBDd3h2SEpzTlpRVGg2dVY0MnM2Nks1UDhLVVBhS25MNHlNMk9DallfZldTSXRLdzdMMklRdzZWTmxNcjZ0NGdYeGlDa19nR3lhc19sb2Vlck1lMVZfdVM5MVBBaFczQTYxanJOTHZibmxOS3l3d3JENVk4Y0o0bnVTbGVNdi00VUZJMHBGRnlBV0pB?oc=5"
+   },
+   {
+    "titel": "Silicon Valley Acquisition Updates Proposed Deal With EigenQ - StockTitan",
+    "quelle": "StockTitan",
+    "datum": "2026-12-18",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2d3dUN3NTliVm42YW1udVIwcVN3b3VBNFVUc2k0WFZaczNsbmwtd2EtUUo4SktZc2JsOXRqUXpmRUs0bGoxSmczYWFsUTZjS3h4VFpDd0V2cGFEdGg1VXNzSjJVc2FvTFlNMjRoeHY2STh0cWpoZlB1dWFGWWdjdkN2V2dRY2dGaGl0VVo4TnVfbXpRVVp2SDRSb3VTMnoyZU5DNUZwQUpCN25qSERLYjRUd1I2WWdRQ21kWDEwWlRza2pTOWYxbmw2Zw?oc=5"
+   },
+   {
+    "titel": "Carahsoft to Distribute EigenQ Post-Quantum Security Tech - ExecutiveBiz",
+    "quelle": "ExecutiveBiz",
+    "datum": "2026-12-17",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYUh5Ti1fY1ZpcHY5ejVyQ0dtZWtsR3VnZ3o0djJyRTZialRnMGRFelEwcG5tbERvMmdBVXNhVENLMDdLZE9xMDBhZ2tjb3AtX05EeEtGcU1sN3B2WjBCNTdubEF4S0tOYlZVNkE5NDQ4ZVdaVWZUdmZhMlkxRGVDYnhXbUY2ZTJzSi1Qa19FRUljbnVPaHhwZA?oc=5"
+   }
+  ]
  }
 }

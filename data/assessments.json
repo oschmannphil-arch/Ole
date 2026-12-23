@@ -22970,5 +22970,128 @@
   "veroeffentlicht": "2026-12-23",
   "bewertet_am": "2026-12-23T06:31:08+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "77e9f9defcb9b892",
+  "firma": "SK Broadband AI Infrastructure",
+  "firma_key": "sk broadband infrastructure",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das südkoreanische Ministerium für Wissenschaft und IKT hat die Aufspaltung von SK Broadband bedingt genehmigt, wodurch ein spezialisiertes Unternehmen für KI-Infrastruktur entsteht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Durch die Ausgründung aus SK Broadband entsteht ein fokussierter Anbieter für KI-Infrastruktur mit starkem Rückenwind durch die südkoreanische Regierung. Die genaue Struktur und langfristige Eigenständigkeit sind jedoch noch nicht vollständig dokumentiert.",
+  "risiken": "Regulatorische Auflagen durch die bedingte Genehmigung sowie hoher Kapitalbedarf beim Aufbau von KI-Rechenzentren und Netzinfrastruktur.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NVDA"
+  ],
+  "aliase": [
+   "SK Broadband"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ministry of Science and ICT grants conditional approval for SK Broadband split… Launch of an AI infrastructure specialist company - 뉴스웍스",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12dDdBZ0hsM1RfYTByejBZX1Jsa1dQYWFGVW4wQnl1NnlSb2ZGa3F6bHI1aHVyQi1wZ2JpVWR5LXZPR3JhRFZZaHNjam12UWJpYV9hd3ZuZGtKVDlJcnVISDM5MUJaNEJ1M3U5dA?oc=5",
+  "veroeffentlicht": "2026-12-22T08:55:31+00:00",
+  "bewertet_am": "2026-12-23T08:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7bd4ceaf07afe452",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Pickle hat eine Series-A-Finanzierungsrunde über 73 Millionen US-Dollar abgeschlossen und verzeichnet zwei Monate nach dem Start bereits eine Million monatlich aktive Nutzer.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Series-A-Runde über 73 Millionen US-Dollar unter Beteiligung namhafter Investoren wie Altos Ventures sowie das schnelle Nutzerwachstum auf eine Million MAU zeigen starkes Marktinteresse an persönlichen KI-Agenten.",
+  "risiken": "Extrem hoher Wettbewerb im Bereich persönlicher KI-Agenten durch große Technologiekonzerne und unklare langfristige Monetarisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "Personal AI Agent 'Pickle' Raises $73 Million Series A — Hits 1 Million MAU Two Months After Launch - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Sdm5hVS1uV0d4VFo4dVU1dU9qSWIwSW9FaHM5WkMxSXZQeXZaSGw2c2kwcU12aEV4Wkw4dkF6ZjRWbmFpNFh1ekNJUzI3RmxITFJleS1oQVpIR0FBYjRUd09iOWV5QThBUC12QmNIVVdubm1iVUE?oc=5",
+  "veroeffentlicht": "2026-12-22T07:05:00+00:00",
+  "bewertet_am": "2026-12-23T08:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0893f4c700fec72c",
+  "firma": "Hyperagent",
+  "firma_key": "hyperagent",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Nach dem über eine Milliarde Dollar schweren Exit von Airtable kehrt Gründer Howie Liu zu Y Combinator zurück und gründet Hyperagent, ein Betriebssystem für KI-Agenten für kleine Unternehmen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 9,
+   "finanzen": 5,
+   "staat": 1
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Mit Howie Liu steht ein äußerst erfolgreicher Seriengründer hinter dem neuen Unternehmen, das auf den stark wachsenden Markt für KI-Agenten im Unternehmensumfeld abzielt. Die Unterstützung durch Y Combinator bietet zudem direkten Zugang zu Top-Investoren.",
+  "risiken": "Das Unternehmen befindet sich noch in einer sehr frühen Phase und muss sich gegen zahlreiche etablierte Software- und KI-Anbieter durchsetzen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "CRM",
+   "NOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "After Airtable's $1bn+ exit to Bending Spoons, Howie Liu returns to YC with Hyperagent, an AI-agent OS for small businesses - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRzNlajNockxkRVdwWXU5V2VDdTFkRy1ZREhTRWRVUG5OVGdLbU9TVW1qelhLanoxOWtnODltbXpKRndzU3NuY21wNjlGM0hBS0EyekJBT2FZTDRiSkstTHBlVkpRSm1CM3B0QVBMQUNoRHkyNHk1MGxjWTBzdXRpWDZzakU0UjZmNEVqcUNmVVpLZmtZWnlURkpyLVgzNUk5dWZpWmNZdzBwWmhObmhlbUZRM284MF83ejFPVDNEdGhSXzhocG9mX1I4bFRtR05MUWtOS0lxb2tXOUdwWmJRMFhuOTI3WmVo?oc=5",
+  "veroeffentlicht": "2026-12-21T10:39:25+00:00",
+  "bewertet_am": "2026-12-23T08:31:02+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

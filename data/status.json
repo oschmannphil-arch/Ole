@@ -1,32 +1,32 @@
 {
- "letzter_lauf": "2026-12-23T07:43:25+00:00",
- "ende": "2026-12-23T07:45:17+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 7,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-23T08:29:35+00:00",
+ "ende": "2026-12-23T08:32:33+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 44,
+ "uebersprungen": 5,
+ "verarbeitet": 44,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet"
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 1,
+ "ki_anfragen": 4,
  "ki_kontingent": {
-  "tag": "2026-12-22",
+  "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 24,
-   "gemini-3.5-flash-lite": 38
+   "gemini-4-hydrogen": 2,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "gemini-4-hydrogen": "2026-12-23T08:05+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": true,
    "bewertung": false
@@ -34,14 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 95,
-  "ohne_analyse": [
-   "eigenq"
-  ],
-  "aelteste_analyse_stunden": 23.2,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 24.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -93,7 +91,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 12,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
@@ -117,8 +115,8 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 328,
-   "fehler": ""
+   "anzahl": 316,
+   "fehler": "https://news.google.com/rss/search?q=confidentially+filed+IPO+technology+when%3A2d&hl=en-US&gl=US&ceid=US:en: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=confidentially+filed+IPO+technology+when%3A2d&hl=en-US&gl=US&ceid=US:en"
   },
   {
    "name": "startup_news",
@@ -129,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 38,
    "fehler": ""
   },
   {
