@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-23T12:29:36+00:00",
- "ende": "2026-12-23T12:32:55+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 28,
- "uebersprungen": 9,
- "verarbeitet": 28,
- "offen": 0,
- "neue_bewertungen": 5,
+ "letzter_lauf": "2026-12-23T13:29:45+00:00",
+ "ende": "2026-12-23T13:31:54+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 14,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 14,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
-   "gemini-3.5-flash-lite": 7
+   "gemini-4-hydrogen": 8,
+   "gemini-3.5-flash-lite": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,12 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 94,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 28.0,
+  "aelteste_analyse_stunden": 29.0,
   "analysen_veraltet": [
    "anax power",
    "atom computing",
@@ -73,13 +73,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 16,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 24,
   "kuerzel": 54
  },
  "termine": {
@@ -91,7 +91,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 590,
-  "neu": 24
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -99,7 +99,7 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
@@ -129,7 +129,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 309,
+   "anzahl": 312,
    "fehler": ""
   },
   {
@@ -141,7 +141,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 39,
    "fehler": ""
   },
   {
