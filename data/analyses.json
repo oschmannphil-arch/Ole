@@ -162787,82 +162787,99 @@
   "aktueller_stand": "Börsengang erfolgt",
   "boersenkuerzel": "OKLO",
   "urteil": "neutral",
-  "fazit": "Zwar legte Oklo zuletzt zu und profitiert vom Nuklearboom für KI-Rechenzentren, jedoch dominieren spürbare Insider-Verkäufe und ein anhaltender Abwärtstrend. Das Fehlen zweier eindeutig positiver, krisenfreier Treiber hält das Urteil auf neutral.",
-  "kursanalyse": "Aktueller Kurs bei 20,57 $. Die 1-Jahres-Rendite liegt bei -75,4 % und die Aktie befindet sich im Abwärtstrend (RSI 47,3). Vergleichbare Firmen wie SMR und NNE zeigen ebenfalls schwache Jahresrenditen.",
-  "mustervergleich": "Ähnliche Kursmuster zeigen in 100 % der Fälle nach 20 Tagen einen positiven Median von 25,7 %, allerdings sinkt der Median nach 60 Tagen auf -11,8 % (5 Treffer, geringe Fallzahl).",
-  "nachrichtenlage": "Oklo treibt seine Nuklear-Brennstoffallianz voran, während SEC-Meldungen zahlreiche Insider-Verkäufe (u.a. durch Führungskräfte) dokumentieren.",
+  "fazit": "Oklo zeigt zwar operative Fortschritte durch Partnerschaften wie mit Lightbridge, bleibt aber durch erhebliche Kursverluste und anhaltenden Verkaufsdruck belastet. Daher ist das Urteil trotz positiver technologischer Meilensteine neutral.",
+  "kursanalyse": "Oklo verzeichnet einen Aktienkurs von 20.39 $ mit einer Rendite von -75.6 % auf Jahressicht (rendite_1j) und einer 3-Monats-Rendite von -49.6 %. Die Volatilität ist mit 93.9 hoch, und die Aktie steht im Abwärtstrend (RSI14 bei 46.7). Der Volumenfaktor liegt bei 1.0.",
+  "mustervergleich": "Der Mustervergleich mit 5 ähnlichen Mustern zeigt einen Median der 20-Tage-Rendite von 25.7 % (Anteil positiv: 100 %) gegenüber einer Grundrate von 0.4 %, und einen Median der 60-Tage-Rendite von -11.8 % (Anteil positiv: 40 %) gegenüber einer Grundrate von 1.4 %. Aufgrund der geringen Fallzahl von 5 Mustern sind diese historischen Vergleiche jedoch keine Garantie.",
+  "nachrichtenlage": "Aktuelle Schlagzeilen berichten über Fortschritte bei einem 1,5 Milliarden US-Dollar schweren Medizin-Isotopen-Projekt sowie erweiterte Kooperationen mit Lightbridge für Brennstoffrecycling. Zudem gab es routinemäßige Insiderverkäufe zur Steuerabdeckung laut SEC-Meldungen (Form 4).",
   "chancen": [
-   "Starke Nachfrage nach Kernenergie durch KI-Rechenzentren",
-   "Positive historische Musterreaktionen auf Sicht von 20 Handelstagen",
-   "Ausbau der nuklearen Brennstoffallianz"
+   "Erweiterte Partnerschaften mit Lightbridge und strategische Brennstoffallianzen",
+   "Vorantreiben des 1,5-Milliarden-US-Dollar-Projekts am LEAP District",
+   "Technologische Positionierung bei Mikroreaktoren für Rechenzentren und Industrie"
   ],
   "risiken": [
-   "Anhaltender Abwärtstrend und hohe Volatilität (93,7 %)",
-   "Regulatorische Hürden und fortlaufende Insider-Verkäufe",
-   "Negativer Median bei Mustern nach 60 Handelstagen"
+   "Hohe regulatorische Hürden und lange Entwicklungszeiten",
+   "Starke negative Jahresentwicklung der Aktie und hohe Volatilität von 93.9",
+   "Wiederholte Insiderverkäufe von Führungskräften"
   ],
   "beobachten": [
-   "Nächste Quartalszahlen am 16.03.2027",
-   "Entwicklung der Insider-Transaktionen",
-   "Regulatorische Zulassungsschritte für die Reaktoren"
+   "Quartalszahlen OKLO am 2027-03-16",
+   "Regulatorische Meilensteine der Aurora Powerhouse und des Isotope Test Reactor",
+   "Entwicklung des Handelsvolumens und möglicher weiterer Insider-Transaktionen"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Oklo",
-  "score_bei_analyse": 79,
-  "analysiert_am": "2026-12-22T19:30:58+00:00",
+  "score_bei_analyse": 72,
+  "analysiert_am": "2026-12-23T00:42:07+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "OKLO",
    "kennzahlen": {
     "OKLO": {
-     "kurs": 20.57,
+     "kurs": 20.39,
      "stand": "2026-12-22",
-     "rendite_1m": 3.6,
-     "rendite_3m": -49.2,
-     "rendite_6m": -64.0,
-     "rendite_1j": -75.4,
-     "rendite_ytd": -71.3,
-     "volatilitaet": 93.7,
+     "rendite_1m": 2.7,
+     "rendite_3m": -49.6,
+     "rendite_6m": -64.3,
+     "rendite_1j": -75.6,
+     "rendite_ytd": -71.6,
+     "volatilitaet": 93.9,
      "max_rueckgang_1j": -82.8,
-     "abstand_hoch_1j": -80.5,
+     "abstand_hoch_1j": -80.6,
      "trend": "Abwärtstrend",
-     "rsi14": 47.3,
+     "rsi14": 46.7,
      "erster_handelstag": "2021-07-08",
-     "volumen_faktor": 1.9,
+     "volumen_faktor": 1.0,
+     "volumen_ausreisser_90t": []
+    },
+    "NLR": {
+     "kurs": 82.95,
+     "stand": "2026-12-22",
+     "rendite_1m": 8.5,
+     "rendite_3m": -25.9,
+     "rendite_6m": -32.2,
+     "rendite_1j": -35.2,
+     "rendite_ytd": -33.2,
+     "volatilitaet": 42.9,
+     "max_rueckgang_1j": -53.5,
+     "abstand_hoch_1j": -49.5,
+     "trend": "Abwärtstrend",
+     "rsi14": 49.2,
+     "erster_handelstag": "2007-08-15",
+     "volumen_faktor": 1.3,
      "volumen_ausreisser_90t": []
     },
     "SMR": {
-     "kurs": 2.83,
+     "kurs": 2.73,
      "stand": "2026-12-22",
-     "rendite_1m": -15.9,
-     "rendite_3m": -68.2,
-     "rendite_6m": -74.0,
-     "rendite_1j": -82.8,
-     "rendite_ytd": -80.1,
-     "volatilitaet": 91.6,
+     "rendite_1m": -18.7,
+     "rendite_3m": -69.3,
+     "rendite_6m": -74.9,
+     "rendite_1j": -83.4,
+     "rendite_ytd": -80.7,
+     "volatilitaet": 92.6,
      "max_rueckgang_1j": -87.2,
-     "abstand_hoch_1j": -86.3,
+     "abstand_hoch_1j": -86.8,
      "trend": "Abwärtstrend",
-     "rsi14": 34.8,
+     "rsi14": 33.5,
      "erster_handelstag": "2022-03-01",
-     "volumen_faktor": 1.6,
+     "volumen_faktor": 1.0,
      "volumen_ausreisser_90t": []
     },
     "CCJ": {
-     "kurs": 67.35,
+     "kurs": 66.69,
      "stand": "2026-12-22",
-     "rendite_1m": 16.4,
-     "rendite_3m": -28.6,
-     "rendite_6m": -38.0,
-     "rendite_1j": -26.4,
-     "rendite_ytd": -26.2,
+     "rendite_1m": 15.3,
+     "rendite_3m": -29.3,
+     "rendite_6m": -38.6,
+     "rendite_1j": -27.1,
+     "rendite_ytd": -26.9,
      "volatilitaet": 50.1,
      "max_rueckgang_1j": -56.7,
-     "abstand_hoch_1j": -49.6,
+     "abstand_hoch_1j": -50.1,
      "trend": "Abwärtstrend",
-     "rsi14": 50.9,
+     "rsi14": 49.1,
      "erster_handelstag": "1996-03-14",
      "volumen_faktor": 0.6,
      "volumen_ausreisser_90t": [
@@ -162879,77 +162896,54 @@
      ]
     },
     "NNE": {
-     "kurs": 7.3,
+     "kurs": 7.1,
      "stand": "2026-12-22",
-     "rendite_1m": -19.8,
-     "rendite_3m": -57.9,
-     "rendite_6m": -69.5,
-     "rendite_1j": -77.9,
-     "rendite_ytd": -69.6,
-     "volatilitaet": 91.8,
+     "rendite_1m": -22.0,
+     "rendite_3m": -59.0,
+     "rendite_6m": -70.3,
+     "rendite_1j": -78.5,
+     "rendite_ytd": -70.4,
+     "volatilitaet": 92.6,
      "max_rueckgang_1j": -82.0,
-     "abstand_hoch_1j": -79.8,
+     "abstand_hoch_1j": -80.3,
      "trend": "Abwärtstrend",
-     "rsi14": 38.3,
+     "rsi14": 37.1,
      "erster_handelstag": "2024-05-08",
-     "volumen_faktor": 1.9,
+     "volumen_faktor": 0.9,
      "volumen_ausreisser_90t": []
     },
     "LEU": {
-     "kurs": 78.39,
+     "kurs": 77.36,
      "stand": "2026-12-22",
-     "rendite_1m": -3.7,
-     "rendite_3m": -50.3,
-     "rendite_6m": -55.8,
-     "rendite_1j": -70.0,
-     "rendite_ytd": -67.7,
-     "volatilitaet": 88.6,
+     "rendite_1m": -5.0,
+     "rendite_3m": -51.0,
+     "rendite_6m": -56.4,
+     "rendite_1j": -70.4,
+     "rendite_ytd": -68.1,
+     "volatilitaet": 88.7,
      "max_rueckgang_1j": -79.5,
-     "abstand_hoch_1j": -76.8,
+     "abstand_hoch_1j": -77.1,
      "trend": "Abwärtstrend",
-     "rsi14": 43.8,
+     "rsi14": 42.9,
      "erster_handelstag": "1998-07-23",
-     "volumen_faktor": 1.1,
+     "volumen_faktor": 0.8,
      "volumen_ausreisser_90t": []
     },
-    "CEG": {
-     "kurs": 278.33,
-     "stand": "2026-12-22",
-     "rendite_1m": 17.2,
-     "rendite_3m": 5.8,
-     "rendite_6m": 3.3,
-     "rendite_1j": -21.7,
-     "rendite_ytd": -20.7,
-     "volatilitaet": 60.9,
-     "max_rueckgang_1j": -37.9,
-     "abstand_hoch_1j": -23.6,
-     "trend": "seitwärts/gemischt",
-     "rsi14": 61.4,
-     "erster_handelstag": "2022-01-19",
-     "volumen_faktor": 0.9,
-     "volumen_ausreisser_90t": [
-      {
-       "datum": "2026-10-06",
-       "faktor": 5.0,
-       "veraenderung": 12.2
-      }
-     ]
-    },
     "QQQ": {
-     "kurs": 667.75,
+     "kurs": 669.19,
      "stand": "2026-12-22",
-     "rendite_1m": 9.9,
-     "rendite_3m": -10.5,
-     "rendite_6m": -6.2,
-     "rendite_1j": 8.4,
-     "rendite_ytd": 9.3,
-     "volatilitaet": 34.3,
+     "rendite_1m": 10.2,
+     "rendite_3m": -10.3,
+     "rendite_6m": -6.0,
+     "rendite_1j": 8.6,
+     "rendite_ytd": 9.5,
+     "volatilitaet": 34.2,
      "max_rueckgang_1j": -19.9,
-     "abstand_hoch_1j": -11.9,
+     "abstand_hoch_1j": -11.8,
      "trend": "Abwärtstrend",
-     "rsi14": 52.9,
+     "rsi14": 53.4,
      "erster_handelstag": "1999-03-10",
-     "volumen_faktor": 1.0,
+     "volumen_faktor": 0.8,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-05",
@@ -163228,8 +163222,275 @@
      ],
      [
       "2026-12-25",
-      26.7,
-      20.565
+      26.5,
+      20.39
+     ]
+    ],
+    "NLR": [
+     [
+      "2025-12-26",
+      100.0,
+      126.6914
+     ],
+     [
+      "2026-01-02",
+      105.0,
+      133.01
+     ],
+     [
+      "2026-01-09",
+      110.8,
+      140.3884
+     ],
+     [
+      "2026-01-16",
+      117.2,
+      148.5065
+     ],
+     [
+      "2026-01-23",
+      120.6,
+      152.7556
+     ],
+     [
+      "2026-01-30",
+      117.3,
+      148.6665
+     ],
+     [
+      "2026-02-06",
+      112.7,
+      142.7378
+     ],
+     [
+      "2026-02-13",
+      112.1,
+      141.988
+     ],
+     [
+      "2026-02-20",
+      117.1,
+      148.3765
+     ],
+     [
+      "2026-02-27",
+      117.0,
+      148.2366
+     ],
+     [
+      "2026-03-06",
+      107.3,
+      135.9793
+     ],
+     [
+      "2026-03-13",
+      107.8,
+      136.5992
+     ],
+     [
+      "2026-03-20",
+      100.9,
+      127.7912
+     ],
+     [
+      "2026-03-27",
+      102.7,
+      130.1007
+     ],
+     [
+      "2026-04-03",
+      105.5,
+      133.6399
+     ],
+     [
+      "2026-04-10",
+      107.9,
+      136.7192
+     ],
+     [
+      "2026-04-17",
+      115.2,
+      145.9271
+     ],
+     [
+      "2026-04-24",
+      113.5,
+      143.7376
+     ],
+     [
+      "2026-05-01",
+      113.6,
+      143.9675
+     ],
+     [
+      "2026-05-08",
+      111.2,
+      140.8483
+     ],
+     [
+      "2026-05-15",
+      102.3,
+      129.6508
+     ],
+     [
+      "2026-05-22",
+      103.3,
+      130.8205
+     ],
+     [
+      "2026-05-29",
+      105.2,
+      133.27
+     ],
+     [
+      "2026-06-05",
+      96.4,
+      122.0825
+     ],
+     [
+      "2026-06-12",
+      96.2,
+      121.9225
+     ],
+     [
+      "2026-06-19",
+      100.2,
+      126.9114
+     ],
+     [
+      "2026-06-26",
+      91.8,
+      116.2738
+     ],
+     [
+      "2026-07-03",
+      90.7,
+      114.9041
+     ],
+     [
+      "2026-07-10",
+      90.3,
+      114.4342
+     ],
+     [
+      "2026-07-17",
+      82.2,
+      104.1765
+     ],
+     [
+      "2026-07-24",
+      85.3,
+      108.0756
+     ],
+     [
+      "2026-07-31",
+      84.3,
+      106.8059
+     ],
+     [
+      "2026-08-07",
+      93.0,
+      117.7934
+     ],
+     [
+      "2026-08-14",
+      93.2,
+      118.0734
+     ],
+     [
+      "2026-08-21",
+      94.6,
+      119.913
+     ],
+     [
+      "2026-08-28",
+      93.2,
+      118.0934
+     ],
+     [
+      "2026-09-04",
+      94.7,
+      119.923
+     ],
+     [
+      "2026-09-11",
+      89.3,
+      113.1945
+     ],
+     [
+      "2026-09-18",
+      85.0,
+      107.6657
+     ],
+     [
+      "2026-09-25",
+      83.5,
+      105.7562
+     ],
+     [
+      "2026-10-02",
+      81.1,
+      102.7168
+     ],
+     [
+      "2026-10-09",
+      81.6,
+      103.3267
+     ],
+     [
+      "2026-10-16",
+      74.4,
+      94.3187
+     ],
+     [
+      "2026-10-23",
+      71.3,
+      90.3596
+     ],
+     [
+      "2026-10-30",
+      72.4,
+      91.7293
+     ],
+     [
+      "2026-11-06",
+      69.8,
+      88.4201
+     ],
+     [
+      "2026-11-13",
+      69.8,
+      88.3701
+     ],
+     [
+      "2026-11-20",
+      60.3,
+      76.4228
+     ],
+     [
+      "2026-11-27",
+      63.6,
+      80.5818
+     ],
+     [
+      "2026-12-04",
+      65.1,
+      82.4914
+     ],
+     [
+      "2026-12-11",
+      61.5,
+      77.9124
+     ],
+     [
+      "2026-12-18",
+      66.5,
+      84.271
+     ],
+     [
+      "2026-12-25",
+      65.5,
+      82.95
      ]
     ],
     "SMR": [
@@ -163495,8 +163756,8 @@
      ],
      [
       "2026-12-25",
-      19.0,
-      2.825
+      18.4,
+      2.73
      ]
     ],
     "CCJ": [
@@ -163762,8 +164023,8 @@
      ],
      [
       "2026-12-25",
-      72.7,
-      67.35
+      72.0,
+      66.69
      ]
     ],
     "NNE": [
@@ -164029,8 +164290,8 @@
      ],
      [
       "2026-12-25",
-      25.6,
-      7.3
+      24.9,
+      7.1
      ]
     ],
     "LEU": [
@@ -164296,287 +164557,20 @@
      ],
      [
       "2026-12-25",
-      30.8,
-      78.395
-     ]
-    ],
-    "CEG": [
-     [
-      "2025-12-26",
-      100.0,
-      358.3206
-     ],
-     [
-      "2026-01-02",
-      101.6,
-      364.0763
-     ],
-     [
-      "2026-01-09",
-      95.0,
-      340.4871
-     ],
-     [
-      "2026-01-16",
-      85.4,
-      305.8837
-     ],
-     [
-      "2026-01-23",
-      80.2,
-      287.3444
-     ],
-     [
-      "2026-01-30",
-      77.9,
-      279.0141
-     ],
-     [
-      "2026-02-06",
-      72.5,
-      259.8685
-     ],
-     [
-      "2026-02-13",
-      80.0,
-      286.7181
-     ],
-     [
-      "2026-02-20",
-      81.8,
-      293.0901
-     ],
-     [
-      "2026-02-27",
-      91.5,
-      327.9221
-     ],
-     [
-      "2026-03-06",
-      88.5,
-      317.1664
-     ],
-     [
-      "2026-03-13",
-      83.8,
-      300.381
-     ],
-     [
-      "2026-03-20",
-      78.3,
-      280.692
-     ],
-     [
-      "2026-03-27",
-      83.8,
-      300.1022
-     ],
-     [
-      "2026-04-03",
-      75.8,
-      271.5642
-     ],
-     [
-      "2026-04-10",
-      79.6,
-      285.1812
-     ],
-     [
-      "2026-04-17",
-      82.3,
-      294.8465
-     ],
-     [
-      "2026-04-24",
-      87.1,
-      312.0868
-     ],
-     [
-      "2026-05-01",
-      85.5,
-      306.3932
-     ],
-     [
-      "2026-05-08",
-      84.3,
-      302.2324
-     ],
-     [
-      "2026-05-15",
-      74.3,
-      266.3833
-     ],
-     [
-      "2026-05-22",
-      81.8,
-      293.1712
-     ],
-     [
-      "2026-05-29",
-      80.1,
-      286.8705
-     ],
-     [
-      "2026-06-05",
-      70.9,
-      254.0511
-     ],
-     [
-      "2026-06-12",
-      70.6,
-      252.9844
-     ],
-     [
-      "2026-06-19",
-      76.3,
-      273.2224
-     ],
-     [
-      "2026-06-26",
-      73.5,
-      263.213
-     ],
-     [
-      "2026-07-03",
-      66.6,
-      238.5188
-     ],
-     [
-      "2026-07-10",
-      69.9,
-      250.6117
-     ],
-     [
-      "2026-07-17",
-      70.2,
-      251.6186
-     ],
-     [
-      "2026-07-24",
-      76.3,
-      273.5115
-     ],
-     [
-      "2026-07-31",
-      73.1,
-      261.9469
-     ],
-     [
-      "2026-08-07",
-      75.1,
-      269.0651
-     ],
-     [
-      "2026-08-14",
-      78.6,
-      281.6366
-     ],
-     [
-      "2026-08-21",
-      76.0,
-      272.4642
-     ],
-     [
-      "2026-08-28",
-      77.1,
-      276.3282
-     ],
-     [
-      "2026-09-04",
-      83.3,
-      298.5044
-     ],
-     [
-      "2026-09-11",
-      79.3,
-      284.3161
-     ],
-     [
-      "2026-09-18",
-      71.0,
-      254.3219
-     ],
-     [
-      "2026-09-25",
-      73.4,
-      262.8688
-     ],
-     [
-      "2026-10-02",
-      71.8,
-      257.0976
-     ],
-     [
-      "2026-10-09",
-      83.1,
-      297.6158
-     ],
-     [
-      "2026-10-16",
-      75.6,
-      270.9565
-     ],
-     [
-      "2026-10-23",
-      70.6,
-      253.0638
-     ],
-     [
-      "2026-10-30",
-      73.1,
-      261.9802
-     ],
-     [
-      "2026-11-06",
-      69.6,
-      249.5691
-     ],
-     [
-      "2026-11-13",
-      78.1,
-      279.773
-     ],
-     [
-      "2026-11-20",
-      66.3,
-      237.41
-     ],
-     [
-      "2026-11-27",
-      66.4,
-      238.1
-     ],
-     [
-      "2026-12-04",
-      69.2,
-      248.05
-     ],
-     [
-      "2026-12-11",
-      63.1,
-      225.93
-     ],
-     [
-      "2026-12-18",
-      76.4,
-      273.67
-     ],
-     [
-      "2026-12-25",
-      77.7,
-      278.33
+      30.4,
+      77.36
      ]
     ],
     "QQQ": [
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6891
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -164586,17 +164580,17 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0726
      ],
      [
       "2026-01-23",
       99.8,
-      619.5252
+      619.5251
      ],
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -164611,12 +164605,12 @@
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -164646,7 +164640,7 @@
      [
       "2026-04-10",
       98.1,
-      608.7015
+      608.7016
      ],
      [
       "2026-04-17",
@@ -164661,7 +164655,7 @@
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -164671,7 +164665,7 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
@@ -164686,12 +164680,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3272
+      702.3273
      ],
      [
       "2026-06-12",
       115.8,
-      718.5442
+      718.5441
      ],
      [
       "2026-06-19",
@@ -164830,8 +164824,8 @@
      ],
      [
       "2026-12-25",
-      107.6,
-      667.75
+      107.8,
+      669.19
      ]
     ]
    },
@@ -164843,7 +164837,7 @@
      "rendite_3m": -2.7,
      "rendite_6m": 31.8,
      "rendite_12m": 1.8,
-     "rendite_bis_heute": -71.9
+     "rendite_bis_heute": -72.9
     },
     "NNE": {
      "erster_handelstag": "2024-05-08",
@@ -164852,16 +164846,7 @@
      "rendite_3m": 50.9,
      "rendite_6m": 267.1,
      "rendite_12m": 352.2,
-     "rendite_bis_heute": 40.7
-    },
-    "CEG": {
-     "erster_handelstag": "2022-01-19",
-     "erster_kurs": 40.37,
-     "rendite_1m": 8.1,
-     "rendite_3m": 56.2,
-     "rendite_6m": 29.5,
-     "rendite_12m": 94.2,
-     "rendite_bis_heute": 589.5
+     "rendite_bis_heute": 36.8
     }
    },
    "muster": {
@@ -164910,19 +164895,78 @@
     ],
     "median_20t": 25.7,
     "anteil_positiv_20t": 100,
-    "grundrate_median_20t": 0.3,
-    "grundrate_positiv_20t": 52,
+    "grundrate_median_20t": 0.4,
+    "grundrate_positiv_20t": 53,
     "median_60t": -11.8,
     "anteil_positiv_60t": 40,
     "grundrate_median_60t": 1.4,
-    "grundrate_positiv_60t": 53
+    "grundrate_positiv_60t": 55
    },
-   "fehler": {
-    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Oklo%22+OR+OKLO+when%3A7d&hl=en-US&"
-   },
-   "stand": "2026-12-22"
+   "fehler": {},
+   "stand": "2026-12-23"
   },
-  "news": []
+  "news": [
+   {
+    "titel": "Oklo advances plans for $1.5B medical isotope project at LEAP District - Inside INdiana Business",
+    "quelle": "Inside INdiana Business",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT1A2a0g2a2dHMHBVTDZVZnREWnVlUmhyU3pEN3hxNmFpQTFxLVp3bGtyQko2TmN6QjdheTluV2JBWTJWZ2FhR0J6ekkyQXFCaWtBWGxPcEwxUGUtYnhiVVJoZEppQ3BhVy1xNDRhRzVBdnpybmxiSnJxRXNXZ0RSU0RpZHZyMlFTaVM3NzVIaDNiWmp2RWxrZ0dnOE1ieTFzamNrYkxlMThlQlA4SUxLenhZaEcxSkU?oc=5"
+   },
+   {
+    "titel": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing - American Nuclear Society -- ANS",
+    "quelle": "American Nuclear Society -- ANS",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3J4cmtWcUxUQXNOYlc3ak5iNTFfRGt4QTQ3NExvRE83ZzFTN3JFNEFFSW5jQ2E0eFgtdXM2Rlh6cnNCX2h1MkVlNGpkZEF4RlJBckFDczZsVm1FZnc2dEhZUFptbzhWbF8yZDZzdEQ3TkVTdEZwczlKTlc1Y3FaeUFYMWYyazlFUU4wQy1Nalp1Y25RYjVoQV8yOEtOWW4yNkVaMA?oc=5"
+   },
+   {
+    "titel": "What a Fuel Pact Really Means for OKLO Stock After Shares Fell 72% in 2026 - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLWdIT1dDSGVJdnVGemRXWFpucjdKakNzdmNpNnZ0R2pORng1NV9yZ2liNTBROWFIVVFDYTBsNVI3RjcwRm50SFd4S1lzc2dCUm9ZTUNCTkpOZ1hMdnpMVjc4WjQ0M0pQekQ0YVpGZlg0UzZPSk9IRlAwakM4Q3VxY0twZDFGNXBKY2ExNA?oc=5"
+   },
+   {
+    "titel": "Oklo Inc. Class A Market Cap – HAM:7X5 - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZ29yWDVjcExPdVhMbGszX1J5UHdyNV9nMF9pQU5kcWlQd09fVE9UTUJiMW5GRDhZeHkxY05pY1FCLUZQenJMQk5mTkFUdUZKb050TnRwTEk1cWFmZy1SOWdhM3N0MHdzQ2p2Um9MLWM1VVg5?oc=5"
+   },
+   {
+    "titel": "Oklo general counsel sells $3,949 in stock to cover taxes - Investing.com",
+    "quelle": "Investing.com",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY2xzd0xjWm1MbW5uNE03U3FpTmN2ZFc4ZXB1TV96Qjd5dnNGOXV2WTRobll6bDFGbTBCSkNzOHZfQ3hyREhHcERLUVZkbTNUdGZiQVQxbjQ2c1RiX1JWU2tsd3kxdENDRnpMYWFZSHNEa3IwOWtOUVhYNjlxbW9wbGcyOFdUQXVQbW5iMWNIQ1dkOVp3a05yTThiRkRaZ3djZ3hfdURWX0ZSYU1Ua21yWDF5U2lobXZGWFprNw?oc=5"
+   },
+   {
+    "titel": "Oklo’s Isotope Test Reactor achieves criticality - American Nuclear Society -- ANS",
+    "quelle": "American Nuclear Society -- ANS",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa0NCc3llSXI1X3NjUlllckFBd2htbTR4dGU5N25QVHVNSmpQNEIzRVN0c2g3N2VnNU9RR2k5Y1FuRjktS0NDU3NLMk5aU21kLU1Zd0h4SXNya1NTZWZkVWdPbFlRQ3JPVGZ1cHhPU21YajA4TlUtVUNldjZya1N5b0FMdTV6N2FKbzlFRVY5QQ?oc=5"
+   },
+   {
+    "titel": "Following Lightbridge And Meta News Is Oklo (OKLO) Still Below Fair Value? - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSFk4VDlZRVFVXzY0X2VZT3ZnYVhMUnBGOVdNZ25pOF9OSXRQT1NqVldzOV9ORlZ2UC1qTF80REd6cmh6aGFqYlZWcjNxOWpZM3IxWHlGQTRCdDN5UkpXYnJnZEUtaGphS2pKWGQ2TWh0bklBNEZ5WkNKMm9BVUZJcnFxY1gxVEhTblUxSlEtRGpQSlVnWmZwUk1CWXlFUWVrVW5B?oc=5"
+   },
+   {
+    "titel": "Amazon Throws X-Energy, Oklo, and Other Beaten-Down Nuclear Stocks a Lifeline - Barron's",
+    "quelle": "Barron's",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOek9NWnhNT291THlKNnkxNGt6M0htejZzeGo3TkxpcmpQRUJva2xaMWY4ek9oMlRlYk95dmR4NXlITHNLYU00dHdEeXRaaDJlNnJONlZJSDdWSm90ZDZSYnpwTlI1Nk9lY0R4Q3NFR1NEb2IzcjdtSTV6Um5FaHdVOU9wOTk?oc=5"
+   },
+   {
+    "titel": "Can OKLO's Aurora Powerhouse Drive Its Next Phase of Growth? - Nasdaq",
+    "quelle": "Nasdaq",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTJSOEhocWF5WndfeWJMYTZZNkxmd012cVhwUUNwOFJpZmRqUVA1NlNvN0kyV01fZ2ZiNXlueFVmeDZia2hXeHFjaHFwVkNJeFNXSWJXZW51eGtjdmlxajQzdFVFLXE1dGNNbGZaOEVMTDhNWTBXMW9XRGRsRkI0ei1RVzNEWEtEVjZZV0NlTjk?oc=5"
+   },
+   {
+    "titel": "Oklo Is Up 8% Today, Extending a Rebound Sparked by Its Lightbridge Fuel Deal, but Still Down 67% This Year. What Will It Take to Get OKLO Stock Back to $30? - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZzhDdndVMVhmVE5VbmJlYU1yY21qcUxpWnBpYnh1RGp4RDEtZFhFczJzZUlJc3V1QkcwVDZBV2g2Qjk5RDZ1RnlzODgxRk1fTWptWm9fZWsyT1VhTU9pVHA4NmNTV1NQUW5VUndZMWVVd0NRaXVXaDVpVWtyZ3NGclVZa1VVSzRkWUdSR0pGcjdXLTVCRGhiZ0hNUlYxS0c0Y1JBWE5lcGlPUW1GMmx6Skw0M1R0dTRzMnRxcjZQd25HYWVLcFk2cXB3bkY2SGpoWTFJbmxsbDQwdkRzeHA1RmpkYnAxakhSSWd5bTdrQnpGc3NfRG0wY29vSi05T2MtWS1ZQVdObDZhRjFSaUJKbzY0QXJ3NFMzRmo0TFVsMA?oc=5"
+   }
+  ]
  },
  "instinct": {
   "aktueller_stand": "Finanzierungsrunde",

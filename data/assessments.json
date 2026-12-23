@@ -22669,5 +22669,92 @@
   "veroeffentlicht": "2026-12-22T21:06:05+00:00",
   "bewertet_am": "2026-12-22T23:33:02+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7064caf3618b5f59",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Oklo verzeichnet einen Kursanstieg von 8%, angetrieben durch eine Vereinbarung über Lightbridge-Brennstoffe, obwohl die Aktie im Jahresverlauf im Minus liegt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Oklo ist ein bekannter Entwickler von Kernfission-Mikroreaktoren zur Stromversorgung von Rechenzentren und Industrie. Die Partnerschaft mit Lightbridge stärkt die technologische Position.",
+  "risiken": "Hohe regulatorische Hürden und lange Entwicklungszeiten bis zur kommerziellen Rentabilität der Reaktoren.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "NLR",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [
+   "Oklo Power"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oklo Is Up 8% Today, Extending a Rebound Sparked by Its Lightbridge Fuel Deal, but Still Down 67% This Year. What Will It Take to Get OKLO Stock Back to $30? - The Globe and Mail",
+  "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVEowakIzQ00xOTNtTmlJMnZQNWxHXzZoNFdLekR2RnppYlI2dVd0cVk1VGxGWmptMTB0TEl2VUZkMFl1WGtHSVNXaXo5S2NQWWxZbE1FYU9Wd3pPVzZDVmQxckxGZjFFVVkwZ1M4bmdwSmtINVpENmxxRXhsZEo0N1NGaVd2U0FyUjc0VnhxbDhSMDBFQUhzTnF5WW1welo3UVlCR2pWNXZGN3FnZkpnMzNKd2twdkNWV19DemQ3Uk8yQmNCbHZKSEdPRGM3M29semFFNTRpR3F6RlRKWTVrb1N3SU9UMGFIUXo1enBVZDBaLXhXcVJ6TGlEYTZvVDJWMm1WMVluRFlXM0RmNnl2MzVVUmFOdHlSMjl5RzhVTWtXWlZXYi1IeFRxTm5fRVJtVHhvek45QkFmUXVvMUhjWFJ0NkttUlBtX1JFLVFtUGxiX2E5clE?oc=5",
+  "veroeffentlicht": "2026-12-21T18:18:49+00:00",
+  "bewertet_am": "2026-12-23T00:42:03+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2b7eb9c067fe00bc",
+  "firma": "Amazon",
+  "firma_key": "amazon",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Amazon und Partner schlagen den Bau von 12 kleinen Kernreaktoren (SMRs) am Standort Beaver Valley vor, um den enormen Strombedarf von Rechenzentren zu decken.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 6
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Tech-Giganten sichern sich massiv CO2-freie Energiequellen aus Kernkraft, um den Betrieb von KI-Infrastruktur sicherzustellen.",
+  "risiken": "Hohe Investitionskosten, langwierige Genehmigungsverfahren durch die Nuklearbehörden.",
+  "boersenkuerzel": "AMZN",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "OKLO"
+  ],
+  "aliase": [
+   "Amazon.com"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Amazon and Partners Propose 12 Small Reactors at Beaver Valley - Gadget Review",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnZVLXkweHBQcl9yNGRDeVN5bldrajZHcTc3ZFNlUVZjbnEwUE1PMFdXV0w2NTBrRTFSY2NKRGtXeTJRbzFNYjlfeXk3MXgxSmdSTjR6QWVSYnhTSFVjN2Q3bXV5dDhKRkJRQV9neG1oVFBBTlRaT3RZSktOVVZrNFI5djlFWXpaa2FYa0tNdzU1czU3OFE?oc=5",
+  "veroeffentlicht": "2026-12-22T18:06:52+00:00",
+  "bewertet_am": "2026-12-23T00:42:03+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
