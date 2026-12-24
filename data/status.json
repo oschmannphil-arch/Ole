@@ -1,10 +1,10 @@
 {
- "letzter_lauf": "2026-12-24T22:09:02+00:00",
- "ende": "2026-12-24T22:11:18+00:00",
+ "letzter_lauf": "2026-12-24T22:29:43+00:00",
+ "ende": "2026-12-24T22:32:10+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
+ "neue_meldungen": 3,
  "uebersprungen": 0,
- "verarbeitet": 8,
+ "verarbeitet": 3,
  "offen": 0,
  "neue_bewertungen": 1,
  "anbieter": "gemini",
@@ -14,7 +14,7 @@
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
+   "gemini-4-hydrogen": 13,
    "gemini-3.5-flash-lite": 6
   },
   "limits": {
@@ -31,9 +31,9 @@
  "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 100,
+  "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 28.6,
+  "aelteste_analyse_stunden": 29.0,
   "analysen_veraltet": [
    "agility robotics",
    "alphabet",
@@ -92,14 +92,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 8,
-  "kuerzel": 58
+  "abgerufen": 0,
+  "kuerzel": 57
  },
  "termine": {
   "ok": true,
@@ -148,7 +148,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 228,
+   "anzahl": 225,
    "fehler": ""
   },
   {

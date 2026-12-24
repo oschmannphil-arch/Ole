@@ -25606,5 +25606,45 @@
   "veroeffentlicht": "2026-12-24T02:20:13+00:00",
   "bewertet_am": "2026-12-24T22:11:10+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d3cd53b36d9d9768",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Die Aktionäre der SPAC-Gesellschaft haben der Fusion mit EigenQ im Wert von 2,93 Milliarden US-Dollar zugestimmt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der Zustimmung der SPAC-Aktionäre ist eine entscheidende Hürde für den Börsengang von EigenQ genommen. Die Bewertung von 2,93 Milliarden US-Dollar deutet auf erhebliche Erwartungen im Bereich Quantencomputing hin, allerdings liegen in der knappen Meldung keine weiteren Details zu Umsatz oder Technologie vor.",
+  "risiken": "SPAC-Fusionen unterliegen oft hohen Rückgabequoten durch Anleger und anschließender Kursvolatilität. Zudem fehlen in der Meldung konkrete Angaben zur technologischen Reife und Profitabilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.93,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EigenQ’s $2.93 Billion Combination Clears SPAC Shareholder Vote - Securities.io",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNem44UVFfTnFZS0pvVDVoWkd1b3ltRGxzUjNqb0dzd2tUR193OHZucThscElIVzJBalFoSHJhemRVVkR2OWZtMXJLRVFWN2d3SDduQnpWQlIzeC00U1F1NnF4Zkk1TTZMVzNBeVdIZWJpYTlmLV9fV0prc0E4ZUh4YVVZVXk1WmpTa1hDMk9GZEYyZw?oc=5",
+  "veroeffentlicht": "2026-12-23T21:34:06+00:00",
+  "bewertet_am": "2026-12-24T22:32:04+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
