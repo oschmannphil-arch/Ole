@@ -15,19 +15,19 @@
   "SMR": "2026-12-24T15:29:40+00:00",
   "TSM": "2026-12-24T15:29:40+00:00",
   "USAR": "2026-12-24T15:29:40+00:00",
-  "UUUU": "2026-12-23T15:56:51+00:00",
-  "XE": "2026-12-23T15:56:51+00:00",
+  "UUUU": "2026-12-24T16:29:47+00:00",
+  "XE": "2026-12-24T16:29:47+00:00",
   "NSCL": "2026-12-18T13:29:34+00:00",
   "AXM": "2026-12-18T13:29:34+00:00",
   "SBE": "2026-12-18T13:29:34+00:00",
-  "GRRR": "2026-12-23T15:56:51+00:00",
-  "DJT": "2026-12-23T15:56:51+00:00",
-  "SPAI": "2026-12-23T15:56:51+00:00",
-  "OBAI": "2026-12-23T15:56:51+00:00",
-  "PRZO": "2026-12-23T15:56:51+00:00",
+  "GRRR": "2026-12-24T16:29:47+00:00",
+  "DJT": "2026-12-24T16:29:47+00:00",
+  "SPAI": "2026-12-24T16:29:47+00:00",
+  "OBAI": "2026-12-24T16:29:47+00:00",
+  "PRZO": "2026-12-24T16:29:47+00:00",
   "LIST": "2026-12-21T14:29:46+00:00",
-  "NANO": "2026-12-23T15:56:51+00:00",
-  "SGRX": "2026-12-23T15:56:51+00:00",
+  "NANO": "2026-12-24T16:29:47+00:00",
+  "SGRX": "2026-12-24T16:29:47+00:00",
   "VRT": "2026-12-23T18:29:46+00:00",
   "EQIX": "2026-12-23T18:29:46+00:00",
   "NBIS": "2026-12-23T18:29:46+00:00",
@@ -68,16 +68,16 @@
   "FISN": "2026-12-24T06:29:36+00:00",
   "PRLG": "2026-12-19T02:29:49+00:00",
   "JBL": "2026-12-24T10:29:47+00:00",
-  "SPCX": "2026-12-23T15:56:51+00:00",
+  "SPCX": "2026-12-24T16:29:47+00:00",
   "RKLB": "2026-12-23T17:29:35+00:00",
   "ASTS": "2026-12-23T17:29:35+00:00",
   "LUNR": "2026-12-23T17:29:35+00:00",
   "PL": "2026-12-23T17:29:35+00:00",
-  "LALBABA.NS": "2026-12-23T15:56:51+00:00",
-  "MTARTECH.NS": "2026-12-23T15:56:51+00:00",
-  "IQMX.HE": "2026-12-23T15:56:51+00:00",
-  "RR.L": "2026-12-23T15:56:51+00:00",
-  "005380.KS": "2026-12-23T15:56:51+00:00",
+  "LALBABA.NS": "2026-12-24T16:29:47+00:00",
+  "MTARTECH.NS": "2026-12-24T16:29:47+00:00",
+  "IQMX.HE": "2026-12-24T16:29:47+00:00",
+  "RR.L": "2026-12-24T16:29:47+00:00",
+  "005380.KS": "2026-12-24T16:29:47+00:00",
   "ONDS": "2026-12-23T17:29:35+00:00",
   "LMT": "2026-12-24T06:29:36+00:00",
   "FI": "2026-12-21T02:29:33+00:00",
@@ -94,7 +94,7 @@
   "SOAR": "2026-12-23T22:29:41+00:00",
   "SVAQ": "2026-12-24T04:29:40+00:00"
  },
- "aktualisiert": "2026-12-24T15:29:40+00:00",
+ "aktualisiert": "2026-12-24T16:29:47+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -337,6 +337,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -943,6 +951,14 @@
      "name": "SpaceX",
      "score": 30,
      "relevance_reason": "SPCX – Vergleichsfirma im Sektor Raumfahrt: PL (PL)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 30,
+     "relevance_reason": "ONDS – Vergleichsfirma im Sektor Raumfahrt: PL (PL)",
      "berechnet": true
     },
     {
@@ -2538,6 +2554,14 @@
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
+     "berechnet": true
     }
    ],
    "importance": 3,
@@ -2702,7 +2726,7 @@
     "umsatz_ist": 14575000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -3841,7 +3865,7 @@
     "umsatz_ist": 4067650000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -4511,6 +4535,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
      "ticker": "NVDA",
      "firma_key": "nvidia",
      "name": "NVIDIA",
@@ -4665,7 +4697,7 @@
     "umsatz_ist": 29180000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -4729,6 +4761,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
      "berechnet": true
     },
     {
@@ -4989,7 +5029,7 @@
     "umsatz_ist": 8857000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -5667,6 +5707,14 @@
      "berechnet": true
     },
     {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 30,
+     "relevance_reason": "ONDS – Vergleichsfirma im Sektor Raumfahrt: ASTS (ASTS)",
+     "berechnet": true
+    },
+    {
      "ticker": "QSPC",
      "firma_key": "quantum space",
      "name": "Quantum Space",
@@ -6132,6 +6180,14 @@
      "name": "SpaceX",
      "score": 30,
      "relevance_reason": "SPCX – Vergleichsfirma im Sektor Raumfahrt: RKLB (RKLB)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 30,
+     "relevance_reason": "ONDS – Vergleichsfirma im Sektor Raumfahrt: RKLB (RKLB)",
      "berechnet": true
     },
     {
@@ -8738,6 +8794,14 @@
      "berechnet": true
     },
     {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 30,
+     "relevance_reason": "ONDS – Vergleichsfirma im Sektor Raumfahrt: LUNR (LUNR)",
+     "berechnet": true
+    },
+    {
      "ticker": "QSPC",
      "firma_key": "quantum space",
      "name": "Quantum Space",
@@ -9059,7 +9123,7 @@
     "umsatz_ist": 51565000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -9211,7 +9275,7 @@
     "umsatz_ist": 2514000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -9266,7 +9330,7 @@
     "umsatz_ist": 45110247000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -9429,7 +9493,7 @@
     "umsatz_ist": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -9637,6 +9701,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
      "berechnet": true
     },
     {
@@ -10130,7 +10202,7 @@
     "umsatz_ist": 69520548.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -10559,7 +10631,7 @@
     "ticker": "005380.KS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -10977,7 +11049,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11720,7 +11792,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12556,7 +12628,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13540,6 +13612,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -15080,6 +15160,14 @@
      "berechnet": true
     },
     {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 30,
+     "relevance_reason": "ONDS – Vergleichsfirma im Sektor Raumfahrt: PL (PL)",
+     "berechnet": true
+    },
+    {
      "ticker": "QSPC",
      "firma_key": "quantum space",
      "name": "Quantum Space",
@@ -15780,7 +15868,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15923,7 +16011,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 81,
-     "relevance_reason": "LIS – direkt genannt: list",
+     "relevance_reason": "LIS – direkt genannt: list · Branchenbegriff: export control (Sektor Halbleiter)",
      "berechnet": true
     },
     {
@@ -17359,6 +17447,14 @@
      "name": "Autofac",
      "score": 32,
      "relevance_reason": "Autofac – Branchenbegriff: Satellite (Sektor Raumfahrt)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 32,
+     "relevance_reason": "ONDS – Branchenbegriff: Satellite (Sektor Raumfahrt)",
      "berechnet": true
     },
     {
@@ -19942,7 +20038,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 81,
-     "relevance_reason": "LIS – direkt genannt: list",
+     "relevance_reason": "LIS – direkt genannt: list · Branchenbegriff: export control (Sektor Halbleiter)",
      "berechnet": true
     },
     {
@@ -27747,7 +27843,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -27795,7 +27891,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27843,7 +27939,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -27891,7 +27987,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -28177,7 +28273,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28621,7 +28717,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30199,6 +30295,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
     }
    ],
@@ -32758,7 +32862,7 @@
     "umsatz_konsens": 48352926830000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -34854,6 +34958,14 @@
      "berechnet": true
     },
     {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
      "ticker": "NVDA",
      "firma_key": "nvidia",
      "name": "NVIDIA",
@@ -35745,7 +35857,7 @@
     "umsatz_konsens": 22784265020.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -36625,7 +36737,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – direkt genannt: List · Branchenbegriff: Semiconductor (Sektor Halbleiter) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -38248,7 +38360,7 @@
     "umsatz_konsens": 57448000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -38503,7 +38615,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T14:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -39193,7 +39305,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -39365,7 +39477,7 @@
     "umsatz_konsens": 55960500.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -39871,6 +39983,14 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 30,
+     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -41014,7 +41134,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42169,7 +42289,7 @@
     "umsatz_konsens": 51572180.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -42643,7 +42763,7 @@
     "umsatz_konsens": 25825000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T15:56:51Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-23T15:56:51Z",
    "aenderungen": [],
    "keys": [
@@ -42924,7 +43044,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43036,7 +43156,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -47942,7 +48062,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49029,7 +49149,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68024,7 +68144,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68072,7 +68192,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -68120,7 +68240,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -68168,7 +68288,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -68216,7 +68336,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -68264,7 +68384,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68312,7 +68432,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -68360,7 +68480,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -68408,7 +68528,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -68464,7 +68584,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -68511,7 +68631,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68559,7 +68679,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68607,7 +68727,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -68655,7 +68775,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -68711,7 +68831,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68759,7 +68879,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-24T16:29:47Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -69622,14 +69742,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 22,
-   "abgerufen_am": "2026-12-24T15:29:40+00:00"
+   "abgerufen_am": "2026-12-24T16:29:47+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 32,
-   "abgerufen_am": "2026-12-24T15:29:40+00:00"
+   "anzahl": 18,
+   "abgerufen_am": "2026-12-24T16:29:47+00:00"
   },
   "house": {
    "ok": true,
@@ -69734,7 +69854,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-24T15:29:40+00:00"
+   "abgerufen_am": "2026-12-24T16:29:47+00:00"
   },
   "bea": {
    "ok": true,
@@ -71092,6 +71212,36 @@
      "name": "NNE",
      "rolle": "Vergleichsfirma im Sektor Energie",
      "sektor": true
+    },
+    {
+     "ticker": "TSM",
+     "name": "TSM",
+     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
+    },
+    {
+     "ticker": "NVDA",
+     "name": "NVDA",
+     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
+    },
+    {
+     "ticker": "AVGO",
+     "name": "AVGO",
+     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
+    },
+    {
+     "ticker": "ARM",
+     "name": "ARM",
+     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
+    },
+    {
+     "ticker": "GFS",
+     "name": "GFS",
+     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
     }
    ],
    "personen": [
@@ -71407,6 +71557,24 @@
      "rolle": "Wettbewerber (eigene KI-Chips)"
     },
     {
+     "ticker": "PLTR",
+     "name": "PLTR",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CRWV",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
      "ticker": "TSM",
      "name": "TSM",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
@@ -71428,24 +71596,6 @@
      "ticker": "GFS",
      "name": "GFS",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "PLTR",
-     "name": "PLTR",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "CRWV",
-     "name": "CRWV",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "rolle": "Vergleichsfirma im Sektor KI",
      "sektor": true
     },
     {

@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-24T15:29:40+00:00",
- "ende": "2026-12-24T15:31:14+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 20,
- "verarbeitet": 0,
- "offen": 7,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-24T16:29:47+00:00",
+ "ende": "2026-12-24T16:31:46+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 14,
+ "uebersprungen": 19,
+ "verarbeitet": 14,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 5,
-   "gemini-3.5-flash-lite": 1
+   "gemini-4-hydrogen": 6,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,14 +32,17 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 99,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 134.9,
+  "firmen_mit_analyse_pflicht": 101,
+  "ohne_analyse": [
+   "open innovation"
+  ],
+  "aelteste_analyse_stunden": 135.9,
   "analysen_veraltet": [
-   "dzyne"
+   "dzyne",
+   "lis"
   ],
   "grenze_stunden": 26
  },
@@ -55,13 +62,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 57
  },
  "termine": {
@@ -73,7 +80,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 604,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -111,7 +118,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 229,
+   "anzahl": 230,
    "fehler": ""
   },
   {
@@ -123,7 +130,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 39,
    "fehler": ""
   },
   {
@@ -135,13 +142,13 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 5,
+   "anzahl": 4,
    "fehler": ""
   },
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 9,
+   "anzahl": 10,
    "fehler": ""
   },
   {

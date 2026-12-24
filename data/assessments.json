@@ -23423,7 +23423,7 @@
   "item_id": "db539fb308d474f9",
   "firma": "LIS Technologies",
   "firma_key": "lis",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -23438,11 +23438,11 @@
    "staat": 7
   },
   "score": 68,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 45,
   "sicherheit": "niedrig",
   "begruendung": "Kernenergie und heimische Urananreicherung gewinnen durch den steigenden Strombedarf von Rechenzentren stark an Bedeutung. Die Meldung liefert jedoch kaum finanzielle Details oder einen konkreten Zeitplan für den Börsengang.",
   "risiken": "Strenge regulatorische Hürden in der Nuklearbranche sowie hohe Kapitalanforderungen und technologische Skalierungsrisiken.",
-  "boersenkuerzel": "LIS",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "LEU",
    "CCJ",
@@ -23457,11 +23457,7 @@
   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjIyWjBOUVRhb19SZFlKbmpWVTVxa3RCajNycmtBM3VRZjMzVkJnOHplRlR3amRPdDF0NHNyMUhPb21RbzM2Ym4xQXpMVlF4R2xhWG5aYk1hNW5Za2tNWGhmUmtUZmtDV2pMeXNTeFZMVTZTSk9pa1hFa2lnQlVlNTNOUTNCOEhvSE5RckhzbXBYZnU0X3dmOWxmSUpGOUNSM1dIMVRCWHBQZkRLWDB2aDJzRGhOd045bFlvbjNB?oc=5",
   "veroeffentlicht": "2026-12-23T13:30:00+00:00",
   "bewertet_am": "2026-12-23T14:31:11+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 45,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "138d4fc1aaa5f925",
@@ -25032,5 +25028,252 @@
   "veroeffentlicht": "2026-12-24T13:30:00+00:00",
   "bewertet_am": "2026-12-24T14:31:00+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7def145ccaa9f02b",
+  "firma": "ACKO",
+  "firma_key": "acko",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der von Amazon unterstützte Versicherer und Technologiedienstleister ACKO hat die Papiere für einen Börsengang eingereicht und plant die Ausgabe neuer Aktien im Wert von rund 1.250 Crore Rupien.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "ACKO hat offiziell Unterlagen für den Börsengang eingereicht. Mit namhaften Investoren wie Amazon im Rücken ist die Marktposition solide.",
+  "risiken": "Intensiver Wettbewerb im indischen Fintech- und Versicherungsmarkt sowie regulatorische Hürden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PBFINTECH",
+   "LMND"
+  ],
+  "aliase": [
+   "ACKO General Insurance"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "Amazon-Backed ACKO Files for IPO, Eyes ₹1,250 Crore Fresh Issue - CIOL",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2oyVWlxSHlFZ3p0ZjljMEczVHFKSkhQb0s1RDBuSk9HME9RUEFjZjFRUGVUMWlWdm1KVEtOU0pIVFB4Tzhpdy16NExYblR5QU94QzZBYU44ZmxELUZsSTFrNTAySTNrUlcyZWVhVkJBR3VvOFdXa2FUMmJaSkd3Y3ItYjdaUTlBNEx2VTUzZEstRWEwMEZMQ1A2NNIBmwFBVV95cUxPV2oyVWlxSHlFZ3p0ZjljMEczVHFKSkhQb0s1RDBuSk9HME9RUEFjZjFRUGVUMWlWdm1KVEtOU0pIVFB4Tzhpdy16NExYblR5QU94QzZBYU44ZmxELUZsSTFrNTAySTNrUlcyZWVhVkJBR3VvOFdXa2FUMmJaSkd3Y3ItYjdaUTlBNEx2VTUzZEstRWEwMEZMQ1A2NA?oc=5",
+  "veroeffentlicht": "2026-12-23T07:36:34+00:00",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "82891a7161eafce5",
+  "firma": "Open Innovation AI",
+  "firma_key": "open innovation",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das in Abu Dhabi beheimatete KI-Unternehmen Open Innovation AI erwägt den Verkauf von Anteilen im Rahmen einer Finanzierungsrunde oder Platzierung bei einer Bewertung von rund 3 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "niedrig",
+  "begruendung": "Berichte deuten auf fortgeschrittene Überlegungen zu einer milliardenschweren Transaktion hin, Details sind jedoch noch spärlich.",
+  "risiken": "Hohe Abhängigkeit vom Nahen Osten und starker globaler Wettbewerb im KI-Sektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Abu Dhabi's Open Innovation AI eyes stake sale at ~$3B valuation - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTzNNSVNmNzQtVXM5aWg2bFhXMGplVU5BMzdwbWhaczR2QUFfWExUNlVLbTNzeHdtcWluNlJ5MzBmeG1EcmU2eW1QOGh5QU9tQW1DRFNRclVvay00V3ItQU9id1BvUmtkS2V4SmV1VVNqVlMySXM1Sk1kODBJM09Ma09QanNINHRDVjN6LWc0M0FkZzk0MUhXR0ZUa20?oc=5",
+  "veroeffentlicht": "2026-12-23T11:19:04+00:00",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "81e8be44098d0b10",
+  "firma": "Scripbox",
+  "firma_key": "scripbox",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die indische Vermögensverwaltungs- und Finanzplattform Scripbox hat vertrauliche Entwurfsunterlagen für einen Börsengang bei der Börsenaufsicht SEBI eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Die vertrauliche Einreichung bei der SEBI zeigt konkrete Absichten für einen zeitnahen Gang an die Börse.",
+  "risiken": "Marktabhängigkeit vom indischen Retail-Investmentboom.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PBFINTECH"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Scripbox IPO Came in Limelight After Wealth Management Platform Files Confidential Draft Papers With SEBI - Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbmtQbG5venpHdVF5UFFJdHBLb2JDaWhtczIwcmNVLXBBbGoyX2poZUxoY2J6UnEyV200U2ZGT2FhSzJycFdMMzhfNmFLdGRrQjNlclJ1VVUtZ09sUmxwMWFlU1FfUlBZN1V4VDFHX3lmYlZNMzlESEZRR2ZxQ1pwY3h2UGVURWc2Vi0zRnhoWFlZdGU5b2x0aVdSenlFQXJENk04Sl9GZzlpQkNmM2dOYWR6REVfSV9INzZhRERrWHhicEh0YkxLOTI1N0JoclNWRXRYU0N2UQ?oc=5",
+  "veroeffentlicht": "2026-12-24T11:54:56+00:00",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5bfb4091d18988d8",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LIS Technologies verzeichnet Kursgewinne nach einer Ausnahmegenehmigung der US-Atomaufsichtsbehörde NRC für ihren Lizenzierungsbericht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Regulatorische Meilensteine bei der US-Atombehörde NRC sind für Nuklear- und Isotopentechnologie-Firmen von enormer Bedeutung.",
+  "risiken": "Starke regulatorische Abhängigkeit und technologische Risiken bei der Urananreicherung.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ"
+  ],
+  "aliase": [
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies gains 17% amid NRC exemption for licensing report (LIS) - Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd1lzY0V0a1o0ZFZpU2NaRnB5VmhwQS1naFZHMG5iMWtRQ3NhZU45ZWhCRFhQNnJSeEtlakxfYzVZY284blo0dV83bzJNWFJkNzlMNC1sazBheWx5OEx3UUVtQWRIMkxtYTlsSUhmT3IzUU05TXFyb3Z5SjF2Q2lmRkhMQlhDSVV0LVdlNzJ2d0hZcGxhU1NFaGRaWEZJR2pvZ01uTTA5QzZEcVlPOVVPZA?oc=5",
+  "veroeffentlicht": "2026-12-24T15:43:23+00:00",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1e2fae83900e4f5a",
+  "firma": "DZYNE Technologies",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "DZYNE Technologies, eine Tochtergesellschaft von Ondas, hat einen US-Heeresauftrag (IDIQ) zur Abwehr unbemannter Luftfahrzeuge im Wert von bis zu 500 Millionen US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Ein offizieller Großauftrag des US-Militärs mit einem Volumen von bis zu 500 Mio. USD untermauert das Geschäft von Ondas und seiner Tochter.",
+  "risiken": "Abhängigkeit von US-Verteidigungsausgaben und politischer Haushaltsverabschiedung.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "KTOS",
+   "AVAV"
+  ],
+  "aliase": [
+   "Ondas Holdings",
+   "DZYNE Technologies Incorporated"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "Ondas' DZYNE Technologies Awarded U.S. Army Counter-UAS IDIQ Contract Valued at Up to $500 Million - Ondas inc.",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaFdxRXhPQ2RfNWprUHNVTXNRLU1uNUpkT1ozWTBkMEZOX29ESlJUZUJxZE5QcGpLUllIa1dXLXJidFZKb0I2Tl9tRHR5ZGdwNWV3aXJlM3VtR0E2LXFjY1U5b1ZFUnNVUUpMV2laakYwMFprdjBiM3k4bndNSEp3S3VqVkZlV1FKOEpKb0VJN2gzQmZ1amVCeW5PQ2RnRTYxUWc?oc=5",
+  "veroeffentlicht": "2026-12-24T13:30:34+00:00",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5e1a69c21c71149d",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia bleibt als dominanter Chip- und KI-Infrastrukturlieferant im Fokus der Märkte, während Analysten Kursziele anpassen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Weltmarktführer für KI-Hardware und Grafikprozessoren mit extrem starker Marktposition.",
+  "risiken": "Zyklische Nachfrage, Exportbeschränkungen und starker Wettbewerb durch kundeneigene ASICs.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Nvidia Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "4 Reasons Why Nvidia’s Biggest Fan on Wall Street Cut His Stock Target - Barron's",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+  "veroeffentlicht": "2026-12-24",
+  "bewertet_am": "2026-12-24T16:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
