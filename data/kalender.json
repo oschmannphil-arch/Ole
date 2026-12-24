@@ -65,7 +65,7 @@
   "DOW": "2026-12-23T20:29:44+00:00",
   "CNA.L": "2026-12-23T20:29:44+00:00",
   "GVAI": "2026-12-24T00:30:01+00:00",
-  "FISN": "2026-12-23T05:29:54+00:00",
+  "FISN": "2026-12-24T06:29:36+00:00",
   "PRLG": "2026-12-19T02:29:49+00:00",
   "JBL": "2026-12-23T09:29:42+00:00",
   "SPCX": "2026-12-23T15:56:51+00:00",
@@ -79,7 +79,7 @@
   "RR.L": "2026-12-23T15:56:51+00:00",
   "005380.KS": "2026-12-23T15:56:51+00:00",
   "ONDS": "2026-12-23T17:29:35+00:00",
-  "LMT": "2026-12-23T05:29:54+00:00",
+  "LMT": "2026-12-24T06:29:36+00:00",
   "FI": "2026-12-21T02:29:33+00:00",
   "QNT": "2026-12-24T03:29:43+00:00",
   "QSPC": "2026-12-23T12:29:36+00:00",
@@ -94,7 +94,7 @@
   "SOAR": "2026-12-23T22:29:41+00:00",
   "SVAQ": "2026-12-24T04:29:40+00:00"
  },
- "aktualisiert": "2026-12-24T05:29:36+00:00",
+ "aktualisiert": "2026-12-24T06:29:36+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -2899,7 +2899,7 @@
     "umsatz_ist": 20711000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T05:29:54Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -4602,7 +4602,7 @@
     "umsatz_ist": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T05:29:54Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-19T02:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10922,7 +10922,7 @@
     "ticker": "LMT"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T05:29:54Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -10977,7 +10977,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11720,7 +11720,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12556,7 +12556,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15772,7 +15772,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27089,7 +27089,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -27137,7 +27137,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27185,7 +27185,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -27471,7 +27471,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -27915,7 +27915,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31008,7 +31008,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen Lockheed Martin (LMT)",
-   "description": "Konsens: EPS 8,34 $, Umsatz 22,65 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "description": "Konsens: EPS 8,32 $, Umsatz 22,64 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
    "start": "2027-01-26",
    "end": "",
    "all_day": true,
@@ -31041,11 +31041,11 @@
    "extra": {
     "ticker": "LMT",
     "zeitpunkt": "BMO",
-    "eps_konsens": 8.33844,
-    "umsatz_konsens": 22654193310.0
+    "eps_konsens": 8.32213,
+    "umsatz_konsens": 22641035420.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-23T05:29:54Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-20T04:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -40284,7 +40284,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42194,7 +42194,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42306,7 +42306,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -47212,7 +47212,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48299,7 +48299,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67294,7 +67294,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67342,7 +67342,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -67390,7 +67390,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -67438,7 +67438,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -67486,7 +67486,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -67534,7 +67534,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67582,7 +67582,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -67630,7 +67630,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -67678,7 +67678,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -67734,7 +67734,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -67781,7 +67781,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67829,7 +67829,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67877,11 +67877,59 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|pernod ricard india"
+   ]
+  },
+  {
+   "id": "fe29e35d323d",
+   "dedupe_key": "termine||2027-12-31|börsengang scripbox",
+   "key": "agenda|Börsengang|scripbox",
+   "serie": "agenda|Börsengang|scripbox",
+   "fenster_tage": 400,
+   "category": "corporate",
+   "subtype": "ipo",
+   "title": "Börsengang: Scripbox",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "scripbox",
+     "name": "Scripbox",
+     "score": 100,
+     "relevance_reason": "Scripbox – eigener Termin (Börsengang, Quelle: Meldungen)",
+     "zusatz": "Scripbox – direkt genannt: Scripbox"
+    }
+   ],
+   "importance": 2,
+   "source": "termine",
+   "source_url": "",
+   "sources": [
+    {
+     "source": "termine",
+     "url": ""
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-24T06:29:36Z",
+   "last_changed": "2026-12-24T06:29:36Z",
+   "aenderungen": [],
+   "keys": [
+    "agenda|Börsengang|scripbox"
    ]
   },
   {
@@ -67933,7 +67981,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67981,7 +68029,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T05:29:36Z",
+   "retrieved_at": "2026-12-24T06:29:36Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -68843,15 +68891,15 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 20,
-   "abgerufen_am": "2026-12-24T05:29:36+00:00"
+   "anzahl": 21,
+   "abgerufen_am": "2026-12-24T06:29:36+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-24T05:29:36+00:00"
+   "anzahl": 4,
+   "abgerufen_am": "2026-12-24T06:29:36+00:00"
   },
   "house": {
    "ok": true,
@@ -68956,7 +69004,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-24T05:29:36+00:00"
+   "abgerufen_am": "2026-12-24T06:29:36+00:00"
   },
   "bea": {
    "ok": true,

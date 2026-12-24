@@ -170,6 +170,15 @@
    "firma": "EigenQ",
    "text": "Handelsvolumen am 22.12. 7-mal so hoch wie üblich, Kurs +2,7 %",
    "url": ""
+  },
+  {
+   "id": "antrag|scripbox",
+   "zeit": "2026-12-24T06:29:36+00:00",
+   "art": "antrag",
+   "firma_key": "scripbox",
+   "firma": "Scripbox",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
   }
  ],
  "stand": {
@@ -453,7 +462,9 @@
   "cuanto": "Finanzierungsrunde",
   "bionit": "Finanzierungsrunde",
   "farmevo": "Finanzierungsrunde",
-  "oswal cables": "IPO geplant"
+  "oswal cables": "IPO geplant",
+  "anjali": "Börsengang erfolgt",
+  "scripbox": "IPO-Antrag"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }
