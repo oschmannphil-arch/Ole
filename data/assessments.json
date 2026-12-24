@@ -24741,5 +24741,86 @@
   "veroeffentlicht": "2026-12-22T13:43:09+00:00",
   "bewertet_am": "2026-12-24T06:30:45+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1e6cf1689af9fce7",
+  "firma": "SinSunGo",
+  "firma_key": "sinsungo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Sonstige Technik",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Deep-Tech-Startup SinSunGo, das auf Kühlungstechnologie spezialisiert ist, hat eine Pre-Series-A-Finanzierungsrunde über 1,3 Millionen US-Dollar abgeschlossen und wurde zudem als 'First Penguin' vom Credit Guarantee Fund ausgewählt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Effiziente Kühlungstechnologien sind für Rechenzentren und moderne Elektronik zunehmend wichtig. Die frühe Finanzierungsrunde und die Unterstützung durch den südkoreanischen Credit Guarantee Fund sind erste positive Signale, allerdings befindet sich das Unternehmen noch in einer sehr frühen Phase.",
+  "risiken": "Hohes technologisches und kommerzielles Risiko in der Pre-Series-A-Phase sowie starke Konkurrenz durch etablierte Anbieter von Kühlsystemen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "NVT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1.3,
+  "quelle": "google_news",
+  "titel": "Cooling Deep Tech Startup SinSunGo Raises USD 1.3M Pre-SeriesA, Named a Credit Guarantee Fund 'First Penguin' - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTTDFMM2JlUlQ4S3dteGxBT0VsYkZjdTNqaUtTSHRXNi1vUjFMbXlURTk0Rl9tTGl0Q3R4NnpCQ1hNcVg3anNEZEZQQkJoZ2lfTXJ3?oc=5",
+  "veroeffentlicht": "2026-12-24T08:30:56+00:00",
+  "bewertet_am": "2026-12-24T09:14:06+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "21774e062b5dcd69",
+  "firma": "Lumina AI",
+  "firma_key": "lumina",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen Lumina AI plant den Börsengang über eine SPAC-Fusion mit FMAC bei einer Bewertung von 500 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 4,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "niedrig",
+  "begruendung": "Lumina AI nutzt eine SPAC-Transaktion, um an die Börse zu gehen, was den Zugang zum Kapitalmarkt beschleunigen kann. Über die genaue technologische Basis und die Umsatzentwicklung liegen in der Meldung jedoch keine detaillierten Angaben vor.",
+  "risiken": "SPAC-Fusionen unterliegen häufig hohen Rückgabequoten der Aktionäre und einer starken Kursvolatilität nach dem Börsengang. Zudem ist der Wettbewerb im KI-Softwaremarkt intensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "PLTR",
+   "SOUN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lumina AI to go public via $500M SPAC merger with FMAC - Investing.com Canada",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ0gtSzJ6VjdRYm9yVVQ1bUc4blFiV05iQ2k4ZWdUcUVTS2dvSkxiTDRlN3NsMXBkdmhNUDVBRVNDdUNjZ05NeTJvOFFQdHBncXFwQ3hVYTk5VkhiZS0xb2ZZVE5STnhIb1paRHdQdmhWTkwxenI4MG9mN2x6SThfTnA5Tk1aeVBMU3ZVTjlpYUZ4Znd1cDhTV3hmbWJ4UXZEdjZvSmhGVHRUX1k0S0NDNXJ6TkY?oc=5",
+  "veroeffentlicht": "2026-12-22T13:57:54+00:00",
+  "bewertet_am": "2026-12-24T09:14:06+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
