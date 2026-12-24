@@ -1,41 +1,43 @@
 {
- "letzter_lauf": "2026-12-24T07:29:41+00:00",
- "ende": "2026-12-24T07:31:03+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 10,
- "uebersprungen": 8,
+ "letzter_lauf": "2026-12-24T08:29:45+00:00",
+ "ende": "2026-12-24T08:31:21+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 18,
+ "uebersprungen": 6,
  "verarbeitet": 0,
- "offen": 10,
+ "offen": 18,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
-  "tag": "2026-12-23",
+  "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 25,
-   "gemini-3.5-flash-lite": 23
+   "gemini-4-hydrogen": 1,
+   "gemini-3.5-flash-lite": 1
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
-  "gesperrt": {
-   "gemini-4-hydrogen": "2026-12-24T08:05+00:00"
-  },
+  "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": false
-  },
-  "bewertung_fehler": 0,
-  "analyse_pause": {}
+   "bewertung": true
+  }
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 98,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 14.0,
+  "aelteste_analyse_stunden": 15.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 7,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 57
  },
  "termine": {
@@ -77,7 +79,7 @@
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 43
+  "gemessen": 45
  },
  "meldungen": {
   "ok": true,
@@ -87,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 1,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -111,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 257,
+   "anzahl": 254,
    "fehler": ""
   },
   {
@@ -123,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 31,
    "fehler": ""
   },
   {
