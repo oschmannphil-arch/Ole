@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-24T22:29:43+00:00",
- "ende": "2026-12-24T22:32:10+00:00",
+ "letzter_lauf": "2026-12-24T23:29:36+00:00",
+ "ende": "2026-12-24T23:30:47+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 3,
- "uebersprungen": 0,
- "verarbeitet": 3,
- "offen": 0,
- "neue_bewertungen": 1,
+ "neue_meldungen": 5,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 29.0,
+  "aelteste_analyse_stunden": 30.0,
   "analysen_veraltet": [
    "agility robotics",
    "alphabet",
@@ -92,7 +92,7 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
@@ -109,8 +109,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 606,
-  "neu": 0
+  "eintraege": 608,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,
@@ -148,7 +148,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 225,
+   "anzahl": 227,
    "fehler": ""
   },
   {
@@ -160,7 +160,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 39,
    "fehler": ""
   },
   {
