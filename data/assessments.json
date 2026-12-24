@@ -24943,5 +24943,94 @@
   "veroeffentlicht": "2026-12-24T11:55:35+00:00",
   "bewertet_am": "2026-12-24T12:31:02+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f8a102d6d27e3a13",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Anthropic hat laut einem Medienbericht einen Antrag auf einen Börsengang an der Nasdaq (Kürzel ANT) bei einer Bewertung von 965 Milliarden US-Dollar eingereicht.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Anthropic zählt zu den weltweit führenden Entwicklern von KI-Basismodellen (Claude) und profitiert massiv vom globalen KI-Boom. Ein Börsengang bei einer Bewertung von 965 Milliarden US-Dollar wäre eines der größten Tech-IPOs der Geschichte, wobei die Meldung bislang nur auf einer kurzen Schlagzeile basiert.",
+  "risiken": "Die extrem hohe Bewertung von 965 Milliarden US-Dollar erfordert ein enormes zukünftiges Umsatzwachstum. Zudem besteht intensiver Wettbewerb durch OpenAI, Google und Meta sowie hoher Kapitalbedarf für Rechenleistung.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "NVDA",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2026",
+  "bewertung_mrd_usd": 965.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Anthropic IPO Filing: $965B Mark, Nasdaq ANT [2026] - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWhlN1pRcFFXZmR0Qm0xNEJSaVpCVWIyLXZQR2pBdDVJUG5WWTVJVEFDS1djeW1KbEEzMjVDMlp1VTNqTlZxVktRVFdrX0VYX2hWUVNBZmJ0TFU5ZkNZbFJLSERfMFJRTTZxcEhiRUJBRmVrbjRqanFFcXJ3OU1hVnJfT2N5eTM4Z2gw?oc=5",
+  "veroeffentlicht": "2026-12-24T11:13:01+00:00",
+  "bewertet_am": "2026-12-24T14:31:00+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "45b0fdddd0d39325",
+  "firma": "DZYNE Technologies",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "DZYNE Technologies, eine Tochtergesellschaft von Ondas, hat einen Rahmenvertrag (IDIQ) der U.S. Army zur Drohnenabwehr (Counter-UAS) im Wert von bis zu 500 Millionen US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Abwehr unbemannter Flugsysteme ist ein stark wachsender Verteidigungsmarkt mit hohem politischen Rückenwind. Der Großauftrag der U.S. Army über bis zu 500 Millionen US-Dollar validiert die Technologie von DZYNE Technologies und stärkt die Position der Muttergesellschaft Ondas.",
+  "risiken": "Bei IDIQ-Verträgen handelt es sich um Rahmenverträge, deren maximales Volumen von 500 Millionen US-Dollar nicht vollständig abgerufen werden muss. Zudem besteht Abhängigkeit von Verteidigungsbudgets.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas",
+   "Ondas Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas' DZYNE Technologies Awarded U.S. Army Counter-UAS IDIQ Contract Valued at Up to $500 Million - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaE9qc1gybHVhZTZZb0N2N2p6T1dCX2tMdnRVS29leTJEeVlMVjZFSTh0U1ZyM3hJTHFFT3JvR2tSUk1GV3pPejBPNmNpUHRwRWF0Y29SNEs0YnNzSUE0WUN1NXByZldWdHVCcnZOSGZscGdoN21KMXh3UlIwdjVLSDdzTTN2MGNlN1EtRzJLaGlhaWwyeTlidkJjTQ?oc=5",
+  "veroeffentlicht": "2026-12-24T13:30:00+00:00",
+  "bewertet_am": "2026-12-24T14:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
