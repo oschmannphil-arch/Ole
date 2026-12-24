@@ -25440,5 +25440,131 @@
   "veroeffentlicht": "2026-12-24T17:34:19+00:00",
   "bewertet_am": "2026-12-24T18:35:12+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b3ee171563658eac",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LIS Technologies hat nach einem 6-Dollar-Nasdaq-IPO in der zweiten Handelswoche starke Kursgewinne verzeichnet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Börsengang an der Nasdaq hat bereits stattgefunden und die Aktie ist handelbar. Das Unternehmen ist im Bereich der Laser-Urananreicherung tätig, was für die Kernenergie wichtig ist.",
+  "risiken": "Hohe regulatorische Hürden im Nuklearsektor und starker Wettbewerb auf den Energiemärkten.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "UEC",
+   "CCJ",
+   "LEU"
+  ],
+  "aliase": [
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies (NASDAQ:LIS) Climbs 25% in Second Week of Trading After $6.00 Nasdaq IPO - kalkine.ca",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWkZ0SGFyNnRMNllxOHNZUjQ5UlRqQ18wSUgxa2gtSEVkbEpFNnlMNGUxaUo1TnVzZVJuUkpEOU9VU3A4aVlSN19XVEtvMVk5aUNBVXZveFlDbEdsdnl3YXllZjlJSEFjS0ZWcWpqenVETlZRdXVFN2NfT2lBUm5WQTRBbUhLUUF1eURqUVd2cW8zVWtkNVgxOXlNdlVwZXAzMTRVclc1djlWSDVqeHZVNWQyakZESjVnMmRr?oc=5",
+  "veroeffentlicht": "2026-12-24T20:07:00+00:00",
+  "bewertet_am": "2026-12-24T20:31:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f8d311515c04ca32",
+  "firma": "Quantum Systems",
+  "firma_key": "quantum systems",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Drohnenhersteller Quantum Systems hat eine Bewertung von 11 Milliarden US-Dollar erreicht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen profitiert massiv von steigenden Verteidigungsausgaben für unbemannte Luftfahrzeuge. Die hohe Bewertung spiegelt die starke Marktposition wider.",
+  "risiken": "Abhängigkeit von staatlichen Verteidigungsbudgets und geopolitischen Entscheidungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS"
+  ],
+  "aliase": [
+   "Quantum-Systems"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 11.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Defense Drone Maker Quantum Systems Reaches $11B Valuation - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOQTk0NDJFWFdjUEt4R1E5VGdOLXVubHhVMHZlQmc0Rm5FVXVsdjdpWXoyUEd2NVpxb2FEeHhOU29kYnBXQWs1aFhRanpMTWl1Y2Nz?oc=5",
+  "veroeffentlicht": "2026-12-24T20:09:51+00:00",
+  "bewertet_am": "2026-12-24T20:31:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4a8473564236d3aa",
+  "firma": "Ondas",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ondas hat einen US-Armeeauftrag zur Drohnenabwehr mit einer Decke von 500 Millionen US-Dollar gewonnen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 10
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Der Großauftrag der US-Armee bietet eine langfristige Umsatzabsicherung im Bereich der Drohnensicherheit.",
+  "risiken": "Realisierung der Obergrenze hängt von künftigen Mittelabrufen des Militärs ab.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas Holdings"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas Wins Army Counter-Drone Contract With $500M Ceiling - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDhZR2VfdF9HLUZaUzJhektvWk1VR2Zza2JHNk9uc0R4VDZ6bmFYZG0zVEloV1RlWmtYU3VNbDkzTUMzNm5OalZ1U0tKT29GSkJZMWJqRGRQR3JUeG5YRjlCa2tzc1N0d3VraFNuTDd4OEJSZDBSbTJJS1VSaTZwRGF3TU1VMFREYjNkOTJneEwyUHFpdU5rcnhBOE1DQmlmak5XOTM3OVJ3Mk1CdDhDenNBUlVjVWJFRW9uNmtfOA?oc=5",
+  "veroeffentlicht": "2026-12-24T13:30:00+00:00",
+  "bewertet_am": "2026-12-24T20:31:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
