@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-24T04:29:40+00:00",
- "ende": "2026-12-24T04:31:07+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 39,
- "uebersprungen": 1,
- "verarbeitet": 39,
- "offen": 0,
- "neue_bewertungen": 7,
+ "letzter_lauf": "2026-12-24T05:29:36+00:00",
+ "ende": "2026-12-24T05:31:00+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
+ "uebersprungen": 4,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
@@ -30,14 +30,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 98,
   "ohne_analyse": [
    "pickle"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 2,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 5,
+  "fehler": "LALBABA.NS: _yahoo_2y: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 57
  },
  "termine": {
@@ -75,15 +75,15 @@
   "ok": true,
   "fehler": "",
   "eintraege": 594,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 42
+  "gemessen": 43
  },
  "meldungen": {
   "ok": true,
-  "neu": 2
+  "neu": 0
  },
  "mail": {
   "ok": true,
@@ -113,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 265,
+   "anzahl": 271,
    "fehler": ""
   },
   {
@@ -125,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 32,
+   "anzahl": 33,
    "fehler": ""
   },
   {
@@ -151,12 +151,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 2,
-   "fehler": ""
   }
  ]
 }
