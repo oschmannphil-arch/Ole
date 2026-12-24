@@ -201494,37 +201494,81 @@
   "news": []
  },
  "eigenq": {
-  "aktueller_stand": "IPO geplant",
-  "boersenkuerzel": "",
+  "aktueller_stand": "Börsengang erfolgt",
+  "boersenkuerzel": "SVAQ",
   "urteil": "neutral",
-  "fazit": "EigenQ treibt seinen geplanten Nasdaq-Börsengang durch eine Unternehmenszusammenschluss mit Silicon Valley Acquisition (SVAQ) voran und untermauert seine Position mit neuen OEM-Aufträgen. Da das Unternehmen noch nicht börsennotiert ist, bleibt eine abschließende fundamentale Bewertung abzuwarten.",
-  "kursanalyse": "Es liegen keine eigenen Kursdaten vor, da das Unternehmen nicht börsennotiert ist. Vergleichsfirmen im Quantenbereich wie IONQ, RGTI und QBTS zeigen extrem hohe Volatilitäten (über 100 %) und überwiegend negative Einjahresrenditen.",
-  "mustervergleich": "Keine ähnlichen Kursmuster für die Firma selbst verfügbar. Die historische Entwicklung vergleichbarer Firmen nach dem Börsengang zeigt ein gemischtes Bild mit starken Verlusten bei einigen Werten und deutlichen Gewinnen bei einzelnen Ausnahmen wie CRWD.",
-  "nachrichtenlage": "EigenQ hat einen neuen OEM-Beschaffungsvertrag zur Unterstützung von U.S. Federal Cybersecurity Initiatives unterzeichnet und die Personalie Martin Zinny als künftigen CFO für das Nasdaq-Listing bestätigt.",
+  "fazit": "Die Aktionäre von SVAQ haben dem Zusammenschluss mit EigenQ zugestimmt, wodurch der Börsengang vollzogen wurde. Trotz eines kürzlich geschlossenen OEM-Kaufvertrags für US-Bundessicherheitsinitiativen bleibt das Urteil neutral, da die Aktie unter erheblichem Kursdruck steht und die langfristige Marktakzeptanz von post-quanten-kryptografischen Lösungen ungewiss ist.",
+  "kursanalyse": "Die Aktie von SVAQ schloss am 2026-12-23 bei 6.96 USD und verzeichnete in den letzten Monaten schwache Renditen (1 Monat: -31.8 %, 3 Monate: -31.1 %, 6 Monate: -30.9 %). Die Volatilität ist mit 89.7 hoch, und der RSI14 liegt bei überverkauften 12.1. Es gab signifikante Volumen-Ausreißer, darunter am 2026-12-17 mit einem Faktor von 50.2 (Kursveränderung 0.0) und am 2026-12-21 mit einem Faktor von 36.5 bei einer Kursänderung von -35.2 %, was auf starken Verkaufsdruck hindeutet.",
+  "mustervergleich": "Der Mustervergleich mit 5 ähnlichen historischen Kursmustern zeigt einen Median von -11.1 % nach 20 Tagen (Grundrate 0.1 %) und 20.7 % nach 60 Tagen (Grundrate 0.2 %). Der Anteil positiver Verläufe liegt bei 40 % nach 20 Tagen und 60 % nach 60 Tagen. Aufgrund der geringen Fallzahl und der historischen Streuung ist dies jedoch kein verlässlicher Beweis für die zukünftige Kursentwicklung.",
+  "nachrichtenlage": "Die Schlagzeilen und SEC-Meldungen (Form 8-K) bestätigen, dass die SVAQ-Aktionäre der Fusion mit der Quanten-Cybersicherheitsfirma EigenQ zugestimmt haben. Zudem gab EigenQ den Abschluss eines neuen OEM-Kaufvertrags zur Unterstützung von US-Bundessicherheitsinitiativen bekannt.",
   "chancen": [
-   "Neuer OEM-Vertrag für US-Behördeninitiativen",
-   "Fortschreitender Zusammenschluss mit SVAQ zur Vorbereitung des Listings",
-   "Strategische Positionierung im Wachstumsmarkt der quantensicheren Cybersicherheit"
+   "Vollzogener Zusammenschluss (SPAC-Fusion) und Börsenstart unter dem Ticker SVAQ",
+   "Neuer OEM-Kaufvertrag zur Unterstützung von US-Bundessicherheitsinitiativen im Bereich Cybersicherheit",
+   "Überverkaufter RSI-Wert von 12.1 lässt kurzfristige technische Gegenbewegungen möglich erscheinen"
   ],
   "risiken": [
-   "Hoher technischer Druck und Abhängigkeit von US-Haushaltsentscheidungen",
-   "Hohe Volatilität im gesamten Quanten-Sektor",
-   "Ausstehender Abschluss des Börsengangs via SPAC"
+   "Deutlicher Abwärtstrend und hohe Volatilität von 89.7 bei stark negativen Monatsrenditen",
+   "Marktakzeptanz von post-quanten-kryptografischen Lösungen verläuft möglicherweise langsamer als erhofft",
+   "Hohe Handelsvolumen-Ausreißer bei teils stark sinkenden Kursen zeigen deutlichen Verkaufsdruck"
   ],
   "beobachten": [
-   "Abstimmung der Aktionäre zum Business Combination mit SVAQ",
-   "Vollzug des Nasdaq-Börsengangs (geplant für das erste Quartal 2027)"
+   "Handelsaktivität und Volumen-Ausreißer nach dem vollzogenen Zusammenschluss",
+   "Fortschritte bei der Umsetzung des OEM-Kaufvertrags für US-Behörden",
+   "Wirtschaftsdaten wie der US-Arbeitsmarktbericht und der FOMC-Zinsentscheid im Januar 2027"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "EigenQ",
   "score_bei_analyse": 78,
-  "analysiert_am": "2026-12-24T00:31:34+00:00",
+  "analysiert_am": "2026-12-24T07:30:48+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
-   "eigener_ticker": null,
+   "eigener_ticker": "SVAQ",
    "kennzahlen": {
+    "SVAQ": {
+     "kurs": 6.96,
+     "stand": "2026-12-23",
+     "rendite_1m": -31.8,
+     "rendite_3m": -31.1,
+     "rendite_6m": -30.9,
+     "rendite_1j": null,
+     "rendite_ytd": null,
+     "volatilitaet": 89.7,
+     "max_rueckgang_1j": -36.8,
+     "abstand_hoch_1j": -34.4,
+     "trend": "seitwärts/gemischt",
+     "rsi14": 12.1,
+     "erster_handelstag": "2026-02-12",
+     "volumen_faktor": 45.0,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-12-17",
+       "faktor": 50.2,
+       "veraenderung": 0.0
+      },
+      {
+       "datum": "2026-12-18",
+       "faktor": 31.9,
+       "veraenderung": 0.3
+      },
+      {
+       "datum": "2026-12-21",
+       "faktor": 36.5,
+       "veraenderung": -35.2
+      },
+      {
+       "datum": "2026-12-22",
+       "faktor": 7.4,
+       "veraenderung": 2.7
+      },
+      {
+       "datum": "2026-12-23",
+       "faktor": 45.0,
+       "veraenderung": 1.0
+      }
+     ]
+    },
     "IONQ": {
      "kurs": 31.21,
      "stand": "2026-12-23",
@@ -201533,11 +201577,11 @@
      "rendite_6m": -41.8,
      "rendite_1j": -39.3,
      "rendite_ytd": -30.4,
-     "volatilitaet": 111.6,
+     "volatilitaet": 109.7,
      "max_rueckgang_1j": -71.3,
      "abstand_hoch_1j": -56.7,
      "trend": "seitwärts/gemischt",
-     "rsi14": 51.1,
+     "rsi14": 50.9,
      "erster_handelstag": "2021-01-04",
      "volumen_faktor": 0.9,
      "volumen_ausreisser_90t": [
@@ -201553,6 +201597,29 @@
       }
      ]
     },
+    "QBTS": {
+     "kurs": 8.97,
+     "stand": "2026-12-23",
+     "rendite_1m": 22.6,
+     "rendite_3m": -46.7,
+     "rendite_6m": -61.0,
+     "rendite_1j": -69.2,
+     "rendite_ytd": -65.7,
+     "volatilitaet": 105.0,
+     "max_rueckgang_1j": -79.1,
+     "abstand_hoch_1j": -71.3,
+     "trend": "Abwärtstrend",
+     "rsi14": 46.6,
+     "erster_handelstag": "2020-12-11",
+     "volumen_faktor": 0.7,
+     "volumen_ausreisser_90t": [
+      {
+       "datum": "2026-12-03",
+       "faktor": 3.9,
+       "veraenderung": 13.4
+      }
+     ]
+    },
     "RGTI": {
      "kurs": 10.66,
      "stand": "2026-12-23",
@@ -201561,11 +201628,11 @@
      "rendite_6m": -45.4,
      "rendite_1j": -57.5,
      "rendite_ytd": -51.9,
-     "volatilitaet": 114.4,
+     "volatilitaet": 111.5,
      "max_rueckgang_1j": -73.5,
      "abstand_hoch_1j": -60.6,
      "trend": "Abwärtstrend",
-     "rsi14": 49.4,
+     "rsi14": 49.1,
      "erster_handelstag": "2021-04-22",
      "volumen_faktor": 0.9,
      "volumen_ausreisser_90t": [
@@ -201581,29 +201648,6 @@
       }
      ]
     },
-    "QBTS": {
-     "kurs": 8.97,
-     "stand": "2026-12-23",
-     "rendite_1m": 22.6,
-     "rendite_3m": -46.7,
-     "rendite_6m": -61.0,
-     "rendite_1j": -69.2,
-     "rendite_ytd": -65.7,
-     "volatilitaet": 107.0,
-     "max_rueckgang_1j": -79.1,
-     "abstand_hoch_1j": -71.3,
-     "trend": "Abwärtstrend",
-     "rsi14": 46.7,
-     "erster_handelstag": "2020-12-11",
-     "volumen_faktor": 0.7,
-     "volumen_ausreisser_90t": [
-      {
-       "datum": "2026-12-03",
-       "faktor": 3.9,
-       "veraenderung": 13.4
-      }
-     ]
-    },
     "CRWD": {
      "kurs": 257.07,
      "stand": "2026-12-23",
@@ -201616,7 +201660,7 @@
      "max_rueckgang_1j": -27.2,
      "abstand_hoch_1j": -7.8,
      "trend": "Aufwärtstrend",
-     "rsi14": 58.0,
+     "rsi14": 57.7,
      "erster_handelstag": "2019-06-12",
      "volumen_faktor": 0.6,
      "volumen_ausreisser_90t": [
@@ -201635,11 +201679,11 @@
      "rendite_6m": -4.4,
      "rendite_1j": 9.4,
      "rendite_ytd": 10.8,
-     "volatilitaet": 34.2,
+     "volatilitaet": 34.3,
      "max_rueckgang_1j": -19.9,
      "abstand_hoch_1j": -10.7,
      "trend": "seitwärts/gemischt",
-     "rsi14": 56.2,
+     "rsi14": 55.8,
      "erster_handelstag": "1999-03-10",
      "volumen_faktor": 0.7,
      "volumen_ausreisser_90t": [
@@ -201657,6 +201701,238 @@
     }
    },
    "verlauf": {
+    "SVAQ": [
+     [
+      "2026-02-13",
+      100.0,
+      9.9
+     ],
+     [
+      "2026-02-20",
+      100.0,
+      9.9
+     ],
+     [
+      "2026-02-27",
+      99.8,
+      9.88
+     ],
+     [
+      "2026-03-06",
+      99.9,
+      9.89
+     ],
+     [
+      "2026-03-13",
+      99.8,
+      9.88
+     ],
+     [
+      "2026-03-20",
+      100.0,
+      9.9
+     ],
+     [
+      "2026-03-27",
+      100.0,
+      9.9
+     ],
+     [
+      "2026-04-03",
+      99.8,
+      9.88
+     ],
+     [
+      "2026-04-10",
+      100.3,
+      9.93
+     ],
+     [
+      "2026-04-17",
+      100.1,
+      9.91
+     ],
+     [
+      "2026-04-24",
+      100.1,
+      9.91
+     ],
+     [
+      "2026-05-01",
+      100.2,
+      9.92
+     ],
+     [
+      "2026-05-08",
+      100.5,
+      9.95
+     ],
+     [
+      "2026-05-15",
+      100.3,
+      9.93
+     ],
+     [
+      "2026-05-22",
+      100.5,
+      9.95
+     ],
+     [
+      "2026-05-29",
+      100.7,
+      9.97
+     ],
+     [
+      "2026-06-05",
+      101.0,
+      10.0
+     ],
+     [
+      "2026-06-12",
+      101.2,
+      10.02
+     ],
+     [
+      "2026-06-19",
+      101.8,
+      10.08
+     ],
+     [
+      "2026-06-26",
+      101.9,
+      10.09
+     ],
+     [
+      "2026-07-03",
+      101.7,
+      10.07
+     ],
+     [
+      "2026-07-10",
+      101.7,
+      10.07
+     ],
+     [
+      "2026-07-17",
+      101.5,
+      10.05
+     ],
+     [
+      "2026-07-24",
+      101.1,
+      10.01
+     ],
+     [
+      "2026-07-31",
+      101.2,
+      10.02
+     ],
+     [
+      "2026-08-07",
+      101.2,
+      10.02
+     ],
+     [
+      "2026-08-14",
+      101.3,
+      10.03
+     ],
+     [
+      "2026-08-21",
+      101.5,
+      10.05
+     ],
+     [
+      "2026-08-28",
+      101.5,
+      10.05
+     ],
+     [
+      "2026-09-04",
+      101.6,
+      10.06
+     ],
+     [
+      "2026-09-11",
+      101.7,
+      10.07
+     ],
+     [
+      "2026-09-18",
+      102.1,
+      10.11
+     ],
+     [
+      "2026-09-25",
+      102.1,
+      10.11
+     ],
+     [
+      "2026-10-02",
+      102.3,
+      10.13
+     ],
+     [
+      "2026-10-09",
+      102.8,
+      10.18
+     ],
+     [
+      "2026-10-16",
+      102.6,
+      10.16
+     ],
+     [
+      "2026-10-23",
+      102.7,
+      10.17
+     ],
+     [
+      "2026-10-30",
+      102.5,
+      10.15
+     ],
+     [
+      "2026-11-06",
+      102.8,
+      10.18
+     ],
+     [
+      "2026-11-13",
+      102.9,
+      10.19
+     ],
+     [
+      "2026-11-20",
+      102.8,
+      10.18
+     ],
+     [
+      "2026-11-27",
+      104.1,
+      10.31
+     ],
+     [
+      "2026-12-04",
+      104.4,
+      10.34
+     ],
+     [
+      "2026-12-11",
+      104.0,
+      10.3
+     ],
+     [
+      "2026-12-18",
+      104.5,
+      10.35
+     ],
+     [
+      "2026-12-25",
+      70.3,
+      6.96
+     ]
+    ],
     "IONQ": [
      [
       "2025-12-26",
@@ -201924,273 +202200,6 @@
       31.21
      ]
     ],
-    "RGTI": [
-     [
-      "2025-12-26",
-      100.0,
-      22.38
-     ],
-     [
-      "2026-01-02",
-      105.5,
-      23.6
-     ],
-     [
-      "2026-01-09",
-      110.5,
-      24.72
-     ],
-     [
-      "2026-01-16",
-      114.5,
-      25.62
-     ],
-     [
-      "2026-01-23",
-      104.8,
-      23.45
-     ],
-     [
-      "2026-01-30",
-      81.2,
-      18.17
-     ],
-     [
-      "2026-02-06",
-      79.1,
-      17.71
-     ],
-     [
-      "2026-02-13",
-      71.9,
-      16.09
-     ],
-     [
-      "2026-02-20",
-      71.1,
-      15.92
-     ],
-     [
-      "2026-02-27",
-      77.8,
-      17.42
-     ],
-     [
-      "2026-03-06",
-      76.0,
-      17.01
-     ],
-     [
-      "2026-03-13",
-      72.3,
-      16.17
-     ],
-     [
-      "2026-03-20",
-      66.5,
-      14.88
-     ],
-     [
-      "2026-03-27",
-      59.5,
-      13.32
-     ],
-     [
-      "2026-04-03",
-      63.4,
-      14.19
-     ],
-     [
-      "2026-04-10",
-      65.6,
-      14.68
-     ],
-     [
-      "2026-04-17",
-      88.5,
-      19.81
-     ],
-     [
-      "2026-04-24",
-      74.2,
-      16.61
-     ],
-     [
-      "2026-05-01",
-      78.2,
-      17.5
-     ],
-     [
-      "2026-05-08",
-      84.6,
-      18.94
-     ],
-     [
-      "2026-05-15",
-      79.8,
-      17.85
-     ],
-     [
-      "2026-05-22",
-      118.1,
-      26.42
-     ],
-     [
-      "2026-05-29",
-      114.1,
-      25.54
-     ],
-     [
-      "2026-06-05",
-      92.4,
-      20.68
-     ],
-     [
-      "2026-06-12",
-      93.7,
-      20.98
-     ],
-     [
-      "2026-06-19",
-      95.4,
-      21.36
-     ],
-     [
-      "2026-06-26",
-      82.0,
-      18.36
-     ],
-     [
-      "2026-07-03",
-      80.2,
-      17.94
-     ],
-     [
-      "2026-07-10",
-      73.9,
-      16.54
-     ],
-     [
-      "2026-07-17",
-      63.0,
-      14.11
-     ],
-     [
-      "2026-07-24",
-      63.2,
-      14.15
-     ],
-     [
-      "2026-07-31",
-      66.8,
-      14.95
-     ],
-     [
-      "2026-08-07",
-      80.2,
-      17.94
-     ],
-     [
-      "2026-08-14",
-      84.1,
-      18.82
-     ],
-     [
-      "2026-08-21",
-      80.0,
-      17.91
-     ],
-     [
-      "2026-08-28",
-      69.7,
-      15.59
-     ],
-     [
-      "2026-09-04",
-      67.9,
-      15.2
-     ],
-     [
-      "2026-09-11",
-      68.2,
-      15.27
-     ],
-     [
-      "2026-09-18",
-      70.4,
-      15.76
-     ],
-     [
-      "2026-09-25",
-      74.4,
-      16.66
-     ],
-     [
-      "2026-10-02",
-      68.1,
-      15.25
-     ],
-     [
-      "2026-10-09",
-      62.7,
-      14.03
-     ],
-     [
-      "2026-10-16",
-      52.7,
-      11.8
-     ],
-     [
-      "2026-10-23",
-      51.5,
-      11.52
-     ],
-     [
-      "2026-10-30",
-      50.3,
-      11.25
-     ],
-     [
-      "2026-11-06",
-      52.5,
-      11.75
-     ],
-     [
-      "2026-11-13",
-      43.0,
-      9.62
-     ],
-     [
-      "2026-11-20",
-      32.0,
-      7.16
-     ],
-     [
-      "2026-11-27",
-      38.1,
-      8.53
-     ],
-     [
-      "2026-12-04",
-      47.7,
-      10.675
-     ],
-     [
-      "2026-12-11",
-      45.9,
-      10.27
-     ],
-     [
-      "2026-12-18",
-      59.0,
-      13.21
-     ],
-     [
-      "2026-12-25",
-      47.6,
-      10.66
-     ]
-    ],
     "QBTS": [
      [
       "2025-12-26",
@@ -202456,6 +202465,273 @@
       "2026-12-25",
       35.4,
       8.965
+     ]
+    ],
+    "RGTI": [
+     [
+      "2025-12-26",
+      100.0,
+      22.38
+     ],
+     [
+      "2026-01-02",
+      105.5,
+      23.6
+     ],
+     [
+      "2026-01-09",
+      110.5,
+      24.72
+     ],
+     [
+      "2026-01-16",
+      114.5,
+      25.62
+     ],
+     [
+      "2026-01-23",
+      104.8,
+      23.45
+     ],
+     [
+      "2026-01-30",
+      81.2,
+      18.17
+     ],
+     [
+      "2026-02-06",
+      79.1,
+      17.71
+     ],
+     [
+      "2026-02-13",
+      71.9,
+      16.09
+     ],
+     [
+      "2026-02-20",
+      71.1,
+      15.92
+     ],
+     [
+      "2026-02-27",
+      77.8,
+      17.42
+     ],
+     [
+      "2026-03-06",
+      76.0,
+      17.01
+     ],
+     [
+      "2026-03-13",
+      72.3,
+      16.17
+     ],
+     [
+      "2026-03-20",
+      66.5,
+      14.88
+     ],
+     [
+      "2026-03-27",
+      59.5,
+      13.32
+     ],
+     [
+      "2026-04-03",
+      63.4,
+      14.19
+     ],
+     [
+      "2026-04-10",
+      65.6,
+      14.68
+     ],
+     [
+      "2026-04-17",
+      88.5,
+      19.81
+     ],
+     [
+      "2026-04-24",
+      74.2,
+      16.61
+     ],
+     [
+      "2026-05-01",
+      78.2,
+      17.5
+     ],
+     [
+      "2026-05-08",
+      84.6,
+      18.94
+     ],
+     [
+      "2026-05-15",
+      79.8,
+      17.85
+     ],
+     [
+      "2026-05-22",
+      118.1,
+      26.42
+     ],
+     [
+      "2026-05-29",
+      114.1,
+      25.54
+     ],
+     [
+      "2026-06-05",
+      92.4,
+      20.68
+     ],
+     [
+      "2026-06-12",
+      93.7,
+      20.98
+     ],
+     [
+      "2026-06-19",
+      95.4,
+      21.36
+     ],
+     [
+      "2026-06-26",
+      82.0,
+      18.36
+     ],
+     [
+      "2026-07-03",
+      80.2,
+      17.94
+     ],
+     [
+      "2026-07-10",
+      73.9,
+      16.54
+     ],
+     [
+      "2026-07-17",
+      63.0,
+      14.11
+     ],
+     [
+      "2026-07-24",
+      63.2,
+      14.15
+     ],
+     [
+      "2026-07-31",
+      66.8,
+      14.95
+     ],
+     [
+      "2026-08-07",
+      80.2,
+      17.94
+     ],
+     [
+      "2026-08-14",
+      84.1,
+      18.82
+     ],
+     [
+      "2026-08-21",
+      80.0,
+      17.91
+     ],
+     [
+      "2026-08-28",
+      69.7,
+      15.59
+     ],
+     [
+      "2026-09-04",
+      67.9,
+      15.2
+     ],
+     [
+      "2026-09-11",
+      68.2,
+      15.27
+     ],
+     [
+      "2026-09-18",
+      70.4,
+      15.76
+     ],
+     [
+      "2026-09-25",
+      74.4,
+      16.66
+     ],
+     [
+      "2026-10-02",
+      68.1,
+      15.25
+     ],
+     [
+      "2026-10-09",
+      62.7,
+      14.03
+     ],
+     [
+      "2026-10-16",
+      52.7,
+      11.8
+     ],
+     [
+      "2026-10-23",
+      51.5,
+      11.52
+     ],
+     [
+      "2026-10-30",
+      50.3,
+      11.25
+     ],
+     [
+      "2026-11-06",
+      52.5,
+      11.75
+     ],
+     [
+      "2026-11-13",
+      43.0,
+      9.62
+     ],
+     [
+      "2026-11-20",
+      32.0,
+      7.16
+     ],
+     [
+      "2026-11-27",
+      38.1,
+      8.53
+     ],
+     [
+      "2026-12-04",
+      47.7,
+      10.675
+     ],
+     [
+      "2026-12-11",
+      45.9,
+      10.27
+     ],
+     [
+      "2026-12-18",
+      59.0,
+      13.21
+     ],
+     [
+      "2026-12-25",
+      47.6,
+      10.66
      ]
     ],
     "CRWD": [
@@ -202729,12 +203005,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -202744,7 +203020,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -202754,7 +203030,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -202764,7 +203040,7 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
@@ -202809,7 +203085,7 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
@@ -202899,7 +203175,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -203003,15 +203279,6 @@
      "rendite_12m": 52.2,
      "rendite_bis_heute": 189.0
     },
-    "RGTI": {
-     "erster_handelstag": "2021-04-22",
-     "erster_kurs": 9.9,
-     "rendite_1m": -1.0,
-     "rendite_3m": -0.5,
-     "rendite_6m": 1.7,
-     "rendite_12m": -43.1,
-     "rendite_bis_heute": 7.7
-    },
     "QBTS": {
      "erster_handelstag": "2020-12-11",
      "erster_kurs": 10.15,
@@ -203020,6 +203287,15 @@
      "rendite_6m": -2.4,
      "rendite_12m": -3.2,
      "rendite_bis_heute": -11.7
+    },
+    "RGTI": {
+     "erster_handelstag": "2021-04-22",
+     "erster_kurs": 9.9,
+     "rendite_1m": -1.0,
+     "rendite_3m": -0.5,
+     "rendite_6m": 1.7,
+     "rendite_12m": -43.1,
+     "rendite_bis_heute": 7.7
     },
     "CRWD": {
      "erster_handelstag": "2019-06-12",
@@ -203031,13 +203307,124 @@
      "rendite_bis_heute": 1672.9
     }
    },
-   "muster": {},
-   "fehler": {
-    "news": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22EigenQ%22+when%3A7d&hl=en-US&gl=US&"
+   "muster": {
+    "fenster_tage": 60,
+    "treffer": [
+     {
+      "ticker": "QBTS",
+      "von": "2022-05-05",
+      "bis": "2022-08-01",
+      "aehnlichkeit": 1.0,
+      "danach_20t": -11.1,
+      "danach_60t": -48.6
+     },
+     {
+      "ticker": "IONQ",
+      "von": "2021-07-14",
+      "bis": "2021-10-06",
+      "aehnlichkeit": 0.89,
+      "danach_20t": 111.7,
+      "danach_60t": 130.3
+     },
+     {
+      "ticker": "RGTI",
+      "von": "2021-12-10",
+      "bis": "2022-03-08",
+      "aehnlichkeit": 0.84,
+      "danach_20t": -12.6,
+      "danach_60t": 20.7
+     },
+     {
+      "ticker": "RGTI",
+      "von": "2022-06-13",
+      "bis": "2022-09-07",
+      "aehnlichkeit": 0.68,
+      "danach_20t": -16.9,
+      "danach_60t": -50.8
+     },
+     {
+      "ticker": "CRWD",
+      "von": "2019-12-18",
+      "bis": "2020-03-16",
+      "aehnlichkeit": 0.66,
+      "danach_20t": 84.5,
+      "danach_60t": 194.5
+     }
+    ],
+    "median_20t": -11.1,
+    "anteil_positiv_20t": 40,
+    "grundrate_median_20t": 0.1,
+    "grundrate_positiv_20t": 51,
+    "median_60t": 20.7,
+    "anteil_positiv_60t": 60,
+    "grundrate_median_60t": 0.2,
+    "grundrate_positiv_60t": 51
    },
+   "fehler": {},
    "stand": "2026-12-24"
   },
-  "news": []
+  "news": [
+   {
+    "titel": "EDGAR Filing Documents for 0001213900-26-132605 - SEC.gov",
+    "quelle": "SEC.gov",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYWhzWmROeU5wYzYwYUd6RWlBSWF4Nl9XRjhEeVVta1pGVHpjTmFReUtKNEduc3ExaDdVYzVMVk5PTjAyM2kzaTBXN0RxMkxVT0l0dHJXS3ZHMC1ZSGNjR3p4dkFlaWwxQ1J6Slk3cDJRTnByendwN2xXek1jS3Rtc2FSdkduOWtyQkxZbEdCSWtBaTVzSlllamp1bFpQdw?oc=5"
+   },
+   {
+    "titel": "EigenQ Signs Purchasing Agreement for Federal Cybersecurity Plans - Security Today",
+    "quelle": "Security Today",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON1ozT1plSTRuZHNXcmtKZjRHaGxUWnZuUU5URnhiQVQ2VUlIRTJiNzVFVW5QZFBvOEdrRlNXQTVSRVNQX20tcklKVG9pclVhZGF4T0l4NVozYTNENmxkYnQwYWktMkhOT2JmbExTUWFqbkJyMFgxd1otaGZBV2dpUHl0TE5FWXRWVGN2b2V2b2F6STNabUtac29FZTlWNWZOSWx1cHljSU9hOGF6ZDJTVkQ0YTNtdEk?oc=5"
+   },
+   {
+    "titel": "EigenQ Signs New OEM Purchasing Agreement to Support U.S. Federal Cybersecurity Initiatives - PR Newswire",
+    "quelle": "PR Newswire",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN3dNSnNlTWFBMmdRVEVPaXp0dk9MZGVfel9zeUhla3hvR3hib2xOb0lPbUs1c3U3alBQSk50cEt2RHVSN19LVm9fS0pZX2d4dDkydEZRZGx6NU1YMEdoVnBXSEc1dGEzNkhWMk9IMkctWDlVV3pkV2I5YTJfS2p6NVNGVG5BdnNzOGJzYi1GS1lZVmpkU1luQW03YTdhd2xaU3RsUnotQ0hoX0lQYmZHY2F3ZjZISGR2MFU4ZXlDQTYzQ2YzQXJjeGNfUWFyVDBJMUprQ1ZMWnNkMmRKOWc?oc=5"
+   },
+   {
+    "titel": "SVAQ shareholders approve merger with quantum cybersecurity firm EigenQ - StreetInsider",
+    "quelle": "StreetInsider",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVRTS1dHSlBOdU5BRVU3aXhXbGp3RlByYmhoblZYZ2xhUjI2RUp5UEVOZ1MtTHBSVVZOaFVickdabS1iZ3hMbUZDRFV5TW5fMm5aT0dNaHR2cl9fbFhKdGRqVUZfSUhfYTJucm5VZjFKMHN4TnVJU3dqbEEwdjZEWFFpZnJxNlV4eXNDWURoZEhqVjBGUnRpNjJRbkxDR3hQUjUycUdtWVRKVTdCWmN5clN2QkpNZ3hDbW5SMkRsTkRFM3RWYUdPVHFn?oc=5"
+   },
+   {
+    "titel": "EigenQ signs equipment agreement for federal cybersecurity effort - grafa.com",
+    "quelle": "grafa.com",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWNhZVM4bGgycC03YXg2TlVUOFFWRHNfME1ySWY2d0dVcE5IcXFPSUF2MUF6NWJDXzZYazBjUlZIVEdZby1TNkg0bkJXeEZLRHBTNDVWRDJGT0REUW56ZjN5djdiZnpRZFVQdjFXTWtHeFJmUlZYNUhZM2wxR3FUQnRQTUp6ZXUzaWJUVTNob1lsN09PX0pMWjZR?oc=5"
+   },
+   {
+    "titel": "Silicon Valley Acquisition Corp. (SVAQ) Shareholders Approve EigenQ Deal - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2VTTTcwR2xWdHVDeDRTd2NLYlZpcXdTa2trSDBObFN6bHVsWFdIVVlBVG15bVM5Q3h1M0I3Sm5hV1Z4S0ktMDBWN1FUNFYyLU12eFNGaGRHbWs2LWE3Smkyel9ENENYb29MeVQyM2JFSjZ2UEotZFQweG9QLVlIYnpzbkZDcG93czl3TFRnd2MxRzhSR0pQTjA5UXRsMlE0VElZU1IwR25TR3puZ01hWjJER0xET1JlZjh4cUZPaFZoM3V6RlcxclRDcw?oc=5"
+   },
+   {
+    "titel": "EigenQ signs OEM purchasing agreement targeting U.S. federal market - StreetInsider",
+    "quelle": "StreetInsider",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNS05aU1LNDZUdU5Rc2JSbWxwSmdWanpLRmlzVGw4a290OWhGQmNHc1lIWmFNekdXbmFXcVZ5QUx5cHdidHlfOWVISXRDQUJ6d0NwSGpXZUYzRFFWS2lUYUNnZm1Obm1CWVlIUmtqOVJDN0VZekNPVm1od0lBVGtqVFMtaHhVWFRrWmpma1lhTHVPbUowaWhWYW1sUU9HdWZ4NEtUZXgzd3JJcTYzbmp5cGI2ekdQSGMyY09CS0hYZ0g3Q0Vh?oc=5"
+   },
+   {
+    "titel": "EigenQ Signs Hardware Supply Deal To Back Quantum-safe Push At US Agencies - Quantum Zeitgeist",
+    "quelle": "Quantum Zeitgeist",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaVByWGVELWxPU1k4NFloVlpqYnBtci1ZVXlPQ2ZyVUVWenNQREN4N1Z5X2lSVGd6SVhxdnVwcE9NN3A2ZFF3SUd3YndwQWtVVUhHOUZHemdlZVFsckdwcmZGX0VHdmFzQVgwUHRfZXRYcTRUeTNsWnd3SDBxU2NXZ195RQ?oc=5"
+   },
+   {
+    "titel": "SVAQ shareholders approve merger with quantum firm EigenQ - Investing.com",
+    "quelle": "Investing.com",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVBHaXdkbU1sNTc3RjI3QXhOYXhZTllxQng4WVBWMHdQYU9QUmV1Qjk5VUhMM1lZeWtyaXFGbllzbzdXbmZ2NklURkJ2clF3R2hKRkZrRENYRjhPbjdCWDMydnliYzRBNmZCY1lGU0ZfcGtmamVaYW12VG5tV0xOZXBRUHRsZDYzb3k0VDNXZDFCZWRGQlNmcUowclhkUjVPQkdmUHd2TFhyWWJRUF9wQ3VkT28?oc=5"
+   },
+   {
+    "titel": "SVAQ EigenQ Signs New OEM Purchase Agreement - GuruFocus",
+    "quelle": "GuruFocus",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFMMzBNQkZsVGVEV0ZVelF1eVJXNjdFY2wxcDNmelZOZVk0LTdIcVpVTEktUHo5YzNLQjhHSENmQm0wUEE4X3RkUXVCZnZ3dkNPcVo2ZW9ISEJUWDJlc0JGWDZaQzg0MndTV0xfdExDMm5iVTE0cGFvQ0paanl0VFlfT3d2bUprQXBn?oc=5"
+   }
+  ]
  },
  "polar semiconductor": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
