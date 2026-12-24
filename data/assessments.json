@@ -25318,5 +25318,127 @@
   "veroeffentlicht": "2026-12-24T16:29:47+00:00",
   "bewertet_am": "2026-12-24T16:46:35+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "50458aa58e8bdac6",
+  "firma": "Südkoreanisches KI-Chip-Startup (Nvidia-unterstützt)",
+  "firma_key": "südkoreanisches ki chip startup nvidia unterstützt",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LB Investment investiert 10,1 Mio. US-Dollar in ein südkoreanisches KI-Chip-Startup, das auch von Nvidia unterstützt wird.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Chips sind ein stark wachsender Markt mit hoher strategischer Bedeutung. Die Beteiligung von Nvidia und LB Investment deutet auf technologisches Potenzial hin, jedoch fehlen in der Meldung der genaue Firmenname und Finanzkennzahlen.",
+  "risiken": "Starker Wettbewerb im Halbleitermarkt durch etablierte Anbieter und hohe Kapitalintensität bis zur Serienreife.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "ARM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10.1,
+  "quelle": "google_news",
+  "titel": "LB Investment Bets $10.1 Million on South Korean AI Chip Startup Backed by Nvidia - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQZU45TEp6N2lXQTZzU0VmZjJnZGFPM3JMRURZR2txbklfd1Q1em4xQ2MweV8zWHRaLU1DTVpEdzJXdURjd2FkRnoySFExT2Q4Nm5LZDZ2RkVkMVd2a3dHcVZOaDF0cFJpeGpTeWJlSUlHMWpDcHc?oc=5",
+  "veroeffentlicht": "2026-12-24T07:44:45+00:00",
+  "bewertet_am": "2026-12-24T18:35:12+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6b24e027cea38756",
+  "firma": "New Era",
+  "firma_key": "new era",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "New Era hat einen KI-Mieter für ein Rechenzentrumsprojekt gewonnen, steht jedoch vor Investitionen von 1,08 Mrd. US-Dollar, bevor Mieteinnahmen fließen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Nachfrage nach KI-Rechenzentrumsinfrastruktur ist enorm. Ein gesicherter KI-Mieter bestätigt den Bedarf, allerdings erfordert das Projekt erhebliche Vorabinvestitionen.",
+  "risiken": "Hoher Kapitalbedarf von 1,08 Mrd. US-Dollar, Bau- und Lieferkettenrisiken sowie verzögerte Einnahmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "APLD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "New Era secures AI tenant but faces a $1.08 billion project before collecting rent - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYWJRV3MxTDhoTm41QWNrNnp2M1d6c3VoMEp4RGFPUG1vdVE1cUhPQm54WjFoYm5oS3hOdFJEazBwV293RWplb241cTZVNzdfeXJzQjFEcGFMUzQ0ajBsZldVVEJaeFQ2SlhzRWtGZnVLTXlwcDV5bFpJZm1RX2t2Q1RTNDdPd1pRTUtaNE9RdmlYekR6ZmVMWHZCX000akVhbkFoaDFOeXU3WHFCSEp5SnBqQ2xBdw?oc=5",
+  "veroeffentlicht": "2026-12-24T16:54:16+00:00",
+  "bewertet_am": "2026-12-24T18:35:12+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d118603b46ee7d04",
+  "firma": "Pentagon Cyber-Strategie (KI)",
+  "firma_key": "pentagon cyber strategie ki",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das US-Verteidigungsministerium hat eine neue Cyber-Strategie vorgestellt, die Chancen und Bedrohungen durch Künstliche Intelligenz hervorhebt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Eine neue Cyber-Strategie des Pentagons mit Fokus auf KI signalisiert künftige staatliche Investitionen und Aufträge für KI-gestützte Sicherheitslösungen.",
+  "risiken": "Langwierige Vergabeprozesse im Verteidigungssektor und strenge regulatorische Anforderungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "CRWD",
+   "PANW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities - DefenseScoop",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFk5LXhrY1FzTGVzNi01YWJCcEZuZzYxTDhDWVBkbl9wLWZDNURGU2U2dnU4SzJaTHdZdnk2SHU4cFpwbVppTnE5akt0Nmc0T29YX1RmRl9waHVYeGtsYVFIWW5XLVdxcjVnNjc5X3BjbWp5TWVQbENRNFFXRGlEVTVtYUtmWFVCZEZn?oc=5",
+  "veroeffentlicht": "2026-12-24T17:34:19+00:00",
+  "bewertet_am": "2026-12-24T18:35:12+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

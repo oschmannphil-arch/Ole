@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-24T17:29:35+00:00",
- "ende": "2026-12-24T17:31:14+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 4,
- "uebersprungen": 13,
- "verarbeitet": 0,
- "offen": 4,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-24T18:29:39+00:00",
+ "ende": "2026-12-24T18:41:06+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 13,
+ "uebersprungen": 15,
+ "verarbeitet": 13,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
-   "gemini-3.5-flash-lite": 3
+   "gemini-4-hydrogen": 10,
+   "gemini-3.5-flash-lite": 5
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,18 +32,13 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 101,
-  "ohne_analyse": [
-   "open innovation"
-  ],
-  "aelteste_analyse_stunden": 136.9,
-  "analysen_veraltet": [
-   "dzyne",
-   "lis"
-  ],
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 25.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -58,19 +57,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 3,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 7,
   "kuerzel": 58
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 28
+  "eintraege": 29
  },
  "kalender": {
   "ok": true,
@@ -90,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 36,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -139,7 +138,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 4,
-   "fehler": ""
+   "fehler": "nuclear startup raises: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=nu"
   },
   {
    "name": "federal_register",
