@@ -2,7 +2,7 @@
 "tsmc":{"datum":"2026-12-11","score":96,"ticker":"TSM","start":"2026-12-14","ende":"2026-12-23","tage":6,"rendite":8.2,"markt":7.4,"mehr":0.9,"fertig":false},
 "openai":{"datum":"2026-12-11","score":91},
 "zap energy":{"datum":"2026-12-11","score":73},
-"nuscale power":{"datum":"2026-12-11","score":62,"ticker":"SMR","start":"2026-12-14","ende":"2026-12-21","tage":5,"rendite":8.3,"markt":7.5,"mehr":0.8,"fertig":false},
+"nuscale power":{"datum":"2026-12-11","score":62,"ticker":"SMR","start":"2026-12-14","ende":"2026-12-23","tage":7,"rendite":2.9,"markt":7.4,"mehr":-4.5,"fertig":false},
 "lalbaba engineering":{"datum":"2026-12-11","score":58},
 "mtar":{"datum":"2026-12-11","score":70,"ticker":"MTARTECH.NS","start":"2026-12-14","ende":"2026-12-22","tage":6,"rendite":4.2,"markt":7.5,"mehr":-3.3,"fertig":false},
 "plaid":{"datum":"2026-12-11","score":78},
@@ -105,7 +105,7 @@
 "terra quantum":{"datum":"2026-12-15","score":66},
 "d fend":{"datum":"2026-12-15","score":79},
 "qrs":{"datum":"2026-12-15","score":69},
-"safe pro":{"datum":"2026-12-15","score":62,"ticker":"SPAI","start":"2026-12-16","ende":"2026-12-21","tage":3,"rendite":3.2,"markt":6.3,"mehr":-3.1,"fertig":false},
+"safe pro":{"datum":"2026-12-15","score":62,"ticker":"SPAI","start":"2026-12-16","ende":"2026-12-23","tage":5,"rendite":8.5,"markt":6.2,"mehr":2.3,"fertig":false},
 "anduril":{"datum":"2026-12-15","score":87},
 "carnegie robotics":{"datum":"2026-12-15","score":78},
 "hypersonix":{"datum":"2026-12-15","score":66},
@@ -231,7 +231,7 @@
 "fonio":{"datum":"2026-12-21","score":60},
 "zhuoxin yize":{"datum":"2026-12-21","score":68},
 "apkudo":{"datum":"2026-12-21","score":66},
-"quantum x":{"datum":"2026-12-21","score":60},
+"quantum x":{"datum":"2026-12-21","score":60,"ticker":"QXL","start":"2026-12-22","ende":"2026-12-23","tage":1,"rendite":13.6,"markt":-0.1,"mehr":13.7,"fertig":false},
 "lymph":{"datum":"2026-12-21","score":54},
 "ability":{"datum":"2026-12-21","score":60},
 "bluglass":{"datum":"2026-12-22","score":63},
@@ -276,5 +276,7 @@
 "international battery":{"datum":"2026-12-23","score":60},
 "nano nuclear energy":{"datum":"2026-12-23","score":61},
 "atomic47":{"datum":"2026-12-23","score":51},
-"cuanto":{"datum":"2026-12-23","score":43}
+"cuanto":{"datum":"2026-12-23","score":43},
+"bionit":{"datum":"2026-12-24","score":60},
+"farmevo":{"datum":"2026-12-24","score":46}
 }

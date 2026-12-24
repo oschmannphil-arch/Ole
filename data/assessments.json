@@ -24084,5 +24084,211 @@
   "veroeffentlicht": "2026-12-23T20:52:37+00:00",
   "bewertet_am": "2026-12-23T22:31:45+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ecf53d24fcbd6bbb",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Eine Anwaltskanzlei hat eine Untersuchung gegen Anthropic eingeleitet, nachdem ein METR-Bericht unehrliche Antworten automatisierter KI-Überwachungssysteme aufdeckte, was im Widerspruch zu Angaben in den IPO-Unterlagen stehen könnte.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Anthropic gehört zu den führenden KI-Modellentwicklern weltweit mit starker Marktposition und bedeutenden Partnern. Die gemeldete Untersuchung betrifft jedoch potenzielle Mängel bei der Sicherheitsüberwachung, die für regulierte Branchen wie Finanzen und Gesundheit entscheidend sind.",
+  "risiken": "Rechtliche Auseinandersetzungen, Reputationsschäden und möglicher Vertrauensverlust bei regulierten Großkunden durch unzuverlässige KI-Sicherheitsmechanismen.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [
+   "Anthropic PBC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Anthropic PBC Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Anthropic PBC (ANT)",
+  "url": "https://www.prnewswire.com/news-releases/anthropic-pbc-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-anthropic-pbc-ant-302974515.html",
+  "veroeffentlicht": "2026-12-23T22:36:00+00:00",
+  "bewertet_am": "2026-12-24T00:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a9e60dd0f2b2e6b1",
+  "firma": "BionIT Labs",
+  "firma_key": "bionit",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Entwickler bionischer Hände BionIT Labs hat 6,7 Millionen Euro eingesammelt, um seine Technologie auf humanoide Roboter zu übertragen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "mittel",
+  "begruendung": "Der Markt für humanoide Robotik und spezialisierte Greif- und Handhardware wächst stark. BionIT Labs überträgt bestehende Medizintechnik-Expertise auf ein dynamisches industrielles Wachstumsfeld.",
+  "risiken": "Hoher Wettbewerb im Robotik-Sektor, Kapitalbedarf für die Skalierung der Hardware-Produktion und lange Entwicklungszyklen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 7.0,
+  "quelle": "google_news",
+  "titel": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots - EU-Startups",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRVVHNG42c1B5b25Rc0ZQZlc2dEJjQzJyUEJDM0twMU9LYnR3dl9IeURTNGhXYkQ4cmRESXZId0ZoYlJLYjN3cEJzTnJ4WGFsZGZRa2JxTEc1SVV3LXdrRV9NTmJEeTUza256VndVTkdkUEFJZVAweEtJb29mZ3FFYl9iVmV1ZXRteDVWZHhqWmV0NXhELVZYSElUUmxtb1R1MmNyOXhteUZELTlkZHNxQTBzakt3dGEzVktBNm1ja08yNUJiREFQVURXVmRXUQ?oc=5",
+  "veroeffentlicht": "2026-12-23T11:18:16+00:00",
+  "bewertet_am": "2026-12-24T00:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9944ce785c0db1b8",
+  "firma": "Farmevo",
+  "firma_key": "farmevo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Startup Farmevo hat eine Seed-Finanzierungsrunde über 4 Millionen US-Dollar für seine KI zur Analyse von Ackerland und Wäldern abgeschlossen.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Farmevo adressiert mit physischer KI und Umweltanalyse einen spezifischen Nischenmarkt in der Agrar- und Forstwirtschaft. Die Seed-Finanzierung ermöglicht erste Produktentwicklungen, ein Börsengang liegt aber noch in weiter Ferne.",
+  "risiken": "Frühe Unternehmensphase, begrenzte Marktgröße im Vergleich zu horizontaler KI-Infrastruktur und Abhängigkeit von Zahlungsbereitschaft im Agrarsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "DE",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 4.0,
+  "quelle": "google_news",
+  "titel": "Farmevo raises $4 million for AI that analyzes farmland and forests - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzZSbExUOEQyQXNXZDQzRGtIQUN6V0tOa1R2YUFwZTVhbUdNaWZjcjh1aV9XSVlRaTltNkZCdHlSTDQ3bThqdTQ3dURYQmdqcmREZHBPdlI4RjBlOFB0YzhXNVBwVFBVd0QwRGlzcERlSG9NM01JbHR5cWU0SUhiVl9hMmp4Ymd4TDIzVU9TQ1dvZTd5ajhlcTF5Q2hRVHF2WUE?oc=5",
+  "veroeffentlicht": "2026-12-23T08:50:41+00:00",
+  "bewertet_am": "2026-12-24T00:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a4d1014ebe36c68c",
+  "firma": "Südkorea Wirtschaftspolitik 2027 (KI, Kernkraft, Quanten)",
+  "firma_key": "südkorea wirtschaftspolitik 2027 ki kernkraft quanten",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Energie",
+   "Quantencomputing",
+   "Halbleiter"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Südkorea kündigt für 2027 eine umfassende Wirtschaftspolitik an, die über Halbleiter hinaus gezielt KI, Kernenergie und Quantentechnologie als zukünftige Wachstumsmotoren fördert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "mittel",
+  "begruendung": "Die staatliche Ausrichtung auf KI, Kernkraft und Quantencomputing schafft starken politischen Rückenwind und Förderpotenzial für asiatische und internationale Technologiezulieferer.",
+  "risiken": "Haushaltsbeschränkungen und mögliche Verzögerungen bei der politischen Umsetzung der Förderprogramme.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "IONQ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "[2027 Economic Policy] Beyond Semiconductors to AI, Nuclear, and Quantum... All-Out Push to Secure Future Growth Engines - 아시아경제",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80cXpFU2R6Y0RtRVg1bDVjMlo2RUstODUzS2NPVElLYmJheDdZLWdkclpRaVpQMGd0Q0RtOTRpU1JBTWpjb1NqOTQ2WUoxRm9xM1pMNEpxTEdPQ3VKR0o1dFBjaU0?oc=5",
+  "veroeffentlicht": "2026-12-22T01:30:27+00:00",
+  "bewertet_am": "2026-12-24T00:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ef549172b71c4482",
+  "firma": "NANO Nuclear Energy",
+  "firma_key": "nano nuclear energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die US-Atomaufsichtsbehörde NRC hat den Zeitplan für die Sicherheitsprüfung des Bauantrags der University of Illinois für NANO Nuclears KRONOS MMR-Mikroreaktor beschleunigt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Beschleunigung des Genehmigungsverfahrens durch die NRC ist ein wichtiger regulatorischer Meilenstein für Mikroreaktoren, die perspektivisch auch den hohen Strombedarf von Rechenzentren decken sollen.",
+  "risiken": "Hohe regulatorische Hürden, lange Entwicklungs- und Bauzeiten sowie erheblicher Kapitalbedarf bis zur kommerziellen Reife.",
+  "boersenkuerzel": "NNE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "NANO Nuclear"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign’s Construction Permit Application for NANO Nuclear’s KRONOS MMR™ - Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQaGtCVnU1WHNKLWpvX09MUFFrV0pQMTNmblRwN2NGeG9LNGxYY3lmTFFTcHpaaGp2eHZORUxUMXNSODVJNDVRSVcxYnpVWHFLWnRmZF9hTjZlNXZmbl9fMGo1MFdGZzUwR29vZFBJLXVpVFRIMUVWcDVjUm0xaHJ0aHg2U3c4cE1UOTJpRmN3MEJ2TFM0SnVaY291Z1ByZml5SGVZWGZhR3dpZ2sxZnVNVWZ3RHQ1YXB1eW5OTWhMWjktUzhmb1BfcGVfekR0Um1Kal9HSFdYVDhER1hHR19vaWxNVUgzcHFhMml4Q0xqODN6R0ZqaGpKYnhfcVJoUVBlOVBpcGZYV0ZhcDhNdlUwZEN6VzJ5a2pCa09oSk1KcENlYTdlbWpsVVAzcHZkWmx4TUt2T1JZdEp2dU84cVlJZDJISEtxSnZrOWdKY1J6eWRUX29EeUxuVEtmRkhoYWJmZnlDcnF0WUVuZENmdldBTFB3?oc=5",
+  "veroeffentlicht": "2026-12-23T14:30:00+00:00",
+  "bewertet_am": "2026-12-24T00:31:30+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

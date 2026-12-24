@@ -4970,15 +4970,6 @@
     "acc": "0001493152-26-045368",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
     "dokument": "form8-k.htm"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K)",
-    "acc": "0001493152-26-044154",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226044154/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
@@ -5120,24 +5111,6 @@
     "acc": "0001213900-26-108757",
     "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026108757/ea0308390-8k_ondas.htm",
     "dokument": "ea0308390-8k_ondas.htm"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: LAIRD NEIL J (CFO and Treasurer), 4.952 Aktien für 38.328 $",
-    "acc": "0001213900-26-103173",
-    "url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026103173/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml",
-    "details": {
-     "insider": "LAIRD NEIL J",
-     "rolle": "CFO and Treasurer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 4952,
-     "verkauf_usd": 38328
-    },
-    "signal": ""
    }
   ]
  },
@@ -6283,24 +6256,6 @@
     "acc": "0001628280-26-066482",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spcx-20261020.htm",
     "dokument": "spcx-20261020.htm"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Shotwell Gwynne (President and COO, Aufsichtsrat), 342.170 Aktien für 52,5 Mio. $",
-    "acc": "0001628280-26-063378",
-    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026063378/xslF345X06/wk-form4_1790280657.xml",
-    "dokument": "xslF345X06/wk-form4_1790280657.xml",
-    "details": {
-     "insider": "Shotwell Gwynne",
-     "rolle": "President and COO, Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 342170,
-     "verkauf_usd": 52546493
-    },
-    "signal": "verkauf"
    }
   ]
  },
@@ -10618,15 +10573,6 @@
     "acc": "0001140361-26-038468",
     "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
     "dokument": "ef20083016_8k.htm"
-   },
-   {
-    "datum": "2026-09-24",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, sonstiges Ereignis",
-    "acc": "0001140361-26-037577",
-    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
-    "dokument": "ef20082680_8k.htm"
    }
   ]
  },
@@ -11800,6 +11746,309 @@
     "acc": "0002165329-26-000001",
     "url": "https://www.sec.gov/Archives/edgar/data/2165329/000216532926000001/xslFormDX08/primary_doc.xml",
     "dokument": "xslFormDX08/primary_doc.xml"
+   }
+  ]
+ },
+ "nano nuclear energy": {
+  "cik": 1923891,
+  "abgerufen_am": "2026-12-24T00:30:01+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Law Tsun Yee (Aufsichtsrat), 6.396 Aktien für 63.153 $",
+    "acc": "0001493152-26-055684",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226055684/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Law Tsun Yee",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6396,
+     "verkauf_usd": 63153
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001493152-26-054842",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054842/form8-k.htm",
+    "dokument": "form8-k.htm"
+   },
+   {
+    "datum": "2026-11-30",
+    "form": "10-K",
+    "art": "bericht",
+    "titel": "Jahresbericht (10-K)",
+    "acc": "0001493152-26-054644",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226054644/form10-k.htm",
+    "dokument": "form10-k.htm"
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Yu Kenny Joe Yung (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052925",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052925/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Yu Kenny Joe Yung",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Berl Seth Jason (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052923",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052923/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Berl Seth Jason",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Law Tsun Yee (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052921",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052921/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Law Tsun Yee",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Yu Jiang (President and Chairman, Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052919",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052919/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Yu Jiang",
+     "rolle": "President and Chairman, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Walker James John (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052917",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052917/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Walker James John",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Garcha Jaisun (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052915",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052915/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Garcha Jaisun",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-11-17",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Hare Diane Elizabeth (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-052913",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226052913/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Hare Diane Elizabeth",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Yu Jiang (President and Chairman, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045805",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045805/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Yu Jiang",
+     "rolle": "President and Chairman, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Walker James John (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045804",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045804/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Walker James John",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Garcha Jaisun (Chief Financial Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045803",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045803/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Garcha Jaisun",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Law Tsun Yee (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045802",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045802/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Law Tsun Yee",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Berl Seth Jason (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045801",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045801/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Berl Seth Jason",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Yu Kenny Joe Yung (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045800",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045800/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Yu Kenny Joe Yung",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-05",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Hare Diane Elizabeth (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-045799",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045799/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Hare Diane Elizabeth",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Aktien ohne Registrierung verkauft, Mitteilung an Investoren",
+    "acc": "0001493152-26-045534",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226045534/form8-k.htm",
+    "dokument": "form8-k.htm"
    }
   ]
  }

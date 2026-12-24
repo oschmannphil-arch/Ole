@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-23T23:29:45+00:00",
- "ende": "2026-12-23T23:31:28+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 9,
+ "letzter_lauf": "2026-12-24T00:30:01+00:00",
+ "ende": "2026-12-24T00:33:54+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 35,
  "uebersprungen": 7,
- "verarbeitet": 0,
- "offen": 9,
- "neue_bewertungen": 0,
+ "verarbeitet": 35,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
-   "gemini-4-hydrogen": 22,
-   "gemini-3.5-flash-lite": 15
+   "gemini-4-hydrogen": 24,
+   "gemini-3.5-flash-lite": 17
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,14 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 96,
-  "ohne_analyse": [
-   "cohere"
-  ],
-  "aelteste_analyse_stunden": 26.0,
+  "firmen_mit_analyse_pflicht": 97,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 16.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,39 +57,39 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 4,
   "kuerzel": 56
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 25
+  "eintraege": 26
  },
  "kalender": {
   "ok": true,
   "fehler": "",
   "eintraege": 593,
-  "neu": 2
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 40
+  "gemessen": 41
  },
  "meldungen": {
   "ok": true,
-  "neu": 2
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 15,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -111,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 301,
    "fehler": ""
   },
   {

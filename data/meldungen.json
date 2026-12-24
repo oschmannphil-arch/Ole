@@ -143,6 +143,15 @@
    "firma": "Robo.ai",
    "text": "Handelsvolumen am 23.12. 39-mal so hoch wie üblich, Kurs -10,2 %",
    "url": ""
+  },
+  {
+   "id": "volumen|talawar tx|2026-12-23",
+   "zeit": "2026-12-24T00:30:01+00:00",
+   "art": "volumen",
+   "firma_key": "talawar tx",
+   "firma": "Talawar Tx",
+   "text": "Handelsvolumen am 23.12. 32-mal so hoch wie üblich, Kurs +9,4 %",
+   "url": ""
   }
  ],
  "stand": {
@@ -330,7 +339,7 @@
   "sharon": "Finanzierungsrunde",
   "xcimer energy": "Sonstiges",
   "phiworks": "Finanzierungsrunde",
-  "eigenq": "Staatsbeteiligung/-auftrag",
+  "eigenq": "IPO geplant",
   "revyl": "Finanzierungsrunde",
   "ramp": "IPO-Gerücht",
   "world mechanics": "Finanzierungsrunde",
@@ -423,7 +432,9 @@
   "international battery": "IPO geplant",
   "nano nuclear energy": "Börse",
   "atomic47": "Staatsbeteiligung/-auftrag",
-  "cuanto": "Finanzierungsrunde"
+  "cuanto": "Finanzierungsrunde",
+  "bionit": "Finanzierungsrunde",
+  "farmevo": "Finanzierungsrunde"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }
