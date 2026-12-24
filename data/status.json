@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-24T20:29:43+00:00",
- "ende": "2026-12-24T20:31:46+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 17,
- "uebersprungen": 1,
- "verarbeitet": 17,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-24T21:29:45+00:00",
+ "ende": "2026-12-24T21:31:34+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 4,
+ "uebersprungen": 3,
+ "verarbeitet": 0,
+ "offen": 4,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
@@ -32,16 +28,51 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 100,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 27.0,
+  "aelteste_analyse_stunden": 28.0,
   "analysen_veraltet": [
    "agility robotics",
+   "alphabet",
+   "amazon",
+   "amd",
+   "anduril",
+   "blue origin",
+   "ceres",
+   "clickhouse",
+   "coreweave",
+   "cyera",
+   "disa uranium",
+   "energy fuels",
+   "fireworks",
    "fiserv",
-   "iqm"
+   "hyperaccel",
+   "hypersonix",
+   "iqm",
+   "karman industries",
+   "kepler",
+   "last energy",
+   "lionsbot",
+   "mistral",
+   "mtar",
+   "nord quantique",
+   "openai",
+   "orca computing",
+   "palantir",
+   "physical intelligence",
+   "prologium",
+   "rebellions",
+   "riverlane",
+   "runlayer",
+   "sb energy",
+   "shine",
+   "tae",
+   "tylsemi",
+   "xeonova",
+   "zainar"
   ],
   "grenze_stunden": 26
  },
@@ -66,8 +97,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 58
  },
  "termine": {
@@ -117,7 +148,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 233,
+   "anzahl": 230,
    "fehler": ""
   },
   {
