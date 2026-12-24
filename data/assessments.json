@@ -25566,5 +25566,45 @@
   "veroeffentlicht": "2026-12-24T13:30:00+00:00",
   "bewertet_am": "2026-12-24T20:31:04+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8ea86bfc1c258a66",
+  "firma": "Lumina",
+  "firma_key": "lumina",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die KI-Content-Plattform Lumina plant einen Börsengang über einen SPAC-Deal im Umfang von 500 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 42,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "niedrig",
+  "begruendung": "Ein angekündigter SPAC-Deal über 500 Millionen US-Dollar deutet auf einen zeitnahen Börsengang hin. Da es sich um eine KI-Content-Plattform handelt, profitiert das Unternehmen zwar vom KI-Trend, steht aber in einem stark umkämpften Anwendungsmarkt ohne erkennbaren tiefen Infrastruktur-Burggraben.",
+  "risiken": "Hoher Wettbewerb im Bereich KI-Content-Plattformen durch große Modellanbieter sowie generelle Ausführungs- und Verwässerungsrisiken bei SPAC-Transaktionen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AI",
+   "BBAI",
+   "SOUN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.5,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "AI Content Platform Lumina To Go Public In $500M SPAC Deal - Law360",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWFsXzdLZTI1ZUdoVVkyNnlsY2hSdVo3T0tPdGV4SUU0TlduUW5ESi15MHJWZTR5alduOVkweFNrOTRqaGVnaUt4M0Q0NVZNclJJOFZZdk4zUEpUSUlYajhVcDlBX19vbDBUeGRUMDJYM3QzU2xGVXhseFR6NE5IZWRIRVBTaVpnM3JIa2drN0piYS1fTG9PSVg0b1lPd9IBVkFVX3lxTE1tWHM4b05vNmQ4Qlp2QXZhLXhjSWlZaXBxVkdGUHEyVzFZeXR6RzNBalhDMXFnWHhIbTBIRkpGZXdWUy1TWEtNUkNmM1ZaT2ZsOTVFb0tR?oc=5",
+  "veroeffentlicht": "2026-12-24T02:20:13+00:00",
+  "bewertet_am": "2026-12-24T22:11:10+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
