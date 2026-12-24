@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-24T14:29:43+00:00",
- "ende": "2026-12-24T14:31:10+00:00",
+ "letzter_lauf": "2026-12-24T15:29:40+00:00",
+ "ende": "2026-12-24T15:31:14+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 22,
- "uebersprungen": 15,
- "verarbeitet": 22,
- "offen": 0,
- "neue_bewertungen": 2,
+ "neue_meldungen": 7,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 133.9,
+  "aelteste_analyse_stunden": 134.9,
   "analysen_veraltet": [
    "dzyne"
   ],
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "kuerzel": 57
  },
  "termine": {
@@ -73,7 +73,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 604,
-  "neu": 0
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 236,
+   "anzahl": 229,
    "fehler": ""
   },
   {
@@ -123,7 +123,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 40,
    "fehler": ""
   },
   {
@@ -149,6 +149,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
