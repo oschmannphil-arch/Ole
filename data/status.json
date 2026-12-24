@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-24T16:29:47+00:00",
- "ende": "2026-12-24T16:31:46+00:00",
+ "letzter_lauf": "2026-12-24T16:45:22+00:00",
+ "ende": "2026-12-24T16:46:55+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 14,
- "uebersprungen": 19,
- "verarbeitet": 14,
+ "neue_meldungen": 2,
+ "uebersprungen": 3,
+ "verarbeitet": 2,
  "offen": 0,
- "neue_bewertungen": 6,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-4-hydrogen: überlastet"
@@ -18,8 +18,8 @@
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
-   "gemini-3.5-flash-lite": 2
+   "gemini-4-hydrogen": 7,
+   "gemini-3.5-flash-lite": 3
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,7 +39,7 @@
   "ohne_analyse": [
    "open innovation"
   ],
-  "aelteste_analyse_stunden": 135.9,
+  "aelteste_analyse_stunden": 136.2,
   "analysen_veraltet": [
    "dzyne",
    "lis"
@@ -62,14 +62,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 17,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
-  "kuerzel": 57
+  "fehler": "",
+  "abgerufen": 25,
+  "kuerzel": 58
  },
  "termine": {
   "ok": true,
@@ -79,8 +79,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 604,
-  "neu": 0
+  "eintraege": 606,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,
@@ -156,12 +156,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 1,
-   "fehler": ""
   }
  ]
 }
