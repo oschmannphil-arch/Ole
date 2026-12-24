@@ -1,21 +1,21 @@
 {
- "letzter_lauf": "2026-12-24T03:29:43+00:00",
- "ende": "2026-12-24T03:31:03+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
- "uebersprungen": 6,
- "verarbeitet": 0,
- "offen": 8,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-24T04:29:40+00:00",
+ "ende": "2026-12-24T04:31:07+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 39,
+ "uebersprungen": 1,
+ "verarbeitet": 39,
+ "offen": 0,
+ "neue_bewertungen": 7,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-23",
   "anfragen": {
    "gemini-4-hydrogen": 25,
-   "gemini-3.5-flash-lite": 18
+   "gemini-3.5-flash-lite": 19
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -30,12 +30,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 97,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "firmen_mit_analyse_pflicht": 98,
+  "ohne_analyse": [
+   "pickle"
+  ],
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,14 +57,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 2,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 56
+  "abgerufen": 5,
+  "kuerzel": 57
  },
  "termine": {
   "ok": true,
@@ -72,16 +74,16 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 593,
-  "neu": 0
+  "eintraege": 594,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 41
+  "gemessen": 42
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 2
  },
  "mail": {
   "ok": true,
@@ -93,7 +95,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 20,
+   "anzahl": 18,
    "fehler": ""
   },
   {
@@ -111,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 271,
+   "anzahl": 265,
    "fehler": ""
   },
   {
@@ -123,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 33,
+   "anzahl": 32,
    "fehler": ""
   },
   {

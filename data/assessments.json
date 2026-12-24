@@ -24290,5 +24290,299 @@
   "veroeffentlicht": "2026-12-23T14:30:00+00:00",
   "bewertet_am": "2026-12-24T00:31:30+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b50f18895d6b772f",
+  "firma": "US-Energienetz-Schutzverordnung",
+  "firma_key": "us energienetz schutzverordnung",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Energieministerium setzt die Executive Order von Präsident Trump um, um das US-Stromnetz vor ausländischen Bedrohungen und Risiken in der Lieferkette zu schützen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 10
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die staatliche Regulierung stärkt massiv die heimische Infrastruktur und schützt kritische Rechenzentren und Stromnetze vor Sabotage und ausländischen Risiken.",
+  "risiken": "Bürokratische Hürden und höhere Kosten für den Ausbau der Netzinfrastruktur.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "SO",
+   "DUK"
+  ],
+  "aliase": [
+   "DOE Grid Security Executive Order"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "behoerden_news",
+  "titel": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
+  "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
+  "veroeffentlicht": "2026-12-23T20:40:17+00:00",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "09edcf51fb741026",
+  "firma": "Oswal Cables",
+  "firma_key": "oswal cables",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Oswal Cables plant den Start eines Börsengangs im Volumen von rund 435 Crore Rupien mit einer Preisspanne von 100 bis 106 Rupien.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 95,
+  "sicherheit": "hoch",
+  "begruendung": "Das Datum und die Preisspanne für den IPO sind konkret festgelegt, was auf eine sehr hohe Eintrittswahrscheinlichkeit in den nächsten Tagen hindeutet.",
+  "risiken": "Abhängigkeit von den Rohstoffpreisen (Kupfer, Aluminium) und der lokalen indischen Nachfrage nach Kabeln.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "POLYCAB",
+   "KEI"
+  ],
+  "aliase": [
+   "Oswal Cables Limited"
+  ],
+  "ipo_zeitraum": "Dezember 2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 50.0,
+  "quelle": "google_news",
+  "titel": "Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106 - Business Standard",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOb3VsN2IyNlBrV2hRNlB0RUtlM1dQaFBsMnRicDBUT2x5UVREajBpZ3BaS3o5Rm9sRjFUSWdZZkM1RVA3ZGNab1A2MlZwSFA2d0IwakZiMVV3dVZoU1B6ay04QjRFS2NDVUFOSW5xdUJuVUVldU9DY2thcFh0RUtMdE1wZWlsY2d1Y0IyQXE0ZXVMaVFqOVQ3WndqUktKdEJLbHl6QndsaGY0aW96RzUwMXJSVXJfMy11M05FNG9TZTRsdWdRbFlkVXJpeFZkQdIB0wFBVV95cUxPRVV0QzN4NGdISWo1b3Q0ckFsanc3Rlp1eEdOVnZIeUktWHhtWkFnenIwaWxYMHJRbml1Vi1EdmJWVks1VjNEUmZYbnhDMWpwYUxxUENiRkdyUVpBZlZ4SGZBWTVhZG1CTmpxcFRZa0lXOHYxQ0ZzY1ZSYjB2NUZGeXJsZjQ5Nm82b1NiMGxMYnA0WmF1VUZBV2poZkt4TFQ2UWcyTGhTZC1wWFYxbDdTR3M0N2hLdFFSa0RuLUMzbUxxYnlqMmoxNTJaaDRqRDlFMVlj?oc=5",
+  "veroeffentlicht": "2026-12-22T15:03:41+00:00",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9214958670cba74b",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Pickle hat in einer neuen Finanzierungsrunde 73 Millionen US-Dollar eingesammelt, um persönliche KI-Agenten zu entwickeln, die Aufgaben eigenständig online erledigen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde ist erfolgreich abgeschlossen worden. Der Markt für KI-Agenten verzeichnet extrem hohen Rückenwind.",
+  "risiken": "Sehr starker Wettbewerb durch große Tech-Konzerne, die ähnliche Agenten integrieren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "CRM"
+  ],
+  "aliase": [
+   "Pickle AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "Pickle Raises $73 Million For Personal AI Agent That Completes Tasks Online - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSnJlMUhYSW5kVFdUUWJBZUQ5aGFHemFMd2lBaGNVVUZvZGpKY0p0aE1mZnFiRGw4YnhvNWxZTXVVMDd3bXluajlpYWZLTURwS2NWeGR3dklrQm95WGhDVC1DajhpR01KV2Vjb25YNHBLM1pqQkpkXy14NElzRHA0b3FJZFRkdXRxUVlzekJoT2phb3A0NG5qNXJB?oc=5",
+  "veroeffentlicht": "2026-12-23T15:45:02+00:00",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "85100c4496ef1aef",
+  "firma": "Quantum Systems",
+  "firma_key": "quantum systems",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "Raumfahrt"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Drohnenhersteller Quantum Systems hat im Rahmen einer Series-D-Erweiterungsrunde eine Bewertung von 11 Milliarden US-Dollar erreicht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde ist abgeschlossen und die Bewertung von 11 Milliarden USD ist offiziell bestätigt. Hohe Relevanz durch Verteidigungs- und Sicherheitsanwendungen.",
+  "risiken": "Abhängigkeit von staatlichen Verteidigungsetats und geopolitischen Entscheidungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS"
+  ],
+  "aliase": [
+   "Quantum-Systems"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 11.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Drone maker Quantum Systems hits $11 billion valuation in Series D extension - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeVI4M2ZXeU9MYjRvY2doT01ZVmkyVXdOaWlsUkIwaXlEc3pwRW12MHI5NlJpVk1MWXlBOXFjazFqQUJ6TTF6M3UxanRfNWYyWWhZR19wOWxiZi1haGFVajU5ekp6aHlSVzhtdFN4V054NW16R3JqNHdERlF0TGdJUFlOYTBHeTkzOF9ZbmlvdW81eHNnckxyOEVzSHhOUEtKYVhRaEd6My1Tdw?oc=5",
+  "veroeffentlicht": "2026-12-22T11:38:56+00:00",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d0556c1c7cd7e319",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die Aktionäre von SVAQ haben dem Zusammenschluss mit dem Quanten-Cybersicherheitsunternehmen EigenQ zugestimmt, wodurch der Börsengang vollzogen wird.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Zustimmung der Aktionäre zu der SPAC-Fusion liegt vor, womit der Gang an die Börse offiziell besiegelt ist.",
+  "risiken": "Marktakzeptanz von post-quanten-kryptografischen Lösungen verläuft möglicherweise langsamer als erhofft.",
+  "boersenkuerzel": "SVAQ",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [
+   "Eigen Quantum"
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SVAQ shareholders approve merger with quantum cybersecurity firm EigenQ - StreetInsider",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTVRTS1dHSlBOdU5BRVU3aXhXbGp3RlByYmhoblZYZ2xhUjI2RUp5UEVOZ1MtTHBSVVZOaFVickdabS1iZ3hMbUZDRFV5TW5fMm5aT0dNaHR2cl9fbFhKdGRqVUZfSUhfYTJucm5VZjFKMHN4TnVJU3dqbEEwdjZEWFFpZnJxNlV4eXNDWURoZEhqVjBGUnRpNjJRbkxDR3hQUjUycUdtWVRKVTdCWmN5clN2QkpNZ3hDbW5SMkRsTkRFM3RWYUdPVHFn?oc=5",
+  "veroeffentlicht": "2026-12-23T22:51:20+00:00",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "88e7404372248f11",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Kurs- und Marktanalyse zu Alphabet im Rahmen der fortlaufenden Beobachtung grosser Technologiefirmen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 6
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist ein etablierter Weltkonzern mit herausragender Marktposition im Bereich KI und Suche.",
+  "risiken": "Regulatorischer Druck, Kartellverfahren und intensiver Wettbewerb im KI-Segment.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "AMZN",
+   "META"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": 2000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Prediction: These Will Be Amazon's and Alphabet's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy) - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSlFrUVNuelZYRWRvM1I4TUhfbEpuX3pjMk4tU0duQ2R4TGZjYnF4Qktpbzc3cnMySjI1MVphbWxuSzc2WktLdTY4cVl0dUljRl9raFNNMGU0Y3RBTkJFVjF6dFRIa0J4ZElPOVZJVnRYZWFSSmFkbGpQOUZrVFA5ZnlLOHkyWVFacGhTaW5ERUJFVUpTTUdqZGstVDdhbGVpNVZ4dTJyRGZDU0RQYXpEd0pJUXN5RTBHQWo5ektR?oc=5",
+  "veroeffentlicht": "2026-12-24",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "16f94cddbe078ce2",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichterstattung über Palantir Technologies, prominente Short-Wetten und die starke Marktposition im Bereich KI-Anwendungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist fester Bestandteil der beobachteten Kernfirmen und liefert essenzielle Software für Regierungs- und Unternehmenskunden.",
+  "risiken": "Sehr hohe Bewertung und Anfälligkeit für Kurskorrekturen bei verfehlten Wachstumserwartungen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "PATH"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "bereits erfolgt",
+  "bewertung_mrd_usd": 150.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Palantir Stock Forecast: Michael Burry Bets Against PLTR Again Near $208 - Coinpaper",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkNnSk5sU3BYYV81YW5jNllvR3Q2OENNWWVEQkVkUkFHN0I4Y2NxaWQxbHk5aUVlcnIyaDZtTU82ZFBWOF9MY3lkX2RwbW9wMGFjSFU5WXdzbEJHdnFqZnVTdXY0TVNSc3A5ZXdPR21xaUZDU3dIZmE0SXJjakYwWnlUVUhZV3lMaHBWb2ZBZUJrOHNyN29LSWxxSWlvTm8?oc=5",
+  "veroeffentlicht": "2026-12-24",
+  "bewertet_am": "2026-12-24T04:30:58+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

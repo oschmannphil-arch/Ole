@@ -152,6 +152,24 @@
    "firma": "Talawar Tx",
    "text": "Handelsvolumen am 23.12. 32-mal so hoch wie üblich, Kurs +9,4 %",
    "url": ""
+  },
+  {
+   "id": "boerse|eigenq",
+   "zeit": "2026-12-24T04:29:40+00:00",
+   "art": "boerse",
+   "firma_key": "eigenq",
+   "firma": "EigenQ",
+   "text": "wird jetzt als börsennotiert geführt (SVAQ)",
+   "url": ""
+  },
+  {
+   "id": "volumen|eigenq|2026-12-22",
+   "zeit": "2026-12-24T04:29:40+00:00",
+   "art": "volumen",
+   "firma_key": "eigenq",
+   "firma": "EigenQ",
+   "text": "Handelsvolumen am 22.12. 7-mal so hoch wie üblich, Kurs +2,7 %",
+   "url": ""
   }
  ],
  "stand": {
@@ -339,7 +357,7 @@
   "sharon": "Finanzierungsrunde",
   "xcimer energy": "Sonstiges",
   "phiworks": "Finanzierungsrunde",
-  "eigenq": "IPO geplant",
+  "eigenq": "Börse",
   "revyl": "Finanzierungsrunde",
   "ramp": "IPO-Gerücht",
   "world mechanics": "Finanzierungsrunde",
@@ -434,7 +452,8 @@
   "atomic47": "Staatsbeteiligung/-auftrag",
   "cuanto": "Finanzierungsrunde",
   "bionit": "Finanzierungsrunde",
-  "farmevo": "Finanzierungsrunde"
+  "farmevo": "Finanzierungsrunde",
+  "oswal cables": "IPO geplant"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }

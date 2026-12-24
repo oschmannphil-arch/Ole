@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-24T03:29:43+00:00",
+ "aktualisiert": "2026-12-24T04:29:40+00:00",
  "eintraege": [
   {
    "datum": "2026-12-30",
@@ -18,6 +18,16 @@
    "quelle": "Meldungen",
    "firma_key": "dabeeo",
    "firma": "Dabeeo",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2026-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: Dezember 2026 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "oswal cables",
+   "firma": "Oswal Cables",
    "url": "",
    "geschaetzt": true
   },
@@ -80,16 +90,6 @@
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
    "dokument": "2026-25733",
    "geschaetzt": false
-  },
-  {
-   "datum": "2027-03-31",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: Q1 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
-   "firma_key": "eigenq",
-   "firma": "EigenQ",
-   "url": "",
-   "geschaetzt": true
   },
   {
    "datum": "2027-03-31",
