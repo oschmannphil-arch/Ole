@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-24T18:29:39+00:00",
- "ende": "2026-12-24T18:41:06+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 13,
- "uebersprungen": 15,
- "verarbeitet": 13,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-24T19:29:33+00:00",
+ "ende": "2026-12-24T19:31:10+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 9,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 9,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 5,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 101,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 26.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 3,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "kuerzel": 58
  },
  "termine": {
@@ -89,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 36,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 225,
+   "anzahl": 231,
    "fehler": ""
   },
   {
@@ -137,8 +133,8 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 4,
-   "fehler": "nuclear startup raises: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=nu"
+   "anzahl": 3,
+   "fehler": ""
   },
   {
    "name": "federal_register",
