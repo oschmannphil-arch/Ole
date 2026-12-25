@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-25T20:29:37+00:00",
- "ende": "2026-12-25T20:33:40+00:00",
+ "letzter_lauf": "2026-12-25T21:29:46+00:00",
+ "ende": "2026-12-25T21:31:29+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 20,
+ "neue_meldungen": 17,
  "uebersprungen": 1,
- "verarbeitet": 20,
- "offen": 0,
- "neue_bewertungen": 3,
+ "verarbeitet": 0,
+ "offen": 17,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "17 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
@@ -36,7 +36,7 @@
    "pure lithium",
    "sakana"
   ],
-  "aelteste_analyse_stunden": 17.0,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 58
  },
  "termine": {
@@ -73,8 +73,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 613,
-  "neu": 0
+  "eintraege": 614,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -112,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 194,
+   "anzahl": 204,
    "fehler": ""
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 2,
+   "anzahl": 3,
    "fehler": ""
   },
   {
