@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-25T12:29:35+00:00",
- "ende": "2026-12-25T12:33:22+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 8,
- "uebersprungen": 1,
- "verarbeitet": 8,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-25T13:29:42+00:00",
+ "ende": "2026-12-25T13:31:09+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 10,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 3,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 100,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.9,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -62,8 +58,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 57
  },
  "termine": {
@@ -75,7 +71,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 611,
-  "neu": 3
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -89,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 1,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 208,
+   "anzahl": 212,
    "fehler": ""
   },
   {
@@ -137,7 +133,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 2,
    "fehler": ""
   },
   {
@@ -151,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
