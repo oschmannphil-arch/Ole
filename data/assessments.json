@@ -24944,7 +24944,7 @@
   "item_id": "f8a102d6d27e3a13",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI"
   ],
@@ -24959,11 +24959,11 @@
    "staat": 7
   },
   "score": 88,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "mittel",
   "begruendung": "Anthropic zählt zu den weltweit führenden Entwicklern von KI-Basismodellen (Claude) und profitiert massiv vom globalen KI-Boom. Ein Börsengang bei einer Bewertung von 965 Milliarden US-Dollar wäre eines der größten Tech-IPOs der Geschichte, wobei die Meldung bislang nur auf einer kurzen Schlagzeile basiert.",
   "risiken": "Die extrem hohe Bewertung von 965 Milliarden US-Dollar erfordert ein enormes zukünftiges Umsatzwachstum. Zudem besteht intensiver Wettbewerb durch OpenAI, Google und Meta sowie hoher Kapitalbedarf für Rechenleistung.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "GOOGL",
    "MSFT",
@@ -24979,11 +24979,7 @@
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWhlN1pRcFFXZmR0Qm0xNEJSaVpCVWIyLXZQR2pBdDVJUG5WWTVJVEFDS1djeW1KbEEzMjVDMlp1VTNqTlZxVktRVFdrX0VYX2hWUVNBZmJ0TFU5ZkNZbFJLSERfMFJRTTZxcEhiRUJBRmVrbjRqanFFcXJ3OU1hVnJfT2N5eTM4Z2gw?oc=5",
   "veroeffentlicht": "2026-12-24T11:13:01+00:00",
   "bewertet_am": "2026-12-24T14:31:00+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "45b0fdddd0d39325",
@@ -25897,6 +25893,46 @@
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlY5UkhqX2o5YTRPd09nNy1aS0QtbEdMS2cybU9VOW9lYlVydGFuSTU5Q0xiTHJSc1M5VDA2RHFUUU1IMGcwNkJJRG1NWXRrYlVwVGZZcmRDTjVpbGJkTUg3VWVNM0pGU09xRG9pdXZjMUlOSlVJSllDbWhjTndVSFhSdmgxYW5qOUhLWkJ1WUVUOVBvNWU3WGx5Z0YwVWNLbHhr?oc=5",
   "veroeffentlicht": "2026-12-24T12:28:49+00:00",
   "bewertet_am": "2026-12-25T02:46:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e32cae2d22bbc0c7",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies hat von der US-Atomaufsichtsbehörde NRC eine Ausnahmegenehmigung für eine vorzeitige Antragstellung erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "LIS Technologies entwickelt Laser-Isotopentrennverfahren für die Urananreicherung, was angesichts des steigenden Strombedarfs durch Rechenzentren und Kernkraft-Renaissance ein wichtiger Engpassmarkt ist. Die NRC-Ausnahmegenehmigung ist ein bedeutender regulatorischer Meilenstein auf dem Weg zur Kommerzialisierung. Da die Meldung jedoch nur aus einer kurzen Schlagzeile besteht, bleiben finanzielle Details und der genaue Zeitplan unklar.",
+  "risiken": "Strenge und langwierige nukleare Genehmigungsverfahren sowie hohe Kapitalkosten für den Bau kommerzieller Anreicherungsanlagen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "OKLO",
+   "SMR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Wins NRC Exemption for Early Filing - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHFSWXQ5WEFHVDBqLTJGWk9NajdfN0VoOVdTMjhOaE41aDFqQnBYVGZNNDl2dHFCUjQ5X3N5eTBCM1p0blZXWU5GTkJYUWFOOG9WVTdkS00zcXRibTJOU2NkbWpFZTV4cGFVbjFVZmgxWFJDM3V4Q2F1MWtMd0NlZ2tYa2psWk1yNG4wcmJNQVhWSl94WVU2Nk9CVkhiYjhxUkFJZlZIb3U3YjFXZTFiakE4dHNSUDJSQjg2Uw?oc=5",
+  "veroeffentlicht": "2026-12-24T14:00:00+00:00",
+  "bewertet_am": "2026-12-25T04:31:02+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]

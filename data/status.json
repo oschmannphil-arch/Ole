@@ -1,86 +1,48 @@
 {
- "letzter_lauf": "2026-12-25T03:29:40+00:00",
- "ende": "2026-12-25T03:40:14+00:00",
+ "letzter_lauf": "2026-12-25T04:29:51+00:00",
+ "ende": "2026-12-25T04:32:58+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 5,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 5,
- "neue_bewertungen": 0,
+ "neue_meldungen": 7,
+ "uebersprungen": 1,
+ "verarbeitet": 7,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 20,
-   "gemini-3.5-flash-lite": 13
+   "gemini-4-hydrogen": 22,
+   "gemini-3.5-flash-lite": 16
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 33.0,
+  "aelteste_analyse_stunden": 28.0,
   "analysen_veraltet": [
    "all purpose",
-   "anthropic",
-   "blue origin",
-   "ceres",
-   "clickhouse",
-   "cohere",
-   "constellation energy",
-   "coreweave",
    "deep fission",
-   "disa uranium",
-   "energy fuels",
-   "fireworks",
    "hyperlight",
-   "hypersonix",
-   "instinct",
-   "karman industries",
-   "kepler",
-   "last energy",
-   "lionsbot",
-   "lone star semiconductor",
-   "mtar",
-   "nano nuclear energy",
-   "nord quantique",
-   "oklo",
-   "openrouter",
-   "orca computing",
-   "physical intelligence",
-   "prologium",
-   "rebellions",
-   "riverlane",
-   "runlayer",
-   "sb energy",
-   "shine",
-   "tae",
-   "tylsemi",
-   "vistra",
-   "whitefiber",
-   "x energy",
-   "xeonova",
-   "zainar"
+   "lone star semiconductor"
   ],
   "grenze_stunden": 26
  },
@@ -100,13 +62,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 57
  },
  "termine": {
@@ -132,8 +94,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 12,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analysen": 36,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -156,7 +118,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 227,
+   "anzahl": 228,
    "fehler": ""
   },
   {
