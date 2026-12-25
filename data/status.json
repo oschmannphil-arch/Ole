@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-25T05:29:42+00:00",
- "ende": "2026-12-25T05:31:06+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 6,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 6,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-25T06:29:43+00:00",
+ "ende": "2026-12-25T06:32:12+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 14,
+ "uebersprungen": 2,
+ "verarbeitet": 14,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 22,
-   "gemini-3.5-flash-lite": 16
+   "gemini-4-hydrogen": 23,
+   "gemini-3.5-flash-lite": 19
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,18 +32,13 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 99,
+  "firmen_mit_analyse_pflicht": 100,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 29.0,
-  "analysen_veraltet": [
-   "all purpose",
-   "deep fission",
-   "hyperlight",
-   "lone star semiconductor"
-  ],
+  "aelteste_analyse_stunden": 11.9,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -58,25 +57,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 7,
   "kuerzel": 57
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 29
+  "eintraege": 30
  },
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 608,
-  "neu": 0
+  "eintraege": 609,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -84,13 +83,13 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 19,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -114,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 231,
+   "anzahl": 233,
    "fehler": ""
   },
   {
