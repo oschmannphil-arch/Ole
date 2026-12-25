@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-25T02:43:50+00:00",
- "ende": "2026-12-25T02:47:57+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 19,
- "uebersprungen": 1,
- "verarbeitet": 19,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-25T03:29:40+00:00",
+ "ende": "2026-12-25T03:40:14+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 5,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 19,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 20,
+   "gemini-3.5-flash-lite": 13
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,19 +34,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 33.2,
+  "aelteste_analyse_stunden": 33.0,
   "analysen_veraltet": [
-   "agility robotics",
    "all purpose",
-   "alphabet",
-   "amazon",
-   "amd",
-   "anduril",
    "anthropic",
    "blue origin",
    "ceres",
@@ -54,31 +49,24 @@
    "cohere",
    "constellation energy",
    "coreweave",
-   "cyera",
    "deep fission",
    "disa uranium",
    "energy fuels",
    "fireworks",
-   "fiserv",
-   "hyperaccel",
    "hyperlight",
    "hypersonix",
    "instinct",
-   "iqm",
    "karman industries",
    "kepler",
    "last energy",
    "lionsbot",
    "lone star semiconductor",
-   "mistral",
    "mtar",
    "nano nuclear energy",
    "nord quantique",
    "oklo",
-   "openai",
    "openrouter",
    "orca computing",
-   "palantir",
    "physical intelligence",
    "prologium",
    "rebellions",
@@ -144,7 +132,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 12,
  "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
@@ -168,7 +156,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 245,
+   "anzahl": 227,
    "fehler": ""
   },
   {
