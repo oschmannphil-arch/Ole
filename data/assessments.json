@@ -26890,5 +26890,125 @@
   "veroeffentlicht": "2026-12-24T12:07:43+00:00",
   "bewertet_am": "2026-12-25T18:31:00+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "019aba33a07ddc49",
+  "firma": "Sakana AI",
+  "firma_key": "sakana",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Japan unterstützt das KI-Startup Sakana AI mit 22 Milliarden Yen für die Entwicklung sich selbst verbessernder KI-Systeme.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Sakana AI erhält massive staatliche Unterstützung aus Japan, was die strategische Bedeutung des Unternehmens für die nationale KI-Infrastruktur unterstreicht. Das Team gilt als hochkarätig und der Fokus auf sich selbst verbessernde KI adressiert einen stark wachsenden Zukunftsmarkt.",
+  "risiken": "Der Wettbewerb durch US-amerikanische und chinesische KI-Giganten ist extrem hoch. Zudem bleibt die kommerzielle Skalierbarkeit neuer KI-Architekturen abzuwarten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Japan Backs Sakana AI With ¥22 Billion To Build AI That Improves Itself - Howl.link",
+  "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKVU9vY3BydVhmMGVzYlpCNHJSTlZlV1pXUjFEcllFcFlXZ05hTXU4UUJWdFV2eXdqWHlR?oc=5",
+  "veroeffentlicht": "2026-12-25T18:25:08+00:00",
+  "bewertet_am": "2026-12-25T20:33:25+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fe0ff3f23826f035",
+  "firma": "Pure Lithium",
+  "firma_key": "pure lithium",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das US-Handelsministerium strebt eine 51-prozentige Beteiligung an Pure Lithium an, was für Kontroversen sorgt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine angestrebte Mehrheitsbeteiligung durch das US-Handelsministerium zeigt das hohe strategische Interesse der USA an heimischen Lithium- und Batterielieferketten. Sollte der Einstieg erfolgen, hätte das Unternehmen starken politischen Rückenwind.",
+  "risiken": "Die politische Kontroverse um eine staatliche Mehrheitsbeteiligung könnte das Vorhaben verzögern oder stoppen. Zudem sind Details zur aktuellen Finanzierung und technologischen Reife aus der Meldung nicht ersichtlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ALB",
+   "SQM",
+   "LAC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pure Lithium — US Commerce Department’s 51% Stake Push Sparks Controversy - The Korea Daily",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3pvczVadDlQY1E4RXhlWVpRMHhwN09hMVg5ZU4zV1JVM1Fkb28xYml3TlVZVklzdVJpclN1S0FWWl9SRzRYaXJiWEtkSW42T0FaeVY5Yzg5X1ptWHVHQTZiYlUwd01SOXVhaVJkbWVCcVY2em5sc3RPbXZ1NXp4NHl6WQ?oc=5",
+  "veroeffentlicht": "2026-12-23T22:14:49+00:00",
+  "bewertet_am": "2026-12-25T20:33:25+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1582a81c4120d7aa",
+  "firma": "Polar Semiconductor",
+  "firma_key": "polar semiconductor",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Polar Semiconductor hat einen DMEA-R2A-Vertrag für die US-amerikanische Halbleiterfertigung im Verteidigungsbereich erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Der Auftrag durch das US-Verteidigungsministerium (DMEA) stärkt die Position von Polar Semiconductor als wichtiger heimischer Auftragsfertiger für sicherheitskritische Chips. Die US-Regierung treibt den Ausbau der inländischen Halbleiterproduktion massiv voran.",
+  "risiken": "Die Abhängigkeit von staatlichen Verteidigungsaufträgen und möglichen Budgetänderungen ist hoch. Zudem herrscht in der Halbleiterfertigung ein intensiver Kapital- und Wettbewerbsdruck.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GFS",
+   "INTC",
+   "TXN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Polar Semiconductor Awarded DMEA R2A Contract for U.S. Defense Semiconductor Manufacturing - EEHerald",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWXFPc1NTdHNpVGJKSjdxc2UxOTlRcjBnVVRoWU5aV25faUg1al9SeGtqbE1HWFh1UUZ1dVZ6YVhqLW16TWloUGZscmhMOHlkQ3A2TlA4MEx1N21tb1c0RUFrN211c0ZiaUdudWJKc2JoLWdKZVlEV0VNTlpQbldidjJQWFplQ3BLalBuMmUwc1ZodHp4Yzh2c3BSUy1fdHJLcmU4Uw?oc=5",
+  "veroeffentlicht": "2026-12-25T10:39:11+00:00",
+  "bewertet_am": "2026-12-25T20:33:25+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

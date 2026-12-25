@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-25T19:29:36+00:00",
- "ende": "2026-12-25T19:31:09+00:00",
+ "letzter_lauf": "2026-12-25T20:29:37+00:00",
+ "ende": "2026-12-25T20:33:40+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 9,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 9,
- "neue_bewertungen": 0,
+ "neue_meldungen": 20,
+ "uebersprungen": 1,
+ "verarbeitet": 20,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
+   "gemini-4-hydrogen": 11,
    "gemini-3.5-flash-lite": 4
   },
   "limits": {
@@ -28,12 +28,15 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 100,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 16.0,
+  "firmen_mit_analyse_pflicht": 102,
+  "ohne_analyse": [
+   "pure lithium",
+   "sakana"
+  ],
+  "aelteste_analyse_stunden": 17.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -109,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 196,
+   "anzahl": 194,
    "fehler": ""
   },
   {
