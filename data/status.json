@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-25T01:29:35+00:00",
- "ende": "2026-12-25T01:32:18+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 19,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 19,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-25T02:29:38+00:00",
+ "ende": "2026-12-25T02:32:05+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 24,
+ "uebersprungen": 0,
+ "verarbeitet": 24,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 17,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,12 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 32.0,
+  "aelteste_analyse_stunden": 33.0,
   "analysen_veraltet": [
    "agility robotics",
    "alphabet",
@@ -98,13 +98,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 7,
   "kuerzel": 57
  },
  "termine": {
@@ -154,7 +154,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 222,
+   "anzahl": 227,
    "fehler": ""
   },
   {

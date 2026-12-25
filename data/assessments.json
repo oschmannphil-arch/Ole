@@ -25689,5 +25689,90 @@
   "veroeffentlicht": "2026-12-24T20:07:00+00:00",
   "bewertet_am": "2026-12-25T00:33:27+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2a22b6e413754797",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Alphabet-Aktie erholt sich von einem 52-Wochen-Tief, während Berichte über massive Investitionen in KI und den Stopp von Aktienrückkäufen die Diskussion bestimmen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 4
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist einer der unbestrittenen Marktführer im Bereich Künstliche Intelligenz und Cloud-Computing. Die enormen Kapitalaufwendungen für KI-Infrastruktur belasten kurzfristig die Bilanzen, stärken aber langfristig den technologischen Burggraben.",
+  "risiken": "Hohe Investitionskosten ohne sofortige monetäre Rendite und intensiver Wettbewerb durch OpenAI und Microsoft.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Alphabet Inc.",
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today - Barron's",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Ec3BzWkl3TVNRN1gtbkI0c2FMbnFyVHpRS2Etemh2MlVTMFY2THZWWU0ySy0wa1dvbV8zcnBfU0pSeDZ6cW9qeXBXQ3MyaHlTeVl6S0FiVlJseTQ4X3VIc2g0ajVELTdWTGpVOV9wU2xVYUpaTWJoVw?oc=5",
+  "veroeffentlicht": "2026-12-25",
+  "bewertet_am": "2026-12-25T02:31:14+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "90e7d4c523b8d122",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Palantir verzeichnet trotz kontroverser öffentlicher Debatten um den Mitgründer starke Aktienkursgewinne und treibt internationale Geschäfte wie in Polen voran.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir profitiert massiv von Regierungs- und Verteidigungsaufträgen weltweit sowie der starken Adaption seiner AIP-Plattform im kommerziellen Sektor.",
+  "risiken": "Hohe Abhängigkeit von staatlichen Budgets und politische Kontroversen um die Führung.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "ORCL"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "US rights group urges probe into Palantir over co-founder’s Islamophobic remarks - Anadolu Ajansı",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVDdwdVh4T3puTHlJTEVJeDRfSUI0cm1NblJUOEFISlZUWVpjNFloRVB0RnVRcVlURHd5X1hBdDd6Y0IwLU40a1FuSzIyZl83RFM2VEI3bXVvRVQwdHJ4SEprTFAyM1ZDUldxXzFQUmZsa2RRdl9EU0Z3UHBTYkRSaE9wUlVweWotSll2eFpLTENNRTN2WUt3ZkZhZGtTYmpuNHhGd1ljWVBiVlJvTTVib3VYWU9ZdERlSzhOU05Raw?oc=5",
+  "veroeffentlicht": "2026-12-25",
+  "bewertet_am": "2026-12-25T02:31:14+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
