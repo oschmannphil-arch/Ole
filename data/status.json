@@ -1,20 +1,25 @@
 {
- "letzter_lauf": "2026-12-25T11:29:40+00:00",
- "ende": "2026-12-25T11:30:54+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 5,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 5,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-25T12:29:35+00:00",
+ "ende": "2026-12-25T12:33:22+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 8,
+ "uebersprungen": 1,
+ "verarbeitet": 8,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
-   "gemini-4-hydrogen": 3
+   "gemini-4-hydrogen": 4,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -24,16 +29,15 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0
+  "bewertung_fehler": 0,
+  "analyse_pause": {}
  },
- "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 101,
-  "ohne_analyse": [
-   "cx2"
-  ],
-  "aelteste_analyse_stunden": 16.9,
+  "firmen_mit_analyse_pflicht": 100,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 17.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 57
  },
  "termine": {
@@ -70,8 +74,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 609,
-  "neu": 0
+  "eintraege": 611,
+  "neu": 3
  },
  "trefferquote": {
   "ok": true,
@@ -85,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 1,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -109,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 215,
+   "anzahl": 208,
    "fehler": ""
   },
   {

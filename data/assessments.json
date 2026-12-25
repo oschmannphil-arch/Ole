@@ -26390,5 +26390,128 @@
   "veroeffentlicht": "2026-12-23T17:15:00+00:00",
   "bewertet_am": "2026-12-25T10:31:21+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "236165ae852d4508",
+  "firma": "Jakson Powergen",
+  "firma_key": "jakson powergen",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Dieselgenerator-Hersteller Jakson Powergen hat vertrauliche IPO-Papiere eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 4,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen profitiert von der steigenden Nachfrage nach Notstrom und dezentraler Energieversorgung für Rechenzentren und Industrie. Da es sich um eine vertrauliche Einreichung handelt, sind Finanzdetails noch rar.",
+  "risiken": "Abhängigkeit von traditionellen Dieselgeneratoren in einer sich schnell auf saubere Energien umstellenden Welt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CMI",
+   "CATI",
+   "GEV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jakson Powergen files confidential IPO papers as diesel generator maker - FlipItMoney",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTBNS3RkU2dvVGJaZkx3aVVVbGFRZmc2WkJKNFFmWDJmbTRnSWpsVkNEMURpUUhvSlAtNWxscHpUR3k1clRSS3RtTGlfVXk3OE5rZzVNNUhCSF9TaUhOM0NyVzZEbVkxT0FVVXdyb2d4Y2sxZXBOVE14bkJLaE9VcWR1RXZhMURHdFh2dm9mX19PZUl2X0lBeEFRQnRnRHM?oc=5",
+  "veroeffentlicht": "2026-12-25T12:07:47+00:00",
+  "bewertet_am": "2026-12-25T12:32:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "45d2aefc96877c3d",
+  "firma": "SB Energy",
+  "firma_key": "sb energy",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Eine Pause beim IPO von SoftBanks SB Energy könnte die Finanzierung eines KI-Campus in Ohio verkomplizieren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "SB Energy ist stark im Bereich erneuerbare Energien für rechenintensive Großeinrichtungen positioniert. Eine Verzögerung des Börsengangs dämpft kurzfristig die Kapitalbeschaffung für gigantische KI-Infrastrukturprojekte.",
+  "risiken": "Verzögerungen bei der Kapitalbeschaffung können den Ausbau von KI-Rechenzentren bremsen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SFTBY",
+   "NEE",
+   "VST"
+  ],
+  "aliase": [
+   "SoftBank SB Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SoftBank SB Energy IPO Pause Could Complicate Ohio AI Campus Funding - CoinGabbar",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakY4cjVVZ0dqRVlkQ0x0bk9ZRGFXTTBrZnBfUHd4SkJOdTJ4ajFScHlXUEs1bm9pNlJWVDRFRGJJSC1hOFNaOXlVckk2UldhdWlhYjVQMzRjemlFSE9lcXpOUWJRb3VRNjE2VmdFVndBTzVLbmxraF8zM1UzUi1IMXl5eFc?oc=5",
+  "veroeffentlicht": "2026-12-25T10:54:00+00:00",
+  "bewertet_am": "2026-12-25T12:32:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "a77c6ff3c5efbf7d",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Oklo-Aktien werden beim Warten auf den ersten kommerziellen Reaktor hoch gehandelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Oklo ist ein führendes Unternehmen für fortgeschrittene Kernspaltung und Mini-Reaktoren, die besonders für den enormen Strombedarf von KI-Rechenzentren gesucht werden. Die Bewertung spekuliert stark auf zukünftige regulatorische Meilensteine und Umsätze.",
+  "risiken": "Hohe regulatorische Hürden und lange Zeitpläne bis zum kommerziellen Betrieb der Reaktoren.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "SMR",
+   "NNE",
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oklo (NYSE: OKLO) Stock Trades At 15x Its 2030 Revenue Forecast As Regulatory Clock Ticks Toward First Commercial Reactor - Foreign Policy Journal",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNEJZOHhfMnNTY19kU3RwM0NmbWFTM2NUM1ZGM2RBVTN0YVVCMC1EZHFIVm9QUm42d0Y4dDZ0Tk03VERySXI1VkltMmFuamhRbkdKN0VRcDRIY1N1cmw2OEtzenBDUUVYTDRRSXo1WThIRTJ6cnoyQ2hOZEdGb2ItUFNnalpjV3lQOFRFLVB6OS1mRHF2ZnRSRnRMWlUyZEJ6RjBSNUxHRWtVa2FUM1pTaDRLbjJKb1dMcXhuZGJIbl9QazVLRzlDVFBCZ3NORGdjdHhJa1VBSWx2ZUxfdHNpR1NMVmxaVFMtOW03dUVuNFpZbWxIa0FvZDNQVQ?oc=5",
+  "veroeffentlicht": "2026-12-25T02:44:00+00:00",
+  "bewertet_am": "2026-12-25T12:32:04+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
