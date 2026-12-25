@@ -26513,5 +26513,171 @@
   "veroeffentlicht": "2026-12-25T02:44:00+00:00",
   "bewertet_am": "2026-12-25T12:32:04+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ad6d5a19b546a6e6",
+  "firma": "Straive",
+  "firma_key": "straive",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die EQT-gestützte KI-Dienstleistungsfirma Straive hat offizielle Unterlagen für einen Börsengang in Indien eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "hoch",
+  "begruendung": "Der formelle Antrag auf einen Börsengang in Indien zeigt fortgeschrittene Pläne. Als EQT-Portfoliounternehmen verfügt Straive über starke institutionelle Unterstützung und profitiert vom globalen KI-Dienstleistungsboom.",
+  "risiken": "Wettbewerbsintensiver Markt für KI-Dienstleistungen und mögliche regionale Marktvolatilität in Indien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "WIT",
+   "INFY",
+   "ACN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EQT-backed AI services firm Straive files for IPO in India - www.marketscreener.com",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkYtdWl2bGVRamNiNVM5NEFIMWFKRjdjc0pYQ3llU1VkUDFKQjdzdGxDTUFnTVlrbVF2R0FXME13c1ZkRU9CRGVDZ1RDUTVkVlN6R3ZDMjRNMVFlTm55Vl9hT1lQVnJMczdrTkFVdE1kUmJoRVRza09VTHFEelVoa3p4Q3VjSS1TWkwtNWVSa084U1drdjZ0OFVYM0EwUHM0bFRuR2pyTWg4RWJjVVM5Tg?oc=5",
+  "veroeffentlicht": "2026-12-25T14:16:09+00:00",
+  "bewertet_am": "2026-12-25T14:31:07+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "79d60f3ef5b162cf",
+  "firma": "Standard Nuclear",
+  "firma_key": "standard nuclear",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Standard Nuclear meldete für das dritte Quartal eine Verdopplung des Auftragsbestands, während sich die Verluste ausweiteten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Der stark wachsende Auftragsbestand unterstreicht die enorme Nachfrage nach nuklearer Energie für Rechenzentren und KI-Infrastruktur. Die ausgeweiteten Verluste verdeutlichen jedoch die hohen Vorinvestitionen.",
+  "risiken": "Hoher Kapitalbedarf und lange Entwicklungs- sowie Genehmigungszyklen im Nuklearsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "CCJ",
+   "SMR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Standard Nuclear Q3: Backlog Doubles, Losses Widen - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYkR1dFNGVnZ2djBUTG5fdlZoWjVqUHZtYjA3ckxrZTZFX2h1WGhsczVNRjROdElJcDZjeE5GVXY4THRlZlhPYUNLcE1ZZWpwS0Rlb1d1OWUyaGpkbVFZUjczV05UU1gxV2dJQWd0RjhCM2VPallVVXR3dXdRUGRveTBXcTVVVXYxdDJQS3pIM0ZnT0NZRmhLLWdRdHdoLVUtY0xGLWRqQ0VyNnpH?oc=5",
+  "veroeffentlicht": "2026-12-25T14:01:45+00:00",
+  "bewertet_am": "2026-12-25T14:31:07+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "271ee83c3a0de3c9",
+  "firma": "NANO Nuclear",
+  "firma_key": "nano nuclear energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die US-Atomaufsichtsbehörde NRC beschleunigt den Sicherheitsprüfungsprozess für den Baubereitschaftsantrag des KRONOS MMR-Reaktors.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Die behördliche Beschleunigung durch die NRC ist ein starkes regulatorisches Signal und unterstützt die Kommerzialisierung von Mikroreaktoren für saubere Energie.",
+  "risiken": "Strikte regulatorische Hürden und technische Herausforderungen bei der Umsetzung neuartiger Reaktordesigns.",
+  "boersenkuerzel": "NNE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "LEU"
+  ],
+  "aliase": [
+   "NANO Nuclear Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "U.S. Nuclear Regulatory Commission Accelerates Safety Review Schedule for University of Illinois Urbana-Champaign’s Construction Permit Application for NANO Nuclear’s KRONOS MMR™ - The Eastern Herald",
+  "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOM0dvYVVzaEQ0Z0lfQW5MYU11VWEwS1FyOU00dTFQUnE2a2lHdDFxaEJ0WU9UMTVIUkYtQmJ1Z3VKSXRiSnFnNzFfQ2l4Z3JVUWRKdHk1OGIyOWVKMWc0VlZlQ00zZzBlRHo2ekY2OXcycWRTd29RWVd4ZE1nS3BZcmpBZTRCcGptY3ZpUTJFaXdTR3VHWjltZXdwS1M4MUNHWmVOdC1aOTNkUGhYd2tKOWlNZk1JRTNVY3ExaU5DVTZvVmhIUGFzMzlKUWEzQUdURzVHMGtIemExQW1JOXZsYWNlanRoMDBWWXFyNS1uaVpuZDNUWFI1Ui1RYm8xSlREUHJ0NjQ4d0RXLUNLOE1pNEVkb1FXa2tOLTQ2LW9ydTdUX25KeWFWTTZUY2hTeU5hYlRkUGZtcDlKU2c?oc=5",
+  "veroeffentlicht": "2026-12-24T04:51:21+00:00",
+  "bewertet_am": "2026-12-25T14:31:07+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "cec34926a56f37c6",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Berichte über den weltweiten Einsatz und die Preisentwicklung von Nvidia-Chips sowie allgemeine Marktanalysen zur Aktie.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA bleibt der unangefochtene Marktführer für KI-Hardware und Rechenzentrumsinfrastruktur mit herausragenden Finanzkennzahlen.",
+  "risiken": "Hohe Bewertung, geopolitische Risiken und möglicher zyklischer Abschwung bei KI-Investitionen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQjBYVnRFY2FhVDhxbTZBVzVaSHFncjBIN1EtdWdGaDNyS3lQenJRTHZUX2RRS3hFMVlYRUFKWk9DME1YaklyeDg2dmNnT3ZFWEZRdl90amVsY3ZrLTJQZEdTN3pPYmttamNkLWhDZ2tibG9CM1gzd1NOeGNNVW9DNVN0U3lsamExNTBHcGdwQ2tQUnhkbVRsckhVQVFhYUpfUW52dTNUUVZJdl95TFHSAbMBQVVfeXFMUFduUmNKdEFRZW12bU43d21MR3FMVms2QnJTNmI0QTk1TGNfVVFDaV9TckJ3UFlpLThJNC12Zk1lRWNTTjRHREtzUmpBajhFNml6WUdmOVZiWWpUSlJ4aWJvS0ZJYmpTTS14SFg5UC1VZ3BNWXNpbzlDMnFNbXRsMktuV0hUa1lLYzMyR3RVNXJIcGN3bXYweXFtbEdYTkhoeEJXcXM2SklnWTFSWnI2TEFreEk?oc=5",
+  "veroeffentlicht": "2026-12-25",
+  "bewertet_am": "2026-12-25T14:31:07+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
