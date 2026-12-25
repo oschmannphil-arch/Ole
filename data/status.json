@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-25T22:29:38+00:00",
- "ende": "2026-12-25T22:39:23+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 28,
- "uebersprungen": 1,
- "verarbeitet": 28,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2026-12-25T23:09:39+00:00",
+ "ende": "2026-12-25T23:10:57+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 7,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 7,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
@@ -32,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
@@ -40,7 +36,7 @@
    "pure lithium",
    "sakana"
   ],
-  "aelteste_analyse_stunden": 19.0,
+  "aelteste_analyse_stunden": 19.6,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -60,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 25,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 7,
   "kuerzel": 58
  },
  "termine": {
@@ -116,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 201,
+   "anzahl": 194,
    "fehler": ""
   },
   {
@@ -154,6 +150,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }
