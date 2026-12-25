@@ -27010,5 +27010,88 @@
   "veroeffentlicht": "2026-12-25T10:39:11+00:00",
   "bewertet_am": "2026-12-25T20:33:25+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e99ed8aa05c2a4b2",
+  "firma": "X-Energy",
+  "firma_key": "x energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "X-Energy meldete im Q3 Fortschritte mit einer frühen Genehmigung für seine Kernkraft-Technologie und einen Großauftrag über 12 Einheiten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "X-Energy ist ein führender Entwickler von kleinen modularen Reaktoren (SMR), die für den enormen Strombedarf von KI-Rechenzentren dringend benötigt werden. Die Erteilung früher Genehmigungen und der 12-Einheiten-Deal unterstreichen die starke Marktposition.",
+  "risiken": "Regulatorische Hürden in der Nuklearindustrie und hohe Vorlaufkosten für den Bau von Reaktoren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "NUSCALE",
+   "CCJ"
+  ],
+  "aliase": [
+   "X Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy's Q3: An Early Permit and a 12-Unit Deal - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDFCenBuUUNxcUFkVml5TmFTaEVfSTgwb3E0TzBIUEstZVpJdHZrRmJQdmVwTFN5OWk4dnlpdWptVkJBelI5aWFyWXFzUDBfa3BXbmVkNlFSNUM3cnFhM0JEd2xkd1RkbFhaeXJCdWRrSjFXWm1hMXVmWEItYVF3aHV2XzR4UUF0MmVoR2pfemRIdWdaRmtsTi00MDhjNXY3SEE?oc=5",
+  "veroeffentlicht": "2026-12-25T15:15:31+00:00",
+  "bewertet_am": "2026-12-25T22:39:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d5b78233b73b543e",
+  "firma": "El Boleo",
+  "firma_key": "el boleo",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Der mexikanische Kupfer- und Kobaltminenbetreiber El Boleo wurde durch einen SPAC-Deal mit einer Bewertung von 750 Millionen US-Dollar an die Börse gebracht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Kupfer und Kobalt sind essenzielle Rohstoffe für die Energiewende, den Ausbau von Stromnetzen und Rechenzentren sowie für Batterietechnologien. Der abgeschlossene SPAC-Zusammenschluss gibt dem Unternehmen frisches Kapital.",
+  "risiken": "Zyklische Rohstoffpreise, operative Risiken im Bergbau und politische Einflüsse in Mexiko.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "FCX",
+   "SCCO",
+   "TECK"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.75,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SPAC deal values Mexican copper-cobalt miner El Boleo at $750M - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUV4NjR3LTdUaTdTWHEwRlZOZ1c4QmJiQzBkTmhjM3VXZ0U2Zl9KOHpxZWtHaGVteXMycklxb3NHMkZ4VDhaUGxVWFpWSW1yM1piTFNGclhDNnF4ejhEak9EVktMb3pGaF9naEIwY2l6Y084MzlGZ2RNZDZwNmhqRnRONXUxWmFnNHRfMVdTRjB2bnoxVW5RWk9Kdw?oc=5",
+  "veroeffentlicht": "2026-12-23T21:51:35+00:00",
+  "bewertet_am": "2026-12-25T22:39:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
