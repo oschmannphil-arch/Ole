@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-25T06:29:43+00:00",
- "ende": "2026-12-25T06:32:12+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 14,
- "uebersprungen": 2,
- "verarbeitet": 14,
- "offen": 0,
- "neue_bewertungen": 6,
+ "letzter_lauf": "2026-12-25T07:29:34+00:00",
+ "ende": "2026-12-25T07:30:39+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 4,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 4,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 4,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 100,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 11.9,
+  "aelteste_analyse_stunden": 12.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,7 +59,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "kuerzel": 57
  },
  "termine": {
@@ -75,7 +71,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 609,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -83,13 +79,13 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 19,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 233,
+   "anzahl": 231,
    "fehler": ""
   },
   {
@@ -138,7 +134,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 3,
-   "fehler": ""
+   "fehler": "AI chip startup raises: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AI"
   },
   {
    "name": "federal_register",
