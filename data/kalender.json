@@ -1,20 +1,20 @@
 {
  "yahoo_stand": {
-  "AMD": "2026-12-24T15:29:40+00:00",
-  "ANT": "2026-12-24T15:29:40+00:00",
-  "CRWV": "2026-12-24T15:29:40+00:00",
-  "FRVO": "2026-12-24T15:29:40+00:00",
-  "GFS": "2026-12-24T15:29:40+00:00",
-  "INTC": "2026-12-24T15:29:40+00:00",
-  "LAES": "2026-12-24T15:29:40+00:00",
-  "LIS": "2026-12-24T15:29:40+00:00",
-  "LPTH": "2026-12-24T15:29:40+00:00",
-  "NVDA": "2026-12-24T15:29:40+00:00",
-  "ORCL": "2026-12-24T15:29:40+00:00",
-  "SMCI": "2026-12-24T15:29:40+00:00",
-  "SMR": "2026-12-24T15:29:40+00:00",
-  "TSM": "2026-12-24T15:29:40+00:00",
-  "USAR": "2026-12-24T15:29:40+00:00",
+  "AMD": "2026-12-25T16:29:35+00:00",
+  "ANT": "2026-12-25T16:29:35+00:00",
+  "CRWV": "2026-12-25T16:29:35+00:00",
+  "FRVO": "2026-12-25T16:29:35+00:00",
+  "GFS": "2026-12-25T16:29:35+00:00",
+  "INTC": "2026-12-25T16:29:35+00:00",
+  "LAES": "2026-12-25T16:29:35+00:00",
+  "LIS": "2026-12-25T16:29:35+00:00",
+  "LPTH": "2026-12-25T16:29:35+00:00",
+  "NVDA": "2026-12-25T16:29:35+00:00",
+  "ORCL": "2026-12-25T16:29:35+00:00",
+  "SMCI": "2026-12-25T16:29:35+00:00",
+  "SMR": "2026-12-25T16:29:35+00:00",
+  "TSM": "2026-12-25T16:29:35+00:00",
+  "USAR": "2026-12-25T16:29:35+00:00",
   "UUUU": "2026-12-24T16:29:47+00:00",
   "XE": "2026-12-24T16:29:47+00:00",
   "NSCL": "2026-12-18T13:29:34+00:00",
@@ -96,7 +96,7 @@
   "GNRC": "2026-12-24T16:45:22+00:00",
   "STDN": "2026-12-25T14:29:55+00:00"
  },
- "aktualisiert": "2026-12-25T15:29:38+00:00",
+ "aktualisiert": "2026-12-25T16:29:35+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -1031,7 +1031,7 @@
     "umsatz_ist": 21162352.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1086,7 +1086,7 @@
     "umsatz_ist": 19345000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2562,7 +2562,7 @@
     "umsatz_ist": 1494243284000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -3267,6 +3267,14 @@
      "score": 30,
      "relevance_reason": "SMCI – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
      "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
     }
    ],
    "importance": 3,
@@ -3560,6 +3568,14 @@
      "score": 30,
      "relevance_reason": "SMCI – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
      "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
     }
    ],
    "importance": 3,
@@ -3772,7 +3788,7 @@
     "umsatz_ist": 16513000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4391,7 +4407,7 @@
     "umsatz_ist": 13377000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4501,7 +4517,7 @@
     "umsatz_ist": 19945832000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4825,7 +4841,7 @@
     "umsatz_ist": 1899000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5340,7 +5356,7 @@
     "umsatz_ist": 281000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6062,7 +6078,7 @@
     "umsatz_ist": 116000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6291,7 +6307,7 @@
     "umsatz_ist": 3002000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7706,6 +7722,14 @@
      "score": 30,
      "relevance_reason": "TSM – Vergleichsfirma im Sektor KI: CRWV (CRWV)",
      "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: CRWV (CRWV)",
+     "berechnet": true
     }
    ],
    "importance": 3,
@@ -7728,7 +7752,7 @@
     "umsatz_ist": 3661000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7783,7 +7807,7 @@
     "umsatz_ist": 20762654.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8968,6 +8992,14 @@
      "score": 30,
      "relevance_reason": "SMCI – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
      "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 30,
+     "relevance_reason": "XE – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
     }
    ],
    "importance": 3,
@@ -9780,7 +9812,7 @@
     "umsatz_ist": 115844000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11105,7 +11137,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11639,7 +11671,7 @@
     "ticker": "NVDA"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11848,7 +11880,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12684,7 +12716,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14386,6 +14418,14 @@
      "berechnet": true
     },
     {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -14583,14 +14623,6 @@
      "name": "Mistral",
      "score": 32,
      "relevance_reason": "Mistral – Branchenbegriff: Data Center (Sektor Rechenzentren)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "stag",
-     "name": "Stag",
-     "score": 32,
-     "relevance_reason": "Stag – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -14668,6 +14700,14 @@
      "berechnet": true
     },
     {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -14865,14 +14905,6 @@
      "name": "Mistral",
      "score": 32,
      "relevance_reason": "Mistral – Branchenbegriff: Data Center (Sektor Rechenzentren)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "stag",
-     "name": "Stag",
-     "score": 32,
-     "relevance_reason": "Stag – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -15916,7 +15948,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16645,7 +16677,7 @@
     "umsatz_ist": 22089000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -18823,6 +18855,14 @@
      "berechnet": true
     },
     {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
      "ticker": "ANT",
      "firma_key": "anthropic",
      "name": "Anthropic",
@@ -19005,14 +19045,6 @@
      "score": 32,
      "relevance_reason": "Power Upp – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "zincfive",
-     "name": "ZincFive",
-     "score": 32,
-     "relevance_reason": "ZincFive – Branchenbegriff: Data Center (Sektor Rechenzentren)",
-     "berechnet": true
     }
    ],
    "importance": 2,
@@ -19094,6 +19126,14 @@
      "name": "NVIDIA",
      "score": 50,
      "relevance_reason": "NVDA – Branchenbegriff: Data Center (Sektor Rechenzentren) · Absatzmarkt USA (69,3 % Umsatz, GJ 2026)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 50,
+     "relevance_reason": "XE – Branchenbegriff: Data Center (Sektor Rechenzentren) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
      "berechnet": true
     },
     {
@@ -19294,14 +19334,6 @@
      "name": "Mistral",
      "score": 32,
      "relevance_reason": "Mistral – Branchenbegriff: Data Center (Sektor Rechenzentren)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "stag",
-     "name": "Stag",
-     "score": 32,
-     "relevance_reason": "Stag – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -24057,7 +24089,7 @@
     "ticker": "GFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28395,7 +28427,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -28443,7 +28475,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28491,7 +28523,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -28539,7 +28571,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -28825,7 +28857,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29269,7 +29301,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29847,7 +29879,7 @@
     "ticker": "ORCL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30868,7 +30900,7 @@
     "umsatz_konsens": 1711868195920.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-24T15:29:40Z",
    "aenderungen": [
     {
@@ -33507,7 +33539,7 @@
     "umsatz_konsens": 15617278600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35382,7 +35414,7 @@
     "umsatz_konsens": 17056738549.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35435,7 +35467,7 @@
     "umsatz_konsens": 20453681600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36657,7 +36689,7 @@
     "umsatz_konsens": 2003506390.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36829,7 +36861,7 @@
     "umsatz_konsens": 25100000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38914,11 +38946,11 @@
    "extra": {
     "ticker": "NVDA",
     "zeitpunkt": "AMC",
-    "eps_konsens": 2.86706,
+    "eps_konsens": 2.87212,
     "umsatz_konsens": 130445035360.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38971,7 +39003,7 @@
     "umsatz_konsens": 4844690590.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39142,11 +39174,11 @@
    "extra": {
     "ticker": "SMR",
     "zeitpunkt": "AMC",
-    "eps_konsens": -0.15426,
+    "eps_konsens": -0.14974,
     "umsatz_konsens": 310200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41521,7 +41553,7 @@
     "ticker": "TSM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41574,7 +41606,7 @@
     "umsatz_konsens": 5272400.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41627,7 +41659,7 @@
     "umsatz_konsens": 23833286250.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41851,7 +41883,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43261,7 +43293,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43696,10 +43728,10 @@
     "ticker": "USAR",
     "zeitpunkt": "AMC",
     "eps_konsens": -0.21667,
-    "umsatz_konsens": 29278000.0
+    "umsatz_konsens": 34347500.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T15:29:40Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43761,7 +43793,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43865,7 +43897,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -48771,7 +48803,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49858,7 +49890,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51713,7 +51745,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68845,7 +68877,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68893,7 +68925,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -68941,7 +68973,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -68989,7 +69021,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -69037,7 +69069,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -69085,7 +69117,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69133,7 +69165,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -69181,7 +69213,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -69229,7 +69261,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -69285,7 +69317,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69332,7 +69364,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69380,7 +69412,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69428,7 +69460,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69476,7 +69508,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -69524,7 +69556,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -69580,7 +69612,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69628,7 +69660,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T15:29:38Z",
+   "retrieved_at": "2026-12-25T16:29:35Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -70491,14 +70523,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 24,
-   "abgerufen_am": "2026-12-25T15:29:38+00:00"
+   "abgerufen_am": "2026-12-25T16:29:35+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-25T15:29:38+00:00"
+   "anzahl": 31,
+   "abgerufen_am": "2026-12-25T16:29:35+00:00"
   },
   "house": {
    "ok": true,
@@ -70603,7 +70635,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-25T15:29:38+00:00"
+   "abgerufen_am": "2026-12-25T16:29:35+00:00"
   },
   "bea": {
    "ok": true,
@@ -73226,6 +73258,30 @@
      "ticker": "NNE",
      "name": "NNE",
      "rolle": "Vergleichsfirma im Sektor Energie",
+     "sektor": true
+    },
+    {
+     "ticker": "VRT",
+     "name": "VRT",
+     "rolle": "Vergleichsfirma im Sektor Rechenzentren",
+     "sektor": true
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CRWV",
+     "rolle": "Vergleichsfirma im Sektor Rechenzentren",
+     "sektor": true
+    },
+    {
+     "ticker": "EQIX",
+     "name": "EQIX",
+     "rolle": "Vergleichsfirma im Sektor Rechenzentren",
+     "sektor": true
+    },
+    {
+     "ticker": "NBIS",
+     "name": "NBIS",
+     "rolle": "Vergleichsfirma im Sektor Rechenzentren",
      "sektor": true
     }
    ],
