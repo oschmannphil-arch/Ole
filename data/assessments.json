@@ -26767,5 +26767,128 @@
   "veroeffentlicht": "2026-12-23T21:39:00+00:00",
   "bewertet_am": "2026-12-25T16:30:56+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9605946366a222e2",
+  "firma": "Tongyuan Liangzhi",
+  "firma_key": "tongyuan liangzhi",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das chinesische Unternehmen Tongyuan Liangzhi hat eine Finanzierungsrunde in Höhe von mehreren zehn Millionen Yuan für die Entwicklung von Quantencomputing-Software abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Quanten-Software ist ein wachsender Zukunftsmarkt, jedoch ist über die konkrete Technologie, das Team und den Umsatz von Tongyuan Liangzhi aus der kurzen Meldung wenig bekannt. Chinesische Quanten-Startups profitieren häufig von starker lokaler Förderung, ein internationaler Börsengang ist jedoch ungewiss.",
+  "risiken": "Hoher technologischer Wettbewerb durch globale Tech-Konzerne sowie geopolitische Einschränkungen und Exportkontrollen im Quantensektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QBTS",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "China's Tongyuan Liangzhi raises tens of millions of yuan for quantum software - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT3V6ckJpM0pzaUJYd3JPeXJLU3VGZ3JXSFFTTFhmMlBlT29zc1dmSDcwREpZZFNGUmwxVUtlejFSSThuaFBsM1pKMlVNV3huS1RoS2VONi1sdFNrSkJQUk1xd2paWC1YdWVTcU5EWndRR01WaTd6dDBzb0pqQlRZOUVfbk1nczZrb2tPMWZvNUZYRElFSVZZQzF5WF9peTZ4bXNWcDRpVGlRWWttSkltWXV3?oc=5",
+  "veroeffentlicht": "2026-12-25T06:41:40+00:00",
+  "bewertet_am": "2026-12-25T18:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "19de96488892ee19",
+  "firma": "X-Energy",
+  "firma_key": "x energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Der Entwickler von kleinen modularen Kernreaktoren (SMR) meldet für das dritte Quartal Fortschritte bei einer frühen Genehmigung sowie einen Vertrag über 12 Reaktoreinheiten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "mittel",
+  "begruendung": "Der Energiebedarf durch KI-Rechenzentren treibt die Nachfrage nach grundlastfähiger, CO2-freier Energie massiv an. X-Energy zählt zu den führenden SMR-Anbietern mit starker staatlicher Unterstützung und konkreten Großaufträgen, was einen Börsengang in den kommenden Jahren wahrscheinlich macht.",
+  "risiken": "Langwierige atomrechtliche Genehmigungsverfahren, hohe Kapitalintensität und potenzielle Verzögerungen beim Bau erster kommerzieller Anlagen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "X-energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy's Q3: An Early Permit and a 12-Unit Deal - cnhinews.com",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVS1TNzVNeHN1YzZsTnlXNS03TzRpQ29Ud0JyRV9WTlZlV015V2FuaWVYRDVtZEdZenhjRXZ1MGNVSEpsT1VRN01GMVNfUEh0TkZWcU5JQlpvQTExekJGalZVTHB6QWtRV2VsaTNFVDg0N19JUWRUbkpCVktfRjlQT3hSd25aUQ?oc=5",
+  "veroeffentlicht": "2026-12-25T15:35:31+00:00",
+  "bewertet_am": "2026-12-25T18:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5f080fa7bd205e84",
+  "firma": "Spaniens Photonik-Strategie",
+  "firma_key": "spaniens photonik strategie",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Halbleiter",
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Leiter der spanischen Technologie-Investitionsbehörde hat eine nationale Strategie zur Förderung von Photonik-Technologien vorgestellt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "niedrig",
+  "begruendung": "Photonik ist eine Schlüsseltechnologie für optische Datenübertragung in KI-Rechenzentren sowie für Halbleiterfertigung und Quantencomputing. Staatliche Förderstrategien in Europa können lokalen Zulieferern und Startups wichtigen Rückenwind geben, auch wenn konkrete Fördersummen hier nicht genannt sind.",
+  "risiken": "Bürokratische Hürden bei der Umsetzung europäischer Förderprogramme und starke Konkurrenz durch etablierte Photonik-Standorte in den USA und Asien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "COHR",
+   "LITE",
+   "IPGP"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Spain’s Tech Investment Chief Outlines a Photonics Strategy - EE Times",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFhvcVhRVjNqdHlzMU1udTdvNnVKZC02ZFhBODI3dWs0Q2RvaWNGMU82QnFZWFdwV3NpX0hWYnQyd1JMMGQ5eGcyTjNGV2lpdGJHUEZGN3pHSmRRcTA5M1NRb1NmNkVuTlJmU1lkTzFtMjQ4T09lU09pOV9jcXZncnpZWnB1RGxieW9B?oc=5",
+  "veroeffentlicht": "2026-12-24T12:07:43+00:00",
+  "bewertet_am": "2026-12-25T18:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
