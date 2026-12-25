@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-25T02:29:38+00:00",
- "ende": "2026-12-25T02:32:05+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 24,
- "uebersprungen": 0,
- "verarbeitet": 24,
+ "letzter_lauf": "2026-12-25T02:43:50+00:00",
+ "ende": "2026-12-25T02:47:57+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 19,
+ "uebersprungen": 1,
+ "verarbeitet": 19,
  "offen": 0,
- "neue_bewertungen": 2,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 17,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 19,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,33 +39,44 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 33.0,
+  "aelteste_analyse_stunden": 33.2,
   "analysen_veraltet": [
    "agility robotics",
+   "all purpose",
    "alphabet",
    "amazon",
    "amd",
    "anduril",
+   "anthropic",
    "blue origin",
    "ceres",
    "clickhouse",
+   "cohere",
+   "constellation energy",
    "coreweave",
    "cyera",
+   "deep fission",
    "disa uranium",
    "energy fuels",
    "fireworks",
    "fiserv",
    "hyperaccel",
+   "hyperlight",
    "hypersonix",
+   "instinct",
    "iqm",
    "karman industries",
    "kepler",
    "last energy",
    "lionsbot",
+   "lone star semiconductor",
    "mistral",
    "mtar",
+   "nano nuclear energy",
    "nord quantique",
+   "oklo",
    "openai",
+   "openrouter",
    "orca computing",
    "palantir",
    "physical intelligence",
@@ -77,6 +88,9 @@
    "shine",
    "tae",
    "tylsemi",
+   "vistra",
+   "whitefiber",
+   "x energy",
    "xeonova",
    "zainar"
   ],
@@ -104,7 +118,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 7,
+  "abgerufen": 0,
   "kuerzel": 57
  },
  "termine": {
@@ -154,7 +168,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 227,
+   "anzahl": 245,
    "fehler": ""
   },
   {
@@ -192,12 +206,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 2,
-   "fehler": ""
   }
  ]
 }

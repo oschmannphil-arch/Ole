@@ -25774,5 +25774,129 @@
   "veroeffentlicht": "2026-12-25",
   "bewertet_am": "2026-12-25T02:31:14+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8e6ac535ddcda9e6",
+  "firma": "Indien DLI-Chipfoerderung",
+  "firma_key": "indien dli chipfoerderung",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das indische Elektronikministerium (MeitY) hat im Rahmen des DLI-Programms 24 Chip-Design-Projekte im Wert von 900 Crore Rupien genehmigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Staatliche Foerderprogramme fuer Halbleiterdesign staerken das lokale Oekosystem und geben Zulieferern sowie Design-Startups klaren Rueckenwind. Die Genehmigung von 24 Projekten zeigt eine konkrete Umsetzung der Industriepolitik.",
+  "risiken": "Buerokratische Huerden und lange Entwicklungszyklen in der Halbleiterbranche koennen den kommerziellen Erfolg verzoegern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSM",
+   "ARM",
+   "NVDA"
+  ],
+  "aliase": [
+   "MeitY DLI Scheme"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "MeitY’s 2026 review: Centre approves 24 chip design projects worth ₹900 crore under DLI Scheme - electronics.economictimes.indiatimes.com",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObmgtY3NudW9xeUxCUWN1bWQ3ZTFWRDk4NXdNOW5rcFRiYnJtQnU5R2NQTFY1ZHlaU0dmcnpnaTdnOTJPRm1vZzhua19VX2dBXzA4TVk3Z3Y3Rkd5UUJ6amJGV2lWRlJBbFpqT2tjUXUxcFFBZVlsQThTbjFvUTdnMVhfcXJORWxnQnV4RlR2d2hKLUJrU0w2ZGs3RW43djZMSEwxVWZ4dGFSM05YdHJEblhWUEdrT1RYREJabFJhdE0wTFJSaXRlem1LeWd6THBwRTNMSDNFOHNKNVQzdUlzYjZTLVNTSW91QVMzOWJrYk1tdFdYeWI0bjBCRjVtdlpKdHfSAYcCQVVfeXFMTVdKcGpGWmpQQXp5dEFlcWMta2l5WGl5cDYwSWU1VlgyLXhnT2FmXy1Wb19kOHVybFNybFNtRldTUjhRdUVtUVNVYmotdkhLRzdwSVQzc1NWeF83clFuZXQwS1FCVEVaN3VmTFJjVWpubUpMUWZHMGtUcUh4dHFpbUdRMUdxdUdYRW9lZ19KOGpMVUtHRF8wVEJ3b0R6ZDRCV2M4QldtWlZtaFU3RDI0TDBtX3NqdUsxUl9ISG1hYV82c1I3alliakVkV2ZUVTd0V3h4WVZuVVI3OUdxQzh4TVljRG1vTzA3dEQ1aW1rS3hzbFlmOGJhVngzeHNtUTdOVzdRSWpvRkE?oc=5",
+  "veroeffentlicht": "2026-12-24T04:15:12+00:00",
+  "bewertet_am": "2026-12-25T02:46:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6c4df728ce8ed060",
+  "firma": "Sinsungo",
+  "firma_key": "sinsungo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das LG-Spin-out Sinsungo hat 1,27 Millionen US-Dollar eingesammelt, um Kuehltechnologie unter anderem fuer KI-Rechenzentren zu entwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Effiziente Kuehlung ist ein kritischer Engpass fuer KI-Rechenzentren, und die Herkunft als LG-Spin-out spricht fuer technisches Know-how. Die Finanzierungsrunde ist jedoch noch sehr klein und fruehphasig.",
+  "risiken": "Hoher Wettbewerb durch etablierte Rechenzentrums-Kuehlspezialisten und ein noch unbewiesener Markterfolg bei Grosskunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "NVT",
+   "MOD"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1.27,
+  "quelle": "google_news",
+  "titel": "LG spinout Sinsungo lands $1.27M to cool everything from cooler bags to AI data centres - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWkVxWTFxdkswVTZQeHQxVU10cG0weDJLRV83UVJXdzRfNEtXdTV0Yjk1bDI4cEZWZGgzTk1wZmNkMFlyNkJQaFVKcG91NWVwT21qQ3pVZEI3anF0TE5jQ3ZjVlg1T1dtLVdvNHhIOTVlS0szT0tDTllJWE1lOUFHcVdiYlRHZXc4YmIwU2RBRVBEOXA4MmpJS3NMdURUcVVGUG5pVkJJUnhsNHAtVG5QeW1HUHM2M1AxaVY2SQ?oc=5",
+  "veroeffentlicht": "2026-12-24T00:46:42+00:00",
+  "bewertet_am": "2026-12-25T02:46:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7cb9f11a0af4df4d",
+  "firma": "Panthalassa",
+  "firma_key": "panthalassa",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Panthalassa testet Wellenkraft als Energiequelle fuer Offshore-KI-Rechenzentren.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 3,
+   "staat": 3
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Kombination aus erneuerbarer Offshore-Energie und Rechenzentren adressiert den massiv steigenden Strombedarf durch KI. Bisher handelt es sich jedoch um frühe Tests ohne bekannte Grossauftraege oder detaillierte Finanzdaten.",
+  "risiken": "Wellenkraft ist technisch anspruchsvoll, wartungsintensiv im maritimen Umfeld und wirtschaftlich oft schwer skalierbar.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "VST"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Panthalassa tests wave power for offshore AI data centers - Traders Union",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlY5UkhqX2o5YTRPd09nNy1aS0QtbEdMS2cybU9VOW9lYlVydGFuSTU5Q0xiTHJSc1M5VDA2RHFUUU1IMGcwNkJJRG1NWXRrYlVwVGZZcmRDTjVpbGJkTUg3VWVNM0pGU09xRG9pdXZjMUlOSlVJSllDbWhjTndVSFhSdmgxYW5qOUhLWkJ1WUVUOVBvNWU3WGx5Z0YwVWNLbHhr?oc=5",
+  "veroeffentlicht": "2026-12-24T12:28:49+00:00",
+  "bewertet_am": "2026-12-25T02:46:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
