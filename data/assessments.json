@@ -26188,5 +26188,45 @@
   "veroeffentlicht": "2026-12-25T04:37:43+00:00",
   "bewertet_am": "2026-12-25T06:30:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "37b5cd72ed999db9",
+  "firma": "Goodfire",
+  "firma_key": "goodfire",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen Goodfire hat eine Finanzierungsrunde über 200 Millionen US-Dollar bei einer Bewertung von 2,1 Milliarden US-Dollar abgeschlossen, um die Funktionsweise von KI-Modellen zu entschlüsseln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 63,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Goodfire adressiert mit KI-Interpretierbarkeit ein zentrales Problem für Sicherheit und Zuverlässigkeit großer Modelle. Die hohe Bewertung von 2,1 Milliarden US-Dollar bei einer 200-Millionen-Runde signalisiert starkes Investorenvertrauen in die Technologie und das Marktpotenzial.",
+  "risiken": "Der Wettbewerb im Bereich KI-Sicherheit und -Analyse ist intensiv, und große Modellanbieter entwickeln oft eigene interne Werkzeuge. Zudem ist die langfristige Monetarisierung reiner Interpretierbarkeits-Software noch nicht vollständig bewiesen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.1,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Goodfire Raises $200M at $2.1B Valuation to Decode How AI Models Think - Arageek",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjBvQlRwMGVueUJZVVVuVGZ2Q3RVRzlSeGFZY3lUaEcxU2R6azFpWmMxT0N1QUZlWk12ak43ZHhpd3VVcm1TeWlLalBUcnprLXNfMUFndE1FaDlreVZ6SVliNEVoZDFyQWo3dUI5S3k0SlZUbTZUcmpyVTVpSDJGRnpxd29oMlRxWHVFc1RVOVFtRXFJaVR0TGEtdw?oc=5",
+  "veroeffentlicht": "2026-12-23T07:33:59+00:00",
+  "bewertet_am": "2026-12-25T08:30:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
