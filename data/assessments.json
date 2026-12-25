@@ -25646,5 +25646,48 @@
   "veroeffentlicht": "2026-12-23T21:34:06+00:00",
   "bewertet_am": "2026-12-24T22:32:04+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "37b8a2129253bc9e",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "LIS Technologies (NASDAQ: LIS) wird in einem Marktbericht als kürzlich erfolgter Börsengang genannt, dessen Aktie an Heiligabend deutlich zulegen konnte.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "LIS Technologies ist ein Spezialist für Laser-Isotopentrennung zur Urananreicherung und profitiert vom wachsenden Energiebedarf durch Rechenzentren und Kernkraft-Renaissance. Die Meldung bestätigt, dass der Börsengang an der NASDAQ bereits erfolgt ist.",
+  "risiken": "Technologische Skalierungsrisiken bei der Laser-Anreicherung sowie starke regulatorische Abhängigkeit im Nuklearsektor. Hohe Volatilität kurz nach dem Börsengang.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "ASPI"
+  ],
+  "aliase": [
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Lycia Therapeutics (NASDAQ:LYCA) and LIS Technologies (NASDAQ:LIS) Climb on Christmas Eve as Recent IPOs Dominate the Movers - kalkine.ca",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSXJNenE0Nml1LXlTZWU2THRaMHBCd3NVczlqank2bXBNZ2JmTzFkck1pMXNMZzVGNEQzU2kwM2o2VERSVWRiQnpMRGVQWGVQbkdFOGZIR2hzWWZ2Z3NJTjRob0J6R1E4U2wzX3dtTG1mXzJfMU5lMUprWmpaYWxXZkVkcGlsdFBSa1NmVGZ6Nm1YdXN5b1JjUFZKU0xZSkRHVk1xWWM0dzlqQ0xONENjUVZfMm9YaDdRWnhPaXh3anVqcDZ5NzNvNFlBRC1JM2VvSkI1dG1MUjZrbEktaVBiMkRnNUNESng3b1dF?oc=5",
+  "veroeffentlicht": "2026-12-24T20:07:00+00:00",
+  "bewertet_am": "2026-12-25T00:33:27+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

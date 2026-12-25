@@ -95,7 +95,7 @@
   "SVAQ": "2026-12-24T04:29:40+00:00",
   "GNRC": "2026-12-24T16:45:22+00:00"
  },
- "aktualisiert": "2026-12-24T23:29:36+00:00",
+ "aktualisiert": "2026-12-25T00:29:42+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -338,14 +338,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -2547,14 +2539,6 @@
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -4599,14 +4583,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
-     "berechnet": true
-    },
-    {
      "ticker": "NVDA",
      "firma_key": "nvidia",
      "name": "NVIDIA",
@@ -4825,14 +4801,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
      "berechnet": true
     },
     {
@@ -9760,14 +9728,6 @@
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
-     "berechnet": true
-    },
-    {
      "ticker": "ORCL",
      "firma_key": "oracle",
      "name": "Oracle",
@@ -11121,7 +11081,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11864,7 +11824,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12700,7 +12660,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13684,14 +13644,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -15932,7 +15884,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16075,7 +16027,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 81,
-     "relevance_reason": "LIS – direkt genannt: list · Branchenbegriff: export control (Sektor Halbleiter)",
+     "relevance_reason": "LIS – direkt genannt: list",
      "berechnet": true
     },
     {
@@ -20094,7 +20046,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 81,
-     "relevance_reason": "LIS – direkt genannt: list · Branchenbegriff: export control (Sektor Halbleiter)",
+     "relevance_reason": "LIS – direkt genannt: list",
      "berechnet": true
     },
     {
@@ -28243,7 +28195,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -28291,7 +28243,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28339,7 +28291,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -28387,7 +28339,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -28673,7 +28625,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28717,7 +28669,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -28770,7 +28722,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29055,7 +29007,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29117,7 +29069,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29450,7 +29402,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30159,7 +30111,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30695,14 +30647,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
     }
    ],
@@ -31242,7 +31186,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -31422,7 +31366,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31779,7 +31723,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31903,7 +31847,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -32138,7 +32082,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32182,7 +32126,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32226,7 +32170,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32564,7 +32508,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34844,7 +34788,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35129,7 +35073,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35355,14 +35299,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
      "berechnet": true
     },
     {
@@ -35831,7 +35767,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37159,7 +37095,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37190,7 +37126,7 @@
      "firma_key": "lis",
      "name": "LIS Technologies",
      "score": 99,
-     "relevance_reason": "LIS – direkt genannt: List · Branchenbegriff: Semiconductor (Sektor Halbleiter) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "relevance_reason": "LIS – direkt genannt: List · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
      "berechnet": true
     },
     {
@@ -37552,7 +37488,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37705,7 +37641,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -37990,7 +37926,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -38448,7 +38384,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38492,7 +38428,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -40026,7 +39962,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -40079,7 +40015,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -40364,7 +40300,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -40444,14 +40380,6 @@
      "name": "SEALSQ",
      "score": 30,
      "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 30,
-     "relevance_reason": "LIS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -40586,7 +40514,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41595,7 +41523,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41639,7 +41567,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41789,7 +41717,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41942,7 +41870,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -42227,7 +42155,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42324,7 +42252,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42609,7 +42537,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42653,7 +42581,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -42899,7 +42827,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -43074,7 +43002,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43118,7 +43046,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43505,7 +43433,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43609,7 +43537,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -44238,7 +44166,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44523,7 +44451,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44855,7 +44783,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45140,7 +45068,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -45184,7 +45112,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45228,7 +45156,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45817,7 +45745,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -45886,7 +45814,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45930,7 +45858,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45974,7 +45902,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46018,7 +45946,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46303,7 +46231,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46588,7 +46516,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47217,7 +47145,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47502,7 +47430,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47834,7 +47762,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47878,7 +47806,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48467,7 +48395,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -48515,7 +48443,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48800,7 +48728,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -48869,7 +48797,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48913,7 +48841,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49533,7 +49461,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49602,7 +49530,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49786,7 +49714,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50071,7 +49999,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50644,7 +50572,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50929,7 +50857,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51261,7 +51189,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51457,7 +51385,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51501,7 +51429,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51545,7 +51473,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51698,7 +51626,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -51742,7 +51670,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -52111,7 +52039,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52155,7 +52083,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52775,7 +52703,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53060,7 +52988,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -53113,7 +53041,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53398,7 +53326,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53730,7 +53658,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54319,7 +54247,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -54388,7 +54316,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54432,7 +54360,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54476,7 +54404,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54761,7 +54689,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54805,7 +54733,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55090,7 +55018,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55719,7 +55647,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56004,7 +55932,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56881,7 +56809,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -56925,7 +56853,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57210,7 +57138,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -57279,7 +57207,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57323,7 +57251,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57952,7 +57880,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58237,7 +58165,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58569,7 +58497,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58854,7 +58782,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59046,7 +58974,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59619,7 +59547,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59772,7 +59700,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -59816,7 +59744,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59885,7 +59813,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59929,7 +59857,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59973,7 +59901,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60602,7 +60530,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60887,7 +60815,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60931,7 +60859,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61216,7 +61144,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -61940,7 +61868,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "ppi",
+    "makro_key": "retail",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -61949,7 +61877,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -61994,7 +61922,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62063,7 +61991,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62107,7 +62035,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -62151,7 +62079,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62195,7 +62123,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62480,7 +62408,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62765,7 +62693,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -63385,7 +63313,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -63438,7 +63366,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -63723,7 +63651,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -64055,7 +63983,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -64535,7 +64463,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -64688,7 +64616,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -64973,7 +64901,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65258,7 +65186,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -65302,7 +65230,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65371,7 +65299,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65415,7 +65343,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66035,7 +65963,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66088,7 +66016,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66373,7 +66301,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66946,7 +66874,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -67278,7 +67206,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67322,7 +67250,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67470,7 +67398,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "ppi",
+    "makro_key": "retail",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -67479,7 +67407,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -67765,7 +67693,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67809,7 +67737,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -67853,7 +67781,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67922,7 +67850,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67966,7 +67894,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T00:30:01Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68589,7 +68517,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68637,7 +68565,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -68685,7 +68613,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -68733,7 +68661,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -68781,7 +68709,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -68829,7 +68757,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68877,7 +68805,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -68925,7 +68853,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -68973,7 +68901,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -69029,7 +68957,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69076,7 +69004,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69124,7 +69052,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69172,7 +69100,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69220,7 +69148,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -69276,7 +69204,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69324,7 +69252,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-24T23:29:36Z",
+   "retrieved_at": "2026-12-25T00:29:42Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -70187,14 +70115,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 23,
-   "abgerufen_am": "2026-12-24T23:29:36+00:00"
+   "abgerufen_am": "2026-12-25T00:29:42+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-24T23:29:36+00:00"
+   "abgerufen_am": "2026-12-25T00:29:42+00:00"
   },
   "house": {
    "ok": true,
@@ -70250,14 +70178,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-24T00:30:01+00:00"
+   "abgerufen_am": "2026-12-25T00:29:42+00:00"
   },
   "makro_liste": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 134,
-   "abgerufen_am": "2026-12-24T00:30:01+00:00"
+   "abgerufen_am": "2026-12-25T00:29:42+00:00"
   },
   "europarl": {
    "ok": true,
@@ -70299,7 +70227,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-24T23:29:36+00:00"
+   "abgerufen_am": "2026-12-25T00:29:42+00:00"
   },
   "bea": {
    "ok": true,
@@ -71677,33 +71605,9 @@
      "sektor": true
     },
     {
-     "ticker": "TSM",
-     "name": "TSM",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "NVDA",
-     "name": "NVDA",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "AVGO",
-     "name": "AVGO",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "ARM",
-     "name": "ARM",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "GFS",
-     "name": "GFS",
-     "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "ticker": "QQQ",
+     "name": "QQQ",
+     "rolle": "Vergleichsfirma im Sektor Sonstige Technik",
      "sektor": true
     }
    ],

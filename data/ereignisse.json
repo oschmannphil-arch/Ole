@@ -1,7 +1,7 @@
 {
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -151,7 +151,7 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -458,30 +458,12 @@
      "verkauf_usd": 104740
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-25",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 15.316 $",
-    "acc": "0001709048-26-000243",
-    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000243/xslF345X06/wk-form4_1790366939.xml",
-    "dokument": "xslF345X06/wk-form4_1790366939.xml",
-    "details": {
-     "insider": "Azar Samak L",
-     "rolle": "Chief Legal Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 335,
-     "verkauf_usd": 15316
-    },
-    "signal": ""
    }
   ]
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -838,7 +820,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1195,7 +1177,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -1393,7 +1375,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -2915,24 +2897,6 @@
     "acc": "0001437749-26-032265",
     "url": "https://www.sec.gov/Archives/edgar/data/2011208/000143774926032265/spai20261007_8k.htm",
     "dokument": "spai20261007_8k.htm"
-   },
-   {
-    "datum": "2026-09-25",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Todd Christopher Michael (President Airborne Response Co) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001437749-26-031270",
-    "url": "https://www.sec.gov/Archives/edgar/data/2011208/000143774926031270/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml",
-    "details": {
-     "insider": "Todd Christopher Michael",
-     "rolle": "President Airborne Response Co",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -3485,42 +3449,6 @@
     "acc": "0001437749-26-032453",
     "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926032453/xslFormDX08/primary_doc.xml",
     "dokument": "xslFormDX08/primary_doc.xml"
-   },
-   {
-    "datum": "2026-09-25",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Miranda Albert (CFO) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001437749-26-031251",
-    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031251/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml",
-    "details": {
-     "insider": "Miranda Albert",
-     "rolle": "CFO",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-09-25",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Rubin Shmuel (President & CEO) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001437749-26-031249",
-    "url": "https://www.sec.gov/Archives/edgar/data/889971/000143774926031249/xslF345X06/rdgdoc.xml",
-    "dokument": "xslF345X06/rdgdoc.xml",
-    "details": {
-     "insider": "Rubin Shmuel",
-     "rolle": "President & CEO",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -3979,7 +3907,7 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -5370,7 +5298,7 @@
  },
  "jabil": {
   "cik": 898293,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -6165,7 +6093,7 @@
  },
  "spacex": {
   "cik": 1181412,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -6279,7 +6207,7 @@
  },
  "palantir": {
   "cik": 1321655,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -6771,7 +6699,7 @@
  },
  "nvidia": {
   "cik": 1045810,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -7110,7 +7038,7 @@
  },
  "alphabet": {
   "cik": 1652044,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -7782,7 +7710,7 @@
  },
  "constellation energy": {
   "cik": 1868275,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -8550,7 +8478,7 @@
  },
  "lockheed martin": {
   "cik": 936468,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -8736,7 +8664,7 @@
  },
  "amazon": {
   "cik": 1018724,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-04",
@@ -9117,7 +9045,7 @@
  },
  "quantinuum": {
   "cik": 2110105,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -9186,7 +9114,7 @@
  },
  "ionq": {
   "cik": 1824920,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -9417,7 +9345,7 @@
  },
  "tsmc": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -10410,7 +10338,7 @@
  },
  "vistra": {
   "cik": 1692819,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -10834,15 +10762,6 @@
     "acc": "0001493152-26-053536",
     "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226053536/form8-k.htm",
     "dokument": "form8-k.htm"
-   },
-   {
-    "datum": "2026-09-25",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Börsen-Hinweis (Delisting-Risiko), Mitteilung an Investoren",
-    "acc": "0001493152-26-044364",
-    "url": "https://www.sec.gov/Archives/edgar/data/2099232/000149315226044364/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
@@ -10881,7 +10800,7 @@
  },
  "nebius": {
   "cik": 1513845,
-  "abgerufen_am": "2026-12-24T20:29:43+00:00",
+  "abgerufen_am": "2026-12-25T00:29:42+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-03",
