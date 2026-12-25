@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-25T00:29:42+00:00",
- "ende": "2026-12-25T00:35:22+00:00",
+ "letzter_lauf": "2026-12-25T01:29:35+00:00",
+ "ende": "2026-12-25T01:32:18+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 2,
- "verarbeitet": 11,
- "offen": 0,
- "neue_bewertungen": 1,
+ "neue_meldungen": 19,
+ "uebersprungen": 1,
+ "verarbeitet": 0,
+ "offen": 19,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,12 +16,12 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-24",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
-   "gemini-3.5-flash-lite": 7
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -34,12 +34,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 99,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 31.0,
+  "aelteste_analyse_stunden": 32.0,
   "analysen_veraltet": [
    "agility robotics",
    "alphabet",
@@ -103,8 +103,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 57
  },
  "termine": {
@@ -154,7 +154,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 229,
+   "anzahl": 222,
    "fehler": ""
   },
   {
@@ -192,6 +192,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }
