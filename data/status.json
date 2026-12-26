@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-26T21:02:12+00:00",
- "ende": "2026-12-26T21:03:28+00:00",
+ "letzter_lauf": "2026-12-26T21:29:57+00:00",
+ "ende": "2026-12-26T21:31:46+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
- "uebersprungen": 0,
+ "neue_meldungen": 11,
+ "uebersprungen": 1,
  "verarbeitet": 0,
- "offen": 7,
+ "offen": 11,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.5,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -45,21 +45,21 @@
    "anzahl": 7921
   },
   "nasdaq": {
-   "ok": true,
-   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
-   "anzahl": 4
+   "ok": false,
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}",
+   "anzahl": 0
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 58
  },
  "termine": {
@@ -109,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 160,
+   "anzahl": 158,
    "fehler": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 4,
-   "fehler": ""
+   "fehler": "IPO quantum: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
   },
   {
    "name": "federal_register",
@@ -144,15 +144,15 @@
   },
   {
    "name": "nasdaq_ipo",
-   "ok": true,
+   "ok": false,
    "anzahl": 0,
-   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}"
   },
   {
    "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 2,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "Alphabet: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%22Alphabet%22+OR+%22Goog; Palantir: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Palantir%22+OR+PLTR+when%"
   }
  ]
 }
