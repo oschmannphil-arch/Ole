@@ -91,12 +91,12 @@
   "WYFI": "2026-12-26T01:29:41+00:00",
   "STI": "2026-12-26T13:29:43+00:00",
   "AIIO": "2026-12-26T13:29:43+00:00",
-  "SOAR": "2026-12-25T23:09:39+00:00",
+  "SOAR": "2026-12-26T23:29:45+00:00",
   "SVAQ": "2026-12-24T04:29:40+00:00",
   "GNRC": "2026-12-26T19:29:43+00:00",
   "STDN": "2026-12-26T15:29:47+00:00"
  },
- "aktualisiert": "2026-12-26T22:29:38+00:00",
+ "aktualisiert": "2026-12-26T23:29:45+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -11161,7 +11161,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11904,7 +11904,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12740,7 +12740,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15972,7 +15972,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -26900,6 +26900,286 @@
    ]
   },
   {
+   "id": "49153f21b1ec",
+   "dedupe_key": "politik_news|moea taiwan|2026-12-26|trump sign chip export control law limited impact tsmc new compliance challenges taiwan firms",
+   "key": "politik|moea taiwan|2026-12-26|trump sign chip export control law limited impact tsmc new c",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "decision",
+   "title": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms",
+   "description": "Aus Nachrichten erkannt (Tag der Meldung)",
+   "start": "2026-12-26",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "TW",
+   "body": "MOEA (Taiwan)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 99,
+     "relevance_reason": "TSM – direkt genannt: TSMC · Branchenbegriff: Export Control · Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 58,
+     "relevance_reason": "AMD – Branchenbegriff: Export Control · Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 58,
+     "relevance_reason": "NVDA – Branchenbegriff: Export Control · Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 51,
+     "relevance_reason": "INTC – Branchenbegriff: Export Control · Absatzmarkt Taiwan (14,5 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 50,
+     "relevance_reason": "SMCI – Branchenbegriff: Export Control · Fertigung Standort Taiwan; Zulieferer Ablecom und Compuware (Taiwan, 2,1 % der Herstellkosten), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 40,
+     "relevance_reason": "ANT – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 40,
+     "relevance_reason": "CRWV – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 40,
+     "relevance_reason": "GFS – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "LAES",
+     "firma_key": "sealsq",
+     "name": "SEALSQ",
+     "score": 40,
+     "relevance_reason": "LAES – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 40,
+     "relevance_reason": "LPTH – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "ORCL",
+     "firma_key": "oracle",
+     "name": "Oracle",
+     "score": 40,
+     "relevance_reason": "ORCL – Branchenbegriff: Export Control",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "openai",
+     "name": "OpenAI",
+     "score": 32,
+     "relevance_reason": "OpenAI – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "deepseek",
+     "name": "DeepSeek",
+     "score": 32,
+     "relevance_reason": "DeepSeek – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "qpiai",
+     "name": "QpiAI",
+     "score": 32,
+     "relevance_reason": "QpiAI – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "lucidean",
+     "name": "Lucidean",
+     "score": 32,
+     "relevance_reason": "Lucidean – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "chipagents",
+     "name": "ChipAgents",
+     "score": 32,
+     "relevance_reason": "ChipAgents – Branchenbegriff: Export Control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "zainar",
+     "name": "ZaiNar",
+     "score": 32,
+     "relevance_reason": "ZaiNar – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "exa",
+     "name": "Exa",
+     "score": 32,
+     "relevance_reason": "Exa – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rogo",
+     "name": "Rogo",
+     "score": 32,
+     "relevance_reason": "Rogo – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "nscale",
+     "name": "Nscale",
+     "score": 32,
+     "relevance_reason": "Nscale – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "conduct",
+     "name": "Conduct",
+     "score": 32,
+     "relevance_reason": "Conduct – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "valkai",
+     "name": "Valkai",
+     "score": 32,
+     "relevance_reason": "Valkai – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "logicorigin",
+     "name": "LogicOrigin",
+     "score": 32,
+     "relevance_reason": "LogicOrigin – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "runlayer",
+     "name": "Runlayer",
+     "score": 32,
+     "relevance_reason": "Runlayer – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "latentworlds",
+     "name": "LatentWorlds",
+     "score": 32,
+     "relevance_reason": "LatentWorlds – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "agentphone",
+     "name": "AgentPhone",
+     "score": 32,
+     "relevance_reason": "AgentPhone – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "astrocade",
+     "name": "Astrocade",
+     "score": 32,
+     "relevance_reason": "Astrocade – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "atomcrest",
+     "name": "AtomCrest",
+     "score": 32,
+     "relevance_reason": "AtomCrest – Branchenbegriff: Export Control (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "rayneo",
+     "name": "RayNeo",
+     "score": 32,
+     "relevance_reason": "RayNeo – Branchenbegriff: Export Control (Sektor KI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "momentive",
+     "name": "Momentive",
+     "score": 32,
+     "relevance_reason": "Momentive – Branchenbegriff: Export Control (Sektor Halbleiter)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "politik_news",
+   "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUDVfQXh2b3pSQ0lOQ2FQUVZqVzl6cWRsMlRPaERTWWtoaFpFMEUzY2pld2dWT3pWTk9EUDRKSlhueVZ3MHBNRjBpQ1p3N2xFamcxbDFRRkdlYzF6NFJtamJONDRzYmtu?oc=5",
+   "sources": [
+    {
+     "source": "politik_news",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUDVfQXh2b3pSQ0lOQ2FQUVZqVzl6cWRsMlRPaERTWWtoaFpFMEUzY2pld2dWT3pWTk9EUDRKSlhueVZ3MHBNRjBpQ1p3N2xFamcxbDFRRkdlYzF6NFJtamJONDRzYmtu?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-26T23:29:45Z",
+   "last_changed": "2026-12-26T23:29:45Z",
+   "aenderungen": [],
+   "keys": [
+    "politik|moea taiwan|2026-12-26|trump sign chip export control law limited impact tsmc new c"
+   ]
+  },
+  {
    "id": "f6eadbaf5f3f",
    "dedupe_key": "regulations_gov|nuclear regulatory commission|2026-12-28|ende kommentarfrist general matter inc general matter paducah enrichment facility notice intent conduct scoping process prepare environmental impact statement",
    "key": "fr|2026-24127|comment_deadline",
@@ -28530,7 +28810,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-19T13:29:39Z",
    "aenderungen": [],
    "keys": [
@@ -28578,7 +28858,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28626,7 +28906,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -28674,7 +28954,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -28960,7 +29240,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29404,7 +29684,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30270,7 +30550,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -30894,7 +31174,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -31159,7 +31439,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -33983,7 +34263,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -34271,7 +34551,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -36475,7 +36755,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -37313,7 +37593,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -37461,7 +37741,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -39771,7 +40051,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -40059,7 +40339,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -41265,7 +41545,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -41606,7 +41886,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -41910,7 +42190,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -41986,7 +42266,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43896,7 +44176,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44000,7 +44280,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -44288,7 +44568,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -44576,7 +44856,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -45202,7 +45482,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -45907,7 +46187,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -46055,7 +46335,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -47267,7 +47547,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -47555,7 +47835,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -48181,7 +48461,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -48557,7 +48837,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -48705,7 +48985,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -48906,7 +49186,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49592,7 +49872,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -49880,7 +50160,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -49993,7 +50273,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50750,7 +51030,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -51608,7 +51888,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -51800,7 +52080,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -51848,7 +52128,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52834,7 +53114,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -53122,7 +53402,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -54077,7 +54357,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -54409,7 +54689,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -54557,7 +54837,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -55769,7 +56049,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -56057,7 +56337,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -56683,7 +56963,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -56831,7 +57111,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -57119,7 +57399,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -58002,7 +58282,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -58290,7 +58570,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -58916,7 +59196,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -59393,7 +59673,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -59725,7 +60005,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -60652,7 +60932,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -60940,7 +61220,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -61895,7 +62175,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -62183,7 +62463,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -62331,7 +62611,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "retail",
+    "makro_key": "ppi",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -62340,7 +62620,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T00:29:34Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -63444,7 +63724,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -63732,7 +64012,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -64402,7 +64682,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -64734,7 +65014,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -64882,7 +65162,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -66094,7 +66374,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -66382,7 +66662,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -67052,7 +67332,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -67625,7 +67905,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -67861,7 +68141,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "retail",
+    "makro_key": "ppi",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -67870,7 +68150,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T00:29:34Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -68645,7 +68925,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -68933,7 +69213,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-25T23:29:39Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -68980,7 +69260,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69028,7 +69308,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -69076,7 +69356,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -69124,7 +69404,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -69172,7 +69452,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -69220,7 +69500,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69268,7 +69548,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -69316,7 +69596,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -69364,7 +69644,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -69420,7 +69700,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69467,7 +69747,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69515,7 +69795,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69563,7 +69843,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -69611,7 +69891,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -69659,7 +69939,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -69715,7 +69995,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69763,7 +70043,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-26T22:29:38Z",
+   "retrieved_at": "2026-12-26T23:29:45Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -70626,14 +70906,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 24,
-   "abgerufen_am": "2026-12-26T22:29:38+00:00"
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-26T22:29:38+00:00"
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   },
   "house": {
    "ok": true,
@@ -70682,7 +70962,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 36,
-   "abgerufen_am": "2026-12-25T23:29:39+00:00"
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   },
   "fred": {
    "ok": true,
@@ -70730,22 +71010,22 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-25T23:29:39+00:00"
+   "anzahl": 1,
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   },
   "manuell": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-26T22:29:38+00:00"
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   },
   "bea": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 24,
-   "abgerufen_am": "2026-12-25T23:29:39+00:00"
+   "abgerufen_am": "2026-12-26T23:29:45+00:00"
   }
  },
  "log": [
