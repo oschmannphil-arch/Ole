@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-26T11:29:44+00:00",
- "ende": "2026-12-26T11:31:13+00:00",
- "modell": "gemini-4-hydrogen",
+ "letzter_lauf": "2026-12-26T12:29:46+00:00",
+ "ende": "2026-12-26T12:56:34+00:00",
+ "modell": "gemini-3.5-flash-lite",
  "neue_meldungen": 8,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 8,
+ "uebersprungen": 2,
+ "verarbeitet": 8,
+ "offen": 0,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
-   "gemini-4-hydrogen": 5,
-   "gemini-3.5-flash-lite": 2
+   "gemini-4-hydrogen": 6,
+   "gemini-3.5-flash-lite": 3
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "8 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 101,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.0,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 0,
   "kuerzel": 58
  },
  "termine": {
@@ -68,8 +72,8 @@
   "eintraege": 30
  },
  "kalender": {
-  "ok": true,
-  "fehler": "",
+  "ok": false,
+  "fehler": "congress: HTTP 520; congress_bills: HTTP 520",
   "eintraege": 614,
   "neu": 0
  },
@@ -108,9 +112,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 190,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
