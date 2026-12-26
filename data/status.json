@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-25T23:29:39+00:00",
- "ende": "2026-12-25T23:30:48+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 15,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 15,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-26T00:29:34+00:00",
+ "ende": "2026-12-26T00:35:19+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 23,
+ "uebersprungen": 2,
+ "verarbeitet": 23,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 5
+   "gemini-4-hydrogen": 14,
+   "gemini-3.5-flash-lite": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,14 +32,11 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "15 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
-  "ohne_analyse": [
-   "pure lithium",
-   "sakana"
-  ],
+  "ohne_analyse": [],
   "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
@@ -88,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 36,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -112,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 199,
+   "anzahl": 205,
    "fehler": ""
   },
   {
@@ -136,13 +137,13 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 2,
    "fehler": ""
   },
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 8,
+   "anzahl": 3,
    "fehler": ""
   },
   {
