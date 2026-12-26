@@ -27424,5 +27424,47 @@
   "veroeffentlicht": "2026-12-26T02:08:19+00:00",
   "bewertet_am": "2026-12-26T08:34:32+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "30ae61fe16b3f703",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Finanzmedien berichten über die Bewertung und das künftige Wachstumspotenzial von NVIDIA, wobei ein Analyst eine Marktkapitalisierung von 8,4 Billionen US-Dollar bis Ende 2027 für möglich hält.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der weltweit führende Anbieter von KI-Beschleunigern und Rechenzentrums-GPUs mit einem starken Software-Ökosystem (CUDA). Das Unternehmen profitiert massiv vom globalen Ausbau der KI-Infrastruktur und weist herausragende Finanzkennzahlen auf.",
+  "risiken": "Mögliche Exportbeschränkungen, zunehmender Wettbewerb durch eigene Chips großer Cloud-Anbieter sowie eine eventuelle Abkühlung der KI-Investitionszyklen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "META_TITLE_QUOTE - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+  "veroeffentlicht": "2026-12-26",
+  "bewertet_am": "2026-12-26T10:38:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
