@@ -3,32 +3,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "TSM",
   "urteil": "positiv",
-  "fazit": "Taiwan Semiconductor Manufacturing (TSMC) profitiert massiv vom globalen KI-Boom, verzeichnet Rekordumsätze für das vierte Quartal und wird durch offizielle US-Investitionen (Spatenstich in Arizona) sowie umfangreiche Insider-Käufe gestützt. Das Unternehmen weist eine starke Marktführerschaft auf und hat keine gravierenden offenen Risiken.",
-  "kursanalyse": "TSMC notiert bei 348.11 USD und verzeichnet auf Jahressicht eine Rendite von 17,8 %, trotz eines Abwärtstrends in den letzten Monaten (-22,6 % auf 3M) und einem Abstand zum 52-Wochen-Hoch von -28,1 %. Der Volumenfaktor liegt bei moderaten 0,3.",
-  "mustervergleich": "Der Mustervergleich (5 Treffer, hohe Ähnlichkeit von 0,88-0,9) zeigt sehr starke Median-Renditen von 10,6 % nach 20 Tagen (80 % positiv, Grundrate 2,9 %) und 31,7 % nach 60 Tagen (100 % positiv, Grundrate 8,4 %); zu beachten ist die geringe Fallzahl.",
-  "nachrichtenlage": "Aktuelle Meldungen vom Dezember 2026 belegen, dass TSMC voraussichtlich 90 % des Foundry-Wachstums im vierten Quartal einfahren wird, Rekordverkäufe vermeldet (Q4-Umsatzprognose 52,3–54,3 Mrd. USD) und prominente Insider-Käufe von mehreren Vice Presidents und dem CEO verzeichnet wurden.",
+  "fazit": "Der offizielle Spatenstich für die massive Expansion in Arizona im Beisein von Präsident Trump sowie starke Insiderkäufe untermauern die herausragende Marktstellung von TSMC. Angesichts einer hohen Auslastung von 97 %, angekündigten Preiserhöhungen und starken Fundamentaldaten ist das Urteil positiv.",
+  "kursanalyse": "TSMC (TSM) notiert bei 348,11 USD (Stand 24.12.2026). Die 1-Jahres-Rendite beträgt 17,8 % bei einer Volatilität von 62,5 %. Die Auslastung liegt bei 97 %, und für 2027 sind Preiserhöhungen bei fortgeschrittenen Nodes um 5–10 % geplant. Mehrere Insider-Käufe (u.a. von Chairman/CEO Wei Che-Chia und VPs im Dezember 2026) signalisieren starkes internes Vertrauen.",
+  "mustervergleich": "Der Mustervergleich (5 Treffer, Ähnlichkeit 0,88–0,90) zeigt einen Median von 10,6 % nach 20 Tagen (80 % positiv gegenüber 62 % Grundrate) und 31,7 % nach 60 Tagen (100 % positiv gegenüber 67 % Grundrate) bei einer geringen Fallzahl.",
+  "nachrichtenlage": "Neben dem offiziellen Besuch und der Unterstützung durch die US-Regierung beim Arizona-Projekt berichten Medien über eine dominante Q4-Foundry-Prognose (Capture 90 % des Q4-Wachstums) und geplante Preiserhöhungen im Jahr 2027.",
   "chancen": [
-   "Dominante Marktstellung mit Erwartung von 90 % des vierten Quartals Foundry-Wachstums",
-   "Starke politische Unterstützung und Expansion in den USA (Arizona)",
-   "Zahlreiche und kontinuierliche Insider-Käufe von Führungskräften im Dezember 2026",
-   "Starke historische Musterentwicklung nach ähnlichen Chartphasen"
+   "Dominante Marktführerschaft und voraussichtlich 90 % Anteil am Q4-Foundry-Wachstum",
+   "Starke Insider-Käufe im Dezember 2026 durch Management und Führungskräfte",
+   "Hohe Auslastung von 97 % und geplante Preiserhöhungen von 5–10 % für 2027"
   ],
   "risiken": [
-   "Geopolitische Spannungen rund um Taiwan",
-   "Zyklische Risiken im Halbleitersektor und mögliche Verzögerungen bei Fabrikbauten",
-   "Aktueller mittelfristiger Abwärtstrend im Kursverlauf (-28,1 % zum Jahreshoch)"
+   "Geopolitische Spannungen und Risiken bei der Umsetzung neuer US-Handels- und Exportkontrollgesetze",
+   "Hohe Investitionskosten für den weltweiten Fabrikbau",
+   "Lieferketten- und Compliance-Herausforderungen für taiwanesische Firmen"
   ],
   "beobachten": [
-   "Offizielle Veröffentlichung des Januar-Monatsberichts 2027",
-   "Entwicklung der Quartalszahlen für Q4 2026",
-   "Umsetzung der Subventions- und Steuerabkommen in den USA (Brazos County / Arizona)"
+   "Inkrafttreten und Auswirkungen neuer US-Chip-Exportkontrollgesetze",
+   "Veröffentlichung der Januar-Umsatzzahlen und Q4-Finanzergebnisse",
+   "Fortschritte bei der Kapazitätserweiterung in Arizona"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "TSMC",
   "score_bei_analyse": 96,
-  "analysiert_am": "2026-12-25T06:30:56+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "TSM",
@@ -256,7 +255,7 @@
      [
       "2026-02-13",
       121.0,
-      362.3733
+      362.3734
      ],
      [
       "2026-02-20",
@@ -271,12 +270,12 @@
      [
       "2026-03-06",
       111.9,
-      335.2023
+      335.2022
      ],
      [
       "2026-03-13",
       111.7,
-      334.6286
+      334.6285
      ],
      [
       "2026-03-20",
@@ -286,7 +285,7 @@
      [
       "2026-03-27",
       108.2,
-      324.0951
+      324.0952
      ],
      [
       "2026-04-03",
@@ -316,7 +315,7 @@
      [
       "2026-05-08",
       136.3,
-      408.3475
+      408.3476
      ],
      [
       "2026-05-15",
@@ -336,7 +335,7 @@
      [
       "2026-06-05",
       137.5,
-      411.8093
+      411.8094
      ],
      [
       "2026-06-12",
@@ -503,7 +502,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4987
+      185.4988
      ],
      [
       "2026-01-23",
@@ -553,7 +552,7 @@
      [
       "2026-03-27",
       87.9,
-      166.8713
+      166.8712
      ],
      [
       "2026-04-03",
@@ -573,7 +572,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4635
+      207.4634
      ],
      [
       "2026-05-01",
@@ -780,7 +779,7 @@
      [
       "2026-01-30",
       94.1,
-      328.8775
+      328.8774
      ],
      [
       "2026-02-06",
@@ -835,7 +834,7 @@
      [
       "2026-04-17",
       115.7,
-      404.4139
+      404.4138
      ],
      [
       "2026-04-24",
@@ -845,12 +844,12 @@
      [
       "2026-05-01",
       119.9,
-      419.0768
+      419.0767
      ],
      [
       "2026-05-08",
       122.4,
-      427.7511
+      427.7512
      ],
      [
       "2026-05-15",
@@ -1561,7 +1560,7 @@
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -1576,7 +1575,7 @@
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
@@ -1596,7 +1595,7 @@
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
@@ -1611,7 +1610,7 @@
      [
       "2026-03-13",
       95.2,
-      590.6739
+      590.674
      ],
      [
       "2026-03-20",
@@ -1646,7 +1645,7 @@
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -1656,12 +1655,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -1726,7 +1725,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -1894,20 +1893,44 @@
     "grundrate_positiv_60t": 67
    },
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
-    "titel": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth - www.thelec.net",
-    "quelle": "www.thelec.net",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05QUdaSDRmRC1oSG82UDFLeHg3SVBXT1FHd3gzeV9IX0g3eFdfRERmZVlWWk5idy1PTDRCZ2xEang2LVBXVUEtUmJ0MFdtZHV2dG92VXl5NEdvNHV6VmEzUE9mUm1yRGc?oc=5"
+    "titel": "Trump to Sign Chip Export Control Law; Limited Impact on TSMC, New Compliance Challenges for Taiwan Firms - International Business Times",
+    "quelle": "International Business Times",
+    "datum": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGUDVfQXh2b3pSQ0lOQ2FQUVZqVzl6cWRsMlRPaERTWWtoaFpFMEUzY2pld2dWT3pWTk9EUDRKSlhueVZ3MHBNRjBpQ1p3N2xFamcxbDFRRkdlYzF6NFJtamJONDRzYmtu?oc=5"
    },
    {
     "titel": "TSMC widens foundry lead as AI boom lifts rivals - digitimes",
     "quelle": "digitimes",
     "datum": "2026-12-25",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWnJnNnI3MHlyaFNPeGdhYjdscmVpd1dUUjBZek1qdG9wYnRSeThhSzdEZndtT2hqMjUwdTM1ZUw3YUpyMGZMUjkzaTNCbTNUb2pyUjhPeGlhNFpFWVRSZ1pTWC01QTZDNWZ2OWg5WEowMExJX0J2YTJrZlYwdFJTUGVfMkRSQlJoM2c?oc=5"
+   },
+   {
+    "titel": "Tucson seeks its share of TSMC's Phoenix chip boom - PinalCentral.com",
+    "quelle": "PinalCentral.com",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSjJaTnh5WktEYWlfWWZENlFCaUR4b3Jjb0kxa2dfeHM5d2xJSEpfQVR1S2xxOGdWbW9GblJnMUJ5d2dvbERQS0RfSFk4dm02NFNfN0YzTlpsRFk4dnVMR25Qd0VCbnRpXy1LdW01N194X0l4S0E5WEFsbnhuN3pDOWpFZUtGRXZjaHdYWThRNEhQOHJvaXp5VFBHTVQ0c3R6N19pb3dZYUhzdF9qUjNWZjV2enZoRDNkLVhQaGZrNElrNnNZbExTS1FWdENMTnE5NUswdkpISlRjbWdNM0RlcHYtdw?oc=5"
+   },
+   {
+    "titel": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth - THE ELEC, Korea Electronics Industry Media",
+    "quelle": "THE ELEC, Korea Electronics Industry Media",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05QUdaSDRmRC1oSG82UDFLeHg3SVBXT1FHd3gzeV9IX0g3eFdfRERmZVlWWk5idy1PTDRCZ2xEang2LVBXVUEtUmJ0MFdtZHV2dG92VXl5NEdvNHV6VmEzUE9mUm1yRGc?oc=5"
+   },
+   {
+    "titel": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback - Barchart.com",
+    "quelle": "Barchart.com",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGFaazhVS0p4ZUJNTmdkSkc2amk0QmV3TjluR3lkRUZwZnh1MnpBVTMyTkxsYzNGSUdxcGlaNzRYU0hYSmNNc3AwSkYwUElTdnRMcFhDajZUdFg3Y1hraFp0eWtrZk8yQTdYZnFsSGxPVGxUZ2hhWUh5LWtaWGJIRFVKc1FsekdfVC1iSVZxbVZzSDBCNGtOMXBKcHNLZ19WMXZGMFlST2l2MmNQMjZfNkZkSFY?oc=5"
+   },
+   {
+    "titel": "China’s First 8-Inch Silicon Photonics Fab Trails TSMC and GlobalFoundries’ 12-Inch Lines, But Its 90nm Process Needs No EUV Scanners to Scale AI - Wccftech",
+    "quelle": "Wccftech",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNGhFR202dzBRRmRBdWY2ZU9rZ2E0MS0tdEJNZ2g5UTV4a29mYm4wOGZkaUU5UVpLR2RnZHowcEgyb2ZQWk5sVU9VVU5zb2pENzIxRXR3c1REUW1yNEtuZGJsODMwVTFCdWVHNGVKUWNMMkd4MVVPTm82TVd6ak1BV1llNUVkZVNlNEtn0gGQAUFVX3lxTE1heE1NUEpmdGFQUTZ1TE83bm52ODFPOFJPb2R4T3ZJUXZoUkdXZWl0aEUwdm9ZVnE0ZGRzcVpQQ1NLaXdTcHRTb2RtTDJhQkVKVUpseUJKNjMzd2w3b283NHJZMmx6Z2xBWDc5M0dqbUl2TFR4d3RMMjZERVREcWhDMFlDSURla1VPdDJQN1JTdw?oc=5"
    },
    {
     "titel": "Halo Fest Day 2 Recap | Halo - Official Site (en) - Halo Waypoint",
@@ -1922,40 +1945,16 @@
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS0pqVThralhXX2pWb0ZMQlgxUUF3XzJPVVlyM0lGdnJLZldFMjRlSWEwNUpaNjkxZ3Y3LTFKRmJzUTBjeUpmbW1qVWJqd3o4S2t4ekd2UFNuWEZ2aHJMSDZBd25ZZU5CZVJSbmNhLURQYVVHQ2U3cEYydUNFdVlwbHVteTR6RlUyUVJtR3BHMzB5QngwZmNOV1RQR0RBZWxVczRlRnFKa1R5aDk5Y2QwMDNnMXhzTVlvSFJ6ZGRPYWFOVmZOS1VYdkVISVJnOEdnRDMtUk5TSV9nM29CQ25zak5rNA?oc=5"
    },
    {
-    "titel": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. - The Motley Fool",
-    "quelle": "The Motley Fool",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaDdGdTdWaWp3bUN5N3F4VlhBLXB6eE11X3RzMFdselZUaDN3NHh6WXRIWC1XRUNDM25IZXZDRWFobjhWRDhRT0VlbDFjTHEwUFE3ZEw1a3JYLTcyN2Qyd1VwakFzTUUtSjFMeDZnajVvUDBPOFZwbGRhaDBNYnRZbmJnQWVoekx3bVllNkJmNF91WkR4V3k5aUlTdkc1dUFmWU84bndvSEN5dEx0UERnSjJmdlIyZTBxR3AyNDVaTHl0WlhSM0tNZnZxTlV6LV83Z1ZKWGtKd0VLU2d0c2tDSndPbmpvS3Z0Q3J4cw?oc=5"
+    "titel": "ETFs Are Net Sellers of Taiwan Semiconductor (TSM) on Wednesday - GuruFocus",
+    "quelle": "GuruFocus",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVk1jdm9VZ2NRSHhkVFpOaFVHRFlVVEdsd09WZTN0WWxRT05rcE95akZNV0RTZDU1RGJURTI3NGpmRkJ6SDNnQXZKZldlVFZOaDk5cXhyR2JHN2ZLTXNhMkxublRYdmRqMWd3SkhxXzhta0RSMDBaVEFLODVHa0lZNi10RDRQQVZnYm42TlkyYlJGMldLQXZqM3ZKOENpTWY2Nnc?oc=5"
    },
    {
-    "titel": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027. - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5"
-   },
-   {
-    "titel": "TSMC Is 28% Below Its High. A Vice President and Another Executive’s Spouse Just Bought $171,000 of Stock - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjlXeFFLbzJMRlFveFJxR01vRTI3Tk9vTkpuWDFOUnUtYll4TFBDTkJWM3VZd2JaRkRqUUlYa3A2NWZvQl8xUXN1MlJKdUJjVHR5MHFFeGMxTjYyQWNTQ3UtUjFwVktsZGY4bmZYdXhXaXFKdzZ4T0JVUEdrZTEyamktSlRwN180ODdVVzdKcE9Odw?oc=5"
-   },
-   {
-    "titel": "TSM Gets A $9M ARK Vote Of Confidence As Cathie Wood Trims Shopify And Anthropic - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVm9UTVJZcEhJR3ZMMUVod2JaMkplSXBOWE4wZE93MjJ3U3k3bDZOb05fRHdIelAtOTd5NnBNVmE0a1NxcUFNUlhUQ0pfOEJKV1pwTU5VN1hzTUZrWHBvcVhTNC15RllQRG9Ja1FIYVk1Q2RWUTg2clVjazBwVWx1aHFGam5Qd0Y3dnVkLVN3?oc=5"
-   },
-   {
-    "titel": "Brazos County sets public hearing on proposed TSMC tax deals - KBTX News 3",
-    "quelle": "KBTX News 3",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZVBfMW5zNU01aXNTUE9QZE96N01qWmk3YW9MWmZ5UWNqU3o4SG01SFQwRFFFY2xjUzkyT2RVZ2YwX3gwdEg2bFZfd0Mzc1Rxbk1TU2ZraFpnWm1HOFM3WUljZDBtR0lPUTlQQVczbVREbUlMOVNSenE0TXZIdlNFQ0FYMEVLV25Fa244YlRIQTUxRFNs0gGoAUFVX3lxTE8wWVhlOGl3Uk5sYmM0dW9xck1aY0RkODJESWhVWE1WeUQxNmNaU2hRNDd4b2FNMDVOQlMxanhKTzhuYm9rZnc2UUFEcmRQZ1M1TE9XM2YyX2xtWmVDSU1CT1NkZ1RJQXVKSGJGM1c1R3VsOVBkOWI1RUFHcmhFUnlaenpCYjBEN09FY0VKbkFiNFBMVXdPNjUwajh2NXI1VzNqQk1XVlEwcg?oc=5"
-   },
-   {
-    "titel": "Brazos County seeks residents for new community working group on TSMC project in Precinct 1 - KXXV",
-    "quelle": "KXXV",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelh2dndNR3ltLXhOVlN3RjVCX0pQQmVZS2lVemJwUUtJbWpTRXUxOVRKS0s3enpNQUNQcmpMQkl1TWpTbk9OZDNSQ1lGMXlWMnZrcnA5QXd1SXdIa2VVb1VkSi1neUJRcDNENUhHSFJNcVR4VDc3Z05mOF9XTW9ydWRqbHh0ZERuZGZIRDdpV2NwbWdwa1puRW5tN3BkN19BcEc1OFROU01wVkIxVFE5djF3LTBjWXJ0OERlWThxUTg2UjNCWHlR?oc=5"
+    "titel": "TSMC Plans 5%-10% Advanced-Node Price Increases in 2027 as Utilization Hits 97% - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRjcwOVlTUXRGTGYwRzRFMWFMZk1aYVhjS0dPQ2sxdmtCelFGVlUwWnJ5c1NrVVJCMGFyN1pIR3pUaTNodEpXbk9Ubk9OSWk3WVdJY0pfTWx3dGtlcTJsVE9KLXlGRDcyNXBFc0V6OVRmV1l5YktUVzNkLXcxZHJFaHhNRG9fTDFDYzVwM2kzcXJud2podk9qZFBZX3h0cHNaNWNudXZudTA1R295MkhCYkNTZGU2MUNJVkJCcS1kX05mR1M0ZWpQZkVEMHNVekVxSDlsR2lR?oc=5"
    }
   ]
  },
@@ -29425,33 +29424,33 @@
  },
  "mtar": {
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
-  "boersenkuerzel": "MTARTECH",
+  "boersenkuerzel": "MTARTECH.NS",
   "urteil": "neutral",
-  "fazit": "MTAR Technologies plant eine signifikante Expansion in Telangana im Wert von 1.000 Crore Rupien und zeigt starke operative Zuwächse, verzeichnete jedoch Insiderverkäufe. Obwohl die fundamentale Entwicklung positiv ist, gebietet die strenge Bewertung ein neutrales Votum.",
-  "kursanalyse": "Die Aktie (MTARTECH.NS) notiert bei 7.366,50 INR und zeigt mit einer Rendite von 30,2% im letzten Monat und 200,6% auf Jahressicht einen starken Aufwärtstrend. Der RSI liegt bei 68,8.",
-  "mustervergleich": "Ähnliche Kursmuster (Ähnlichkeit 0,83–0,84) weisen auf Sicht von 20 Handelstagen einen Median von +14.8% auf (gegenüber einer Grundrate von +0.3%), auf Sicht von 60 Handelstagen jedoch einen Median von -17.7% (Grundrate +0.9%). Die Fallzahl ist gering.",
-  "nachrichtenlage": "Promoter und Insider (u.a. K Shalini und Mitta Madhavi) haben kürzlich Aktien veräußert, während die Promoter bestätigten, dass keine Aktienbelastungen (Share Encumbrance) im Fiskaljahr 2026 vorliegen. Die Nettoverkäufe im September 2026 stiegen stark an.",
+  "fazit": "Das starke Umsatzwachstum und die geplante Expansion in Telangana im Wert von 1.000 Crore Rupien unterstreichen die solide operative Entwicklung von MTAR Technologies. Da es sich jedoch um ein Memorandum of Understanding handelt und Risiken durch die Projekt- und Staatsabhängigkeit bestehen, bleibt das Urteil neutral.",
+  "kursanalyse": "Die Aktie MTARTECH.NS zeigt einen starken Aufwärtstrend mit einer 1-Jahres-Rendite von 200,6 % und einem Kurs von 7366,5 Rupien. Stand September 2026 stieg der Netto-Umsatz standalone um 199,99 % im Jahresvergleich auf 406,77 Crore Rupien.",
+  "mustervergleich": "Der Mustervergleich zeigt basierend auf 5 Treffern (Ähnlichkeit 0,83–0,84) einen Median von 14,8 % nach 20 Tagen (80 % positiv gegenüber 52 % Grundrate) und -17,7 % nach 60 Tagen (40 % positiv gegenüber 52 % Grundrate) bei einer geringen Fallzahl.",
+  "nachrichtenlage": "Die Promoter haben bestätigt, dass im Fiskaljahr 2026 keine Aktien belastet (share encumbrance) wurden. Zudem treibt das Unternehmen seine Expansion in Telangana voran.",
   "chancen": [
-   "Starkes Umsatz- und Nettowachstum im Bereich Präzisionstechnik",
-   "Geplante Expansion in Telangana im Wert von 1.000 Crore Rupien",
-   "Starke historische Kursdynamik und hohe Nachfrage in Nuklear- und Rüstungssektoren"
+   "Starkes Umsatzwachstum mit Stand September 2026 (Nettoumsatz +199,99 % im Jahresvergleich)",
+   "Geplante Telangana-Expansion über fünf Jahre im Wert von 1.000 Crore Rupien",
+   "Kritische Positionierung in hochgradig regulierten Sektoren wie Nuklear, Raumfahrt und Verteidigung"
   ],
   "risiken": [
-   "Kürzliche Insiderverkäufe durch Personen nahe dem Management",
-   "Hohe Projektabhängigkeit von staatlichen Aufträgen und langen Zyklen",
-   "RSI im oberen Bereich deutet auf temporäre Überhitzung hin"
+   "Hohe Projektabhängigkeit von staatlichen Aufträgen und langen Entwicklungszyklen",
+   "Kurzfristige Muster zeigen nach 60 Tagen historisch negative Medianrenditen",
+   "Hohe Volatilität im Sektor für Präzisionstechnik und Verteidigung"
   ],
   "beobachten": [
-   "Weitere Insider-Transaktionen",
-   "Umsetzung des MoUs zur Expansion in Telangana",
-   "Auftragseingang in den Bereichen Nuklear und Raumfahrt"
+   "Umsetzung des MoUs zur Telangana-Expansion",
+   "Auftragseingang in den Segmenten Nuklear und Verteidigung",
+   "Wichtige US-Makrodaten und anstehende regulatorische Fristen im Januar 2027"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "MTAR Technologies",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "MTARTECH.NS",
@@ -30466,7 +30465,7 @@
      [
       "2026-02-06",
       72.5,
-      259.8684
+      259.8685
      ],
      [
       "2026-02-13",
@@ -31237,12 +31236,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -31252,7 +31251,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -31262,7 +31261,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -31272,17 +31271,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -31297,7 +31296,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -31317,17 +31316,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -31337,12 +31336,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -31407,7 +31406,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -31602,9 +31601,15 @@
     "grundrate_positiv_60t": 52
    },
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
+   {
+    "titel": "MTAR Technologies Share Price - Live NSE: MTARTECH Stock Price & Chart - Upstox",
+    "quelle": "Upstox",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmQjk4Qkx3cEQ5alhDdU9aNWVpY29QNUdISjNRcVZnTFlvZFBvWHpuWkE2RG1WcHE5RVVvX2Z0VUZpS1k1UGlTMEtWdG5UU0YtTUl4eHdJMzctNGEzR2NMbzBSQVV2bm5OdERsYlN1YVpkdw?oc=5"
+   },
    {
     "titel": "MTAR Technologies Ltd. Market Cap – NSE:MTARTECH - TradingView",
     "quelle": "TradingView",
@@ -31612,10 +31617,10 @@
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tQ1pab3puOFZHSWdZNzN6X1FmV0RySHhmVF9ycVdKeGRwU1NFNVVnVzQzejlQbUlTcDRGZjY0VzUtcVVxbWZpSUYzUnV1c3kxQlVtbVpUOUNSVzAtNkg5MzFoWl9tM3c3SkUxenhfTy1zelk2ZmNscnBYdw?oc=5"
    },
    {
-    "titel": "MTAR Technologies Share Price - Live NSE: MTARTECH Stock Price & Chart - Upstox",
-    "quelle": "Upstox",
+    "titel": "Sterlite Tech to Cupid: Top 10 NIFTY 500 stocks that delivered standout returns in 2026 - Dailyhunt",
+    "quelle": "Dailyhunt",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmQjk4Qkx3cEQ5alhDdU9aNWVpY29QNUdISjNRcVZnTFlvZFBvWHpuWkE2RG1WcHE5RVVvX2Z0VUZpS1k1UGlTMEtWdG5UU0YtTUl4eHdJMzctNGEzR2NMbzBSQVV2bm5OdERsYlN1YVpkdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORDdlTGM4SFlrN3RSaVBIM3IxanJKOFV4THR3SnNhbFVhalk1YXRKVVNKR2pmNnNDZ3NzMzZtVkpPckJ1V19hSGFZcHluNmhQeV9WdklZLU5OR1RBV1VqV19RRWlLeGt0bV9DY08yUkROb0Q3T3NVaGxFeE5TMHR0WGJxYkxFOElxMjFfMFdaRHM4WjdoR1RvZnk2eHlLSW9FUDFQOGRXNXpLeUloX0ZqYWZLbGI5QXhpVjBhemdGc1hldnJMMWwwX1ozZXlsYnJPajJiOWM1cnFXZ0dTaHZjV0tNUWd0TDJ4RWpUUnB0Uzd4Qmlsanh6OE5Sbw?oc=5"
    },
    {
     "titel": "MTAR Technologies promoters confirm no share encumbrance in FY26 - scanx.trade",
@@ -31624,16 +31629,16 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzlrVU9OTHlsQnJjdTFfWDhGMmttYzk0SWlFYVA4amxwMXhfRjdmTHlTdFdDNkl0dGpjWUhRRGwzMi13V2dyczlXZW5uM1pBOGprWEluRV9sYzVMVklva2pvZnlrTXNlNXFoWEw3VWRVOTdGUkVEX3Vma0ZQb0FhaG1ncHpTRGpRSk5jTDI5blEtbWJGWFlBT1dJSkRvT2c5TDJjeUJZcHZIVVRsck0yVG5XRVVLMXhYRjFzalVB?oc=5"
    },
    {
-    "titel": "MTAR Technologies promoter Mitta Madhavi sells 9,000 shares - scanx.trade",
-    "quelle": "scanx.trade",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY3RmUnlJTFhEUXl5TVBJTDB5M2c5TEVXU0VtcmV0WVNSOTBrdHMzVXBSZl84WmdjeHdlZ1pEa0puWVRJLUNzbTlPQk90SmFnTkNVWm9TaWJxY3JOeXd1eDVDbEItQVlwS2ZxUUlsRkdEUDdXb0I2ZFdLSV9GUUJaTXM4dzJoSVYwWVRzYnoyeFhNRm5ZVkNQSHlCT0cybFZpYWpmaVBUUUpFYUFTamgzc0RuUjVXQUU?oc=5"
-   },
-   {
     "titel": "Defence Stocks 2026: Sigma Jumps 408%, MTAR Gains 197% - HDFC Sky",
     "quelle": "HDFC Sky",
     "datum": "2026-12-23",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOejZYbVZJeGZiMnFlRHlvMFRCUVk2a21YMjRYd0NiVDZCYVd3aS1GR3d5RnljOUlHaEk0TUh2QlBROGhwNVl1cnp2b2gxeTNxZGRKOER3TGlIRTN0ZnR2YlVIalp4dUdueG14a3dCRDNkNjFiUi1IaEotY201N1RsNS1HS2praE9rWWxnWVhaUXpyLVNsRHM1eGgxR2lQYkpRVFZyZW16MVF2N0IwRVpRSGV0aG91elpfanRkYUsxR3Q2LWtBRDZvM3o2NA?oc=5"
+   },
+   {
+    "titel": "Florintree Advisors’ Mathew Cyriac Appointed To IIM Bangalore Board - BW Disrupt",
+    "quelle": "BW Disrupt",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMV9LNVdxek1XWHlVUHRZZHRLSWZpWTVCRDhEb0h2ZHhBMTVxVVFBeEVOeFh0VkE1WUlNemVyckhtejNJbFU0Z1ktSHFzYWZab0lhc3U4bG5ZLUQ4dTJLQ09Ib0lzaUpac1gzTGF2YzVMSkc1Y0E0alpPbmtITjdPVDRCZjUxR3ZmU1JEYldRd1BlNHFlRlBjMDhWNlJIT0hJMGZBOGwwOVdrc1E?oc=5"
    },
    {
     "titel": "Will MTAR Technologies Shares Reach ₹9,000 Soon? - FlipItMoney",
@@ -31648,22 +31653,16 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeXpTbm1sd2x4WmxCRm5uNERIcHlCM1hhVk1zQmMzdFQyWE9CdVhEY2tpa1p6SVNlNUYxMFBSN0tQRURSbUVOZndZdWhRVHE2SVVfV1M0VkgwV1AxdURKd3AwNkprX2Z0TnhENmt3NlRSd0k2cUdrNE5XSEd0elFwVktjcVVUamVEVDhfdmxpT04tRU9oTFZlQmhpQ0ZHR2xGbE83Rk90UXNxS3VzUUJLQTRsVS0xSF9RVmJlYzgwQmNKZ3pHaG5qWmFpelp2ZUlVNUMyUUZpaHY0UW5QdHRv0gHkAUFVX3lxTFBrSE1wSGZkelJfNkQtSlFFWDMzSmZ0RTdYeC1GT29PZkppWnU4NUljbW5xUVF5X2tXN1RTak9FWTdNaGJpWm5NT1FrSDR5Q1RGYnh2S1JoeF94MXoxbUNrYjAwNEk5X2RabU1ERElqdXRPSnRPTUE4clREbFBnSzJQTVE0SFJWMTZ2N0UzQlRWNTRqVGsxTERkVGxTTl9WT2xpdUdxMnU0ZElkcHF1YjJHY2JUdXBNOEdiNEI0S0g3RkZRaUs1U184bXJESnpiYTR1c2ZDN1JvaDNJbzE0YkRyN3NSZg?oc=5"
    },
    {
-    "titel": "MTAR Technologies promoter K Shalini sells 18,000 equity shares - scanx.trade",
-    "quelle": "scanx.trade",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeVBNRnF4OFNXMlhrSlJHaEx2NlpLUE9YVDNiZV9FTUxRNWxob3g5XzUwQ3ZFWWxIc3FrN2lDR0xYOVhxSERuVUpiZTkzVjRJVGlDalNtN0I3SGF0eER4Smc5SkxJV180bVRjT3pjN20tWDVWU1pyQlpueUdyVUkySkhEQWJQbURzN3FXbFpLejkxOF9aMWYzbS1ydzMyRWF4VzVOTVFjcjcxRC1tY24xRVhWYVdDeHlKXzh3Rg?oc=5"
-   },
-   {
-    "titel": "Can MTAR Technologies Share Price Cross ₹9,000 Anytime Soon? Here's What Motilal Oswal Has to Say - Trade Brains",
-    "quelle": "Trade Brains",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOWpZM0l5OWYzVlJCYnBKNTI0WG1UOEV4SnpMNmdBcE16M25Ec19QdXJqZFpyTGNuLU9uMzFoNkx5S3dkZVJpSXBYV2stb0FIbmUxV1BfUzItX0ZwS01ScUIzN2JuMTRyTUFHeUFFVEJuR01WQWlnWXlPT0ZZZzhIai10Rmwwb3ltQ0l5OWtHQ1UxZk5pZ242b1VhZGpvMTF2eUxSclU0TjdkWHVNVU9UOTBLdW5ITzJfM25uUmtVVFJ4UTJnRHN1b3VHQ2hMTU5rZ3paMi1FVQ?oc=5"
-   },
-   {
     "titel": "Top 3 Precision Engineering Stocks Showing Strong Revenue Growth - FlipItMoney",
     "quelle": "FlipItMoney",
     "datum": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY2t4RTJtWFoyZ1FnSllpNmtDUzBDX3NIbzktbDlrdzY2Q2RSSU90bUk1bUYyNWI5WUJfT1V4YUJzUnpWc1pBU2g3THBaNzFxM2trM0xSSzc0T0Y4M1p2bFl5UTQtbEZrQlJzZi1jZDhJNkRYYmpQN0tWLV9WZHhySmI2elg2a0NlNTNYUjdTY0hpa3hOT3c?oc=5"
+   },
+   {
+    "titel": "Nifty India Defence index hits record; Paras Defence, Midhani, HAL, ZEN, Mazagon, GRSE shares rally - Business Today",
+    "quelle": "Business Today",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa3JwR0ZaU3Q1T1lsbXNXcWtMQjhSZGswWVVlWjZxa3BKZE5laTZ1V3BlWEk1V2k5NXNpaEhlSmktZUxGaTRvN25sSk5CWlZsdWZ1cUtjcmRrZzVyLThMSVFhc2dBcUx5SG9tY081alh6RWFFYm9JeUhEN3k0NEpuM0V3anFIb1NmT3BiNjlmTDAyeUVqVm1IeDhzTzBEV29JSUhKcEZwWnUtc3FXeGJzbWdvekFscXltUzc4U3pGd1JvM3YtN2pYRXRQbE85Y0JJOWUzRUtWdnJuSG9GM1VQbDZpdTNEZ3J4N2U1Z3MxRzRxODTSAfgBQVVfeXFMUHJpWXRqU2lVNmJZamFaQnRRNEs2QWxxS1hSMVhTLUFTUWVBM3pUUjhvcXMtWEFsNkxfZnlpV3FvMmZoTGVhSHdLckNJbWswYzZrMU9hRHhBckJ6WmU2SWpTLXF0T3AzNXF6Y1ExV1A1SlZsOHFoRnNTTzZIQWh0YlprM3RsTUtGYUtkQmJLTHRTNUNMS0pPbGtwYk9odXRfVUo2X3MxNmZSYnNjM3k4NG5GNWxONlF6V1llajFETHBuM2ZXNEJfRm5wLWVlUDMyRXVoVENWOW1XTnM1bUFnaXV4SnYtSnJVa0VHVXFxUU9ObHRRVjJLUDg?oc=5"
    }
   ]
  },
@@ -31671,31 +31670,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Runlayer hat eine von ICONIQ geführte Series-B-Finanzierungsrunde über 90 Millionen US-Dollar zur Governance von Unternehmens-KI-Agenten erhalten. Das Segment ist wachstumsstark, aber stark umkämpft.",
-  "kursanalyse": "Keine eigenen Kursdaten vorhanden. Vergleichbare KI- und Software-Werte wie Palantir (PLTR) zeigen starke Aufwärtstrends (Rendite 6m: +94.1%), während Halbleiter-Titel volatile Phasen durchlaufen.",
-  "mustervergleich": "Keine Mustertreffer verfügbar.",
-  "nachrichtenlage": "Die Finanzierungsrunde über 90 Millionen USD unterstreicht das hohe Interesse prominenter Investoren wie ICONIQ, Satya Nadella und Mustafa Suleyman an KI-Agenten-Sicherheit.",
+  "fazit": "Runlayer hat eine von ICONIQ geführte Series-B-Finanzierungsrunde über 90 Millionen US-Dollar zur Governance von Unternehmens-KI-Agenten erhalten. Trotz prominenter Investoren und hoher Nachfrage nach KI-Sicherheitslösungen überwiegen in der Frühphase technologische Risiken und der Druck durch Open-Source-Alternativen.",
+  "kursanalyse": "Runlayer ist nicht börsennotiert. Vergleichbare Software- und KI-Firmen wie PLTR zeigen Aufwärtstrends (RSI bei 68,7), während andere Titel wie CRWV volatile Phasen durchlaufen.",
+  "mustervergleich": "Vergleichbare Firmen nach dem Börsengang wie PLTR und CRWV zeigen langfristig starke Renditen, lassen sich jedoch aufgrund der frühen privat finanzierten Phase von Runlayer nicht direkt übertragen.",
+  "nachrichtenlage": "Die Finanzierungsrunde über 90 Millionen US-Dollar wurde im Dezember 2026 unter anderem von ICONIQ, Satya Nadella und Mustafa Suleyman angekündigt.",
   "chancen": [
-   "Prominente Investorenbasis einschließlich Branchengrößen",
-   "Wachsender Bedarf an Governance und Sicherheit für Unternehmens-KI-Agenten",
-   "Solide Kapitalausstattung durch die Series-B-Runde"
+   "Prominente Investoren und Lead-Investition durch ICONIQ",
+   "Hoher Bedarf an Governance- und Kontrollschichten für Unternehmens-KI-Agenten",
+   "Erfolgreicher Abschluss der Series-B-Finanzierungsrunde"
   ],
   "risiken": [
-   "Schneller technischer Wandel im Bereich KI-Agenten",
-   "Mögliche Bedrohung durch Open-Source-Alternativen und Standardisierungen",
-   "Hoher Wettbewerbsdruck"
+   "Rasche technologische Veränderungen im KI-Sektor",
+   "Mögliche Standardisierung durch konkurrierende Open-Source-Frameworks",
+   "Frühes Entwicklungsstadium ohne belegte langfristige Umsatzzahlen"
   ],
   "beobachten": [
-   "Markteinführung und Adoptionsrate der Governance-Plattform",
-   "Partnerschaften mit Enterprise-Kunden",
-   "Wettbewerbsentwicklung im Agenten-Sicherheitsmarkt"
+   "Marktakzeptanz der KI-Agenten-Governance-Plattform",
+   "Wettbewerbssituation gegenüber etablierten Cloud- und Softwareanbietern",
+   "Mögliche regulatorische Vorgaben für KI-Agenten"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Runlayer",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -31902,7 +31901,7 @@
      [
       "2026-03-27",
       87.9,
-      166.8713
+      166.8712
      ],
      [
       "2026-04-03",
@@ -32638,12 +32637,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -32653,7 +32652,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -32663,7 +32662,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -32673,17 +32672,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -32698,7 +32697,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -32718,17 +32717,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -32738,12 +32737,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -32808,7 +32807,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -32924,7 +32923,7 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
@@ -46435,31 +46434,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "ZaiNar hat in einer Series-A2-Runde 190 Millionen US-Dollar bei einer enormen Bewertung von 3,5 Milliarden US-Dollar eingesammelt. Trotz des starken Interesses an physischer KI ist die Bewertung in der frühen Phase sehr ambitioniert.",
-  "kursanalyse": "Keine eigenen Börsenkurse vorhanden. Vergleichbare Tech- und Telekommunikationswerte (wie Qualcomm, Nokia oder Ericsson) bewegen sich in einem gemischten bis abwärtsgerichteten Trend.",
-  "mustervergleich": "Keine historischen Muster verfügbar.",
-  "nachrichtenlage": "Die Berichte bestätigen die erfolgreiche Einwerbung von 190 Millionen US-Dollar zur Umwandlung von Mobilfunknetzwerken in 3D-Sensoren für Physical AI.",
+  "fazit": "ZaiNar hat in einer Series-A2-Runde 190 Millionen US-Dollar bei einer Bewertung von 3,5 Milliarden US-Dollar eingesammelt, um drahtlose Netzwerke als Sensoren für Physical AI zu nutzen. Trotz des starken Investoreninteresses steht das Unternehmen vor technologischen und skalierelektrischen Hürden, weshalb das Urteil neutral ausfällt.",
+  "kursanalyse": "ZaiNar ist nicht börsennotiert. Vergleichbare Infrastruktur- und Technologiefirmen wie QCOM, NOK, ERIC und NVDA zeigen überwiegend gemischte bis abwärtsgerichtete Trends im Berichtszeitraum.",
+  "mustervergleich": "Es liegen keine ähnlichen Kursmuster oder historischen Börsengangsdaten für ZaiNar vor, da das Unternehmen privat finanziert ist.",
+  "nachrichtenlage": "Die Berichterstattung konzentriert sich auf die erfolgreiche Series-A2-Finanzierungsrunde über 190 Mio. USD und das Konzept, 5G- und Wi-Fi-Netzwerke in 3D-Sensoren für Physical AI zu verwandeln.",
   "chancen": [
-   "Großes Marktpotenzial an der Schnittstelle von 5G/Wi-Fi und physischer KI",
-   "Hohes eingeworbenes Kapital (190 Mio. USD) in der Series A2",
-   "Starkes Interesse institutioneller Investoren"
+   "Hohe Bewertung von 3,5 Mrd. USD zeigt starkes Investoreninteresse in der Series A2",
+   "Innovative Nutzung bestehender Telekommunikationsinfrastruktur als Sensorik",
+   "Wachsender Zukunftsmarkt für autonome Systeme und Physical AI"
   ],
   "risiken": [
-   "Sehr hohe Bewertung von 3,5 Milliarden US-Dollar bereits in der Series A2",
-   "Abhängigkeit von der Implementierungsbereitschaft großer Telekommunikationsanbieter",
-   "Technologische Hürden bei großflächiger Skalierung"
+   "Starke Abhängigkeit von der Adaption durch große Telekommunikationsanbieter",
+   "Hohe technologische Hürden bei der Skalierung der räumlichen Intelligenz",
+   "Frühphasen-Risiko vor dem Erreichen einer breiten Kommerzialisierung"
   ],
   "beobachten": [
-   "Erste kommerzielle Pilotprojekte mit Netzbetreibern",
-   "Fortschritte bei der Integration von Sensortechnologie in bestehende Netzwerke",
-   "Wettbewerbsumfeld im Bereich Physical AI"
+   "Partnerschaften mit großen Telekommunikationskonzernen",
+   "Fortschritte bei der technischen Integration von drahtlosen Netzwerken als Sensoren",
+   "Allgemeines Marktumfeld für KI- und Infrastrukturfinanzierungen"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "ZaiNar",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -46661,7 +46660,7 @@
      [
       "2026-02-20",
       81.7,
-      139.9035
+      139.9036
      ],
      [
       "2026-02-27",
@@ -46696,12 +46695,12 @@
      [
       "2026-04-10",
       73.7,
-      126.1974
+      126.1973
      ],
      [
       "2026-04-17",
       78.4,
-      134.219
+      134.2189
      ],
      [
       "2026-04-24",
@@ -46761,7 +46760,7 @@
      [
       "2026-07-10",
       109.3,
-      187.0972
+      187.0971
      ],
      [
       "2026-07-17",
@@ -46796,7 +46795,7 @@
      [
       "2026-08-28",
       94.9,
-      162.3994
+      162.3995
      ],
      [
       "2026-09-04",
@@ -47487,7 +47486,7 @@
      [
       "2026-03-27",
       87.9,
-      166.8713
+      166.8712
      ],
      [
       "2026-04-03",
@@ -47956,12 +47955,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -47971,7 +47970,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -47981,7 +47980,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -47991,17 +47990,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -48016,7 +48015,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -48036,17 +48035,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -48056,12 +48055,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -48126,7 +48125,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -48223,7 +48222,7 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
@@ -58172,31 +58171,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Nord Quantique hat seine Series-A-Finanzierungsrunde auf 64 Millionen US-Dollar aufgestockt. Das Unternehmen agiert in einem frühen und kapitalintensiven Technologiefeld.",
-  "kursanalyse": "Keine eigenen Kurse vorhanden. Vergleichbare Quantenwerte wie IONQ, RGTI und QBTS verzeichnen im Jahresverlauf tiefe Einbrüche (Renditen 1j zwischen -37.7% und -66.6%) bei hoher Volatilität.",
-  "mustervergleich": "Keine Mustertreffer verfügbar.",
-  "nachrichtenlage": "Die Berichterstattung hebt hervor, dass die kanadische Regierung zusätzlich bis zu 200 Millionen CAD für ein Quantum-Programm (Phase 2) vorschlägt, wovon heimische Firmen profitieren könnten.",
+  "fazit": "Nord Quantique hat seine Series-A-Finanzierungsrunde auf 64 Millionen US-Dollar aufgestockt und profitiert von staatlichen Förderinitiativen in Kanada. Angesichts des langfristigen und kapitalintensiven Charakters der Quantencomputing-Branche bleibt das Urteil neutral.",
+  "kursanalyse": "Nord Quantique ist privat. Vergleichbare börsennotierte Quanten-Firmen wie IONQ, RGTI und QBTS verzeichnen im Monatsvergleich starke Erholungen (z.B. IONQ +38,5 %), liegen aber auf Jahressicht weiter im Minus.",
+  "mustervergleich": "Vergleichbare Firmen nach dem Börsengang (IONQ, RGTI, QBTS) zeigen gemischte historische Renditen; die Fallzahl für das frühe kanadische Startup ist nicht direkt übertragbar.",
+  "nachrichtenlage": "Kanadische Initiativen wie das aufgestockte Quantum Champions Program (mit vorgeschlagenen 200 Millionen CAD) unterstützen heimische Quantencomputing-Unternehmen.",
   "chancen": [
-   "Aufstockung der Series-A auf 64 Mio. USD gesichert",
-   "Staatliche Förderprogramme in Kanada (Quantum Champions Program) bieten Rückenwind",
-   "Fokus auf fehlertolerantes Quantencomputing"
+   "Aufstockung der Series-A-Runde auf 64 Millionen US-Dollar gesichert",
+   "Staatliche Unterstützung durch das kanadische Quantum Champions Program",
+   "Technologisch zukunftsweisender Ansatz in der Quantenhardware"
   ],
   "risiken": [
-   "Frühes Entwicklungsstadium mit langer Zeitspanne bis zur Kommerzialisierung",
-   "Sehr hoher Kapitalbedarf",
-   "Branchenweiter Abwärtstrend börsennotierter Quanten-Peers"
+   "Sehr lange Zeithorizonten bis zur breiten Kommerzialisierung",
+   "Hoher Kapitalbedarf und starker internationaler Wettbewerb im Quantenbereich",
+   "Frühes Entwicklungsstadium der Hardware"
   ],
   "beobachten": [
-   "Vergabe von Mitteln aus dem kanadischen Quantum-Programm",
-   "Technische Durchbrüche bei der Fehlertoleranz",
-   "Zusätzliche private Investoren"
+   "Umsetzung und Verteilung der staatlichen Fördermittel in Kanada",
+   "Meilensteine bei der Skalierung der Quantenbits",
+   "Kooperationen mit Forschungseinrichtungen und Industriepartnern"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Nord Quantique",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -59115,12 +59114,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -59130,7 +59129,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -59140,7 +59139,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -59150,17 +59149,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -59175,7 +59174,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -59195,17 +59194,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -59215,12 +59214,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -59285,7 +59284,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -59410,14 +59409,26 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
+   {
+    "titel": "Canada Advances Quantum Champions Program With Proposed Two Hundred Million Dollars - The Daily Scrum News",
+    "quelle": "The Daily Scrum News",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1lDZXJjNUdQTnBYRmZQdmF5UlpuSTUtTHJNUHpLMldSY1A3bTMxUm82NGR6b3p6TENxTkFrcmUxVWstd2RFWnVFV1NqRWxCQ2d3bnNWdFBYWWJ0MUxxMGlncjdQWTBxa3NaaGZqWWVlTlB5R05XUS03ZENjQUdoUkw3dmhNWkhNYUl2dFI1ZUw0NHNNR3JEVmJHTmN4MFlwYmh2cG82cjR0VXJIc1BCcjA4cVFJaTJwUXc?oc=5"
+   },
    {
     "titel": "Ottawa proposes up to $200 million for homegrown quantum computers - Digital Journal",
     "quelle": "Digital Journal",
     "datum": "2026-12-23",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb0k5YnpRYkVRZDRLeXROaXF5WEg0M1lSZE5vRUdFVnRVdm13VzJHSUtvRTM5bVY1UGtob2dlcl9rSGVqb25ydGFSQVpJY1JsSlJhYUotTVFZRUlSbnBoSnFjMFpiZm8zQm1Yckx2T0lKQ1l0NEFORzhQeGpqTzB6SDNvd1dGbzRVeHRicHhlNkNtOTdNZGxqS2NCVC1PNk84SktGN0doYVA?oc=5"
+   },
+   {
+    "titel": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding - The Quantum Insider",
+    "quelle": "The Quantum Insider",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWZqdjQ5NlJYVmNWbGlfWnp2VHc2WkJjRnpKQ1hXUXBFcnFDMVFUTl9HXzVob1BINkZSa3g4OUZ2ZmRYNm5LdHRrclJ2dmN5cjBJQ0xQN3hLZGFyVkQxVk1hTUJORjV3RVlSbFVGTHh3N200THlXZlVueXFXZEpmUjk3UjdPc0hmM0hWTlY5akdKQjRpeTlLeWR3?oc=5"
    },
    {
     "titel": "Ottawa pledges additional $200-million to keep quantum computing companies in Canada - The Globe and Mail",
@@ -59432,24 +59443,6 @@
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjRhZ1lBRTZrUzU4b1NLTHVrVkp2WWw4R0F6c1h3MU9UbWJBYW5FMG9GMmZsZWJESzNkMmF6Q0hULXp0Um5hOEE0amNweGpuMkNGSXNQd1gza3lhaXV4MmM3cmdzLXp5QkhrZTVRX0tmZGZPZ0Vic05SN21xbTNuM2x6Zng0bnpnc0x4Ny1FOFVtX1VPYmRxQnowOVRUdDgxTlE?oc=5"
    },
    {
-    "titel": "Canada proposes up to C$200m for second phase of quantum computing programme - London Daily News",
-    "quelle": "London Daily News",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVWl5azZUc2RwT29vQWtCVUVVVHVyY2VRd2FUWlAtZ2VacGVuOWhkZE9nSFRLd3AwOW9yWEY4c2QxODlTT25XT2pwZlVZRU5GbGVTaVozUWU0ekFJVWc0ZHF5dkR5bUg1R01tMVR5c1NRX05DQ0N4anp6QXI4TjRuOXRrSnllZ3VlZjVYNVQzUWtkMkVfdzY0cW5Eci1Cd2k5cHRPbVF4bnI?oc=5"
-   },
-   {
-    "titel": "Canada Announces Proposed $200M CAD ($139.2M USD) Phase 2 of the Canadian Quantum Champions Program - Quantum Computing Report",
-    "quelle": "Quantum Computing Report",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaFNiQ0FoTDYyZFVlb1cwb3RUVTRIaUZDby1aaXdGaGFTVkJHRE4xUF84M2FHZm1oQ3dVaXVUOTg3MWxSQkZGbXJoYUp4YmVuOG55ajNrVEhhenBEbGVVZGFTRGx5OHR6WDdFdjZ1V1Jud0ZnYzUzbmhMSHFrMU9Bak54cnU1RjFERGdaTEt5MVk5WHAwRWFFdlp2V1R4S3c0RWhMMm5MZDlVdkxqc1FBdHVKd203bm1MX3REV1lKZjVCcXFSM3ZXamlLQdIB0AFBVV95cUxPWkhIaWdtODJ0NUdteG1XOW1kUzFtNTFsU2psWlp3RzlWN3RsQWxTWENka2p4b2N0QWlVN3VBb2tQSVpOMjh6NEtTYzU0Qk1mQ1hSZDdHZGwzOU51Q0twVUh6b0RKbUxOVFpMY0NkSEg2TDlxWXBUQWRKSUx2dkZub2o5VnNXTWFDQUpHdmoyYXVnWk9EbVdwY3pQMmZsMU1LaGdlVGZJQjBKLW4td0NiRDRXRTE5T2tpa1JiNF9WMFNsYk1Qam55UTRPWlVvMjdQ?oc=5"
-   },
-   {
-    "titel": "Innovation Fuels Canada’s $200M Pledge To Scale Quantum Firms - Quantum Zeitgeist",
-    "quelle": "Quantum Zeitgeist",
-    "datum": "2026-12-21",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBGYmctMzR6cWYzMlA0UGFzdUw2eU95VmNmbk00Zk81VW5nVUZrLUdmY0ozQTdSZjJpX0NkVUZWM3EtcDZYampFUWxXQnlGU1JMUm5zV0NDSXpvUjZwWEw2TFpwSzh5aU9VNnktZ2ZJcHdqUGNIRHJFMlBvZHoxbVk?oc=5"
-   },
-   {
     "titel": "Feds announce $200-million top-up to Quantum Champions Program - BetaKit",
     "quelle": "BetaKit",
     "datum": "2026-12-21",
@@ -59462,16 +59455,10 @@
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQk95NEZIRGFtMTkzUTJ0NDZrdzRNLVBELWtWYnBkLVktT3k4V012UzlENy1qdTAwdHExQ2pzQlJyaFhtQlk1ZUZ1djFMY1YxTDdsZlZwV3hBQlA2a2RLZk1ieTJWVFgtVEdwMDNqOE1nM1NSQXp5MnVndjVCLVdWWXIxcFd1cENPS0ctNHBobl9wTV90SjRWdV9qWlhpakJRRkg2RkhORHFtWGxCMEZXYVI2elVEX29WNEhCNmZQNzhSbm5UVWxsaTNsOUNsc24tUjZlTzlUTnpGUTQ?oc=5"
    },
    {
-    "titel": "FBI warns of quantum computing research theft - Nacionale",
-    "quelle": "Nacionale",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFBaeS02NkR6MkIzeXo5ajV6U2RWOE9IRklxQ2lRRlNEeXdRbm9kYmcwNV83TnBibF9iV3lzNU5kOUl3WFl1VUtmQ3VoYzg0VEJRd2lPSHpyb2JZZVk4bmcxUHBHaGs3OXJ2OXd6MGQwZDBPVE9oV3habzR2Und5ZWZMNTJObVNLbWsw?oc=5"
-   },
-   {
-    "titel": "FBI warns researchers: Hostile states are stealing research on quantum computers - Gazeta Express",
-    "quelle": "Gazeta Express",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlZKVGpvQ3p4M0xNTnRacFNyY1hOUG5Xdk1EN0dldnNiT2JVNDBIVThwLUZWV2ZTWVlJUXllVURBQnZVMWo0dXRvcmxLSTBBc3o3TERNR3dTOFVZOWlvUjdCNDFDQnIzRl9CMEoyb1BBUEVoTXh3NnE0NTdHQzFJZzlzT1pPYWVTNzFtQkFiZVFrRGlmNkt5R1prSjcxZ0c2TWVHZ2VQaTNKSG9FMUE?oc=5"
+    "titel": "Nord Quantique completes US $64M Series A - Private Capital Journal",
+    "quelle": "Private Capital Journal",
+    "datum": "2026-12-07",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnU5MGRMNHB6ZE43Q1lwaVNfYjRoV0lDQ3VjTXRFUndzNnV5VThzam1zSTRYMVRxUHhaQzNGVkxoN3NZNTN0TUk4aWtBdEFZVDhIWENSemlkbUN6YXp2aEVNdnhobzFrQnFhTTd6Z0ZQWGdBUHpYalJWdlVjSWwxUQ?oc=5"
    }
   ]
  },
@@ -59479,31 +59466,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "DISA Uranium hat über 150 Millionen US-Dollar in einer überzeichneten Privatplatzierung aufgenommen, unterstützt von Constellation Energy und Pensionsfonds. Uran- und Rohstoffprojekte unterliegen jedoch langen Vorlaufzeiten.",
-  "kursanalyse": "Keine eigenen Kursdaten abrufbar. Vergleichbare Uranwerte wie CCJ (-27.3%), UEC (-52.0%) und NXE (-21.6%) befinden sich überwiegend in Abwärtstrends auf Jahressicht.",
-  "mustervergleich": "Keine historischen Muster für DISA Uranium verfügbar.",
-  "nachrichtenlage": "Meldungen bestätigen das Aufstocken und den erfolgreichen Abschluss der überzeichneten Privatplatzierung über 150 Mio. USD sowie die strategische Partnerschaft mit Constellation Energy.",
+  "fazit": "DISA Uranium hat sich in einer überzeichneten Privatplatzierung über 150 Millionen US-Dollar gesichert, unterstützt von Constellation Energy und Pensionsfonds. Regulatorische Hürden und der noch aufzubauende operative Betrieb rechtfertigen jedoch ein neutrales Urteil.",
+  "kursanalyse": "DISA Uranium ist nicht börsennotiert. Uran- und Kernenergie-Vergleichswerte wie CCJ, UEC und NXE zeigen auf Jahressicht anhaltende Abwärtstrends (CCJ 1J -27,3 %, UEC 1J -52,0 %), trotz kurzfristiger Erholungen im letzten Monat.",
+  "mustervergleich": "Es liegen keine spezifischen Kursmuster oder Börsengangsdaten für DISA Uranium vor.",
+  "nachrichtenlage": "Die Privatplatzierung wurde durch die Beteiligung von Constellation Energy und zwei großen Pensionsfonds auf über 150 Millionen US-Dollar aufgestockt. Parallel gibt es lokale Debatten über Uranprojekte und Umweltschutz in Utah.",
   "chancen": [
-   "Starke prominente Unterstützung durch den Kernkraftwerksbetreiber Constellation",
-   "Überzeichnete Finanzierung über 150 Mio. USD sichert die Explorationsphase",
-   "Wachsender Uranbedarf durch den Boom von Kernenergie für Rechenzentren"
+   "Starke finanzielle Basis durch überzeichnete Finanzierung über 150 Mio. USD",
+   "Prominente Unterstützung durch den US-Kernkraftwerksbetreiber Constellation Energy",
+   "Strukturierter Rückenwind durch den steigenden Uranbedarf für KI-Rechenzentren"
   ],
   "risiken": [
-   "Lange Genehmigungsverfahren für Uranprojekte",
-   "Rohstoffpreisvolatilität und regulatorische Hürden",
-   "Noch keine eigene Förderkapazität aufgebaut"
+   "Lange und unsichere Genehmigungsverfahren für Uran- und Bergbauprojekte",
+   "Widerstand von lokalen Gemeinschaften und Umweltaktivisten",
+   "Tatsächliche Förder- und Lieferkapazitäten müssen erst aufgebaut werden"
   ],
   "beobachten": [
    "Fortschritte bei der Erschließung der Uranprojekte",
-   "Entwicklung der weltweiten Uranpreise",
-   "Regulatorische Entscheidungen im Bergbausektor"
+   "Regulatorische Entscheidungen und Umweltverträglichkeitsprüfungen",
+   "Entwicklung der weltweiten Uranpreise und der Nachfrage von Kernkraftwerken"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "DISA Uranium",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -60973,12 +60960,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -60988,7 +60975,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -60998,7 +60985,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -61008,17 +60995,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -61033,7 +61020,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -61053,17 +61040,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -61073,12 +61060,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -61143,7 +61130,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -61259,26 +61246,32 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
-    "titel": "LIS Technologies Inc. Receives Exemption Grant from the U.S. Nuclear Regulatory Commission for Early Environmental Report Submission for Its U.S.-Origin Laser Enrichment Technology Licensing - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVXAzdzdMekxBeFg3QXVfc0ZlWEh5ZVZ3MWczTTlIbkdCY25Qc0dobElSSnVEQ0hWblh3RHYyek9kZWVBZUhpalZFcXBMX1FQZ3JXMnVLWmo2dXc0cXpDdXg1Z1gtZnZwRzhGRGJCd0pHb0lKZ1NiRVZoWEFLbkkwYm5lS0drR2traTZMQ3dpY2JCUQ?oc=5"
+    "titel": "'We're always the experiment': Navajo organizer fights uranium waste cleanup plan, fears residents' safety - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa0FHMHltMnBpMVFpNGdqbDN5T25VRGJhNHp2amhtZVliNTNxVHJJaWhtQ3BYTTByUGIxZHc5cG4zeGFXSDFOQzdNRXlXUmViYVBqMkF6V25nbGthZWdsMEtLUEFYSXdSOWp2WWN3Zi1vdWVxSm1Ecjc1cnFiNFRjRDdaR3o1TE1YcHc?oc=5"
    },
    {
-    "titel": "IsoEnergy’s DISA Uranium Upsizes Private Placement to Over US$150 Million - Minichart",
-    "quelle": "Minichart",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV1UtM1JQNjNNckN4NVFybW9vdWJ2UXU0QW14VWIza0tzNWZfOS1qQ19YaWoweE5sMEtKZG1scVg3S0tRYWg1RXpIRzhIaUxWaHlaeVdvZTFXckJyYUdFUkxlRGlJQjlfN2wxUVRldEl6WFpwUGRXNDE1RzZfblMxZDBRdTlHaGNadEV0UnV6TTBvc1hORzJaa1VCZm5ZVFdQSWlIY21TUVhibkNzTHFyeENlMTgxWlBuZkpkNWdkbnVrOVZkT2lBa3A3a3BWTGliRndvUmU0XzN5eHlvZ1pXbzFra25falloWFEw?oc=5"
+    "titel": "Congress backs 1,700-acre public land sale in Utah without environmental review - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90ZURIcnNyY1JuNWxkbFoyRDlSc0h0VUxKYWFpeXU1OTc3WnFRMkh2Z0pnQkdRUkl4ckpSYUtuX0FpU09MMEhuQnFXSEg5WXBhdmUzbGZOc2pLb1YyMDk2Ykp6eERkV0Z3LUF2VDF3T0Q5d0VZV0lfSkxXbzloRXM?oc=5"
    },
    {
-    "titel": "Terra Clean Energy Corp. (TCEC.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DZmx6enQzTUd5NnlDNkQzcEtIRlU3Zjh1STBQTmlvQzJoMEJzZUpCZ0pESXdIU200b2dmYW5laUxMcXI5aEYtZ2tKMGZhdUtkZkU1LWJn?oc=5"
+    "titel": "Orangutan once kept in a birdcage gets released into the wild after years of rehab in Indonesia - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW91YU1mNWFNeXVlcGg4UzBZTjEwejhUSWYtZ2tSLWlDNjNtS0gzd1Y4TUxTTE9zQXRhaG1wdG1NVlRsbW1QWTBFbG5xRFpiOWgxUU11dzhhWS11bHpRTlNHNENVc1hONmlIMXhIdjliT1VFTmlIa2FfLWxHVjNSdHpZb19kVXlG?oc=5"
+   },
+   {
+    "titel": "Thousands of UK solar households face payment delays after attempted hack prompts database shutdown - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQckdaMmRWRVpzd3JYclctaGNNc0JoMHpadU1wdy1OX2JTeFdGTzlYZDR3anphWWN4RFltd1FMUy1sRHdpeEhjSHFtMHFtSE9LZk5YTmY3R0FZdklhV3ZjQlB2WDd3cGl2cXdWUFNlbExPSjZJTDY1ZW9EbVZ4amFuMUNhMXYxQQ?oc=5"
    },
    {
     "titel": "A Utah uranium project promises cleanup. Navajo activists see a new mining rush. - The Salt Lake Tribune",
@@ -61287,16 +61280,22 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGZwSXp2ZmVFVkRxMVFlYk41WER4OWhfcFpObVVfcFRkU21FcGhMZGxGMUdHOTRDY3pTQ1NsUzhjU29PS1BPcHh0QXZaam9kQVVDd0duQXY3NzA5bFB6TDd6NllmU2NDbGpKZEZCMEdJQVpzejFjYnlFS053cHEtWnFNVjlUdXp5?oc=5"
    },
    {
-    "titel": "A closer look at the initial NLIC selections—Part 2 - American Nuclear Society -- ANS",
-    "quelle": "American Nuclear Society -- ANS",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlp5V3VnanZPQ21uTHE2M1A1VllsOTc2MVFhRWc0dnlfM2stZ1Fpb3pwUFJPbFVORGZ4dmNoNEVWaXp2YzVvRzVsbEdhd2F2eFloYS1wbXVEU3BHeFI1Q2ZDZzg3M1VMcEpwUUpnaGstUTI0UFhIRHRRWE5tQjBNZDVMT1N2eXFKOEI1cGctOEVZbTA?oc=5"
-   },
-   {
     "titel": "BHP — Energy company - energynews.pro",
     "quelle": "energynews.pro",
     "datum": "2026-12-22",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBOX1dpWFZBZW03U3ZqSlczSTMtS3dURDJUTmpmbFQ3Z1ZzNmV3Q1NPUFQzYUZoQlI5WWhsWFY2QVVHc2FBZ2lyellB?oc=5"
+   },
+   {
+    "titel": "Homeowners and renters near Purina plant to get about $255 each in $2.5 million odor settlement - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3YwQ0dEZXVCb1F4VWoycnhfTmV1WXJRY3hqOURWZURMU3NnajNxdFdWUFgtc3VCalphaThfMVJlWW4wZHRlR2lpOGE5X3cyM05sTi1fbmJubVZIN2J0MmFZbk9XQ054Ym9UbjhReEY3ZlU0OFY4OUxPVDFZMVdlWllrbmdNb2dmdUgtSlAtY2U2TUJHZDhn?oc=5"
+   },
+   {
+    "titel": "Texas water suppliers could tap drought reserves at no charge under $55 million plan - The Cool Down",
+    "quelle": "The Cool Down",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlVsVE0tZHFRaEM4c0huWHBJMDdTTWdfaWR5amNUbWdORE92akN4OWxEaDRoNUFRRTIxOWw4amZNRmpyU0Y2MW5vZDVCREp4NThyREptV04xVDNncDBtXzFiNHhNX1FSVUtpZjNNR2RWWnJnZVNkUHRKTXBibjI4RElMRDUtNXJFZ0E?oc=5"
    },
    {
     "titel": "IsoEnergy Ltd. (TSX:ISO) Details Eight-Project Eastern Athabasca Pipeline With More Than 260 km of Conductive Trends as DISA Uranium Upsizes Placement - kalkine.ca",
@@ -61305,16 +61304,10 @@
     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTzlaa1liOU5ERnhQYVI4YkRMckV3QVdZSExoaWR6aUU4SVE5Yk85b2p4Q0l6TlRwMkRFVmRNTnJ3QlJpekk1WDgtQkVqQWV5bTI4YVN6eVVqNUFONUE3bVl2X0pETGN6S0JNOS1JUFE0cFJOeDFaZFFDR2ZIZWppSkh1aVd5V29vOHoycm1xUzVZSGNFTjNTTl82Mk5XdGxEUW1ON0hYMTJyVFBnTUR6eXVQQ1RzUGc5Rlo4WGREQ1pjODlTRm5PX25odWpEa0pxNDlEQXJ5clJSU2ZQOFkzWWU4T09Kb0NhZzMycVpheG91a3d6dVBMa0l6bUpsRlFSbFNNQ1FtM1c?oc=5"
    },
    {
-    "titel": "IsoEnergy (TSX:ISO) - Stock Analysis - Simply Wall St",
-    "quelle": "Simply Wall St",
-    "datum": "2026-12-20",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10MzlmM0ZseE1feWh1OVlQQmo5WVhnUk5tYmo3RkZZS1gzc0hWQTBNRjNVQ0E2X25wTjNyd3RadmtlMVBUZWtXakxLeTFyUkNQQ2JvV19sOVdLOWMtQWpzRmV0UEsyYUhwY1plZWFRM1Y?oc=5"
-   },
-   {
-    "titel": "Why the Ownership Verb Decides What Tuesday Was Worth - Quantisnow",
-    "quelle": "Quantisnow",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXp4eVFacWhBYS1iOE9zelJKSU1xMlRuMUY5NUJYQmV6cWxEVEJsVkQzcktTTXhVMjdfaTNlRGl3bGl1VWhNRThGSnBNRGk0MG1CVS1rNEkzY1lDU3V3aHVOYlU3ZUpzZEk1XzBoaG1lZGlmT0VnMGo5RHhCcVF3SWZxeXZtZEJncVUxS2tTLXRiZE90UDVzQTl5QmZVX3JQMTJWMks2a0ExUG55YjFXMG1BT3kzb2MxSmVQcg?oc=5"
+    "titel": "IsoEnergy's Strategic Investee DISA Uranium Upsizes Oversubscribed Private Placement Financing to Over US$150 Million - Yahoo Finance",
+    "quelle": "Yahoo Finance",
+    "datum": "2026-12-14",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2h0V1RSZjFlT1drci1kc1Bfc3lGcWg2dDNrM0RxREU2Nkl0TktTN0hDNXhZb05ibTVHRzZOTTRKUlBzWTdJMnRTSF80UlBVMl9tZTJXVVJicGZrdUE4V2xvRXhGTV9SSlptOU9LQ1FrZll2V0dXRTVVMmJudFBBQTVmMUJmenN6ZEpwaTRuUUVDNUd5dS16VV9xd1FlTUUt?oc=5"
    }
   ]
  },
@@ -91022,31 +91015,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "UUUU",
   "urteil": "neutral",
-  "fazit": "Energy Fuels hat ein MoU mit europäischen Regierungen zur Verdoppelung der Seltenerd-Magnet-Produktion unterzeichnet und einen 725-Millionen-Dollar-Kreditkreditpakt mit den USA gemeldet. Trotz dieser strategischen Fortschritte sprechen Kursrückgänge und fehlende Insiderkäufe gegen ein positives Votum.",
-  "kursanalyse": "Die Aktie (UUUU) steht bei 6,75 USD und zeigt eine 1-Jahres-Rendite von -55.3% bei einer hohen Volatilität von 78.6%. Der Volumenfaktor ist mit 1.6 erhöht, und es gab mehrere Volumen-Ausreißer im Dezember.",
-  "mustervergleich": "Ähnliche Muster (Ähnlichkeit 0.92–0.95) zeigen auf Sicht von 20 Handelstagen einen Median von +8.0% (Grundrate +0.2%, Trefferquote 100%) und auf Sicht von 60 Handelstagen einen Median von +13.4% (Grundrate +1.0%, Trefferquote 80%). Die Fallzahl ist jedoch gering.",
-  "nachrichtenlage": "Energy Fuels hat ein Darlehensabkommen über 725 Millionen US-Dollar mit den USA zur Stärkung der inländischen Seltenen Erden erhalten und ein MoU mit deutschen und niederländischen Behörden unterzeichnet. SEC-Meldungen zeigen routinemäßige Form-4-Filings von Insidern ohne Käufe oder Verkäufe am Markt.",
+  "fazit": "Energy Fuels profitiert von einem MoU mit europäischen Regierungen zur Verdopplung der Seltenerd-Magnet-Produktion in Deutschland sowie von einem kürzlich gemeldeten US-Kreditpaket über 725 Millionen US-Dollar. Trotz dieser politischen Unterstützung und starker Kursimpulse bleiben regulatorische Unwägbarkeiten und die Umsetzung der Absichtserklärungen abzuwarten.",
+  "kursanalyse": "Energy Fuels (UUUU) notiert bei 6,75 USD mit einer 1-Monats-Rendite von 31,6 % und einem erhöhten Volumen-Faktor von 1,6. Ausreißer beim Volumen traten am 18. und 23. Dezember 2026 auf. Die 1-Jahres-Rendite liegt bei -55,3 % bei einer Volatilität von 78,6 %.",
+  "mustervergleich": "Der Mustervergleich (5 Treffer, Ähnlichkeit 0,92–0,95) zeigt einen Median von 8,0 % nach 20 Tagen (100 % positiv gegenüber 51 % Grundrate) und 13,4 % nach 60 Tagen (80 % positiv gegenüber 52 % Grundrate) bei einer geringen Fallzahl.",
+  "nachrichtenlage": "Medienberichte verweisen auf einen US-Kreditvertrag über 725 Millionen US-Dollar zur Stärkung der heimischen Seltenerdproduktion sowie auf die internationale Zusammenarbeit beim Ausbau der Magnetproduktion in Deutschland.",
   "chancen": [
-   "Staatliche Unterstützung durch US-Kreditpakt über 725 Mio. USD",
-   "Strategisches MoU mit europäischen Regierungen zur Verdoppelung der Magnetproduktion",
-   "Starke historische Musterreaktionen in ähnlichen Marktphasen"
+   "US-Kreditpaket über 725 Millionen US-Dollar zur Förderung der heimischen Produktion",
+   "Staatliche Unterstützung durch US-, deutsche und niederländische Regierungen",
+   "Historisch positive Medianrenditen im Mustervergleich nach 20 und 60 Tagen"
   ],
   "risiken": [
-   "Jahresrendite bleibt mit -55.3% negativ",
-   "Keine nennenswerten Insiderkäufe am Markt trotz politischer Unterstützung",
-   "Abhängigkeit von der Umsetzung politischer Absichtserklärungen (MoU)"
+   "Hohe Volatilität und anhaltender Abstand zum 52-Wochen-Hoch (-75,6 %)",
+   "Absichtserklärungen (MoUs) erfordern noch verbindliche Projektfinanzierungen",
+   "Marktschwankungen durch geopolitische Handelsvereinbarungen"
   ],
   "beobachten": [
-   "Konkrete Mittelabrufe aus dem US-Kreditpakt",
-   "Fortschritte beim Joint Venture in Europa",
-   "Entwicklung des Handelsvolumens und der Kursvolatilität"
+   "Konkrete Mittelabrufe und Bedingungen des US-Kreditpakets",
+   "Fortschritte beim Aufbau der Seltenerd-Lieferkette in Utah und Deutschland",
+   "Entwicklung der globalen Rohstoffpreise für Seltene Erden"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Energy Fuels",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "UUUU",
@@ -91131,7 +91124,7 @@
      "trend": "seitwärts/gemischt",
      "rsi14": 63.3,
      "erster_handelstag": "2007-02-16",
-     "volumen_faktor": 0.1,
+     "volumen_faktor": 0.8,
      "volumen_ausreisser_90t": [
       {
        "datum": "2026-11-18",
@@ -92858,12 +92851,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -92873,7 +92866,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -92883,7 +92876,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -92893,17 +92886,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -92918,7 +92911,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -92938,17 +92931,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -92958,12 +92951,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -93028,7 +93021,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -93205,13 +93198,19 @@
     "grundrate_positiv_60t": 52
    },
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
+    "titel": "Energy Fuels (TSX:EFR) Gains Rare Earth Relevance As China Weighs Export Limits - Simply Wall St",
+    "quelle": "Simply Wall St",
+    "datum": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNF92Nno0NTBWejk3dk9DWVZ4VVV1THpHcldHNG5VbjhjRjhkQ1FuejNjMnJfalppemM2RGFrUjJibDBJbU5NS1FJbjNBWXd3WHpUUzk5UDRYbjJ5dV83anliTV92akY0MW9peFJaOTZrOGdlaEYyel8tMW9HRHlqTDdCTnMyU0hlZnBJN2dPei15OWpDS1B6QUU5Q0J6S2RIZWx0TWE3cnNXRnR6bnNwNjduYVFQeUlPbzJEVU96b2gzbEIyeEtPbTRkTXbSAdIBQVVfeXFMT243eEk4ZGJDS2dld0poVHlBY3VZSFgwWUJ0YUVOZFlpZzhxVjFFOG1wWFI4dHZnMFhCcWRlTlZhcFdORWpXbUV1aV9hUUp1QkJDa0paM1p2OGF0V2s5X1EzZ1NtQ1lHZ1dxcnhQVm5ZbEhYWDNBc29KOHJmSXEzbHFDcFJabmpqd1RBejlvYkM3VVhIaV9aZW5ROGhfVTl0YlVZRUpEOVprU0loVEFKZVVzY0RrQVlGMTFveFE2WjhaQmo1STZuM1FSOEZINzREZmRB?oc=5"
+   },
+   {
     "titel": "US Signs $725 Million Loan Pact with Energy Fuels to Boost Domestic Rare Earth Production - EnergyNow.com",
     "quelle": "EnergyNow.com",
-    "datum": "2026-12-24",
+    "datum": "2026-12-25",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONjRaeWl2N3NFSjZkenN2MjVYSmFXbF9hOS04QzFNV0hRVl9KNzhYWUQzbkZUY0Ewa0plSUpSdVh6Vk9MYW5Gc3VhRE5EbkxFQzhiel84bHFyVzQ1WmFIbnh5Y09FVHoyNERvUVE3RzRlZWdaLXZWYzN4eldxNHZKeGZGN3h5MF9jbEQwcTZCYjAxRDFEMkJiUE8zek1jR0M4OHM0akRRbE9FRUhmOE1lZFFqZWVvekhTdHo4?oc=5"
    },
    {
@@ -93227,46 +93226,40 @@
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa3dRQmNjYUZZTnFqWDZMUW1aVmJTaTk2UlF3YkZsdnVCTWMxUGtqd3ZWMloxbE1fYWptTVU2dEhDYTlBdXkxOFpQUEdlaGJ2YmE0eXhYaFhEMWd2SWl3UHIxV3ZqV2NVRGtuN3NDdGgzd2stVWM4NFZtT1VfV1JMXzVBLVJtR255WkNwNzVqT05DY1RFZllwWWFoRnRiNldEQmFwcFVFQkZ3NFdBVTlhX21OWkJpaHlDazdDUGdpS0UwS19xSlVDYzYxaFlJeGV3RmcySDB4ekpEdVByYU1BTnMyWV8?oc=5"
    },
    {
-    "titel": "UUUU Apr 2027 2.000 put (UUUU270416P00002000) stock price, news, quote and history - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
+    "titel": "Rare Earth Stocks Trend Overnight as US-China Trade Truce Cools Rally: USAR, UUUU, CRML in Focus - TradingView",
+    "quelle": "TradingView",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oWVJxMFVyclh0UzhLcktCVVhBdnRRY0EtbHFtRV9OQVlnV0ppUFAzUWlrdUVzRTZ1UFpaQXFwZVU2Z0oxMXdsdkhyaDh5Q3R1bWQ5WnFBUGJXazRqREo5UHdCYzl6dw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOU0JqZlFXQnpVX29QZHQ0Q0o0ZjRBVncxYWR2SFRYN3hidkk5d3ZycGZ6Q3N1X2VEWjNXVzJCQUpPendhc1dBTDFoTmdzNTljN0RnRkttS0dFWV9OS1hUQTNRaXNvUEV6cjB0TnZ4ZVZBbF9mX093cFk5WEItVEFydnhZWkZNdXpxTmVTUDZwMnI1V01rLTAxMV84VXdEMkM3THliY1UzZHMzYldPOTdQVWpPcGNZeWRKYnVISVd6bEhxSkdXdFZTemVWOWFIZmxQTDROVVNpZkd5VWRRSDUxa1ZOdk9IeWM?oc=5"
    },
    {
-    "titel": "UUUU Jan 2027 1.500 call (UUUU270122C00001500) stock price, news, quote and history - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
+    "titel": "Energy Fuels Inc. Sets Its Next Catalyst as the S&P/TSX Composite Turns Higher (TSX:EFR) - kalkine.ca",
+    "quelle": "kalkine.ca",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByYXBna2xHNWN2VkFFVDc5ZkpwMW1ud2prQ1BhQno4ZjJteTgtZ01hQVVITUxPOGRZUWdyTnp4amFXNkt2VTVsNGhzb3NycXdrWGtCLUw2VGg5N3FpZHRjYXBRUWxxdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2V6c1JSOVJ2dnRkNmVpODNBZ1R6Q1o5cGtaSlhENTFWSWY1S191ajU4a256UWQwVU44QU5SNHZ2VndTdXhjdHh3WTFjU1JtaW1LSXB4Z2lmdzlPcm1sb1A5bXpYNnVwRzVRaVhCYnpNUGtzVDJ1OXhTeW1fVHlCUGwxeVpQTnZoNV9xeEZZSjZlcjZnMm01alBmaEhoZV9RZ1YwU1FwNWIxbVhENHlldnp0MA?oc=5"
    },
    {
-    "titel": "UUUU Jan 2027 6.500 call (UUUU270122C00006500) interactive stock chart - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
+    "titel": "Australian Monazite Heads for Utah as Energy Fuels (TSX:EFR) Builds a Rare Earth Magnet Chain - kalkine.ca",
+    "quelle": "kalkine.ca",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12d0g2dUlFamh4VVJkZXk5NWpRa0x3VXZRNG9UVFNSaW1SNmdMRElBUG1ab3hNZ1JVYUtNcTBMWVZUTktwOG5hdnJSNTlKZ05jeEhRbUhjY2hmMmtTNkYxREZMLTUxTVZSTEpmRmpn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNanZuWEZWbTVXUWdJaEV2ZFJMMk4wbjBESWx0QmdiSUMxVzV2dHBUcFc1dEc2Z2pXVl9jdlBQQVZHckptOUdMSWRYOHNISzdDWUtUbFdYUUFLNVppYmNZTU9JQU83SGFTZk1lQTZEbnJ0ZzQ5Tm9UU1NDSFh1eURDVXppZlZzWGhJcVJZYWs5TDJvNUNJWjZmem1VWUJ1akZKVDFaXzNabnNLNkxKcWFmYVA0RVVHRDlRZGFkVU9n?oc=5"
    },
    {
-    "titel": "UUUU Apr 2027 2.000 put (UUUU270416P00002000) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
-    "quelle": "Yahoo! Finance Canada",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GUk1CZnJFTjRWQnhrNzdCVFhYdWpoS2w2NVNsRnFFMEF3MzZrMXN5WUdvZE9SQl8tR0dyVWV3Sy1IT1Rfc1ZOUnUzRXhXN1RGZ0FMYjZHT2UwMzBad09jaVFWbWtpaE5Fc0VwZTVOdmdSSVZoVnc?oc=5"
-   },
-   {
-    "titel": "Why Energy Fuels Stock Popped on Wednesday - The Motley Fool",
-    "quelle": "The Motley Fool",
+    "titel": "Energy Fuels Stock Price Forecast. Should You Buy UUUU? - StockInvest.us",
+    "quelle": "StockInvest.us",
     "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXp3d1RwcnFfN09LMGpOaXQ3QXUybXJtOW9HdVZGZ0hWRVJybUg4aU1jSW03c1hoTnZhME1RSXJpMWUwTHgxUzQ0NzdyMWR5dkF0RGQ2eTdfVldGNTFLNGllTXp2YldOaHIyVlBYU1Y1ZzBBbzE2cjU2dElHQVgzX1hXTV9lZFJ6SW9pQjJB?oc=5"
-   },
-   {
-    "titel": "Why Energy Fuels Stock Popped on Wednesday - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDVtX1ItTkxSamhpVnY4OHJISjNCQ1gxT3c1QTlHU1BFWlM0THVOYS0yVzFsVXQ5X2R2S09TQ0c4S1Ftdy1obFl5ZVk1Q2RDUzBpUnFqbW0zblA0dElrbUE1V29fSFMxV3RLSmRfcDA0eVJvRWFWMGU1YjlGNFZSVEUyMjRObjRiaVp4a1VUQXJ2YXhrVDE1bjF3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4zMC1DeDU3UFhKeUc3NENlc3FIbTJQZkNUcmdGNWlwaTNWdWpFb0lQcERzaXNDaEFhRmxnanctN3lpUUpzZ0JySg?oc=5"
    },
    {
     "titel": "Why Is Energy Fuels Stock Trading Higher Wednesday? - Benzinga",
     "quelle": "Benzinga",
     "datum": "2026-12-23",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGcxNVNWbHhPWnRqSUhUeDZNanotSGVoSHc1TVo0WlN5My1DdFR3V04xWm9zZ0VxaWJvR1d4cld5cWtzdFJJRzBVTExNTkJxN0JZWlR0cUJGdnN0bm9xQW01eHQ5ZVRPNTF2M2ZBZmRENnhNbmRpbGl6RmdyenZ2RnduOFg4eC1CU0ttM1BZZUo3MGJoMlE4UWJ5NThrRGRHRklWVG5Zdk15Nm9qeTRVTQ?oc=5"
+   },
+   {
+    "titel": "Why Energy Fuels Stock Popped on Wednesday - The Motley Fool",
+    "quelle": "The Motley Fool",
+    "datum": "2026-12-23",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbXp3d1RwcnFfN09LMGpOaXQ3QXUybXJtOW9HdVZGZ0hWRVJybUg4aU1jSW03c1hoTnZhME1RSXJpMWUwTHgxUzQ0NzdyMWR5dkF0RGQ2eTdfVldGNTFLNGllTXp2YldOaHIyVlBYU1Y1ZzBBbzE2cjU2dElHQVgzX1hXTV9lZFJ6SW9pQjJB?oc=5"
    }
   ]
  },
@@ -93274,31 +93267,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Fireworks AI befindet sich in fortgeschrittenen Gesprächen für eine neue Finanzierungsrunde bei einer Bewertung von rund 32 Milliarden US-Dollar. Da es sich lediglich um Berichte über Verhandlungen handelt, ist das Urteil neutral.",
-  "kursanalyse": "Keine eigenen Kursdaten verfügbar. Etablierte Technologiewerte wie Microsoft und Google zeigen gemischte Renditen im Monats- und Jahresverlauf.",
-  "mustervergleich": "Keine historischen Muster vorhanden.",
-  "nachrichtenlage": "Berichte von Mitte Dezember 2026 deuten auf Gespräche für eine Finanzierungsrunde nahe einer Bewertung von 32 Milliarden USD hin, was nahezu einer Verdopplung gegenüber der letzten Runde entspricht.",
+  "fazit": "Fireworks AI befindet sich in fortgeschrittenen Gesprächen über eine neue Finanzierungsrunde bei einer Bewertung von rund 32 Milliarden US-Dollar. Obwohl das Unternehmen im stark wachsenden Segment der KI-Inferenz aktiv ist, handelt es sich um unbestätigte Gesprächsberichte, weshalb das Urteil neutral bleibt.",
+  "kursanalyse": "Fireworks AI ist nicht börsennotiert. Vergleichbare Tech-Giganten und KI-Infrastrukturanbieter wie MSFT, GOOGL und PLTR zeigen im letzten Monat teils kräftige Zuwächse (PLTR +29,1 %), aber auch gemischte Jahrestrends.",
+  "mustervergleich": "Es liegen keine Mustervergleiche oder Börsengangsdaten für Fireworks AI vor.",
+  "nachrichtenlage": "Fachmedien berichten über Gespräche für eine Finanzierungsrunde nahe einer Bewertung von 32 Milliarden US-Dollar (fast das Doppelte der Juli-Bewertung), zudem gab es personelle Verstärkung im Management.",
   "chancen": [
-   "Starkes Wachstum und hohes Investoreninteresse im Bereich Modellinferenz",
-   "Verdoppelung der potenziellen Bewertung gegenüber früheren Runden",
-   "Ausbau des Managementteams durch Ernennung eines Chief AI Officers"
+   "Starke Nachfrage nach effizienter KI-Modellinferenz",
+   "Deutliche Steigerung der avisierten Bewertung im Vergleich zur vorherigen Runde",
+   "Fortschreitende personelle und technologische Expansion"
   ],
   "risiken": [
-   "Bewertung von 32 Mrd. USD ist noch nicht finalisiert",
-   "Intrenger Wettbewerb im Markt für KI-Infrastruktur",
-   "Hoher Druck zur Monetarisierung"
+   "Bewertung basiert auf Berichten über fortgeschrittene Gespräche und ist noch nicht offiziell abgeschlossen",
+   "Hoher Wettbewerbsdruck im Bereich der KI-Infrastruktur",
+   "Abhängigkeit von der breiten kommerziellen Adaption von KI-Modellen"
   ],
   "beobachten": [
-   "Offizieller Abschluss der kolportierten Finanzierungsrunde",
-   "Wettbewerbsposition gegenüber Open-Source- und großen Cloud-Modellen",
-   "Umsatz- und Kundenwachstum"
+   "Offizielle Bekanntgabe und Finalisierung der Finanzierungsrunde",
+   "Wettbewerbsposition im Bereich der Inferenz-Geschwindigkeit und Kosten",
+   "Allgemeine Marktentwicklung für private KI-Wachstumsunternehmen"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Fireworks AI",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -93545,7 +93538,7 @@
      [
       "2026-03-27",
       87.9,
-      166.8713
+      166.8712
      ],
      [
       "2026-04-03",
@@ -94074,7 +94067,7 @@
      [
       "2026-03-20",
       96.1,
-      300.3953
+      300.3954
      ],
      [
       "2026-03-27",
@@ -94104,7 +94097,7 @@
      [
       "2026-05-01",
       123.1,
-      384.9153
+      384.9152
      ],
      [
       "2026-05-08",
@@ -94134,7 +94127,7 @@
      [
       "2026-06-12",
       114.9,
-      359.1718
+      359.1719
      ],
      [
       "2026-06-19",
@@ -94189,7 +94182,7 @@
      [
       "2026-08-28",
       110.7,
-      346.1004
+      346.1003
      ],
      [
       "2026-09-04",
@@ -94815,12 +94808,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -94830,7 +94823,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -94840,7 +94833,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -94850,17 +94843,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -94875,7 +94868,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -94895,17 +94888,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -94915,12 +94908,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -94985,7 +94978,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -95101,14 +95094,32 @@
    },
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
+    "titel": "How AI Works: Four Machines, Taken Apart in 3D - FourWeekMBA",
+    "quelle": "FourWeekMBA",
+    "datum": "2026-12-26",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9naG9keFAyRGNpZkZfS2dVQzN6R19kRUFsRkY0b1dfbjYzV3VLZVY4NDBpVjlwNHhmcm83dVQyNTRmTmVlU2h4VzNfUXFqQQ?oc=5"
+   },
+   {
     "titel": "Fireworks AI appoints Hao Z. as Chief AI Officer - https://hrtoday.in/",
     "quelle": "https://hrtoday.in/",
-    "datum": "2026-12-24",
+    "datum": "2026-12-25",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ib0ZDVGZQRHU5Y1V2LV96djJmdDRQcG9jMWlMRTJtVHlCZkExeklhZllsaVVreW1TMl9SN2ZHeTBZWFNzR0NMdjJ1MVdNR0s2RjNCaWJkdkx0STVpbGZEbldfVzVoY0p1a3IxVUM5VWxKUkVjWEE?oc=5"
+   },
+   {
+    "titel": "AI Partnership and Dependency Graph - Superpower Daily",
+    "quelle": "Superpower Daily",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QaFlOMW5tWHdsOWF1SEp0M1ZzNGlzQVBwb25XTGRMTnVaOG5hWU9wR3RXendONlB2Vld3Z0ZtQzFFVFc3VGhfcDFuaTZCWjUwN3V1WF9QTnE2VUZ6ZlEtS3pUM2k3bHgtM0pjRzFQNnY0S3hkTFJfVkVHTUlPZw?oc=5"
+   },
+   {
+    "titel": "San Jose robotics startup builds facility where 400 humanoid robots work around the clock - The Business Journals",
+    "quelle": "The Business Journals",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5"
    },
    {
     "titel": "Quanqiugou Daily Briefing - 2026-12-24 - Buttondown",
@@ -95141,28 +95152,10 @@
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLXFWY0otVjdWMVBGMUF1bGRLRm5iUG5qLWFCT0JUTVl1RC1obGkxcU5DOXdYX01tUHRlbW5aOWUtN2lYMnpwV3E2bG42c1FrR3JwTEJVc2otOG1ZaGQ0RF9PbjBuM0hobW15TWp5X1JZT0VsaFpDcFpiVlRqcEhjWTR1SXhpdEhKWDFuZkgzbVFQQi1OT2k5MjQ2a2hLMnlkTXJ0V1U3YjVDeFVF?oc=5"
    },
    {
-    "titel": "AI Agent Accident Simulator: Can You Stop It in Nine Seconds? - FourWeekMBA",
-    "quelle": "FourWeekMBA",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jZXpYWDFUd3lZNUhES1ZSOS1sMWpIb19tQ1JyWFVoY0RYZ1JNQmxEYUhCV2J6QVhIVmozMlRRUnhLQjkxc1dTaUVWTkpGNVJLeXJCQ1BWTzBxUTlsRUt6aWh3?oc=5"
-   },
-   {
     "titel": "AI Data Center Power Shortage: Why Buildings Wait Years for Electricity - FourWeekMBA",
     "quelle": "FourWeekMBA",
     "datum": "2026-12-24",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EWkdzTUQ4VTEycnZ2bmI5WG9iREptTFFHWndZV0lLbFFrWDVtYmNFeThYME5aMkFHUERDaWtORjFLeVE1RFVmbDk4RTM4NmZfM09xUDdQdmptM2c1d2o5bHhXajY?oc=5"
-   },
-   {
-    "titel": "DeepSeek V4.1 Flash delivers premium-level performance at 2% of the cost - HiTech.Expert",
-    "quelle": "HiTech.Expert",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CMk5IR2pzMWE5REZJWTdQbWViYjBEeC04a29kUlltbEFQMndJZkV6M016SWhFZVZkUUJjc2NLaVNNeVlNTjlIaEFqVjZXMlFNREl1Q3dSZUFRX2drM21POGNHOGhGQmgxWjRuQmJuR0xnem9D?oc=5"
-   },
-   {
-    "titel": "Anthropic Releases Claude’s Post-Quantum Notes on Bitcoin and Zcash - Unite.AI",
-    "quelle": "Unite.AI",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMi1RZncxT2RuQ1JlaTdWZ0p3eWQ2Uk9obU5GZ1laQUNNUGdaTUhtZ3k1dnR2S3ZXR0xIZnB4WDl5NHJZaGppS2JZU3prZnZSb2U5cG1jRGpTSF9JOEFaSlhoblFMeHJmR2pYSEpwM2ZUQnpqN1MzRjkwMTM5dVhtTDFUb0ZpdXlsLU1wMHg0bnhwdw?oc=5"
    }
   ]
  },
@@ -148055,31 +148048,31 @@
   "aktueller_stand": "IPO geplant",
   "boersenkuerzel": "PRLG",
   "urteil": "neutral",
-  "fazit": "ProLogium treibt seine geplante SPAC-Fusion mit Translational Development Acquisition Corp. voran, wobei die Bewertung auf 2,5 Milliarden US-Dollar gesenkt wurde. Bewertungsabschläge in diesem Stadium spiegeln das schwierige Marktumfeld für Festkörperbatterie-Entwickler wider.",
-  "kursanalyse": "Für das eigene Tickersymbol PRLG sind laut Daten keine Kurse abrufbar. Vergleichbare Unternehmen wie QS (-76.9%) und ENVX (-83.2%) verzeichnen deutliche Kursrückgänge im Jahresverlauf und stark volatile Handelsmuster.",
-  "mustervergleich": "Keine ausreichenden historischen Muster für eine statistisch relevante Projektion vorhanden.",
-  "nachrichtenlage": "Aktuelle SEC-Filings (Form 425) und Berichte bestätigen, dass das SPAC-Closing weiterhin für März 2027 angestrebt wird, begleitet von einer Reduzierung der Bewertung auf 2,5 Mrd. USD.",
+  "fazit": "Die SPAC-Transaktion mit Translational Development steht vor der Umsetzung, wobei eine reduzierte Bewertung von 2,5 Mrd. USD vorgeschlagen wurde. Der enorme Kapitalbedarf für die Massenproduktion von Festkörperbatterien bleibt jedoch ein wesentliches Risiko im gegenwärtigen Marktumfeld.",
+  "kursanalyse": "Zu ProLogium (Ticker PRLG) liegen laut Yahoo und Stooq keine Kursdaten vor. Die Vergleichswerte und der breite Markt (QQQ mit 1J-Rendite von 9,7 %) zeigen einen starken Abwärtstrend in diesem Segment (z.B. ENVX 1J -83,2 %, SMR 1J -81,2 %), was das schwierige Umfeld für Batterie- und Hardware-Entwickler widerspiegelt.",
+  "mustervergleich": "Es liegen keine direkten ähnlichen Kursmuster für ProLogium vor. Die historische Entwicklung vergleichbarer Firmen nach dem Börsengang zeigt überwiegend schwache Renditen bis heute (z.B. SLDP -86,0 %, ENVX -88,9 %, QS -73,9 %), mit Ausnahme von OKLO (+107,6 %).",
+  "nachrichtenlage": "Aktuelle Meldungen bestätigen die geplante SPAC-Transaktion voraussichtlich bis März 2027 sowie prospective Investments von 85 Millionen USD und Produktpräsentationen für NASA-Luftfahrtanwendungen.",
   "chancen": [
-   "Führende Technologie im Bereich Festkörperbatterien",
-   "Aktive Verfolgung der SPAC-Transaktion mit angepeiltem Abschluss bis März 2027",
-   "Zusätzliche prospektive Investitionen gesichert"
+   "Führende Technologie im Bereich der Festkörperbatterien",
+   "Geplante SPAC-Transaktion soll voraussichtlich bis März 2027 abgeschlossen werden",
+   "Zusätzliche prospective Investments von 85 Millionen US-Dollar angekündigt"
   ],
   "risiken": [
-   "Abwärtskorrektur der Bewertung auf 2,5 Mrd. USD zeigt Marktskepsis",
    "Enormer Kapitalbedarf für den Aufbau der Massenproduktion",
-   "Schwieriges Marktumfeld für börsennotierte Batterie-Startups"
+   "Bewertungsabschlag auf 2,5 Mrd. USD deutet auf schwieriges Marktumfeld hin",
+   "Schlechte historische Kursentwicklung vergleichbarer Unternehmen nach dem Börsengang"
   ],
   "beobachten": [
-   "Fortschritte und Abstimmungen bezüglich der SPAC-Fusion bis März 2027",
-   "Meldungen über finale Finanzierungszusagen",
-   "Meilensteine bei der Kommerzialisierung der Festkörperbatterien"
+   "Fortschritte und finale Bestätigung der SPAC-Fusion bis März 2027",
+   "Entwicklung der Liquidität und weiterer Finanzierungsschritte",
+   "Allgemeine Marktdynamik für Batterie- und Clean-Tech-Werte"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "ProLogium",
   "score_bei_analyse": 71,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": "PRLG",
@@ -149564,12 +149557,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -149579,7 +149572,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -149589,7 +149582,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -149599,17 +149592,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -149624,7 +149617,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -149644,17 +149637,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -149664,12 +149657,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -149734,7 +149727,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -149879,7 +149872,7 @@
    "fehler": {
     "PRLG": "_from_yahoo: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq"
    },
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
@@ -149905,18 +149898,6 @@
     "quelle": "Shanghai Metals Market",
     "datum": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWW8zTnExWUtkVUxmSDZLcjZPX3FZSU5QTGNhYjY3T2ljUy1CeUx3RFdJQVo5UkRUbnQtcnhFblBjSnB3TlFMdlRlMlpFckJHejFPZ0RlMjJ4bGZtWmZ4TGQteHBMSk5MVE1pTFlmRHc4ZHY0WWlfN05xRFdpQVNlRUVtV1pTck83ZHhvcHZTaldTZV9vN0lRT1UxblYxTlhGbDZmUGxqQXBxa1pMSTVxZHVjQkFvUGM3a2xmaGFpaUNVU1NkU0ZpdzR4MFA5M19QRkpheDhadEc?oc=5"
-   },
-   {
-    "titel": "ProLogium and TDAC now expect their proposed bu... - Pluang",
-    "quelle": "Pluang",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXZUT2tVQkFxbDctdnJXRnBpTDdXOTUzbW1DVjVxcmh3cmlhU0QtbVU3eUJ0b1dSQ0J2SzBGZDBVRml1S251SllhTVFLUkEzT3dBOU9vNk85SlRTMlE3MEZFYS0xWlhvdlhMODg5d2Q0ZWR5ZTJtamJWRkZLQTFkbnVaNUpydkY4UUJMa09zbzlCdGR5ZVE?oc=5"
-   },
-   {
-    "titel": "ProLogium and Translational Development (NASDAQ: TDAC) Update Plans for Proposed Merger - Kalkine India",
-    "quelle": "Kalkine India",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcTV3UkVMVFFLbm44SjBXa0dmSll1WGdabGo1WTRldndkVHJwbzJpaDFZNU9wdkVkVFJZZ1ZVTGE5WXg4VFJxQ0tLdFRjc3ZCZ3czWnNOc1Z1N1VQd216U3kyM2JTZVJuYjJJVXNNUW5kOGhOYTBmc1BHRWlIYWRFUUNHMWRFVDd0LVB5cVpXNlNNRUN5cjFoMXZMTXAzQTVubG1IYkV1bVBmNDM5VFk5dlpuYk42bEpraTBvY3BNamk?oc=5"
    },
    {
     "titel": "ProLogium and TDAC Provide Update on Proposed Business Combination - Yahoo Finance",
@@ -151763,30 +151744,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Die Beteiligung von MediaTek an TYLsemi stützt zwar die strategische Positionierung bei KI-Chiplets, jedoch handelt es sich lediglich um eine frühe Finanzierungsrunde ohne eigene Börsennotierung oder fundamentale Verkaufs- oder Umsatzdaten. Ein positives Urteil erfordert mindestens zwei belegte, firmenspezifische Gründe wie konkrete Umsatzzahlen und ein stabiles Kursverhältnis im Vergleich zu etablierten Peers.",
-  "kursanalyse": "Ein eigener Ticker liegt nicht vor. Vergleichbare Halbleiter- und KI-Werte wie TSM (Rendite 3m: -22,6%), QCOM (Rendite 3m: -14,7%) und MRVL (Rendite 3m: -38,0%) zeigen überwiegend einen Abwärtstrend und starke Volatilität im laufenden Marktumfeld.",
-  "mustervergleich": "Keine ähnlichen Kursmuster oder historischen Börsengangsdaten für TYLsemi vorhanden.",
-  "nachrichtenlage": "MediaTek und Egis haben sich an der US-Chiplet-Startup-Plattform TYLsemi beteiligt, um das Ökosystem für kundenspezifische KI-Silizium-Lösungen zu unterstützen.",
+  "fazit": "MediaTek hat sich an TYLsemi beteiligt, um das Ökosystem für KI-Chiplets zu unterstützen. Die strategische Partnerschaft stärkt die Position im wachsenden Halbleitermarkt, doch bedarf es weiterer kommerzieller Belege.",
+  "kursanalyse": "TYLsemi ist privat. Die Kennzahlen vergleichbarer Halbleiter- und Chiplet-Schwergewichte wie TSM, AVGO, QCOM und AMD zeigen volatile Trends mit soliden Zuwächsen auf Jahressicht, aber jüngsten Konsolidierungen.",
+  "mustervergleich": "Es liegen keine direkten Mustervergleiche oder Börsengangsdaten für TYLsemi vor.",
+  "nachrichtenlage": "Die Beteiligung von MediaTek an der Chiplet-Plattform von TYLsemi wurde im Dezember 2026 von Branchenmedien gemeldet und unterstreicht den Fokus auf standardsbasiertes Custom AI Silicon.",
   "chancen": [
-   "Strategische Partnerschaft mit Halbleiterschwergewicht MediaTek",
-   "Adressierung des stark wachsenden Marktes für KI-Chiplets",
-   "Hohe Innovationskraft im Bereich Custom AI Silicon"
+   "Strategische Unterstützung und Investment durch den Halbleiter-Riesen MediaTek",
+   "Fokus auf zukunftsweisende Chiplet-Technologien für KI-Anwendungen",
+   "Wachsender globaler Bedarf an kundenspezifischen KI-Halbleitern"
   ],
   "risiken": [
-   "Abhängigkeit von großen Technologiepartnern",
-   "Hoher technologischer Innovationsdruck",
-   "Keine öffentlich geprüften Finanz- oder Umsatzzahlen"
+   "Hohe Abhängigkeit von großen Halbleiter-Partnern und deren Ökosystem",
+   "Intensiver technologischer Wettbewerb im Chiplet-Markt",
+   "Frühphasen-Risiko bei der industriellen Skalierung"
   ],
   "beobachten": [
-   "Fortschritte bei der Kommerzialisierung der Chiplet-Plattform",
-   "Weitere strategische Investoren und Finanzierungsrunden"
+   "Kommerzielle Einführung der Chiplet-Plattform",
+   "Weitere Partnerschaften mit Halbleiterherstellern",
+   "Entwicklung der indischen und taiwanesischen Halbleiterförderprogramme"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "TYLsemi",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -151995,12 +151977,12 @@
      [
       "2026-02-13",
       121.0,
-      362.3733
+      362.3734
      ],
      [
       "2026-02-20",
       122.4,
-      366.5078
+      366.5079
      ],
      [
       "2026-02-27",
@@ -152010,12 +151992,12 @@
      [
       "2026-03-06",
       111.9,
-      335.2023
+      335.2022
      ],
      [
       "2026-03-13",
       111.7,
-      334.6286
+      334.6285
      ],
      [
       "2026-03-20",
@@ -152025,7 +152007,7 @@
      [
       "2026-03-27",
       108.2,
-      324.0951
+      324.0952
      ],
      [
       "2026-04-03",
@@ -152055,7 +152037,7 @@
      [
       "2026-05-08",
       136.3,
-      408.3475
+      408.3476
      ],
      [
       "2026-05-15",
@@ -152075,7 +152057,7 @@
      [
       "2026-06-05",
       137.5,
-      411.8093
+      411.8094
      ],
      [
       "2026-06-12",
@@ -152252,7 +152234,7 @@
      [
       "2026-01-30",
       94.1,
-      328.8775
+      328.8774
      ],
      [
       "2026-02-06",
@@ -152307,7 +152289,7 @@
      [
       "2026-04-17",
       115.7,
-      404.4139
+      404.4138
      ],
      [
       "2026-04-24",
@@ -152317,12 +152299,12 @@
      [
       "2026-05-01",
       119.9,
-      419.0768
+      419.0767
      ],
      [
       "2026-05-08",
       122.4,
-      427.7511
+      427.7512
      ],
      [
       "2026-05-15",
@@ -152534,7 +152516,7 @@
      [
       "2026-02-20",
       81.7,
-      139.9035
+      139.9036
      ],
      [
       "2026-02-27",
@@ -152569,12 +152551,12 @@
      [
       "2026-04-10",
       73.7,
-      126.1974
+      126.1973
      ],
      [
       "2026-04-17",
       78.4,
-      134.219
+      134.2189
      ],
      [
       "2026-04-24",
@@ -152634,7 +152616,7 @@
      [
       "2026-07-10",
       109.3,
-      187.0972
+      187.0971
      ],
      [
       "2026-07-17",
@@ -152669,7 +152651,7 @@
      [
       "2026-08-28",
       94.9,
-      162.3994
+      162.3995
      ],
      [
       "2026-09-04",
@@ -153295,12 +153277,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -153310,7 +153292,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -153320,7 +153302,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -153330,17 +153312,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -153355,7 +153337,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -153375,17 +153357,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -153395,12 +153377,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -153465,7 +153447,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -153562,7 +153544,7 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
    {
@@ -153570,12 +153552,6 @@
     "quelle": "electronics.economictimes.indiatimes.com",
     "datum": "2026-12-24",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObmgtY3NudW9xeUxCUWN1bWQ3ZTFWRDk4NXdNOW5rcFRiYnJtQnU5R2NQTFY1ZHlaU0dmcnpnaTdnOTJPRm1vZzhua19VX2dBXzA4TVk3Z3Y3Rkd5UUJ6amJGV2lWRlJBbFpqT2tjUXUxcFFBZVlsQThTbjFvUTdnMVhfcXJORWxnQnV4RlR2d2hKLUJrU0w2ZGs3RW43djZMSEwxVWZ4dGFSM05YdHJEblhWUEdrT1RYREJabFJhdE0wTFJSaXRlem1LeWd6THBwRTNMSDNFOHNKNVQzdUlzYjZTLVNTSW91QVMzOWJrYk1tdFdYeWI0bjBCRjVtdlpKdHfSAYcCQVVfeXFMTVdKcGpGWmpQQXp5dEFlcWMta2l5WGl5cDYwSWU1VlgyLXhnT2FmXy1Wb19kOHVybFNybFNtRldTUjhRdUVtUVNVYmotdkhLRzdwSVQzc1NWeF83clFuZXQwS1FCVEVaN3VmTFJjVWpubUpMUWZHMGtUcUh4dHFpbUdRMUdxdUdYRW9lZ19KOGpMVUtHRF8wVEJ3b0R6ZDRCV2M4QldtWlZtaFU3RDI0TDBtX3NqdUsxUl9ISG1hYV82c1I3alliakVkV2ZUVTd0V3h4WVZuVVI3OUdxQzh4TVljRG1vTzA3dEQ1aW1rS3hzbFlmOGJhVngzeHNtUTdOVzdRSWpvRkE?oc=5"
-   },
-   {
-    "titel": "Vying for open chiplet ground: MediaTek, Egis back US chiplet startup TYLsemi - digitimes",
-    "quelle": "digitimes",
-    "datum": "2026-12-22",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWdCcDNac3NWZGJ3cXdVcXlmbFlUYkZ4SmszLXlrWnpieEpRMzl6RmxWeVhJWmlGYTFyc0daRHZVdkRRTUo2dGU2UWRtTTZua2pzdVp3TXYtVWxVdnJHZE5kRFlEN2tJUWFOTGhLRTRUUUlCeDREeDh2TEZfNnRYaDM4Ym5ueW1HZUNXam4yQWNPb0h4VndaekRR?oc=5"
    },
    {
     "titel": "Taiwan chipmaker MediaTek invests in AI startup TYLsemi - Taiwan News",
@@ -153594,12 +153570,6 @@
     "quelle": "EEHerald",
     "datum": "2026-12-19",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkt6NHBNWVZlUDhLUWZVWllKWFFEM3NweTVtT1JCYjlRNXJmNGpuSlh2UkE4Rm5Ua1pEWUk5VE1wUG9ZbDduRUJuWktPWGdGVXVWZnVXMHRVNHNBbXFFTE8zRDlzZ1NDTW04UkJHcWlFZ040NGoyb2NieEo5VnFNQlR1cUZNdjRTaG9Jd1pCSGV4WXc2eHp2bmVoVFhZdw?oc=5"
-   },
-   {
-    "titel": "MediaTek Invests in TYLsemi to Strengthen Chiplet Ecosystem for Custom Silicon - Electronics For You BUSINESS",
-    "quelle": "Electronics For You BUSINESS",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcnp6MVNZT2VmYmZEd2xrWUJTaHBKVURXLUpTTlp4M0lMN3dJYmlDTVhVS3BGLTVxeC1ZQW41cEs1YVJNOEFpdk9XODJVb1BvYlJ4NDMyV2ZqeHhJNGZ1X3RUbkZ4a2s2Sm5PVjVSbUxsR3p0OXpBYUFfdElTOTFSVGhHODRDT3dlRzNTLUFMWDB2MFpMYkhDRkJEa0wwMUI1VHh2N1hSS3ZuQjE0Qm11SDlSNDgzVERFSkdOXzVNc1YwNHczYUE?oc=5"
    }
   ]
  },
@@ -170585,31 +170555,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Ceres (ehemals OptiCore) ist mit einer Finanzierung von 65 Millionen US-Dollar aus der Deckung gekommen, um optische Chips für die KI-Inferenz zu entwickeln. Das Unternehmen steht vor den typischen Herausforderungen von Hardware-Startups in der Frühphase.",
-  "kursanalyse": "Keine eigenen Aktienkurse verfügbar. Vergleichbare Firmen im Bereich optische Komponenten und Halbleiter (wie AVGO, MRVL, COHR) zeigen gemischte Trends mit teils starker Volatilität im Jahresverlauf.",
-  "mustervergleich": "Keine historischen Muster vorhanden.",
-  "nachrichtenlage": "Die Fachpresse berichtet übereinstimmend über das Rebranding von OptiCore zu Ceres und die erfolgreiche Kapitalaufnahme von 65 Millionen USD zur Bekämpfung des Energieverbrauchs bei der KI-Inferenz.",
+  "fazit": "Ceres (ehemals OptiCore) ist mit einer Finanzierung von 65 Millionen US-Dollar aus der Deckung gekommen, um optische Chips für die KI-Inferenz zu entwickeln. Obwohl die Technologie das Potenzial hat, den Energiebedarf in Rechenzentren zu senken, steht sie vor großen Skalierungsherausforderungen.",
+  "kursanalyse": "Ceres ist nicht börsennotiert. Die Kennzahlen etablierter Halbleiter- und optischer Komponentenanbieter wie AVGO, COHR und LITE zeigen im letzten Monat starke Kursgewinne, weisen aber auf 1-Jahres-Sicht erhebliche Volatilität auf.",
+  "mustervergleich": "Es liegen keine Mustervergleiche oder Börsengangsdaten für Ceres vor, da sich das Unternehmen in der privaten Finanzierungsphase befindet.",
+  "nachrichtenlage": "Berichte von Fachmedien (EE Times, AiThority) bestätigen das Rebranding von OptiCore zu Ceres und die frisch bekannt gegebene Finanzierung über 65 Millionen US-Dollar.",
   "chancen": [
-   "Innovative Ansatz für photonische Rechnereinheiten zur Energieeinsparung bei KI",
-   "Erfolgreicher Exit aus der Stealth-Phase mit 65 Mio. USD Frischekapital",
-   "Adressierung eines kritischen Engpasses bei KI-Rechenzentren"
+   "Optische Datenverarbeitung bietet enormen Hebel zur Senkung des Energieverbrauchs in KI-Rechenzentren",
+   "Erfolgreicher Abschluss der Finanzierungsrunde über 65 Mio. USD beim Verlassen des Stealth-Modus",
+   "Starke Nachfrage nach effizienten Inferenz-Lösungen"
   ],
   "risiken": [
-   "Schwierige Integration optischer Hardware in traditionelle Rechenzentren",
-   "Hoher Kapitalbedarf und langfristige Skalierungsrisiken",
-   "Starke Konkurrenz durch etablierte Halbleiterriesen"
+   "Enorme technische Hürden bei der Skalierung und Integration photonischer Chips in bestehende Rechenzentren",
+   "Starker Wettbewerb durch etablierte Halbleitergiganten",
+   "Fehlende Marktbelege für die kommerzielle Massentauglichkeit"
   ],
   "beobachten": [
-   "Erste Leistungstests der photonischen Chips",
-   "Kooperationen mit Rechenzentrumsausstattern",
-   "Weitere Finanzierungsrunden"
+   "Erste Kunden-Piloten und Evaluierungen der photonischen Compute-Chips",
+   "Fortschritte bei der Integration in Rechenzentren",
+   "Entwicklung der Halbleiter- und photonischen Lieferketten"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "Ceres",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -170847,7 +170817,7 @@
      [
       "2026-03-27",
       87.9,
-      166.8713
+      166.8712
      ],
      [
       "2026-04-03",
@@ -171074,7 +171044,7 @@
      [
       "2026-01-30",
       94.1,
-      328.8775
+      328.8774
      ],
      [
       "2026-02-06",
@@ -171129,7 +171099,7 @@
      [
       "2026-04-17",
       115.7,
-      404.4139
+      404.4138
      ],
      [
       "2026-04-24",
@@ -171139,12 +171109,12 @@
      [
       "2026-05-01",
       119.9,
-      419.0768
+      419.0767
      ],
      [
       "2026-05-08",
       122.4,
-      427.7511
+      427.7512
      ],
      [
       "2026-05-15",
@@ -172117,12 +172087,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -172132,7 +172102,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -172142,7 +172112,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -172152,17 +172122,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -172177,7 +172147,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -172197,17 +172167,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -172217,12 +172187,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -172287,7 +172257,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -172384,9 +172354,51 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
+   {
+    "titel": "CERES VENTURES INC Market Cap – OTC:CEVE - TradingView",
+    "quelle": "TradingView",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OQWdCQjFQSUVIQTJaV3pxNndrMzBvTFFwYTAyNFAyNG5WNnNWQkRSTUtxclY3dGZkc3pGVW94UGtsT0FkLUtYalZwSW9hazlEZ3R5Y2p3bEdCVlVuTzJSTldoWUFscHFiZHk3S0owaEtuM1RqTFE?oc=5"
+   },
+   {
+    "titel": "Ceres Power Holdings (LSE:CWR) Stock Looks Discounted Relative To Future Cash Flow - Simply Wall St",
+    "quelle": "Simply Wall St",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3EwclFHVWZiQkwyalJTeTk4cjQ0QXdNcTdlUllhSUdBdFlTcVVKMW5TcFktYlAzUUNJbTdnMEtCbTlYcDZLQ09iWTNSTE5FWm56dW83b25CTmR3UGt3ZFZoaXJiZGZOWUttbmFUZmZIdXIya0dmYUduY1B5NWxkdjBKeGpPUzhFT0tpR1pBNnJUQnpvSHF3QWxiR0JBRVVBZWhfVUhqM1lxa3djRzg5aTAtTkpWLWxrRmp4QnYxQzZmWVZGLV9vU1V5UFFyUk9DMmxnTC00cHVVWHBuYkFN0gHkAUFVX3lxTE5QTzhUaXdYNy1ZUkVnNVBJRjFNZUR6OUpjcm50OG9Wc2JaQU9JaFZNRV9obWpROF9jVlk1ckV2SjNVTDJ2Q05ONEIxQWVUU0diN0Qwa3pLLW92amJWQ1dtSW9OQms0Rm5KSHdwdGxIXzlqejdLR2p6aDU4cjhMMUhSWWdydm9ReUtzX19oU0xlQ0FldnBrdFFMVVBkRFdKZGFWOTVwUGZlLUFDWDVjOVdqS2N6VkxJX3dEcjhsZTJXcHNwaGxDNUlOeE5XTE1RQVVvdUdYTXdBSDFfZ2tEejB3LVByMA?oc=5"
+   },
+   {
+    "titel": "Why fewer passengers are using Cebu North Bus Terminal - Cebu Daily News",
+    "quelle": "Cebu Daily News",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWjZDb3VJVE81VDBKVnpzckpsZGZSaWN6TTJEQVpVZjFOTDd0UjJGUF9pRmZFb0Y1UFhvRThwNmhnRWh5d21JVS1HRERqQ3RyU1lXZzBmdUFRaGRUeUJYUllSOXlHZzlEc2t5RWVOeUZMU0gwakFOREJUR29tWmp2cHQ5RTBkam9jT01laDVxSzg1dWt0bzVxMWRHd0FEQmdvdFHSAaIBQVVfeXFMTlo2Q291SVRPNVQwSlZ6c3JKbGRmUmljek0yREFaVWYxTkw3dFIyRlBfaUZmRW9GNVBYb0U4cDZoZ0VoeXdtSVUtR0REakN0clNZV2cwZnVBUWhkVHlCWFJZUjl5R2c5RHNreUVlTnlGTFNIMGpBTkRCVEdvbVpqdnB0OUUwZGpvY09NZWg1cUs4NXVrdG81cTFkR3dBREJnb3RR?oc=5"
+   },
+   {
+    "titel": "Suspicious person reported on Highway 99 in Ceres, Ceres CA - NewsBreak: Local News & Alerts",
+    "quelle": "NewsBreak: Local News & Alerts",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2lwN0xmN1FpZ0JTbmIweVg4cHEwd0RBOWVLczl6T2NxV05jQjVsSldrU2p2MzVBa19aTHBUTWFtVnFmd0pTNkxxWTRBMy1kTklKdDR1VVZuUHNZNDUtdUhQOW5rQkRLV1NIZUNIMFc3YllvTWdDd19CbWc2a0t6LUJybGE4MGhaamhIakVUSjEtNUxrMGE5U0VadnNfdmx5UWI3NmN0WEpjTkhrRC11Tm9GcjlQRDg?oc=5"
+   },
+   {
+    "titel": "Unconfirmed earthquake or seismic-like event: 8.1 km south of Ceres, Western Cape, South Africa, Friday, Dec 25, 2026, at 10:31 pm (GMT +2) - Volcano Discovery",
+    "quelle": "Volcano Discovery",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNczdZaS1ZeUpUdnA0MEphdnVyS3U0OEdCNWNiQjl3MGlmMnU5QWRBZENMSGRiem9QT044OUN0SDlRaWhtd3d4a3NmTE9hNjY0NEpVeTUzaDM2bDhuRld5b0ZyUm9Wc1ZSenNJT3RpMWxTcDA3ZU1HdDNrTzZ0aHlZNmxUSGd5NmpEU09FNjk2Q2JWc3dLN0ZqODZCWU56czd6U3BXdUZqenVNX1ZXV0tRSWdtZVZnU3k1NmF2V3RDbjFBRU1DdlB3Yw?oc=5"
+   },
+   {
+    "titel": "Unconfirmed earthquake or seismic-like event: 8.1 km south of Ceres, Western Cape, South Africa, Dec 25, 2026 10:31 pm (GMT +2) - Volcano Discovery",
+    "quelle": "Volcano Discovery",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUnFfemY1eVdHSGgzcEd0WEdrT3h2dUFPbjZGR09JaVpZX2JDWm1HUGUyc1B0OVVsYURvMUc0VWp6NzNKLU04N2YyRHR3YkIwbFRSelBhNEo2bUo3eEMyMFBPbzlSOElOd2xhUnJ5UzZGODlPWTZ2NnhxNUlscGVRU0FqY0pUYnVjbkhDTDNtYm9MWnhKeTdxcnRBd1hULThwZnZDdnRyOWNzVG1DUzUtTjF3TWk1VndvSkwxN0Q0Mm5RaXlJSTFacENXbXdzUQ?oc=5"
+   },
+   {
+    "titel": "Alivia Pierce Game Report: vs Ceres + How To Watch - MaxPreps",
+    "quelle": "MaxPreps",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjF3a0ZJUVBsVXJfODkzcV9GdzBRUU1uVk9TSE1kSzJ6QWFpclpzZklXNDJFdlFlN1pKS3FYOGRFaFVDYy1oRVZEZFFLd3ZYT2w1ZlFpN3JGUFdLdE1QZVlQOGl6YWdXeE0zbXBPa3RDbm1LMFRiTDVuUllSNTFPZ2FyN2Q1NUFGaExCazFPWndhaG5ZekwtWXlNR1oxZkthQkFNemVmdGE?oc=5"
+   },
    {
     "titel": "Two Stanislaus County food facilities were restricted until they fixed violations - Modesto Bee",
     "quelle": "Modesto Bee",
@@ -172400,52 +172412,10 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUU5SMUNRRU84dTVCYVBvNTJOdmtaX01la3luVTlLYjdTbDdqUEIxU3ZwWDk5d3JseGZleExZeHFnUVA5RWdldzBZQ3Z6NUxOWHk5Um9nRDNwSmdROTBMTHRlaDNBWGQtT1VGanFNQjhVRHZqUHJyb1FOWjQ0bFlpUm9weWF3MGdKYWZXQjF3WHNVamVXZWtxdkNtV1RxYzNWWlJzamJHYzB0RnRWdFJVTWhsV3BIS014LW41aFp5TGlFUQ?oc=5"
    },
    {
-    "titel": "JPMorgan Chase Raises Voting Interest in Ceres Power Holdings plc to 8.05% - kalkine.co.uk",
-    "quelle": "kalkine.co.uk",
+    "titel": "REG - Ceres Power Holdings JPMorgan Chase & Co - Holding(s) in Company - TradingView",
+    "quelle": "TradingView",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0pJQU50cmszWTZ0eU5MUmpFSkdCMC1SSlZGVDFMcThSVlI1RnMyMkxXTl9lQ19JWWZ2ekxoYTN0amd3LWM4b2I0aHFGUUdSbDIteGRfV3BQUDd6NFZISURsZU1ueVRZZXBvMUttU19IUk5hOTRTNUVqR1VWZlBEMVMtNU16OHVJRE95RngwSHNMSHdOY3VhMlZHUFNoV19xV1BwWmJ4ZlZ0MUZtZnd2b0lEcw?oc=5"
-   },
-   {
-    "titel": "Fewer passengers used Cebu North Bus Terminal this season - Cebu Daily News",
-    "quelle": "Cebu Daily News",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVWtNX2tEelBQZExSTElSemdvXzgwUDA2N3EwRDhwem0tdEoxajdyT04tWUFhQURYblV3a2ZlRXNVeHcxNC1SSU0yRFhsUU8wTW8xZC1FTnN3RGFuaFRuNzlHY3pMX0FLb3g4ZHFPNkxXb2diSDBPZDE2T0UwektGelJ2Smp5VU1tcXc4TGtHZ1VpSlhNeHVSd1JDT3JvREx20gGmAUFVX3lxTE1FWVdjMVFMem00S1BjN1lBWFZIS1cwaTV4a0o5dWZWemVRVDN3MGNJYjZ4Tmt1bU1FbTM5Y0x2azZuTGFIb0NmODBxMHllV0stbE8tVVZTeFAtZmF2T2MwTjM5RjdKeFZsQ0tQNS1zY2RiWlNWSjNESzJnSUlOQ2ppQXR4SnNQbE1rUEl3UFlaSElTRENhaUZpSUhXRVQ4RnBEb2tvTVE?oc=5"
-   },
-   {
-    "titel": "William Lonnie Gray Obituary (1955-2026) | Ceres, CA - Echovita",
-    "quelle": "Echovita",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40bnlUczlNYkRYRTdFUGZoNnYtcVF2YlpJWkkyTWZtbGN1YmlySkFRTV9mR0djQkJSQmJzMk84TWFpQWZ0clh3UHJNVUJlcGIyaGRTSmN3SjB0NXg4dXRNdkgzZFlodEltZGE5X1N4bGdvZm9kVTFKcQ?oc=5"
-   },
-   {
-    "titel": "OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips - EE Times",
-    "quelle": "EE Times",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRi1jMWFLcklKeVZDQ3NlQ041b09IeW9YcXdLX01SZ29RZG5VamtBSjZzTWxBcktwVmVyZEp1bnVuSjN3MzZiZTQ5NVlEUElTM05DVzhYQkxSNWxmbFlXSGtSRzlwTW5IRkhrcWJseDBCNTRrdVhwT0YxN0RGNzI2MmtaeXVVRklwR3RvYU1hMEFxUUU?oc=5"
-   },
-   {
-    "titel": "Ceres pauses fines after Christmas Tree Lane vendor crackdown backlash - CBS News",
-    "quelle": "CBS News",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0d6NGs5MmlKRjd1Mlp4RDRqYjJCaUJIT1JnbzJtMlM5bXBxc3VSRjBwRVRoQ3RaUWRGemYzSDR0dTdrSWI4b1llbTF1dlFTbGg5SlRNRjlxXzcwQ3hZWmZ2dlYtUmxIdlZCQTlXdG01Z21qSjZoY3RsTW4ySDFYYk9IaVFnNVBReXFjM29hc0NYbEl2cVRwd3FOTEl1eFpjbTA1czRoeURsTG1RYVlNaA?oc=5"
-   },
-   {
-    "titel": "Pacheco vs Ceres - Boys Varsity Soccer 01/06/2027 | Watch Live & On Demand - NFHS Network",
-    "quelle": "NFHS Network",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeV94bGtNV204NEFqRlRFanVUckJVQkxNQmxhalAxX05IWjdOdzdfeE1hQ1hYb3VSbVpSWDYxUUNjYTFrY0k1UDU3T2E1anBHNGV3LUNMbHZuTURyQkE1VlRWaDJQYlhzSFhGMDB6WkFoclA2YUdGeWFLSEdLSUU1R21tNl95ajVa?oc=5"
-   },
-   {
-    "titel": "Modesto vs Ceres - Boys Varsity Volleyball 03/01/2027 | Watch Live & On Demand - NFHS Network",
-    "quelle": "NFHS Network",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbXg1N05LaElPbzRsTFNib1d3ZlB5REtROWs1ZU9hY1I3RVhZUFdRY00tUmp0ZlFxTjJoenNmSGcyZmRRajhSSjFDLUZwUjhJYjZNZlNJd2I5XzBIX2o1RFhCVmNsbWhFT3h5NkFrZG1yZzBfY3dQM3NPbzhUYXU1YmtJaENEUQ?oc=5"
-   },
-   {
-    "titel": "New member of Ceres Planning Commissioner set to be appointed - Ceres Courier",
-    "quelle": "Ceres Courier",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2EzdF9PMFo4c1BOamdZWlVJUkZhYUVMRDNXWlh3WE1rTkJkUkpMWm5JRmNraXNGdnMwemJwV2d4ZGRSVThpRGhNUUZlWUx1S2xjT3BQdDVCOVpTT1EtbmtjTDhQRC13anF5U0tzcUhLaTB1cE5IX085LUhXOGJSTE1CM194UXlzV2VwRDFTN2ZxTUtPQzlEMURkdmVUZ29PUjMydw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFd6ZzBjT1o3bW9uZk0xT0VTS0ZWNFpldWY5cWlYZ21UN2dWQUVwVG40ZDc1d05yNHJQQzl1SURaS0lZVVpBOGZYWW9Ec1dRa3JsdmxZU1k4aHV2emtUdnNzakphdHB3ZGdsY2VPOTU0a0tYMi1YRl9pYW8takMwc2NOVjNXOWh4VzdVTVlTeG9fakctUjVsU2ZRU2FINDFrbGxMWFZkVEdLYjFNMjJFQ3VXWF9jLUdxUWtjaGhvQmRWMjJxWEZzcFp6WXdtZUJqOHlaTFBR?oc=5"
    }
   ]
  },
@@ -180345,30 +180315,31 @@
   "aktueller_stand": "Finanzierungsrunde",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "LionsBot hat erfolgreich eine Serie-B2-Finanzierungsrunde über 84,4 Millionen US-Dollar mit Unterstützung von Freudenberg abgeschlossen, operiert jedoch weiterhin als nicht börsennotiertes Unternehmen. Die Vergleichsfirmen weisen nach ihrem Börsengang teils drastische Kursverluste auf (z. B. PATH mit -86,6% und SERV mit -90,5% Rendite seit Auflage), was die Risiken des Sektors verdeutlicht.",
-  "kursanalyse": "Ein eigener Ticker ist nicht abrufbar. Vergleichbare Robotik- und Automatisierungswerte zeigen einen klaren Abwärtstrend: SYM verzeichnet eine 1-Jahres-Rendite von -41,6%, PATH von -45,9% und SERV von -79,0% bei hoher Volatilität.",
-  "mustervergleich": "Keine ähnlichen Muster verfügbar. Die historischen Vergleichsdaten nach dem Börsengang für ähnliche Firmen (wie PATH oder SERV) zeigen erhebliche historische Kursverluste, was die Skepsis gegenüber Wachstumsunternehmen in diesem Segment erhöht.",
-  "nachrichtenlage": "LionsBot sicherte sich in einer von Freudenberg angeführten Finanzierungsrunde 84,4 Millionen US-Dollar, um seine Reinigungsroboter-Reihe auf neue Industrien auszudehnen.",
+  "fazit": "LionsBot hat in einer Series-B2-Finanzierungsrunde 84,4 Millionen US-Dollar eingesammelt, angeführt von Freudenberg. Trotz solider Expansionspläne im Bereich autonomer Reinigungsroboter herrscht starker Wettbewerbsdruck in diesem Segment.",
+  "kursanalyse": "LionsBot ist nicht börsennotiert. Vergleichbare Robotik- und Automatisierungsfirmen wie SYM, PATH und SERV verzeichnen im Berichtszeitraum überwiegend schwache Kursentwicklungen (z.B. SERV 1J -79,0 %).",
+  "mustervergleich": "Vergleichbare Firmen nach dem Börsengang zeigen gemischte Ergebnisse (z.B. SYM +232,4 % seit erstem Kurs, PATH -86,6 %, SERV -90,5 %). Die Fallzahl ist gering und nicht direkt auf das private Startup anwendbar.",
+  "nachrichtenlage": "Medienberichte bestätigen die erfolgreiche Series-B2-Runde über 84,4 Millionen US-Dollar zur Erweiterung der Reinigungsroboter-Produktpalette für neue Industrien.",
   "chancen": [
-   "Erfolgreicher Abschluss einer bedeutenden Finanzierungsrunde über 84,4 Millionen US-Dollar",
-   "Prominente Unterstützung durch den Industriepartner Freudenberg",
-   "Expansion in neue Branchen für autonome Reinigungsroboter"
+   "Erfolgreich abgeschlossene Finanzierungsrunde über 84,4 Mio. USD mit Freudenberg als Investor",
+   "Expansion in neue Industrien und professionelle Reinigungsdienstleistungen",
+   "Verbindung von Roboter-Hardware mit KI-gesteuerter Software"
   ],
   "risiken": [
-   "Intensiver globaler Wettbewerbsdruck im Bereich kommerzieller Roboter",
-   "Historisch schwache Kursentwicklung vergleichbarer börsennotierter Robotik-Unternehmen",
-   "Fehlende Einblicke in die operative Rentabilität"
+   "Hoher Wettbewerbsdruck im kommerziellen Reinigungs- und Robotikmarkt",
+   "Schwache Kursentwicklung börsennotierter Robotik-Vergleichsunternehmen",
+   "Hoher Kapitalbedarf für weltweite Vermarktung und Skalierung"
   ],
   "beobachten": [
-   "Markteinführung der erweiterten Roboter-Produktpalette",
-   "Effizienz bei der Kapitalverwendung der neuen Mittel"
+   "Marktexpansion und Kundengewinnung in Europa und Asien",
+   "Fortschritte bei der Software- und KI-Integration der Roboter",
+   "Wettbewerbssituation im Bereich kommerzieller Dienstleistungsroboter"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "LionsBot",
   "score_bei_analyse": 70,
-  "analysiert_am": "2026-12-25T04:31:06+00:00",
+  "analysiert_am": "2026-12-26T06:37:21+00:00",
   "modell": "gemini-3.5-flash-lite",
   "markt": {
    "eigener_ticker": null,
@@ -181581,12 +181552,12 @@
      [
       "2025-12-26",
       100.0,
-      620.6893
+      620.6892
      ],
      [
       "2026-01-02",
       98.3,
-      609.9744
+      609.9745
      ],
      [
       "2026-01-09",
@@ -181596,7 +181567,7 @@
      [
       "2026-01-16",
       99.6,
-      618.0728
+      618.0727
      ],
      [
       "2026-01-23",
@@ -181606,7 +181577,7 @@
      [
       "2026-01-30",
       99.7,
-      618.6795
+      618.6796
      ],
      [
       "2026-02-06",
@@ -181616,17 +181587,17 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
       97.6,
-      605.6866
+      605.6865
      ],
      [
       "2026-02-27",
       97.3,
-      604.1744
+      604.1743
      ],
      [
       "2026-03-06",
@@ -181641,7 +181612,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -181661,17 +181632,17 @@
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
       108.2,
-      671.5371
+      671.537
      ],
      [
       "2026-05-08",
@@ -181681,12 +181652,12 @@
      [
       "2026-05-15",
       113.8,
-      706.1822
+      706.1823
      ],
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -181751,7 +181722,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -181878,9 +181849,15 @@
    "fehler": {
     "IRBT": "_from_yahoo: keine Daten von Yahoo; _from_stooq: keine Daten von Stooq"
    },
-   "stand": "2026-12-25"
+   "stand": "2026-12-26"
   },
   "news": [
+   {
+    "titel": "The Uptake | The price of attention - KrASIA",
+    "quelle": "KrASIA",
+    "datum": "2026-12-25",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jajk5S3ZMcnY0cjBJa2twNHhjUk9vZlBfMDJyQXMzRVNxTkJJZVA5Ym83Y0VGM20wT29sTGM4bHkyQ19MclZEeTRHYnlnTGlUUlVkM0NZcHZ4c3lwQzA0cjFlYw?oc=5"
+   },
    {
     "titel": "LionsBot Raises $84.4M in Series B2 Funding Backed by Freudenberg - AI Insider",
     "quelle": "AI Insider",
@@ -181894,52 +181871,46 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVUhKVjVzek5vbjU1S2ZtdlQwd2lISmZDRHgyVENYZzBSSGhiLXREdFVINHRHYWMwOFRmRWtBc1F4UDhyTjRXb3kxampzT3EzWWhhRmR6OFhqd2tMVXZ4bGJHazVjMTRHa1cyMjMtSkpCdW5JNkx1ZzNlR2FOdjVlWnU1MUI2V3BlOE0w?oc=5"
    },
    {
+    "titel": "Xpeng opens robotaxi service to the public in China ahead of global expansion - KrASIA",
+    "quelle": "KrASIA",
+    "datum": "2026-12-22",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcW9nd2F3dUlhQldEcWdmWVkyMUN0VkprbGhvVmxMN0I1VjdZYmMxV1RMcHp6a3pPem1hS1V6X2FjTk10NzRLbTdzamt6UlJkLUp5M0p3dnJnR3ZpXzdpWkE0aXk4Sm9rTUktWmFibzBXRlBBNENhQjJoNmdSQlh0dE1VemxpSzE0cWE0aElWb282VW85WDFtZWx6aFYxQQ?oc=5"
+   },
+   {
     "titel": "Singapore’s LionsBot lands $84.4M for its AI cleaning robots - Asia Tech Review",
     "quelle": "Asia Tech Review",
     "datum": "2026-12-21",
     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRjFIS192VHEzemh4VXlpYkUwNkNQQ3JXMjFib2M2ZTJsdkUxc1h2c1NWeDVVVlRTUzRwY0NMQWhKMllwWGxjSERVazdsUUJPTktwaVFqdFZScEEyNkRqVkhrdlJTSTNyeTNDSDgyZ1RVNThQNlE?oc=5"
    },
    {
-    "titel": "LionsBot Series B2 raises $84.4M as Freudenberg backs its robots - The Next Web",
-    "quelle": "The Next Web",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRFBBYTk0dTByVm1XdUF5QlZ2YlIyaXN6RDlKb2JhdWE0VXBEcXE2QjFVNGxHejAwWjZuN0ZsbktnM0ZpT29TT2QyM0Jmbng2VDlJb1lmVnRBY01UdVpZY3QwanctYV96eUlPekVuLW5jVVFJd2pObDNFZDJqaEo0ZlFFeFRMMWM?oc=5"
+    "titel": "Meta introduces Muse Network to let personal AI agents work together - Tech Edition",
+    "quelle": "Tech Edition",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3pBeE9YZUNOU3A4dk9oeXQ2ME10a0ZLUEpPclFELXRpd2pfRklSaW8ydEJDYl8wQVBlUUE3bjlGTE5lYlZpeVYxYzUtb0Mzc0tQZWhRNDg4akdCVFpzMmlsTjQwSlBEM1pUcU02QkNmZWF3VkNCVGs0MjZ2cXdDU2hFbGhocUgtNE50Vzg0cUFXX3ZIRjBv?oc=5"
    },
    {
-    "titel": "LionsBot Raises US$84.4M Series B2 to Broaden Cleaning Robot Range - Unite.AI",
-    "quelle": "Unite.AI",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlp6OGFlRGcxT3E0YnhaMjFaTFh6UnFnMzFBLVBFVVZFbE9ob3lKR1dYdExtUFhHMlpXemp0ZHluQ0ttdGllQ3h3dkdndF8zSnBOUkprOWdCU1k0VE1qUlg0bVJDTHhHTVlPTE9OZTRNaFVaeDVNang5aEt6NUd6YWtZVjBTY1JPalRUT2ROU0x6dw?oc=5"
+    "titel": "US entity list adds three Japanese AI firms, including Nvidia-backed Ubitus - Tech Edition",
+    "quelle": "Tech Edition",
+    "datum": "2026-12-21",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLTJDaDNGelJKZW40bW5GMHdmcnJJUmZSeDF1T0VBeGlBUDdoTXdqWEdBbTFsR091RVhoSE93dVZITnM4RmQyRF9GUm9ReldpcHFwRXREOXg1UkROSTNOZWhEZ0hUeExQa3BOZHRVNXRJcENnb05KRGcxNWNVLS01Y1BhZGd6NW9UdXpTRG15YmtEU2REc25LOThtYkw1WGM?oc=5"
    },
    {
-    "titel": "LionsBot raises $84m in Series B2 round with Freudenberg backing - DealStreetAsia",
-    "quelle": "DealStreetAsia",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qODA1bDFOOGdaVWtxNTJaUzczZ2wyRUhaaTZUUHBKWEJHZENzYWtOb3o1eFM4anVHaVJtVXp2T3JUam1SaVJxalNYZ1Mzd0dzRXJiZVV2bk5FajlzMVZSWkIxQkIza1BsWXNnUmpWeXR5YVZYa1J4YVpn?oc=5"
+    "titel": "Humanoid robot maker UBTech to join Hang Seng Tech Index - KrASIA",
+    "quelle": "KrASIA",
+    "datum": "2026-11-23",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcEVBMGNXNUVvLV9OU0hjeGVvQ1Mza0ItS3I0RGJaU0pWMUZ4R29UYTNHbHd2Y2NWM1F0T0IxUHJDOXVMVnJSenhRVUVNWXpELVVHTjN6R0pvbXhjbjVyeUVCMVU4UjFxbWRKdXA2Z2VtclJjVmpLYk9oMGc3ek1uY3lB?oc=5"
    },
    {
-    "titel": "LionsBot raises US$84.4 million with backing from Freudenberg | Lianhe Zaobao - 联合早报",
-    "quelle": "联合早报",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY0h3anBGUUYweXBYVTllVnhGc1RwVURCTzVfVnQ2MUwtWllYbjBpZlM4MXhqMHhSODBNWTVYNjlJaVZvV1FqaE1pUGJmSUJBYl9ZWldRV2dhQWF6U1lGNHdNSi1FNVlqTm54ZmRONGNkaU12WF9xUHllUE85UnRoWjZuazJlWk9KZ2lURTlGZTZkUkk1X2JfdEJMWkdiZw?oc=5"
+    "titel": "Alibaba’s T-Head files for Hong Kong IPO as chipmakers face mixed market fortunes - KrASIA",
+    "quelle": "KrASIA",
+    "datum": "2026-11-11",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnN6MjBCTW9tbzRHUGt1ZGQ5NUJtQ01WWGFYMmhOM05Icm9MTGlHVjB1OGczaWNXU1E4Q0NwV3ZqcDIzaXVuNmNaODdCUDZhbk5Sa2h1T2gtQnl1dTROV2JrQ0VSZWpTbzA4QjQwNTA2ajFJSzNaZ0dCY3h2WU9lUDVpUTFaZEp4cGtPSzk2UlA5SzhRN1ZvZ1ZVLXRRUmRrUFE?oc=5"
    },
    {
-    "titel": "Singapore's LionsBot raises $84.4M from Freudenberg for cleaning robots - MLQ.ai",
-    "quelle": "MLQ.ai",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRGgwX1c2Wm9ZYjBXSTcwSjlROGJXUlhNa1VJanFOSzNNMWtCZ1pZbDNNdHdqY3RRRHZISEFNS2JNUXU2NnlLTk1KMTQzZVpEYkt6aklVZ3ZEVm9zMFdjb2hYNUlwaGJ4b0Q1M01sRlpDSjZBS1J4ZUVLWmRheDhaSEt1NTRVaGM0S09qbVlLd1VjQlE?oc=5"
-   },
-   {
-    "titel": "Tech in Asia: LionsBot raises $84.4M and looks beyond cleaning robots - Digg",
-    "quelle": "Digg",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBrakRXWVU4S1pHSEtDSDdpWVhPWkJjV0RuUTJkbXZ0aFIxMjQyblZYNGJoeFBXbUJnYnZxckhVVk9Yel9r?oc=5"
-   },
-   {
-    "titel": "Asia Startup Funding in Week 51: 21 Deals Raise $304.7M - Techloy",
-    "quelle": "Techloy",
-    "datum": "2026-12-18",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pb2RLT2VKZC13NldxZW5qTkU2UUUtVkxQRmxydmhGMGNvUGFPS0o0QVZfZ2d4X08tTEFJbGRQYmZoS3Z3c1lFbzJTWnRKbXZYU2xwcjhQZlYwQmtKa01zRzZDQy1OZGtrX0E?oc=5"
+    "titel": "Sharpa puts robotic dexterity to the test at CIIE 2026 - KrASIA",
+    "quelle": "KrASIA",
+    "datum": "2026-11-10",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBheDVwUmtLUUNmdFJfeFFrdjdPQWRjUl9PRldRNzlQNGRkN3JsMmxKUjRSOHR0aXR6MDlKU185MHNPY0hfcXpOSlZaOU9Hb1pIV01hckMtV05vSXF0TlgxLWVqMVRyTF9WRkF2R3M1R2dOMG9GQXVSQVE2QlQ3Y3M?oc=5"
    }
   ]
  },

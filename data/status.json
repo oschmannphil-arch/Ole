@@ -1,39 +1,45 @@
 {
- "letzter_lauf": "2026-12-26T05:29:35+00:00",
- "ende": "2026-12-26T05:30:45+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 9,
+ "letzter_lauf": "2026-12-26T06:29:46+00:00",
+ "ende": "2026-12-26T06:38:41+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 14,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 9,
+ "verarbeitet": 14,
+ "offen": 0,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-25",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 9
+   "gemini-4-hydrogen": 17,
+   "gemini-3.5-flash-lite": 12
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 24.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 58
  },
  "termine": {
@@ -85,8 +91,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
- "analyse_hinweis": "",
+ "analysen": 12,
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
@@ -109,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 203,
+   "anzahl": 202,
    "fehler": ""
   },
   {
@@ -132,9 +138,9 @@
   },
   {
    "name": "bluesky",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "IPO AI: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   },
   {
    "name": "federal_register",
