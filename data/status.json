@@ -1,47 +1,43 @@
 {
- "letzter_lauf": "2026-12-26T18:29:41+00:00",
- "ende": "2026-12-26T18:41:56+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 1,
+ "letzter_lauf": "2026-12-26T19:29:43+00:00",
+ "ende": "2026-12-26T19:36:58+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 5,
  "uebersprungen": 0,
- "verarbeitet": 1,
- "offen": 0,
+ "verarbeitet": 0,
+ "offen": 5,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 3,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 7
+   "gemini-4-hydrogen": 13,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
-  "ohne_analyse": [
-   "greptile"
-  ],
-  "aelteste_analyse_stunden": 24.0,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -66,8 +62,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 25,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 58
  },
  "termine": {
@@ -93,8 +89,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analysen": 35,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -117,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 159,
+   "anzahl": 161,
    "fehler": ""
   },
   {
