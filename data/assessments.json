@@ -27345,5 +27345,84 @@
   "veroeffentlicht": "2026-12-24T09:53:20+00:00",
   "bewertet_am": "2026-12-26T04:32:11+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4a3d84daab73ce50",
+  "firma": "Jakson Powergen",
+  "firma_key": "jakson powergen",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der indische Hersteller von Dieselgeneratoren Jakson Powergen hat vertrauliche Entwurfsunterlagen für einen Börsengang bei der indischen Börsenaufsicht SEBI eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 4,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Mit der vertraulichen Einreichung der Börsengangs-Unterlagen bei der SEBI macht das Unternehmen einen konkreten Schritt Richtung Börsennotierung. Als Anbieter von Stromerzeugungs-Hardware profitiert die Firma von der steigenden Nachfrage nach Notstrom- und Energieinfrastruktur.",
+  "risiken": "Dieselgeneratoren stehen langfristig unter regulatorischem Druck durch Dekarbonisierung und strengere Umweltauflagen. Zudem sind aus der kurzen Meldung keine konkreten Finanzkennzahlen ersichtlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CMI",
+   "CAT",
+   "GNRC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jakson Powergen IPO Plans Advance as Diesel Generator Maker Submits Draft Papers to SEBI Through Confidential Route - Kotak Neo",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRlRVeTl3TEViMGltS1BLTEZfTTRCbDFtU3BReWotYk9TQVZUQUtzLUc3T2FmN2NGSTQwejhUT1FtQ2JiQUVGVXFDWk5iTjZNMTBXaVVuX0pONEVrNFZXakUxZnVzVVRiMHRNS21HOW5iUnJWUlJiZW9GZWh0TFo0ODdfck8yVXhtdTBMQ2pZd1ROcWpTU2RnM01HUXBtS3ZUNEtfSkluLW9qMnpzX1lPTi1USXl4WUYzdUhwZnRnU09PWkVBNkk1NWhYbkdRRGd2VWc4VVlydTdGTzZsVDU0cXhMU0wwQQ?oc=5",
+  "veroeffentlicht": "2026-12-26T07:11:30+00:00",
+  "bewertet_am": "2026-12-26T08:34:32+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "bce84690f026cae5",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das Unternehmen Pickle hat laut einem Bericht von Bloomberg eine Series-A-Finanzierungsrunde in Höhe von 73 Millionen US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-A-Runde über 73 Millionen US-Dollar ist außergewöhnlich groß und deutet auf starkes Investoreninteresse hin. Da die Meldung jedoch keine Details zum genauen Geschäftsmodell oder zur Technologie nennt, bleibt die Bewertung vorsichtig.",
+  "risiken": "Ohne nähere Angaben zu Produkt, Umsatz und Sektor ist das langfristige Potenzial kaum abschätzbar. Eine hohe frühe Finanzierung erhöht zudem den Erwartungsdruck an das Wachstum.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "Pickle raises $73 million in Series A funding, Bloomberg reports - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE03WlRNV0M3eXRWMkllandUN09xRkFsaUFYeWxoajVNOWRaSG5Xd01SZG5QWk1zb2tKaFhXOE84WmlsUQ?oc=5",
+  "veroeffentlicht": "2026-12-26T02:08:19+00:00",
+  "bewertet_am": "2026-12-26T08:34:32+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
