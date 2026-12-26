@@ -27506,5 +27506,83 @@
   "veroeffentlicht": "2026-12-26T15:31:18+00:00",
   "bewertet_am": "2026-12-26T16:33:56+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dae3a44b868a5b90",
+  "firma": "Shine Technologies",
+  "firma_key": "shine",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Kernfusion-Startup Shine Technologies hat in einer Finanzierungsrunde 300 Millionen US-Dollar eingesammelt und erzielt bereits Umsätze.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Shine Technologies entwickelt Kernfusionstechnologie und hat erfolgreich frisches Kapital in Höhe von 300 Mio. USD eingeworben, was die kommerzielle Relevanz unterstreicht.",
+  "risiken": "Kernfusion ist technisch extrem anspruchsvoll und bis zur wirtschaftlichen Skalierung ist noch viel Kapital nötig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 300.0,
+  "quelle": "google_news",
+  "titel": "Nuclear Fusion Startup Shine Technologies Raises $300 Million While Already Earning Revenue - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOR0xVck1UNUpNMnNqaF82N3pmVXZJWllSdnFWWW1DcEhyUVJYcjlqQUtYdlhIeGhFUTYxaDNOeG1TUWJXWDVOaVJoeFVObk9sbm9PbWpzRnBabE5xY0s1cFNLSHVGWFpnRWVidk93WWFtTXdJSXRTd1JjTFp5MFlSODA5RkZENGVWWmtLXy1aOGtyTUMzRzZNc1ZBR0I1OVpGWmd0NG14bWpoRDdRckstZXhtblM2MHBRYnhOamxSM3g4c2ttRXdrZHcwX053Z00zZ3ZFNkk3T0xTUnhaaVBiNURheGFzZnFXd1E?oc=5",
+  "veroeffentlicht": "2026-12-25T01:02:30+00:00",
+  "bewertet_am": "2026-12-26T17:30:50+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ac9f595c0cffca30",
+  "firma": "Greptile",
+  "firma_key": "greptile",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Code-Review-Unternehmen Greptile wuchs rasant und erreichte eine Bewertung von 750 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 2
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "mittel",
+  "begruendung": "Greptile hat sich im Bereich automatisierter Code-Reviews etabliert und eine beachtliche Bewertung von 750 Mio. USD erzielt.",
+  "risiken": "Hohe Konkurrenz im Bereich der Entwickler-Tools durch große Sprachmodelle und etablierte Plattformen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.75,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "How Greptile Turned a $20 Chatbot Into a $750M AI Code Review Company｜Latent Space - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1udV9zMlk0d3JqYXpDNVdoTU8ybGVKRWNST3FWLTlyN0p2RUxfNEFqaDVFLVE2Zk5PTjdBZW83SE85aGlsOUFaZVkxcXNDMGxBVW5lbkJ4U1NiTl9pWmZF?oc=5",
+  "veroeffentlicht": "2026-12-24T19:22:18+00:00",
+  "bewertet_am": "2026-12-26T17:30:50+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

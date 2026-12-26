@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-26T16:57:08+00:00",
- "ende": "2026-12-26T16:58:17+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 2,
+ "letzter_lauf": "2026-12-26T17:29:40+00:00",
+ "ende": "2026-12-26T17:30:53+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 9,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 2,
- "neue_bewertungen": 0,
+ "verarbeitet": 9,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
-   "gemini-4-hydrogen": 9,
-   "gemini-3.5-flash-lite": 5
+   "gemini-4-hydrogen": 10,
+   "gemini-3.5-flash-lite": 6
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -29,17 +27,19 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 101,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.4,
+  "firmen_mit_analyse_pflicht": 102,
+  "ohne_analyse": [
+   "greptile"
+  ],
+  "aelteste_analyse_stunden": 23.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -138,9 +138,9 @@
   },
   {
    "name": "bluesky",
-   "ok": true,
-   "anzahl": 4,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "IPO AI: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP; AI chip startup raises: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=AI"
   },
   {
    "name": "federal_register",
