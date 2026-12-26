@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-26T20:29:33+00:00",
- "ende": "2026-12-26T20:32:20+00:00",
+ "letzter_lauf": "2026-12-26T21:02:12+00:00",
+ "ende": "2026-12-26T21:03:28+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 8,
+ "neue_meldungen": 7,
  "uebersprungen": 0,
- "verarbeitet": 8,
- "offen": 0,
+ "verarbeitet": 0,
+ "offen": 7,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 102,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,7 +59,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 8,
+  "abgerufen": 0,
   "kuerzel": 58
  },
  "termine": {
@@ -109,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 158,
+   "anzahl": 160,
    "fehler": ""
   },
   {
@@ -134,7 +134,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 4,
-   "fehler": "fusion energy funding: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fu"
+   "fehler": ""
   },
   {
    "name": "federal_register",
@@ -147,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }
