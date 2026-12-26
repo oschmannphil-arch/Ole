@@ -27260,5 +27260,90 @@
   "veroeffentlicht": "2026-12-25",
   "bewertet_am": "2026-12-26T00:32:44+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "98b9d6f82b6cb3f3",
+  "firma": "Nintendo",
+  "firma_key": "nintendo",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Nintendo hat PUX Corp übernommen, einen Softwareentwicklungspartner, der maßgeblich an Software Development Kits für Wii U und 3DS beteiligt war.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 1
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Nintendo ist ein etablierter Gigant im Gaming-Sektor. Die Übernahme von PUX Corp stärkt die internen Entwicklungskapazitäten für Software-Development-Kits.",
+  "risiken": "Geringe direkte Relevanz für disruptive KI-Hardware, starker Wettbewerb im Unterhaltungssektor.",
+  "boersenkuerzel": "NTDOY",
+  "vergleichsfirmen": [
+   "SONY",
+   "MSFT",
+   "NTES"
+  ],
+  "aliase": [
+   "Nintendo Co"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nintendo acquires PUX Corp, a partner responsible for Wii U and 3DS software development kits - TweakTown",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0ZkWU5WSjRQRFluQ0QzTVlYMkRJallyVmxMMFhNckRBSFQxY21UbXhBNXJna0RGQl9pbUZXTUNUenBERHVBVWpzZk9JRTczNTJ6Nm9PVk0yeVhtcXdQd1UtUHBQWWRweG5wOE5yOHRXaVdqSUdLS2h0NDg3djY5MGNEa0xldWhXSV94VG5BNk1SaWhCWHVjbVpjNjVRWU9DZkdxdXUyX2J2cEphV3lZTUtjZ1RNX1djNmVZREdDSzU0cFhaS0FXN3NUSlFINE5STEswTUt5d0g?oc=5",
+  "veroeffentlicht": "2026-12-24T11:55:14+00:00",
+  "bewertet_am": "2026-12-26T04:32:11+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "455a6efb802cbb43",
+  "firma": "Crunched",
+  "firma_key": "crunched",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das YC-Startup Crunched aus Oslo mit einer Finanzierung von 6,5 Millionen USD wurde von KPMG Norway für KI-Prüfungsarbeiten ausgewählt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 2
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Crunched profitiert von starkem Rückenwind durch den Einsatz von KI im Wirtschaftsprüfungs- und Auditsektor. Die Partnerschaft mit KPMG Norway validiert das Geschäftsmodell.",
+  "risiken": "Hoher Wettbewerbsdruck durch andere Legal- und Audit-Tech-Startups sowie etablierte Softwareanbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "NOW",
+   "MSFT"
+  ],
+  "aliase": [
+   "Crunched AS"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 6.5,
+  "quelle": "google_news",
+  "titel": "KPMG Norway picks Oslo's Crunched, a $6.5M YC startup, for AI audit work - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZzlMdVFlVUlYa2UwYjMyZHVhdDFtMUtWUnVzb3J2bVh0R2I1dU5CZ0pIaDNDSnAwbkVfU2RIeXRIZkFVRllYMGIzSE1haktqVjYtRFhsZWZWQ1lsODNsRE41MFZnYWNMUFZDVFdwR2ZGV1NXZEQxMXJsSGIwdnk5T1pQeDRwY2RpWGYwaFd0R00ybGhpUWdULXNWN0Nld204amstLWZn?oc=5",
+  "veroeffentlicht": "2026-12-24T09:53:20+00:00",
+  "bewertet_am": "2026-12-26T04:32:11+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
