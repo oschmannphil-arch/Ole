@@ -27175,93 +27175,6 @@
   "modell": "gemini-4-hydrogen"
  },
  {
-  "item_id": "220a20f8d0f13368",
-  "firma": "Alphabet",
-  "firma_key": "alphabet",
-  "ereignis": "Börsengang erfolgt",
-  "sektoren": [
-   "KI",
-   "Rechenzentren",
-   "Quantencomputing"
-  ],
-  "rolle": "Software",
-  "zusammenfassung": "Kurs- und Marktbericht zu Alphabet, einschließlich Erholung vom 52-Wochen-Tief und Bewertung der Beteiligungen an SpaceX und Anthropic.",
-  "kriterien": {
-   "markt": 9,
-   "technologie": 9,
-   "wertschoepfung": 9,
-   "team": 9,
-   "finanzen": 10,
-   "staat": 6
-  },
-  "score": 87,
-  "eintrittswahrscheinlichkeit": 100,
-  "sicherheit": "hoch",
-  "begruendung": "Alphabet ist einer der führenden Technologiekonzerne weltweit mit starker Position in KI, Cloud-Rechenzentren und Quantencomputing sowie bedeutenden strategischen Beteiligungen wie Anthropic und SpaceX. Die Finanzkraft und technologische Basis sind herausragend.",
-  "risiken": "Regulatorischer Druck und Kartellverfahren sowie intensiver Wettbewerb im KI-Such- und Cloud-Markt.",
-  "boersenkuerzel": "GOOGL",
-  "vergleichsfirmen": [
-   "MSFT",
-   "META",
-   "AMZN"
-  ],
-  "aliase": [
-   "Google",
-   "Alphabet Inc."
-  ],
-  "ipo_zeitraum": "",
-  "bewertung_mrd_usd": null,
-  "finanzierung_mio_usd": null,
-  "quelle": "google_news",
-  "titel": "Alphabet Inc. (GOOG) stock price, news, quote and history - Yahoo Finance UK",
-  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdnVTMWMxbmx3MXluOVJzaDhoUkljNlN2Wk9FTFlVRDRTS0JmZDYxYUM5a0ZrNFg4WFZXbjZSMl9xNDVPYk53S0tfRDJXQm5JMGc?oc=5",
-  "veroeffentlicht": "2026-12-25",
-  "bewertet_am": "2026-12-26T00:32:44+00:00",
-  "modell": "gemini-4-hydrogen"
- },
- {
-  "item_id": "0c5a4824f3de382d",
-  "firma": "Palantir",
-  "firma_key": "palantir",
-  "ereignis": "Börsengang erfolgt",
-  "sektoren": [
-   "KI"
-  ],
-  "rolle": "Software",
-  "zusammenfassung": "Marktvergleich von Palantir als KI-Software-Aktie für 2027 sowie Berichte über Sicherheitsvorfälle rund um Mitarbeiter.",
-  "kriterien": {
-   "markt": 9,
-   "technologie": 8,
-   "wertschoepfung": 8,
-   "team": 8,
-   "finanzen": 8,
-   "staat": 10
-  },
-  "score": 85,
-  "eintrittswahrscheinlichkeit": 100,
-  "sicherheit": "hoch",
-  "begruendung": "Palantir ist ein etablierter Anbieter von KI- und Datenanalyse-Software mit tiefen Verflechtungen bei westlichen Regierungen und Verteidigungsbehörden. Die Kombination aus Staatsaufträgen und kommerziellem KI-Wachstum stützt die Marktposition.",
-  "risiken": "Hohe Bewertung im Vergleich zu klassischen Softwarewerten und Abhängigkeit von politischen sowie sicherheitspolitischen Budgets.",
-  "boersenkuerzel": "PLTR",
-  "vergleichsfirmen": [
-   "NOW",
-   "SNOW",
-   "AI"
-  ],
-  "aliase": [
-   "Palantir Technologies"
-  ],
-  "ipo_zeitraum": "",
-  "bewertung_mrd_usd": null,
-  "finanzierung_mio_usd": null,
-  "quelle": "google_news",
-  "titel": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027? - The Motley Fool",
-  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdG8xT3MxN19KQ1AyTGNsR3lpMUZSUnJNVkhrbFlLVWRfdVNDUzJvYUlXOFRxRExqMU82VUkyUHp2dmpmSHlJeUZVZzFfT1pETDlMS1gyN09rWDNON2ZtTTBIWlJwYzhQUGNkamxUclcyVGpSYl8tWXo5aTh2ay1YUDdhcmVqT0ZudmRsaEVVbEZjVnBlZXZ4RWRhTmlMNzJNNDlLbTliYWhxdHlPOXNFQWNnM0RMdjl5a3lCTHVtZHFycmFvQU1SVjBobw?oc=5",
-  "veroeffentlicht": "2026-12-25",
-  "bewertet_am": "2026-12-26T00:32:44+00:00",
-  "modell": "gemini-4-hydrogen"
- },
- {
   "item_id": "98b9d6f82b6cb3f3",
   "firma": "Nintendo",
   "firma_key": "nintendo",
@@ -27584,5 +27497,131 @@
   "veroeffentlicht": "2026-12-24T19:22:18+00:00",
   "bewertet_am": "2026-12-26T17:30:50+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "22273315b294f23c",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die Alphabet-Aktie notiert rund 27 Prozent unter ihrem Rekordhoch, während Marktkommentare die Aussichten für die kommenden Jahre bis 2027 bewerten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 7
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist als fest beobachtete Firma bereits börsennotiert und zählt zu den führenden Technologiekonzernen in den Bereichen KI, Cloud-Infrastruktur und Quantencomputing. Trotz kurzfristiger Kursschwankungen verfügt das Unternehmen über enorme finanzielle Ressourcen und eine starke Marktposition.",
+  "risiken": "Regulatorische Eingriffe, zunehmender Wettbewerb im Such- und KI-Markt sowie hohe Investitionskosten in Rechenzentren können die Margen belasten.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "AMZN",
+   "META"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years. - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVFaUUJ0UlBBc0pPUnV0bS1FMGRZdnkxcWtMOXlvOUk3NkxURXFja1FQXzVGbWVlZnhVNGk3T05rTUVBcUZEQUZwNlRSQ3lkck53eG1tci1CMDBacEg4MGs4Y3pJZGpPNmpTY2gxQ1ZsOEVGZHAxQ2c1U3hEcVB0TEw0M29QXzM4ZllkYnhtU0o5cW9xVFBOQ3Y5aE9OMTFQVUUtZVhCZTBCWmh0aGlTc1NNelAxZDBrUVN3ZFY1dHZyYU5IeFJxekQ0OE52UQ?oc=5",
+  "veroeffentlicht": "2026-12-26",
+  "bewertet_am": "2026-12-26T22:35:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d153a2a6fe822ded",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Aktuelle Marktberichte vergleichen Palantir Technologies mit Okta als Infrastruktur-Software-Investment für 2027 und thematisieren die Bewertung der Aktie.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist als fest beobachtete Firma bereits börsennotiert und profitiert stark von der Nachfrage nach KI-gestützter Datenanalyse in Unternehmen und Behörden. Insbesondere die enge Verzahnung mit staatlichen Stellen und Verteidigungsaufträgen sichert langfristige Umsätze.",
+  "risiken": "Die hohe Bewertung macht die Aktie anfällig für Rücksetzer, und die Abhängigkeit von Regierungsbudgets birgt politische Risiken.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "OKTA",
+   "SNOW",
+   "DDOG"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjBKR1RmZDFocmRUTkNHWF95dUZ6a3ZiakpENmhHajhJMHQxeUZHcHlaY3VlakI5OHRVU1FUVWF3XzhGUFJTYkNIR2tjRGxhb29WVWt2aTNhNk0xRW5ucXdicHMwN1B0ZVpqbVpvbUdCYjVvX09OYng2Zm1uSVRnNFN3b0RGMGlxeTM3RC1ub2NtZm9lQTg2bkg2SzVtYnB1WjNMMDFZYzlKb01mOUE?oc=5",
+  "veroeffentlicht": "2026-12-26",
+  "bewertet_am": "2026-12-26T22:35:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ff8dac7fa08c3baf",
+  "firma": "Monarch Quantum",
+  "firma_key": "monarch quantum",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Quantinuum investiert 40 Millionen US-Dollar in Monarch Quantum, um eine US-amerikanische Lieferkette für Quantencomputing aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Die strategische Investition von 40 Millionen US-Dollar durch einen führenden Akteur wie Quantinuum unterstreicht die Bedeutung von Monarch Quantum für die US-Quanten-Lieferkette. Da detaillierte Finanzkennzahlen zum Unternehmen noch nicht vorliegen, bleibt die Einschätzung vorsichtig.",
+  "risiken": "Der Quantencomputing-Markt befindet sich noch in einem frühen Stadium mit langen Entwicklungszyklen und hohem Kapitalbedarf bis zur breiten Kommerzialisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 40.0,
+  "quelle": "google_news",
+  "titel": "Quantinuum Invests $40 Million in Monarch Quantum to Build U.S. Quantum Supply Chain - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdnVMNllOUFJCWTFHNi1jU3hKN0FTWERXOVNEOTgzTGFBc3hDclNPU0ZsM2p5dF9HWjVrU0wxTFljajBZT2FnOU9hOGVRcXFURlhkMFNvSTdZaDlFNzItMm5jMktfNmZTcWlGZjF0MUVCN2FmUHcwcTBSUzZHM3piekRtNEFIcE1BYXJpU2ZfcEFWRXpyZjV6ZnJLR3RxMlpNcXdKd0sxS2xXd1hmZUx4aTJmLWtCZmJWSDRtWHoxOEt3U25rWUdKOTR3WjhNbkR0WDNodzJtWmUtQkRUeFhz?oc=5",
+  "veroeffentlicht": "2026-12-25T00:10:56+00:00",
+  "bewertet_am": "2026-12-26T22:35:29+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
