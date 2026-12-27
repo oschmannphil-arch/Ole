@@ -28005,5 +28005,48 @@
   "veroeffentlicht": "2026-12-27T09:22:36+00:00",
   "bewertet_am": "2026-12-27T10:33:22+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3012b2fd04aa95b1",
+  "firma": "X-Energy",
+  "firma_key": "x energy",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "X-Energy has secured an early NRC permit and is planning a 12-unit nuclear reactor project in partnership with AEP.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "The nuclear regulatory milestone and major partnership with AEP underline X-Energy's strong position in the advanced nuclear energy sector, providing crucial power infrastructure for data centers and industry.",
+  "risiken": "High capital intensity, regulatory hurdles, and long development timelines for nuclear reactors.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CEG"
+  ],
+  "aliase": [
+   "X Energy",
+   "X-Energy Reactor Company"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy wins early NRC permit and plans 12-unit reactor project with AEP - PrimeXBT",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTUN0YlNWaWdNVTY1eEMxOGtJOW9nemRsMDZfdm9fM0V2U2ZEQnlzQllzWlRlZ0xKcUM4ZHlFRVpoc2VOUEFkMVBYNUVYYnlHVzhzdTByTjhMenZLTjJVQVJxQ1NJeHRfcWJOeHBxeEoyNnc2SkJsb04xUy1lMVB6TU5hOE9laE0tVWFkT0dPRi1YN1NEYThjaTFReEhQUGJNdHc?oc=5",
+  "veroeffentlicht": "2026-12-25T16:02:09+00:00",
+  "bewertet_am": "2026-12-27T12:33:19+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
