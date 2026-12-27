@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-27T07:40:53+00:00",
- "ende": "2026-12-27T07:42:27+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 7,
+ "letzter_lauf": "2026-12-27T08:29:35+00:00",
+ "ende": "2026-12-27T08:30:56+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 9,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 7,
- "neue_bewertungen": 0,
+ "verarbeitet": 9,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
-  "tag": "2026-12-26",
+  "tag": "2026-12-27",
   "anfragen": {
-   "gemini-4-hydrogen": 23,
-   "gemini-3.5-flash-lite": 15
+   "gemini-4-hydrogen": 1,
+   "gemini-3.5-flash-lite": 1
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -25,15 +29,17 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0,
-  "analyse_pause": {}
+  "bewertung_fehler": 0
  },
- "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 103,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 12.2,
+  "firmen_mit_analyse_pflicht": 105,
+  "ohne_analyse": [
+   "jakson powergen",
+   "sk hynix"
+  ],
+  "aelteste_analyse_stunden": 13.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,25 +59,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 19,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
-  "kuerzel": 59
+  "abgerufen": 1,
+  "kuerzel": 60
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 30
+  "eintraege": 31
  },
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 617,
-  "neu": 0
+  "eintraege": 618,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -109,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 143,
+   "anzahl": 137,
    "fehler": ""
   },
   {

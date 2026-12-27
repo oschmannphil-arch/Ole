@@ -27795,5 +27795,132 @@
   "veroeffentlicht": "2026-12-26T00:55:08+00:00",
   "bewertet_am": "2026-12-27T04:32:39+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "de66f98a79d8b243",
+  "firma": "SK hynix",
+  "firma_key": "sk hynix",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "SK hynix plant die Bereitstellung von bis zu 10 Milliarden US-Dollar für einen Fonds, der sich auf KI- und Halbleiterinvestitionen konzentriert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "SK hynix ist ein global führender Speicherchip-Hersteller und profitiert massiv vom KI-Boom, insbesondere durch High-Bandwidth Memory (HBM). Ein solcher Fonds stärkt das gesamte Ökosystem rund um KI-Hardware.",
+  "risiken": "Zyklische Schwankungen im Halbleitermarkt und mögliche regulatorische Hürden bei internationalen Investitionen.",
+  "boersenkuerzel": "000660.KS",
+  "vergleichsfirmen": [
+   "MU",
+   "SSNLF",
+   "NVDA"
+  ],
+  "aliase": [
+   "SK Hynix"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10000.0,
+  "quelle": "google_news",
+  "titel": "SK hynix to Put Up to $10B Into an AI and Chip Fund - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRektVZktVQml3alhYTHYtMVNwTlRsbGM5Z3VIUzhUa3p1Z1paZnJid28zRkxMMGxqMlk0T0ZZWlpnX2ZtVFFFNk9rWW9UcklQWWFR?oc=5",
+  "veroeffentlicht": "2026-12-27T07:22:32+00:00",
+  "bewertet_am": "2026-12-27T08:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2e25ed3b9a805dd9",
+  "firma": "Jakson Powergen",
+  "firma_key": "jakson powergen",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Dieselaggregat- und Energieerzeuger Jakson Powergen hat vertrauliche IPO-Papiere bei der indischen Marktaufsicht SEBI eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die vertrauliche Einreichung bei der SEBI zeigt konkrete Absichten für einen Börsengang an der Börse in Indien, angetrieben durch den steigenden Energiebedarf.",
+  "risiken": "Abhängigkeit von fossilen Kraftstoffen im Zeitalter der Energiewende und regionaler Wettbewerb.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CUMMINSIND",
+   "KTKBANK"
+  ],
+  "aliase": [
+   "Jakson Power Generation"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jakson Powergen files IPO papers with SEBI via confidential route | The Pioneer Bhubaneswar - newspaper - Magzter",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUR4SVJIVTMxLUhzY2E5ZW5TNGVIdXR4VzNKSkNoMWJxYkpWczd0andENHdEUWNsalVEM3h3S3AtaVpES2tfQU9SZUo2VFItSExGME1xZllUMzN6LTdEOXZBeWN6emhUaE1SLUIyLUk1dDJ0d2F4c3BZY0ZuaEI2QWtST25LS18wcDBMSDNxUlk1bzZhTkQzTWdqMXY4SDZ2MmZVMTd2Z2pWcEVKRTZlcmJoTXVYR3V2eUFLYTFFTHJMaEVnRTNreFJLZw?oc=5",
+  "veroeffentlicht": "2026-12-26T02:09:27+00:00",
+  "bewertet_am": "2026-12-27T08:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6f192adf1c4c5aba",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Finanzanalysten bewerten die Kursziele und Aussichten für Nvidia im Jahr 2027.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als fest beobachtete Firma wird Nvidia regelmäßig gelistet; die fundamentale Marktstärke ist unbestritten.",
+  "risiken": "Potenzielle Sättigung des KI-Hardwaremarkts und regulatorische Eingriffe.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "MSFT"
+  ],
+  "aliase": [
+   "Nvidia"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land. - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWlJJSHFFRzV1cy1RQXFsUlJWaV9MaUc2ODJzSC1TTzRnb1B1T1RaYVJ2eFd6Vnh4aURGVU5CY2pVeVZwNEptcDVTcFZ5OU81eGVzNG9Qb3Mzd1R1ZkFhbkU4b1hVWnFEbkNxRGZWNnlzb2laMFdXU0ZiUTRUMlQ3Z2Fab1J2elRiT0xQdzZSWDVwbGFoSC1iX0VQV2E1Rnk5ZnN2eVloV2ZFTFgwMWhFRlFlMG0tMHhtSTU4MjUyZndiXzhZ?oc=5",
+  "veroeffentlicht": "2026-12-27",
+  "bewertet_am": "2026-12-27T08:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
