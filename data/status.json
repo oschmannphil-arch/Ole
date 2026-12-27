@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-27T15:29:37+00:00",
- "ende": "2026-12-27T15:31:03+00:00",
+ "letzter_lauf": "2026-12-27T15:34:51+00:00",
+ "ende": "2026-12-27T15:36:18+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 3,
+ "neue_meldungen": 4,
  "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 3,
+ "offen": 4,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "3 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 107,
   "ohne_analyse": [
    "general fusion"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 20.1,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 18,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 61
  },
  "termine": {
@@ -111,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 117,
+   "anzahl": 116,
    "fehler": ""
   },
   {
