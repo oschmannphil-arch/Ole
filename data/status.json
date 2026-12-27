@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-27T20:54:30+00:00",
- "ende": "2026-12-27T20:59:42+00:00",
+ "letzter_lauf": "2026-12-27T21:29:58+00:00",
+ "ende": "2026-12-27T21:33:46+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 2,
- "uebersprungen": 0,
- "verarbeitet": 2,
- "offen": 0,
+ "neue_meldungen": 1,
+ "uebersprungen": 1,
+ "verarbeitet": 0,
+ "offen": 1,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "1 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 107,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.4,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 1,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 61
  },
  "termine": {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 116,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -133,7 +133,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 5,
+   "anzahl": 4,
    "fehler": ""
   },
   {
