@@ -27711,5 +27711,92 @@
   "veroeffentlicht": "2026-12-25T15:43:32+00:00",
   "bewertet_am": "2026-12-27T02:30:54+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "726b19e5d3d189b7",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Energie",
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX prüft ambitionierte Pläne zum Aufbau gigantischer Rechenkapazitäten für künstliche Intelligenz.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 10,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Projekt verdeutlicht die Schnittmenge aus Energiebedarf, Satelliteninfrastruktur und KI-Rechenzentren. Konkrete Details zu den 20 GW sind jedoch spekulativ.",
+  "risiken": "Enormer Kapitalbedarf, technische Hürden bei Energieversorgung und Kühlung im großen Stil.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "TSLA"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SpaceX’s $1 Trillion AI Ambition: Can Elon Musk Build 20 GW of Computing Capacity in 2027? - https://ascendants.in/",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd19aajdiRjhmMlJqZDhoQkZfNGxfSElXeUJyTUhrVC00Q095MS1tY04tMUVLWW5LZDBHRmhZQnUwS0JrelY1VmxkRkpacFJybXdQT1FuOUY1X3Nic2J0UTdZWmxiMUJYenZPLXMtT3VyZUFHd1ZWNFJ5UUtJQlJ0alB4QUFwcVVwWWM2S29nU29fUnh0NzU5WW5MOUdBUzMyMmZpQzNUOFdrdm5mM2NqU3BzdzljOGhNa0ZYWk5kbHJDNWhOR1VvNmtjUk53a2lWTWc?oc=5",
+  "veroeffentlicht": "2026-12-27T04:27:59+00:00",
+  "bewertet_am": "2026-12-27T04:32:39+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "fd9e1cf17f0d26e6",
+  "firma": "NANO Nuclear Energy",
+  "firma_key": "nano nuclear energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "NANO Nuclear treibt die behördliche Prüfung seines mobilen Mikroreaktors KRONOS durch die US-Kernenergiebehörde NRC voran.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Fortschritte bei der NRC-Prüfung sind ein wichtiger Meilenstein für kleine modulare Reaktoren (SMR), die für die Stromversorgung von KI-Rechenzentren dringend benötigt werden.",
+  "risiken": "Lange Genehmigungsverfahren und regulatorische Hürden im Nuklearbereich.",
+  "boersenkuerzel": "NNE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [
+   "NANO Nuclear"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "NANO Nuclear advances KRONOS MMR NRC review - scanx.trade",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkVwRkpWYXpIbFNoOGljODRRU0pOTGZxcXE1el9UY3BjaXl4SVh6TTVvbFpXRUZ0ZnVLZUJMdHFjSGtqRHdrNWd1cUJxeEI0VkV5NWVrR1VyVU5sQTh2Mmt1aVk1SjZaQ2ZGRWJNWGR1ck50eDNHVmQySmdmd0ZTQ1BxTGh3Q0RlMXQxd2RPX2luTUgzb0xXNktMZVR0di1hVUl4OGxqTk41WkNwX2Q3Um1nX3Iwdw?oc=5",
+  "veroeffentlicht": "2026-12-26T00:55:08+00:00",
+  "bewertet_am": "2026-12-27T04:32:39+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
