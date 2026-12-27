@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-27T18:29:45+00:00",
- "ende": "2026-12-27T18:34:40+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 17,
- "uebersprungen": 0,
- "verarbeitet": 17,
- "offen": 0,
- "neue_bewertungen": 1,
+ "letzter_lauf": "2026-12-27T19:29:41+00:00",
+ "ende": "2026-12-27T19:31:05+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 5,
+ "uebersprungen": 1,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 5,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 107,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 18,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 61
  },
  "termine": {
@@ -89,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 36,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 127,
+   "anzahl": 116,
    "fehler": ""
   },
   {
@@ -138,7 +134,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 5,
-   "fehler": "files for IPO: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=fi"
+   "fehler": ""
   },
   {
    "name": "federal_register",
@@ -151,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }
