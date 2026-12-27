@@ -12522,5 +12522,317 @@
     "signal": ""
    }
   ]
+ },
+ "cerebras systems": {
+  "cik": 2021728,
+  "abgerufen_am": "2026-12-27T02:29:40+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-12-16",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Susan Lior (Aufsichtsrat), 125.572 Aktien für 13,2 Mio. $",
+    "acc": "0001193125-26-499480",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000119312526499480/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Susan Lior",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 125572,
+     "verkauf_usd": 13194597
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-14",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Patel Yagnesh (Chief Accounting Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001628280-26-079058",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026079058/xslF345X06/wk-form4_1797300082.xml",
+    "dokument": "xslF345X06/wk-form4_1797300082.xml",
+    "details": {
+     "insider": "Patel Yagnesh",
+     "rolle": "Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-03",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Susan Lior (Aufsichtsrat), 125.571 Aktien für 15,2 Mio. $",
+    "acc": "0001193125-26-486987",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000119312526486987/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Susan Lior",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 125571,
+     "verkauf_usd": 15207695
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Lie Sean (Chief Technology Officer), 60.000 Aktien für 7,0 Mio. $",
+    "acc": "0001628280-26-076865",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026076865/xslF345X06/wk-form4_1796253370.xml",
+    "dokument": "xslF345X06/wk-form4_1796253370.xml",
+    "details": {
+     "insider": "Lie Sean",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 60000,
+     "verkauf_usd": 6952415
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-12-01",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Susan Lior (Aufsichtsrat), 125.571 Aktien für 11,6 Mio. $",
+    "acc": "0001193125-26-484029",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000119312526484029/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Susan Lior",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 125571,
+     "verkauf_usd": 11635679
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Mallick Dhiraj (Chief Operating Officer), 18.201 Aktien für 1,8 Mio. $",
+    "acc": "0001628280-26-075345",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026075345/xslF345X06/wk-form4_1795219182.xml",
+    "dokument": "xslF345X06/wk-form4_1795219182.xml",
+    "details": {
+     "insider": "Mallick Dhiraj",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 18201,
+     "verkauf_usd": 1771117
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Lie Sean (Chief Technology Officer), 30.077 Aktien für 2,9 Mio. $",
+    "acc": "0001628280-26-075344",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026075344/xslF345X06/wk-form4_1795219155.xml",
+    "dokument": "xslF345X06/wk-form4_1795219155.xml",
+    "details": {
+     "insider": "Lie Sean",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 30077,
+     "verkauf_usd": 2926744
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Patel Yagnesh (Chief Accounting Officer), 6.141 Aktien für 597.577 $",
+    "acc": "0001628280-26-075343",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026075343/xslF345X06/wk-form4_1795219136.xml",
+    "dokument": "xslF345X06/wk-form4_1795219136.xml",
+    "details": {
+     "insider": "Patel Yagnesh",
+     "rolle": "Chief Accounting Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 6141,
+     "verkauf_usd": 597577
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-20",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Feldman Andrew D. (CEO, President, Aufsichtsrat), 37.694 Aktien für 3,7 Mio. $",
+    "acc": "0001628280-26-075342",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026075342/xslF345X06/wk-form4_1795219115.xml",
+    "dokument": "xslF345X06/wk-form4_1795219115.xml",
+    "details": {
+     "insider": "Feldman Andrew D.",
+     "rolle": "CEO, President, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 37694,
+     "verkauf_usd": 3667947
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "10-Q",
+    "art": "bericht",
+    "titel": "Quartalsbericht (10-Q)",
+    "acc": "0001628280-26-073494",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/cbrs-20260930.htm",
+    "dokument": "cbrs-20260930.htm"
+   },
+   {
+    "datum": "2026-11-12",
+    "form": "8-K",
+    "art": "ereignis",
+    "titel": "Wichtige Mitteilung (8-K): Geschäftszahlen",
+    "acc": "0001628280-26-073366",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026073366/cbrs-20261112.htm",
+    "dokument": "cbrs-20261112.htm"
+   },
+   {
+    "datum": "2026-10-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Lie Sean (Chief Technology Officer), 60.000 Aktien für 6,9 Mio. $",
+    "acc": "0001628280-26-067978",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026067978/xslF345X06/wk-form4_1793226650.xml",
+    "dokument": "xslF345X06/wk-form4_1793226650.xml",
+    "details": {
+     "insider": "Lie Sean",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 60000,
+     "verkauf_usd": 6947166
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-10-07",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Vishria Eric (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001104659-26-114412",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000110465926114412/xslF345X06/tm2627178-1_4seq1.xml",
+    "dokument": "xslF345X06/tm2627178-1_4seq1.xml",
+    "details": {
+     "insider": "Vishria Eric",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-06",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Feldman Andrew D. (CEO, President, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001628280-26-065256",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026065256/xslF345X06/wk-form4_1791319899.xml",
+    "dokument": "xslF345X06/wk-form4_1791319899.xml",
+    "details": {
+     "insider": "Feldman Andrew D.",
+     "rolle": "CEO, President, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-10-02",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Susan Lior (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001193125-26-412337",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000119312526412337/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Susan Lior",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-09-30",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Komin Robert Patrick Jr. (Chief Financial Officer), 32.500 Aktien für 6,6 Mio. $",
+    "acc": "0001628280-26-064044",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064044/xslF345X06/wk-form4_1790807735.xml",
+    "dokument": "xslF345X06/wk-form4_1790807735.xml",
+    "details": {
+     "insider": "Komin Robert Patrick Jr.",
+     "rolle": "Chief Financial Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 32500,
+     "verkauf_usd": 6614882
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-09-30",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Mallick Dhiraj (Chief Operating Officer), 396.000 Aktien für 80,8 Mio. $",
+    "acc": "0001628280-26-064042",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064042/xslF345X06/wk-form4_1790807666.xml",
+    "dokument": "xslF345X06/wk-form4_1790807666.xml",
+    "details": {
+     "insider": "Mallick Dhiraj",
+     "rolle": "Chief Operating Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 396000,
+     "verkauf_usd": 80798604
+    },
+    "signal": "verkauf"
+   },
+   {
+    "datum": "2026-09-30",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-064040",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064040/xslF345X06/wk-form4_1790807613.xml",
+    "dokument": "xslF345X06/wk-form4_1790807613.xml"
+   },
+   {
+    "datum": "2026-09-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung (Form 4)",
+    "acc": "0001628280-26-063713",
+    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026063713/xslF345X06/wk-form4_1790625937.xml",
+    "dokument": "xslF345X06/wk-form4_1790625937.xml"
+   }
+  ]
  }
 }

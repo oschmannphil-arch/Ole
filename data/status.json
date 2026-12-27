@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-27T01:29:39+00:00",
- "ende": "2026-12-27T01:30:45+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 5,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 5,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-27T02:29:40+00:00",
+ "ende": "2026-12-27T02:31:09+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 9,
+ "uebersprungen": 1,
+ "verarbeitet": 9,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
-   "gemini-4-hydrogen": 17,
-   "gemini-3.5-flash-lite": 13
+   "gemini-4-hydrogen": 18,
+   "gemini-3.5-flash-lite": 14
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 102,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.9,
+  "firmen_mit_analyse_pflicht": 103,
+  "ohne_analyse": [
+   "cerebras systems"
+  ],
+  "aelteste_analyse_stunden": 19.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,14 +59,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 58
+  "abgerufen": 1,
+  "kuerzel": 59
  },
  "termine": {
   "ok": true,
@@ -70,8 +76,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 615,
-  "neu": 0
+  "eintraege": 617,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,

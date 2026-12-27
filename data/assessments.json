@@ -27623,5 +27623,93 @@
   "veroeffentlicht": "2026-12-25T00:10:56+00:00",
   "bewertet_am": "2026-12-26T22:35:29+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "274064c8e8e29304",
+  "firma": "Cerebras Systems",
+  "firma_key": "cerebras systems",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Cerebras Systems ist mit einer IPO-Sammelklage (Class Action) bezüglich Aussagen zu KI-Chips konfrontiert worden.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Cerebras entwickelt massive KI-Prozessoren (Wafer-Scale Engine) und stand im Fokus von Börsenplänen, sieht sich nun aber rechtlichen Hürden aus der IPO-Phase gegenüber.",
+  "risiken": "Rechtsstreitigkeiten und Klagen im Umfeld des Börsengangs können das Vertrauen der Investoren belasten und die finanzielle Flexibilität einschränken.",
+  "boersenkuerzel": "CBRS",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "INTC"
+  ],
+  "aliase": [
+   "Cerebras"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Cerebras Systems (CBRS) Hit With IPO Class Action Over AI Chip Claims - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
+  "veroeffentlicht": "2026-12-27T01:05:00+00:00",
+  "bewertet_am": "2026-12-27T02:30:54+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste"
+ },
+ {
+  "item_id": "a16c47b4abf1335c",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "X-energy berichtete über ein starkes drittes Quartal inklusive eines frühen Genehmigungsschritts und eines großen 12-Einheiten-Deals für kleine modulare Reaktoren.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "hoch",
+  "begruendung": "X-energy liefert fortschrittliche Nukleartechnologie (SMRs), die stark nachgefragt wird, um den enormen Strombedarf von KI-Rechenzentren zu decken.",
+  "risiken": "Hohe regulatorische Hürden, lange Entwicklungszeiten und enorme Kapitalintensität bergen Projektrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [
+   "X-Energy"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy's Q3: An Early Permit and a 12-Unit Deal - The Globe and Mail",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMUl2OFpZUnFvOG9reDJUYnRQcWFBblAzV0Z5YXlLRnlSc0xEUFpJQ1RCWWdUWC13RGJqZ25KLUlWNzg4Z21aakk5QzNaS0J0VU9LQ29zTno1X3p5LThndm5INUk5N25QZzU2TVE3dl9NcHN4RVdBSzhqUnlwZVRZdVkxWlc2ZTNaZEZackNocnJtWExjMS1yU0xKVjZWUnN6TUF6a3dybG1wM3ljZ2FmYm9RZzlwdnkzNGJKUDk3YlBZQ2pxSDl6QjVOVW1WZw?oc=5",
+  "veroeffentlicht": "2026-12-25T15:43:32+00:00",
+  "bewertet_am": "2026-12-27T02:30:54+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
