@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-27T08:29:35+00:00",
- "ende": "2026-12-27T08:30:56+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 9,
+ "letzter_lauf": "2026-12-27T09:29:47+00:00",
+ "ende": "2026-12-27T09:31:05+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 5,
  "uebersprungen": 0,
- "verarbeitet": 9,
- "offen": 0,
- "neue_bewertungen": 4,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
@@ -31,7 +27,7 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 105,
@@ -39,7 +35,7 @@
    "jakson powergen",
    "sk hynix"
   ],
-  "aelteste_analyse_stunden": 13.0,
+  "aelteste_analyse_stunden": 14.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 9,
   "kuerzel": 60
  },
  "termine": {
@@ -77,7 +73,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 618,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -115,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 137,
+   "anzahl": 133,
    "fehler": ""
   },
   {
@@ -153,12 +149,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 1,
-   "fehler": ""
   }
  ]
 }
