@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-27T09:29:47+00:00",
- "ende": "2026-12-27T09:31:05+00:00",
+ "letzter_lauf": "2026-12-27T10:29:42+00:00",
+ "ende": "2026-12-27T10:33:26+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 5,
+ "neue_meldungen": 8,
  "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 5,
- "neue_bewertungen": 0,
+ "verarbeitet": 8,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
-   "gemini-4-hydrogen": 1,
+   "gemini-4-hydrogen": 2,
    "gemini-3.5-flash-lite": 1
   },
   "limits": {
@@ -27,15 +27,16 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 105,
+  "firmen_mit_analyse_pflicht": 106,
   "ohne_analyse": [
    "jakson powergen",
+   "scd",
    "sk hynix"
   ],
-  "aelteste_analyse_stunden": 14.0,
+  "aelteste_analyse_stunden": 15.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 9,
+  "abgerufen": 0,
   "kuerzel": 60
  },
  "termine": {
@@ -111,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 133,
+   "anzahl": 130,
    "fehler": ""
   },
   {
