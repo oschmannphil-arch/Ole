@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-27T07:29:56+00:00",
- "ende": "2026-12-27T07:34:46+00:00",
+ "letzter_lauf": "2026-12-27T07:40:53+00:00",
+ "ende": "2026-12-27T07:42:27+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 0,
+ "neue_meldungen": 7,
  "uebersprungen": 0,
  "verarbeitet": 0,
- "offen": 0,
+ "offen": 7,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "7 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 103,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 12.0,
+  "aelteste_analyse_stunden": 12.2,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 19,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 59
  },
  "termine": {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
+   "ok": true,
+   "anzahl": 143,
+   "fehler": ""
   },
   {
    "name": "startup_news",
@@ -150,9 +150,9 @@
   },
   {
    "name": "feste_firmen",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "NVIDIA: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22NVIDIA%22+OR+NVDA+when%3A"
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
