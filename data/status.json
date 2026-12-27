@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-27T06:29:36+00:00",
- "ende": "2026-12-27T06:49:13+00:00",
+ "letzter_lauf": "2026-12-27T07:29:56+00:00",
+ "ende": "2026-12-27T07:34:46+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
+ "neue_meldungen": 0,
  "uebersprungen": 0,
- "verarbeitet": 11,
+ "verarbeitet": 0,
  "offen": 0,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 4,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
@@ -33,7 +33,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 103,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 11.0,
+  "aelteste_analyse_stunden": 12.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
+  "abgerufen": 24,
   "kuerzel": 59
  },
  "termine": {
@@ -85,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 33,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 145,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -147,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "NVIDIA: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22NVIDIA%22+OR+NVDA+when%3A"
   }
  ]
 }
