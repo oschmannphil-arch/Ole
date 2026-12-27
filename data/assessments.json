@@ -28048,5 +28048,129 @@
   "veroeffentlicht": "2026-12-25T16:02:09+00:00",
   "bewertet_am": "2026-12-27T12:33:19+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "992fc0eec580ef1c",
+  "firma": "Cohere",
+  "firma_key": "cohere",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Kanada sagt dem KI-Unternehmen Cohere eine staatliche Unterstützung bzw. Investition von bis zu 1,6 Milliarden Dollar zu.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Eine staatliche Zusage in Höhe von bis zu 1,6 Milliarden Dollar stärkt Coheres Position als führender kanadischer Anbieter von Unternehmens-KI erheblich. Dies unterstreicht die strategische Bedeutung souveräner KI-Infrastruktur und erhöht die Wahrscheinlichkeit eines späteren Börsengangs.",
+  "risiken": "Hoher Kapitalbedarf im Wettbewerb mit US-Tech-Giganten sowie potenzielle politische Debatten über die Mittelvergabe.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [
+   "Cohere AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1600.0,
+  "quelle": "google_news",
+  "titel": "Canada Commits Up to 1.6 Billion Dollars to Cohere AI - cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mLW04WkU0eWJGMllmUmw5YUp1ZmJ6S3pORk51M3JwM09DOHBRNGxpOEtRWC1ybG9FOTc2NFFpWFFxTEZ1bHF4bEtkclFCZWotbFdGSzB4MGRQUnpRZE5r?oc=5",
+  "veroeffentlicht": "2026-12-27T13:59:33+00:00",
+  "bewertet_am": "2026-12-27T14:31:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8b58e054a7156550",
+  "firma": "Cohere",
+  "firma_key": "cohere",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die geplante kanadische Investition von 1,6 Milliarden Dollar in Cohere wirft Fragen zu Transparenz und möglichen Interessenkonflikten auf.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Die Meldung bestätigt die umfangreiche staatliche Finanzierungszusage Kanadas an Cohere, beleuchtet jedoch politische und regulatorische Hürden. Für die wirtschaftliche Bedeutung des Unternehmens bleibt das Kapital ein starker Katalysator.",
+  "risiken": "Politische Untersuchungen oder Verzögerungen bei der Auszahlung aufgrund von Transparenzbedenken könnten das Vorhaben bremsen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [
+   "Cohere AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1600.0,
+  "quelle": "google_news",
+  "titel": "Canada's $1.6 Billion Investment in Cohere Raises Questions About Transparency and Conflict of Interest - arabcanadanews.ca",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaTBPVnFXZnBxbHJMQ0xvZ3B0UWdhX2lhQWFGUGp6a05KakJJYVZYTVhkbkhYZnN1VkNsLURHSnUwcnRuZ3RyZzRaeW5ULWJwakdJejU4NnNGemFRVTFLUUJDNUhPU1ZrcVQ5dkJMZ3NxOWVyT0xzUmRTckxEOHAta3FWR0tnTGRTeWJpbzYxQVVLNGhLVlNWWVlfOHZWZFVKWkZ6TkJyWlJSa3g2dnBFUzZNcFp2cHpjTFptMnVWdDB2aXRUV0pWYWpDQjROS1I5dHpv?oc=5",
+  "veroeffentlicht": "2026-12-27T13:17:54+00:00",
+  "bewertet_am": "2026-12-27T14:31:42+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b684b9aaa2e52042",
+  "firma": "General Fusion",
+  "firma_key": "general fusion",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "General Fusion ist nun an der NASDAQ (GFUZ) börsennotiert und meldet einen technischen Meilenstein von 12 Millionen Grad Plasmatemperatur.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Mit dem Börsengang an der NASDAQ erschließt sich General Fusion den öffentlichen Kapitalmarkt für die kostenintensive Entwicklung der Kernfusion. Der erreichte Temperatur-Meilenstein signalisiert technischen Fortschritt in einem Zukunftsmarkt mit enormem Energiebedarf.",
+  "risiken": "Die kommerzielle Stromerzeugung durch Kernfusion ist technisch noch nicht final bewiesen und erfordert über Jahre hinweg hohe Investitionen.",
+  "boersenkuerzel": "GFUZ",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "NNE"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "General Fusion (NASDAQ: GFUZ) Hits 12-Million-Degree Temperature Milestone As Fusion Stocks Arrive On Public Markets - Foreign Policy Journal",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVzVJLWpCSHRJYlNnR1QwR1RpQmNxOFhMWHZ5V1NZbzgyWC1UTWxURERmRzV5bE9aUnFWNl8xaWNsMHZCMDBudkN3SGMyTkZCSEdHSkZPQUF2MEVYQTlRNzQ5UTBMNW4wMmpSaEVZNjdDTlc2a091X1d1Y2xwSGlLMnZjREhQTmlDWDN2X25LREhrTmVnaVpMQldYRVRBaDJZMG1NYUJjb1JPRGVZTjVoczJfdmNmT0JKdEIxUmNPVGpsZWpPdmhNUGJsUUM3QWhMNXNtaExfMWpVeVJZa056cXRqa09pUFVpRkJ1eTVpVUFtdnl1?oc=5",
+  "veroeffentlicht": "2026-12-25T13:58:10+00:00",
+  "bewertet_am": "2026-12-27T14:31:42+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

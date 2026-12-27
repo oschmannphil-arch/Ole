@@ -12852,5 +12852,38 @@
     "signal": "verkauf"
    }
   ]
+ },
+ "general fusion": {
+  "cik": 2074850,
+  "abgerufen_am": "2026-12-27T14:29:43+00:00",
+  "ereignisse": [
+   {
+    "datum": "2026-11-16",
+    "form": "SCHEDULE 13G",
+    "art": "grossaktionaer",
+    "titel": "Großaktionär über 5 %, passiv (13G)",
+    "acc": "0001172661-26-005386",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074850/000117266126005386/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "dokument": "xslSCHEDULE_13G_X02/primary_doc.xml"
+   },
+   {
+    "datum": "2026-11-09",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Boehlert Thomas (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001694189-26-000007",
+    "url": "https://www.sec.gov/Archives/edgar/data/2074850/000169418926000007/xslF345X06/form4-11092026_101133.xml",
+    "dokument": "xslF345X06/form4-11092026_101133.xml",
+    "details": {
+     "insider": "Boehlert Thomas",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   }
+  ]
  }
 }
