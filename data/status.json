@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-27T05:29:45+00:00",
- "ende": "2026-12-27T05:30:57+00:00",
+ "letzter_lauf": "2026-12-27T06:29:36+00:00",
+ "ende": "2026-12-27T06:49:13+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 6,
- "uebersprungen": 1,
- "verarbeitet": 0,
- "offen": 6,
+ "neue_meldungen": 11,
+ "uebersprungen": 0,
+ "verarbeitet": 11,
+ "offen": 0,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-26",
   "anfragen": {
-   "gemini-4-hydrogen": 19,
+   "gemini-4-hydrogen": 23,
    "gemini-3.5-flash-lite": 15
   },
   "limits": {
@@ -28,14 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 103,
-  "ohne_analyse": [
-   "cerebras systems"
-  ],
-  "aelteste_analyse_stunden": 22.9,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 11.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -55,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 9,
+  "abgerufen": 0,
   "kuerzel": 59
  },
  "termine": {
@@ -87,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 33,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -111,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 144,
+   "anzahl": 145,
    "fehler": ""
   },
   {
