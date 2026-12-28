@@ -1555,7 +1555,7 @@
  },
  "coreweave": {
   "cik": 1769628,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -2548,7 +2548,7 @@
  },
  "tae": {
   "cik": 1849635,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -2911,7 +2911,7 @@
  },
  "energy fuels": {
   "cik": 1385849,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -3463,7 +3463,7 @@
  },
  "sealsq": {
   "cik": 1951222,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -4351,7 +4351,7 @@
  },
  "supermicro": {
   "cik": 1375365,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -4912,7 +4912,7 @@
  },
  "dzyne": {
   "cik": 1646188,
-  "abgerufen_am": "2026-12-28T09:29:49+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-09",
@@ -5053,12 +5053,12 @@
  },
  "prologium": {
   "cik": 2137754,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": []
  },
  "deep fission": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",
@@ -5307,7 +5307,7 @@
  },
  "jabil": {
   "cik": 898293,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -7797,7 +7797,7 @@
  },
  "oklo": {
   "cik": 1849056,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -10071,7 +10071,7 @@
  },
  "fiserv": {
   "cik": 798354,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -11157,7 +11157,7 @@
  },
  "agility robotics": {
   "cik": 2074973,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -11739,7 +11739,7 @@
  },
  "whitefiber": {
   "cik": 2042022,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -11907,8 +11907,26 @@
  },
  "lone star semiconductor": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-28T10:29:46+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Gross Daniel Andrew (See Remarks), 23.696 Aktien für 238.789 $",
+    "acc": "0001735871-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/2088896/000173587126000004/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Gross Daniel Andrew",
+     "rolle": "See Remarks",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 23696,
+     "verkauf_usd": 238789
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-18",
     "form": "4",
@@ -12642,7 +12660,7 @@
  },
  "cerebras systems": {
   "cik": 2021728,
-  "abgerufen_am": "2026-12-28T10:29:46+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-16",
@@ -12954,7 +12972,7 @@
  },
  "general fusion": {
   "cik": 2074850,
-  "abgerufen_am": "2026-12-28T10:29:46+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
@@ -12987,7 +13005,7 @@
  },
  "iqm": {
   "cik": 2113060,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-19",
@@ -13011,7 +13029,7 @@
  },
  "bwx": {
   "cik": 1486957,
-  "abgerufen_am": "2026-12-28T10:12:38+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -13296,7 +13314,7 @@
  },
  "cohere": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-28T10:29:46+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -13446,7 +13464,7 @@
  },
  "lionsbot": {
   "cik": 1918102,
-  "abgerufen_am": "2026-12-28T10:29:46+00:00",
+  "abgerufen_am": "2026-12-28T14:29:40+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-18",

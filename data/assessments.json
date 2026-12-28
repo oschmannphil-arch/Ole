@@ -29083,5 +29083,175 @@
   "veroeffentlicht": "2026-12-28T11:23:01+00:00",
   "bewertet_am": "2026-12-28T12:34:21+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "31bfd23f581c6604",
+  "firma": "T3 Defense",
+  "firma_key": "t3 defense",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "T3 Defense hat ein SEC-Formular S-1 für einen geplanten Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen hat offiziell die Registrierungsunterlagen bei der SEC eingereicht, was den Schritt zu einem Börsengang konkret macht. Als Verteidigungszulieferer profitiert die Firma von staatlichen Ausgaben.",
+  "risiken": "Abhängigkeit von Rüstungsetats und regulatorischen Genehmigungen.",
+  "boersenkuerzel": "DFNS",
+  "vergleichsfirmen": [
+   "KTOS",
+   "PLTR",
+   "LMT"
+  ],
+  "aliase": [
+   "T3 Defense Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): T3 Defense Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1787518/000118518526006243/0001185185-26-006243-index.htm",
+  "veroeffentlicht": "2026-12-28T14:13:30+00:00",
+  "bewertet_am": "2026-12-28T14:30:49+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "144c9575f14c31e7",
+  "firma": "HyperAccel",
+  "firma_key": "hyperaccel",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das KI-Halbleiter-Startup HyperAccel bereitet die Produktion seines 4nm LPU 'Bertha 500' vor und stellt auf der CES 2027 aus.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen entwickelt spezialisierte Hardware für große Sprachmodelle (LLMs), was im aktuellen KI-Markt stark nachgefragt wird. Die Partnerschaft mit Samsung und KAIST unterstreicht die technologische Reife.",
+  "risiken": "Hoher Kapitalbedarf und starke Konkurrenz durch etablierte Chiphersteller wie NVIDIA.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AMD",
+   "INTC"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "HyperAccel to Showcase Samsung 4nm LPU 'Bertha 500' at CES 2027, Advancing Toward Full-Scale Production in 2027",
+  "url": "https://www.prnewswire.com/news-releases/hyperaccel-to-showcase-samsung-4nm-lpu-bertha-500-at-ces-2027-advancing-toward-full-scale-production-in-2027-302974627.html",
+  "veroeffentlicht": "2026-12-28T14:00:00+00:00",
+  "bewertet_am": "2026-12-28T14:30:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2c051e247c7bc45f",
+  "firma": "Jakson Powergen",
+  "firma_key": "jakson powergen",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Jakson Powergen hat Berichten zufolge vertraulich Papiere für einen Börsengang in Indien eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Der Energiesektor wächst weltweit rasant durch den steigenden Strombedarf von Rechenzentren. Ein vertraulicher IPO-Antrag zeigt fortgeschrittene Planungen.",
+  "risiken": "Regulatorische Hürden in Indien und regionale Marktvolatilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GE",
+   "NEE",
+   "VST"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Jakson Powergen said to have confidentially filed for IPO in India - Renewables Now",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXQwSlpUaTBGYS0zcEoyVEtpVWRneHRZMzR3c0VZLXNWMG4tM2tQSmZQbVZIaVZrSGY2U3VnV01TOXVHbTY2UnRhNW8yWDJObTJLeUtLTDg0ZGd1UXFORWgtakFuQndpR2xOcUstdG5OM2VublFIbXM0WlVJQllHQ1lVWUEyOGFMUTVnOElXQmZmSXd5RTd2ak9hOHZuR0lxazlVcnR3akNMQQ?oc=5",
+  "veroeffentlicht": "2026-12-28T13:35:47+00:00",
+  "bewertet_am": "2026-12-28T14:30:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "da763310bf520250",
+  "firma": "STARK",
+  "firma_key": "stark",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die deutsche Rüstungsfirma STARK hat ein KI-System zur kosteneffizienten Abwehr von Drohnenschwärmen vorgestellt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 73,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Gezielte KI-Anwendungen im Verteidigungssektor erleben ein enormes Marktwachstum und hohe staatliche Nachfrage.",
+  "risiken": "Politischer Druck, Exportbeschränkungen und schneller technologischer Wandel.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "KTOS",
+   "PLTR",
+   "RHM"
+  ],
+  "aliase": [
+   "STARK Defence"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "German Defence Firm STARK Unveils AI System to Counter Drone Swarms at Lowest Cost - homeland411.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONHZGcHlBNUhEUy1NSXl6bEhrY1dTU3plTGMwTm1PNDJUZFcwZ050MzFva2RraHhsSkd3Y1hsVzdzd1ZmWTJOMGFGLXBVNUNnSUJaYXRrQldfUGdnTkM5M0xLRThPdzNzb2lTU3hwbHlaUXVvdFh1Z3lPVUV5N2FjY3RWenFpYlNqWTBWQ2Utb1hFckZqMy16ZTJoQzUwRjMwVGJydVhkMTN5dzg?oc=5",
+  "veroeffentlicht": "2026-12-27T13:47:22+00:00",
+  "bewertet_am": "2026-12-28T14:30:49+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
