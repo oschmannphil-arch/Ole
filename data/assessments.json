@@ -28299,5 +28299,46 @@
   "veroeffentlicht": "2026-12-27",
   "bewertet_am": "2026-12-27T20:33:14+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ddb4e2a8825cd517",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Ein Seeking-Alpha-Bericht beleuchtet das börsennotierte Unternehmen LIS Technologies (Ticker: LIS) und dessen Bewertung von 735 Millionen US-Dollar für ein Geschäft, dessen Aufbau noch Jahre dauern könnte.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "LIS Technologies ist im Bereich Laser-Isotopentrennung tätig, was für die Kernbrennstoffversorgung und Energiewende relevant ist. Die Meldung nennt eine Bewertung von rund 735 Millionen US-Dollar, weist jedoch darauf hin, dass der Geschäftsaufbau noch Jahre in Anspruch nehmen könnte.",
+  "risiken": "Lange Entwicklungszeiten bis zur Kommerzialisierung und hohe Kapitalbindung. Zudem liegen aus der kurzen Meldung keine Details zu Umsätzen oder konkreten Kundenverträgen vor.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.73,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies: A $735 Million Bet On A Business That Could Take Years To Build (LIS) - Seeking Alpha",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2ZoOXNtSkJQX1JCOUY4SldtbmZka2M4SEc4R3lXRVZyWnhtTUpSQno0alI3Z2hBeTRwRTdXNUl4TEhQRjFFejY5UHBmUzMtVE95dGlXekFlbS1EUnJFRGpZY0dza1hpSkNwZHNWNk5jZU5sc1pBNUh0aVNqWHhHcGRSYmtpQnpBWVRCRDVFVUt4WEp2S3dHcVRwaXBpU0hwczBLLUlNSUtBUkstdVFEZXdEMG5xdV9WRVZMeVRJNVRHcExGRV8wVjh2WElJdmNadkVxa2xDVVBvZGNwdDc4UkpB?oc=5",
+  "veroeffentlicht": "2026-12-27T15:24:23+00:00",
+  "bewertet_am": "2026-12-28T00:34:02+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

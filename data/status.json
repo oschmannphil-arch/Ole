@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-27T23:31:26+00:00",
- "ende": "2026-12-27T23:33:35+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 6,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 6,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-28T00:29:41+00:00",
+ "ende": "2026-12-28T00:43:59+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 14,
+ "uebersprungen": 1,
+ "verarbeitet": 14,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
-   "gemini-4-hydrogen": 10,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 12,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 107,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,19 +63,19 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 10,
+  "abgerufen": 1,
   "kuerzel": 61
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 31
+  "eintraege": 30
  },
  "kalender": {
   "ok": true,
   "fehler": "",
   "eintraege": 621,
-  "neu": 2
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -85,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 35,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -109,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 119,
+   "anzahl": 124,
    "fehler": ""
   },
   {

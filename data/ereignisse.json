@@ -806,15 +806,6 @@
      "verkauf_usd": 9333585
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-28",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Aktien ohne Registrierung verkauft",
-    "acc": "0000002488-26-000182",
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000182/amd-20260926.htm",
-    "dokument": "amd-20260926.htm"
    }
   ]
  },
@@ -9331,15 +9322,6 @@
     "acc": "0002024864-26-000005",
     "url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000005/xslFormDX08/primary_doc.xml",
     "dokument": "xslFormDX08/primary_doc.xml"
-   },
-   {
-    "datum": "2026-09-28",
-    "form": "D",
-    "art": "kapital",
-    "titel": "Finanzierungsrunde gemeldet (Form D)",
-    "acc": "0002024864-26-000003",
-    "url": "https://www.sec.gov/Archives/edgar/data/2024864/000202486426000003/xslFormDX08/primary_doc.xml",
-    "dokument": "xslFormDX08/primary_doc.xml"
    }
   ]
  },
@@ -12325,15 +12307,6 @@
     "acc": "0001213900-26-104762",
     "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026104762/ea0306963-8k425_silicon.htm",
     "dokument": "ea0306963-8k425_silicon.htm"
-   },
-   {
-    "datum": "2026-09-28",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag",
-    "acc": "0001213900-26-103766",
-    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026103766/ea0306724-8k425_silicon.htm",
-    "dokument": "ea0306724-8k425_silicon.htm"
    }
   ]
  },
@@ -12832,30 +12805,12 @@
      "verkauf_usd": 269940
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-28",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Lie Sean (Chief Technology Officer), 120.000 Aktien für 25,1 Mio. $",
-    "acc": "0001628280-26-063713",
-    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026063713/xslF345X06/wk-form4_1790625937.xml",
-    "dokument": "xslF345X06/wk-form4_1790625937.xml",
-    "details": {
-     "insider": "Lie Sean",
-     "rolle": "Chief Technology Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 120000,
-     "verkauf_usd": 25076264
-    },
-    "signal": "verkauf"
    }
   ]
  },
  "general fusion": {
   "cik": 2074850,
-  "abgerufen_am": "2026-12-27T20:54:30+00:00",
+  "abgerufen_am": "2026-12-28T00:29:41+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-16",
