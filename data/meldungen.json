@@ -206,6 +206,15 @@
    "firma": "Quantum X Labs",
    "text": "Handelsvolumen am 24.12. 138-mal so hoch wie üblich, Kurs +15,5 %",
    "url": ""
+  },
+  {
+   "id": "antrag|lavenzia",
+   "zeit": "2026-12-28T21:02:00+00:00",
+   "art": "antrag",
+   "firma_key": "lavenzia",
+   "firma": "Lavenzia",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
   }
  ],
  "stand": {
@@ -526,7 +535,8 @@
   "nanotrix": "Finanzierungsrunde",
   "aurelius": "Sonstiges",
   "t3 defense": "Börse",
-  "stark": "Finanzierungsrunde"
+  "stark": "Finanzierungsrunde",
+  "lavenzia": "IPO-Antrag"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }

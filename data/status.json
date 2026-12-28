@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-28T20:29:45+00:00",
- "ende": "2026-12-28T20:55:00+00:00",
+ "letzter_lauf": "2026-12-28T21:02:00+00:00",
+ "ende": "2026-12-28T21:03:40+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 18,
- "uebersprungen": 6,
- "verarbeitet": 0,
- "offen": 18,
- "neue_bewertungen": 0,
+ "neue_meldungen": 21,
+ "uebersprungen": 8,
+ "verarbeitet": 21,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-4-hydrogen: überlastet"
@@ -14,12 +14,12 @@
  "modell_fehler_text": [
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 5,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
-   "gemini-3.5-flash-lite": 11
+   "gemini-4-hydrogen": 12,
+   "gemini-3.5-flash-lite": 12
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -27,18 +27,21 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
-  "bewertung_fehler": 1,
+  "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini-Fehler: Server disconnected without sending a response.",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 107,
+  "firmen_mit_analyse_pflicht": 109,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 182.9,
+  "analysen_veraltet": [
+   "giga energy",
+   "lis"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -57,19 +60,19 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 63
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 30
+  "eintraege": 31
  },
  "kalender": {
   "ok": true,
@@ -83,19 +86,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 36,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 18,
    "fehler": ""
   },
   {
@@ -113,7 +116,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 182,
+   "anzahl": 185,
    "fehler": ""
   },
   {
@@ -125,7 +128,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 37,
    "fehler": ""
   },
   {

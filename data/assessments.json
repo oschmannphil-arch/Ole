@@ -29338,5 +29338,132 @@
   "veroeffentlicht": "2026-12-28",
   "bewertet_am": "2026-12-28T18:30:56+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "fd2454e0d086afc8",
+  "firma": "Lavenzia",
+  "firma_key": "lavenzia",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Lavenzia Corp hat ein Formular S-1 bei der US-Börsenaufsicht SEC eingereicht und plant damit einen Börsengang.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 0
+  },
+  "score": 42,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das SEC-Formular S-1 ist ein offizieller und rechtlich bindender Schritt zur Vorbereitung eines Börsengangs in den USA. Die Einreichung zeigt, dass der Prozess aktiv vorangetrieben wird. Da nähere Details zum Geschäftsmodell fehlen, fallen die Kennzahlen moderat aus.",
+  "risiken": "Ohne detaillierte Informationen zum genauen Geschäftsfeld und den Finanzzahlen bestehen erhebliche Unsicherheiten bezüglich des Markterfolgs.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [],
+  "aliase": [
+   "Lavenzia Corp"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Lavenzia Corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/2166689/000216668926000003/0002166689-26-000003-index.htm",
+  "veroeffentlicht": "2026-12-28T20:09:41+00:00",
+  "bewertet_am": "2026-12-28T21:03:13+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c75247400f8fa77e",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die Anwaltskanzlei Pillsbury Winthrop Shaw Pittman agiert als Nuklearregulierungsberater für LIS Technologies im Rahmen von dessen geplantem IPO.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "LIS Technologies ist im Bereich der nuklearen Technologie und Urananreicherung tätig, einem stark wachsenden und geopolitisch bedeutsamen Sektor. Die Einbindung spezialisierter Regulierungsanwälte unterstreicht die fortgeschrittene IPO-Planung.",
+  "risiken": "Strenge regulatorische Hürden und hohe Kapitalintensität im Nuklearsektor bergen signifikante Risiken.",
+  "boersenkuerzel": "LIS",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "UEC"
+  ],
+  "aliase": [
+   "LIS Technologies"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pillsbury Serves as Nuclear Regulatory Counsel to LIS Technologies in IPO - Pillsbury Winthrop Shaw Pittman",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3dmQTItcTBUZWV0X3JlSHdyYlpXSjRNMVVOcS1GZVFmdnB3YjByaU9uMlI5ZzZkak9zaFp6eHJpRVNYWEhvVDBzbDhrcTNfeFc4SkQtX3FkZnpfMmMtdEhfYzFrcEZ1VmxDRGRzLVZTanJibVBCM1B2ZnR3OTlMd0ZJWWo1YUhBMldZcS1xekJrOGR3MTdMZE1KMk5sa1U?oc=5",
+  "veroeffentlicht": "2026-12-28T20:31:49+00:00",
+  "bewertet_am": "2026-12-28T21:03:13+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "abfa551094789b69",
+  "firma": "Giga Energy",
+  "firma_key": "giga energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das in Houston ansässige Unternehmen Giga Energy hat eine Serie-B-Finanzierungsrunde in Höhe von 465 Millionen US-Dollar abgeschlossen, um seine Infrastruktur auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "hoch",
+  "begruendung": "Giga Energy liefert Energie- und Rechenzentrumsinfrastruktur, insbesondere durch die Nutzung von überschüssiger Energie für Rechenleistungen. Die enorme Finanzierungssumme von 465 Millionen US-Dollar zeigt starkes Investoreninteresse und hohes Wachstumspotenzial.",
+  "risiken": "Abhängigkeit von Energiepreisen und regulatorischen Rahmenbedingungen für die Stromerzeugung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CLSK",
+   "IREN",
+   "CORZ"
+  ],
+  "aliase": [
+   "Giga Energy Solutions"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 465.0,
+  "quelle": "google_news",
+  "titel": "Houston's Giga Energy powers up with $465 million series B - InnovationMap",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92LTIxdXhOdzdDS29VTjZQQzhEV2xONEJpcWsyYUQ5c0E1ZUxYYnZZMEhQaDgtVVdaeHdEMDlfS3E0aVVLOG9ncTlLeG1vclpzQk9UU2IzMExVU0x6UjlRaklKVFU0LTZxbFNIU2RuSmJxcGtiRzUzdVp3?oc=5",
+  "veroeffentlicht": "2026-12-28T18:45:00+00:00",
+  "bewertet_am": "2026-12-28T21:03:13+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
