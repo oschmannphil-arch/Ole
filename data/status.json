@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-28T08:29:38+00:00",
- "ende": "2026-12-28T08:39:17+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 14,
- "uebersprungen": 17,
- "verarbeitet": 14,
+ "letzter_lauf": "2026-12-28T09:29:49+00:00",
+ "ende": "2026-12-28T09:34:06+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 0,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
  "offen": 0,
- "neue_bewertungen": 1,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
@@ -36,7 +32,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 107,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,13 +52,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
+  "abgerufen": 24,
   "kuerzel": 62
  },
  "termine": {
@@ -111,9 +107,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 127,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -124,7 +120,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 37,
    "fehler": ""
   },
   {
