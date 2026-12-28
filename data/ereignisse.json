@@ -11895,19 +11895,37 @@
     "datum": "2026-12-18",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Verkauf: SELL JEFFREY CLAY (Chief Executive Officer, Aufsichtsrat), 350.000 Aktien für 2,9 Mio. $",
     "acc": "0001994982-26-000002",
     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000199498226000002/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "SELL JEFFREY CLAY",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 350000,
+     "verkauf_usd": 2943500
+    },
+    "signal": "verkauf"
    },
    {
     "datum": "2026-12-15",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Ferland E James Jr (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001404512-26-000004",
     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000140451226000004/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ferland E James Jr",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-15",
@@ -11940,10 +11958,19 @@
     "datum": "2026-12-01",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Aguilar Carlos Francisco (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
     "acc": "0002160756-26-000005",
     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000216075626000005/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Aguilar Carlos Francisco",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-12-01",
@@ -11985,10 +12012,19 @@
     "datum": "2026-11-04",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Meldung: Ghaffarian Kamal Seyed (Aufsichtsrat, Großaktionär >10 %) (keine Käufe/Verkäufe am Markt)",
     "acc": "0001193125-26-447405",
     "url": "https://www.sec.gov/Archives/edgar/data/2088896/000119312526447405/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml"
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Ghaffarian Kamal Seyed",
+     "rolle": "Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    }
   ]
  },
@@ -13605,10 +13641,19 @@
     "datum": "2026-11-13",
     "form": "4",
     "art": "insider",
-    "titel": "Insider-Meldung (Form 4)",
+    "titel": "Insider-Kauf: Muller Elizabeth (CEO, President, Aufsichtsrat, Großaktionär >10 %), 10.000 Aktien für 21.612 $",
     "acc": "0001104659-26-127276",
     "url": "https://www.sec.gov/Archives/edgar/data/1918102/000110465926127276/xslF345X06/tm2629747-1_4seq1.xml",
-    "dokument": "xslF345X06/tm2629747-1_4seq1.xml"
+    "dokument": "xslF345X06/tm2629747-1_4seq1.xml",
+    "details": {
+     "insider": "Muller Elizabeth",
+     "rolle": "CEO, President, Aufsichtsrat, Großaktionär >10 %",
+     "kauf_stueck": 10000,
+     "kauf_usd": 21612,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
    },
    {
     "datum": "2026-11-04",
