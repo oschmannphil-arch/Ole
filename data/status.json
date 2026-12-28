@@ -1,24 +1,20 @@
 {
- "letzter_lauf": "2026-12-28T06:29:43+00:00",
- "ende": "2026-12-28T06:33:26+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 14,
- "uebersprungen": 3,
- "verarbeitet": 14,
- "offen": 0,
- "neue_bewertungen": 4,
+ "letzter_lauf": "2026-12-28T07:29:41+00:00",
+ "ende": "2026-12-28T07:37:36+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 10,
+ "uebersprungen": 25,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 5,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-27",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
+   "gemini-4-hydrogen": 16,
    "gemini-3.5-flash-lite": 16
   },
   "limits": {
@@ -26,18 +22,18 @@
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 108,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.9,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 5,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 12,
   "kuerzel": 62
  },
  "termine": {
@@ -75,7 +71,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 624,
-  "neu": 3
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -89,8 +85,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 35,
- "analyse_hinweis": "1 Analyse(n) ohne Antwort – nächster Lauf versucht es erneut",
+ "analysen": 4,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -125,7 +121,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 33,
    "fehler": ""
   },
   {
@@ -136,9 +132,9 @@
   },
   {
    "name": "bluesky",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "IPO AI: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
+   "ok": true,
+   "anzahl": 4,
+   "fehler": "IPO quantum: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
   },
   {
    "name": "federal_register",
@@ -151,12 +147,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 1,
-   "fehler": ""
   }
  ]
 }
