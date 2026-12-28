@@ -140836,32 +140836,34 @@
   "aktueller_stand": "Börsengang erfolgt",
   "boersenkuerzel": "ONDS",
   "urteil": "neutral",
-  "fazit": "Ondas verzeichnet durch den Großauftrag seiner Tochter DZYNE über bis zu 500 Millionen US-Dollar von der US-Armee einen starken Kurssprung, operiert jedoch in einem historisch volatilen Umfeld mit vorherigen Insiderverkäufen. Die historische Mustergrundrate mahnt zur Vorsicht.",
-  "kursanalyse": "Ondas (ONDS) notiert bei 5,17 US-Dollar mit einer 1-Monats-Rendite von 32,9 %, liegt auf Jahressicht aber 43,4 % im Minus bei einer extremen Volatilität von 100,0 %.",
-  "mustervergleich": "Ähnliche Muster (5 Treffer) zeigten einen Median von -3,7 % nach 20 Tagen (20 % positiv) und -12,7 % nach 60 Tagen (20 % positiv), was deutlich unter der Grundrate liegt.",
-  "nachrichtenlage": "Die DZYNE-Tochter erhielt einen Kontrakt der US-Armee zur Drohnenabwehr mit einer Obergrenze von 500 Millionen US-Dollar, was eine spürbare Rallye auslöste.",
+  "fazit": "Der neue Rahmenvertrag der US-Armee über bis zu 500 Millionen US-Dollar für die Ondas-Tochter DZYNE Technologies ist ein starker operativer Impuls, wird jedoch durch die schwache Jahresperformance (-43,4 Prozent) und wiederholte Kapitalmaßnahmen ausgeglichen. IDIQ-Verträge bieten zudem keine Abnahmegarantie für das volle Volumen, während SEC-Meldungen zuletzt nicht registrierte Aktienverkäufe und Insiderverkäufe zeigen. Insgesamt bleibt das Chance-Risiko-Verhältnis vorerst ausgeglichen.",
+  "kursanalyse": "Die Muttergesellschaft Ondas (ONDS) notiert am 24.12.2026 bei 5,17 US-Dollar und erholte sich auf Monatssicht um +32,9 Prozent, liegt aber auf Jahressicht mit -43,4 Prozent (YTD -47,0 Prozent) klar unter dem Nasdaq-ETF QQQ (+9,7 Prozent). Der Trend ist seitwärts/gemischt (RSI14: 59,2), die Volatilität liegt bei hohen 100,0 Prozent und der Abstand zum Jahreshoch beträgt -63,1 Prozent; das aktuelle Handelsvolumen entspricht mit Faktor 1,0 dem Median, ohne 90-Tage-Ausreißer. Auch direkte Drohnen- und Rüstungswerte wie AVAV (-48,1 Prozent 1J), KTOS (-58,0 Prozent 1J) und RCAT (-73,2 Prozent 1J) verbuchten starke Jahresverluste, während AVAV am 09.12.2026 einen positiven Ausreißer (Faktor 6,7, +33,8 Prozent) und RCAT am 17.11. einen Einbruch (Faktor 5,2, -31,7 Prozent) zeigte. PLTR (+7,2 Prozent 1J) und der Neuling AV (+7,5 Prozent 1M, enorme Volumenausreißer im Dezember bis Faktor 115,0) entwickelten sich stabiler.",
+  "mustervergleich": "Der Mustervergleich für ONDS basiert auf nur 5 Treffern (60-Tage-Fenster) und erlaubt wegen der geringen Fallzahl keine verlässliche Prognose. Im Median entwickelten sich ähnliche Muster nach 20 Tagen mit -3,7 Prozent (Grundrate +0,3 Prozent; 20 Prozent positiv vs. 51 Prozent Grundrate) und nach 60 Tagen mit -12,7 Prozent (Grundrate +0,4 Prozent; 20 Prozent positiv vs. 50 Prozent Grundrate) deutlich schwächer als der Durchschnitt. Zwar stieg ONDS selbst nach einem Muster Ende 2023 um +181,9 Prozent bzw. +147,5 Prozent, die vier übrigen Treffer bei KTOS, AVAV und ONDS fielen jedoch allesamt negativ aus. Die Post-IPO-Daten der Vergleichsfirmen zeigen eine extrem breite Streuung zwischen PLTR (+2.091,2 Prozent seit Handelsstart 2020) und dem erst im Mai 2026 gestarteten Titel AV (+5,1 Prozent bis heute).",
+  "nachrichtenlage": "Zahlreiche Schlagzeilen vom 24. bis 28.12.2026 (Pulse 2.0, TipRanks, Seeking Alpha, 24/7 Wall St.) bestätigen den US-Army-Vertrag zur Drohnenabwehr mit einem Volumen von bis zu 500 Millionen US-Dollar für DZYNE Technologies und erklären den jüngsten Kursanstieg bei ONDS. Ergänzend zeigen die SEC-Pflichtmeldungen jedoch am 18.11. und 09.12.2026 (Form 8-K) Verkäufe von Aktien ohne Registrierung sowie am 20.11.2026 kleinere Insider-Verkäufe von zwei Aufsichtsräten und dem COO (insgesamt rund 60.779 US-Dollar). Eine Bewertung als rein positives Signal wird durch diese Verwässerungs- und Insiderverkaufs-Signale gedämpft.",
   "chancen": [
-   "Großauftrag der US-Armee mit einem Volumen von bis zu 500 Millionen US-Dollar",
-   "Hohes kurzfristiges Momentum durch Drohnenabwehr-Fokus",
-   "Starke Nachfrage nach militärischer Technologie"
+   "Bedeutender US-Army-IDIQ-Rahmenvertrag zur Drohnenabwehr mit einem Maximalvolumen von bis zu 500 Millionen US-Dollar",
+   "Kräftige kurzfristige Kurserholung von +32,9 Prozent im letzten Monat",
+   "Direkte Handelbarkeit über die an der Nasdaq notierte Muttergesellschaft Ondas (ONDS)",
+   "Strukturell wachsende Nachfrage nach unbemannten Systemen und Drohnenabwehr"
   ],
   "risiken": [
-   "Extrem hohe historische Volatilität",
-   "Schlechte historische Musterentwicklung",
-   "Zerstörte Jahresperformance trotz jüngster Erholung"
+   "Deutliche Underperformance über 12 Monate (-43,4 Prozent) und hoher maximaler Rückgang (-74,1 Prozent)",
+   "Mögliche Verwässerung durch wiederholte nicht registrierte Aktienverkäufe (8-K vom 18.11. und 09.12.2026) sowie Insiderverkäufe im November",
+   "IDIQ-Rahmenvertrag garantiert keine vollständige Ausschöpfung der 500 Millionen US-Dollar",
+   "Sehr hohe Volatilität von 100,0 Prozent im Vergleich zum Gesamtmarkt (QQQ: 34,4 Prozent) und negative Ergebnisse im historischen Mustervergleich"
   ],
   "beobachten": [
-   "Umsetzung und Abrufvolumen des 500-Millionen-US-Dollar-Auftrags",
-   "Weitere Kapitalmaßnahmen oder SEC-Meldungen",
-   "Kursstabilität über der 5-Dollar-Marke"
+   "Konkrete Einzelabrufe und Umsatzwirksamkeit aus dem 500-Millionen-Dollar-IDIQ-Vertrag der US-Armee",
+   "Weitere SEC-Meldungen (8-K/Form 4) zu Kapitalerhöhungen, Aktienverkäufen ohne Registrierung oder Insidertransaktionen",
+   "Makroökonomische Impulse im Januar 2027 (ISM am 04.01., US-Arbeitsmarkt am 08.01., CPI am 13.01. und Fed-Zinsentscheid am 27.01.2027) sowie kommende Quartalszahlen von ONDS"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
-  "firma": "DZYNE",
-  "score_bei_analyse": 85,
-  "analysiert_am": "2026-12-28T06:31:15+00:00",
-  "modell": "gemini-3.5-flash-lite",
+  "firma": "DZYNE Technologies",
+  "score_bei_analyse": 72,
+  "analysiert_am": "2026-12-28T12:34:25+00:00",
+  "modell": "gemini-4-hydrogen",
   "markt": {
    "eigener_ticker": "ONDS",
    "kennzahlen": {
@@ -140880,23 +140882,6 @@
      "rsi14": 59.2,
      "erster_handelstag": "2020-12-04",
      "volumen_faktor": 1.0,
-     "volumen_ausreisser_90t": []
-    },
-    "KTOS": {
-     "kurs": 33.61,
-     "stand": "2026-12-24",
-     "rendite_1m": 19.1,
-     "rendite_3m": -28.5,
-     "rendite_6m": -27.4,
-     "rendite_1j": -58.0,
-     "rendite_ytd": -55.7,
-     "volatilitaet": 61.8,
-     "max_rueckgang_1j": -79.4,
-     "abstand_hoch_1j": -74.3,
-     "trend": "Abwärtstrend",
-     "rsi14": 52.1,
-     "erster_handelstag": "1999-11-05",
-     "volumen_faktor": 0.4,
      "volumen_ausreisser_90t": []
     },
     "AVAV": {
@@ -140922,20 +140907,20 @@
       }
      ]
     },
-    "PLTR": {
-     "kurs": 208.16,
+    "KTOS": {
+     "kurs": 33.61,
      "stand": "2026-12-24",
-     "rendite_1m": 29.1,
-     "rendite_3m": 8.1,
-     "rendite_6m": 94.1,
-     "rendite_1j": 7.2,
-     "rendite_ytd": 17.1,
-     "volatilitaet": 57.2,
-     "max_rueckgang_1j": -44.8,
-     "abstand_hoch_1j": -0.4,
-     "trend": "Aufwärtstrend",
-     "rsi14": 68.7,
-     "erster_handelstag": "2020-09-30",
+     "rendite_1m": 19.1,
+     "rendite_3m": -28.5,
+     "rendite_6m": -27.4,
+     "rendite_1j": -58.0,
+     "rendite_ytd": -55.7,
+     "volatilitaet": 61.8,
+     "max_rueckgang_1j": -79.4,
+     "abstand_hoch_1j": -74.3,
+     "trend": "Abwärtstrend",
+     "rsi14": 52.1,
+     "erster_handelstag": "1999-11-05",
      "volumen_faktor": 0.4,
      "volumen_ausreisser_90t": []
     },
@@ -140961,6 +140946,23 @@
        "veraenderung": -31.7
       }
      ]
+    },
+    "PLTR": {
+     "kurs": 208.16,
+     "stand": "2026-12-24",
+     "rendite_1m": 29.1,
+     "rendite_3m": 8.1,
+     "rendite_6m": 94.1,
+     "rendite_1j": 7.2,
+     "rendite_ytd": 17.1,
+     "volatilitaet": 57.2,
+     "max_rueckgang_1j": -44.8,
+     "abstand_hoch_1j": -0.4,
+     "trend": "Aufwärtstrend",
+     "rsi14": 68.7,
+     "erster_handelstag": "2020-09-30",
+     "volumen_faktor": 0.4,
+     "volumen_ausreisser_90t": []
     },
     "AV": {
      "kurs": 27.8,
@@ -141302,273 +141304,6 @@
       5.17
      ]
     ],
-    "KTOS": [
-     [
-      "2025-12-26",
-      100.0,
-      77.7
-     ],
-     [
-      "2026-01-02",
-      102.0,
-      79.29
-     ],
-     [
-      "2026-01-09",
-      146.3,
-      113.7
-     ],
-     [
-      "2026-01-16",
-      168.2,
-      130.72
-     ],
-     [
-      "2026-01-23",
-      142.1,
-      110.39
-     ],
-     [
-      "2026-01-30",
-      132.6,
-      103.01
-     ],
-     [
-      "2026-02-06",
-      121.5,
-      94.41
-     ],
-     [
-      "2026-02-13",
-      114.6,
-      89.06
-     ],
-     [
-      "2026-02-20",
-      123.7,
-      96.08
-     ],
-     [
-      "2026-02-27",
-      110.9,
-      86.18
-     ],
-     [
-      "2026-03-06",
-      112.0,
-      87.0
-     ],
-     [
-      "2026-03-13",
-      112.7,
-      87.53
-     ],
-     [
-      "2026-03-20",
-      108.9,
-      84.62
-     ],
-     [
-      "2026-03-27",
-      92.6,
-      71.94
-     ],
-     [
-      "2026-04-03",
-      86.6,
-      67.31
-     ],
-     [
-      "2026-04-10",
-      90.5,
-      70.34
-     ],
-     [
-      "2026-04-17",
-      91.4,
-      70.99
-     ],
-     [
-      "2026-04-24",
-      78.8,
-      61.26
-     ],
-     [
-      "2026-05-01",
-      79.9,
-      62.05
-     ],
-     [
-      "2026-05-08",
-      74.5,
-      57.89
-     ],
-     [
-      "2026-05-15",
-      67.0,
-      52.09
-     ],
-     [
-      "2026-05-22",
-      72.3,
-      56.18
-     ],
-     [
-      "2026-05-29",
-      82.5,
-      64.13
-     ],
-     [
-      "2026-06-05",
-      75.3,
-      58.52
-     ],
-     [
-      "2026-06-12",
-      74.3,
-      57.75
-     ],
-     [
-      "2026-06-19",
-      69.8,
-      54.21
-     ],
-     [
-      "2026-06-26",
-      60.8,
-      47.21
-     ],
-     [
-      "2026-07-03",
-      71.2,
-      55.35
-     ],
-     [
-      "2026-07-10",
-      62.0,
-      48.19
-     ],
-     [
-      "2026-07-17",
-      59.2,
-      46.03
-     ],
-     [
-      "2026-07-24",
-      60.9,
-      47.35
-     ],
-     [
-      "2026-07-31",
-      60.0,
-      46.6
-     ],
-     [
-      "2026-08-07",
-      78.2,
-      60.77
-     ],
-     [
-      "2026-08-14",
-      83.1,
-      64.58
-     ],
-     [
-      "2026-08-21",
-      73.6,
-      57.17
-     ],
-     [
-      "2026-08-28",
-      66.9,
-      52.0
-     ],
-     [
-      "2026-09-04",
-      61.5,
-      47.82
-     ],
-     [
-      "2026-09-11",
-      60.1,
-      46.69
-     ],
-     [
-      "2026-09-18",
-      61.1,
-      47.46
-     ],
-     [
-      "2026-09-25",
-      58.7,
-      45.62
-     ],
-     [
-      "2026-10-02",
-      55.4,
-      43.07
-     ],
-     [
-      "2026-10-09",
-      54.5,
-      42.36
-     ],
-     [
-      "2026-10-16",
-      52.0,
-      40.42
-     ],
-     [
-      "2026-10-23",
-      49.8,
-      38.68
-     ],
-     [
-      "2026-10-30",
-      52.9,
-      41.09
-     ],
-     [
-      "2026-11-06",
-      45.2,
-      35.1
-     ],
-     [
-      "2026-11-13",
-      43.6,
-      33.91
-     ],
-     [
-      "2026-11-20",
-      34.6,
-      26.89
-     ],
-     [
-      "2026-11-27",
-      39.1,
-      30.39
-     ],
-     [
-      "2026-12-04",
-      39.8,
-      30.89
-     ],
-     [
-      "2026-12-11",
-      41.7,
-      32.41
-     ],
-     [
-      "2026-12-18",
-      43.1,
-      33.49
-     ],
-     [
-      "2026-12-25",
-      43.3,
-      33.61
-     ]
-    ],
     "AVAV": [
      [
       "2025-12-26",
@@ -141836,271 +141571,271 @@
       135.39
      ]
     ],
-    "PLTR": [
+    "KTOS": [
      [
       "2025-12-26",
       100.0,
-      188.71
+      77.7
      ],
      [
       "2026-01-02",
-      89.0,
-      167.86
+      102.0,
+      79.29
      ],
      [
       "2026-01-09",
-      94.1,
-      177.49
+      146.3,
+      113.7
      ],
      [
       "2026-01-16",
-      90.6,
-      170.96
+      168.2,
+      130.72
      ],
      [
       "2026-01-23",
-      89.9,
-      169.6
+      142.1,
+      110.39
      ],
      [
       "2026-01-30",
-      77.7,
-      146.59
+      132.6,
+      103.01
      ],
      [
       "2026-02-06",
-      72.0,
-      135.9
+      121.5,
+      94.41
      ],
      [
       "2026-02-13",
-      69.6,
-      131.41
+      114.6,
+      89.06
      ],
      [
       "2026-02-20",
-      71.7,
-      135.24
+      123.7,
+      96.08
      ],
      [
       "2026-02-27",
-      72.7,
-      137.19
+      110.9,
+      86.18
      ],
      [
       "2026-03-06",
-      83.3,
-      157.16
+      112.0,
+      87.0
      ],
      [
       "2026-03-13",
-      80.0,
-      150.95
+      112.7,
+      87.53
      ],
      [
       "2026-03-20",
-      79.8,
-      150.68
+      108.9,
+      84.62
      ],
      [
       "2026-03-27",
-      75.8,
-      143.06
+      92.6,
+      71.94
      ],
      [
       "2026-04-03",
-      78.7,
-      148.46
+      86.6,
+      67.31
      ],
      [
       "2026-04-10",
-      67.9,
-      128.06
+      90.5,
+      70.34
      ],
      [
       "2026-04-17",
-      77.6,
-      146.39
+      91.4,
+      70.99
      ],
      [
       "2026-04-24",
-      75.8,
-      143.09
+      78.8,
+      61.26
      ],
      [
       "2026-05-01",
-      76.3,
-      144.07
+      79.9,
+      62.05
      ],
      [
       "2026-05-08",
-      73.0,
-      137.8
+      74.5,
+      57.89
      ],
      [
       "2026-05-15",
-      71.0,
-      133.99
+      67.0,
+      52.09
      ],
      [
       "2026-05-22",
-      72.5,
-      136.88
+      72.3,
+      56.18
      ],
      [
       "2026-05-29",
-      83.0,
-      156.54
+      82.5,
+      64.13
      ],
      [
       "2026-06-05",
-      71.8,
-      135.53
+      75.3,
+      58.52
      ],
      [
       "2026-06-12",
-      67.8,
-      127.99
+      74.3,
+      57.75
      ],
      [
       "2026-06-19",
-      68.1,
-      128.47
+      69.8,
+      54.21
      ],
      [
       "2026-06-26",
-      59.8,
-      112.93
+      60.8,
+      47.21
      ],
      [
       "2026-07-03",
-      68.5,
-      129.3
+      71.2,
+      55.35
      ],
      [
       "2026-07-10",
-      67.2,
-      126.79
+      62.0,
+      48.19
      ],
      [
       "2026-07-17",
-      70.1,
-      132.38
+      59.2,
+      46.03
      ],
      [
       "2026-07-24",
-      65.1,
-      122.92
+      60.9,
+      47.35
      ],
      [
       "2026-07-31",
-      65.2,
-      123.06
+      60.0,
+      46.6
      ],
      [
       "2026-08-07",
-      91.2,
-      172.01
+      78.2,
+      60.77
      ],
      [
       "2026-08-14",
-      92.2,
-      174.04
+      83.1,
+      64.58
      ],
      [
       "2026-08-21",
-      95.4,
-      179.94
+      73.6,
+      57.17
      ],
      [
       "2026-08-28",
-      98.7,
-      186.29
+      66.9,
+      52.0
      ],
      [
       "2026-09-04",
-      92.4,
-      174.33
+      61.5,
+      47.82
      ],
      [
       "2026-09-11",
-      88.6,
-      167.23
+      60.1,
+      46.69
      ],
      [
       "2026-09-18",
-      94.1,
-      177.64
+      61.1,
+      47.46
      ],
      [
       "2026-09-25",
-      100.5,
-      189.67
+      58.7,
+      45.62
      ],
      [
       "2026-10-02",
-      100.0,
-      188.75
+      55.4,
+      43.07
      ],
      [
       "2026-10-09",
-      110.8,
-      209.05
+      54.5,
+      42.36
      ],
      [
       "2026-10-16",
-      98.6,
-      186.03
+      52.0,
+      40.42
      ],
      [
       "2026-10-23",
-      104.3,
-      196.75
+      49.8,
+      38.68
      ],
      [
       "2026-10-30",
-      97.6,
-      184.11
+      52.9,
+      41.09
      ],
      [
       "2026-11-06",
-      85.0,
-      160.38
+      45.2,
+      35.1
      ],
      [
       "2026-11-13",
-      89.0,
-      167.99
+      43.6,
+      33.91
      ],
      [
       "2026-11-20",
-      76.0,
-      143.49
+      34.6,
+      26.89
      ],
      [
       "2026-11-27",
-      91.2,
-      172.17
+      39.1,
+      30.39
      ],
      [
       "2026-12-04",
-      94.3,
-      177.92
+      39.8,
+      30.89
      ],
      [
       "2026-12-11",
-      95.3,
-      179.83
+      41.7,
+      32.41
      ],
      [
       "2026-12-18",
-      108.2,
-      204.26
+      43.1,
+      33.49
      ],
      [
       "2026-12-25",
-      110.3,
-      208.16
+      43.3,
+      33.61
      ]
     ],
     "RCAT": [
@@ -142370,6 +142105,273 @@
       2.44
      ]
     ],
+    "PLTR": [
+     [
+      "2025-12-26",
+      100.0,
+      188.71
+     ],
+     [
+      "2026-01-02",
+      89.0,
+      167.86
+     ],
+     [
+      "2026-01-09",
+      94.1,
+      177.49
+     ],
+     [
+      "2026-01-16",
+      90.6,
+      170.96
+     ],
+     [
+      "2026-01-23",
+      89.9,
+      169.6
+     ],
+     [
+      "2026-01-30",
+      77.7,
+      146.59
+     ],
+     [
+      "2026-02-06",
+      72.0,
+      135.9
+     ],
+     [
+      "2026-02-13",
+      69.6,
+      131.41
+     ],
+     [
+      "2026-02-20",
+      71.7,
+      135.24
+     ],
+     [
+      "2026-02-27",
+      72.7,
+      137.19
+     ],
+     [
+      "2026-03-06",
+      83.3,
+      157.16
+     ],
+     [
+      "2026-03-13",
+      80.0,
+      150.95
+     ],
+     [
+      "2026-03-20",
+      79.8,
+      150.68
+     ],
+     [
+      "2026-03-27",
+      75.8,
+      143.06
+     ],
+     [
+      "2026-04-03",
+      78.7,
+      148.46
+     ],
+     [
+      "2026-04-10",
+      67.9,
+      128.06
+     ],
+     [
+      "2026-04-17",
+      77.6,
+      146.39
+     ],
+     [
+      "2026-04-24",
+      75.8,
+      143.09
+     ],
+     [
+      "2026-05-01",
+      76.3,
+      144.07
+     ],
+     [
+      "2026-05-08",
+      73.0,
+      137.8
+     ],
+     [
+      "2026-05-15",
+      71.0,
+      133.99
+     ],
+     [
+      "2026-05-22",
+      72.5,
+      136.88
+     ],
+     [
+      "2026-05-29",
+      83.0,
+      156.54
+     ],
+     [
+      "2026-06-05",
+      71.8,
+      135.53
+     ],
+     [
+      "2026-06-12",
+      67.8,
+      127.99
+     ],
+     [
+      "2026-06-19",
+      68.1,
+      128.47
+     ],
+     [
+      "2026-06-26",
+      59.8,
+      112.93
+     ],
+     [
+      "2026-07-03",
+      68.5,
+      129.3
+     ],
+     [
+      "2026-07-10",
+      67.2,
+      126.79
+     ],
+     [
+      "2026-07-17",
+      70.1,
+      132.38
+     ],
+     [
+      "2026-07-24",
+      65.1,
+      122.92
+     ],
+     [
+      "2026-07-31",
+      65.2,
+      123.06
+     ],
+     [
+      "2026-08-07",
+      91.2,
+      172.01
+     ],
+     [
+      "2026-08-14",
+      92.2,
+      174.04
+     ],
+     [
+      "2026-08-21",
+      95.4,
+      179.94
+     ],
+     [
+      "2026-08-28",
+      98.7,
+      186.29
+     ],
+     [
+      "2026-09-04",
+      92.4,
+      174.33
+     ],
+     [
+      "2026-09-11",
+      88.6,
+      167.23
+     ],
+     [
+      "2026-09-18",
+      94.1,
+      177.64
+     ],
+     [
+      "2026-09-25",
+      100.5,
+      189.67
+     ],
+     [
+      "2026-10-02",
+      100.0,
+      188.75
+     ],
+     [
+      "2026-10-09",
+      110.8,
+      209.05
+     ],
+     [
+      "2026-10-16",
+      98.6,
+      186.03
+     ],
+     [
+      "2026-10-23",
+      104.3,
+      196.75
+     ],
+     [
+      "2026-10-30",
+      97.6,
+      184.11
+     ],
+     [
+      "2026-11-06",
+      85.0,
+      160.38
+     ],
+     [
+      "2026-11-13",
+      89.0,
+      167.99
+     ],
+     [
+      "2026-11-20",
+      76.0,
+      143.49
+     ],
+     [
+      "2026-11-27",
+      91.2,
+      172.17
+     ],
+     [
+      "2026-12-04",
+      94.3,
+      177.92
+     ],
+     [
+      "2026-12-11",
+      95.3,
+      179.83
+     ],
+     [
+      "2026-12-18",
+      108.2,
+      204.26
+     ],
+     [
+      "2026-12-25",
+      110.3,
+      208.16
+     ]
+    ],
     "AV": [
      [
       "2026-05-08",
@@ -142546,7 +142548,7 @@
      [
       "2025-12-26",
       100.0,
-      620.6891
+      620.6892
      ],
      [
       "2026-01-02",
@@ -142561,12 +142563,12 @@
      [
       "2026-01-16",
       99.6,
-      618.0726
+      618.0727
      ],
      [
       "2026-01-23",
       99.8,
-      619.5251
+      619.5252
      ],
      [
       "2026-01-30",
@@ -142581,7 +142583,7 @@
      [
       "2026-02-13",
       96.5,
-      598.8319
+      598.8318
      ],
      [
       "2026-02-20",
@@ -142606,7 +142608,7 @@
      [
       "2026-03-20",
       93.3,
-      579.0738
+      579.0739
      ],
      [
       "2026-03-27",
@@ -142621,17 +142623,17 @@
      [
       "2026-04-10",
       98.1,
-      608.7016
+      608.7015
      ],
      [
       "2026-04-17",
       104.1,
-      646.335
+      646.3351
      ],
      [
       "2026-04-24",
       106.5,
-      661.3068
+      661.3069
      ],
      [
       "2026-05-01",
@@ -142651,7 +142653,7 @@
      [
       "2026-05-22",
       115.2,
-      714.7589
+      714.7588
      ],
      [
       "2026-05-29",
@@ -142661,12 +142663,12 @@
      [
       "2026-06-05",
       113.2,
-      702.3273
+      702.3272
      ],
      [
       "2026-06-12",
       115.8,
-      718.5441
+      718.5442
      ],
      [
       "2026-06-19",
@@ -142716,7 +142718,7 @@
      [
       "2026-08-21",
       114.6,
-      711.4558
+      711.4557
      ],
      [
       "2026-08-28",
@@ -142888,10 +142890,10 @@
   },
   "news": [
    {
-    "titel": "Ondas Unit DZYNE Lands Army Counter-Drone Contract Worth Up to $500 Million - The SOFX Report",
-    "quelle": "The SOFX Report",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2ljdWJxQlN3TVNiazRubXBNbjlWMWRkdEpSNlZLdWc2dm0yZjNrYkVEQjVRbjBWYTNva1l3RkRwVm53eTBSNFQ1THp2R1hQZU5jVWJrdzlaWGIxTmRHaWxjQkQ3ZzBpc3VpMDkzdTYweElOOWNIWXpZMDZxcnhVMk9NcVZlMDJ3bDNoWmFvdjZ4NDc4aFpnQnVBeUE?oc=5"
+    "titel": "Ondas' DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million - Pulse 2.0",
+    "quelle": "Pulse 2.0",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWh6T3FpVFdXcmE0LXZFSUc4M0t0RzBmZEdIRHl3SU9xbGs0VW5Xb3dCUXhPUXdEX0xSdTJvMkw4akRCdUJBUnhMWWh4NkpxRWdfSUcwbXRYeVMyS0xqVFNJcmZTQmk2NWhHU1hMRGluZHJUcWhGSlBlQW5aelVCMzFLVVpPOWp1UXU3UjVYaFFLaF9PUjhsZzNzakt6QXJDNUpmWm1MSHNBQW1j?oc=5"
    },
    {
     "titel": "Ondas (ONDS) Stock Rockets Higher in a Christmas Rally - Yahoo Finance",
@@ -142900,34 +142902,16 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2R5dWQzNExuNnYyTXFUdzlnMG95aXJfbzNOVklQSDlQQ1Z0aENKd3V2aGw0bFBQenVwSjQyVFVuUWhfVFhwYk5xS2tVZzY0M0lxU2E3THZpYjVuaUNlOWo5VzNZcGZGeW43MXk2LV9aZ2d6MUd1aHdxVlJibWp5LXpsTnNYVS1TV0xvZjdIVTZyaVBIdXplY0pGN0g?oc=5"
    },
    {
-    "titel": "ONDS Jan 2027 1.000 call (ONDS270108C00001000) interactive stock chart - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
+    "titel": "Ondas (ONDS) Earnings Date and Reports 2027 $ONDS - MarketBeat",
+    "quelle": "MarketBeat",
     "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94eDlmYWRwTW9BUEVhX0hWalp5Zm91RXNoenBDQUw2dk5GVmJDbUxMSU1TcHluTV8zaXRVN3drN1lsZXpOMU12T2tzWWp2aklHbDM1MDNnYlJMVHJvaWlZS2k1SlE4Rnk2Yk0zR1NR?oc=5"
-   },
-   {
-    "titel": "ONDS Dec 2026 1.500 put (ONDS261224P00001500) interactive stock chart - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KOE5qSFJaanpCeUE0N3BOM2YzX2RHOGVTTEF4eDhtci1OS0tiVkVBZGtDLWxmWU5sSFU5ekRsdzhIcW0wR1ZMRm1fTkd6MW9OTXhKRENtVGJielFTOHN5dUZkd1hnVnl5UnZKTlB3?oc=5"
-   },
-   {
-    "titel": "ONDS Dec 2026 7.500 put (ONDS261224P00007500) interactive stock chart - Yahoo Finance UK",
-    "quelle": "Yahoo Finance UK",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlR2p1Q1RRN2NucTRoQnNPcnByZjRWMmh1VC1TOExMV19EcGpGa05PN0FYNWtsemdLRHlNYXBYN0JMVlZYWFpFMnFGS18xOWtWM0QwQ2FHTTQzNjJuMnpHTnNFRVAyM2Z1V0JldDlB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBadFl1MkJtWER6N0o4X3U0alIyVTlOdktzakY5ZDdGWXRIM0ZaWGZENlJpQW4ta21ua3pTOEdqZEtRbFR5SkdYQTVhbkpfZ05lQ0tZbjZMdDlKNUhJal9kSEZPYWo2Zw?oc=5"
    },
    {
     "titel": "ONDS, RCAT, UMAC: Drone Stocks Rallied Into Christmas as Ondas Confirmed up to $500M Army Deal - TipRanks",
     "quelle": "TipRanks",
     "datum": "2026-12-25",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa0JSbW1GdEhFQlR0SXZUWVZlUnY3R1hZOXpGc3lMYWdXUExUb1NWampQVjVsZmV0TTVLVFRPLWxCbnJMdVoyTm5tMlIxZUp0RmdUTVVkRXFsc1AzTGVkNFdMM3ZVTUdzMjYtMVFNa1VSMW96Z0JDWXFmMzVkMGtrUnJYRENpNGdSRW83NVNTQXl6bld6ak16U2pUd2owTWRMYXpsSnJBRElHU2p3?oc=5"
-   },
-   {
-    "titel": "Ondas stock wins US Army counter-drone contract worth up to $500 million - AD HOC NEWS",
-    "quelle": "AD HOC NEWS",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHh2eU00UXVZVmJ1dmhrb0xkdHo4OEl3ZHM2cHpGMjFnYy1kX1JBWTJ0TEVIbHY3d1JnXzRQQlRDRllCbkZFRlBzaGRqdVEtM3dGdnAyczZCaTFqOWlLbUxoeDJPa3V5N1A0Yk8tSEFZRXlmUG1EWHNFOWdsZDd2V2d0WUhSTV9ybzBjUUNzeDdlM210Y1dzdWZFX0pOcmtlMmJaVlRua0FsRHEwcDlEdEVITXhNTWlnQTBWMzZrNnJZTmlFLUtMVC1Nc0NiRms?oc=5"
    },
    {
     "titel": "Ondas Inc. (ONDS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -142942,10 +142926,28 @@
     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNWN5alVpVkJXNk1qaW5SNUVGcEZ3cUZHTjNvdl92cDJFVzM1TkR1N1N2TFA3WGEtUWRGOU44SkVfNjZwRGRSNWFtejUwaXBpaWxnTkZOTzNjNGxodGZvUFhiblFCNk9uV3ZDdU5Ya2Y0dU9vdFJOTnI4dGg3X1FlZzJOWU1HeW04ZXJQWnd6VnU4TzloVTVfUHBUQVJ0UTRyOFBFUm5iTlFqaUlnaUVZS2lHUzdFSUNCeUplTkRkYVhKNzJGWXpGOTlrQkhtekRCNHVhV3RPaWdZM3JKUlV0SGVKb0JjbWVuS1M4U21rdlM3V28zNmtMaGRtRXpzcmxqenhIc0xCQQ?oc=5"
    },
    {
-    "titel": "Key facts: Ondas revenue up 16-fold; Dzyne wins $500M IDIQ; Yorkville Ives starts coverage - TradingView",
-    "quelle": "TradingView",
+    "titel": "Why Is Ondas Stock Gaining Thursday? - Benzinga",
+    "quelle": "Benzinga",
     "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcVh1ZW1ocDQ5TjB5dUtaR3gyZkpvTXFibTY1V2VfUGVDVWRzYW9EaFlxYTBsMWx4QWJWdHloZ1ZlRktsRDdqQkFoNHVlcWlDbTRWSUtpanl5aThVM29ZS25lZklBOVRHdVd2WW1xeFhhNGJmdGpDV1hucWViQ3VjMVNQTjhPNUJsSWM2bmYxMDRIU1l2UW5wVW5neU16MjdvOEV6MkthdkIyZ0VYS1N3MFBRZ1lsSXpIdEFkekNPTWRtNVVCcWxWY3h4OEVYVW9LTjhHYlhLODJZSUpWc0ZLZkJB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNclltNC10NDU3NmhDc0V2eHdvdVVYM1pwVXV0ZUxFSU52Wkc1MkhXSDJxREczVnJQcjBXVEdua1lKdmNDZWRmM0tSTVczR21MTlBwQ1NXQm9hdlo2RDNEVGFzazFwdGxvOWdmcDZIbWFFMDNTdUs2MmZQcmFkUm9jSE9HZVQ3WTNxbnZUNFdjWjBfYXp3cEFNVVRRSXQ?oc=5"
+   },
+   {
+    "titel": "Ondas Inc. (ONDS) stock price, news, quote and history - Yahoo Finance Singapore",
+    "quelle": "Yahoo Finance Singapore",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtYXpTaklLRHo0T3lfSjJ3dUd0MWhveFhXNHgyemZENXVlajF4dzdpQk10SFZlSWtCWlNRUU4tZ2tDSFNDUlRlUUxRb3c3bEpqUlE?oc=5"
+   },
+   {
+    "titel": "Ondas climbs 8%; recovers from recent slide (ONDS) - Seeking Alpha",
+    "quelle": "Seeking Alpha",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnB6dXB4ajRmUFo5VURqSWJ3SWpsOXZBWUcxdnN4NklTQ3ZiOXBQZnNWMVpFZERfV0VqbXlIOGxGTk52TjhvSkpXZW1pYmRqZExGbEotY0U1bm5RLXN6RkRwdEZCcTg4S3p0bzd4MFlPaFVoT0pOMnJPNEd6UWlyMzY1SWZMUQ?oc=5"
+   },
+   {
+    "titel": "'We Continue to Invest in New Counter-Drone Technologies,' Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-24",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbzhkbGhqY3VlUmRJbHNTLXdKRnJDLTZhdzR3TE1pRzJkdXRhaXZqYjItX3c3ZG1QRTAzQnNROXZyZ3V1UFc1Q2p0RHJTY1FRSVJaVVEtbFBKVDl4UC1BRERjajl4NTV4TVRuVzZZOHZhYzMyS3ljSWFwRFJlTm1ocW1NT1FjaERuQU5iNVRpUDRSUjM1bUVzckR6a3Vzb1lEZFhMMDAtZFJ3Wm1OZUVuOGRqUFZZYUVwc2k3bmtqUzhSZmRuajJxY0FHTHdTcHR0cHdGclNlNFRzQjcybjM4ejF5ZS1nWmdlMFRLQUJnV2puUGp6UG1NaHJvU2pTRHNJNUZSWTJveERWN3o1cDJj?oc=5"
    }
   ]
  },
@@ -225750,51 +225752,53 @@
   "aktueller_stand_modell": "IPO-Antrag"
  },
  "sk hynix": {
-  "aktueller_stand": "Finanzierungsrunde",
+  "aktueller_stand": "Börsengang erfolgt",
   "boersenkuerzel": "000660.KS",
-  "urteil": "positiv",
-  "fazit": "SK hynix überzeugt durch den früheren Start der Massenproduktion von HBM4E-Speicherchips und die Ankündigung eines massiven KI-Fonds von bis zu 10 Milliarden US-Dollar. Trotz kurzfristiger Kursrücksetzer steht das Unternehmen im harten Wettbewerb mit Samsung stark da und profitiert fundamental von der anhaltend hohen Nachfrage nach KI-Hardware.",
-  "kursanalyse": "Die Aktie von SK hynix notiert bei 1.178.000,00 KRW (Stand 2024-12-24). Die Rendite der letzten 30 Tage betrug 3,7 %, während auf Jahressicht ein starkes Plus von 104,7 % (YTD 84,9 %) verzeichnet wurde. Auf 3- und 6-Sicht zeigte sich zuletzt ein Abwärtstrend mit Rückgängen von -35,5 % beziehungsweise -58,8 % bei einer Volatilität von 84,1 %.",
-  "mustervergleich": "Der Mustervergleich mit ähnlichen historischen Kursmustern (5 Treffer, u.a. NVDA und SK hynix) lieferte einen Median nach 20 Tagen von -13,4 % (Anteil positiv: 20 %) und nach 60 Tagen von -23,0 % (Anteil positiv: 40 %). Angesichts der extrem geringen Fallzahl (5 Treffer) ist dieser historische Vergleich jedoch kein verlässlicher Indikator und weicht stark von der breiten Grundrate ab.",
-  "nachrichtenlage": "Aktuelle Schlagzeilen berichten übereinstimmend, dass SK hynix die Massenproduktion seiner fortschrittlichen HBM4E-Chips vorgezogen hat, um im intensiven Wettbewerb mit Samsung die Führung zu behaupten. Zudem wurde ein Fonds im Volumen von bis zu 10 Milliarden US-Dollar für Investitionen in KI und Halbleiter ins Leben gerufen.",
+  "urteil": "neutral",
+  "fazit": "Trotz operativer Fortschritte bei HBM4E und eines 1-Jahres-Plus von 93,4 Prozent überwiegen kurzfristig der starke Abwärtstrend sowie politische Risiken durch US-Chip-Gesetze. Die Aktie liegt 60,4 Prozent unter ihrem Jahreshoch und weist eine hohe Volatilität von 84,3 Prozent auf. Vor einer positiveren Einschätzung bleibt die Stabilisierung des Kurses sowie der anstehende Quartalsbericht abzuwarten.",
+  "kursanalyse": "Die Aktie von SK hynix (000660.KS) notiert am 28.12.2026 bei 1.134.000,0 und liegt trotz +93,4 Prozent auf Sicht von zwölf Monaten im Abwärtstrend (-34,6 Prozent in 3 Monaten, -56,0 Prozent in 6 Monaten, RSI14 bei 43,1). Das aktuelle Handelsvolumen ist mit einem Faktor von 0,5 unterdurchschnittlich, Volumen-Ausreißer gab es in den letzten 90 Tagen keine. Im Sektorvergleich schnitt auf Jahressicht Micron (MU) mit +165,5 Prozent besser ab, während Nvidia (NVDA) mit -24,5 Prozent und CoreWeave (CRWV) mit -27,7 Prozent ebenfalls schwächelten (QQQ: +9,7 Prozent). Auffällige Volumen-Ausreißer zeigten MU am 05.11.2026 (Faktor 3,2 bei -17,5 Prozent) und NVDA im November mehrfach (u. a. am 20.11. Faktor 5,5 bei -14,0 Prozent sowie am 23.11. Faktor 6,6 bei +31,5 Prozent, ohne vorliegende Einzelmeldungen hierzu in den Daten); die Daten von SSNLF wirken mit -100,0 Prozent auf 1 Jahr fehlerhaft.",
+  "mustervergleich": "Der Vergleich ähnlicher 60-Tage-Kursmuster ergab lediglich 5 historische Treffer und ist wegen der geringen Fallzahl kein Beweis. Im Median fielen die Kurse nach 20 Handelstagen um 14,8 Prozent (nur 20 Prozent positiv) und nach 60 Tagen um 23,0 Prozent (40 Prozent positiv), was deutlich schlechter ist als die Grundrate (+1,0 Prozent bzw. +4,4 Prozent Median und 53 bzw. 56 Prozent positive Fälle). Allerdings wird der Median durch zwei extreme Ausreißer bei SSNLF (-98,4 Prozent) nach unten verzerrt, während frühere Muster von NVDA (+25,2 Prozent nach 60 Tagen) und SK hynix selbst (+8,8 Prozent nach 60 Tagen) teils positiv verliefen. Die gelieferten Post-IPO-Vergleichswerte von PLTR (+2.091,2 Prozent) und CRWV (+42,6 Prozent) beziehen sich auf etablierte US-Tech-Titel und sind auf das langjährig notierte Unternehmen SK hynix kaum übertragbar.",
+  "nachrichtenlage": "Aktuelle Schlagzeilen vom 28.12.2026 melden den vorzeitigen Start der Massenproduktion von HBM4E-Speicherchips (wobei Omdia frühe Auslieferungen eher als kommerzielle Muster einstuft) sowie den Plan für einen bis zu 10 Milliarden US-Dollar schweren Fonds für KI- und Halbleiterinvestitionen. Gleichzeitig berichten 24/7 Wall St. und Investing.com am selben Tag über Kursverluste bei SK hynix wegen einer politischen Kehrtwende von Donald Trump beim US-Chip-Gesetz. Dies bestätigt die bestehende Bewertung hinsichtlich HBM-Führerschaft und Fondsplanung, bringt jedoch akuten politischen Gegenwind ins Spiel.",
   "chancen": [
-   "Frühzeitiger Beginn der Massenproduktion von HBM4E-Chips zur Stärkung der Marktführerschaft",
-   "Geplanter 10-Milliarden-Dollar-Fonds fördert das gesamte KI- und Halbleiter-Ökosystem",
-   "Massives langfristiges Wachstum durch steigende Nachfrage nach KI-Speicherkomponenten"
+   "Technologischer Vorsprung durch Entwicklungsabschluss und Produktionsstart von HBM4E-Speichern für KI",
+   "Stärkung des eigenen KI- und Halbleiter-Ökosystems durch den geplanten 10-Milliarden-Dollar-Fonds",
+   "Langfristig starke Jahresperformance (+93,4 Prozent) gegenüber dem Gesamtmarkt (QQQ +9,7 Prozent) und Nvidia (-24,5 Prozent)",
+   "Kommende Branchenimpulse durch Quartalszahlen von TSMC, ARM und AVGO"
   ],
   "risiken": [
-   "Zyklische Schwankungen und hohe historische Volatilität im Halbleitermarkt",
-   "Intensivierter Wettbewerb mit Branchenkonkurrenten wie Samsung",
-   "Mögliche regulatorische Hürden bei internationalen Investitionen aus dem Fonds"
+   "Anhaltender mittelfristiger Abwärtstrend mit -56,0 Prozent Verlust in 6 Monaten und -60,4 Prozent Abstand zum Jahreshoch",
+   "Politische und regulatorische Unsicherheit durch geänderte US-Chip-Gesetzgebung (Trump's Chip-Bill Flip)",
+   "Hohe Volatilität von 84,3 Prozent und maximaler Jahresrückgang von -64,7 Prozent",
+   "Skepsis von Marktbeobachtern (Omdia), ob frühe HBM4E-Chips bereits volle Serienreife haben"
   ],
   "beobachten": [
-   "Veröffentlichung der Quartalszahlen am 2027-01-27",
-   "Fortschritte bei der Auslieferung und Marktdurchdringung von HBM4E",
-   "Details zur operativen Umsetzung des 10-Milliarden-US-Dollar-Fonds"
+   "Geschätzte Quartalszahlen von SK hynix am 27.01.2027 sowie zuvor von TSMC am 14.01.2027",
+   "Konkrete Auswirkungen der US-Chip-Politik auf asiatische Speicherhersteller",
+   "Mögliche Bodenbildung im Kursverlauf oberhalb des bisherigen Abwärtstrends"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "SK hynix",
   "score_bei_analyse": 79,
-  "analysiert_am": "2026-12-27T12:33:23+00:00",
-  "modell": "gemini-3.5-flash-lite",
+  "analysiert_am": "2026-12-28T12:34:25+00:00",
+  "modell": "gemini-4-hydrogen",
   "markt": {
    "eigener_ticker": "000660.KS",
    "kennzahlen": {
     "000660.KS": {
-     "kurs": 1178000.0,
-     "stand": "2026-12-24",
-     "rendite_1m": 3.7,
-     "rendite_3m": -35.5,
-     "rendite_6m": -58.8,
-     "rendite_1j": 104.7,
-     "rendite_ytd": 84.9,
-     "volatilitaet": 84.1,
+     "kurs": 1134000.0,
+     "stand": "2026-12-28",
+     "rendite_1m": 2.2,
+     "rendite_3m": -34.6,
+     "rendite_6m": -56.0,
+     "rendite_1j": 93.4,
+     "rendite_ytd": 78.0,
+     "volatilitaet": 84.3,
      "max_rueckgang_1j": -64.7,
-     "abstand_hoch_1j": -58.9,
+     "abstand_hoch_1j": -60.4,
      "trend": "Abwärtstrend",
-     "rsi14": 46.7,
+     "rsi14": 43.1,
      "erster_handelstag": "2002-12-27",
      "volumen_faktor": 0.5,
      "volumen_ausreisser_90t": []
@@ -225974,269 +225978,269 @@
    "verlauf": {
     "000660.KS": [
      [
-      "2025-12-26",
-      100.0,
-      586315.5
-     ],
-     [
       "2026-01-02",
-      113.0,
-      662663.75
+      100.0,
+      662663.6875
      ],
      [
       "2026-01-09",
-      124.2,
-      728244.875
+      109.9,
+      728244.9375
      ],
      [
       "2026-01-16",
-      126.2,
+      111.7,
       739990.8125
      ],
      [
       "2026-01-23",
-      128.0,
-      750757.9375
+      113.3,
+      750757.875
      ],
      [
       "2026-01-30",
-      151.8,
-      889750.875
+      134.3,
+      889750.8125
      ],
      [
       "2026-02-06",
-      140.1,
+      123.9,
       821233.1875
      ],
      [
       "2026-02-13",
-      146.9,
+      130.0,
       861364.9375
      ],
      [
       "2026-02-20",
-      158.4,
-      928903.75
+      140.2,
+      928903.8125
      ],
      [
       "2026-02-27",
-      177.5,
+      157.0,
       1040448.375
      ],
      [
       "2026-03-06",
-      154.5,
+      136.7,
       906102.125
      ],
      [
       "2026-03-13",
-      152.2,
-      892373.3125
+      134.7,
+      892373.25
      ],
      [
       "2026-03-20",
-      168.4,
+      149.0,
       987494.375
      ],
      [
       "2026-03-27",
-      156.0,
-      914927.8125
+      138.1,
+      914927.75
      ],
      [
       "2026-04-03",
-      146.5,
-      859031.875
+      129.6,
+      859031.9375
      ],
      [
       "2026-04-10",
-      171.8,
-      1007107.0
+      152.0,
+      1007106.9375
      ],
      [
       "2026-04-17",
-      188.7,
-      1106150.75
+      166.9,
+      1106150.625
      ],
      [
       "2026-04-24",
-      204.4,
+      180.8,
       1198329.875
      ],
      [
       "2026-05-01",
-      215.1,
+      190.3,
       1261090.125
      ],
      [
       "2026-05-08",
-      282.0,
+      249.5,
       1653342.125
      ],
      [
       "2026-05-15",
-      304.2,
+      269.2,
       1783765.875
      ],
      [
       "2026-05-22",
-      324.6,
-      1903402.75
+      287.2,
+      1903402.875
      ],
      [
       "2026-05-29",
-      390.3,
+      345.3,
       2288192.25
      ],
      [
       "2026-06-05",
-      346.3,
+      306.4,
       2030243.5
      ],
      [
       "2026-06-12",
-      359.7,
+      318.2,
       2108707.0
      ],
      [
       "2026-06-19",
-      462.4,
+      409.1,
       2710914.5
      ],
      [
       "2026-06-26",
-      447.1,
+      395.6,
       2621662.25
      ],
      [
       "2026-07-03",
-      405.7,
+      358.9,
       2378425.25
      ],
      [
       "2026-07-10",
-      364.7,
+      322.7,
       2138131.0
      ],
      [
       "2026-07-17",
-      308.1,
+      272.6,
       1806622.375
      ],
      [
       "2026-07-24",
-      294.2,
+      260.3,
       1725216.5
      ],
      [
       "2026-07-31",
-      287.4,
+      254.3,
       1685004.125
      ],
      [
       "2026-08-07",
-      237.9,
+      210.5,
       1394689.0
      ],
      [
       "2026-08-14",
-      275.2,
+      243.5,
       1613406.0
      ],
      [
       "2026-08-21",
-      289.4,
+      256.1,
       1696773.625
      ],
      [
       "2026-08-28",
-      276.6,
+      244.7,
       1621604.0
      ],
      [
       "2026-09-04",
-      275.6,
+      243.8,
       1615717.875
      ],
      [
       "2026-09-11",
-      303.2,
+      268.2,
       1777584.0
      ],
      [
       "2026-09-18",
-      310.7,
+      274.9,
       1821729.25
      ],
      [
       "2026-09-25",
-      311.5,
+      275.7,
       1826634.375
      ],
      [
       "2026-10-02",
-      308.0,
+      272.5,
       1806033.25
      ],
      [
       "2026-10-09",
-      281.3,
+      248.9,
       1649072.125
      ],
      [
       "2026-10-16",
-      212.8,
+      188.3,
       1247840.375
      ],
      [
       "2026-10-23",
-      213.7,
+      189.0,
       1252745.5
      ],
      [
       "2026-10-30",
-      237.3,
+      209.9,
       1391067.375
      ],
      [
       "2026-11-06",
-      189.4,
+      167.6,
       1110499.5
      ],
      [
       "2026-11-13",
-      203.5,
+      180.0,
       1192904.0
      ],
      [
       "2026-11-20",
-      186.2,
+      164.8,
       1091860.375
      ],
      [
       "2026-11-27",
-      189.3,
+      167.5,
       1110000.0
      ],
      [
       "2026-12-04",
-      213.7,
+      189.1,
       1253000.0
      ],
      [
       "2026-12-11",
-      198.7,
+      175.8,
       1165000.0
      ],
      [
       "2026-12-18",
-      208.9,
+      184.9,
       1225000.0
      ],
      [
       "2026-12-25",
-      200.9,
+      177.8,
       1178000.0
+     ],
+     [
+      "2027-01-01",
+      171.1,
+      1134000.0
      ]
     ],
     "MU": [
@@ -226278,7 +226282,7 @@
      [
       "2026-02-13",
       144.6,
-      411.3591
+      411.3592
      ],
      [
       "2026-02-20",
@@ -226298,7 +226302,7 @@
      [
       "2026-03-13",
       149.7,
-      425.8186
+      425.8185
      ],
      [
       "2026-03-20",
@@ -226510,7 +226514,7 @@
      [
       "2025-12-26",
       100.0,
-      776015.5625
+      776015.5
      ],
      [
       "2026-04-03",
@@ -226662,7 +226666,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4988
+      185.4987
      ],
      [
       "2026-01-23",
@@ -226732,7 +226736,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4634
+      207.4635
      ],
      [
       "2026-05-01",
@@ -226792,7 +226796,7 @@
      [
       "2026-07-17",
       106.6,
-      202.26
+      202.2601
      ],
      [
       "2026-07-24",
@@ -226812,7 +226816,7 @@
      [
       "2026-08-14",
       118.3,
-      224.5495
+      224.5494
      ],
      [
       "2026-08-21",
@@ -227739,115 +227743,115 @@
       "ticker": "NVDA",
       "von": "2018-11-05",
       "bis": "2019-02-01",
-      "aehnlichkeit": 0.88,
+      "aehnlichkeit": 0.83,
       "danach_20t": 8.4,
       "danach_60t": 25.2
      },
      {
       "ticker": "000660.KS",
-      "von": "2018-08-27",
-      "bis": "2018-11-23",
-      "aehnlichkeit": 0.82,
-      "danach_20t": -13.4,
-      "danach_60t": 11.6
+      "von": "2018-08-28",
+      "bis": "2018-11-26",
+      "aehnlichkeit": 0.8,
+      "danach_20t": -14.8,
+      "danach_60t": 8.8
      },
      {
       "ticker": "NVDA",
       "von": "2022-03-30",
       "bis": "2022-06-24",
-      "aehnlichkeit": 0.8,
+      "aehnlichkeit": 0.78,
       "danach_20t": -0.6,
       "danach_60t": -23.0
      },
      {
       "ticker": "SSNLF",
-      "von": "2022-12-16",
-      "bis": "2023-06-14",
-      "aehnlichkeit": 0.8,
+      "von": "2022-12-19",
+      "bis": "2023-06-15",
+      "aehnlichkeit": 0.77,
       "danach_20t": -98.4,
       "danach_60t": -98.4
      },
      {
       "ticker": "SSNLF",
-      "von": "2023-12-15",
-      "bis": "2024-06-12",
-      "aehnlichkeit": 0.8,
+      "von": "2023-12-18",
+      "bis": "2024-06-13",
+      "aehnlichkeit": 0.77,
       "danach_20t": -98.4,
       "danach_60t": -98.4
      }
     ],
-    "median_20t": -13.4,
+    "median_20t": -14.8,
     "anteil_positiv_20t": 20,
-    "grundrate_median_20t": 0.9,
-    "grundrate_positiv_20t": 52,
+    "grundrate_median_20t": 1.0,
+    "grundrate_positiv_20t": 53,
     "median_60t": -23.0,
     "anteil_positiv_60t": 40,
-    "grundrate_median_60t": 4.5,
+    "grundrate_median_60t": 4.4,
     "grundrate_positiv_60t": 56
    },
    "fehler": {},
-   "stand": "2026-12-27"
+   "stand": "2026-12-28"
   },
   "news": [
    {
-    "titel": "SK Hynix Starts Mass Output of HBM4E Early Amid Samsung Rivalry - Bloomberg.com",
-    "quelle": "Bloomberg.com",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnozbmtRTkRKZ1I4YXE2bTVtNlU4Yi1xal9mV2drSFpqYkhxSVdud1BDb3dFQnFhQjN3ejR6OUo2OTRnNmtKRjZQaEt2WE9rRnN3a2JDNmkzS0RQZVdSbW9BbGFFYk9qSThDSDJ4cjVMSVZLQmg1TTFUSDdtLWRfT1ZpZVpDTXkydlFvd2gxSTdMUDUyckhLS2wzVzdCazVzT0ZPa3lMcXh4aTRxSVR0TDJZU28?oc=5"
+    "titel": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027? - Nasdaq",
+    "quelle": "Nasdaq",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX3pVME9BMmVOYzBaYy1DN3Z1a1BUaXBQZUZ4RmtwaUtDSXg0NmtWZDJNVlpRWUFLSjNOeXpQekREN3hSMllYaV9nWUZaZGVYOGtIaGh6YWFaVWhIZ1drNHRkTXh3Yjl2R3dCRlpRSk9tWnlCYS12blhqeEZYUEpXcVRvdjlRN0RzQXRrcVVpb2NoaldiRTZjMGltVFF6VHJLOFRlNmY4ejhYcjE0MVZlNGU5Q0JyOU1XTmc?oc=5"
    },
    {
-    "titel": "SK Hynix (NasdaqGS:SKHY) Unveils $10 Billion AI And Semiconductor Fund - Yahoo Finance",
-    "quelle": "Yahoo Finance",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZHVudWd6VnkwV3kySktzUUQ2REwyYzBxakJvQnZwY2FvVUJfekxxVmdNZjFfamJBRzBfVUtpZmRHRGk4MzF3RHU5RzFoN1VLWHRwTndIQ0ZSRDFmYTJKLU1Vd2xFZ0tvZTlvTWFybEZBeUlGbmF1MVducjZBT1RIbEU1YnBzZVZPd1FlYUxlT0tKM19PdW9DdklB?oc=5"
+    "titel": "AMD vs. SK hynix: One Offers Explosive Growth Potential, the Other a Compelling Valuation. Which Stock Wins in 2027? - The Motley Fool",
+    "quelle": "The Motley Fool",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOc0RCWVlYVkdWZUx1aEhxWWtTdFhyVlY5RVZmclVwTzhYV2tBZXBZTWdUaFN4MzkyZmVMT0FsT1RVaU01UWpfTTVEMTlXMHpRdWxmQXlUS2xBUkRHNC0zenpXN3dxWVRIM04wRldSVmxKNkpQNllKY1pzNTZEYkVjWHZ4R200V3diRXVyX0VkYXVqbkxZVWt2TXdhNVlmTEJkMEJnaEo1Zjk5XzFJRktYQklWakdOcG85T2FIWGRjNXJHSUptQW5HTHRUbEZSQTZtaExhb1FQV2twYktHMnNVYjZ6Mlo1c0RqLTNOSmZraXAybmd0XzlJ?oc=5"
    },
    {
-    "titel": "SK hynix Begins Mass Production of HBM4E AI Memory - The Defiant",
-    "quelle": "The Defiant",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcnFadWhwZFdENkEyUHMzc2tMQkdxOG5xQ1I0ajVtNFRhUlBRbGZTdEoxMmNkMXVPOXNka2xxQ1RKVW80TEY5ZExTYWdxNjlReFZEblZIX3lNNnQycjBhd19WcHZYd1VGOHhtLUI1cTI3cEY4N29HVE1PbXdnNklMTGVORU8xQmprZm5DTA?oc=5"
+    "titel": "SK hynix’s next-gen, eight-layer HBM4E memory chip enters mass production - SiliconANGLE",
+    "quelle": "SiliconANGLE",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajhhNDVsRnlXdHhQdDItc0hqSnl0WWwtUlUyODRFOFAyTmptaTR1MkU4Qk5xVDk4M0ZUTnBOTjJWMVFGWFE5Rjc1bTNyRHplVXhMWmRKaDBtSjVrWVlMX01WazBQRWlVcEdwVFdwQkdSVHotUTZYRlM4RnhvQURfS3F6M1lmTVpTZzhmRVMyeUprSHkta2o1eWZ0ay1DVkVnUS1pUlhWQWEzSEtG?oc=5"
    },
    {
-    "titel": "SK hynix starts HBM4E mass production early in race with Samsung - The Korea Herald",
-    "quelle": "The Korea Herald",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nNTBjNVNTa296NkdCUU1uYWxITDltMVhkeG02NkZ4SHJkVlpzeG5hZFR5X1EwVzhFRjBIM3Jpa2RBM0RFc0FxMHhhQkdvVm1QV2NjaEhlRQ?oc=5"
+    "titel": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’ - SK hynix",
+    "quelle": "SK hynix",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9JVEFLWVhOS0xuMlUxU01Hc1NhVzZFZnNZMThmMmJwb2NtazBRQkJzVXRVVk53eVV5NnJKcmV1dFN0Z3NrQnR5clRIeGJuSmRiT3NHbVRja05FQTZZS1BoQ3d3?oc=5"
    },
    {
-    "titel": "SK Hynix begins mass production of next-generation HBM4E chips - Investing.com",
+    "titel": "SK Hynix and Samsung Stocks Slide in Asia’s First Trade on Trump’s Chip-Bill Flip - 24/7 Wall St.",
+    "quelle": "24/7 Wall St.",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTU9yS3VNNzMtamhERjBnUV9UbWhZdUFmUEFkWFJjZXFYR3ZvRHFaR2pYTGJnTkZyX2RiRzVnTFBMSHplQTJlUnBKa0xncm9OajdKZHpRaTFGR1Nock1SMXVnSFpfSmdtLWlkTWg3d2g3X0tsVXN2TUVWeWNzTXV0cXh4QkQtcXptT2FTZ21PcG5RWmhsQ3Btbk1nbnFXOXU5WGQzRkZpMHVPMUQ5UEpoeVFyTmd3dXBfU05VNE1kVWE?oc=5"
+   },
+   {
+    "titel": "Why is SK Hynix stock sliding today? - Investing.com",
     "quelle": "Investing.com",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRWluSGR6QUdHQXJDc2dSOVp3RFcxMUVtNERUYjBCSE9IdUhlUEN5RjNnaFZjemgyaGdIeUt2b21sd25RYk1UVE5lOFZ0ckJ1MS1DOUpaNkdZUUc2bTFKRGk0OUh6M0hkaDRTOVh2cnp6RC1Id0YzbVUwU3BhQzFCTGxsSkdjelFORWE1VG0wN2huZXpLX0JYVXpDeGhaWGVmVlNnckZxbjBtQUdSaEttcl9DY3lYeERWSGc?oc=5"
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdTRuY09BdDZnSGhaTjFwOUpBWkJtaGlRSVI4MUNDUVVhNV9ZdmNmcXRLV2JlN0ZfRXByNER4T053eHdjVGpCMWgzR2JVM0NnTFhPdEZFekFnaFZrTDJ0N0s0YnlhNVgtRHl6NGFqMXlwcU51OVA1Y2p1dGp6YlZxUGVTa0F1M3BaREpEWnVjd25XdmpZa0RqXzFBbThNdw?oc=5"
    },
    {
-    "titel": "SK Hynix Starts Mass Production of 7th-Gen HBM4E - 조선일보",
+    "titel": "SK Hynix Begins Mass Production Of Next-Gen HBM4E DRAM For AI Ahead Of Schedule - Nasdaq",
+    "quelle": "Nasdaq",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbW1oTmR5WVE2SGJ1RWtVVGF3SGFScDg1d0RfWnZGRmVmdnJWVVZwQVYzTGZRb2Q3ckpyNnBsUnhpZGFpMFFsLThqeDhpREFyOHJvZEZVc3o4Vm0wb2o4bVRuR0dZZEVDeEszak5UVVVpeHdhYlh3SGdtalBkTWRXc3htREtuNTlNQlRqM0JXMjlpQVdjc3dxUUFJd3BMUDRhMW5j?oc=5"
+   },
+   {
+    "titel": "SK Hynix Begins Mass Production of 7th-Gen HBM4E - 조선일보",
     "quelle": "조선일보",
-    "datum": "2026-12-27",
+    "datum": "2026-12-28",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa0RGMjdhLTVnYzZETzdZZE1aeVFERU1HWGFTeWY1RkV1bFE0cldTaXE2ZjJqUWJMRmdzRmpzck4xdUFqOEtrVUc2MjFXNXNYMEJMNGdPOHhiYzVWR2tMa3BlY1ktRWRZOXk1S29fR3pWUzZoZENYdkRfMUN0bXl5YlB3NTVweVEy?oc=5"
    },
    {
-    "titel": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Nikkei Asia",
-    "quelle": "Nikkei Asia",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5"
+    "titel": "Early SK Hynix HBM4E looks like ‘commercial samples’, Omdia says - The Next Web",
+    "quelle": "The Next Web",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XWEJkTlFCM0I1cGpLdG9PMGNCZ2hrTmY1c1lFR29LOUlNbnNwNUJZUjFmRDdBdWZGQnJ4djJiaW53LU9TajJQY1d6dm8wMWdZRmRSakVoTDBIeHJuLVU2NUZIZ25Va0tRZ2hpRUZPU3doQXE3?oc=5"
    },
    {
-    "titel": "SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges - Benzinga",
-    "quelle": "Benzinga",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM0J4ZU5uLXlMcGQtOF9mQmlsb2xwTE9aYnMzdm42ekVUU0RLV1hZaXhfNzNtbl8teDB3aWN6WmVIdmhVTmt6OUN4djZLN2Y2aFoxZklwdU8zZllwREFza0ZPQnRsTlVFMHVXMUlRSVJMaTFJOG8tb2tWQVdteGVfazJEcDhvMHNmRUsxdllRMnVvdUdrUnBjbnBCVWFsVGU1NllHdw?oc=5"
-   },
-   {
-    "titel": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Charlotte Observer",
-    "quelle": "Charlotte Observer",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4VGlEcDlvWkRNU3BBVm1KVDdvd0o3U0lkeWRCWGxWZGh3d2dNVEVXUTJXWjVVTEstMnREN0FlNm95cVlsN0JYbm1VMm9yNkN2a3poQ1pUbWN3c09uVWtGcDJxTER4V1BqdE9YODVMbkE2cGtOeGtSaw?oc=5"
-   },
-   {
-    "titel": "SK hynix begins mass production of HBM4E - The Korea Herald",
-    "quelle": "The Korea Herald",
-    "datum": "2026-12-27",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1CLXFrT2hkZmlJVXRIN2lqVjJKbmJXXzRqWmRsalFFVlJIdm9IY0tDSkpIblNjekVBc3B4MnZYLVdDQ0hZQmhYUFpXUktxWHdyb2ZYbTlSdw?oc=5"
+    "titel": "SK Hynix to set up $10bn tech investment fund - Electronics Weekly",
+    "quelle": "Electronics Weekly",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEpYQ3NBeDVIS2xjTHN2bEY3LXdaV3lMc2drb3ZraTN2NU5rdHV2QUVvak1la2oyYWI5Si1wcVlRQkJ3YU42enpETUR6MTBqYkN6aldIc3o2MEdVbzBlYlBWbk9nVXdsaGw1b053NFJOdTJvS3VrR2VPVkhvZ3BKTFdRbWtfcEgxRVV6cWVMZlVVRkNuTjNqVGkzcWZvN2tDLXVr?oc=5"
    }
   ]
  },
@@ -227855,32 +227859,31 @@
   "aktueller_stand": "Staatsbeteiligung/-auftrag",
   "boersenkuerzel": "",
   "urteil": "neutral",
-  "fazit": "Der israelische Großauftrag über 67,5 Millionen US-Dollar für den Aufbau einer nationalen Photonik-Chip-Linie unterstreicht die technologische Relevanz von SCD. Da es sich jedoch um ein nicht börsennotiertes Joint Venture handelt und geopolitische sowie strukturelle Risiken bestehen, bleibt das Urteil neutral.",
-  "kursanalyse": "SCD selbst ist nicht börsennotiert und verfügt über kein eigenes Kürzel. Die zur Einordnung herangezogenen börsennotierten Vergleichsfirmen aus dem Sektor (wie LITE, COHR, POET oder TSM) zeigen eine gemischte Kursentwicklung mit teils deutlichen Renditen auf Jahressicht (z. B. LITE mit 59,7 % und TSM mit 17,8 %), aber auch spürbarer Volatilität und jüngsten Abwärtstrends bei einzelnen Werten.",
-  "mustervergleich": "Es liegen keine ausreichenden historischen Kursmuster oder Daten zu einer direkten Börsenhistorie für SCD vor, weshalb kein Mustervergleich durchgeführt werden kann.",
-  "nachrichtenlage": "Aktuelle Meldungen bestätigen, dass Israel den Chiphersteller SCD (ein Gemeinschaftsunternehmen von Rafael und Elbit) ausgewählt hat, um eine nationale Produktionsstätte für Photonik-Chips im Wert von 67,5 Millionen US-Dollar aufzubauen. Photonik-Chips sind ein zentraler Baustein für ultraschnelle Datenübertragung.",
+  "fazit": "Der staatliche Auftrag Israels über 67,5 Millionen US-Dollar für eine Photonik-Chip-Produktionslinie belegt zwar die strategische Bedeutung von SCD, rechtfertigt aber mangels eigener Börsennotierung und fehlender Finanzkennzahlen kein positives Urteil. Als Gemeinschaftsunternehmen von Rafael und Elbit ist ein eigenständiger Börsengang laut bisheriger Einschätzung unwahrscheinlich, und die Aktie von SCD selbst ist nicht handelbar. Für eine fundierte Bewertung fehlen eigene Umsatz-, Gewinn- und Kursdaten.",
+  "kursanalyse": "Da SCD nicht börsennotiert ist (eigener Ticker nicht vorhanden), liegen keine eigenen Kursdaten vor. Die ausgewählten Vergleichsfirmen aus den Bereichen Photonik und Halbleiter zeigen am 24.12.2026 ein gemischtes bis schwaches mittelfristiges Bild: Lumentum (LITE) und Coherent (COHR) weisen auf 1-Jahres-Sicht deutliche Gewinne (+59,7 bzw. +34,5 Prozent) bei hoher Volatilität (über 115 Prozent) auf, verloren aber über 3 Monate (-31,9 bzw. -11,4 Prozent). POET (-45,0 Prozent auf 1 Jahr), NVDA (-24,5 Prozent) und TSM (+17,8 Prozent, zuletzt -22,6 Prozent in 3 Monaten) befinden sich im Abwärtstrend, während der QQQ +9,7 Prozent auf Jahressicht zulegte. Auffällige Volumen-Ausreißer zeigten sich im November bei LITE (02.11., Faktor 3,6, -18,6 Prozent), TSM (05.11. und 20.11., jeweils rund -10 Prozent) sowie NVDA, jeweils ohne zugehörige Meldungen im Datensatz.",
+  "mustervergleich": "Für SCD liegen weder ähnliche historische Kursmuster noch Post-IPO-Entwicklungen von Vergleichsfirmen vor, da beide Datenfelder leer sind. Eine statistische Einordnung gegenüber der Grundrate ist daher nicht möglich.",
+  "nachrichtenlage": "Die aktuellen Schlagzeilen vom 27. und 28.12.2026 (Israel Defense, J-Wire, CTech, MLQ.ai) bestätigen übereinstimmend, dass Israel das Joint Venture SCD (von Rafael und Elbit) für den Aufbau einer nationalen Photonik-Chip-Fertigungslinie über 67,5 Millionen US-Dollar ausgewählt hat. Andere Treffer in der Nachrichtenliste zum Kürzel SCD betreffen sachfremde Themen wie Medizin oder Prüfungen in Indien. An der Ausgangslage ändert sich dadurch nichts, das gemeldete Ereignis wird lediglich durch weitere Quellen untermauert.",
   "chancen": [
-   "Strategischer Großauftrag der Regierung im zukunftsträchtigen Bereich der Photonik-Chips",
-   "Technologische Expertise durch den Hintergrund der Mutterkonzerne Rafael und Elbit",
-   "Wachsende Bedeutung optischer Verbindungen für KI-Rechenzentren"
+   "Staatlicher Auftrag über 67,5 Millionen US-Dollar stärkt Technologieführerschaft bei Photonik-Chips",
+   "Strategische Unterstützung durch die Mutterkonzerne Rafael und Elbit sowie den Staat Israel",
+   "Wachsender Bedarf an schneller optischer Datenübertragung für KI-Rechenzentren"
   ],
   "risiken": [
-   "Keine direkte Börsennotierung, weshalb ein Investment für Publikumsanleger nicht direkt möglich ist",
-   "Hohe geopolitische Risiken in der Region",
-   "Starke Projektabhängigkeit von staatlichen Vergabeentscheidungen"
+   "Fehlende Börsennotierung und geringe Wahrscheinlichkeit eines eigenständigen Börsengangs als Rüstungs-Joint-Venture",
+   "Fehlende Transparenz zu Umsatz, Marge und Verschuldung von SCD",
+   "Geopolitische Risiken in der Region sowie Abwärtstrends bei wichtigen Branchen-Vergleichswerten wie POET, TSM und NVDA"
   ],
   "beobachten": [
-   "Umsetzung und zeitlicher Rahmen des 67,5-Millionen-Dollar-Projekts",
-   "Weitere staatliche Förderungen oder internationale Partnerschaften im Bereich Photonik",
-   "Entwicklung der Kennzahlen vergleichbarer Photonik- und Halbleiter-Zulieferer"
+   "Fortschritte und mögliche Folgeaufträge rund um den Aufbau der Photonik-Fertigungslinie in Israel",
+   "Berichterstattung und Kapitalmarktkommunikation der Muttergesellschaft Elbit Systems zu SCD"
   ],
   "faktencheck": "",
   "web_quellen": [],
   "websuche_fehler": "Websuche ausgeschaltet",
   "firma": "SCD",
   "score_bei_analyse": 74,
-  "analysiert_am": "2026-12-27T12:33:23+00:00",
-  "modell": "gemini-3.5-flash-lite",
+  "analysiert_am": "2026-12-28T12:34:25+00:00",
+  "modell": "gemini-4-hydrogen",
   "markt": {
    "eigener_ticker": null,
    "kennzahlen": {
@@ -228847,7 +228850,7 @@
      [
       "2025-12-26",
       100.0,
-      299.5446
+      299.5445
      ],
      [
       "2026-01-02",
@@ -228887,7 +228890,7 @@
      [
       "2026-02-20",
       122.4,
-      366.5079
+      366.5078
      ],
      [
       "2026-02-27",
@@ -228897,7 +228900,7 @@
      [
       "2026-03-06",
       111.9,
-      335.2022
+      335.2023
      ],
      [
       "2026-03-13",
@@ -228912,7 +228915,7 @@
      [
       "2026-03-27",
       108.2,
-      324.0952
+      324.0951
      ],
      [
       "2026-04-03",
@@ -228962,7 +228965,7 @@
      [
       "2026-06-05",
       137.5,
-      411.8094
+      411.8093
      ],
      [
       "2026-06-12",
@@ -229129,7 +229132,7 @@
      [
       "2026-01-16",
       97.7,
-      185.4988
+      185.4987
      ],
      [
       "2026-01-23",
@@ -229199,7 +229202,7 @@
      [
       "2026-04-24",
       109.3,
-      207.4634
+      207.4635
      ],
      [
       "2026-05-01",
@@ -229259,7 +229262,7 @@
      [
       "2026-07-17",
       106.6,
-      202.26
+      202.2601
      ],
      [
       "2026-07-24",
@@ -229279,7 +229282,7 @@
      [
       "2026-08-14",
       118.3,
-      224.5495
+      224.5494
      ],
      [
       "2026-08-21",
@@ -229648,14 +229651,50 @@
    "nach_boersengang": {},
    "muster": {},
    "fehler": {},
-   "stand": "2026-12-27"
+   "stand": "2026-12-28"
   },
   "news": [
+   {
+    "titel": "Postdoc Portrait: Kelly Pimenta Explores Population Modeling for Treatments - The Scientist",
+    "quelle": "The Scientist",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbXZmcVdFQXRlZmNZUGtIckJqTHc2YXF3OFctQm83TjE3YTdGeEhnVG5KSVdLN3k5MXNqX0UyM3JwY1laM2thTGl3THhubFhEaF9aWmJ6RFJ3Q29sV1ptX01CN2hhYVZ0MjJmejJ1ZS1hZW5KZE4tSXRPdGxXNTdXSG4zYWZubWhIOVFoOHdtNk5EU2l5VDdYYUlNeHVITjV5NERHWnNuV1ExQlhhUVlr?oc=5"
+   },
+   {
+    "titel": "Sana Opens Trial of Gene-Edited Pancreatic Islets - CRISPR Medicine News",
+    "quelle": "CRISPR Medicine News",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVhmdWJQOTZJM21najd4THRhOE8zaTlqMUNyWGdxXzVBV0RQcVdMVXpYVWlMSlA0NXZpSnlEaEh5eDdIdE1ENmRDVXV1ZzNhX2QweTNDb3B5NjU2Y05ZVHNFMGQydV9uT1pRaTZwRnMwd3ppbTF0bjU2RXVmTTNWZThUTHJQd01Yam5KZ0VJWQ?oc=5"
+   },
+   {
+    "titel": "New National Photonic Chips Infrastructure to Be Established - Israel Defense",
+    "quelle": "Israel Defense",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZMTJ1SVlwb0RRQmlGS0xuRW5FQ0lEM2F0UTBHeUd1RUNjTHBPbVMtOF9PVkE3VHNUc1lLeUhaY2ZrRjRUTF9CU3IzQVlkbDdpUHZmalpNTEI?oc=5"
+   },
+   {
+    "titel": "Israel moves to bring photonic chip manufacturing home - J-Wire",
+    "quelle": "J-Wire",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX050Q1p1X1NyamdqN0dnSFpOZ1JNcVFCTjhQNkhScVJUQUdVcEF3dTk0cVNtOFZVRkk2XzMycHZhWHN1a3pyNHJfUTJHdmNfTm5ZNUVFVHRIS2tMVlJ2TUNGbE50WUJtbTMxVmhMcThQX3FmZE9UUGU0TjIxZXpXMzJTS1Z2dHc?oc=5"
+   },
+   {
+    "titel": "ISRO URSC Technician-B, Driver & SCD Admit Card 2026 Out - Download Hall Ticket at isro.gov.in - FreeJobAlert.Com",
+    "quelle": "FreeJobAlert.Com",
+    "datum": "2026-12-28",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR0JWSW9LUUd1d2xfQVVNTWZCYTUxMlJWN0VTajdkdGx0ajJiRk9Tc0NVR25Ua3d2YkhzV0dycmdhR3RpbkprdDNTbW5hR3daMm9QSGlZUWcwakJHV1pVbTU1WHk5SlpSSWp1dGdURURScmdQbzBkRHhRV0llZzBDX28wbUxnWjNNYS1ub2FrV2JCamM5OFRBVHlkTnRsRl9T?oc=5"
+   },
    {
     "titel": "Israel is investing $67 million in a national photonic chip manufacturing facility - CTech",
     "quelle": "CTech",
     "datum": "2026-12-27",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Da3dyY0xaenlHUjZNMkVHNnVVLUNIMHJ1YlY0SkNYNlh2WTFWOUNObUJwbWpMeWpRZ2VZZmtHaDNvRElWOS1id1lvNGUzSzFlTU1La2h3TmR4ZUFPRFQ0S0FtdUcyX3lERXc?oc=5"
+   },
+   {
+    "titel": "Genetic Risk Score Explains Racial Gap in Prostate Cancer Incidence - Patient Care Online",
+    "quelle": "Patient Care Online",
+    "datum": "2026-12-27",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1h3TWRNR2M1ZWJFcVY5LUkzeElfNTRXSTk3M0ZnMUdtRjY3VHdvdVl2R1hrSGd5RkJxeEdZQzA5elZCRFVqOVQ2RkxxcXBCN3AxM2JnVU9IOEptaFRLaU9aOEdsQjFFaWt3RlRpLS1URGd0OVdQTk9hS2Z1eXhVd2tUVVFMNEgzckdMa1BuOUduR1BhWkhXaHNtMndKU1E3US1ORlViaGpCQQ?oc=5"
    },
    {
     "titel": "Israel picks Rafael-Elbit chipmaker SCD for a $67.5M photonic chip line - MLQ.ai",
@@ -229670,46 +229709,10 @@
     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNm0tZ1BfN251c245dUs5VTdsSHkzdkRzUFQ5c1ltUFIxbTVyLURXb0NwSVZLWTRpNGp1MmI5SThmcVZENklocUx5YnNyT3kwamdBeWRCVWZsVjg1UXJoQjE2cXlta2h6SmJ6NWpacXJOcVU5cWl1UUo5T0VESF9DdUdzdzY2TlYxR2oyV2pYYVB2Mm1SUDlaWmFOUFRhNjA2WHFkN1RSdU45RFV4d3dmTVg3T2VGQnFYZzZvWUdld2tzNWFRczNyWjZtbC1JUDcyclptV1hUMURqaDhiVnh0bkU0OTZLVDl1SkNMOQ?oc=5"
    },
    {
-    "titel": "Pre-match Leioa U16 vs Barakaldo U16, Liga Vasca Cadete Round 5 - BeSoccer Livescore",
-    "quelle": "BeSoccer Livescore",
-    "datum": "2026-12-26",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkdEWC1SeTRGYmx6TGk4cmlvUDIwejZqc2xScER5ZlVhM2ZVSnBGRFd6V0p5eWxNc3QwTmE0bV9lcG9mVHMwcC1MZExYc2FBOGx5VDBuRnFab3VXMkRMdUZIQ3NzaEhRVFdvUGtLRlVnLW91aTAzNVVWSnJoOGtyelZVOWdxRDhqQWdmaw?oc=5"
-   },
-   {
     "titel": "CRISPR gene editing delivers years of relief from severe sickle cell crises - Medical Xpress",
     "quelle": "Medical Xpress",
     "datum": "2026-12-25",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFhyWWxMSGctbGl2ZkpPZ1pwUTNFOXQwR0tUVmxldVNFVjE0LXBvQ09obVRQZDJldERxQ21TMXI1WXVlcHFHSFJxLV9MTE1CUDZ2N3JSQ2tpeE56WldtUGVWSTJjOUxzeFVXdEdzNzJaWkFpSHY2R0lqRFgxMl9lWQ?oc=5"
-   },
-   {
-    "titel": "Pre-match SCD Durango U19 vs Tolosa U19, Liga Nacional Round 8 - BeSoccer Livescore",
-    "quelle": "BeSoccer Livescore",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmY5Rno3eVd0ODlHMWZieEdza0p4TXpJajI1ZUtYSFdNSUlsLWFiVElKRXNnNWlmaXJLQ19pTWh6QjNlenFNcUtmcFliWV9sN2YzVmo4OGJaRzBVby1UcXc3M21yWVZOcVM1OVc2OXA4eDVUV29nLXVRRENnQV9UNjhUNWRtdw?oc=5"
-   },
-   {
-    "titel": "Schroder European Real Estate Investment Trust Plc Stock Price Today | SCD/ZAC Live Chart & News - Traders Union",
-    "quelle": "Traders Union",
-    "datum": "2026-12-25",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ibUptSVR0NnNJdTBZY2dBaUNfaW05b3R4c2d2WXhXRjFvbW5PYWpTRXZEcmhBczY3VUNDOVJFTVVmaEJTbWtMX2NtUE52MVJjWjl4dDY4b25fTzVEVmZz?oc=5"
-   },
-   {
-    "titel": "Oral Drug Reduces VOCs vs Placebo in Sickle Cell Disease - Medscape",
-    "quelle": "Medscape",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUzRRYWMtd1FkSWpRc0o1c21kTnVIbF9zRUVKX0pxTzBfSUNHSTlZd2Q0cnhzZkRYOTNCenRMeVpldEdVLVI2TFBhVzR6NkdTLUVSUkVIRkFVM2pyWEJyR05vcGx4bjY5U2NBVENpNGJwQm13Nm1BM2xsRERCTzdhblJka0hKdmVNUVNwT0w0dDJEOUUxMVVWTk8ySGU0M1RPdnJkVmdnUUVuSE0?oc=5"
-   },
-   {
-    "titel": "SCD Holds $14.22 Support, Eyes $14.86 Resistance - Stock Traders Daily",
-    "quelle": "Stock Traders Daily",
-    "datum": "2026-12-24",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPalZZR295b3FhamJvVV9YZ3dweEhaVkhNNHdVTXN5RHMyWnBZelkxWExydVkwY0xlV0ZPSll0WTRHdVcyVXlVRjdXdml5WGpMNno5VXo2Z2twSnNLOGx4R1NOOTZZRTV0X0RqR2stTFlQQjdRSkE0VUtwZVlzeHFITk9vdV9nWURBT1ZkelY0WVcyeVUxcGtPN0VYNWUtZ01PWS0xNzNSZ2hKMFIyaVBfTUxCWEtES25UcGItTHhCQmhvQWRScEE?oc=5"
-   },
-   {
-    "titel": "Healing with Humor at McCurdy's - SRQ Magazine",
-    "quelle": "SRQ Magazine",
-    "datum": "2026-12-23",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3c2Q2NVSFRmRGNUcnBqTTFraVl6cEphVGRuTzY0VGlkX3gtb0x6a1BMU0luOUFRZFZseE5ac2stZHlQUWdkN1g2QnJ2dXlTTGozdkE0LUFqdW1qa09wa0RqVXAzU2hKYnlfMDQ4YzhYZVo1Y0o2OXkxa2RSOUh5ejdVM0h6MWlkczZ2b3FCYw?oc=5"
    }
   ]
  },

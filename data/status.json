@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-28T11:29:43+00:00",
- "ende": "2026-12-28T11:30:59+00:00",
+ "letzter_lauf": "2026-12-28T12:29:41+00:00",
+ "ende": "2026-12-28T12:37:45+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 10,
- "uebersprungen": 4,
- "verarbeitet": 0,
- "offen": 10,
- "neue_bewertungen": 0,
+ "neue_meldungen": 24,
+ "uebersprungen": 10,
+ "verarbeitet": 24,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
-   "gemini-4-hydrogen": 2,
+   "gemini-4-hydrogen": 4,
    "gemini-3.5-flash-lite": 1
   },
   "limits": {
@@ -25,14 +25,15 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0
+  "bewertung_fehler": 0,
+  "analyse_pause": {}
  },
- "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 106,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.9,
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -84,13 +85,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 3,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 20,
+   "anzahl": 21,
    "fehler": ""
   },
   {
@@ -108,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 139,
+   "anzahl": 144,
    "fehler": ""
   },
   {
@@ -120,7 +121,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 34,
    "fehler": ""
   },
   {
@@ -132,7 +133,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 2,
+   "anzahl": 3,
    "fehler": ""
   },
   {
