@@ -28797,5 +28797,170 @@
   "veroeffentlicht": "2026-12-28T06:51:10+00:00",
   "bewertet_am": "2026-12-28T08:39:09+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c75c8865c8e8ac4a",
+  "firma": "enQase",
+  "firma_key": "enqase",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Unternehmen enQase hat eine Seed-Finanzierungsrunde in Höhe von 3 Mio. US-Dollar abgeschlossen, um quantensichere Verschlüsselungslösungen für Unternehmen zu skalieren.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Post-Quantum-Kryptografie gewinnt durch Fortschritte im Quantencomputing stark an Bedeutung für die Unternehmenssicherheit. Da es sich um eine frühe Seed-Runde handelt und wenig über Team oder Umsätze bekannt ist, bleibt die weitere Entwicklung noch abzuwarten.",
+  "risiken": "Frühes Entwicklungsstadium mit hohem Wettbewerbsdruck durch etablierte Cybersicherheitsanbieter und große Tech-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "PANW",
+   "IONQ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 3.0,
+  "quelle": "google_news",
+  "titel": "enQase raises $3M seed to scale quantum-safe encryption for enterprises - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWpOZU1oUl9Dd3gtaDMtM0hMNU1pby1UaWZwNS1tLVlzSUQ4QklXTlJMWFdEVnlRTEo2T0NGMzR3OHBZRHpmZTBfcWNxWWFKMTFfRk43YklEV3g1MFdCNFRrdUYxMy1Md010a0ZVSUhRbUYweVd5dV8xVkExb2NMSGM4YmZtdTdvdUZJaVZhTWF3Um9RSC1FcU9hOEE0RXZVX1pkVmZmWQ?oc=5",
+  "veroeffentlicht": "2026-12-28T10:09:48+00:00",
+  "bewertet_am": "2026-12-28T10:13:49+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b3b0b7e73afbc74e",
+  "firma": "Freebuff",
+  "firma_key": "freebuff",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Freebuff hat seine Gesamtfinanzierung auf 15 Mio. US-Dollar erhöht, um einen werbefinanzierten KI-Assistenten und Coding-Agenten weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 5,
+   "staat": 1
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "KI-Coding-Agenten sind ein stark wachsender Markt, allerdings ist das Segment extrem umkämpft. Ein werbefinanziertes Modell ist ein interessanter Differenzierungsansatz, dessen langfristige Tragfähigkeit sich erst noch beweisen muss.",
+  "risiken": "Starke Konkurrenz durch etablierte Anbieter wie GitHub Copilot, Cursor oder große KI-Labore sowie mögliche Akzeptanzprobleme bei werbefinanzierten Entwicklertools.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GTLB",
+   "TEAM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Freebuff Brings Total Funding to $15M for Ad-Supported AI Assistant and Coding Agent - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd09HcVd2QUNkQmN5OHlhdE82YnJlQVVxYjFTSklFYlhoSGlLcWI2MEdxT29CLUFvMGVrZEtpd3RIaWNPOVJ5QTlvY0U3em5DSGxBZGswOVhxRjJreGNoNWlFTnNvMVhVdXZqZFQzV3NaUmh6QmtMVmpPdVAwU2N2RlRScVdGM0dSVEU1MmRLVGVxWGNDYzB0NU1KajdhVVFYXzJOT0wyaWFsOXNYWl9VaGc3WVZ5ZV82aUIyTkhn?oc=5",
+  "veroeffentlicht": "2026-12-28T09:11:34+00:00",
+  "bewertet_am": "2026-12-28T10:13:49+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2bdb18cbf28b9171",
+  "firma": "CX2",
+  "firma_key": "cx2",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "CX2 hat einen potenziellen Auftrag der US-Armee im Wert von bis zu 100 Mio. US-Dollar für Systeme zur Drohnenabwehr erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Drohnenabwehr ist ein hochprioritärer Wachstumsmarkt im Verteidigungssektor. Der potenzielle 100-Mio.-Dollar-Auftrag der US-Armee unterstreicht die Relevanz der Technologie von CX2.",
+  "risiken": "Abhängigkeit von staatlichen Verteidigungsbudgets und dem tatsächlichen Abruf der potenziellen Auftragssumme.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "CX2 Secures Potential $100M Army Contract for Counter-Drone Capabilities - GovCon Wire",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0lZS2tuaDJ1TzBCdEpvSEJZdUVmNWI1WlRzbVBaMVMtQ2dpeDNJbzVrcEtiVEJMU094MHE3RDh5NUFXSTNzcHYzeHZLZnJ6eTBmREc5VFMyRllMeXdjaE1pYkU5SURJWXpfM3RVTEhINk8zV1Zmb3NrSE92b0Y4MXpZYndFSWxYVjNoVHJFT19HUQ?oc=5",
+  "veroeffentlicht": "2026-12-28T09:51:50+00:00",
+  "bewertet_am": "2026-12-28T10:13:49+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fb392c015de78e7d",
+  "firma": "DZYNE Technologies",
+  "firma_key": "dzyne",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "DZYNE Technologies, eine Tochtergesellschaft von Ondas, hat einen IDIQ-Vertrag der US-Armee zur Drohnenabwehr im Wert von bis zu 500 Mio. US-Dollar gewonnen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Rahmenvertrag über bis zu 500 Mio. US-Dollar ist ein bedeutender Meilenstein im stark wachsenden Markt für unbemannte Systeme und Drohnenabwehr. Über die Muttergesellschaft Ondas ist das Geschäft bereits am Kapitalmarkt zugänglich.",
+  "risiken": "IDIQ-Verträge garantieren keine vollständige Ausschöpfung des Maximalvolumens, zudem bestehen typische Risiken bei der Umsetzung von Großaufträgen im Verteidigungssektor.",
+  "boersenkuerzel": "ONDS",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [
+   "Ondas"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ondas' DZYNE Technologies Wins U.S. Army Counter-UAS IDIQ Contract Worth Up To $500 Million - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWh6T3FpVFdXcmE0LXZFSUc4M0t0RzBmZEdIRHl3SU9xbGs0VW5Xb3dCUXhPUXdEX0xSdTJvMkw4akRCdUJBUnhMWWh4NkpxRWdfSUcwbXRYeVMyS0xqVFNJcmZTQmk2NWhHU1hMRGluZHJUcWhGSlBlQW5aelVCMzFLVVpPOWp1UXU3UjVYaFFLaF9PUjhsZzNzakt6QXJDNUpmWm1MSHNBQW1j?oc=5",
+  "veroeffentlicht": "2026-12-28T01:00:07+00:00",
+  "bewertet_am": "2026-12-28T10:13:49+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
