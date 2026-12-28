@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-28T21:02:00+00:00",
- "ende": "2026-12-28T21:03:40+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 21,
- "uebersprungen": 8,
- "verarbeitet": 21,
- "offen": 0,
- "neue_bewertungen": 3,
+ "letzter_lauf": "2026-12-28T21:29:57+00:00",
+ "ende": "2026-12-28T21:31:27+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 6,
+ "uebersprungen": 19,
+ "verarbeitet": 0,
+ "offen": 6,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 109,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 182.9,
+  "aelteste_analyse_stunden": 183.4,
   "analysen_veraltet": [
    "giga energy",
    "lis"
@@ -60,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 19,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 63
  },
  "termine": {
@@ -77,8 +73,8 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 625,
-  "neu": 0
+  "eintraege": 626,
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
@@ -86,7 +82,7 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
@@ -116,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 185,
+   "anzahl": 184,
    "fehler": ""
   },
   {
@@ -128,7 +124,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 35,
    "fehler": ""
   },
   {
