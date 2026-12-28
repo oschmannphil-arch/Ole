@@ -28340,5 +28340,170 @@
   "veroeffentlicht": "2026-12-27T15:24:23+00:00",
   "bewertet_am": "2026-12-28T00:34:02+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "05bb6a0f7889bbfb",
+  "firma": "SiMa.ai",
+  "firma_key": "sima",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das KI-Halbleiter-Startup SiMa.ai hat eine Series-C-Finanzierungsrunde über 150 Mio. US-Dollar abgeschlossen, an der sich auch LG beteiligt hat.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 3
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "SiMa.ai entwickelt energieeffiziente KI-Chips für Edge-Anwendungen, ein stark wachsendes Segment. Die Beteiligung von LG in der 150-Mio.-Dollar-Runde unterstreicht das industrielle Interesse.",
+  "risiken": "Starker Wettbewerb durch etablierte Chip-Hersteller wie NVIDIA und Qualcomm sowie hohe Kapitalintensität in der Halbleiterentwicklung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "QCOM",
+   "ARM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "LG Backs SiMa.ai’s $150M Series C, Amount Undisclosed - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UaGYwbHRoUXMxbnNfamYta0hMbU16MmdvVkpmNVgyRi11dUVaSkhoWGxSTnNzMjk0TjFOV1hOUFp3cU1EZ29VYVRvRHZiUk1tR3c0WUZvdnNvelNyT1MtT0lwTHhOcmNoTFpDSWxsYVYxS3k2aEUycDlSZ0w?oc=5",
+  "veroeffentlicht": "2026-12-28T01:48:53+00:00",
+  "bewertet_am": "2026-12-28T02:39:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "470241b06b5a02ba",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Anthropic hat im Jahr 2026 einen historischen Rekord-Börsengang vollzogen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 6
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Als eines der führenden KI-Unternehmen mit den Claude-Modellen hat Anthropic laut Bericht 2026 einen Rekord-IPO hingelegt. Die Nachfrage nach Foundation Models und Enterprise-KI-Lösungen ist enorm.",
+  "risiken": "Sehr hohe Rechen- und Trainingskosten sowie intensiver Wettbewerb durch OpenAI, Google und Open-Source-Modelle.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Record IPOs from Anthropic and SpaceX, and a 466% debut: How 2026 made IPO history - Oninvest",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazVENDJOb2xTdzBoM2psQTl2RmRwY3BIN3Vkc2RBTXBDSXJKVm1vX2U1dWh3cGpmSWxMVHhKVy0xMW1ySFZIMkNaMzhNVndzMi1Nd211ak5UalVNVzVNZnRkeG5weVNGcU53d3JjX0YteGtnb2NxRzVMZzVQenhCU0dOUzNMN3JRQlNXUFJ4RnhET25ZZGxlR0F2NkIyTndka1VqTkwxNkVad0lzcF9wYg?oc=5",
+  "veroeffentlicht": "2026-12-27T16:01:00+00:00",
+  "bewertet_am": "2026-12-28T02:39:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2a6d1764e012988a",
+  "firma": "Cohere",
+  "firma_key": "cohere",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die staatliche Unterstützung bzw. Investition in das KI-Unternehmen Cohere sorgt bei einigen Kritikern für Diskussionen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Cohere positioniert sich als führender Anbieter von Unternehmens-KI-Modellen und profitiert von staatlicher Rückendeckung. Dies stärkt die Positionierung im regulierten und öffentlichen Sektor.",
+  "risiken": "Politische Kritik an der staatlichen Förderung könnte zu Verzögerungen oder Auflagen führen; zudem herrscht starker Wettbewerb im Enterprise-KI-Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Feds’ bet on AI company Cohere raises red flags among some critics - Global News",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9tZUtMVG1YakNlUnJaQWp0MHdJZEtHN3Z6WmRoZmNqbnkwdF9XcE1SMkhXSmZNeS0tMlBzbHZFY29nWks2MHYwbFIwZkZEcTlnaGRycFd3YlRHREdBRWdNU2VvRXlxSU42cnpidDJxTDVWQ0p6V1RCYzlB?oc=5",
+  "veroeffentlicht": "2026-12-27T14:27:00+00:00",
+  "bewertet_am": "2026-12-28T02:39:18+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "441edf199ca1a396",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Raumfahrt",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX verfolgt ambitionierte KI-Infrastrukturpläne mit dem Ziel, bis 2027 eine Rechenkapazität von 20 GW aufzubauen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 90,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX kombiniert seine führende Raumfahrt- und Satelliteninfrastruktur mit massiven KI-Rechenzentrumsplänen. Die angestrebten 20 GW Rechenkapazität verdeutlichen die enorme Skalierung.",
+  "risiken": "Extrem hoher Kapital- und Energiebedarf für 20 GW Kapazität sowie technische und regulatorische Hürden bei der Umsetzung bis 2027.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "NVDA"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SpaceX’s $1 Trillion AI Ambition: Can Elon Musk Build 20 GW of Computing Capacity in 2027? - https://ascendants.in/",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd3VXR2lEUFNhNzB1NVViNXRfQlRIaVE5WjhIWFFLd3l3eURCemQ2dVN3dEI0bFVJQlBaOGxMbFNvMURINHEzWTY5NzNYbU9vMUFVaUZwTndNUHlhcHlLNTZnZXZvdDJ5R2NrbGJfZm5fVHJmM2thM3hVNGJpamV0MnRwMHhSVjVRYl90WU5oaGJvSXdvUnloZWtSbzc?oc=5",
+  "veroeffentlicht": "2026-12-27T04:27:59+00:00",
+  "bewertet_am": "2026-12-28T02:39:18+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
