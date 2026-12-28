@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-28T22:29:39+00:00",
- "ende": "2026-12-28T22:36:21+00:00",
+ "letzter_lauf": "2026-12-28T23:29:44+00:00",
+ "ende": "2026-12-28T23:31:11+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 18,
- "uebersprungen": 16,
- "verarbeitet": 18,
- "offen": 0,
- "neue_bewertungen": 3,
+ "neue_meldungen": 10,
+ "uebersprungen": 6,
+ "verarbeitet": 0,
+ "offen": 10,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "10 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 109,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 184.4,
+  "aelteste_analyse_stunden": 185.4,
   "analysen_veraltet": [
    "giga energy",
    "lis"
@@ -50,7 +50,7 @@
   "nasdaq": {
    "ok": true,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
-   "anzahl": 4
+   "anzahl": 5
   }
  },
  "sec_ereignisse": {
@@ -62,7 +62,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 13,
   "kuerzel": 64
  },
  "termine": {
@@ -73,16 +73,16 @@
  "kalender": {
   "ok": true,
   "fehler": "",
-  "eintraege": 626,
-  "neu": 0
+  "eintraege": 628,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 52
+  "gemessen": 54
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
@@ -112,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 181,
+   "anzahl": 194,
    "fehler": ""
   },
   {
@@ -124,7 +124,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 36,
    "fehler": ""
   },
   {
