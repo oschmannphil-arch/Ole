@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-28T21:29:57+00:00",
- "ende": "2026-12-28T21:31:27+00:00",
+ "letzter_lauf": "2026-12-28T22:29:39+00:00",
+ "ende": "2026-12-28T22:36:21+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 6,
- "uebersprungen": 19,
- "verarbeitet": 0,
- "offen": 6,
- "neue_bewertungen": 0,
+ "neue_meldungen": 18,
+ "uebersprungen": 16,
+ "verarbeitet": 18,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
+   "gemini-4-hydrogen": 13,
    "gemini-3.5-flash-lite": 12
   },
   "limits": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "6 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 109,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 183.4,
+  "aelteste_analyse_stunden": 184.4,
   "analysen_veraltet": [
    "giga energy",
    "lis"
@@ -45,7 +45,7 @@
   "sec": {
    "ok": true,
    "fehler": "",
-   "anzahl": 7921
+   "anzahl": 7916
   },
   "nasdaq": {
    "ok": true,
@@ -56,14 +56,14 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 19,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
-  "kuerzel": 63
+  "abgerufen": 1,
+  "kuerzel": 64
  },
  "termine": {
   "ok": true,
@@ -74,7 +74,7 @@
   "ok": true,
   "fehler": "",
   "eintraege": 626,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -82,7 +82,7 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
@@ -94,7 +94,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 18,
+   "anzahl": 20,
    "fehler": ""
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 184,
+   "anzahl": 181,
    "fehler": ""
   },
   {

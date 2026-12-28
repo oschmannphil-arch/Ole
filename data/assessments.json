@@ -29465,5 +29465,137 @@
   "veroeffentlicht": "2026-12-28T18:45:00+00:00",
   "bewertet_am": "2026-12-28T21:03:13+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "92fd42376413a828",
+  "firma": "Edge Total Intelligence",
+  "firma_key": "edge total intelligence",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Edge Total Intelligence hat ein SEC-Formular F-1 für einen Börsengang in den USA eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der Einreichung des F-1-Formulars bei der SEC ist ein konkreter Schritt zum US-Börsengang getan. Das Unternehmen bewegt sich im Bereich Software und digitale Zwillinge, allerdings liegen aus der Meldung selbst keine detaillierten Finanzkennzahlen vor.",
+  "risiken": "Geringe Datenlage in der Meldung erschwert die Einschätzung der Profitabilität und Wettbewerbsfähigkeit. Der IPO-Markt für kleinere Softwarefirmen bleibt volatil.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [
+   "Edge Total Intelligence Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): Edge Total Intelligence Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2086584/000149315226058415/0001493152-26-058415-index.htm",
+  "veroeffentlicht": "2026-12-28T21:11:44+00:00",
+  "bewertet_am": "2026-12-28T22:35:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ea3ca17d2aac6feb",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "EigenQ Holdings hat seinen SPAC-Unternehmenszusammenschluss abgeschlossen und startet am 29. Dezember 2026 den Handel an der Nasdaq.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der SPAC-Merger ist bereits vollzogen und der Handelsstart an der Nasdaq für den 29. Dezember 2026 angesetzt, womit der Börsengang unmittelbar bevorsteht. Quantencomputing bietet langfristig erhebliches Marktpotenzial.",
+  "risiken": "SPAC-Börsengänge im Quantensektor unterliegen häufig starken Kursschwankungen und hohem Kapitalbedarf bis zur Kommerzialisierung.",
+  "boersenkuerzel": "SVAQ",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [
+   "EigenQ Holdings",
+   "EigenQ Holdings, Inc."
+  ],
+  "ipo_zeitraum": "noch 2026",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EigenQ Holdings, Inc. Completes Business Combination; Trading Starts Dec. 29 - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXRpazR5UEhxUWpmU05OLTRiUEtMMEljVVdaZTRucktBV2R1dmNJTmRjYlg0N2doVXljR2dDSnlXd0xvUEI0dWI0SlE1VDYyVG9HMUNjZklJU3NxLVg4Q0daLU13ZWxkUXJIWGhJelF4MThydHA3am9PZXMwdEwzdmFMTS1XcXJ0UFUxQnJmOGhFbjcxUGpISm9ZUVpsQ3g1VUR1ekJ2VkJBbUdybi1ON3FHM3o1dVljRVB5NnlrMGlzcmVmNDBkSkgzcEVEZTQ?oc=5",
+  "veroeffentlicht": "2026-12-28T21:05:00+00:00",
+  "bewertet_am": "2026-12-28T22:35:51+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 95,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "b0666a98cfa4699c",
+  "firma": "Deployable Energy",
+  "firma_key": "deployable energy",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Deployable Energy hat bei der US-Börsenaufsicht SEC ein Formular D über eine abgeschlossene Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 4
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Einreichung eines Formulars D belegt eine private Kapitalaufnahme im Energiesektor. Aufgrund der knappen SEC-Meldung ohne Angabe von Volumen oder Investoren bleibt die Bewertung vorsichtig.",
+  "risiken": "Unbekannte Finanzierungshöhe, fehlende Informationen zur genauen Technologie und frühe Unternehmensphase bergen erhebliche Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "FLNC"
+  ],
+  "aliase": [
+   "Deployable Energy Ltd"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Deployable Energy Ltd",
+  "url": "https://www.sec.gov/Archives/edgar/data/2170949/000217094926000001/0002170949-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-28T22:02:39+00:00",
+  "bewertet_am": "2026-12-28T22:35:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

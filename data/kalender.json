@@ -44,25 +44,25 @@
   "ARM": "2026-12-28T21:02:00+00:00",
   "UMC": "2026-12-28T21:02:00+00:00",
   "005930.KS": "2026-12-28T21:02:00+00:00",
-  "2449.TW": "2026-12-27T21:29:58+00:00",
+  "2449.TW": "2026-12-28T22:29:39+00:00",
   "AMZN": "2026-12-28T20:29:45+00:00",
   "GOOGL": "2026-12-28T20:29:45+00:00",
-  "MSFT": "2026-12-27T21:29:58+00:00",
-  "MU": "2026-12-27T21:29:58+00:00",
-  "QCOM": "2026-12-27T21:29:58+00:00",
-  "MBLY": "2026-12-27T21:29:58+00:00",
+  "MSFT": "2026-12-28T22:29:39+00:00",
+  "MU": "2026-12-28T22:29:39+00:00",
+  "QCOM": "2026-12-28T22:29:39+00:00",
+  "MBLY": "2026-12-28T22:29:39+00:00",
   "IONQ": "2026-12-28T20:29:45+00:00",
   "RGTI": "2026-12-28T21:02:00+00:00",
   "QBTS": "2026-12-28T21:02:00+00:00",
   "QUBT": "2026-12-28T21:02:00+00:00",
-  "000660.KS": "2026-12-27T21:29:58+00:00",
-  "2317.TW": "2026-12-27T21:29:58+00:00",
-  "3231.TW": "2026-12-27T21:29:58+00:00",
-  "FN": "2026-12-27T21:29:58+00:00",
-  "034020.KS": "2026-12-27T21:29:58+00:00",
-  "FLR": "2026-12-27T21:29:58+00:00",
-  "MP": "2026-12-27T21:29:58+00:00",
-  "DOW": "2026-12-27T21:29:58+00:00",
+  "000660.KS": "2026-12-28T22:29:39+00:00",
+  "2317.TW": "2026-12-28T22:29:39+00:00",
+  "3231.TW": "2026-12-28T22:29:39+00:00",
+  "FN": "2026-12-28T22:29:39+00:00",
+  "034020.KS": "2026-12-28T22:29:39+00:00",
+  "FLR": "2026-12-28T22:29:39+00:00",
+  "MP": "2026-12-28T22:29:39+00:00",
+  "DOW": "2026-12-28T22:29:39+00:00",
   "CNA.L": "2026-12-27T21:29:58+00:00",
   "GVAI": "2026-12-28T02:29:44+00:00",
   "FISN": "2026-12-28T08:29:38+00:00",
@@ -83,7 +83,7 @@
   "FI": "2026-12-21T02:29:33+00:00",
   "QNT": "2026-12-28T06:29:43+00:00",
   "QSPC": "2026-12-28T15:29:43+00:00",
-  "QXL": "2026-12-27T21:29:58+00:00",
+  "QXL": "2026-12-28T22:29:39+00:00",
   "FISV": "2026-12-28T02:29:44+00:00",
   "NTH": "2026-12-28T16:29:41+00:00",
   "TLWR": "2026-12-28T20:29:45+00:00",
@@ -92,7 +92,7 @@
   "STI": "2026-12-28T15:29:43+00:00",
   "AIIO": "2026-12-28T15:29:43+00:00",
   "SOAR": "2026-12-27T23:31:26+00:00",
-  "SVAQ": "2026-12-24T04:29:40+00:00",
+  "SVAQ": "2026-12-28T22:29:39+00:00",
   "GNRC": "2026-12-28T20:29:45+00:00",
   "STDN": "2026-12-28T16:29:41+00:00",
   "CBRS": "2026-12-28T02:29:44+00:00",
@@ -101,7 +101,7 @@
   "BWXT": "2026-12-28T06:29:43+00:00",
   "DFNS": "2026-12-28T14:29:40+00:00"
  },
- "aktualisiert": "2026-12-28T21:29:57+00:00",
+ "aktualisiert": "2026-12-28T22:29:39+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -2389,7 +2389,7 @@
     "umsatz_ist": 54229000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -2796,7 +2796,7 @@
     "umsatz_ist": 11267000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -3001,7 +3001,7 @@
     "umsatz_ist": 104615483000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-27T21:29:58Z",
    "aenderungen": [
     {
@@ -3476,7 +3476,7 @@
     "umsatz_ist": 92279000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -3896,7 +3896,7 @@
     "umsatz_ist": 492000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -4061,7 +4061,7 @@
     "umsatz_ist": 1474459000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -5092,7 +5092,7 @@
     "umsatz_ist": 10322000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -5132,6 +5132,14 @@
      "name": "IQM",
      "score": 30,
      "relevance_reason": "IQMX – Vergleichsfirma im Sektor Quantencomputing: IONQ (IONQ)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 30,
+     "relevance_reason": "SVAQ – Vergleichsfirma im Sektor Quantencomputing: IONQ (IONQ)",
      "berechnet": true
     },
     {
@@ -5305,7 +5313,7 @@
     "umsatz_ist": 147655000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -5670,7 +5678,7 @@
     "umsatz_ist": 3720000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -6346,6 +6354,14 @@
      "name": "IQM",
      "score": 30,
      "relevance_reason": "IQMX – Vergleichsfirma im Sektor Quantencomputing: QUBT (QUBT)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 30,
+     "relevance_reason": "SVAQ – Vergleichsfirma im Sektor Quantencomputing: QUBT (QUBT)",
      "berechnet": true
     },
     {
@@ -7757,7 +7773,7 @@
     "umsatz_ist": 12142259000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -8110,6 +8126,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 30,
+     "relevance_reason": "SVAQ – Vergleichsfirma im Sektor Quantencomputing: QBTS (QBTS)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISV",
      "firma_key": "fiserv",
      "name": "Fiserv",
@@ -8202,6 +8226,14 @@
      "name": "IQM",
      "score": 30,
      "relevance_reason": "IQMX – Vergleichsfirma im Sektor Quantencomputing: RGTI (RGTI)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 30,
+     "relevance_reason": "SVAQ – Vergleichsfirma im Sektor Quantencomputing: RGTI (RGTI)",
      "berechnet": true
     },
     {
@@ -8425,7 +8457,7 @@
     "umsatz_ist": 1149090429000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -9044,7 +9076,7 @@
     "umsatz_ist": 3015633915000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -9615,7 +9647,7 @@
     "umsatz_ist": 4449418000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -11164,7 +11196,7 @@
     "ticker": "000660.KS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-27T21:29:58Z",
    "aenderungen": [
     {
@@ -11213,7 +11245,7 @@
     "ticker": "DOW"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -11622,7 +11654,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12365,7 +12397,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12766,7 +12798,7 @@
     "ticker": "QCOM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -13201,7 +13233,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16449,7 +16481,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -18241,11 +18273,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "SVAQ",
      "firma_key": "eigenq",
      "name": "EigenQ",
      "score": 32,
-     "relevance_reason": "EigenQ – Branchenbegriff: Quantum (Sektor Quantencomputing)",
+     "relevance_reason": "SVAQ – Branchenbegriff: Quantum (Sektor Quantencomputing)",
      "berechnet": true
     },
     {
@@ -19998,7 +20030,7 @@
     "umsatz_ist": 63613000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -27037,19 +27069,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -27351,19 +27383,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -28330,7 +28362,7 @@
     "ticker": "MU"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-25T21:29:46Z",
    "aenderungen": [],
    "keys": [
@@ -29916,7 +29948,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29964,7 +29996,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -30012,7 +30044,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -30298,7 +30330,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30646,19 +30678,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -30742,7 +30774,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31571,19 +31603,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -32195,19 +32227,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -34163,19 +34195,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -34343,7 +34375,7 @@
     "umsatz_konsens": 96665390130.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -34404,7 +34436,7 @@
     "umsatz_konsens": 129961435120000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-27T21:29:58Z",
    "aenderungen": [
     {
@@ -34858,7 +34890,7 @@
     "umsatz_konsens": 10917175220.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -35065,7 +35097,7 @@
     "umsatz_konsens": 455280200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -35316,19 +35348,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -35604,19 +35636,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -36335,7 +36367,7 @@
     "umsatz_konsens": 1626742000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -36744,19 +36776,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -37203,7 +37235,7 @@
     "umsatz_konsens": 10832793650.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -37350,6 +37382,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -37459,14 +37499,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -37824,19 +37856,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -38662,19 +38694,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -39688,19 +39720,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -39763,7 +39795,7 @@
     "ticker": "MSFT"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -40058,7 +40090,7 @@
     "umsatz_konsens": 4182649460.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -40720,7 +40752,7 @@
     "umsatz_konsens": 120267440.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -41226,19 +41258,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -41514,19 +41546,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -42168,19 +42200,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -42485,7 +42517,7 @@
     "umsatz_konsens": 13271046340.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -42736,19 +42768,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -43077,19 +43109,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -43494,7 +43526,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43591,7 +43623,7 @@
     "umsatz_konsens": 3558987864670.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -44092,19 +44124,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -44370,6 +44402,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -44479,14 +44519,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -45237,7 +45269,7 @@
     "umsatz_konsens": 68548971780.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T21:29:58Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -45457,7 +45489,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45490,6 +45522,14 @@
      "score": 100,
      "relevance_reason": "EigenQ – eigener Termin (Börsengang, Quelle: Meldungen)",
      "zusatz": "EigenQ – direkt genannt: EigenQ"
+    },
+    {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 65,
+     "relevance_reason": "SVAQ – direkt genannt: EigenQ",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -45561,7 +45601,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -45812,19 +45852,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -46100,19 +46140,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -46441,19 +46481,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -46726,19 +46766,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -47058,19 +47098,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -47431,19 +47471,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -48221,19 +48261,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -48402,6 +48442,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -48511,14 +48559,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -48791,19 +48831,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -49079,19 +49119,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -49420,19 +49460,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -49705,19 +49745,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -50081,19 +50121,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -50467,7 +50507,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50718,19 +50758,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -51116,19 +51156,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -51404,19 +51444,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -51554,7 +51594,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51989,19 +52029,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -52274,19 +52314,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -52562,19 +52602,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -52743,6 +52783,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -52852,14 +52900,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -53132,19 +53172,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -53409,7 +53449,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54358,19 +54398,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -54646,19 +54686,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -54978,19 +55018,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -55316,19 +55356,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -55601,19 +55641,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -55933,19 +55973,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -56575,6 +56615,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -56684,14 +56732,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -57008,19 +57048,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -57293,19 +57333,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -57581,19 +57621,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -57922,19 +57962,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -58207,19 +58247,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -58643,19 +58683,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -59128,19 +59168,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -59526,19 +59566,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -59814,19 +59854,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -60155,19 +60195,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -60440,19 +60480,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -60668,6 +60708,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -60777,14 +60825,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -61249,19 +61289,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -61537,19 +61577,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -62176,19 +62216,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -62464,19 +62504,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -62805,19 +62845,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -63134,19 +63174,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -63419,19 +63459,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -63707,19 +63747,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -64398,19 +64438,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -64579,6 +64619,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -64688,14 +64736,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -64968,19 +65008,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -65256,19 +65296,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -65641,19 +65681,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -65926,19 +65966,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -66258,19 +66298,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -66891,19 +66931,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -67176,19 +67216,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -67618,19 +67658,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -67906,19 +67946,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -68291,19 +68331,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -68576,19 +68616,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -68864,19 +68904,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 32,
      "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 32,
-     "relevance_reason": "JBL – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -69149,19 +69189,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -69579,6 +69619,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
@@ -69688,14 +69736,6 @@
      "name": "Vistra",
      "score": 40,
      "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 40,
-     "relevance_reason": "NTH – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -70169,19 +70209,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -70457,19 +70497,19 @@
      "berechnet": true
     },
     {
+     "ticker": "SVAQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "SVAQ – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "FISN",
      "firma_key": "deep fission",
      "name": "Deep Fission",
      "score": 40,
      "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "JBL",
-     "firma_key": "jabil",
-     "name": "Jabil",
-     "score": 40,
-     "relevance_reason": "JBL – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -70541,7 +70581,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70589,7 +70629,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -70637,7 +70677,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -70685,7 +70725,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -70733,7 +70773,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -70781,7 +70821,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70829,7 +70869,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -70877,7 +70917,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -70925,7 +70965,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -70973,7 +71013,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -71021,7 +71061,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -71077,7 +71117,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -71124,7 +71164,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71172,7 +71212,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71220,7 +71260,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -71268,7 +71308,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -71316,7 +71356,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -71372,7 +71412,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71420,7 +71460,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T21:29:57Z",
+   "retrieved_at": "2026-12-28T22:29:39Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -72283,14 +72323,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 25,
-   "abgerufen_am": "2026-12-28T21:29:57+00:00"
+   "abgerufen_am": "2026-12-28T22:29:39+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-28T21:29:57+00:00"
+   "anzahl": 30,
+   "abgerufen_am": "2026-12-28T22:29:39+00:00"
   },
   "house": {
    "ok": true,
@@ -72395,7 +72435,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-28T21:29:57+00:00"
+   "abgerufen_am": "2026-12-28T22:29:39+00:00"
   },
   "bea": {
    "ok": true,
