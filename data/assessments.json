@@ -28505,5 +28505,85 @@
   "veroeffentlicht": "2026-12-27T04:27:59+00:00",
   "bewertet_am": "2026-12-28T02:39:18+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f445b3e7f570c979",
+  "firma": "Pickle",
+  "firma_key": "pickle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Agenten-Unternehmen Pickle hat eine Serie-A-Finanzierungsrunde über 73 Millionen US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 0
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde ist erfolgreich abgeschlossen worden. Pickle ist zudem laut Berichten Koreas meistgenutzte KI-Agenten-App.",
+  "risiken": "Starker Wettbewerb im Bereich der KI-Agenten und hohe Abhängigkeit von lokalen Märkten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "CRM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 73.0,
+  "quelle": "google_news",
+  "titel": "Funding Weekly | AI agent company Pickle closes $73M Series A; on-chain perpetuals platform VPERP secures $15M - PANews",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03T05uR0RlR0JKUTg1SlRvV3c4NHdTbUU4ckM4WEd0czV5Vy1aeExublZZWWREdC1aWkNMR2d2bE5nWE9nRzROajE2T0diSGU0amp1WkhCN196V0lFTXgwczF6VDhWcG9Fekc4Sjk3ckJ6N25MVmtISk93bXJJUG8?oc=5",
+  "veroeffentlicht": "2026-12-28T03:02:00+00:00",
+  "bewertet_am": "2026-12-28T04:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "51b0cffd32698e1b",
+  "firma": "TerraPower",
+  "firma_key": "natrium",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das US-amerikanische Atomenergieunternehmen TerraPower hat eine vorläufige Vereinbarung mit dem südkoreanischen Unternehmen SK Innovation über globale SMR-Projekte (Small Modular Reactors) unterzeichnet.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 81,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "TerraPower profitiert massiv vom steigenden Energiebedarf für Rechenzentren und KI sowie von starker politischer Unterstützung für Kernkraft.",
+  "risiken": "Lange Entwicklungszeiten, hohe regulatorische Hürden und komplexe internationale Partnerschaften.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "U.S. TerraPower, South Korea’s SK Innovation Sign Preliminary Deal on Global SMR Projects - EnergyNow.com",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVctTFdnUnhGVDdnVi1FMElGTVJVNWViOEVhNU13cHZqclhaM1Vzd1NneUJ3allGY0t3VG1Db1dCR09nVmJzTHFNN1g4VlFxdnhCMEx0M0RWOVJOVnJmX2lvVUo0cUNidVRVeVFSLTZSb010Q1czcWN4SXVKVnRNZ2tnN01QVlk0VWIzSGl2b1hnZlF1SjV3c0JrLWZkZlM4VHJiVjdlZmRIam80dFlYZ2Y2Z1dLMS1M?oc=5",
+  "veroeffentlicht": "2026-12-27T18:51:45+00:00",
+  "bewertet_am": "2026-12-28T04:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
