@@ -27628,7 +27628,7 @@
   "item_id": "274064c8e8e29304",
   "firma": "Cerebras Systems",
   "firma_key": "cerebras systems",
-  "ereignis": "IPO-Antrag",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "KI",
    "Halbleiter"
@@ -27644,7 +27644,7 @@
    "staat": 4
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 80,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "mittel",
   "begruendung": "Cerebras entwickelt massive KI-Prozessoren (Wafer-Scale Engine) und stand im Fokus von Börsenplänen, sieht sich nun aber rechtlichen Hürden aus der IPO-Phase gegenüber.",
   "risiken": "Rechtsstreitigkeiten und Klagen im Umfeld des Börsengangs können das Vertrauen der Investoren belasten und die finanzielle Flexibilität einschränken.",
@@ -27665,7 +27665,10 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
   "veroeffentlicht": "2026-12-27T01:05:00+00:00",
   "bewertet_am": "2026-12-27T02:30:54+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste"
  },
  {
   "item_id": "a16c47b4abf1335c",
@@ -28584,6 +28587,176 @@
   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVctTFdnUnhGVDdnVi1FMElGTVJVNWViOEVhNU13cHZqclhaM1Vzd1NneUJ3allGY0t3VG1Db1dCR09nVmJzTHFNN1g4VlFxdnhCMEx0M0RWOVJOVnJmX2lvVUo0cUNidVRVeVFSLTZSb010Q1czcWN4SXVKVnRNZ2tnN01QVlk0VWIzSGl2b1hnZlF1SjV3c0JrLWZkZlM4VHJiVjdlZmRIam80dFlYZ2Y2Z1dLMS1M?oc=5",
   "veroeffentlicht": "2026-12-27T18:51:45+00:00",
   "bewertet_am": "2026-12-28T04:30:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "934981bda79e9c7a",
+  "firma": "BWX Technologies",
+  "firma_key": "bwx",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "BWX Technologies wird als smarte Nuklearaktie für 2027 hervorgehoben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "BWX Technologies ist ein etablierter Player im Bereich Nukleartechnologie und profitiert stark von der steigenden Nachfrage nach sauberer Energie für Rechenzentren.",
+  "risiken": "Regulatorische Hürden und politische Veränderungen bei der Atomenergie.",
+  "boersenkuerzel": "BWXT",
+  "vergleichsfirmen": [
+   "CCJ",
+   "NXE",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Forget NuScale: BWX Technologies Is the Smarter Nuclear Stock to Buy for 2027 - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcUlPRFVsTG9ILWxlNkotMWdPNVgtdGgtaXN3U0JUVjFzbERwM2dGS2o5Q3FlSEJqVEZudkNFODRjTVdRakVzRjFOc2lEc29fRE9jRzFJWWphWFlWRExfVVhIQjFTLXVzWGw0OVpNSG9sdDBLSTBHUElCUURZbXlESTU5THpzSUkya3pfNlZ6ckRERmhmR01DMjRIRDI?oc=5",
+  "veroeffentlicht": "2026-12-27T22:50:02+00:00",
+  "bewertet_am": "2026-12-28T06:31:11+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c44d35f40da4f211",
+  "firma": "X-energy",
+  "firma_key": "x energy",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Berichte und Finanzdaten zu X-Energy im Kontext von Nuklear- und Reaktorlösungen für moderne Energiebedarfe.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 81,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "X-Energy entwickelt fortschrittliche kleine modulare Reaktoren (SMRs), die für die künftige Stromversorgung von KI-Rechenzentren hochrelevant sind.",
+  "risiken": "Hohe Entwicklungskosten und lange Genehmigungsverfahren.",
+  "boersenkuerzel": "XE",
+  "vergleichsfirmen": [
+   "OKLO",
+   "BWXT",
+   "SMR"
+  ],
+  "aliase": [
+   "X-Energy Reactor Company"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "X-Energy (XE): Financials, Ownership & News - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdTl3TGNFLWRqTmlGNUIwNkJ1RUdBMkt3cF9mTUZVWnl4cVVLMlFVMWFPV21fQUVrMDM4WVZjSW1nbDlZV05yZDc5UjBjcnIyc2tVbjdn?oc=5",
+  "veroeffentlicht": "2026-12-28T02:59:33+00:00",
+  "bewertet_am": "2026-12-28T06:31:11+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 50,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "46cdcea08a4d57e2",
+  "firma": "Perplexity",
+  "firma_key": "perplexity",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "NVIDIA verhandelt über den Einstieg in eine neue Finanzierungsrunde von Perplexity mit einer avisierten Bewertung von über 30 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 2
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "hoch",
+  "begruendung": "Perplexity wächst rasant als KI-basierte Suchmaschine und zieht prominente Investoren wie NVIDIA an.",
+  "risiken": "Intensiver Wettbewerb durch etablierte Tech-Giganten im Suchmaschinenmarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT"
+  ],
+  "aliase": [
+   "Perplexity AI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 30.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia in Talks to Join Perplexity's New Funding Round, Valuation Seen Topping $30 Billion - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WVGZ2NmgzYVJ4Sk1uM1I2QnNsQVdzYUh5WWllR1laUm5fcUdYZEQ0YlRfaDI4MlZfbVZ4am5meFhZTWJPS1V4MUlsZjZLV1RUWXY4cS1LNTV0NFljZDM5SzR5Q3VvMVFSLThHa2lFcWFoaFB0Y0E?oc=5",
+  "veroeffentlicht": "2026-12-26T20:36:25+00:00",
+  "bewertet_am": "2026-12-28T06:31:11+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "8d730f7c7017a138",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Halbleiter",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Fest beobachtete Firma: Singapur erhebt formelle Anklage gegen Megaspeed im Zusammenhang mit illegalen Transfers von NVIDIA-Chips.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 9
+  },
+  "score": 98,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der dominierende Anbieter von KI-Hardware und GPUs weltweit.",
+  "risiken": "Geopolitische Spannungen, Exportrestriktionen und Lieferkettenrisiken.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "AVGO"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips - NBC News",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaDYxUmgwUWJrVER0SVhjamFDWVhYNkt0ZklsMWlJZklmSmJJa2lHUXVWYWVtTHZFWkI1a3BsYmk0YTBZc0oxZjhPbWhxb2JtRUlBOS03ZnV0Y2EwZEh5T3kzOUUwZ3p0cF9Wb3NMZGJVTTZld0FvekxPSDhfYnJPMnVpSEpyanltYU81R1JzdEpCT3pKQ0RNT2Q4LWRxQ0JmLWpLNUNQNFhrNHczU245THNvQ2dqUQ?oc=5",
+  "veroeffentlicht": "2026-12-28",
+  "bewertet_am": "2026-12-28T06:31:11+00:00",
   "modell": "gemini-3.5-flash-lite"
  }
 ]

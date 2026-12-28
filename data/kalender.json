@@ -81,7 +81,7 @@
   "ONDS": "2026-12-27T20:29:42+00:00",
   "LMT": "2026-12-27T07:29:56+00:00",
   "FI": "2026-12-21T02:29:33+00:00",
-  "QNT": "2026-12-27T05:29:45+00:00",
+  "QNT": "2026-12-28T06:29:43+00:00",
   "QSPC": "2026-12-27T14:29:43+00:00",
   "QXL": "2026-12-27T21:29:58+00:00",
   "FISV": "2026-12-28T02:29:44+00:00",
@@ -97,9 +97,10 @@
   "STDN": "2026-12-27T15:34:51+00:00",
   "CBRS": "2026-12-28T02:29:44+00:00",
   "GFUZ": "2026-12-27T14:29:43+00:00",
-  "IQMX": "2026-12-27T18:29:45+00:00"
+  "IQMX": "2026-12-27T18:29:45+00:00",
+  "BWXT": "2026-12-28T06:29:43+00:00"
  },
- "aktualisiert": "2026-12-28T05:29:43+00:00",
+ "aktualisiert": "2026-12-28T06:29:43+00:00",
  "events": [
   {
    "id": "bdadbec62ea1",
@@ -3973,6 +3974,61 @@
    ]
   },
   {
+   "id": "17c6d7a3c398",
+   "dedupe_key": "yahoo||2026-11-02|quartalszahlen bwx technologies bwxt",
+   "key": "earnings|BWXT|2026-11-02",
+   "serie": "earnings|BWXT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen BWX Technologies (BWXT)",
+   "description": "",
+   "start": "2026-11-02",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 100,
+     "relevance_reason": "BWXT – eigene Quartalszahlen · direkt genannt: BWX Technologies",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/BWXT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/BWXT"
+    }
+   ],
+   "outcome": "EPS 1,26 $ (Konsens 1,20 $, Überraschung +5,17 %) · Umsatz 0,95 Mrd. $",
+   "notes": "",
+   "extra": {
+    "ticker": "BWXT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 1.2,
+    "eps_ist": 1.26,
+    "ueberraschung": 5.17,
+    "umsatz_ist": 952972000.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-28T06:29:43Z",
+   "last_changed": "2026-12-28T06:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|BWXT|2026-11-02"
+   ]
+  },
+  {
    "id": "3db3aa77992f",
    "dedupe_key": "yahoo||2026-11-02|quartalszahlen fn",
    "key": "earnings|FN|2026-11-02",
@@ -5467,6 +5523,14 @@
      "berechnet": true
     },
     {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 30,
+     "relevance_reason": "BWXT – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -5582,7 +5646,7 @@
     "umsatz_ist": 9050000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T05:29:45Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-21T02:29:33Z",
    "aenderungen": [],
    "keys": [
@@ -5813,6 +5877,14 @@
      "name": "General Fusion",
      "score": 30,
      "relevance_reason": "GFUZ – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 30,
+     "relevance_reason": "BWXT – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
      "berechnet": true
     },
     {
@@ -6131,6 +6203,14 @@
      "name": "General Fusion",
      "score": 30,
      "relevance_reason": "GFUZ – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 30,
+     "relevance_reason": "BWXT – Vergleichsfirma im Sektor Energie: CEG (CEG)",
      "berechnet": true
     },
     {
@@ -6670,6 +6750,14 @@
      "name": "General Fusion",
      "score": 30,
      "relevance_reason": "GFUZ – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 30,
+     "relevance_reason": "BWXT – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -10517,6 +10605,56 @@
    ]
   },
   {
+   "id": "77bb67ed36f5",
+   "dedupe_key": "yahoo||2026-11-19|ex dividende bwx technologies bwxt",
+   "key": "exdiv|BWXT|2026-11-19",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "corporate",
+   "subtype": "ex_dividend",
+   "title": "Ex-Dividende BWX Technologies (BWXT)",
+   "description": "",
+   "start": "2026-11-19",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "done",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 90,
+     "relevance_reason": "BWXT – eigener Termin · direkt genannt: BWX Technologies",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/BWXT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/BWXT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "BWXT"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-28T06:29:43Z",
+   "last_changed": "2026-12-28T06:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "exdiv|BWXT|2026-11-19"
+   ]
+  },
+  {
    "id": "e6a0256bc4c2",
    "dedupe_key": "yahoo||2026-11-19|quartalszahlen gorilla technology grrr",
    "key": "earnings|GRRR|2026-11-19",
@@ -11230,6 +11368,14 @@
      "berechnet": true
     },
     {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 30,
+     "relevance_reason": "BWXT – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
      "ticker": "FRVO",
      "firma_key": "fervo energy",
      "name": "Fervo Energy",
@@ -11452,7 +11598,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12195,7 +12341,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13031,7 +13177,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16287,7 +16433,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29739,7 +29885,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -29787,7 +29933,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -29835,7 +29981,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -30121,7 +30267,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30565,7 +30711,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39905,6 +40051,59 @@
    ]
   },
   {
+   "id": "79c5188dda91",
+   "dedupe_key": "yahoo||2027-02-22|quartalszahlen bwx technologies bwxt",
+   "key": "earnings|BWXT|2027-02-22",
+   "serie": "earnings|BWXT",
+   "fenster_tage": 30,
+   "category": "earnings",
+   "subtype": "earnings",
+   "title": "Quartalszahlen BWX Technologies (BWXT)",
+   "description": "Konsens: EPS 1,30 $, Umsatz 1,08 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "start": "2027-02-22",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "BWXT",
+     "firma_key": "bwx",
+     "name": "BWX Technologies",
+     "score": 80,
+     "relevance_reason": "BWXT – eigene Quartalszahlen · direkt genannt: BWX Technologies",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "yahoo",
+   "source_url": "https://finance.yahoo.com/quote/BWXT",
+   "sources": [
+    {
+     "source": "yahoo",
+     "url": "https://finance.yahoo.com/quote/BWXT"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "ticker": "BWXT",
+    "zeitpunkt": "AMC",
+    "eps_konsens": 1.30447,
+    "umsatz_konsens": 1079189040.0
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-28T06:29:43Z",
+   "last_changed": "2026-12-28T06:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "earnings|BWXT|2027-02-22"
+   ]
+  },
+  {
    "id": "72ed14ef81e8",
    "dedupe_key": "yahoo||2027-02-22|quartalszahlen quantum space qspc",
    "key": "earnings|QSPC|2027-02-22",
@@ -43288,7 +43487,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44917,7 +45116,7 @@
     "umsatz_konsens": 10576900.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-27T05:29:45Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-21T02:29:33Z",
    "aenderungen": [],
    "keys": [
@@ -45251,7 +45450,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45355,7 +45554,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -50261,7 +50460,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51348,7 +51547,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53203,7 +53402,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70335,7 +70534,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70383,7 +70582,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -70431,7 +70630,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -70479,7 +70678,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -70527,7 +70726,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -70575,7 +70774,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70623,7 +70822,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -70671,7 +70870,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -70719,7 +70918,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -70767,7 +70966,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -70823,7 +71022,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -70870,7 +71069,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70918,7 +71117,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70966,7 +71165,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -71014,7 +71213,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -71062,7 +71261,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -71118,7 +71317,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71166,7 +71365,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T05:29:43Z",
+   "retrieved_at": "2026-12-28T06:29:43Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -72029,14 +72228,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 24,
-   "abgerufen_am": "2026-12-28T05:29:43+00:00"
+   "abgerufen_am": "2026-12-28T06:29:43+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-28T05:29:43+00:00"
+   "anzahl": 5,
+   "abgerufen_am": "2026-12-28T06:29:43+00:00"
   },
   "house": {
    "ok": true,
@@ -72141,7 +72340,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-28T05:29:43+00:00"
+   "abgerufen_am": "2026-12-28T06:29:43+00:00"
   },
   "bea": {
    "ok": true,
@@ -73919,24 +74118,6 @@
      "rolle": "Wettbewerber (eigene KI-Chips)"
     },
     {
-     "ticker": "PLTR",
-     "name": "PLTR",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "CRWV",
-     "name": "CRWV",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
      "ticker": "TSM",
      "name": "TSM",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
@@ -73958,6 +74139,24 @@
      "ticker": "GFS",
      "name": "GFS",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
+     "sektor": true
+    },
+    {
+     "ticker": "PLTR",
+     "name": "PLTR",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CRWV",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "rolle": "Vergleichsfirma im Sektor KI",
      "sektor": true
     }
    ],
