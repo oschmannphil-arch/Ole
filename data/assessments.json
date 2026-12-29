@@ -30946,7 +30946,7 @@
   "item_id": "48fc444fdf2f9999",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "KI"
   ],
@@ -30961,11 +30961,11 @@
    "staat": 7
   },
   "score": 86,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 70,
   "sicherheit": "mittel",
   "begruendung": "Die Meldung bestätigt indirekt, dass Anthropic bereits vertrauliche IPO-Unterlagen bei der SEC vorbereitet hat. Als eines der führenden KI-Labore weltweit besitzt das Unternehmen enorme technologische Relevanz und starke Investoren wie Amazon und Google.",
   "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training von Basismodellen sowie intensiver Wettbewerb durch OpenAI und Open-Source-Modelle. Regulatorische Untersuchungen zum Leak könnten den Zeitplan des Börsengangs verzögern.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -30980,11 +30980,7 @@
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbU1UNTVPdDRicmZuSUVyaGxfQmJ4X0JiZnhTOWY4Z0VnS3pCV1JnSm9Lb09hYUU2YkdJSzVFa1VzWGRWc2tONHkyYmVPV18tTHkxa3pZUENWalFUMFZ2ZHVJVHRJQ1pYOGJLYmd4MmhjTnJaVGEwbkIxMFpHTmV2SEJpdFI?oc=5",
   "veroeffentlicht": "2026-12-29T19:23:49+00:00",
   "bewertet_am": "2026-12-29T20:31:51+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 70,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "9dbed2e56467a5cf",
@@ -31148,6 +31144,91 @@
   "url": "https://www.sec.gov/Archives/edgar/data/2171614/000217161426000001/0002171614-26-000001-index.htm",
   "veroeffentlicht": "2026-12-29T20:01:16+00:00",
   "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8fdf049bcf23702c",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Börsenaufsicht SEC hat Anthropic dazu befragt, wie vertrauliche IPO-Entwürfe des Unternehmens an die Presse gelangen konnten.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Anthropic zählt zu den führenden KI-Unternehmen weltweit und treibt mit seinen Sprachmodellen die Branche maßgeblich voran. Die Existenz vertraulicher IPO-Entwürfe bei der SEC belegt konkrete Vorbereitungen für einen baldigen Börsengang. Starke strategische Partner und Investoren stützen die Marktposition.",
+  "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training, intensiver Wettbewerb durch OpenAI und große Tech-Konzerne sowie mögliche regulatorische Verzögerungen durch die SEC-Untersuchung.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SEC asked Anthropic how its confidential IPO drafts reached the press - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVll6Q09uVG80aGJvbnZod0cwZjZwbnBJUlhDTUJFWGk3anUxa1M4VFdvWjdoY01WdGVsaW5XaXUyMWFZcjZGM1M5dzZiV0ZydldOQXFGQmFyWDJETzB0TUl4bHl4UFdIZGp1LWVQYWZlV1JHOFhJT3Q4cG1OSVVBYTJWX3NTY190QlQ4LTFtaEVYUUxZ?oc=5",
+  "veroeffentlicht": "2026-12-29T20:48:45+00:00",
+  "bewertet_am": "2026-12-29T20:59:18+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "e2eb362651b1232f",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Die Aktie von EigenQ hat den Handel an der Wall Street aufgenommen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Der Börsengang an der Wall Street ist laut Schlagzeile bereits erfolgt. Da aus der kurzen Meldung keine Details zu Technologie, Umsatz oder Bewertung hervorgehen, erfolgt die Bewertung der einzelnen Kriterien vorsichtig.",
+  "risiken": "Geringe Informationslage in der Meldung; bei jungen Börsenneulingen im Quantensektor bestehen zudem oft hohe Bewertungsschwankungen und lange Entwicklungszeiten bis zur Profitabilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EigenQ stock hits Wall Street - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGZtdkRZQ0kyb21HMDFTdnJpc1k2VHZYWjE3cktYMjg5NE9NT1pZZ1RMei1fbXlmMDNoMHdJbnRlaTJQTElUWmVNcXdEa1c5TkRZcDJuNmJPUDBfSzJRVjcyRDJsV3B5NURsdXhDeVM4WFE3S3BQbktaRlhTN1pkYllva1EzbHNBQUJ6S0NR?oc=5",
+  "veroeffentlicht": "2026-12-29T20:11:00+00:00",
+  "bewertet_am": "2026-12-29T20:59:18+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
