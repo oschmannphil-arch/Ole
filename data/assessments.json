@@ -29502,7 +29502,7 @@
   "item_id": "ea3ca17d2aac6feb",
   "firma": "EigenQ",
   "firma_key": "eigenq",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Quantencomputing"
   ],
@@ -29517,11 +29517,11 @@
    "staat": 4
   },
   "score": 56,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 95,
   "sicherheit": "mittel",
   "begruendung": "Der SPAC-Merger ist bereits vollzogen und der Handelsstart an der Nasdaq für den 29. Dezember 2026 angesetzt, womit der Börsengang unmittelbar bevorsteht. Quantencomputing bietet langfristig erhebliches Marktpotenzial.",
   "risiken": "SPAC-Börsengänge im Quantensektor unterliegen häufig starken Kursschwankungen und hohem Kapitalbedarf bis zur Kommerzialisierung.",
-  "boersenkuerzel": "SVAQ",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "IONQ",
    "RGTI",
@@ -29539,11 +29539,7 @@
   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXRpazR5UEhxUWpmU05OLTRiUEtMMEljVVdaZTRucktBV2R1dmNJTmRjYlg0N2doVXljR2dDSnlXd0xvUEI0dWI0SlE1VDYyVG9HMUNjZklJU3NxLVg4Q0daLU13ZWxkUXJIWGhJelF4MThydHA3am9PZXMwdEwzdmFMTS1XcXJ0UFUxQnJmOGhFbjcxUGpISm9ZUVpsQ3g1VUR1ekJ2VkJBbUdybi1ON3FHM3o1dVljRVB5NnlrMGlzcmVmNDBkSkgzcEVEZTQ?oc=5",
   "veroeffentlicht": "2026-12-28T21:05:00+00:00",
   "bewertet_am": "2026-12-28T22:35:51+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 95,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "b0666a98cfa4699c",
@@ -29951,6 +29947,216 @@
   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ISnRWeGZNLUh5UlNNcjlrS2xLOUpNLVdNX1lJSUphTWV4R2pPLTRPTVpuUmp3RC1DdWJhaXVZTE13UGo4RmFLbWxMdmctVGpzWEtiQg?oc=5",
   "veroeffentlicht": "2026-12-29T08:00:00+00:00",
   "bewertet_am": "2026-12-29T08:32:14+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "84b49f0b385caca5",
+  "firma": "Robbyant",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Robbyant hat eine Series-A-Finanzierungsrunde über 6 Milliarden RMB abgeschlossen, um Modelle für verkörperte KI (Embodied AI) weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 61,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-A-Runde über 6 Mrd. RMB signalisiert erhebliches Kapitalinteresse im Bereich Embodied AI und Robotik. Da die Meldung keine Details zu Investoren, Umsätzen oder konkreten Produkten nennt, bleibt die Bewertung vorsichtig.",
+  "risiken": "Hoher Kapitalbedarf in der Robotik-Entwicklung sowie starke Konkurrenz durch etablierte KI- und Robotik-Unternehmen. Geopolitische und regulatorische Hürden könnten einen internationalen Börsengang erschweren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "SYM",
+   "SERV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Robbyant Raises RMB 6B Series A to Advance Embodied AI Models - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2I2MFZfcDZKaHJ0OHdnTk15VFAtVWhmdDR2aDk0UUZZV0t5YjdZVU1qMy1GSHRaX0E3eFFqSWZMOE9CanE3Mm5wUHl5OGRWNklaUnlBaktzdUhuOHZJLUdTaHpFZnZjR0hHbzZXbTZ0R3I2ZUdUOWlTMnEtMzdFWXpTQkZfc09NVnJB?oc=5",
+  "veroeffentlicht": "2026-12-29T02:28:07+00:00",
+  "bewertet_am": "2026-12-29T10:33:36+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "df6d7067611813ca",
+  "firma": "MangoBoost",
+  "firma_key": "mangoboost",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter",
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der AMD-Partner MangoBoost erhält 15 Millionen US-Dollar vom südkoreanischen Wachstumsfonds zur Weiterentwicklung seiner Rechenzentrums- und DPU-Technologien.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "MangoBoost entwickelt spezialisierte Hardware-Beschleuniger (DPUs) für KI-Rechenzentren und kooperiert eng mit AMD. Die Unterstützung durch einen staatlichen südkoreanischen Wachstumsfonds unterstreicht die strategische Bedeutung.",
+  "risiken": "Starker Wettbewerb durch NVIDIA (Mellanox) und andere Netzwerk- und DPU-Anbieter. Die Abhängigkeit von großen Partnern wie AMD birgt Klumpenrisiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AMD",
+   "NVDA",
+   "MRVL",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "AMD partner MangoBoost wins $15 mn backing from Korea’s growth fund - KED Global",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aeXVUaENzRGVSTWl4NFptVExVb0FBaUlZTUc2OTVtakhlUTZrRzJfNjZCUFM4NllHOGVnMGVoZnV0T2NycVYzQmVkRktmUWlCZlFvU19pcHpuRWxPVm9QSjVPTkRteW5nRVBmRUM5YzN0ZE14?oc=5",
+  "veroeffentlicht": "2026-12-29T09:35:00+00:00",
+  "bewertet_am": "2026-12-29T10:33:36+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c0db9adfc9c7d18d",
+  "firma": "Goodfire",
+  "firma_key": "goodfire",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Goodfire hat 200 Millionen US-Dollar eingesammelt, um KI-Laboren Werkzeuge zur Analyse und Verständlichkeit (Interpretability) des Verhaltens ihrer Modelle bereitzustellen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Finanzierungsrunde von 200 Mio. USD zeigt die hohe Nachfrage nach KI-Sicherheit und Interpretability-Software für große Sprachmodelle. Solche Werkzeuge werden für regulierte Branchen und führende KI-Labore zunehmend unverzichtbar.",
+  "risiken": "Große KI-Labore könnten entsprechende Analyse-Tools intern selbst entwickeln. Das Geschäftsmodell muss beweisen, dass es sich dauerhaft als unabhängige Plattform monetarisieren lässt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "DDOG",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 200.0,
+  "quelle": "google_news",
+  "titel": "Goodfire Raises $200M to Help AI Labs Understand How Their Models Behave - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGVpbEtoRGdkUUc3UG1ZUFBCMzEzUWxfMnpGaXJYWklNNExTNU1KcFA1b2FrbGJhVlJncjVtM2pCdWQ4dllhU3NyYW5tdVFPRl82VDIxb2t1cC1Gdk1iUVFUN1hIUHZ0bUx5emFCMndBQ21ha095bWpkWlFrYzU0MmJnN2hxSTQ0WC14RWRieWNsSElZaTVQZWkyajhWMVJiQzFwMnhULU5ZOE1wTkE?oc=5",
+  "veroeffentlicht": "2026-12-29T09:41:24+00:00",
+  "bewertet_am": "2026-12-29T10:33:36+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4b68c6c7bcd17571",
+  "firma": "EigenQ",
+  "firma_key": "eigenq",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Quantencomputing",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "EigenQ hat nach dem Abschluss der Fusion mit SVAQ den Handel an der Nasdaq unter dem Kürzel EIGQ aufgenommen und fokussiert sich auf quantensichere Cybersicherheit und KI.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Börsengang über einen SPAC-Merger ist bereits erfolgt und die Aktie wird an der Nasdaq gehandelt. Quantensichere Kryptografie gewinnt durch Fortschritte im Quantencomputing an Relevanz, allerdings liegen kaum Finanzkennzahlen vor.",
+  "risiken": "SPAC-Börsengänge weisen oft eine hohe Volatilität und Verwässerungsrisiken auf. Zudem ist die kurzfristige Zahlungsbereitschaft vieler Unternehmen für Post-Quanten-Kryptografie noch begrenzt.",
+  "boersenkuerzel": "EIGQ",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS",
+   "CRWD"
+  ],
+  "aliase": [
+   "SVAQ"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EigenQ (EIGQ) Begins Nasdaq Trading Today After SVAQ Merger: Inside Its Quantum-Safe Cybersecurity and AI Roadmap - MEXC",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdmUtM3JLRjNPR0M2ZTRxVl9vTGIyRm5DMGJDUkszMGl4ZGxZdmdqT1ctV0E4NkUxWkI5N2g2RW1qNzZNUlFEYlRrUDZqaE5ZZEpNTktCSHFOZThvSzdWcGN3U3lvQlVUbThycW5LaGp5UmhmeU1sakFoT204VHpaQUVXNXAzSHFKN0gtWVV3VlNhSktSUDlmdFRjNGRSRm45TjdTYi1WV1poZw?oc=5",
+  "veroeffentlicht": "2026-12-29T09:46:24+00:00",
+  "bewertet_am": "2026-12-29T10:33:36+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ef216a0e0d4a5414",
+  "firma": "Calcore",
+  "firma_key": "calcore",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Calcore hat sich 31 Millionen Euro gesichert, um KI-Rechenzentren an europäischen Standorten mit bereits vorhandener Strominfrastruktur zu errichten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Der Engpass beim Ausbau von KI-Rechenzentren liegt zunehmend in der Stromversorgung und Netzanschlüssen. Calcores Ansatz, Standorte mit bestehender Energieinfrastruktur in Europa zu nutzen, adressiert genau dieses Kernproblem.",
+  "risiken": "Der Bau von Rechenzentren ist extrem kapitalintensiv, sodass 31 Mio. Euro nur ein erster Schritt sind. Verzögerungen bei Genehmigungen oder Lieferketten für Hardware können das Wachstum bremsen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR",
+   "NBIS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Calcore Secures €31M to Build AI Data Centers Where Europe Already Has Power - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcmV0S05pVlNvZ254N1Q2Mk53YVlEQVp3Vy1UaHMzMVh5ZnNBY3VxRnlNMFpFMHBZNWVOSVA3cGxNeDJpOUNGZWRDOHczTjBYdUxyOWd2bE1maDIyZ0paRGxyeU16bDdwc21qWjZkLW9HNmZBUG11NXBoUGFSSDFKTnNodzVBYUs3N21meGUwbHdGYTI4RUVHdUhrUjB5TEtpUFZ1VFZUYW5FbUkxZmMtQnI2ZUM?oc=5",
+  "veroeffentlicht": "2026-12-29T08:35:21+00:00",
+  "bewertet_am": "2026-12-29T10:33:36+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
