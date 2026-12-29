@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-29T02:29:45+00:00",
- "ende": "2026-12-29T02:40:33+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 17,
- "uebersprungen": 6,
- "verarbeitet": 17,
- "offen": 0,
+ "letzter_lauf": "2026-12-29T03:29:44+00:00",
+ "ende": "2026-12-29T03:30:54+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 11,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 11,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-28",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 109,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -63,7 +59,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 14,
+  "abgerufen": 0,
   "kuerzel": 64
  },
  "termine": {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 205,
+   "anzahl": 208,
    "fehler": ""
   },
   {
@@ -151,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
