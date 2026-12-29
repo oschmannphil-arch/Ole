@@ -29381,7 +29381,7 @@
   "item_id": "c75247400f8fa77e",
   "firma": "LIS Technologies",
   "firma_key": "lis",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -29396,11 +29396,11 @@
    "staat": 5
   },
   "score": 71,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 75,
   "sicherheit": "mittel",
   "begruendung": "LIS Technologies ist im Bereich der nuklearen Technologie und Urananreicherung tätig, einem stark wachsenden und geopolitisch bedeutsamen Sektor. Die Einbindung spezialisierter Regulierungsanwälte unterstreicht die fortgeschrittene IPO-Planung.",
   "risiken": "Strenge regulatorische Hürden und hohe Kapitalintensität im Nuklearsektor bergen signifikante Risiken.",
-  "boersenkuerzel": "LIS",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "LEU",
    "CCJ",
@@ -29417,11 +29417,7 @@
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3dmQTItcTBUZWV0X3JlSHdyYlpXSjRNMVVOcS1GZVFmdnB3YjByaU9uMlI5ZzZkak9zaFp6eHJpRVNYWEhvVDBzbDhrcTNfeFc4SkQtX3FkZnpfMmMtdEhfYzFrcEZ1VmxDRGRzLVZTanJibVBCM1B2ZnR3OTlMd0ZJWWo1YUhBMldZcS1xekJrOGR3MTdMZE1KMk5sa1U?oc=5",
   "veroeffentlicht": "2026-12-28T20:31:49+00:00",
   "bewertet_am": "2026-12-28T21:03:13+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 75,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "abfa551094789b69",
