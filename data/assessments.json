@@ -29912,5 +29912,45 @@
   "veroeffentlicht": "2026-12-29T05:03:45+00:00",
   "bewertet_am": "2026-12-29T06:36:11+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "fe979acd45542484",
+  "firma": "Sigmaine",
+  "firma_key": "sigmaine",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Sigmaine und US-koreanische Partner haben ein neues KI-Joint-Venture gegründet und mit der Kommerzialisierung von „Desmond“ begonnen.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 3,
+   "staat": 2
+  },
+  "score": 40,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Meldung beschreibt die Gründung eines neuen KI-Unternehmens durch US-amerikanische und südkoreanische Partner sowie den Start der Kommerzialisierung des Produkts Desmond. Da keine Details zu Technologie, Umsatz, Finanzierung oder den konkreten Partnern vorliegen, ist eine belastbare Bewertung der Erfolgsaussichten kaum möglich.",
+  "risiken": "Frühe Unternehmensphase ohne bekannte Finanzierungsbasis oder nachgewiesene Markttraktion; starker Wettbewerb im KI-Sektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Sigmaine, U.S.-Korean Partners Form AI Venture and Begin Commercializing ‘Desmond’ - 코리아스타트업포스트",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ISnRWeGZNLUh5UlNNcjlrS2xLOUpNLVdNX1lJSUphTWV4R2pPLTRPTVpuUmp3RC1DdWJhaXVZTE13UGo4RmFLbWxMdmctVGpzWEtiQg?oc=5",
+  "veroeffentlicht": "2026-12-29T08:00:00+00:00",
+  "bewertet_am": "2026-12-29T08:32:14+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
