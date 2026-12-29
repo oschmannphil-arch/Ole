@@ -30857,5 +30857,297 @@
   "veroeffentlicht": "2026-12-29",
   "bewertet_am": "2026-12-29T18:31:30+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5dd06bed81d06d4c",
+  "firma": "A.D.A.M. Innovations",
+  "firma_key": "a d a m innovations",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das ausländische Unternehmen A.D.A.M. Innovations hat bei der US-Börsenaufsicht SEC ein Formular F-1 für einen Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 39,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der Einreichung des F-1-Formulars liegt ein konkreter, formeller Antrag für einen US-Börsengang vor. Da die Meldung keine Details zu Geschäftsmodell, Umsatz oder Technologie nennt, ist eine fundierte Bewertung der Substanz derzeit kaum möglich.",
+  "risiken": "Fehlende Transparenz über das genaue Geschäftsmodell und die Finanzkennzahlen. Zudem unterliegen ausländische Emittenten zusätzlichen regulatorischen und geopolitischen Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "PLTR"
+  ],
+  "aliase": [
+   "A.D.A.M. Innovations Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): A.D.A.M. Innovations Corp",
+  "url": "https://www.sec.gov/Archives/edgar/data/2146981/000110465926141341/0001104659-26-141341-index.htm",
+  "veroeffentlicht": "2026-12-29T20:19:30+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "801e4eeb90d67071",
+  "firma": "Orrön Energy",
+  "firma_key": "orrön energy",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Orrön Energy hat sich in Deutschland Netzanschlüsse im Umfang von 4 GW für Rechenzentrums- und Batteriespeicherprojekte gesichert und seine Investitionsprognose für 2026 angehoben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Netzanschlüsse sind der zentrale Flaschenhals beim Ausbau von KI-Rechenzentren und Großbatterien in Europa. Mit 4 GW gesicherter Kapazität in Deutschland positioniert sich Orrön Energy als wichtiger Infrastruktur-Enabler für den stark wachsenden Strombedarf.",
+  "risiken": "Die Realisierung von 4 GW erfordert erhebliche Kapitalaufwendungen und lange Genehmigungs- sowie Bauzeiten. Verzögerungen beim Netzausbau oder steigende Finanzierungskosten könnten die Rendite schmälern.",
+  "boersenkuerzel": "ORRON",
+  "vergleichsfirmen": [
+   "CEG",
+   "VST",
+   "NRG"
+  ],
+  "aliase": [
+   "Orrön Energy AB"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Orrön Energy secures 4 GW of grid connections in Germany and increases its capital expenditure guidance for 2026",
+  "url": "https://www.prnewswire.com/news-releases/orron-energy-secures-4-gw-of-grid-connections-in-germany-and-increases-its-capital-expenditure-guidance-for-2026-302976058.html",
+  "veroeffentlicht": "2026-12-29T19:54:00+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "48fc444fdf2f9999",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Börsenaufsicht SEC hat Anthropic dazu befragt, wie vertrauliche IPO-Entwürfe des KI-Unternehmens an die Presse gelangt sind.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 86,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Meldung bestätigt indirekt, dass Anthropic bereits vertrauliche IPO-Unterlagen bei der SEC vorbereitet hat. Als eines der führenden KI-Labore weltweit besitzt das Unternehmen enorme technologische Relevanz und starke Investoren wie Amazon und Google.",
+  "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training von Basismodellen sowie intensiver Wettbewerb durch OpenAI und Open-Source-Modelle. Regulatorische Untersuchungen zum Leak könnten den Zeitplan des Börsengangs verzögern.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "The SEC Asked Anthropic How Its Confidential IPO Drafts Reached the Press - Deep Quarry",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbU1UNTVPdDRicmZuSUVyaGxfQmJ4X0JiZnhTOWY4Z0VnS3pCV1JnSm9Lb09hYUU2YkdJSzVFa1VzWGRWc2tONHkyYmVPV18tTHkxa3pZUENWalFUMFZ2ZHVJVHRJQ1pYOGJLYmd4MmhjTnJaVGEwbkIxMFpHTmV2SEJpdFI?oc=5",
+  "veroeffentlicht": "2026-12-29T19:23:49+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 70,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "9dbed2e56467a5cf",
+  "firma": "Folio Photonics",
+  "firma_key": "folio photonics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Folio Photonics hat eine Finanzierungsrunde über 16 Millionen US-Dollar abgeschlossen, um optische Datenspeicherlösungen für das KI-Zeitalter weiterzuentwickeln.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Der exponentiell wachsende Datenbedarf durch KI-Anwendungen erfordert kostengünstige und langlebige Speicherlösungen in Rechenzentren. Die Finanzierung von 16 Mio. USD zeigt Investorenvertrauen in die optische Speichertechnologie von Folio Photonics.",
+  "risiken": "Etablierte Speichertechnologien wie SSDs, HDDs und Magnetbänder dominieren den Markt und sind schwer zu verdrängen. Die Skalierung der Hardware-Produktion birgt technologische und finanzielle Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MU",
+   "WDC",
+   "STX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 16.0,
+  "quelle": "google_news",
+  "titel": "Folio Photonics Announces $16M in Funding to Rebuild Data Storage for the AI Era - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQTBoR3lzMVJmWW5xVnlocml3ZDFQeDVPU1JwQVgzTkFmTE84V2ZEN1Vxd1VPblYyRVoyRnE3Y1ZPbVBpNHJYR3hWSlp5VHJ1RThLUUlzcDFaRGlVUFVfUmNiLVNZeUhZdDVSakhRRXIySWFWZThzSVVqZm5nMG5fZHpqOUhZbkQ1NmJZdFozZmFkZjhEY2dIemdYaGpWOE9RVEJMcWhlX3VENzBsTndUMmJkalZITzVi?oc=5",
+  "veroeffentlicht": "2026-12-29T09:50:40+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ff38ce88f41d6fc0",
+  "firma": "Munters",
+  "firma_key": "munters",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Munters hat einen Rekordauftrag im Wert von 450 Millionen US-Dollar für Rechenzentrums-Kühlsysteme von einem US-Unternehmen erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Kühlung ist angesichts der extremen Leistungsdichte moderner KI-Chips eine geschäftskritische Komponente für jedes Rechenzentrum. Ein Einzelauftrag über 450 Mio. USD unterstreicht die starke Marktposition von Munters als Schlüsselzulieferer.",
+  "risiken": "Hohe Abhängigkeit von wenigen Hyperscalern und deren Investitionszyklen. Technologiewechsel hin zu direkter Flüssigkeitskühlung erfordert kontinuierliche F&E-Investitionen.",
+  "boersenkuerzel": "MTRS",
+  "vergleichsfirmen": [
+   "VRT",
+   "MOD",
+   "JCI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Munters wins record $450M data centre cooling orders from a US firm - The Next Web",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZENvSGhveERUMkFRT3pyaWxWQzN1bVRoZlVzZnRiRVZtN3NBS3NxQWRUakVLMG1USVktYS1lV2NmZWRKeXUtTmFZQzlwNm1TdFdzVk9sdGd2ZlJNNTFiUGRuc05LNF9oTzk5c1FleW5JaFk1ZzdnVW5WQU95blkzUXdTb1EzX2pKWkM4?oc=5",
+  "veroeffentlicht": "2026-12-28T19:09:41+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0d153a3b413125ca",
+  "firma": "Robbyant",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Robbyant, eine Robotik-Einheit der Ant Group, hat 898 Millionen US-Dollar für die Expansion im Bereich humanoider Roboter eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 5
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Mit fast 900 Mio. USD gehört diese Runde zu den größten Finanzierungen im Sektor der humanoiden Robotik. Die Anbindung an die Ant Group verschafft Robbyant erhebliche finanzielle Ressourcen und Zugang zu KI-Kompetenz.",
+  "risiken": "Die Kommerzialisierung humanoider Roboter steht noch am Anfang und ist technisch hochkomplex. Zudem erschweren geopolitische Spannungen einen möglichen US-Börsengang chinesischer Tech-Unternehmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "ISRG",
+   "FANUY"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 898.0,
+  "quelle": "google_news",
+  "titel": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion - Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUtTbTVXSHBRZHlrRmFJalFYRGFST2VzWGJpSzRVb1JxR0xMV3NxRXdQZUxybUxNRlVSNU9TVXpINVN6SFM4UTdPOVdhOU54Mk45RVcwcmlSTVNDRXJlM2p2QUFTQzhKOW8yaVBEQUloXzZpWVN4cEpEdkR0VExGQTVYVFQ3ZFBraXlaM3Y2RWlza1JhNUZweVpfSTRuX3A5ZjNocXk3bWZZUHJjUFVJ?oc=5",
+  "veroeffentlicht": "2026-12-29T07:17:00+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7a3766e6fd1aeecd",
+  "firma": "General Intelligence Systems",
+  "firma_key": "general intelligence systems",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "General Intelligence Systems hat bei der SEC über ein Formular D eine neue Finanzierungsrunde gemeldet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 48,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Einreichung eines Formulars D belegt eine erfolgte Privatplatzierung von Anteilen. Der Name deutet auf Aktivitäten im Bereich Künstliche Intelligenz hin, allerdings liegen keine weiteren Angaben zur Höhe der Runde oder zum Produkt vor.",
+  "risiken": "Sehr geringe Informationslage durch fehlende Details im SEC-Kurzbericht. Das Unternehmen agiert in einem extrem kompetitiven KI-Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "MSFT"
+  ],
+  "aliase": [
+   "General Intelligence Systems, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): General Intelligence Systems, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2171614/000217161426000001/0002171614-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-29T20:01:16+00:00",
+  "bewertet_am": "2026-12-29T20:31:51+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

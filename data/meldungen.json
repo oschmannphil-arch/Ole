@@ -269,6 +269,15 @@
    "firma": "DMINT",
    "text": "hat einen Börsengang beantragt",
    "url": ""
+  },
+  {
+   "id": "antrag|a d a m innovations",
+   "zeit": "2026-12-29T20:29:42+00:00",
+   "art": "antrag",
+   "firma_key": "a d a m innovations",
+   "firma": "A.D.A.M. Innovations",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
   }
  ],
  "stand": {
@@ -445,7 +454,7 @@
   "6k": "IPO geplant",
   "hyundai motor": "Börse",
   "radiant": "Sonstiges",
-  "aras": "Finanzierungsrunde",
+  "aras": "Sonstiges",
   "natrium": "Staatsbeteiligung/-auftrag",
   "last energy": "Staatsbeteiligung/-auftrag",
   "ellipsis health": "Finanzierungsrunde",
@@ -467,7 +476,7 @@
   "atomic industries": "Staatsbeteiligung/-auftrag",
   "prologium": "IPO geplant",
   "astro digital": "IPO geplant",
-  "san francisco robot startup": "Finanzierungsrunde",
+  "san francisco robot startup": "Sonstiges",
   "jabil": "Börse",
   "hylan power one": "Finanzierungsrunde",
   "case45": "Finanzierungsrunde",
@@ -484,7 +493,7 @@
   "savitar": "Finanzierungsrunde",
   "pernod ricard india": "IPO-Antrag",
   "mobilewalla": "IPO geplant",
-  "etched": "Finanzierungsrunde",
+  "etched": "Sonstiges",
   "black box": "Staatsbeteiligung/-auftrag",
   "lockheed martin": "Börse",
   "terray": "Finanzierungsrunde",
@@ -589,7 +598,7 @@
   "nanotrix": "Finanzierungsrunde",
   "aurelius": "Sonstiges",
   "t3 defense": "Börse",
-  "stark": "Finanzierungsrunde",
+  "stark": "Sonstiges",
   "lavenzia": "IPO-Antrag",
   "edge total intelligence": "IPO-Antrag",
   "deployable energy": "Finanzierungsrunde",
@@ -604,7 +613,11 @@
   "ant robot brain tochter": "Finanzierungsrunde",
   "novafusionx": "Sonstiges",
   "quantum art": "Sonstiges",
-  "dmint": "IPO-Antrag"
+  "dmint": "IPO-Antrag",
+  "a d a m innovations": "IPO-Antrag",
+  "orrön energy": "Sonstiges",
+  "munters": "Börsengang erfolgt",
+  "general intelligence systems": "Finanzierungsrunde"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }
