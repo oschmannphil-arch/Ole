@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-29T16:29:45+00:00",
- "ende": "2026-12-29T16:32:22+00:00",
+ "letzter_lauf": "2026-12-29T17:29:40+00:00",
+ "ende": "2026-12-29T17:31:06+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 53,
- "uebersprungen": 15,
+ "neue_meldungen": 70,
+ "uebersprungen": 9,
  "verarbeitet": 0,
- "offen": 53,
+ "offen": 70,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [
@@ -20,8 +20,8 @@
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
-   "gemini-3.5-flash-lite": 1
+   "gemini-4-hydrogen": 8,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -39,7 +39,7 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 111,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.0,
+  "aelteste_analyse_stunden": 23.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 16,
   "kuerzel": 66
  },
  "termine": {
@@ -76,7 +76,7 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 639,
+  "eintraege": 638,
   "neu": 0
  },
  "trefferquote": {
@@ -115,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 274,
+   "anzahl": 277,
    "fehler": ""
   },
   {
@@ -127,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 38,
    "fehler": ""
   },
   {
