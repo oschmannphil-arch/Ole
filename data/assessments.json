@@ -30533,5 +30533,88 @@
   "veroeffentlicht": "2026-12-28T21:00:00+00:00",
   "bewertet_am": "2026-12-29T12:59:14+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "87655c42f41ed0ce",
+  "firma": "SB Energy",
+  "firma_key": "sb energy",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die SoftBank-Energietochter SB Energy hat ihre Pläne für einen Börsengang vorerst pausiert.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "SB Energy profitiert grundsätzlich vom wachsenden Energiebedarf, insbesondere durch erneuerbare Energien und Infrastruktur. Die Pausierung der IPO-Pläne deutet jedoch auf aktuelle Herausforderungen bei der Bewertung oder den Finanzierungskosten im Mutterkonzern SoftBank hin.",
+  "risiken": "Anhaltend hohe Finanzierungskosten beim Mutterkonzern SoftBank und ein schwieriges Marktumfeld für Energie-IPOs könnten den Börsengang weiter verzögern oder verhindern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "AES",
+   "FSLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Weekly Recap: SoftBank's financial expenses more than doubled and SB Energy's IPO plans paused - TradingView",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1F0Nk0tZC1Ec3cwTEg5YnZqWG45VWFuSVlyb0tUR1dVX1lRMjhqVUxNMmZ6NmlscHBZbU0wVFc1UDh2TmYzd05zTVJDUzlSM0dCX2g4SkUyOHNpUEY1ekQ3NXNGQktRRWU3N2E4cC1NNUdCbzVHRXVQV1IxRmhzUWFnZ3ZNWkJxZWROZHBIZHlxOFpDVlR0ckg0Z3ZiUTFSckswSlVaM2tZNXl1LXFzUkFJTTh3a2RtM25SUUw3dGs4R2hLTV9aczFUYUlMZ205TDlES29CTFlaZXdZdVhWOEVjUENoaGEwazAw?oc=5",
+  "veroeffentlicht": "2026-12-28T22:00:00+00:00",
+  "bewertet_am": "2026-12-29T14:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "13ccba5a6c1ca069",
+  "firma": "MangoBoost",
+  "firma_key": "mangoboost",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das KI-Chip-Startup MangoBoost hat eine Series-B-Finanzierungsrunde über 15 Millionen US-Dollar erhalten, unterstützt durch einen südkoreanischen Wachstumsfonds.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 5
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "MangoBoost entwickelt spezialisierte Hardware-Beschleuniger (DPU/KI-Chips) für Rechenzentren, ein Segment mit extremem Wachstum durch KI-Infrastruktur. Die Unterstützung durch einen nationalen Wachstumsfonds unterstreicht die strategische Relevanz.",
+  "risiken": "Der Markt für KI-Chips und Rechenzentrums-Hardware ist extrem kapitalintensiv und wird von dominierenden Großkonzernen wie NVIDIA und Broadcom beherrscht.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "AVGO",
+   "AMD",
+   "MRVL"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 15.0,
+  "quelle": "google_news",
+  "titel": "Korea's growth fund backs AI chip startup MangoBoost with $15M Series B - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSExzUXFhZDVEc2NRRlQ2MEQxNnVmcVA1Zzd6OE40SkRjc0ZzSUZiUEpkclhrU3h4OURQOTExUWd1VVNYOUtFNW8wc1NxV3YwNlY5TWplRllhaV9PSjB4NkE0dU9mSHdwSGpkZ2t0dkJsZFVqb085VE9LOURnRWtwb1FobzZCTVlkZ3NYdzhzVWpKcjJsSk5iTVpVTVZFOGhrc25JaHVpNA?oc=5",
+  "veroeffentlicht": "2026-12-29T13:14:38+00:00",
+  "bewertet_am": "2026-12-29T14:31:10+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
