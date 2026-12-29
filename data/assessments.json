@@ -29710,5 +29710,130 @@
   "veroeffentlicht": "2026-12-28T23:05:31+00:00",
   "bewertet_am": "2026-12-29T00:30:57+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "5ed244b218fdefaa",
+  "firma": "UBTECH Robotics",
+  "firma_key": "ubtech robotics",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "UBTECH Robotics hob auf einer Investorenkonferenz hervor, dass sich der Wert im Bereich der humanoiden Robotik zunehmend auf Hardware und nachhaltigen Cashflow verlagert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "UBTECH ist bereits an der Börse in Hongkong gelistet (9880.HK) und gilt als einer der Vorreiter bei humanoiden Robotern. Die Aussagen unterstreichen den Trend zur kommerziellen Reife der physischen KI.",
+  "risiken": "Intensiver Wettbewerb im Bereich humanoider Roboter und hoher Kapitalbedarf für die Skalierung der Produktion.",
+  "boersenkuerzel": "9880.HK",
+  "vergleichsfirmen": [
+   "TSLA",
+   "9880.HK"
+  ],
+  "aliase": [
+   "UBTECH"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Physical AI's Great Re-rating: Value Migrates to Hardware as Cash Flow Becomes King",
+  "url": "https://www.prnewswire.com/news-releases/physical-ais-great-re-rating-value-migrates-to-hardware-as-cash-flow-becomes-king-302975646.html",
+  "veroeffentlicht": "2026-12-29T03:22:00+00:00",
+  "bewertet_am": "2026-12-29T04:30:54+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "dab2cbd86043c511",
+  "firma": "Robbyant",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Robbyant hat nach eigenen Angaben 6 Milliarden Yuan (ca. 830 Millionen US-Dollar) eingesammelt, um Roboter-KI zu entwickeln und die Bereitstellung zu beschleunigen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 7
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die massive Finanzierungsrunde zeigt das enorme Interesse von Investoren an physischer KI und Robotik in China. Das frische Kapital soll die Entwicklung und Kommerzialisierung drastisch beschleunigen.",
+  "risiken": "Hohe Erwartungen der Investoren und geopolitische Risiken bei der Hardware-Lieferkette.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "9880.HK"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 830.0,
+  "quelle": "google_news",
+  "titel": "Robbyant says it raised 6 billion yuan to develop robot AI and accelerate deployment - Superpower Daily",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTQ5R0RUUzV4a2JPS2dEZEw3OW40Ykp4eHBDUmkwRVRnS1hmRFVHQ2d3UDQxUE55R3RMQ3ZhUHNlQWtWVzdISEZuSlA5bVBWeGQ0ejBFWlRtd2hnR3dZSUFvQ3FZRkNRc0RseWhRVjRWZFpvcGlqa1BrR3dxMzhxY2tpOTAzcHN0MXdpUlhSZFFtX3pNTEI0ZkFUZXNKV05Nc0pBbjljcF9pYVZhY2FTQ3BxdllIZnNZVkE?oc=5",
+  "veroeffentlicht": "2026-12-29T04:18:00+00:00",
+  "bewertet_am": "2026-12-29T04:30:54+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d786cd7bb88048b5",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia steht angesichts neuer Analystenberichte zu China-Umsätzen und starker Konkurrenz im Fokus der Märkte.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 8
+  },
+  "score": 97,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als fest beobachtete Firma ist Nvidia der unangefochtene Marktführer für KI-Hardware und Rechenzentren-Beschleuniger, trotz regulatorischer Hürden in China.",
+  "risiken": "Regulatorischer Druck, Exportbeschränkungen und mögliche zyklische Abkühlung der KI-Investitionen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "GOOGL"
+  ],
+  "aliase": [
+   "NVIDIA Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Did Anthropic Just Say \"Checkmate\" to Nvidia? - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
+  "veroeffentlicht": "2026-12-29",
+  "bewertet_am": "2026-12-29T04:30:54+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
