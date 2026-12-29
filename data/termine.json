@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-29T17:29:40+00:00",
+ "aktualisiert": "2026-12-29T18:29:47+00:00",
  "eintraege": [
   {
    "datum": "2026-12-31",
@@ -188,6 +188,16 @@
    "art": "Börsengang",
    "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
    "quelle": "Meldungen",
+   "firma_key": "dmint",
+   "firma": "DMINT",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
    "firma_key": "deepseek",
    "firma": "DeepSeek",
    "url": "",
@@ -290,6 +300,16 @@
    "quelle": "Meldungen",
    "firma_key": "scripbox",
    "firma": "Scripbox",
+   "url": "",
+   "geschaetzt": true
+  },
+  {
+   "datum": "2027-12-31",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "soteria battery innovation",
+   "firma": "Soteria Battery Innovation Group",
    "url": "",
    "geschaetzt": true
   },

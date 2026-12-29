@@ -30616,5 +30616,246 @@
   "veroeffentlicht": "2026-12-29T13:14:38+00:00",
   "bewertet_am": "2026-12-29T14:31:10+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8bc7529319227501",
+  "firma": "NovaFusionX",
+  "firma_key": "novafusionx",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "NovaFusionX hat mit seinem FRC-SMR-Gerät Nova-1 den Meilenstein des 'First Plasma' erreicht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Erreichen des ersten Plasmas bei einem Kernfusions- und SMR-Konzept für KI-Energiebedarf ist ein technologischer Meilenstein. Der Markt für saubere, dezentrale Energie in großem Maßstab ist massiv.",
+  "risiken": "Kommerzielle Machbarkeit und Skalierbarkeit der Fusionstechnik sind weiterhin extrem schwierig und langwierig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKLO",
+   "NNE",
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "First Plasma: Nova-1 Lights the First Spark of AI Energy",
+  "url": "https://www.prnewswire.com/news-releases/first-plasma-nova-1-lights-the-first-spark-of-ai-energy-302975854.html",
+  "veroeffentlicht": "2026-12-29T15:08:00+00:00",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "08837feecabbfe58",
+  "firma": "Quantum Art",
+  "firma_key": "quantum art",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Quantum Art treibt seine Roadmap Richtung 1.000 Qubits voran und plant kommerzielle Meilensteine für 2027.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen zeigt signifikante Fortschritte bei der Schaltungskompression und bereitet eine weitreichende nationale Bereitstellung vor. Quantencomputing hat starken strategischen Rückenwind.",
+  "risiken": "Technische Hürden bei der Skalierung auf 1.000 fehlerfreie Qubits bleiben hoch.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QUBT",
+   "RGTI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Quantum Art's Road to 1,000 Qubits, CEO Tal David to Preview 2027 Milestones at Rosenblatt and Needham",
+  "url": "https://www.prnewswire.com/news-releases/quantum-arts-road-to-1-000-qubits-ceo-tal-david-to-preview-2027-milestones-at-rosenblatt-and-needham-302975858.html",
+  "veroeffentlicht": "2026-12-29T15:00:00+00:00",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "981e134a4004e6de",
+  "firma": "Soteria Battery Innovation Group",
+  "firma_key": "soteria battery innovation",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Soteria Battery Innovation Group hat offiziell einen Börsengang an der NYSE American eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Einreichen der IPO-Unterlagen bei der US-Börsenaufsicht ist ein klarer und formeller Schritt. Die Technologie für sicherere Batteriestrukturen trifft auf einen stark wachsenden Markt.",
+  "risiken": "Marktbedingungen für kleinere Technologie-IPOs können volatil sein.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Soteria Battery Innovation Group files for IPO on NYSE American - Investing.com",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXlYSFVZN1hnVjYzcFNyQ3VZM1pia2NkZmN3NHNPX3FVcGU0a3VDaUp2NWswcDVzdUk3YzFmbHdzblZMU2llaFZPdnhTMUIwNmxLbHN6dWl3cm1IajVubndsMEthbzVxQS1SMXVkdEJWYjUxOEFOVkRvdlZISDA2bWgtVUU2TGM5cjJXWmpKQUJfaXdPWDE2YklKemxXODc1V1ItUDZHNU9EMEdfTEVjYlhLYlg1N2tMVS1jV21NZVNCN2ds?oc=5",
+  "veroeffentlicht": "2026-12-29T11:43:42+00:00",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ecc7b234e70bcd22",
+  "firma": "DMINT",
+  "firma_key": "dmint",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "DMINT hat einen IPO-Antrag an der Nasdaq im Rahmen einer geplanten Abspaltung von der OLB Group eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "hoch",
+  "begruendung": "Der formelle Antrag zur Abspaltung und zum Börsengang an der Nasdaq zeigt weit fortgeschrittene Pläne.",
+  "risiken": "Spin-offs können nach dem Börsenstart unter geringem Handelsvolumen leiden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OLB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "DMINT files for IPO on Nasdaq, plans spin-off from OLB Group By Investing.com - Investing.com South Africa",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVmFnelpDQ2ZFT0E3UndEUVY0M0NuMFZvRTRLbG94TjF2WW44cUZ2TjhFa1RqT3gyVnlpZXlzOFBRRVlUeVkzV1NTNjhDWUZGN2JDT1drVFJ5UEFHLVd1ZGsxN294MHVfTXNPZ05HXzU0U1hWMy04czU2QVVoWWVNSlBwTkRYWkdPWVFSbjVTc1ZIUUs5Uk1DY2h1eFRIcEJzNVNqVWFOVHRObVdhdHBKcUtJd0FLbXNsZnNhVA?oc=5",
+  "veroeffentlicht": "2026-12-29T12:42:54+00:00",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "17c7db47712ed331",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Marktbeobachtung und Kurs-/Risikoberichte zu Alphabet im Kontext von KI-Investitionen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist als fest beobachtete Firma etabliert und treibt die globale KI-Infrastruktur sowie Software maßgeblich voran.",
+  "risiken": "Regulatorischer Druck, hoher Investitionsbedarf in Rechenzentren und starker Wettbewerb.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AAPL"
+  ],
+  "aliase": [
+   "Alphabet Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Alphabet (GOOGL) CDS Costs Hit Record Highs - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMlZJVU84M1dmTTNaaUJBWUwyNFlobUhXN09oVGt5RU1rc0J5TDZleDlkY0NkZ01jd19ZbHp0WG1PaUloSi1fMi1KV0hObmFzV1N6ekt6UURlU1dXOXN4WVY2M25MOXdwTE16SlM3V1BzQUhYZW91d1NQenA5UEQxVmNlQ05SMHp1UWRjWUhHdlpjQ3Q3Q0ZCaA?oc=5",
+  "veroeffentlicht": "2026-12-29",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "916af163f0015069",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Marktbetrachtungen und Short-/Long-Analysen zur stark gewachsenen Palantir-Aktie.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als fest beobachtete Firma profitiert Palantir massiv von staatlichen Aufträgen und kommerzieller KI-Nachfrage.",
+  "risiken": "Sehr hohe Bewertung lässt wenig Raum für Enttäuschungen bei den Wachstumszahlen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "AI",
+   "SNOW",
+   "MSFT"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 500.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Michael Burry Just Shorted Palantir at $208. JPMorgan Sees $262. I’m Still Buying - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW1pWWdhcEg5T1JKWXVjajlESEZPUWlUU0k1ZVdpbm5mRlpnSWVPeFRSVXgxcVZicnhZNk8xUDJQVnhGX0dlODIteUlRU3p0WWMxQTlYNVR5ZEswb0EzSWdwQU9aQlZkeFlqWE1XQzNMZ2RXNzk0b29fcjZEMnRpMWYxVFhGOWxuY3NfbU9Gc2JSeGZleDRMdlpMMlczbXd1Z1E?oc=5",
+  "veroeffentlicht": "2026-12-29",
+  "bewertet_am": "2026-12-29T18:31:30+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

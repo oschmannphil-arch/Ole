@@ -1,20 +1,20 @@
 {
  "yahoo_stand": {
-  "AMD": "2026-12-28T18:29:47+00:00",
-  "ANT": "2026-12-28T18:29:47+00:00",
-  "CRWV": "2026-12-28T18:29:47+00:00",
-  "FRVO": "2026-12-28T18:29:47+00:00",
-  "GFS": "2026-12-28T18:29:47+00:00",
-  "INTC": "2026-12-28T18:29:47+00:00",
-  "LAES": "2026-12-28T18:29:47+00:00",
-  "LIS": "2026-12-28T18:29:47+00:00",
-  "LPTH": "2026-12-28T18:29:47+00:00",
-  "NVDA": "2026-12-28T18:29:47+00:00",
-  "ORCL": "2026-12-28T18:29:47+00:00",
-  "SMCI": "2026-12-28T18:29:47+00:00",
-  "SMR": "2026-12-28T18:29:47+00:00",
-  "TSM": "2026-12-28T18:29:47+00:00",
-  "USAR": "2026-12-28T18:29:47+00:00",
+  "AMD": "2026-12-29T18:29:47+00:00",
+  "ANT": "2026-12-29T18:29:47+00:00",
+  "CRWV": "2026-12-29T18:29:47+00:00",
+  "FRVO": "2026-12-29T18:29:47+00:00",
+  "GFS": "2026-12-29T18:29:47+00:00",
+  "INTC": "2026-12-29T18:29:47+00:00",
+  "LAES": "2026-12-29T18:29:47+00:00",
+  "LIS": "2026-12-29T18:29:47+00:00",
+  "LPTH": "2026-12-29T18:29:47+00:00",
+  "NVDA": "2026-12-29T18:29:47+00:00",
+  "ORCL": "2026-12-29T18:29:47+00:00",
+  "SMCI": "2026-12-29T18:29:47+00:00",
+  "SMR": "2026-12-29T18:29:47+00:00",
+  "TSM": "2026-12-29T18:29:47+00:00",
+  "USAR": "2026-12-29T18:29:47+00:00",
   "UUUU": "2026-12-28T19:29:41+00:00",
   "XE": "2026-12-28T19:29:41+00:00",
   "NSCL": "2026-12-18T13:29:34+00:00",
@@ -103,7 +103,7 @@
   "9880.HK": "2026-12-29T04:29:39+00:00",
   "ELPW": "2026-12-29T12:29:46+00:00"
  },
- "aktualisiert": "2026-12-29T17:29:40+00:00",
+ "aktualisiert": "2026-12-29T18:29:47+00:00",
  "events": [
   {
    "id": "478600400c2a",
@@ -1012,7 +1012,7 @@
     "umsatz_ist": 21162352.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1067,7 +1067,7 @@
     "umsatz_ist": 19345000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2559,7 +2559,7 @@
     "umsatz_ist": 1494243284000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -3226,14 +3226,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
-     "berechnet": true
-    },
-    {
      "ticker": "CEG",
      "firma_key": "constellation energy",
      "name": "Constellation Energy",
@@ -3527,14 +3519,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
-     "berechnet": true
-    },
-    {
      "ticker": "CEG",
      "firma_key": "constellation energy",
      "name": "Constellation Energy",
@@ -3817,7 +3801,7 @@
     "umsatz_ist": 16513000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4571,7 +4555,7 @@
     "umsatz_ist": 13377000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4681,7 +4665,7 @@
     "umsatz_ist": 19945832000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5037,7 +5021,7 @@
     "umsatz_ist": 1899000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5584,7 +5568,7 @@
     "umsatz_ist": 281000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6354,7 +6338,7 @@
     "umsatz_ist": 116000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -6591,7 +6575,7 @@
     "umsatz_ist": 3002000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8092,7 +8076,7 @@
     "umsatz_ist": 3661000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -8147,7 +8131,7 @@
     "umsatz_ist": 20762654.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9341,14 +9325,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
-     "berechnet": true
-    },
-    {
      "ticker": "CEG",
      "firma_key": "constellation energy",
      "name": "Constellation Energy",
@@ -10263,7 +10239,7 @@
     "umsatz_ist": 115844000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11742,7 +11718,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12276,7 +12252,7 @@
     "ticker": "NVDA"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12485,7 +12461,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13321,7 +13297,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16569,7 +16545,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -17298,7 +17274,7 @@
     "umsatz_ist": 22089000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -18446,6 +18422,14 @@
      "name": "enQase",
      "score": 32,
      "relevance_reason": "enQase – Branchenbegriff: Quantum (Sektor Quantencomputing)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "quantum art",
+     "name": "Quantum Art",
+     "score": 32,
+     "relevance_reason": "Quantum Art – Branchenbegriff: Quantum (Sektor Quantencomputing)",
      "berechnet": true
     }
    ],
@@ -25016,7 +25000,7 @@
     "ticker": "GFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31178,7 +31162,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31226,7 +31210,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -31274,7 +31258,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -31560,7 +31544,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32004,7 +31988,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32582,7 +32566,7 @@
     "ticker": "ORCL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33619,7 +33603,7 @@
     "umsatz_konsens": 1711868195920.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-24T15:29:40Z",
    "aenderungen": [
     {
@@ -36278,7 +36262,7 @@
     "umsatz_konsens": 15617278600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38153,7 +38137,7 @@
     "umsatz_konsens": 17056738549.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38206,7 +38190,7 @@
     "umsatz_konsens": 20453681600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39444,7 +39428,7 @@
     "umsatz_konsens": 2003506390.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39621,7 +39605,7 @@
     "umsatz_konsens": 25100000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41763,7 +41747,7 @@
     "umsatz_konsens": 130445035360.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41816,7 +41800,7 @@
     "umsatz_konsens": 4844690590.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42044,7 +42028,7 @@
     "umsatz_konsens": 310200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44487,7 +44471,7 @@
     "ticker": "TSM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44540,7 +44524,7 @@
     "umsatz_konsens": 5272400.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44593,7 +44577,7 @@
     "umsatz_konsens": 23833286250.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44817,7 +44801,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46280,7 +46264,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46718,7 +46702,7 @@
     "umsatz_konsens": 34347500.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-28T18:29:47Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46780,7 +46764,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46892,7 +46876,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -51798,7 +51782,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52885,7 +52869,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54740,7 +54724,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71872,7 +71856,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71920,7 +71904,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -71968,7 +71952,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -72016,7 +72000,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -72064,11 +72048,59 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|cato networks"
+   ]
+  },
+  {
+   "id": "9e9be1ff5c35",
+   "dedupe_key": "termine||2027-12-31|börsengang dmint",
+   "key": "agenda|Börsengang|dmint",
+   "serie": "agenda|Börsengang|dmint",
+   "fenster_tage": 400,
+   "category": "corporate",
+   "subtype": "ipo",
+   "title": "Börsengang: DMINT",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "dmint",
+     "name": "DMINT",
+     "score": 100,
+     "relevance_reason": "DMINT – eigener Termin (Börsengang, Quelle: Meldungen)",
+     "zusatz": "DMINT – direkt genannt: DMINT"
+    }
+   ],
+   "importance": 2,
+   "source": "termine",
+   "source_url": "",
+   "sources": [
+    {
+     "source": "termine",
+     "url": ""
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-29T18:29:47Z",
+   "last_changed": "2026-12-29T18:29:47Z",
+   "aenderungen": [],
+   "keys": [
+    "agenda|Börsengang|dmint"
    ]
   },
   {
@@ -72112,7 +72144,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72160,7 +72192,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -72208,7 +72240,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -72256,7 +72288,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72304,7 +72336,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -72352,7 +72384,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -72408,7 +72440,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72455,7 +72487,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72503,7 +72535,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72551,7 +72583,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72599,11 +72631,59 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|scripbox"
+   ]
+  },
+  {
+   "id": "909e9f436e02",
+   "dedupe_key": "termine||2027-12-31|börsengang soteria battery innovation group",
+   "key": "agenda|Börsengang|soteria battery innovation",
+   "serie": "agenda|Börsengang|soteria battery innovation",
+   "fenster_tage": 400,
+   "category": "corporate",
+   "subtype": "ipo",
+   "title": "Börsengang: Soteria Battery Innovation Group",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "soteria battery innovation",
+     "name": "Soteria Battery Innovation Group",
+     "score": 100,
+     "relevance_reason": "Soteria Battery Innovation Group – eigener Termin (Börsengang, Quelle: Meldungen)",
+     "zusatz": "Soteria Battery Innovation Group – direkt genannt: Soteria Battery Innovation Group"
+    }
+   ],
+   "importance": 2,
+   "source": "termine",
+   "source_url": "",
+   "sources": [
+    {
+     "source": "termine",
+     "url": ""
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2026-12-29T18:29:47Z",
+   "last_changed": "2026-12-29T18:29:47Z",
+   "aenderungen": [],
+   "keys": [
+    "agenda|Börsengang|soteria battery innovation"
    ]
   },
   {
@@ -72647,7 +72727,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -72703,7 +72783,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72751,7 +72831,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T17:29:40Z",
+   "retrieved_at": "2026-12-29T18:29:47Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -73613,15 +73693,15 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 25,
-   "abgerufen_am": "2026-12-29T17:29:40+00:00"
+   "anzahl": 27,
+   "abgerufen_am": "2026-12-29T18:29:47+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-29T17:29:40+00:00"
+   "anzahl": 31,
+   "abgerufen_am": "2026-12-29T18:29:47+00:00"
   },
   "house": {
    "ok": true,
@@ -73726,7 +73806,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-29T17:29:40+00:00"
+   "abgerufen_am": "2026-12-29T18:29:47+00:00"
   },
   "bea": {
    "ok": true,

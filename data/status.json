@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-29T17:29:40+00:00",
- "ende": "2026-12-29T17:31:06+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 70,
+ "letzter_lauf": "2026-12-29T18:29:47+00:00",
+ "ende": "2026-12-29T18:33:12+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 81,
  "uebersprungen": 9,
- "verarbeitet": 0,
- "offen": 70,
- "neue_bewertungen": 0,
+ "verarbeitet": 81,
+ "offen": 0,
+ "neue_bewertungen": 6,
  "anbieter": "gemini",
  "modell_fehler": [
   "gemini-3.5-flash-lite: überlastet",
@@ -16,30 +16,34 @@
   "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
   "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
- "ki_anfragen": 2,
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
-   "gemini-3.5-flash-lite": 2
+   "gemini-4-hydrogen": 9,
+   "gemini-3.5-flash-lite": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
-   "bewertung": true
+   "analyse": true,
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 111,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "firmen_mit_analyse_pflicht": 114,
+  "ohne_analyse": [
+   "novafusionx",
+   "quantum art",
+   "soteria battery innovation"
+  ],
+  "aelteste_analyse_stunden": 24.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,25 +63,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 16,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 66
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 31
+  "eintraege": 33
  },
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 638,
-  "neu": 0
+  "eintraege": 640,
+  "neu": 2
  },
  "trefferquote": {
   "ok": true,
@@ -85,19 +89,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
  "analysen": 0,
- "analyse_hinweis": "",
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 18,
+   "anzahl": 20,
    "fehler": ""
   },
   {
@@ -115,7 +119,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 277,
+   "anzahl": 278,
    "fehler": ""
   },
   {
