@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-29T11:29:44+00:00",
- "ende": "2026-12-29T11:31:14+00:00",
+ "letzter_lauf": "2026-12-29T12:29:46+00:00",
+ "ende": "2026-12-29T12:41:32+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
- "uebersprungen": 17,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "neue_meldungen": 30,
+ "uebersprungen": 14,
+ "verarbeitet": 30,
+ "offen": 0,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
-   "gemini-4-hydrogen": 2
+   "gemini-4-hydrogen": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -24,16 +24,15 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0
+  "bewertung_fehler": 0,
+  "analyse_pause": {}
  },
- "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 111,
-  "ohne_analyse": [
-   "mangoboost"
-  ],
-  "aelteste_analyse_stunden": 22.9,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 18.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -58,9 +57,9 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
-  "kuerzel": 65
+  "fehler": "",
+  "abgerufen": 25,
+  "kuerzel": 66
  },
  "termine": {
   "ok": true,
@@ -68,10 +67,10 @@
   "eintraege": 31
  },
  "kalender": {
-  "ok": true,
-  "fehler": "",
-  "eintraege": 628,
-  "neu": 0
+  "ok": false,
+  "fehler": "europarl: HTTP 503",
+  "eintraege": 638,
+  "neu": 10
  },
  "trefferquote": {
   "ok": true,
@@ -79,19 +78,19 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 4,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 4,
    "fehler": ""
   },
   {
@@ -109,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 254,
+   "anzahl": 260,
    "fehler": ""
   },
   {

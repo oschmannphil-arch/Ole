@@ -30158,5 +30158,217 @@
   "veroeffentlicht": "2026-12-29T08:35:21+00:00",
   "bewertet_am": "2026-12-29T10:33:36+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "792c559ce8d3668b",
+  "firma": "Elong Power",
+  "firma_key": "elong power",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das ausländische Unternehmen Elong Power Holding hat bei der US-Börsenaufsicht SEC ein Formular F-1 für einen Börsengang in den USA eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit der Einreichung des F-1-Formulars ist der formale Prozess für ein US-Listing gestartet. Elong Power ist im Bereich Batterien und Energiespeicher tätig, einem Wachstumsmarkt, allerdings liegen aus der knappen Meldung keine Details zu Umsatz oder Technologievorsprung vor.",
+  "risiken": "Hoher Wettbewerbsdruck im globalen Batteriemarkt sowie geopolitische und regulatorische Risiken für ausländische Emittenten in den USA.",
+  "boersenkuerzel": "ELPW",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "FLNC"
+  ],
+  "aliase": [
+   "Elong Power Holding Ltd."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag ausländischer Firma (F-1): Elong Power Holding Ltd.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2015691/000149315226058548/0001493152-26-058548-index.htm",
+  "veroeffentlicht": "2026-12-29T11:11:27+00:00",
+  "bewertet_am": "2026-12-29T12:35:45+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 75,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "54656fec07cbd4a0",
+  "firma": "Soteria Battery Innovation Group",
+  "firma_key": "soteria battery innovation",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Soteria Battery Innovation Group hat bei der SEC ein S-1-Formular für einen geplanten Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Die Einreichung des S-1-Prospekts zeigt konkrete Börsenpläne. Soteria entwickelt Sicherheitskomponenten für Lithium-Ionen-Batterien, was angesichts wachsender Anforderungen an Energiespeicher und Elektromobilität ein relevantes Nischenfeld darstellt.",
+  "risiken": "Die Kommerzialisierung und Skalierung neuer Batteriematerialien ist kapitalintensiv und hängt stark von der Akzeptanz großer Zellhersteller ab.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "SLDP"
+  ],
+  "aliase": [
+   "Soteria Battery Innovation Group Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Soteria Battery Innovation Group Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1807687/000121390026133301/0001213900-26-133301-index.htm",
+  "veroeffentlicht": "2026-12-29T02:52:03+00:00",
+  "bewertet_am": "2026-12-29T12:35:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0a4283ec825ef3ff",
+  "firma": "Soteria Battery Innovation Group",
+  "firma_key": "soteria battery innovation",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Soteria Battery Innovation Group hat den Antrag für einen Börsengang an der NYSE American gestellt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Die Meldung bestätigt den S-1-Antrag und konkretisiert das geplante Handelssegment (NYSE American). Als Entwickler von Batterie-Sicherheitstechnologie bedient das Unternehmen einen wachsenden Bedarf in der Energiespeicher-Lieferkette.",
+  "risiken": "Ein Listing an der NYSE American deutet oft auf eine kleinere Marktkapitalisierung hin, was mit höherer Kursvolatilität und Finanzierungsrisiken einhergehen kann.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "SLDP"
+  ],
+  "aliase": [
+   "Soteria Battery Innovation Group Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Soteria Battery Innovation Group files for IPO on NYSE American By Investing.com - Investing.com Nigeria",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFRUdVNTdVp3WFRTTWtTUHZyRkRpSkVvSGVBaEVZWGZHNmtQZHRLelZqZVlYY2ZwdFB1OFRVWUE2OTM3aEprT1VQTTVHeWItcUllWExlTDBTRGlyY3U3VnVyMlQ2X19yNXRzRHVLRkVxdmdBd2h2cVJYb2p1T2hWeFkxel9Rc3JhLWZtOUI4Qm1YYThpRTVOd1dHb0pUVEcyRXNCTHJZeWZsVUFSTjhGZUNkMjFOOEtrOS10NE90dDlGQ3c?oc=5",
+  "veroeffentlicht": "2026-12-29T11:24:59+00:00",
+  "bewertet_am": "2026-12-29T12:35:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9e4296b9e22991ca",
+  "firma": "JTRON Technology",
+  "firma_key": "jtron",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Der Halbleiter-Testdienstleister ChipMOS beteiligt sich an einer Privatplatzierung von JTRON Technology, um die Wartungskapazitäten für Testequipment und Smart Manufacturing auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Nachfrage nach Halbleitertests übersteigt laut Meldung die aktuellen Kapazitäten, was Zulieferern wie JTRON Technology Rückenwind gibt. Die strategische Beteiligung durch den etablierten Player ChipMOS validiert das Geschäftsmodell.",
+  "risiken": "Die Halbleiterindustrie ist zyklisch, und detaillierte Finanzdaten zu JTRON Technology liegen nicht vor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IMOS",
+   "TER",
+   "COHU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "ChipMOS ANNOUNCES PARTICIPATION IN JTRON TECHNOLOGY'S PRIVATE PLACEMENT AS SEMICONDUCTOR TEST DEMAND OUTPACES CAPACITY",
+  "url": "https://www.prnewswire.com/news-releases/chipmos-announces-participation-in-jtron-technologys-private-placement-as-semiconductor-test-demand-outpaces-capacity-302975694.html",
+  "veroeffentlicht": "2026-12-29T11:00:00+00:00",
+  "bewertet_am": "2026-12-29T12:35:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "08129a0ef9600b4b",
+  "firma": "Frore Systems",
+  "firma_key": "frore systems",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Frore Systems kooperiert mit Broadcom, um dessen nächste Generation von 3.5D-KI-Beschleunigern (XPUs) mit der eigenen LiquidJet-Flüssigkeitskühlung auszustatten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die Kühlung von Multi-Kilowatt-KI-Chips ist einer der größten Engpässe in modernen Rechenzentren. Eine direkte Partnerschaft mit einem Schwergewicht wie Broadcom unterstreicht die technologische Relevanz von Frore Systems erheblich.",
+  "risiken": "Hohe Anforderungen an die Massenfertigung und Zuverlässigkeit im Rechenzentrumsbetrieb sowie Wettbewerb durch etablierte Kühllösungsanbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "VRT",
+   "AVGO",
+   "NVT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Frore Systems Collaborates with Broadcom to Deliver LiquidJet to Cool Next-Generation 3.5D AI XPUs",
+  "url": "https://www.prnewswire.com/news-releases/frore-systems-collaborates-with-broadcom-to-deliver-liquidjet-to-cool-next-generation-3-5d-ai-xpus-302975480.html",
+  "veroeffentlicht": "2026-12-29T10:51:00+00:00",
+  "bewertet_am": "2026-12-29T12:35:45+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
