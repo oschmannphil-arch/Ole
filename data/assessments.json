@@ -27628,7 +27628,7 @@
   "item_id": "274064c8e8e29304",
   "firma": "Cerebras Systems",
   "firma_key": "cerebras systems",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI",
    "Halbleiter"
@@ -27644,7 +27644,7 @@
    "staat": 4
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "mittel",
   "begruendung": "Cerebras entwickelt massive KI-Prozessoren (Wafer-Scale Engine) und stand im Fokus von Börsenplänen, sieht sich nun aber rechtlichen Hürden aus der IPO-Phase gegenüber.",
   "risiken": "Rechtsstreitigkeiten und Klagen im Umfeld des Börsengangs können das Vertrauen der Investoren belasten und die finanzielle Flexibilität einschränken.",
@@ -27665,10 +27665,7 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
   "veroeffentlicht": "2026-12-27T01:05:00+00:00",
   "bewertet_am": "2026-12-27T02:30:54+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste"
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "a16c47b4abf1335c",
@@ -28633,7 +28630,7 @@
   "item_id": "c44d35f40da4f211",
   "firma": "X-energy",
   "firma_key": "x energy",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -28648,11 +28645,11 @@
    "staat": 8
   },
   "score": 81,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 50,
   "sicherheit": "mittel",
   "begruendung": "X-Energy entwickelt fortschrittliche kleine modulare Reaktoren (SMRs), die für die künftige Stromversorgung von KI-Rechenzentren hochrelevant sind.",
   "risiken": "Hohe Entwicklungskosten und lange Genehmigungsverfahren.",
-  "boersenkuerzel": "XE",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "OKLO",
    "BWXT",
@@ -28669,11 +28666,7 @@
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdTl3TGNFLWRqTmlGNUIwNkJ1RUdBMkt3cF9mTUZVWnl4cVVLMlFVMWFPV21fQUVrMDM4WVZjSW1nbDlZV05yZDc5UjBjcnIyc2tVbjdn?oc=5",
   "veroeffentlicht": "2026-12-28T02:59:33+00:00",
   "bewertet_am": "2026-12-28T06:31:11+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 50,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "46cdcea08a4d57e2",
@@ -29835,5 +29828,89 @@
   "veroeffentlicht": "2026-12-29",
   "bewertet_am": "2026-12-29T04:30:54+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0daf5e5aba0d62e5",
+  "firma": "SB Energy",
+  "firma_key": "sb energy",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "SoftBank hat den geplanten Börsengang seiner Energietochter SB Energy vorerst pausiert, was Fragen zur aktuellen Dynamik beim Ausbau von KI-Rechenzentren aufwirft.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 5
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "SB Energy profitiert grundsätzlich vom enormen Strombedarf für KI-Rechenzentren und hat mit SoftBank einen kapitalstarken Eigentümer. Die nun gemeldete Pausierung des Börsengangs deutet jedoch auf Unsicherheiten bei der Bewertung oder dem Marktumfeld hin.",
+  "risiken": "Die Pausierung des IPOs könnte auf eine Abkühlung der Nachfrage oder Finanzierungsengpässe im Rechenzentrums-Sektor hindeuten. Zudem ist das Energiegeschäft kapitalintensiv und stark von regulatorischen Rahmenbedingungen abhängig.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NEE",
+   "CEG",
+   "VST"
+  ],
+  "aliase": [
+   "SB Energy Global"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SoftBank Pauses SB Energy IPO: Is the AI Data Centre Boom Hitting a Wall? - MEXC",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaEUya3BobUFwcVMzanpEM0RxVnBXeGdLWnhyV3JFSDZqMXNLZllWNUpleEpsY3Exb2FUUV9SbUstbVY5dXAxQllYaVdsZmoyOXRuOFN1WHB6ZnRxWFRDOHNqdzYyOW4takRXcFQyZ2ZWaEs3dXRXSjFORU9CTWdlV3RXcGE?oc=5",
+  "veroeffentlicht": "2026-12-28T04:48:28+00:00",
+  "bewertet_am": "2026-12-29T06:36:11+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "f236ed4646e1341c",
+  "firma": "RobbyAnt",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das von der Ant Group gegründete Robotik-Unternehmen RobbyAnt hat eine außergewöhnlich große Series-A-Finanzierungsrunde in Höhe von 840 Millionen US-Dollar abgeschlossen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine Series-A-Runde von 840 Millionen US-Dollar signalisiert starkes Vertrauen der Investoren und enorme Ressourcen für Forschung und Skalierung in der Robotik. Die Herkunft aus der Ant Group bietet zudem Zugang zu Kapital und technologischem Ökosystem.",
+  "risiken": "Über die konkrete Technologie, Umsätze und Kommerzialisierungsreife von RobbyAnt ist in der Meldung nichts bekannt. Zudem bestehen im Robotik-Sektor hoher Wettbewerb sowie geopolitische Risiken für chinesische Technologieunternehmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "ISRG",
+   "TSLA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 840.0,
+  "quelle": "google_news",
+  "titel": "Ant Group-founded robotics firm RobbyAnt raises $840M Series A - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQczlaU0pBUXNFY3pVTGcyNUx6VHJNaW9lWEM1QWxaOHBRMlZXdVBzRGlCSWNTS3RjX2NUSGtFalBaa2VWTl84QXNHcjNKeVc3aGJrVmtySHg1X1h3d2xUekFrRlE4eXhmOGNmNUlZclZSeWxvdFpDWTB4Z0lyTnhwMm9qajNKZHB4dmtvQUs5eUo1RUpkdlRMZW5tRVdpREFxUGVOMWU1djZQQQ?oc=5",
+  "veroeffentlicht": "2026-12-29T05:03:45+00:00",
+  "bewertet_am": "2026-12-29T06:36:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
