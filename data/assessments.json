@@ -31230,5 +31230,204 @@
   "veroeffentlicht": "2026-12-29T20:11:00+00:00",
   "bewertet_am": "2026-12-29T20:59:18+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "75d1ba9fc9d5daf8",
+  "firma": "Siris Performance Acquisition",
+  "firma_key": "siris performance acquisition",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Siris Performance Acquisition Corp. hat ein Formular S-1 für einen Börsengang bei der SEC eingereicht.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 3,
+   "wertschoepfung": 4,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 38,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen hat offiziell das S-1 Formular eingereicht, was den regulären Weg eines SPACs oder IPOs darstellt. Genauere Zielbranchen oder operative Details sind aus der reinen Einreichung noch nicht umfassend ersichtlich.",
+  "risiken": "Da es sich um eine Zweckgesellschaft (SPAC) oder einen frühen IPO-Kandidaten handeln kann, besteht das Risiko des Scheiterns oder unklarer Zielinvestitionen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [],
+  "aliase": [
+   "Siris Performance Acquisition Corp."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Siris Performance Acquisition Corp.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2167374/000121390026133632/0001213900-26-133632-index.htm",
+  "veroeffentlicht": "2026-12-29T22:26:39+00:00",
+  "bewertet_am": "2026-12-29T22:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "765be597e7df5779",
+  "firma": "Valion Bio",
+  "firma_key": "valion bio",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Valion Bio hat einen S-1 IPO-Antrag bei der US-Börsenaufsicht SEC eingereicht.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 4,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die formgerechte Einreichung des S-1 Formulars zeigt konkrete Absichten für den Gang an die Börse. Biotechnologie und Pharma sind kapitalintensiv, weshalb der Schritt typisch ist.",
+  "risiken": "Hohe regulatorische Hürden im Biotech-Sektor und ungarantierten klinischen beziehungsweise kommerziellen Erfolg.",
+  "boersenkuerzel": "VBIO",
+  "vergleichsfirmen": [],
+  "aliase": [
+   "Valion Bio, Inc."
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Valion Bio, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1787740/000168316826009811/0001683168-26-009811-index.htm",
+  "veroeffentlicht": "2026-12-29T22:22:00+00:00",
+  "bewertet_am": "2026-12-29T22:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "b765321c29f9e06f",
+  "firma": "Draftype",
+  "firma_key": "draftype",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das südkoreanische KI-Startup Draftype hat in einer Series-B-Finanzierungsrunde 3 Milliarden Won eingesammelt.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 6,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 1
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 30,
+  "sicherheit": "mittel",
+  "begruendung": "Draftype nutzt KI für Außenwerbung und Marketing. Die frischen Mittel aus der Series B helfen beim Ausbau, ein IPO ist jedoch noch in weiter Ferne.",
+  "risiken": "Starke Konkurrenz im Bereich generativer KI-Anwendungen für Marketing und Werbung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.2,
+  "quelle": "google_news",
+  "titel": "AI Outdoor Ad Startup Draftype Raises 3 Billion Won in Series B - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaGNHT05TNldiOTNZS1hldGIzNTBqV2xjRE1WXzZLZ2c1NGN5Y2NILUI5cGgyY1lhTEZZX1diOWZ6bmp4RHItREYwOFVBaHMyUHdUWi1haHQ5c3hsaU12Y24wa0U2YXhPbFN1STBvc3JTT1lLdjlscDdwOGxVcEJhVVZwaHBCbEQ2SURzRDdoQzRmU2YwX2Y4dFR4SjhkUQ?oc=5",
+  "veroeffentlicht": "2026-12-29T20:30:15+00:00",
+  "bewertet_am": "2026-12-29T22:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ce027fb631008874",
+  "firma": "Green Data Center Real Estate",
+  "firma_key": "green data center real estate",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Green Data Center Real Estate hat eine neue Finanzierungsrunde über ein SEC Form D gemeldet.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 8,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 59,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Rechenzentren und grüne Energieinfrastruktur erleben massiven Rückenwind durch den KI-Boom. Das Form D zeigt frisches Kapital.",
+  "risiken": "Hoher Kapitalbedarf und steigende Energiekosten beziehungsweise Netzauslastungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [
+   "Green Data Center Real Estate Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Green Data Center Real Estate Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2140404/000214040426000009/0002140404-26-000009-index.htm",
+  "veroeffentlicht": "2026-12-29T21:36:27+00:00",
+  "bewertet_am": "2026-12-29T22:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "da359dd9c9dedfa5",
+  "firma": "Verros Robotics",
+  "firma_key": "verros robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Verros Robotics hat über ein SEC Form D eine Finanzierungsrunde bei den Behörden angemeldet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Robotik-Unternehmen benötigen viel Kapital für Entwicklung und Hardware-Fertigung. Die Form-D-Meldung belegt den Kapitalzufluss.",
+  "risiken": "Hohe Entwicklungskosten und starker internationaler Wettbewerb in der Robotik.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [
+   "Verros Robotics, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Verros Robotics, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2169020/000216902026000001/0002169020-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-29T21:24:25+00:00",
+  "bewertet_am": "2026-12-29T22:31:17+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

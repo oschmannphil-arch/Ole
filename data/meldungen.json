@@ -278,6 +278,24 @@
    "firma": "A.D.A.M. Innovations",
    "text": "hat einen Börsengang beantragt",
    "url": ""
+  },
+  {
+   "id": "antrag|siris performance acquisition",
+   "zeit": "2026-12-29T22:29:43+00:00",
+   "art": "antrag",
+   "firma_key": "siris performance acquisition",
+   "firma": "Siris Performance Acquisition",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
+  },
+  {
+   "id": "volumen|sangrix|2026-12-29",
+   "zeit": "2026-12-29T22:29:43+00:00",
+   "art": "volumen",
+   "firma_key": "sangrix",
+   "firma": "SANGRIX",
+   "text": "Handelsvolumen am 29.12. 47-mal so hoch wie üblich, Kurs -12,0 %",
+   "url": ""
   }
  ],
  "stand": {
@@ -617,7 +635,12 @@
   "a d a m innovations": "IPO-Antrag",
   "orrön energy": "Sonstiges",
   "munters": "Börsengang erfolgt",
-  "general intelligence systems": "Finanzierungsrunde"
+  "general intelligence systems": "Finanzierungsrunde",
+  "siris performance acquisition": "IPO-Antrag",
+  "valion bio": "Börse",
+  "draftype": "Finanzierungsrunde",
+  "green data center real estate": "Finanzierungsrunde",
+  "verros robotics": "Finanzierungsrunde"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }
