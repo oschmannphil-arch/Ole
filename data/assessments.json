@@ -29597,5 +29597,122 @@
   "veroeffentlicht": "2026-12-28T22:02:39+00:00",
   "bewertet_am": "2026-12-28T22:35:51+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "556b872a7052e457",
+  "firma": "Mistral AI",
+  "firma_key": "mistral",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Der französische KI-Entwickler Mistral AI war Ziel eines Cyberangriffs (Sandbox Credential Theft), was zeigt, dass Angriffe von Big Tech vermehrt auf KI-Startups übergreifen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Mistral AI ist einer der führenden europäischen LLM-Entwickler mit hoher technologischer Relevanz, allerdings handelt es sich hier um einen Sicherheitsvorfall und keine Finanzierungs- oder IPO-Meldung.",
+  "risiken": "Cybersicherheitsrisiken und potenzieller Abfluss von proprietärem Modellwissen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "France's Mistral AI Hit in Sandbox Credential Theft as Cyberattacks Extend From Big Tech to AI Startups - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlR3JYbnE5MHlqSWpXSnJoMjRmVTlSbjhzUFczakdPU0szaHRUODBhWFJTeDVVWTRjSUVhRzNhb2pZamd0eE1Ldk5QaElsbnBudU5FNkVQTnVkWWNYQVJhZVFOckExSmU2eHpYZXo4YW1LVlBQRlE?oc=5",
+  "veroeffentlicht": "2026-12-28T22:25:00+00:00",
+  "bewertet_am": "2026-12-29T00:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "c091fa62bc3cc3ad",
+  "firma": "NuScale Power",
+  "firma_key": "nuscale power",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "NuScale Power steht vor Herausforderungen, nachdem ein wichtiges Projekt in Rumänien nicht weiterverfolgt wurde, was Fragen zur globalen Zukunft der SMR-Technologie aufwirft.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NuScale ist ein bekannter Entwickler von Small Modular Reactors (SMRs) für saubere Energie, leidet jedoch unter Auftragsrückschlägen.",
+  "risiken": "Verzögerungen bei internationalen Projekten und hohe Kapitalintensität.",
+  "boersenkuerzel": "SMR",
+  "vergleichsfirmen": [
+   "OKLO",
+   "BWXT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Is There a Future for NuScale Power (SMR) After Losing Romania? - Yahoo Finance",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWGdjYUctcFpuYUlOT2RzTFdnZ0ZYUGhFalRwQjJJUTBnZTV1ZFZ3M0l6YzRRbGxQNzdDSW52SDZsaGhfbFdxdzNjNHdfN2xySXBFQzdmNFJYcFdWTGNuT0FFQ3RuOEJUYldnX1A4aXNSYXJESHQ2NFVyZm5XdUVmd19xZkVmNGxfU2RhUUpyVTFCUQ?oc=5",
+  "veroeffentlicht": "2026-12-28T21:35:01+00:00",
+  "bewertet_am": "2026-12-29T00:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "0f322f1aa9847c42",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Oklos Groves-1 Reaktorprojekt in Texas hat vom US-Energieministerium (DOE) grünes Licht für uneingeschränkte Forschungsoperationen erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die behördliche Freigabe durch das DOE ist ein wichtiger Meilenstein für die Kommerzialisierung der fortgeschrittenen Nukleartechnologie von Oklo zur Versorgung von Rechenzentren und Energiebedarf.",
+  "risiken": "Regulatorische Hürden und lange Entwicklungszyklen in der Nuklearindustrie.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "SMR",
+   "CCJ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oklo’s Groves-1 reactor in Texas gets DOE green light for unrestricted research operations - Energies Media",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8waDF3eGI5UGltM1l2ajFsZTJlbUZLcG5KU3BPTHBJYkFVS29BejNMdE1CVmE4Z0pJY3N1OFBfNlladGJ2X1pTZG5fY2loRU1IZmlTbnVld0Rnc3NCR0NUYzl6STJMV29fWXBfT0F6bHFMT0N0X2FxWUdlR0NFdw?oc=5",
+  "veroeffentlicht": "2026-12-28T23:05:31+00:00",
+  "bewertet_am": "2026-12-29T00:30:57+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

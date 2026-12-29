@@ -1,7 +1,7 @@
 {
  "anthropic": {
   "cik": 2130357,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-01",
@@ -151,8 +151,26 @@
  },
  "globalfoundries": {
   "cik": 1709048,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Azar Samak L (Chief Legal Officer), 335 Aktien für 12.680 $",
+    "acc": "0001709048-26-000277",
+    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000277/xslF345X06/wk-form4_1798491740.xml",
+    "dokument": "xslF345X06/wk-form4_1798491740.xml",
+    "details": {
+     "insider": "Azar Samak L",
+     "rolle": "Chief Legal Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 335,
+     "verkauf_usd": 12680
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-18",
     "form": "4",
@@ -440,30 +458,12 @@
      "verkauf_usd": 16053
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-29",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Raman Pradheepa (Chief People Officer), 2.145 Aktien für 104.740 $",
-    "acc": "0001628280-26-063835",
-    "url": "https://www.sec.gov/Archives/edgar/data/1709048/000162828026063835/xslF345X06/wk-form4_1790714934.xml",
-    "dokument": "xslF345X06/wk-form4_1790714934.xml",
-    "details": {
-     "insider": "Raman Pradheepa",
-     "rolle": "Chief People Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 2145,
-     "verkauf_usd": 104740
-    },
-    "signal": "verkauf"
    }
   ]
  },
  "amd": {
   "cik": 2488,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -811,7 +811,7 @@
  },
  "oracle": {
   "cik": 1341439,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-15",
@@ -1168,7 +1168,7 @@
  },
  "intel": {
   "cik": 50863,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-11-04",
@@ -1366,7 +1366,7 @@
  },
  "x energy": {
   "cik": 2088896,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-28",
@@ -3916,8 +3916,26 @@
  },
  "fervo energy": {
   "cik": 1853868,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Gradl Christian (SVP, GeoBlock Factory), 27.767 Aktien für 472.039 $",
+    "acc": "0001628280-26-081332",
+    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026081332/xslF345X06/wk-form4_1798497923.xml",
+    "dokument": "xslF345X06/wk-form4_1798497923.xml",
+    "details": {
+     "insider": "Gradl Christian",
+     "rolle": "SVP, GeoBlock Factory",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 27767,
+     "verkauf_usd": 472039
+    },
+    "signal": "verkauf"
+   },
    {
     "datum": "2026-12-16",
     "form": "4",
@@ -6102,7 +6120,7 @@
  },
  "spacex": {
   "cik": 1181412,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-23",
@@ -6216,7 +6234,7 @@
  },
  "palantir": {
   "cik": 1321655,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-21",
@@ -6708,8 +6726,44 @@
  },
  "nvidia": {
   "cik": 1045810,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: HUDSON DAWN E (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001219888-26-000004",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml",
+    "dokument": "xslF345X06/wk-form4_1798494426.xml",
+    "details": {
+     "insider": "HUDSON DAWN E",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: HUANG JEN HSUN (President and CEO, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001197649-26-000017",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml",
+    "dokument": "xslF345X06/wk-form4_1798494380.xml",
+    "details": {
+     "insider": "HUANG JEN HSUN",
+     "rolle": "President and CEO, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-16",
     "form": "4",
@@ -7047,7 +7101,7 @@
  },
  "alphabet": {
   "cik": 1652044,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-17",
@@ -7696,30 +7750,12 @@
      "verkauf_usd": 28257
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-29",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: WALKER JOHN KENT (President, Global Affairs, CLO) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001193125-26-408019",
-    "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526408019/xslF345X06/ownership.xml",
-    "dokument": "xslF345X06/ownership.xml",
-    "details": {
-     "insider": "WALKER JOHN KENT",
-     "rolle": "President, Global Affairs, CLO",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
  "constellation energy": {
   "cik": 1868275,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -8487,7 +8523,7 @@
  },
  "lockheed martin": {
   "cik": 936468,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-08",
@@ -8673,7 +8709,7 @@
  },
  "amazon": {
   "cik": 1018724,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-04",
@@ -9054,7 +9090,7 @@
  },
  "quantinuum": {
   "cik": 2110105,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -9123,7 +9159,7 @@
  },
  "ionq": {
   "cik": 1824920,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -9345,7 +9381,7 @@
  },
  "tsmc": {
   "cik": 1046179,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-28",
@@ -10338,7 +10374,7 @@
  },
  "vistra": {
   "cik": 1692819,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-22",
@@ -10800,7 +10836,7 @@
  },
  "nebius": {
   "cik": 1513845,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
    {
     "datum": "2026-12-03",
@@ -12066,8 +12102,26 @@
  },
  "nano nuclear energy": {
   "cik": 1923891,
-  "abgerufen_am": "2026-12-28T20:29:45+00:00",
+  "abgerufen_am": "2026-12-29T00:29:46+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-28",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Verkauf: Berl Seth Jason (Aufsichtsrat), 1.484 Aktien für 11.830 $",
+    "acc": "0001493152-26-058473",
+    "url": "https://www.sec.gov/Archives/edgar/data/1923891/000149315226058473/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Berl Seth Jason",
+     "rolle": "Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 1484,
+     "verkauf_usd": 11830
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-07",
     "form": "4",
@@ -12460,15 +12514,6 @@
     "acc": "0001213900-26-111153",
     "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026111153/ea0309112-8k425_silicon.htm",
     "dokument": "ea0309112-8k425_silicon.htm"
-   },
-   {
-    "datum": "2026-09-29",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): sonstiges Ereignis",
-    "acc": "0001213900-26-104762",
-    "url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026104762/ea0306963-8k425_silicon.htm",
-    "dokument": "ea0306963-8k425_silicon.htm"
    }
   ]
  },
