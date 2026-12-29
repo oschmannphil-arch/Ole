@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-29T14:29:42+00:00",
- "ende": "2026-12-29T14:31:24+00:00",
+ "letzter_lauf": "2026-12-29T15:29:45+00:00",
+ "ende": "2026-12-29T15:31:29+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 29,
- "uebersprungen": 22,
- "verarbeitet": 29,
- "offen": 0,
- "neue_bewertungen": 2,
+ "neue_meldungen": 30,
+ "uebersprungen": 14,
+ "verarbeitet": 0,
+ "offen": 30,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
@@ -27,12 +27,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "30 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 111,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -52,13 +52,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 66
  },
  "termine": {
@@ -90,7 +90,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 18,
    "fehler": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 264,
+   "anzahl": 272,
    "fehler": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -146,6 +146,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 2,
+   "fehler": ""
   }
  ]
 }
