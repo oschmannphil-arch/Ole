@@ -1,44 +1,44 @@
 {
- "letzter_lauf": "2026-12-29T23:29:44+00:00",
- "ende": "2026-12-29T23:31:27+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 13,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-30T00:29:49+00:00",
+ "ende": "2026-12-30T00:33:30+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 21,
+ "uebersprungen": 7,
+ "verarbeitet": 21,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 18,
+   "gemini-3.5-flash-lite": 10
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 116,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 26.7,
-  "analysen_veraltet": [
-   "general fusion",
-   "greptile",
-   "tae"
-  ],
+  "aelteste_analyse_stunden": 23.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -57,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 17,
   "kuerzel": 67
  },
  "termine": {
@@ -79,18 +79,18 @@
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 56
+  "gemessen": 61
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 2
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
- "analyse_hinweis": "",
+ "analysen": 18,
+ "analyse_hinweis": "1 Analyse(n) ohne Antwort – nächster Lauf versucht es erneut",
  "quellen": [
   {
    "name": "edgar",
@@ -113,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 288,
+   "anzahl": 287,
    "fehler": ""
   },
   {
@@ -125,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 40,
    "fehler": ""
   },
   {

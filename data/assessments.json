@@ -31150,7 +31150,7 @@
   "item_id": "8fdf049bcf23702c",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI"
   ],
@@ -31165,11 +31165,11 @@
    "staat": 7
   },
   "score": 86,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "hoch",
   "begruendung": "Anthropic zählt zu den führenden KI-Unternehmen weltweit und treibt mit seinen Sprachmodellen die Branche maßgeblich voran. Die Existenz vertraulicher IPO-Entwürfe bei der SEC belegt konkrete Vorbereitungen für einen baldigen Börsengang. Starke strategische Partner und Investoren stützen die Marktposition.",
   "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training, intensiver Wettbewerb durch OpenAI und große Tech-Konzerne sowie mögliche regulatorische Verzögerungen durch die SEC-Untersuchung.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -31185,11 +31185,7 @@
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVll6Q09uVG80aGJvbnZod0cwZjZwbnBJUlhDTUJFWGk3anUxa1M4VFdvWjdoY01WdGVsaW5XaXUyMWFZcjZGM1M5dzZiV0ZydldOQXFGQmFyWDJETzB0TUl4bHl4UFdIZGp1LWVQYWZlV1JHOFhJT3Q4cG1OSVVBYTJWX3NTY190QlQ4LTFtaEVYUUxZ?oc=5",
   "veroeffentlicht": "2026-12-29T20:48:45+00:00",
   "bewertet_am": "2026-12-29T20:59:18+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "e2eb362651b1232f",
@@ -31429,5 +31425,86 @@
   "veroeffentlicht": "2026-12-29T21:24:25+00:00",
   "bewertet_am": "2026-12-29T22:31:17+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "f5acaeea80766eb6",
+  "firma": "ZincFive",
+  "firma_key": "zincfive",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Aktionäre haben der SPAC-Fusion von ZincFive zugestimmt, allerdings schmälern hohe Rückgaben (Redemptions) den erwarteten Mittelzufluss.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "mittel",
+  "begruendung": "ZincFive entwickelt Nickel-Zink-Batterien, die insbesondere als unterbrechungsfreie Stromversorgung (USV) in Rechenzentren eingesetzt werden und vom wachsenden Energiebedarf profitieren. Die genehmigte SPAC-Fusion bringt das Unternehmen kurz vor den Börsengang, auch wenn die hohen Kapitalrückgaben die finanzielle Ausstattung zum Start belasten.",
+  "risiken": "Hohe Rückgaben bei der SPAC-Fusion reduzieren die verfügbare Liquidität erheblich. Zudem besteht starker Wettbewerb durch etablierte Lithium-Ionen- und Blei-Säure-Batteriesysteme.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ENVX",
+   "VRT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "ZincFive SPAC merger approved but redemptions cut cash - The Business Journals",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSVVpMUhPZEVPX091bHBZZU5vWUFvRzR4eldrcko3azFreEg4R2xycThZZGgyUUFVeWR0bU56Y0ZyRS1rTUZBTDIzSEtwcXZWUXRhaHN3OHI4d2x3dnA0Xzg1c1pYZFJ1aVlPMWtFZm95dlFrRVVDSEpoMWRlMXBsWE5ZdTFnWjZ1ZnQxQTFkUEFqUQ?oc=5",
+  "veroeffentlicht": "2026-12-29T23:10:00+00:00",
+  "bewertet_am": "2026-12-30T00:31:24+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1b56001f9308410c",
+  "firma": "US-Sicherheitsmissionen nahe dem Mond",
+  "firma_key": "us sicherheitsmissionen nahe dem mond",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das Weiße Haus ruft zu Sicherheitsmissionen im Bereich nahe des Mondes auf.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 8
+  },
+  "score": 57,
+  "eintrittswahrscheinlichkeit": 60,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine politische Initiative des Weißen Hauses für Sicherheitsmissionen im cislunaren Raum signalisiert potenziellen Rückenwind und künftige Regierungsaufträge für Raumfahrt- und Verteidigungsunternehmen. Da jedoch nur die Schlagzeile vorliegt, bleiben konkrete Budgets und Zeitpläne unklar.",
+  "risiken": "Ohne konkrete Haushaltsmittel oder verabschiedete Programme könnten die Pläne Verzögerungen unterliegen oder politisch verwässert werden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LUNR",
+   "RDW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "White House Calls for Security Missions Near the Moon - The Defiant",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3lENkozeXp2VTNTWEZRNWpUTU95LVJISDNvVE1waWhULUIzU0JQYlZnS1FwZ19QeEp0Q2w3c3NyX0Q0ZEZXcHZyVHdHXzNic2Y1dTEwYUxFWUlkLU9QOEFob3VLZ0FJdHdBZ3pCc0lEQ3BiYVNWZVN6QkNNc1cwRzViWmxEY0p2a0d0WFRoOVdYZ2NibTdrOV85dw?oc=5",
+  "veroeffentlicht": "2026-12-29T01:12:56+00:00",
+  "bewertet_am": "2026-12-30T00:31:24+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

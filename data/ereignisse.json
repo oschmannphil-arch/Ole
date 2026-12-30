@@ -2837,15 +2837,6 @@
     "acc": "0001437749-26-035884",
     "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/djt20260930_10q.htm",
     "dokument": "djt20260930_10q.htm"
-   },
-   {
-    "datum": "2026-09-30",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, Mitteilung an Investoren",
-    "acc": "0001437749-26-031535",
-    "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926031535/djt20260930_8k.htm",
-    "dokument": "djt20260930_8k.htm"
    }
   ]
  },
@@ -13003,60 +12994,6 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-09-30",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Komin Robert Patrick Jr. (Chief Financial Officer), 32.500 Aktien für 6,6 Mio. $",
-    "acc": "0001628280-26-064044",
-    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064044/xslF345X06/wk-form4_1790807735.xml",
-    "dokument": "xslF345X06/wk-form4_1790807735.xml",
-    "details": {
-     "insider": "Komin Robert Patrick Jr.",
-     "rolle": "Chief Financial Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 32500,
-     "verkauf_usd": 6614882
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-30",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Mallick Dhiraj (Chief Operating Officer), 396.000 Aktien für 80,8 Mio. $",
-    "acc": "0001628280-26-064042",
-    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064042/xslF345X06/wk-form4_1790807666.xml",
-    "dokument": "xslF345X06/wk-form4_1790807666.xml",
-    "details": {
-     "insider": "Mallick Dhiraj",
-     "rolle": "Chief Operating Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 396000,
-     "verkauf_usd": 80798604
-    },
-    "signal": "verkauf"
-   },
-   {
-    "datum": "2026-09-30",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Patel Yagnesh (Chief Accounting Officer), 1.320 Aktien für 269.940 $",
-    "acc": "0001628280-26-064040",
-    "url": "https://www.sec.gov/Archives/edgar/data/2021728/000162828026064040/xslF345X06/wk-form4_1790807613.xml",
-    "dokument": "xslF345X06/wk-form4_1790807613.xml",
-    "details": {
-     "insider": "Patel Yagnesh",
-     "rolle": "Chief Accounting Officer",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 1320,
-     "verkauf_usd": 269940
-    },
-    "signal": "verkauf"
    }
   ]
  },

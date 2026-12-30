@@ -305,6 +305,24 @@
    "firma": "SEALSQ",
    "text": "Handelsvolumen am 29.12. 7-mal so hoch wie üblich, Kurs -5,5 %",
    "url": ""
+  },
+  {
+   "id": "volumen|parazero|2026-12-29",
+   "zeit": "2026-12-30T00:29:49+00:00",
+   "art": "volumen",
+   "firma_key": "parazero",
+   "firma": "ParaZero Technologies",
+   "text": "Handelsvolumen am 29.12. 6-mal so hoch wie üblich, Kurs -1,5 %",
+   "url": ""
+  },
+  {
+   "id": "volumen|talawar tx|2026-12-29",
+   "zeit": "2026-12-30T00:29:49+00:00",
+   "art": "volumen",
+   "firma_key": "talawar tx",
+   "firma": "Talawar Tx",
+   "text": "Handelsvolumen am 29.12. 6-mal so hoch wie üblich, Kurs -3,1 %",
+   "url": ""
   }
  ],
  "stand": {
@@ -350,7 +368,7 @@
   "langchain": "Finanzierungsrunde",
   "goodvision": "Börse",
   "power upp": "IPO geplant",
-  "zincfive": "IPO-Antrag",
+  "zincfive": "IPO geplant",
   "fort robotics": "IPO-Antrag",
   "zutacore": "Finanzierungsrunde",
   "beebop": "Finanzierungsrunde",
