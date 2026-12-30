@@ -105,7 +105,7 @@
   "EIGQ": "2026-12-29T22:29:43+00:00",
   "VBIO": "2026-12-29T22:29:43+00:00"
  },
- "aktualisiert": "2026-12-30T11:29:40+00:00",
+ "aktualisiert": "2026-12-30T12:29:43+00:00",
  "events": [
   {
    "id": "478600400c2a",
@@ -142,7 +142,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -184,7 +184,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -226,7 +226,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -274,6 +274,14 @@
      "name": "NVIDIA",
      "score": 40,
      "relevance_reason": "NVDA – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -395,7 +403,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -437,7 +445,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -720,7 +728,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -762,7 +770,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -846,7 +854,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -888,7 +896,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1111,7 +1119,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1153,7 +1161,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1195,7 +1203,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1237,7 +1245,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1279,7 +1287,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1321,7 +1329,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1604,7 +1612,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1646,7 +1654,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1688,7 +1696,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1730,7 +1738,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1772,7 +1780,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1814,7 +1822,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1856,7 +1864,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1898,7 +1906,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1940,7 +1948,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -1982,7 +1990,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2024,7 +2032,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2066,7 +2074,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2108,7 +2116,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2150,7 +2158,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2192,7 +2200,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2393,7 +2401,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2506,6 +2514,14 @@
      "name": "NVIDIA",
      "score": 40,
      "relevance_reason": "NVDA – Zulieferer (Foundry): TSMC (TSM)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
      "berechnet": true
     },
     {
@@ -4694,6 +4710,14 @@
    "actors": [],
    "affected": [
     {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
+    {
      "ticker": "NTH",
      "firma_key": "nth cycle",
      "name": "Nth Cycle Holdings",
@@ -4944,6 +4968,14 @@
      "name": "AMD",
      "score": 40,
      "relevance_reason": "AMD – Zulieferer (Foundry): GlobalFoundries (GFS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: GFS (GFS)",
      "berechnet": true
     },
     {
@@ -9626,7 +9658,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10066,6 +10098,14 @@
      "name": "Safe Pro",
      "score": 30,
      "relevance_reason": "SPAI – Vergleichsfirma im Sektor KI: NVDA (NVDA)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: NVDA (NVDA)",
      "berechnet": true
     },
     {
@@ -10557,7 +10597,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10640,7 +10680,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10787,7 +10827,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10829,7 +10869,7 @@
     "status_quelle": "scheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10871,7 +10911,7 @@
     "status_quelle": "postponed"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10913,7 +10953,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -10955,7 +10995,7 @@
     "status_quelle": "rescheduled"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11712,7 +11752,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11807,7 +11847,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11858,7 +11898,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12196,7 +12236,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12455,7 +12495,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12552,7 +12592,7 @@
     "zeugen": 5
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12604,7 +12644,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12765,7 +12805,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12815,7 +12855,7 @@
     "zeugen": 2
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13291,7 +13331,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14246,6 +14286,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
+     "berechnet": true
+    },
+    {
      "ticker": "NTH",
      "firma_key": "nth cycle",
      "name": "Nth Cycle Holdings",
@@ -14460,7 +14508,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14599,7 +14647,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -14950,7 +14998,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16012,7 +16060,7 @@
     "zeugen": 13
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16063,7 +16111,7 @@
     "zeugen": 3
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16356,7 +16404,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16417,7 +16465,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16539,7 +16587,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16593,7 +16641,7 @@
     "zeugen": 4
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -19265,7 +19313,7 @@
     "zeugen": 2
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -19357,7 +19405,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -28564,6 +28612,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 32,
+     "relevance_reason": "NANO – Branchenbegriff: Semiconductor (Sektor Halbleiter)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "c12",
      "name": "C12",
@@ -28617,14 +28673,6 @@
      "name": "Dynolt",
      "score": 32,
      "relevance_reason": "Dynolt – Branchenbegriff: Semiconductor (Sektor Halbleiter)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "etched",
-     "name": "Etched",
-     "score": 32,
-     "relevance_reason": "Etched – Branchenbegriff: Semiconductor (Sektor Halbleiter)",
      "berechnet": true
     }
    ],
@@ -30586,7 +30634,7 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30666,7 +30714,7 @@
     "docket": "NRC-2026-5182"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -30754,24 +30802,10 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
-   "last_changed": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
    "aenderungen": [
     {
-     "zeit": "2026-12-20T12:29:43Z",
-     "feld": "title",
-     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
-     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
-     "quelle": "federal_register"
-    },
-    {
-     "zeit": "2026-12-20T12:29:43Z",
-     "feld": "title",
-     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
-     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
-     "quelle": "federal_register"
-    },
-    {
      "zeit": "2026-12-21T12:29:42Z",
      "feld": "title",
      "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
@@ -30892,6 +30926,20 @@
     },
     {
      "zeit": "2026-12-29T12:29:46Z",
+     "feld": "title",
+     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+     "quelle": "federal_register"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "title",
+     "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+     "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+     "quelle": "federal_register"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
      "feld": "title",
      "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
      "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
@@ -30984,7 +31032,7 @@
     "docket": "DOE_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31060,7 +31108,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31116,6 +31164,448 @@
    ]
   },
   {
+   "id": "c4d2add00a00",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register application dundee water power land co surrender exemption accepted filing soliciting comments motions intervene protests",
+   "key": "frpi|2026-26566",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Application: Dundee Water Power and Land Co.; Surrender of Exemption Accepted for Filing, Soliciting Comments, Motions to Intervene, and Protests",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26566/application-dundee-water-power-and-land-co-surrender-of-exemption-accepted-for-filing-soliciting",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26566/application-dundee-water-power-and-land-co-surrender-of-exemption-accepted-for-filing-soliciting"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26566",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26566"
+   ]
+  },
+  {
+   "id": "2a29645d1306",
+   "dedupe_key": "federal_register|energy department|2026-12-30|veröffentlichung im federal register charter amendments establishments renewals terminations advisory committee nuclear security",
+   "key": "frpi|2026-26576",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Charter Amendments, Establishments, Renewals and Terminations: Advisory Committee for Nuclear Security",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 58,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 58,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 50,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Branchenbegriff: Nuclear · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 40,
+     "relevance_reason": "UUUU – Branchenbegriff: Nuclear (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26576/charter-amendments-establishments-renewals-and-terminations-advisory-committee-for-nuclear-security",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26576/charter-amendments-establishments-renewals-and-terminations-advisory-committee-for-nuclear-security"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26576",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26576"
+   ]
+  },
+  {
+   "id": "2da4b273b6e8",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register combined filings",
+   "key": "frpi|2026-26561",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Combined Filings",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26562/combined-filings",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26561/combined-filings"
+    },
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26562/combined-filings"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26562",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26561",
+    "frpi|2026-26562"
+   ]
+  },
+  {
+   "id": "1ed6114386f4",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register enviromental issues port arthur lng north llc planned port arthur lng north project notice public scoping session",
+   "key": "frpi|2026-26567",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Enviromental Issues: Port Arthur LNG North, LLC; Planned Port Arthur LNG North Project, and Notice of Public Scoping Session",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26567/enviromental-issues-port-arthur-lng-north-llc-planned-port-arthur-lng-north-project-and-notice-of",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26567/enviromental-issues-port-arthur-lng-north-llc-planned-port-arthur-lng-north-project-and-notice-of"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26567",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26567"
+   ]
+  },
+  {
+   "id": "58dd2236ae1f",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register petition declaratory order roaring fork interstate gas transmission llc roaring fork midstream llc",
+   "key": "frpi|2026-26565",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Petition for Declaratory Order: Roaring Fork Interstate Gas Transmission, LLC; Roaring Fork Midstream, LLC",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Branchenbegriff: Transmission · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 40,
+     "relevance_reason": "LIS – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 40,
+     "relevance_reason": "USAR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 40,
+     "relevance_reason": "UUUU – Branchenbegriff: Transmission (Sektor Energie) · Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 40,
+     "relevance_reason": "XE – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 32,
+     "relevance_reason": "SMR – Branchenbegriff: Transmission (Sektor Energie) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26565/petition-for-declaratory-order-roaring-fork-interstate-gas-transmission-llc-roaring-fork-midstream",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26565/petition-for-declaratory-order-roaring-fork-interstate-gas-transmission-llc-roaring-fork-midstream"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26565",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26565"
+   ]
+  },
+  {
+   "id": "59c6cf5b4bae",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register request under blanket authorization equitrans l p",
+   "key": "frpi|2026-26564",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Request under Blanket Authorization: Equitrans, L.P.",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26564/request-under-blanket-authorization-equitrans-lp",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26564/request-under-blanket-authorization-equitrans-lp"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26564",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26564"
+   ]
+  },
+  {
+   "id": "a7f1e0d2c00c",
+   "dedupe_key": "federal_register|federal energy regulatory commission|2026-12-30|veröffentlichung im federal register scoping period vector pipeline l p environmental issues proposed vector 2028 westbound expansion project",
+   "key": "frpi|2026-26563",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "publication",
+   "title": "Veröffentlichung im Federal Register: Scoping Period: Vector Pipeline L.P.; Environmental Issues for the Proposed Vector 2028 Westbound Expansion Project",
+   "description": "",
+   "start": "2026-12-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Federal Energy Regulatory Commission",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 58,
+     "relevance_reason": "FRVO – zuständige Behörde: FERC (Netzanschluss) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 1,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/public-inspection/2026-26563/scoping-period-vector-pipeline-lp-environmental-issues-for-the-proposed-vector-2028-westbound",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/public-inspection/2026-26563/scoping-period-vector-pipeline-lp-environmental-issues-for-the-proposed-vector-2028-westbound"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26563",
+    "dokumenttyp": "Notice"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "frpi|2026-26563"
+   ]
+  },
+  {
    "id": "b876af765131",
    "dedupe_key": "termine||2026-12-31|börsengang dabeeo",
    "key": "agenda|Börsengang|dabeeo",
@@ -31156,7 +31646,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31204,7 +31694,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -31252,7 +31742,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -31392,7 +31882,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31538,7 +32028,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31982,7 +32472,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32270,7 +32760,7 @@
     "docket": "BIS-2026-0199"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32395,7 +32885,7 @@
     "docket": "NRC-2026-5644"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32463,7 +32953,7 @@
     "docket": "DOD-2026-OS-2542"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32510,7 +33000,7 @@
     "docket": "FTC-2026-2014"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32856,6 +33346,126 @@
    ]
   },
   {
+   "id": "d41db06ff774",
+   "dedupe_key": "nbs|national bureau statistics china|2027-01-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-01-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-01-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-01-09"
+   ]
+  },
+  {
+   "id": "6996312cd335",
+   "dedupe_key": "nbs|national bureau statistics china|2027-01-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-01-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-01-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-01-09"
+   ]
+  },
+  {
    "id": "0240b85292bb",
    "dedupe_key": "regulations_gov|nuclear regulatory commission|2027-01-11|ende kommentarfrist orano enrichment usa llc uranium enrichment facility draft environmental impact statement",
    "key": "fr|2026-24019|comment_deadline",
@@ -32928,7 +33538,7 @@
     "docket": "NRC-2026-2906"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32980,7 +33590,7 @@
     "docket": "BLM-2026-0298"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33104,7 +33714,7 @@
     "docket": "NRC-2026-3566"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33184,7 +33794,7 @@
     "docket": "NRC-2026-3566"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33547,6 +34157,14 @@
      "berechnet": true
     },
     {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: TSM (TSM)",
+     "berechnet": true
+    },
+    {
      "ticker": "NTH",
      "firma_key": "nth cycle",
      "name": "Nth Cycle Holdings",
@@ -33800,7 +34418,7 @@
     "docket": "FTC-2026-2113"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33847,7 +34465,7 @@
     "docket": "FTC-2026-1915"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33894,7 +34512,7 @@
     "docket": "FTC-2026-2080"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33962,7 +34580,7 @@
     "docket": "DOD-2026-OS-2641"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34123,6 +34741,66 @@
    ]
   },
   {
+   "id": "183487b15645",
+   "dedupe_key": "nbs|national bureau statistics china|2027-01-18|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-01-18",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-01-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-01-18"
+   ]
+  },
+  {
    "id": "9e8d653b4b1b",
    "dedupe_key": "regulations_gov|commerce department industry security bureau|2027-01-19|ende kommentarfrist addressing remote access advanced semiconductors",
    "key": "fr|2026-23529|comment_deadline",
@@ -34251,7 +34929,7 @@
     "docket": "BIS-2026-0628"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34587,7 +35265,7 @@
     "docket": "DOE-HQ-2025-0244"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -34736,7 +35414,7 @@
     "docket": "NRC-2026-5842"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -34919,7 +35597,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [
     {
@@ -36106,7 +36784,7 @@
     "docket": "NRC-2008-0476"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37017,11 +37695,71 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
     "fr|2026-25535|rule_effective"
+   ]
+  },
+  {
+   "id": "0d450ce573ad",
+   "dedupe_key": "nbs|national bureau statistics china|2027-01-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-01-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-01-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-01-31"
    ]
   },
   {
@@ -37300,7 +38038,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -37583,7 +38321,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -38267,6 +39005,14 @@
    "body": "",
    "actors": [],
    "affected": [
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: ARM (ARM)",
+     "berechnet": true
+    },
     {
      "ticker": "NTH",
      "firma_key": "nth cycle",
@@ -39223,6 +39969,55 @@
    ]
   },
   {
+   "id": "93ca73d67e30",
+   "dedupe_key": "google_news||2027-02-09|vorschlag five ai ceos including sam altman dario amodei sundar pichai mark zuckerberg elon musk testify before congress february 9 tradingview",
+   "key": "news|ANT|2027-02-09|public_hearing",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "hearing",
+   "subtype": "public_hearing",
+   "title": "Vorschlag: Five AI CEOs, Including Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk, to Testify Before Congress on February 9 - TradingView",
+   "description": "Aus Nachrichten erkannt, unbestätigt. Bestätigen oder verwerfen: python -m ole.kalender_cli bestaetigen|verwerfen <id>",
+   "start": "2027-02-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "US",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "ANT",
+     "firma_key": "anthropic",
+     "name": "Anthropic",
+     "score": 72,
+     "relevance_reason": "ANT – CEO Dario Amodei beteiligt",
+     "berechnet": true,
+     "zusatz": "ANT – in Nachrichten genannt (unbestätigt)"
+    }
+   ],
+   "importance": 2,
+   "source": "google_news",
+   "source_url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQU8wMWxpaTlmS3RYbzltdElWUExackxFODhvNUI5LUZKV1pTekJQc2N1MVNxel83akVqbk51cTByVTVMcE9IRUgza1BRMnRxazVrd0Q5R0xwYm85QXktc0pTcWlRSVVESTFFUTVReHVneE1nV05xa0Q5Z1A4RTZMM2gtWGFrODAxaWlwdVpSSnNMN3RlVVNuRFgzRHdleHJmQ1FIaGR1ZV92LWEwNTk0d000VVQtb1NnVWVSVS1QRFJSVC03eWNuQU91RFh0UWNSX1BZOWIwZE94V3dwNjN5dDhYRXBmR2VHZ3FObUNIRldmcDN6c09LaF9rUDRSRUkwaDVKckRHeEp3N3RkejJXd1dQMHd4eEpzZGZoZzc4OA?oc=5",
+   "sources": [
+    {
+     "source": "google_news",
+     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQQU8wMWxpaTlmS3RYbzltdElWUExackxFODhvNUI5LUZKV1pTekJQc2N1MVNxel83akVqbk51cTByVTVMcE9IRUgza1BRMnRxazVrd0Q5R0xwYm85QXktc0pTcWlRSVVESTFFUTVReHVneE1nV05xa0Q5Z1A4RTZMM2gtWGFrODAxaWlwdVpSSnNMN3RlVVNuRFgzRHdleHJmQ1FIaGR1ZV92LWEwNTk0d000VVQtb1NnVWVSVS1QRFJSVC03eWNuQU91RFh0UWNSX1BZOWIwZE94V3dwNjN5dDhYRXBmR2VHZ3FObUNIRldmcDN6c09LaF9rUDRSRUkwaDVKckRHeEp3N3RkejJXd1dQMHd4eEpzZGZoZzc4OA?oc=5"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": true,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "news|ANT|2027-02-09|public_hearing"
+   ]
+  },
+  {
    "id": "e46ff152fca4",
    "dedupe_key": "yahoo||2027-02-10|quartalszahlen eqix",
    "key": "earnings|EQIX|2027-02-10",
@@ -39603,7 +40398,7 @@
     "docket": "NRC-2026-5578"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-25T12:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -40205,6 +41000,126 @@
    ]
   },
   {
+   "id": "f446c0afc10e",
+   "dedupe_key": "nbs|national bureau statistics china|2027-02-16|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-02-16",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-02-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-02-16"
+   ]
+  },
+  {
+   "id": "f7fbb48d8f60",
+   "dedupe_key": "nbs|national bureau statistics china|2027-02-16|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-02-16",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-02-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-02-16"
+   ]
+  },
+  {
    "id": "905772ef4e80",
    "dedupe_key": "regulations_gov|commerce department industry security bureau|2027-02-16|ende kommentarfrist implementation certain controls critical quantum semiconductor technologies",
    "key": "fr|2026-25447|comment_deadline",
@@ -40485,7 +41400,7 @@
     "docket": "BIS-2026-0265"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41311,7 +42226,7 @@
     "docket": "BIS_FRDOC_0001"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -42909,7 +43824,7 @@
     "docket": "BLM-2026-0365"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-29T12:29:46Z",
    "aenderungen": [],
    "keys": [
@@ -42967,6 +43882,81 @@
    "aenderungen": [],
    "keys": [
     "earnings|DJT|2027-02-26"
+   ]
+  },
+  {
+   "id": "a8707ad8b225",
+   "dedupe_key": "federal_register|energy department|2027-03-01|ende kommentarfrist securing united states bulk power system",
+   "key": "fr|2026-26453|comment_deadline",
+   "serie": "",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "comment_deadline",
+   "title": "Ende der Kommentarfrist: Securing the United States Bulk-Power System",
+   "description": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially govern the protection, control, configuration, remote access, updating, safety, availability, restoration, or recovery functions of identifiable bulk- power system electric equipment, and, where warranted, prohibit a transaction or authorize it by license subject to mitigation. The proposed rule would establish procedures for determining Covered Foreign Entities; reviewing transactions initiated after August 26, 2026; protecting sensitive information; and enforcing Final Determinations, licenses, an",
+   "start": "2027-03-01",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "US",
+   "body": "Energy Department",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 72,
+     "relevance_reason": "FRVO – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 72,
+     "relevance_reason": "LIS – zuständige Behörde: Energieministerium (DOE) (Förderung LEU/HALEU) – Prospekt: DOE-Programme für LEU/HALEU (rund 3,4 Mrd. $) · Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 72,
+     "relevance_reason": "XE – zuständige Behörde: Energieministerium (DOE) (Förderung) – Prospekt: ARDP-Förderung (anfänglich 1,2 Mrd. $) · Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 63,
+     "relevance_reason": "SMR – zuständige Behörde: Energieministerium (DOE) (Förderung) · Fertigung Entwicklung, Zulassung (Oregon), USA",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "federal_register",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+   "sources": [
+    {
+     "source": "federal_register",
+     "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system"
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {
+    "dokument": "2026-26453",
+    "dokumenttyp": "Proposed Rule"
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "fr|2026-26453|comment_deadline"
    ]
   },
   {
@@ -43037,7 +44027,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43608,6 +44598,14 @@
      "name": "NVIDIA",
      "score": 40,
      "relevance_reason": "NVDA – Wettbewerber: Broadcom (AVGO)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 30,
+     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
      "berechnet": true
     },
     {
@@ -44192,279 +45190,119 @@
    ]
   },
   {
-   "id": "cb843c16bce0",
-   "dedupe_key": "bls|us bureau labor statistics|2027-03-10|us verbraucherpreise cpi",
-   "key": "makro|cpi|2027-03-10",
-   "serie": "makro|cpi",
+   "id": "4f7d4f6e284d",
+   "dedupe_key": "nbs|national bureau statistics china|2027-03-10|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-03-10",
+   "serie": "makro|cn_ppi",
    "fenster_tage": 0,
    "category": "macro",
-   "subtype": "cpi",
-   "title": "US-Verbraucherpreise (CPI)",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
    "description": "",
-   "start": "2027-03-10T13:30:00Z",
+   "start": "2027-03-10",
    "end": "",
-   "all_day": false,
-   "time_known": true,
+   "all_day": true,
+   "time_known": false,
    "status": "confirmed",
-   "jurisdiction": "US",
-   "body": "US Bureau of Labor Statistics",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
    "actors": [],
    "affected": [
-    {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
-     "score": 48,
-     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 48,
-     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FRVO",
-     "firma_key": "fervo energy",
-     "name": "Fervo Energy",
-     "score": 48,
-     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GFS",
-     "firma_key": "globalfoundries",
-     "name": "GlobalFoundries",
-     "score": 48,
-     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
     {
      "ticker": "INTC",
      "firma_key": "intel",
      "name": "Intel",
-     "score": 48,
-     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 48,
-     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LPTH",
-     "firma_key": "lightpath",
-     "name": "LightPath Technologies",
-     "score": 48,
-     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NVDA",
-     "firma_key": "nvidia",
-     "name": "NVIDIA",
-     "score": 48,
-     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMCI",
-     "firma_key": "supermicro",
-     "name": "Supermicro",
-     "score": 48,
-     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "TSM",
-     "firma_key": "tsmc",
-     "name": "TSMC",
-     "score": 48,
-     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "USAR",
-     "firma_key": "usa rare earth",
-     "name": "USA Rare Earth",
-     "score": 48,
-     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "UUUU",
-     "firma_key": "energy fuels",
-     "name": "Energy Fuels",
-     "score": 48,
-     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 48,
-     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LALBABA.NS",
-     "firma_key": "lalbaba engineering",
-     "name": "Lalbaba Engineering",
-     "score": 40,
-     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "MTARTECH.NS",
-     "firma_key": "mtar",
-     "name": "MTAR Technologies",
-     "score": 40,
-     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "IQMX",
-     "firma_key": "iqm",
-     "name": "IQM",
-     "score": 40,
-     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 40,
-     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GVAI",
-     "firma_key": "goodvision",
-     "name": "GoodVision AI",
-     "score": 40,
-     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GRRR",
-     "firma_key": "gorilla",
-     "name": "Gorilla Technology",
-     "score": 40,
-     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "RR.L",
-     "firma_key": "rolls royce",
-     "name": "Rolls-Royce",
-     "score": 40,
-     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "DJT",
-     "firma_key": "trump media",
-     "name": "Trump Media",
-     "score": 40,
-     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPAI",
-     "firma_key": "safe pro",
-     "name": "Safe Pro",
-     "score": 40,
-     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "OBAI",
-     "firma_key": "our bond",
-     "name": "Our Bond",
-     "score": 40,
-     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "PRZO",
-     "firma_key": "parazero",
-     "name": "ParaZero Technologies",
-     "score": 40,
-     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NANO",
-     "firma_key": "forge nano",
-     "name": "Forge Nano",
-     "score": 40,
-     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SGRX",
-     "firma_key": "sangrix",
-     "name": "SANGRIX",
-     "score": 40,
-     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "005380.KS",
-     "firma_key": "hyundai motor",
-     "name": "Hyundai Motor Group",
-     "score": 40,
-     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "ONDS",
-     "firma_key": "dzyne",
-     "name": "Ondas",
-     "score": 40,
-     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "EIGQ",
-     "firma_key": "eigenq",
-     "name": "EigenQ",
-     "score": 40,
-     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
      "berechnet": true
     }
    ],
-   "importance": 3,
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-03-10"
+   ]
+  },
+  {
+   "id": "cb843c16bce0",
+   "dedupe_key": "bls|us bureau labor statistics|2027-03-10|us verbraucherpreise cpi",
+   "key": "makro|cpi|2027-03-10",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-03-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
    "source": "bls",
-   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
    "sources": [
     {
      "source": "bls",
      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
     }
    ],
    "outcome": "",
-   "notes": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": true,
-    "makro_key": "cpi",
+    "global": false,
+    "makro_key": "cn_cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -44472,11 +45310,34 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T23:29:44Z",
-   "last_changed": "2026-12-21T23:30:39Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "start",
+     "alt": "2027-03-10T13:30:00Z",
+     "neu": "2027-03-10",
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "all_day",
+     "alt": false,
+     "neu": true,
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "time_known",
+     "alt": true,
+     "neu": false,
+     "quelle": "nbs"
+    }
+   ],
    "keys": [
-    "makro|cpi|2027-03-10"
+    "makro|cpi|2027-03-10",
+    "makro|cn_cpi|2027-03-10"
    ]
   },
   {
@@ -44852,7 +45713,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44901,6 +45762,66 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-03-15"
+   ]
+  },
+  {
+   "id": "de2cbd6d48bb",
+   "dedupe_key": "nbs|national bureau statistics china|2027-03-16|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-03-16",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-03-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-03-16"
    ]
   },
   {
@@ -46815,7 +47736,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46927,7 +47848,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -48466,6 +49387,126 @@
    ]
   },
   {
+   "id": "17cca5c5bb99",
+   "dedupe_key": "nbs|national bureau statistics china|2027-04-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-04-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-04-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-04-09"
+   ]
+  },
+  {
+   "id": "e5ff39230fe4",
+   "dedupe_key": "nbs|national bureau statistics china|2027-04-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-04-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-04-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-04-09"
+   ]
+  },
+  {
    "id": "f6968720112a",
    "dedupe_key": "makro_liste|deutscher bundestag|2027-04-12|sitzungswoche des bundestags",
    "key": "makro|bundestag|2027-04-12",
@@ -48987,6 +50028,66 @@
    "aenderungen": [],
    "keys": [
     "makro|ppi|2027-04-14"
+   ]
+  },
+  {
+   "id": "1831390d8bad",
+   "dedupe_key": "nbs|national bureau statistics china|2027-04-16|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-04-16",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-04-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-04-16"
    ]
   },
   {
@@ -50490,6 +51591,66 @@
    ]
   },
   {
+   "id": "1268e9d40410",
+   "dedupe_key": "nbs|national bureau statistics china|2027-04-30|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-04-30",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-04-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-04-30"
+   ]
+  },
+  {
    "id": "298bfb5384f1",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-05-03|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-05-03",
@@ -51204,279 +52365,119 @@
    ]
   },
   {
-   "id": "728016b72753",
-   "dedupe_key": "bls|us bureau labor statistics|2027-05-12|us verbraucherpreise cpi",
-   "key": "makro|cpi|2027-05-12",
-   "serie": "makro|cpi",
+   "id": "7d0cbdf68ea6",
+   "dedupe_key": "nbs|national bureau statistics china|2027-05-12|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-05-12",
+   "serie": "makro|cn_ppi",
    "fenster_tage": 0,
    "category": "macro",
-   "subtype": "cpi",
-   "title": "US-Verbraucherpreise (CPI)",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
    "description": "",
-   "start": "2027-05-12T12:30:00Z",
+   "start": "2027-05-12",
    "end": "",
-   "all_day": false,
-   "time_known": true,
+   "all_day": true,
+   "time_known": false,
    "status": "confirmed",
-   "jurisdiction": "US",
-   "body": "US Bureau of Labor Statistics",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
    "actors": [],
    "affected": [
-    {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
-     "score": 48,
-     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 48,
-     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FRVO",
-     "firma_key": "fervo energy",
-     "name": "Fervo Energy",
-     "score": 48,
-     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GFS",
-     "firma_key": "globalfoundries",
-     "name": "GlobalFoundries",
-     "score": 48,
-     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
     {
      "ticker": "INTC",
      "firma_key": "intel",
      "name": "Intel",
-     "score": 48,
-     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 48,
-     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LPTH",
-     "firma_key": "lightpath",
-     "name": "LightPath Technologies",
-     "score": 48,
-     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NVDA",
-     "firma_key": "nvidia",
-     "name": "NVIDIA",
-     "score": 48,
-     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMCI",
-     "firma_key": "supermicro",
-     "name": "Supermicro",
-     "score": 48,
-     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "TSM",
-     "firma_key": "tsmc",
-     "name": "TSMC",
-     "score": 48,
-     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "USAR",
-     "firma_key": "usa rare earth",
-     "name": "USA Rare Earth",
-     "score": 48,
-     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "UUUU",
-     "firma_key": "energy fuels",
-     "name": "Energy Fuels",
-     "score": 48,
-     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 48,
-     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LALBABA.NS",
-     "firma_key": "lalbaba engineering",
-     "name": "Lalbaba Engineering",
-     "score": 40,
-     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "MTARTECH.NS",
-     "firma_key": "mtar",
-     "name": "MTAR Technologies",
-     "score": 40,
-     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "IQMX",
-     "firma_key": "iqm",
-     "name": "IQM",
-     "score": 40,
-     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 40,
-     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GVAI",
-     "firma_key": "goodvision",
-     "name": "GoodVision AI",
-     "score": 40,
-     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GRRR",
-     "firma_key": "gorilla",
-     "name": "Gorilla Technology",
-     "score": 40,
-     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "RR.L",
-     "firma_key": "rolls royce",
-     "name": "Rolls-Royce",
-     "score": 40,
-     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "DJT",
-     "firma_key": "trump media",
-     "name": "Trump Media",
-     "score": 40,
-     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPAI",
-     "firma_key": "safe pro",
-     "name": "Safe Pro",
-     "score": 40,
-     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "OBAI",
-     "firma_key": "our bond",
-     "name": "Our Bond",
-     "score": 40,
-     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "PRZO",
-     "firma_key": "parazero",
-     "name": "ParaZero Technologies",
-     "score": 40,
-     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NANO",
-     "firma_key": "forge nano",
-     "name": "Forge Nano",
-     "score": 40,
-     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SGRX",
-     "firma_key": "sangrix",
-     "name": "SANGRIX",
-     "score": 40,
-     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "005380.KS",
-     "firma_key": "hyundai motor",
-     "name": "Hyundai Motor Group",
-     "score": 40,
-     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "ONDS",
-     "firma_key": "dzyne",
-     "name": "Ondas",
-     "score": 40,
-     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "EIGQ",
-     "firma_key": "eigenq",
-     "name": "EigenQ",
-     "score": 40,
-     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
      "berechnet": true
     }
    ],
-   "importance": 3,
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-05-12"
+   ]
+  },
+  {
+   "id": "728016b72753",
+   "dedupe_key": "bls|us bureau labor statistics|2027-05-12|us verbraucherpreise cpi",
+   "key": "makro|cpi|2027-05-12",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-05-12",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
    "source": "bls",
-   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
    "sources": [
     {
      "source": "bls",
      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
     }
    ],
    "outcome": "",
-   "notes": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": true,
-    "makro_key": "cpi",
+    "global": false,
+    "makro_key": "cn_cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -51484,11 +52485,34 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T23:29:44Z",
-   "last_changed": "2026-12-21T23:30:39Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "start",
+     "alt": "2027-05-12T12:30:00Z",
+     "neu": "2027-05-12",
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "all_day",
+     "alt": false,
+     "neu": true,
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "time_known",
+     "alt": true,
+     "neu": false,
+     "quelle": "nbs"
+    }
+   ],
    "keys": [
-    "makro|cpi|2027-05-12"
+    "makro|cpi|2027-05-12",
+    "makro|cn_cpi|2027-05-12"
    ]
   },
   {
@@ -51793,6 +52817,66 @@
    ]
   },
   {
+   "id": "3b6252a68675",
+   "dedupe_key": "nbs|national bureau statistics china|2027-05-18|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-05-18",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-05-18",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-05-18"
+   ]
+  },
+  {
    "id": "95f1ec0bfc50",
    "dedupe_key": "termine||2027-05-18|lock up ende anthropic",
    "key": "agenda|Lock-up-Ende|anthropic",
@@ -51833,7 +52917,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52815,6 +53899,66 @@
    ]
   },
   {
+   "id": "cccda12a43ea",
+   "dedupe_key": "nbs|national bureau statistics china|2027-05-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-05-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-05-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-05-31"
+   ]
+  },
+  {
    "id": "d18a41ec1a07",
    "dedupe_key": "makro_liste|deutscher bundestag|2027-05-31|sitzungswoche des bundestags",
    "key": "makro|bundestag|2027-05-31",
@@ -52920,7 +54064,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53051,7 +54195,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -53682,6 +54826,126 @@
    "aenderungen": [],
    "keys": [
     "makro|nfp|2027-06-04"
+   ]
+  },
+  {
+   "id": "3f6aaf8c9c75",
+   "dedupe_key": "nbs|national bureau statistics china|2027-06-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-06-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-06-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-06-09"
+   ]
+  },
+  {
+   "id": "7d3e13966311",
+   "dedupe_key": "nbs|national bureau statistics china|2027-06-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-06-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-06-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-06-09"
    ]
   },
   {
@@ -54775,7 +56039,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54824,6 +56088,66 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-06-14"
+   ]
+  },
+  {
+   "id": "d92089a21828",
+   "dedupe_key": "nbs|national bureau statistics china|2027-06-15|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-06-15",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-06-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-06-15"
    ]
   },
   {
@@ -55135,7 +56459,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -55210,7 +56534,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -55285,7 +56609,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -55360,7 +56684,7 @@
     "dokumenttyp": "Rule"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -56098,6 +57422,66 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-06-28"
+   ]
+  },
+  {
+   "id": "e943cc326476",
+   "dedupe_key": "nbs|national bureau statistics china|2027-06-30|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-06-30",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-06-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-06-30"
    ]
   },
   {
@@ -57056,6 +58440,126 @@
    ]
   },
   {
+   "id": "04ba0ae3c123",
+   "dedupe_key": "nbs|national bureau statistics china|2027-07-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-07-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-07-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-07-09"
+   ]
+  },
+  {
+   "id": "8839251c3580",
+   "dedupe_key": "nbs|national bureau statistics china|2027-07-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-07-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-07-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-07-09"
+   ]
+  },
+  {
    "id": "c06d10aa9765",
    "dedupe_key": "bls|us bureau labor statistics|2027-07-14|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-07-14",
@@ -57341,6 +58845,66 @@
    "aenderungen": [],
    "keys": [
     "makro|cpi|2027-07-14"
+   ]
+  },
+  {
+   "id": "9aa519b0954e",
+   "dedupe_key": "nbs|national bureau statistics china|2027-07-15|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-07-15",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-07-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-07-15"
    ]
   },
   {
@@ -58992,6 +60556,66 @@
    ]
   },
   {
+   "id": "cd0668687d2d",
+   "dedupe_key": "nbs|national bureau statistics china|2027-07-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-07-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-07-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-07-31"
+   ]
+  },
+  {
    "id": "c19a66e17ac4",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-08-02|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-08-02",
@@ -59618,6 +61242,126 @@
    ]
   },
   {
+   "id": "d6d83bf49ff9",
+   "dedupe_key": "nbs|national bureau statistics china|2027-08-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-08-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-08-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-08-09"
+   ]
+  },
+  {
+   "id": "5ed6807d0fe5",
+   "dedupe_key": "nbs|national bureau statistics china|2027-08-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-08-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-08-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-08-09"
+   ]
+  },
+  {
    "id": "2cb34ff6c0c2",
    "dedupe_key": "bls|us bureau labor statistics|2027-08-10|us erzeugerpreise ppi",
    "key": "makro|ppi|2027-08-10",
@@ -60051,6 +61795,66 @@
    "aenderungen": [],
    "keys": [
     "makro|cpi|2027-08-11"
+   ]
+  },
+  {
+   "id": "8cdc6fbd247e",
+   "dedupe_key": "nbs|national bureau statistics china|2027-08-16|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-08-16",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-08-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-08-16"
    ]
   },
   {
@@ -61225,6 +63029,66 @@
    ]
   },
   {
+   "id": "8d7da5a19900",
+   "dedupe_key": "nbs|national bureau statistics china|2027-08-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-08-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-08-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-08-31"
+   ]
+  },
+  {
    "id": "6d097531e7d0",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-09-01|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-09-01",
@@ -61892,6 +63756,126 @@
    "aenderungen": [],
    "keys": [
     "makro|bundestag|2027-09-06"
+   ]
+  },
+  {
+   "id": "167cbf3c01d1",
+   "dedupe_key": "nbs|national bureau statistics china|2027-09-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-09-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-09-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-09-09"
+   ]
+  },
+  {
+   "id": "1019c1006193",
+   "dedupe_key": "nbs|national bureau statistics china|2027-09-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-09-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-09-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-09-09"
    ]
   },
   {
@@ -62945,6 +64929,66 @@
    ]
   },
   {
+   "id": "c6f61e62ebfa",
+   "dedupe_key": "nbs|national bureau statistics china|2027-09-16|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-09-16",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-09-16",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-09-16"
+   ]
+  },
+  {
    "id": "7111fbeaa5aa",
    "dedupe_key": "makro_liste|us census bureau|2027-09-16|us einzelhandelsumsätze",
    "key": "makro|retail|2027-09-16",
@@ -63296,6 +65340,66 @@
    "aenderungen": [],
    "keys": [
     "makro|ifo|2027-09-24"
+   ]
+  },
+  {
+   "id": "71da4b867e00",
+   "dedupe_key": "nbs|national bureau statistics china|2027-09-30|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-09-30",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-09-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-09-30"
    ]
   },
   {
@@ -64830,279 +66934,119 @@
    ]
   },
   {
-   "id": "e18e0773942f",
-   "dedupe_key": "bls|us bureau labor statistics|2027-10-14|us verbraucherpreise cpi",
-   "key": "makro|cpi|2027-10-14",
-   "serie": "makro|cpi",
+   "id": "39fde7d9cc0b",
+   "dedupe_key": "nbs|national bureau statistics china|2027-10-14|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-10-14",
+   "serie": "makro|cn_ppi",
    "fenster_tage": 0,
    "category": "macro",
-   "subtype": "cpi",
-   "title": "US-Verbraucherpreise (CPI)",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
    "description": "",
-   "start": "2027-10-14T12:30:00Z",
+   "start": "2027-10-14",
    "end": "",
-   "all_day": false,
-   "time_known": true,
+   "all_day": true,
+   "time_known": false,
    "status": "confirmed",
-   "jurisdiction": "US",
-   "body": "US Bureau of Labor Statistics",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
    "actors": [],
    "affected": [
-    {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
-     "score": 48,
-     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 48,
-     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FRVO",
-     "firma_key": "fervo energy",
-     "name": "Fervo Energy",
-     "score": 48,
-     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GFS",
-     "firma_key": "globalfoundries",
-     "name": "GlobalFoundries",
-     "score": 48,
-     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
     {
      "ticker": "INTC",
      "firma_key": "intel",
      "name": "Intel",
-     "score": 48,
-     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 48,
-     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LPTH",
-     "firma_key": "lightpath",
-     "name": "LightPath Technologies",
-     "score": 48,
-     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NVDA",
-     "firma_key": "nvidia",
-     "name": "NVIDIA",
-     "score": 48,
-     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMCI",
-     "firma_key": "supermicro",
-     "name": "Supermicro",
-     "score": 48,
-     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "TSM",
-     "firma_key": "tsmc",
-     "name": "TSMC",
-     "score": 48,
-     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "USAR",
-     "firma_key": "usa rare earth",
-     "name": "USA Rare Earth",
-     "score": 48,
-     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "UUUU",
-     "firma_key": "energy fuels",
-     "name": "Energy Fuels",
-     "score": 48,
-     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 48,
-     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LALBABA.NS",
-     "firma_key": "lalbaba engineering",
-     "name": "Lalbaba Engineering",
-     "score": 40,
-     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "MTARTECH.NS",
-     "firma_key": "mtar",
-     "name": "MTAR Technologies",
-     "score": 40,
-     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "IQMX",
-     "firma_key": "iqm",
-     "name": "IQM",
-     "score": 40,
-     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 40,
-     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GVAI",
-     "firma_key": "goodvision",
-     "name": "GoodVision AI",
-     "score": 40,
-     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GRRR",
-     "firma_key": "gorilla",
-     "name": "Gorilla Technology",
-     "score": 40,
-     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "RR.L",
-     "firma_key": "rolls royce",
-     "name": "Rolls-Royce",
-     "score": 40,
-     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "DJT",
-     "firma_key": "trump media",
-     "name": "Trump Media",
-     "score": 40,
-     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPAI",
-     "firma_key": "safe pro",
-     "name": "Safe Pro",
-     "score": 40,
-     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "OBAI",
-     "firma_key": "our bond",
-     "name": "Our Bond",
-     "score": 40,
-     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "PRZO",
-     "firma_key": "parazero",
-     "name": "ParaZero Technologies",
-     "score": 40,
-     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NANO",
-     "firma_key": "forge nano",
-     "name": "Forge Nano",
-     "score": 40,
-     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SGRX",
-     "firma_key": "sangrix",
-     "name": "SANGRIX",
-     "score": 40,
-     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "005380.KS",
-     "firma_key": "hyundai motor",
-     "name": "Hyundai Motor Group",
-     "score": 40,
-     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "ONDS",
-     "firma_key": "dzyne",
-     "name": "Ondas",
-     "score": 40,
-     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "EIGQ",
-     "firma_key": "eigenq",
-     "name": "EigenQ",
-     "score": 40,
-     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
      "berechnet": true
     }
    ],
-   "importance": 3,
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-10-14"
+   ]
+  },
+  {
+   "id": "e18e0773942f",
+   "dedupe_key": "bls|us bureau labor statistics|2027-10-14|us verbraucherpreise cpi",
+   "key": "makro|cpi|2027-10-14",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-10-14",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
    "source": "bls",
-   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
    "sources": [
     {
      "source": "bls",
      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
     }
    ],
    "outcome": "",
-   "notes": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": true,
-    "makro_key": "cpi",
+    "global": false,
+    "makro_key": "cn_cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -65110,11 +67054,34 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T23:29:44Z",
-   "last_changed": "2026-12-21T23:30:39Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "start",
+     "alt": "2027-10-14T12:30:00Z",
+     "neu": "2027-10-14",
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "all_day",
+     "alt": false,
+     "neu": true,
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "time_known",
+     "alt": true,
+     "neu": false,
+     "quelle": "nbs"
+    }
+   ],
    "keys": [
-    "makro|cpi|2027-10-14"
+    "makro|cpi|2027-10-14",
+    "makro|cn_cpi|2027-10-14"
    ]
   },
   {
@@ -65317,6 +67284,66 @@
    "aenderungen": [],
    "keys": [
     "makro|zew|2027-10-19"
+   ]
+  },
+  {
+   "id": "0f18d131346e",
+   "dedupe_key": "nbs|national bureau statistics china|2027-10-20|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-10-20",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-10-20",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-10-20"
    ]
   },
   {
@@ -66711,6 +68738,66 @@
    ]
   },
   {
+   "id": "60667a52dd38",
+   "dedupe_key": "nbs|national bureau statistics china|2027-10-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-10-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-10-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-10-31"
+   ]
+  },
+  {
    "id": "46d6b080b44e",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-11-01|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-11-01",
@@ -67381,279 +69468,119 @@
    ]
   },
   {
-   "id": "33371badd02e",
-   "dedupe_key": "bls|us bureau labor statistics|2027-11-10|us verbraucherpreise cpi",
-   "key": "makro|cpi|2027-11-10",
-   "serie": "makro|cpi",
+   "id": "e09a3b287b91",
+   "dedupe_key": "nbs|national bureau statistics china|2027-11-10|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-11-10",
+   "serie": "makro|cn_ppi",
    "fenster_tage": 0,
    "category": "macro",
-   "subtype": "cpi",
-   "title": "US-Verbraucherpreise (CPI)",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
    "description": "",
-   "start": "2027-11-10T13:30:00Z",
+   "start": "2027-11-10",
    "end": "",
-   "all_day": false,
-   "time_known": true,
+   "all_day": true,
+   "time_known": false,
    "status": "confirmed",
-   "jurisdiction": "US",
-   "body": "US Bureau of Labor Statistics",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
    "actors": [],
    "affected": [
-    {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
-     "score": 48,
-     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CRWV",
-     "firma_key": "coreweave",
-     "name": "CoreWeave",
-     "score": 48,
-     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FRVO",
-     "firma_key": "fervo energy",
-     "name": "Fervo Energy",
-     "score": 48,
-     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GFS",
-     "firma_key": "globalfoundries",
-     "name": "GlobalFoundries",
-     "score": 48,
-     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
     {
      "ticker": "INTC",
      "firma_key": "intel",
      "name": "Intel",
-     "score": 48,
-     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
      "berechnet": true
     },
     {
-     "ticker": "LIS",
-     "firma_key": "lis",
-     "name": "LIS Technologies",
-     "score": 48,
-     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LPTH",
-     "firma_key": "lightpath",
-     "name": "LightPath Technologies",
-     "score": 48,
-     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NVDA",
-     "firma_key": "nvidia",
-     "name": "NVIDIA",
-     "score": 48,
-     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SMCI",
-     "firma_key": "supermicro",
-     "name": "Supermicro",
-     "score": 48,
-     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "TSM",
-     "firma_key": "tsmc",
-     "name": "TSMC",
-     "score": 48,
-     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "USAR",
-     "firma_key": "usa rare earth",
-     "name": "USA Rare Earth",
-     "score": 48,
-     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "UUUU",
-     "firma_key": "energy fuels",
-     "name": "Energy Fuels",
-     "score": 48,
-     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "XE",
-     "firma_key": "x energy",
-     "name": "X-Energy",
-     "score": 48,
-     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LALBABA.NS",
-     "firma_key": "lalbaba engineering",
-     "name": "Lalbaba Engineering",
-     "score": 40,
-     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "MTARTECH.NS",
-     "firma_key": "mtar",
-     "name": "MTAR Technologies",
-     "score": 40,
-     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "IQMX",
-     "firma_key": "iqm",
-     "name": "IQM",
-     "score": 40,
-     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 40,
-     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GVAI",
-     "firma_key": "goodvision",
-     "name": "GoodVision AI",
-     "score": 40,
-     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GRRR",
-     "firma_key": "gorilla",
-     "name": "Gorilla Technology",
-     "score": 40,
-     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "RR.L",
-     "firma_key": "rolls royce",
-     "name": "Rolls-Royce",
-     "score": 40,
-     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "DJT",
-     "firma_key": "trump media",
-     "name": "Trump Media",
-     "score": 40,
-     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPAI",
-     "firma_key": "safe pro",
-     "name": "Safe Pro",
-     "score": 40,
-     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "OBAI",
-     "firma_key": "our bond",
-     "name": "Our Bond",
-     "score": 40,
-     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "PRZO",
-     "firma_key": "parazero",
-     "name": "ParaZero Technologies",
-     "score": 40,
-     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NANO",
-     "firma_key": "forge nano",
-     "name": "Forge Nano",
-     "score": 40,
-     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SGRX",
-     "firma_key": "sangrix",
-     "name": "SANGRIX",
-     "score": 40,
-     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "005380.KS",
-     "firma_key": "hyundai motor",
-     "name": "Hyundai Motor Group",
-     "score": 40,
-     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "ONDS",
-     "firma_key": "dzyne",
-     "name": "Ondas",
-     "score": 40,
-     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "EIGQ",
-     "firma_key": "eigenq",
-     "name": "EigenQ",
-     "score": 40,
-     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
      "berechnet": true
     }
    ],
-   "importance": 3,
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-11-10"
+   ]
+  },
+  {
+   "id": "33371badd02e",
+   "dedupe_key": "bls|us bureau labor statistics|2027-11-10|us verbraucherpreise cpi",
+   "key": "makro|cpi|2027-11-10",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-11-10",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
    "source": "bls",
-   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
    "sources": [
     {
      "source": "bls",
      "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+    },
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
     }
    ],
    "outcome": "",
-   "notes": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": true,
-    "makro_key": "cpi",
+    "global": false,
+    "makro_key": "cn_cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -67661,11 +69588,34 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T23:29:44Z",
-   "last_changed": "2026-12-21T23:30:39Z",
-   "aenderungen": [],
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "start",
+     "alt": "2027-11-10T13:30:00Z",
+     "neu": "2027-11-10",
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "all_day",
+     "alt": false,
+     "neu": true,
+     "quelle": "nbs"
+    },
+    {
+     "zeit": "2026-12-30T12:29:43Z",
+     "feld": "time_known",
+     "alt": true,
+     "neu": false,
+     "quelle": "nbs"
+    }
+   ],
    "keys": [
-    "makro|cpi|2027-11-10"
+    "makro|cpi|2027-11-10",
+    "makro|cn_cpi|2027-11-10"
    ]
   },
   {
@@ -67814,6 +69764,66 @@
    "aenderungen": [],
    "keys": [
     "makro|ppi|2027-11-12"
+   ]
+  },
+  {
+   "id": "47aebf93c780",
+   "dedupe_key": "nbs|national bureau statistics china|2027-11-15|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-11-15",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-11-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-11-15"
    ]
   },
   {
@@ -69361,6 +71371,66 @@
    ]
   },
   {
+   "id": "d5eb460931f0",
+   "dedupe_key": "nbs|national bureau statistics china|2027-11-30|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-11-30",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-11-30",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-11-30"
+   ]
+  },
+  {
    "id": "65057c012fdb",
    "dedupe_key": "makro_liste|ministry trade industry energy motie|2027-12-01|südkorea exporte vormonat",
    "key": "makro|kr_exporte|2027-12-01",
@@ -70272,6 +72342,126 @@
    ]
   },
   {
+   "id": "ae02e81a6dde",
+   "dedupe_key": "nbs|national bureau statistics china|2027-12-09|china erzeugerpreise ppi",
+   "key": "makro|cn_ppi|2027-12-09",
+   "serie": "makro|cn_ppi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "ppi",
+   "title": "China-Erzeugerpreise (PPI)",
+   "description": "",
+   "start": "2027-12-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_ppi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_ppi|2027-12-09"
+   ]
+  },
+  {
+   "id": "f2fffa0060cf",
+   "dedupe_key": "nbs|national bureau statistics china|2027-12-09|china verbraucherpreise cpi",
+   "key": "makro|cn_cpi|2027-12-09",
+   "serie": "makro|cn_cpi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "cpi",
+   "title": "China-Verbraucherpreise (CPI)",
+   "description": "",
+   "start": "2027-12-09",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_cpi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_cpi|2027-12-09"
+   ]
+  },
+  {
    "id": "48186d1be937",
    "dedupe_key": "bls|us bureau labor statistics|2027-12-10|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-12-10",
@@ -70645,6 +72835,66 @@
    "aenderungen": [],
    "keys": [
     "makro|zew|2027-12-14"
+   ]
+  },
+  {
+   "id": "555a8e94ac55",
+   "dedupe_key": "nbs|national bureau statistics china|2027-12-15|china konjunkturdaten industrie einzelhandel investitionen quartalsweise bip",
+   "key": "makro|cn_wirtschaft|2027-12-15",
+   "serie": "makro|cn_wirtschaft",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "gdp",
+   "title": "China: Konjunkturdaten (Industrie, Einzelhandel, Investitionen; quartalsweise BIP)",
+   "description": "",
+   "start": "2027-12-15",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_wirtschaft",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_wirtschaft|2027-12-15"
    ]
   },
   {
@@ -71907,7 +74157,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71955,7 +74205,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -72003,7 +74253,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -72051,7 +74301,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -72099,7 +74349,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -72147,7 +74397,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -72195,7 +74445,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72243,7 +74493,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -72291,7 +74541,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -72339,7 +74589,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72387,7 +74637,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -72435,7 +74685,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -72491,7 +74741,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72538,7 +74788,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72586,7 +74836,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72634,7 +74884,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -72682,7 +74932,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -72730,7 +74980,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-29T22:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -72778,7 +75028,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -72826,7 +75076,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -72882,7 +75132,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72930,11 +75180,71 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T11:29:40Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|yijia"
+   ]
+  },
+  {
+   "id": "2e322db4e616",
+   "dedupe_key": "nbs|national bureau statistics china|2027-12-31|china einkaufsmanagerindex pmi",
+   "key": "makro|cn_pmi|2027-12-31",
+   "serie": "makro|cn_pmi",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "China-Einkaufsmanagerindex (PMI)",
+   "description": "",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "confirmed",
+   "jurisdiction": "CN",
+   "body": "National Bureau of Statistics of China",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 46,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 43,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "nbs",
+   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "sources": [
+    {
+     "source": "nbs",
+     "url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Termine laut NBS vorläufig, können sich verschieben",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_pmi",
+    "einheit": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2026-12-30T12:29:43Z",
+   "last_changed": "2026-12-30T12:29:43Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_pmi|2027-12-31"
    ]
   },
   {
@@ -73213,7 +75523,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73496,7 +75806,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73779,7 +76089,7 @@
     "dokumenttyp": "Notice"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T12:29:46Z",
+   "retrieved_at": "2026-12-30T12:29:43Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73793,28 +76103,28 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 28,
-   "abgerufen_am": "2026-12-30T11:29:40+00:00"
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-30T11:29:40+00:00"
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "house": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 58,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "anzahl": 57,
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "senate": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "congress": {
    "ok": true,
@@ -73835,14 +76145,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 26,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "federal_register": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 51,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "anzahl": 49,
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "bls": {
    "ok": true,
@@ -73876,8 +76186,8 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 1,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "anzahl": 46,
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "sec": {
    "ok": true,
@@ -73890,8 +76200,8 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2026-12-29T12:29:46+00:00"
+   "anzahl": 1,
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "politik_news": {
    "ok": true,
@@ -73905,7 +76215,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-30T11:29:40+00:00"
+   "abgerufen_am": "2026-12-30T12:29:43+00:00"
   },
   "bea": {
    "ok": true,
@@ -74419,6 +76729,132 @@
    "alt": "tentative",
    "neu": "confirmed",
    "quelle": "yahoo"
+  },
+  {
+   "id": "82524b8fe7d2",
+   "titel": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "title",
+   "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "quelle": "federal_register"
+  },
+  {
+   "id": "82524b8fe7d2",
+   "titel": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "title",
+   "alt": "Ende der Kommentarfrist: Application for Renewal of Authorization to Export Electric Energy; SociVolta, Inc.",
+   "neu": "Ende der Kommentarfrist: Application for Renewal of Authorization To Export Electric Energy; SociVolta, Inc.",
+   "quelle": "federal_register"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "start",
+   "alt": "2027-03-10T13:30:00Z",
+   "neu": "2027-03-10",
+   "quelle": "nbs"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "all_day",
+   "alt": false,
+   "neu": true,
+   "quelle": "nbs"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "time_known",
+   "alt": true,
+   "neu": false,
+   "quelle": "nbs"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "start",
+   "alt": "2027-05-12T12:30:00Z",
+   "neu": "2027-05-12",
+   "quelle": "nbs"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "all_day",
+   "alt": false,
+   "neu": true,
+   "quelle": "nbs"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "time_known",
+   "alt": true,
+   "neu": false,
+   "quelle": "nbs"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "start",
+   "alt": "2027-10-14T12:30:00Z",
+   "neu": "2027-10-14",
+   "quelle": "nbs"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "all_day",
+   "alt": false,
+   "neu": true,
+   "quelle": "nbs"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "time_known",
+   "alt": true,
+   "neu": false,
+   "quelle": "nbs"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "start",
+   "alt": "2027-11-10T13:30:00Z",
+   "neu": "2027-11-10",
+   "quelle": "nbs"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "all_day",
+   "alt": false,
+   "neu": true,
+   "quelle": "nbs"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2026-12-30T12:29:43Z",
+   "feld": "time_known",
+   "alt": true,
+   "neu": false,
+   "quelle": "nbs"
   }
  ],
  "profile": {

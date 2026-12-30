@@ -1,39 +1,51 @@
 {
- "letzter_lauf": "2026-12-30T11:29:40+00:00",
- "ende": "2026-12-30T11:30:54+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 19,
- "uebersprungen": 9,
- "verarbeitet": 0,
- "offen": 19,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-30T12:29:43+00:00",
+ "ende": "2026-12-30T12:32:30+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 34,
+ "uebersprungen": 13,
+ "verarbeitet": 34,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 3,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 4
+   "gemini-4-hydrogen": 5,
+   "gemini-3.5-flash-lite": 2
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 117,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.9,
-  "analysen_veraltet": [],
+  "firmen_mit_analyse_pflicht": 120,
+  "ohne_analyse": [
+   "forge nano",
+   "sharon"
+  ],
+  "aelteste_analyse_stunden": 210.0,
+  "analysen_veraltet": [
+   "exa"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -52,13 +64,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq; EIGQ: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 23,
   "kuerzel": 67
  },
  "termine": {
@@ -69,8 +81,8 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 641,
-  "neu": 0
+  "eintraege": 691,
+  "neu": 50
  },
  "trefferquote": {
   "ok": true,
@@ -85,7 +97,7 @@
   "faellig": false
  },
  "analysen": 0,
- "analyse_hinweis": "",
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
@@ -108,7 +120,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 291,
+   "anzahl": 284,
    "fehler": ""
   },
   {
@@ -120,7 +132,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 36,
+   "anzahl": 34,
    "fehler": ""
   },
   {
@@ -132,7 +144,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 2,
+   "anzahl": 1,
    "fehler": ""
   },
   {

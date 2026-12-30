@@ -11104,7 +11104,7 @@
   "item_id": "fe6d919fd6817f50",
   "firma": "Forge Nano",
   "firma_key": "forge nano",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie",
    "Sonstige Technik"
@@ -11120,11 +11120,11 @@
    "staat": 5
   },
   "score": 68,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 65,
   "sicherheit": "mittel",
   "begruendung": "Forge Nano entwickelt Nanobeschichtungstechnologien (Atomic Layer Deposition), die unter anderem die Leistung und Lebensdauer von Batterien verbessern. Der geplante SPAC-Deal mit 1,6 Mrd. USD Bewertung bringt das Unternehmen an die Nasdaq.",
   "risiken": "SPAC-Transaktionen unterliegen häufig hohen Rückgabequoten der Aktionäre und starken Kursschwankungen nach Vollzug. Der kommerzielle Hochlauf in der Batteriefertigung ist kapitalintensiv.",
-  "boersenkuerzel": "NANO",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "QS",
    "ENVX",
@@ -11140,11 +11140,7 @@
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUjJXVUJ2NzZjMnNfUV9qQXA5OFhUa3RKVkszSjJ5NVNwUHoxSUpRN3lvREVkMDd0dWZ6dkhJZkNFZEQwaUV5bHJIM0llUTRjN0xTazJBdW1LYXdPRnJfbkRBc0VEbFJFOHE0SGRReWk4UXFvX1JmMTZMNVQ3T2p3NlAySlFjREl1NUtCSGw2VldQUGtzN1ZNbTctbTJBcFFPLTVVX1E2RUhkaHJJS3dGYzVUWVBGYWFnMDJHVUlRNkw3dw?oc=5",
   "veroeffentlicht": "2026-12-16T09:44:29+00:00",
   "bewertet_am": "2026-12-16T18:34:04+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 65,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "e1115b5e7f253a43",
@@ -31874,5 +31870,128 @@
   "veroeffentlicht": "2026-12-30T06:42:44+00:00",
   "bewertet_am": "2026-12-30T08:31:15+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6e067da6a64508e4",
+  "firma": "Sharon AI",
+  "firma_key": "sharon",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Sharon AI hat eine überzeichnete strategische Finanzierungsrunde über 330 Millionen US-Dollar für die ersten 80 MW des Albury Technology Parks angekündigt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde ist bereits abgeschlossen und von institutionellen Investoren wie Oaktree Capital unterstützt. Dies unterstreicht die enorme Nachfrage nach Rechenzentrumsinfrastruktur für KI.",
+  "risiken": "Hohe Kapitalintensität und Abhängigkeit von der langfristigen Auslastung der Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CORZ",
+   "CIFR",
+   "IREN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 330.0,
+  "quelle": "pressemitteilungen",
+  "titel": "Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park",
+  "url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+  "veroeffentlicht": "2026-12-30T12:00:00+00:00",
+  "bewertet_am": "2026-12-30T12:31:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "aa53b9f9532230c4",
+  "firma": "Exa",
+  "firma_key": "exa",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Exa hat in einer Finanzierungsrunde 500 Millionen US-Dollar bei einer Bewertung von 7 Milliarden US-Dollar eingesammelt, um die Suche für KI-Agenten auszubauen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die enorme Bewertung und die hohe Finanzierungssumme spiegeln das starke Interesse an spezialisierter KI-Infrastruktur und Suchdiensten für autonome Agenten wider.",
+  "risiken": "Intensiver Wettbewerb im Bereich KI-Suche und hoher Druck, die ambitionierte Bewertung zu rechtfertigen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT"
+  ],
+  "aliase": [
+   "Exa Labs"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 7.0,
+  "finanzierung_mio_usd": 500.0,
+  "quelle": "google_news",
+  "titel": "Exa Raises $500M at $7B Valuation to Expand Search for AI Agents - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWhrUlFpTzZUMlBrOVVPNjFESHdHUDFWeFdGdFpaSWtVN3c5VFNVWUc0eWt4Rldublo3MmRneHpDM3pzbDFMeEFzRTkwNFROTlpROWhGMlEzR1paMGtPeURkR2JRSENjclBMbHRBajRsWHVuZmpobjlZdEZ1LV9ta0RHbzREdFdacHduMGVVSVdFVC04ZmZ6ZlA4RTlSWG9XWWc?oc=5",
+  "veroeffentlicht": "2026-12-30T10:37:52+00:00",
+  "bewertet_am": "2026-12-30T12:31:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4c9086d75aff6a21",
+  "firma": "Forge Nano",
+  "firma_key": "forge nano",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Pentagon hat ein Darlehen in Höhe von 250 Millionen US-Dollar für Forge Nano zugesagt, um eine 3 GWh NC-Batteriefabrik zu errichten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Staatliche Unterstützung durch das US-Verteidigungsministerium sichert die Finanzierung für kritische inländische Batteriekapazitäten ab.",
+  "risiken": "Projektrisiken beim Aufbau der Fabrik und Einhaltung strenger staatlicher Auflagen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "ALB"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 250.0,
+  "quelle": "google_news",
+  "titel": "Pentagon commits $250M loan to Forge Nano for 3 GWh NC battery plant - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQzdZOWdiWlM3dEVHZ2hLaTNvWFhyejZLNEwyUExtY3BUTERSYW5SemJZckF1Nm1JQlhzbFhBdEhBcWdtSV9idXRPd0tFU083VHNfQWJicHQwbXNaVFMxUjNERW50TzE3dGxnb2ZrNHI3amt4azB5Mi1WdnZxOTU4RUtiSGVYZDVFZndvLTRBbG1Gdw?oc=5",
+  "veroeffentlicht": "2026-12-30T11:24:26+00:00",
+  "bewertet_am": "2026-12-30T12:31:02+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
