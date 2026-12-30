@@ -1,21 +1,27 @@
 {
- "letzter_lauf": "2026-12-30T13:29:44+00:00",
- "ende": "2026-12-30T13:48:22+00:00",
+ "letzter_lauf": "2026-12-30T14:29:44+00:00",
+ "ende": "2026-12-30T14:31:18+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 12,
- "uebersprungen": 15,
+ "neue_meldungen": 29,
+ "uebersprungen": 21,
  "verarbeitet": 0,
- "offen": 12,
+ "offen": 29,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
-   "gemini-3.5-flash-lite": 2
+   "gemini-4-hydrogen": 7,
+   "gemini-3.5-flash-lite": 3
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -23,17 +29,17 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": false
+   "bewertung": true
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 120,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +59,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 17,
   "kuerzel": 67
  },
  "termine": {
@@ -70,8 +76,8 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 691,
-  "neu": 1
+  "eintraege": 689,
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -85,13 +91,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 6,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 25,
+   "anzahl": 24,
    "fehler": ""
   },
   {
@@ -109,7 +115,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 281,
    "fehler": ""
   },
   {
@@ -121,7 +127,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 34,
    "fehler": ""
   },
   {
