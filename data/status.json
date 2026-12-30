@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-30T21:29:43+00:00",
- "ende": "2026-12-30T21:31:43+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 18,
- "uebersprungen": 10,
- "verarbeitet": 0,
- "offen": 18,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-30T22:29:41+00:00",
+ "ende": "2026-12-30T22:37:14+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 34,
+ "uebersprungen": 13,
+ "verarbeitet": 34,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 15,
-   "gemini-3.5-flash-lite": 8
+   "gemini-4-hydrogen": 16,
+   "gemini-3.5-flash-lite": 9
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "18 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 120,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 25.0,
+  "aelteste_analyse_stunden": 26.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -42,7 +46,7 @@
   "sec": {
    "ok": true,
    "fehler": "",
-   "anzahl": 7916
+   "anzahl": 7918
   },
   "nasdaq": {
    "ok": true,
@@ -59,8 +63,8 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 17,
-  "kuerzel": 67
+  "abgerufen": 1,
+  "kuerzel": 68
  },
  "termine": {
   "ok": true,
@@ -70,16 +74,16 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 688,
+  "eintraege": 687,
   "neu": 0
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 61
+  "gemessen": 62
  },
  "meldungen": {
   "ok": true,
-  "neu": 0
+  "neu": 1
  },
  "mail": {
   "ok": true,
@@ -91,7 +95,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 21,
+   "anzahl": 24,
    "fehler": ""
   },
   {
@@ -109,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 294,
+   "anzahl": 284,
    "fehler": ""
   },
   {
@@ -147,6 +151,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }

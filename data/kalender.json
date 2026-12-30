@@ -28,21 +28,21 @@
   "LIST": "2026-12-21T14:29:46+00:00",
   "NANO": "2026-12-30T20:29:34+00:00",
   "SGRX": "2026-12-30T20:29:34+00:00",
-  "VRT": "2026-12-29T21:29:45+00:00",
-  "EQIX": "2026-12-29T21:29:45+00:00",
+  "VRT": "2026-12-30T22:29:41+00:00",
+  "EQIX": "2026-12-30T22:29:41+00:00",
   "NBIS": "2026-12-30T21:29:43+00:00",
   "PLTR": "2026-12-30T21:29:43+00:00",
   "OKLO": "2026-12-30T21:29:43+00:00",
   "CEG": "2026-12-30T21:29:43+00:00",
   "VST": "2026-12-30T21:29:43+00:00",
   "NNE": "2026-12-30T21:29:43+00:00",
-  "ISRG": "2026-12-29T21:29:45+00:00",
-  "SYM": "2026-12-29T21:29:45+00:00",
-  "TSLA": "2026-12-29T21:29:45+00:00",
+  "ISRG": "2026-12-30T22:29:41+00:00",
+  "SYM": "2026-12-30T22:29:41+00:00",
+  "TSLA": "2026-12-30T22:29:41+00:00",
   "QQQ": "2026-12-30T21:29:43+00:00",
-  "AVGO": "2026-12-29T21:29:45+00:00",
-  "ARM": "2026-12-29T21:29:45+00:00",
-  "UMC": "2026-12-29T21:29:45+00:00",
+  "AVGO": "2026-12-30T22:29:41+00:00",
+  "ARM": "2026-12-30T22:29:41+00:00",
+  "UMC": "2026-12-30T22:29:41+00:00",
   "005930.KS": "2026-12-29T21:29:45+00:00",
   "2449.TW": "2026-12-29T22:29:43+00:00",
   "AMZN": "2026-12-30T21:29:43+00:00",
@@ -52,9 +52,9 @@
   "QCOM": "2026-12-29T22:29:43+00:00",
   "MBLY": "2026-12-29T22:29:43+00:00",
   "IONQ": "2026-12-30T21:29:43+00:00",
-  "RGTI": "2026-12-29T21:29:45+00:00",
-  "QBTS": "2026-12-29T21:29:45+00:00",
-  "QUBT": "2026-12-29T21:29:45+00:00",
+  "RGTI": "2026-12-30T22:29:41+00:00",
+  "QBTS": "2026-12-30T22:29:41+00:00",
+  "QUBT": "2026-12-30T22:29:41+00:00",
   "000660.KS": "2026-12-29T22:29:43+00:00",
   "2317.TW": "2026-12-29T22:29:43+00:00",
   "3231.TW": "2026-12-29T22:29:43+00:00",
@@ -70,9 +70,9 @@
   "JBL": "2026-12-30T13:29:44+00:00",
   "SPCX": "2026-12-30T20:29:34+00:00",
   "RKLB": "2026-12-30T21:29:43+00:00",
-  "ASTS": "2026-12-29T21:29:45+00:00",
-  "LUNR": "2026-12-29T21:29:45+00:00",
-  "PL": "2026-12-29T21:29:45+00:00",
+  "ASTS": "2026-12-30T22:29:41+00:00",
+  "LUNR": "2026-12-30T22:29:41+00:00",
+  "PL": "2026-12-30T22:29:41+00:00",
   "LALBABA.NS": "2026-12-30T20:29:34+00:00",
   "MTARTECH.NS": "2026-12-30T20:29:34+00:00",
   "IQMX.HE": "2026-12-26T18:29:41+00:00",
@@ -103,145 +103,11 @@
   "9880.HK": "2026-12-30T05:29:39+00:00",
   "ELPW": "2026-12-30T13:29:44+00:00",
   "EIGQ": "2026-12-29T22:29:43+00:00",
-  "VBIO": "2026-12-29T22:29:43+00:00"
+  "VBIO": "2026-12-29T22:29:43+00:00",
+  "AXMVV": "2026-12-30T22:29:41+00:00"
  },
- "aktualisiert": "2026-12-30T21:29:43+00:00",
+ "aktualisiert": "2026-12-30T22:29:41+00:00",
  "events": [
-  {
-   "id": "bea4d98e0663",
-   "dedupe_key": "yahoo||2026-09-02|quartalszahlen avgo",
-   "key": "earnings|AVGO|2026-09-02",
-   "serie": "earnings|AVGO",
-   "fenster_tage": 30,
-   "category": "earnings",
-   "subtype": "earnings",
-   "title": "Quartalszahlen AVGO",
-   "description": "",
-   "start": "2026-09-02",
-   "end": "",
-   "all_day": true,
-   "time_known": false,
-   "status": "done",
-   "jurisdiction": "",
-   "body": "",
-   "actors": [],
-   "affected": [
-    {
-     "ticker": "AMD",
-     "firma_key": "amd",
-     "name": "AMD",
-     "score": 40,
-     "relevance_reason": "AMD – Wettbewerber: Broadcom (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "ANT",
-     "firma_key": "anthropic",
-     "name": "Anthropic",
-     "score": 40,
-     "relevance_reason": "ANT – Investor (Privatplatzierung zum Börsengang): Broadcom (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NVDA",
-     "firma_key": "nvidia",
-     "name": "NVIDIA",
-     "score": 40,
-     "relevance_reason": "NVDA – Wettbewerber: Broadcom (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NANO",
-     "firma_key": "forge nano",
-     "name": "Forge Nano",
-     "score": 30,
-     "relevance_reason": "NANO – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "NTH",
-     "firma_key": "nth cycle",
-     "name": "Nth Cycle Holdings",
-     "score": 30,
-     "relevance_reason": "NTH – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "CBRS",
-     "firma_key": "cerebras systems",
-     "name": "Cerebras Systems",
-     "score": 30,
-     "relevance_reason": "CBRS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "000660.KS",
-     "firma_key": "sk hynix",
-     "name": "SK hynix",
-     "score": 30,
-     "relevance_reason": "000660.KS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GFS",
-     "firma_key": "globalfoundries",
-     "name": "GlobalFoundries",
-     "score": 30,
-     "relevance_reason": "GFS – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "INTC",
-     "firma_key": "intel",
-     "name": "Intel",
-     "score": 30,
-     "relevance_reason": "INTC – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "LAES",
-     "firma_key": "sealsq",
-     "name": "SEALSQ",
-     "score": 30,
-     "relevance_reason": "LAES – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "TSM",
-     "firma_key": "tsmc",
-     "name": "TSMC",
-     "score": 30,
-     "relevance_reason": "TSM – Vergleichsfirma im Sektor Halbleiter: AVGO (AVGO)",
-     "berechnet": true
-    }
-   ],
-   "importance": 3,
-   "source": "yahoo",
-   "source_url": "https://finance.yahoo.com/quote/AVGO",
-   "sources": [
-    {
-     "source": "yahoo",
-     "url": "https://finance.yahoo.com/quote/AVGO"
-    }
-   ],
-   "outcome": "EPS 3,32 $ (Konsens 3,24 $, Überraschung +2,53 %) · Umsatz 29,59 Mrd. $",
-   "notes": "",
-   "extra": {
-    "ticker": "AVGO",
-    "zeitpunkt": "AMC",
-    "eps_konsens": 3.24,
-    "eps_ist": 3.32,
-    "ueberraschung": 2.53,
-    "umsatz_ist": 29591000000.0
-   },
-   "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
-   "last_changed": "2026-12-23T18:29:46Z",
-   "aenderungen": [],
-   "keys": [
-    "earnings|AVGO|2026-09-02"
-   ]
-  },
   {
    "id": "ae68f16c57fa",
    "dedupe_key": "house|house committee ways means|2026-09-02|full committee hearing strategic partnerships secure critical resources supply chains",
@@ -458,11 +324,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 35,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -841,7 +707,7 @@
     "umsatz_ist": 116052000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -1342,11 +1208,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 35,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -2546,7 +2412,7 @@
     "umsatz_ist": 3048700000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -2751,7 +2617,7 @@
     "umsatz_ist": 28046000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -3078,6 +2944,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Rechenzentren: EQIX (EQIX)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -3218,7 +3092,7 @@
     "umsatz_ist": 2571000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -3379,6 +3253,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Rechenzentren: VRT (VRT)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -3519,7 +3401,7 @@
     "umsatz_ist": 4312800000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -4684,7 +4566,7 @@
     "umsatz_ist": 1443000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -5264,6 +5146,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Energie: SMR (SMR)",
+     "berechnet": true
+    },
+    {
      "ticker": "RR.L",
      "firma_key": "rolls royce",
      "name": "Rolls-Royce",
@@ -5637,6 +5527,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
+     "berechnet": true
+    },
+    {
      "ticker": "RR.L",
      "firma_key": "rolls royce",
      "name": "Rolls-Royce",
@@ -5920,7 +5818,7 @@
     "umsatz_ist": 42321000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -5968,6 +5866,14 @@
      "name": "MTAR Technologies",
      "score": 30,
      "relevance_reason": "MTARTECH.NS – Vergleichsfirma im Sektor Energie: CEG (CEG)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Energie: CEG (CEG)",
      "berechnet": true
     },
     {
@@ -6349,7 +6255,7 @@
     "umsatz_ist": 9500000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -6531,6 +6437,14 @@
      "name": "MTAR Technologies",
      "score": 30,
      "relevance_reason": "MTARTECH.NS – Vergleichsfirma im Sektor Energie: VST (VST)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -6917,11 +6831,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Transmission (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Transmission (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -7199,11 +7113,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -7531,11 +7445,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -7753,6 +7667,14 @@
      "name": "GoodVision AI",
      "score": 30,
      "relevance_reason": "GVAI – Vergleichsfirma im Sektor KI: CRWV (CRWV)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Rechenzentren: CRWV (CRWV)",
      "berechnet": true
     },
     {
@@ -8134,7 +8056,7 @@
     "umsatz_ist": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -8237,7 +8159,7 @@
     "umsatz_ist": 1411000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -8560,11 +8482,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -8842,11 +8764,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -9142,7 +9064,7 @@
     "umsatz_ist": 269348000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -9182,6 +9104,14 @@
      "name": "GoodVision AI",
      "score": 30,
      "relevance_reason": "GVAI – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Rechenzentren: NBIS (NBIS)",
      "berechnet": true
     },
     {
@@ -10310,11 +10240,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -10512,7 +10442,7 @@
     "ticker": "EQIX"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -10964,7 +10894,7 @@
     "umsatz_ist": 777606000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -11060,7 +10990,7 @@
     "ticker": "VRT"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -11257,6 +11187,14 @@
      "name": "MTAR Technologies",
      "score": 30,
      "relevance_reason": "MTARTECH.NS – Vergleichsfirma im Sektor Energie: NNE (NNE)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 30,
+     "relevance_reason": "AXMVV – Vergleichsfirma im Sektor Energie: NNE (NNE)",
      "berechnet": true
     },
     {
@@ -11626,7 +11564,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12369,7 +12307,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12933,11 +12871,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -13205,7 +13143,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13426,11 +13364,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -13708,11 +13646,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -13990,11 +13928,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -14244,7 +14182,7 @@
     "umsatz_ist": 35442000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -15035,11 +14973,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Data Center (Sektor Rechenzentren)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15317,11 +15255,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Data Center (Sektor Rechenzentren)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -15599,11 +15537,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -15789,7 +15727,7 @@
     "umsatz_ist": 107070000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -16461,7 +16399,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -17490,11 +17428,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -18527,11 +18465,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: GRID (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: GRID (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -18963,11 +18901,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -19488,11 +19426,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -20060,11 +19998,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Data Center (Sektor Rechenzentren)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     },
     {
@@ -21841,11 +21779,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -22234,7 +22172,7 @@
     "ticker": "AVGO"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -22545,11 +22483,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -22827,11 +22765,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -23673,11 +23611,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -27288,6 +27226,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -27373,14 +27319,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -27602,6 +27540,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -27687,14 +27633,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -31545,7 +31483,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -31593,7 +31531,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-24T04:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -31641,7 +31579,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-24T10:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -31927,7 +31865,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32195,6 +32133,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -32281,14 +32227,6 @@
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -32371,7 +32309,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32606,11 +32544,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: grid (Sektor Energie)",
+     "relevance_reason": "AXMVV – Branchenbegriff: grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -33120,6 +33058,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -33205,14 +33151,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -33864,6 +33802,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -33949,14 +33895,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -35035,11 +34973,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     },
     {
@@ -35597,7 +35535,7 @@
     "umsatz_konsens": 3237528740.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-29T21:29:45Z",
    "aenderungen": [
     {
@@ -35961,6 +35899,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -36046,14 +35992,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -36306,7 +36244,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen TSLA",
-   "description": "Konsens: EPS 0,50 $, Umsatz 29,13 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "description": "Konsens: EPS 0,50 $, Umsatz 29,14 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
    "start": "2027-01-27",
    "end": "",
    "all_day": true,
@@ -36331,10 +36269,10 @@
     "ticker": "TSLA",
     "zeitpunkt": "AMC",
     "eps_konsens": 0.50388,
-    "umsatz_konsens": 29129106770.0
+    "umsatz_konsens": 29135453040.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -36395,7 +36333,7 @@
     "umsatz_konsens": 77054073570.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -36558,11 +36496,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -37114,6 +37052,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -37199,14 +37145,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -37402,6 +37340,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -37487,14 +37433,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -37817,11 +37755,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -38100,11 +38038,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -38378,7 +38316,7 @@
     "umsatz_konsens": 818675810.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -38602,6 +38540,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -38687,14 +38633,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -39003,7 +38941,7 @@
     "umsatz_konsens": 1538284740.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -39216,6 +39154,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -39405,14 +39351,6 @@
      "name": "Quantum X Labs",
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -39690,6 +39628,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -39775,14 +39721,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -39952,7 +39890,7 @@
     "umsatz_konsens": 2702738680.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -40216,7 +40154,7 @@
     "umsatz_konsens": 4488780850.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T13:29:34Z",
    "aenderungen": [],
    "keys": [
@@ -40581,6 +40519,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -40666,14 +40612,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -41727,6 +41665,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -41812,14 +41758,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -42936,7 +42874,7 @@
     "umsatz_konsens": 25990310.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -43265,6 +43203,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -43350,14 +43296,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -43553,6 +43491,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -43638,14 +43584,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -43969,7 +43907,7 @@
     "umsatz_konsens": 71780250.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -44066,7 +44004,7 @@
     "umsatz_konsens": 10285330.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -44334,6 +44272,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -44419,14 +44365,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -44581,7 +44519,7 @@
     "umsatz_konsens": 38800472370.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -44625,7 +44563,7 @@
     "umsatz_konsens": 9232330.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -44910,6 +44848,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -44995,14 +44941,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -45611,7 +45549,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46189,6 +46127,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -46274,14 +46220,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -46464,6 +46402,14 @@
      "name": "GoodVision AI",
      "score": 40,
      "relevance_reason": "GVAI – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -46657,14 +46603,6 @@
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -46826,7 +46764,7 @@
     "umsatz_konsens": 116533290.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -47458,7 +47396,7 @@
     "umsatz_konsens": 271279020.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-29T21:29:45Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -47634,7 +47572,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47746,7 +47684,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -47917,6 +47855,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -48002,14 +47948,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -48205,6 +48143,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -48290,14 +48236,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -48546,6 +48484,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -48631,14 +48577,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -48831,6 +48769,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -48916,14 +48862,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -49163,6 +49101,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -49248,14 +49194,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -49656,6 +49594,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -49741,14 +49687,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -50506,6 +50444,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -50592,14 +50538,6 @@
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -50684,6 +50622,14 @@
      "name": "GoodVision AI",
      "score": 40,
      "relevance_reason": "GVAI – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -50877,14 +50823,6 @@
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -51076,6 +51014,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -51161,14 +51107,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -51364,6 +51302,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -51449,14 +51395,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -51765,6 +51703,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -51850,14 +51796,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -52050,6 +51988,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -52135,14 +52081,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -52815,7 +52753,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52986,6 +52924,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -53071,14 +53017,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -53384,6 +53322,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -53469,14 +53415,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -53672,6 +53610,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -53757,14 +53703,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -53962,7 +53900,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54317,6 +54255,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -54402,14 +54348,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -54602,6 +54540,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -54687,14 +54633,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -55010,6 +54948,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -55096,14 +55042,6 @@
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -55188,6 +55126,14 @@
      "name": "GoodVision AI",
      "score": 40,
      "relevance_reason": "GVAI – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -55381,14 +55327,6 @@
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -55580,6 +55518,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -55665,14 +55611,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -55937,7 +55875,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56866,6 +56804,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -56951,14 +56897,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -57154,6 +57092,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -57239,14 +57185,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -57363,7 +57301,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-30T16:29:45Z",
    "aenderungen": [
     {
@@ -57602,6 +57540,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -57687,14 +57633,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -57940,6 +57878,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -58025,14 +57971,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -58225,6 +58163,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -58310,14 +58256,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -58677,6 +58615,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -58762,14 +58708,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -59379,6 +59317,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -59568,14 +59514,6 @@
      "name": "Quantum X Labs",
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -59812,6 +59750,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -59897,14 +59843,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -60097,6 +60035,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -60182,14 +60128,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -60385,6 +60323,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -60470,14 +60416,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -60786,6 +60724,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -60871,14 +60817,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -61071,6 +61009,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -61156,14 +61102,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -61627,6 +61565,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -61712,14 +61658,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -62172,6 +62110,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -62257,14 +62203,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -62570,6 +62508,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -62655,14 +62601,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -62858,6 +62796,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -62943,14 +62889,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -63259,6 +63197,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -63344,14 +63290,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -63544,6 +63482,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -63629,14 +63575,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -63892,6 +63830,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -64081,14 +64027,6 @@
      "name": "Quantum X Labs",
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -64473,6 +64411,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -64558,14 +64504,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -64761,6 +64699,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -64846,14 +64792,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -65520,6 +65458,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -65605,14 +65551,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -65808,6 +65746,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -65893,14 +65839,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -66149,6 +66087,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -66234,14 +66180,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -66478,6 +66416,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -66563,14 +66509,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -66763,6 +66701,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -66848,14 +66794,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -67665,6 +67603,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -67751,14 +67697,6 @@
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -67843,6 +67781,14 @@
      "name": "GoodVision AI",
      "score": 40,
      "relevance_reason": "GVAI – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     },
     {
@@ -68036,14 +67982,6 @@
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -68235,6 +68173,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -68320,14 +68266,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -68523,6 +68461,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -68608,14 +68554,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -68968,6 +68906,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -69053,14 +68999,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -69253,6 +69191,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -69338,14 +69284,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -70141,6 +70079,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -70226,14 +70172,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -70426,6 +70364,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -70511,14 +70457,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -70868,6 +70806,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -70953,14 +70899,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -71156,6 +71094,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -71241,14 +71187,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -71601,6 +71539,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -71686,14 +71632,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (Institute for Supply Management)",
      "berechnet": true
     }
    ],
@@ -71886,6 +71824,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -71971,14 +71917,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -72174,6 +72112,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Federal Reserve (FOMC))",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -72259,14 +72205,6 @@
      "name": "EigenQ",
      "score": 32,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Federal Reserve (FOMC))",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 32,
-     "relevance_reason": "FISN – globaler Taktgeber (US Federal Reserve (FOMC))",
      "berechnet": true
     }
    ],
@@ -72579,6 +72517,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -72664,14 +72610,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
@@ -73069,6 +73007,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (EZB-Rat)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -73258,14 +73204,6 @@
      "name": "Quantum X Labs",
      "score": 40,
      "relevance_reason": "QXL – globaler Taktgeber (EZB-Rat)",
-     "berechnet": true
-    },
-    {
-     "ticker": "VST",
-     "firma_key": "vistra",
-     "name": "Vistra",
-     "score": 40,
-     "relevance_reason": "VST – globaler Taktgeber (EZB-Rat)",
      "berechnet": true
     }
    ],
@@ -73659,6 +73597,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -73744,14 +73690,6 @@
      "name": "EigenQ",
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
     }
    ],
@@ -73947,6 +73885,14 @@
      "berechnet": true
     },
     {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Economic Analysis)",
+     "berechnet": true
+    },
+    {
      "ticker": "GRRR",
      "firma_key": "gorilla",
      "name": "Gorilla Technology",
@@ -74033,14 +73979,6 @@
      "score": 40,
      "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Economic Analysis)",
      "berechnet": true
-    },
-    {
-     "ticker": "FISN",
-     "firma_key": "deep fission",
-     "name": "Deep Fission",
-     "score": 40,
-     "relevance_reason": "FISN – globaler Taktgeber (US Bureau of Economic Analysis)",
-     "berechnet": true
     }
    ],
    "importance": 3,
@@ -74111,7 +74049,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -74159,7 +74097,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -74207,7 +74145,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -74255,7 +74193,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -74303,7 +74241,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -74351,7 +74289,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -74399,7 +74337,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -74447,7 +74385,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -74495,7 +74433,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -74543,7 +74481,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -74591,7 +74529,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -74639,7 +74577,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -74695,7 +74633,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -74742,7 +74680,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -74790,7 +74728,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -74838,7 +74776,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -74886,7 +74824,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-29T22:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -74934,7 +74872,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -74982,7 +74920,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -75038,7 +74976,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -75086,7 +75024,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T21:29:43Z",
+   "retrieved_at": "2026-12-30T22:29:41Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -75309,11 +75247,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     },
     {
@@ -75592,11 +75530,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     },
     {
@@ -75875,11 +75813,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
+     "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
      "score": 32,
-     "relevance_reason": "Axiom Solutions International – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "relevance_reason": "AXMVV – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     },
     {
@@ -76009,14 +75947,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 28,
-   "abgerufen_am": "2026-12-30T21:29:43+00:00"
+   "abgerufen_am": "2026-12-30T22:29:41+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 27,
-   "abgerufen_am": "2026-12-30T21:29:43+00:00"
+   "anzahl": 31,
+   "abgerufen_am": "2026-12-30T22:29:41+00:00"
   },
   "house": {
    "ok": true,
@@ -76121,7 +76059,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-30T21:29:43+00:00"
+   "abgerufen_am": "2026-12-30T22:29:41+00:00"
   },
   "bea": {
    "ok": true,
@@ -78082,6 +78020,24 @@
      "rolle": "Wettbewerber (eigene KI-Chips)"
     },
     {
+     "ticker": "PLTR",
+     "name": "PLTR",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "CRWV",
+     "name": "CRWV",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
+     "ticker": "AMD",
+     "name": "AMD",
+     "rolle": "Vergleichsfirma im Sektor KI",
+     "sektor": true
+    },
+    {
      "ticker": "TSM",
      "name": "TSM",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
@@ -78103,24 +78059,6 @@
      "ticker": "GFS",
      "name": "GFS",
      "rolle": "Vergleichsfirma im Sektor Halbleiter",
-     "sektor": true
-    },
-    {
-     "ticker": "PLTR",
-     "name": "PLTR",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "CRWV",
-     "name": "CRWV",
-     "rolle": "Vergleichsfirma im Sektor KI",
-     "sektor": true
-    },
-    {
-     "ticker": "AMD",
-     "name": "AMD",
-     "rolle": "Vergleichsfirma im Sektor KI",
      "sektor": true
     },
     {

@@ -3267,7 +3267,7 @@
   "item_id": "5bb9c5144f514502",
   "firma": "Axiom Solutions International",
   "firma_key": "axiom international",
-  "ereignis": "IPO geplant",
+  "ereignis": "Neugründung",
   "sektoren": [
    "Rechenzentren",
    "Energie"
@@ -3302,10 +3302,7 @@
   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVmhuV0RPbXJvSWJWX21TV1NkNUctVnJDeEtoY042cU1feXNVczItMVlqTVhoWHB3eFg1YjlaZWVCVWdSOFdJbnh6bVY5d2dxU29xZG5FeWp3SlNpcVVBQ0IyZmJzNC00aE5UeE1kMEdEemdHNTB1VlB4TmhSMWx6am5WcWtoYlF4LUhEVFJB?oc=5",
   "veroeffentlicht": "2026-12-12T00:46:00+00:00",
   "bewertet_am": "2026-12-12T09:30:30+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "Neugründung",
-  "wahrscheinlichkeit_modell": 75,
-  "status_quelle": "manuell"
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "4d63f00dc629f1d6",
@@ -31545,50 +31542,6 @@
   "modell": "gemini-4-hydrogen"
  },
  {
-  "item_id": "a13fbc0c85591f83",
-  "firma": "NVIDIA",
-  "firma_key": "nvidia",
-  "ereignis": "Börsengang erfolgt",
-  "sektoren": [
-   "Halbleiter",
-   "KI",
-   "Rechenzentren"
-  ],
-  "rolle": "Hardware",
-  "zusammenfassung": "NVIDIA sieht sich laut Medienberichten zunehmendem Druck durch skeptische Gesetzgeber und vorsichtigere KI-Investoren ausgesetzt, während das Unternehmen gleichzeitig ein neues Open-Weight-Flaggschiffmodell für die Vera-Rubin-Plattform (geplant für H2 2027) vorstellt.",
-  "kriterien": {
-   "markt": 10,
-   "technologie": 10,
-   "wertschoepfung": 10,
-   "team": 9,
-   "finanzen": 10,
-   "staat": 7
-  },
-  "score": 94,
-  "eintrittswahrscheinlichkeit": 100,
-  "sicherheit": "hoch",
-  "begruendung": "NVIDIA ist der weltweit führende Anbieter von KI-Beschleunigern und Rechenzentrums-Hardware mit einem extrem starken Ökosystem (CUDA). Trotz politischer und marktseitiger Skepsis bleibt die technologische und finanzielle Position herausragend.",
-  "risiken": "Regulatorische Eingriffe, Exportbeschränkungen sowie eine mögliche Abkühlung der Investitionsbereitschaft von Hyperscalern könnten das Wachstum bremsen.",
-  "boersenkuerzel": "NVDA",
-  "vergleichsfirmen": [
-   "AMD",
-   "AVGO",
-   "TSM"
-  ],
-  "aliase": [
-   "Nvidia"
-  ],
-  "ipo_zeitraum": "",
-  "bewertung_mrd_usd": null,
-  "finanzierung_mio_usd": null,
-  "quelle": "google_news",
-  "titel": "Nvidia Pressured by Skeptical Lawmakers, Leery AI Investors - Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
-  "veroeffentlicht": "2026-12-30",
-  "bewertet_am": "2026-12-30T02:08:22+00:00",
-  "modell": "gemini-4-hydrogen"
- },
- {
   "item_id": "43e1280336545c48",
   "firma": "OpenGraph Labs",
   "firma_key": "opengraph",
@@ -32735,5 +32688,49 @@
   "veroeffentlicht": "2026-12-30T18:30:57+00:00",
   "bewertet_am": "2026-12-30T20:37:00+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "eb0ed7e053a9c98e",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Berichte zur Marktposition von Nvidia im KI-Sektor, Exportbeschränkungen und regulatorischen Herausforderungen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Nvidia ist der dominierende Akteur bei KI-Chips und Grafikkarten, weshalb die Aktie unter ständiger Beobachtung steht. Trotz geopolitischer Restriktionen und Exportkontrollen bleibt die Nachfrage nach der Hardware immens hoch.",
+  "risiken": "Exportbeschränkungen in wichtige Märkte wie China, regulatorische Risiken und starker Wettbewerb durch kundenspezifische ASICs von Hyperscalern.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Nvidia Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - Nasdaq",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjdiWmRoNWtGS2h0Y3paUUplSlR2MTFpOTc4blljV25wNktZeTBtcXowUEt3WjdpaXpCVkZsaGdpRnJZMXp2WC1XVnY5YVctdXhqRjlXc1J4WDZGRWlZdVNubEU2MHc3MFZDUGdta0s0bVFTM0JORk1qUzluME92ZmwxRkVDYjNncjMyck9RVF84TzByWm15X1pLMUxoOTFoQWpfRFhfVnRmQW9tLVpmQ3I2U3BlN1M2?oc=5",
+  "veroeffentlicht": "2026-12-30",
+  "bewertet_am": "2026-12-30T22:36:36+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
