@@ -1,27 +1,25 @@
 {
- "letzter_lauf": "2026-12-30T14:29:44+00:00",
- "ende": "2026-12-30T14:31:18+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 29,
- "uebersprungen": 21,
- "verarbeitet": 0,
- "offen": 29,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-30T15:29:49+00:00",
+ "ende": "2026-12-30T15:31:45+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 49,
+ "uebersprungen": 20,
+ "verarbeitet": 49,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 7,
-   "gemini-3.5-flash-lite": 3
+   "gemini-4-hydrogen": 8,
+   "gemini-3.5-flash-lite": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -29,17 +27,20 @@
   "gesperrt": {},
   "nachholen": {
    "analyse": false,
-   "bewertung": true
+   "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Rest folgt nächste Stunde",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 120,
-  "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "firmen_mit_analyse_pflicht": 122,
+  "ohne_analyse": [
+   "pudu robotics",
+   "teradar"
+  ],
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +60,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 17,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq; EIGQ: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 23,
   "kuerzel": 67
  },
  "termine": {
@@ -127,7 +128,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 38,
    "fehler": ""
   },
   {
@@ -139,13 +140,13 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 1,
+   "anzahl": 2,
    "fehler": ""
   },
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 3,
+   "anzahl": 4,
    "fehler": ""
   },
   {
@@ -153,6 +154,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": false,
+   "anzahl": 1,
+   "fehler": "Palantir: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Palantir%22+OR+PLTR+when%"
   }
  ]
 }

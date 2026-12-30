@@ -31993,5 +31993,170 @@
   "veroeffentlicht": "2026-12-30T11:24:26+00:00",
   "bewertet_am": "2026-12-30T12:31:02+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "518154bc981d7404",
+  "firma": "Pudu Robotics",
+  "firma_key": "pudu robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Pudu Robotics hat in einer neuen Finanzierungsrunde rund 150 Millionen US-Dollar eingeworben und übersteigt damit eine Bewertung von 2 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 71,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde ist offiziell von dem Unternehmen und via PR Newswire bestätigt worden. Die Bewertung von über 2 Milliarden US-Dollar unterstreicht die Marktposition im Bereich kommerzieller Roboter.",
+  "risiken": "Intensiver Wettbewerb im Bereich der Servicerobotik und mögliche globale makroökonomische Hürden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM"
+  ],
+  "aliase": [
+   "深圳市普渡科技有限公司"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.0,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "pressemitteilungen",
+  "titel": "Pudu Robotics sichert sich rund 150 Millionen US-Dollar an neuen Finanzmitteln; die Post-Money-Bewertung übersteigt 2 Milliarden US-Dollar",
+  "url": "https://www.prnewswire.com/news-releases/pudu-robotics-sichert-sich-rund-150-millionen-us-dollar-an-neuen-finanzmitteln-die-post-money-bewertung-ubersteigt-2-milliarden-us-dollar-302976413.html",
+  "veroeffentlicht": "2026-12-30T15:01:00+00:00",
+  "bewertet_am": "2026-12-30T15:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d379f57d4818494a",
+  "firma": "Teradar",
+  "firma_key": "teradar",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Sonstige Technik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die U.S. Army hat Teradar einen Auftrag im Wert von 11,5 Millionen US-Dollar erteilt, um eine neue Terahertz-Sensorik zur Drohnenabwehr zu entwickeln.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 9,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Vertrag mit der US-Armee ist offiziell bekannt gegeben worden und treibt die Entwicklung von VPATS (Vehicle Protection Active Terahertz Sensors) voran.",
+  "risiken": "Hohe Abhängigkeit von militärischen Budgets und Beschaffungsprozessen der US-Regierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LMT",
+   "RTX",
+   "KTOS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 11.5,
+  "quelle": "pressemitteilungen",
+  "titel": "U.S. Army Awards Teradar $11.5M to Advance Entirely New Sensing Modality for the Detection of UAS Drone and Ground Threats",
+  "url": "https://www.prnewswire.com/news-releases/us-army-awards-teradar-11-5m-to-advance-entirely-new-sensing-modality-for-the-detection-of-uas-drone-and-ground-threats-302976130.html",
+  "veroeffentlicht": "2026-12-30T13:00:00+00:00",
+  "bewertet_am": "2026-12-30T15:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "1ab26b9fd6ddc30d",
+  "firma": "Robbyant",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das von Ant Group gegründete KI-Unternehmen Robbyant hat in einer Finanzierungsrunde 840 Millionen US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 5
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Reuters berichtete über die massive Finanzierungsrunde des von Ant Group unterstützten Startups, was seine Bedeutung im KI-Sektor unterstreicht.",
+  "risiken": "Geopolitische Spannungen und strenge Regulierungen für chinesische Technologie- und KI-Unternehmen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "BIDU",
+   "BABA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 840.0,
+  "quelle": "google_news",
+  "titel": "Ant Group-founded AI firm Robbyant raises $840 million in funding round - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+  "veroeffentlicht": "2026-12-29T02:04:00+00:00",
+  "bewertet_am": "2026-12-30T15:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "9e3fc9a02d0c1d17",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Meldungen zu Alphabet im Kontext von KI-Investitionen, Ausgaben und Berichten rund um Code-Diebstahl bei Gemini 4.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 6
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist eine fest beobachtete Firma und weltweit führender Technologiekonzern.",
+  "risiken": "Regulatorischer Druck, steigende Infrastrukturkosten und wachsender Wettbewerb im KI-Bereich.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "NVDA"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Alphabet Stock’s Bigger Risk Is Spending, Not Stolen Code - Trefis",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXhiWVdfdVVrNGo5d04zZksxdVM5bGlmLTJCNGhCWDNhQ3lmWE1ZbndnVzB6ejFDWFdaQUg3SHRGNWM5TWJKaG01QjlOUXBlR2hfTFd3YTJPdVFVOUdYZE5pWjBNekNyLS1kcG9MZ1hUbXg3NS1vbW9lOXAzaDNoaUtLNWloUERaQVcteGo4SnN5c095d1VHMmxVbk14YnA0U1ZnNWxmSlN0SUJhRS1fUnZhTzQ5aVlGNmc?oc=5",
+  "veroeffentlicht": "2026-12-30",
+  "bewertet_am": "2026-12-30T15:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
