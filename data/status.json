@@ -1,24 +1,20 @@
 {
- "letzter_lauf": "2026-12-30T00:29:49+00:00",
- "ende": "2026-12-30T00:33:30+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 21,
- "uebersprungen": 7,
- "verarbeitet": 21,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2026-12-30T01:29:56+00:00",
+ "ende": "2026-12-30T01:31:49+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 9,
+ "uebersprungen": 5,
+ "verarbeitet": 0,
+ "offen": 9,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 4,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
-   "gemini-4-hydrogen": 18,
+   "gemini-4-hydrogen": 19,
    "gemini-3.5-flash-lite": 10
   },
   "limits": {
@@ -26,18 +22,18 @@
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 116,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 23.0,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 17,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq; EIGQ: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 23,
   "kuerzel": 67
  },
  "termine": {
@@ -83,14 +79,14 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 2
+  "neu": 0
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 18,
- "analyse_hinweis": "1 Analyse(n) ohne Antwort – nächster Lauf versucht es erneut",
+ "analysen": 1,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 287,
+   "anzahl": 289,
    "fehler": ""
   },
   {
@@ -125,7 +121,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 40,
+   "anzahl": 39,
    "fehler": ""
   },
   {
@@ -151,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
