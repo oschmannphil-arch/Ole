@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-30T08:29:42+00:00",
- "ende": "2026-12-30T08:44:23+00:00",
+ "letzter_lauf": "2026-12-30T09:29:36+00:00",
+ "ende": "2026-12-30T09:30:57+00:00",
  "modell": "gemini-4-hydrogen",
  "neue_meldungen": 14,
- "uebersprungen": 8,
- "verarbeitet": 14,
- "offen": 0,
- "neue_bewertungen": 2,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 14,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 3,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
@@ -27,12 +27,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 117,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -52,13 +52,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq; EIGQ: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 23,
+  "fehler": "",
+  "abgerufen": 0,
   "kuerzel": 67
  },
  "termine": {
@@ -78,13 +78,13 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
   "faellig": false
  },
- "analysen": 23,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -108,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 288,
+   "anzahl": 282,
    "fehler": ""
   },
   {
