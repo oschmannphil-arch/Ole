@@ -31506,5 +31506,90 @@
   "veroeffentlicht": "2026-12-29T01:12:56+00:00",
   "bewertet_am": "2026-12-30T00:31:24+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c68d1ef7dd7ecb63",
+  "firma": "Robbyant",
+  "firma_key": "robbyant",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das Robotik- und KI-Unternehmen Robbyant, das zur Ant Group gehört, hat in einer Series-A-Finanzierungsrunde 840 Millionen US-Dollar eingesammelt, um KI-Steuerungssysteme für Roboter zu entwickeln.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 72,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Eine Series-A-Runde über 840 Millionen US-Dollar ist außergewöhnlich groß und unterstreicht das massive Kapitalinteresse an verkörperter KI und Robotik-Software. Durch die Anbindung an die Ant Group verfügt das Unternehmen über starke strategische Partner und Zugang zu Kapital. Die Bewertung erfolgt vorsichtig, da genauere Details zur technischen Differenzierung und zum Umsatz fehlen.",
+  "risiken": "Der Wettbewerb im Bereich Robotik-KI ist global sehr intensiv, und die Kommerzialisierung allgemeiner Roboter-Steuerungen erfordert hohe Vorlaufkosten. Zudem könnten geopolitische Spannungen und Exportbeschränkungen den internationalen Marktzugang einschränken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM",
+   "TSLA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 840.0,
+  "quelle": "google_news",
+  "titel": "Ant Group’s Robbyant Raises $840M Series A to Build Brains for Robots - Arageek",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaW1wSkJoNFJVN1JsMm9xendMWWtxaXBId3BJRW5pMUR6dDlRMU10S3AyNzVOdHEwYVY2X3k0d1JLZElRcWFKaG0ybnExQzQ0SjJCUHl0Y0dxUG1FaU11VUxDTnJiTjRMTlE3Rkdia1gzTHRRT29GN1dMNkt0MjZ0RWVmN0NCUlBRTG1zWFVOX0xKdjdiR3hGeUd2djVsT3RDb3lsR1pqWQ?oc=5",
+  "veroeffentlicht": "2026-12-29T09:46:25+00:00",
+  "bewertet_am": "2026-12-30T02:08:22+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a13fbc0c85591f83",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Halbleiter",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "NVIDIA sieht sich laut Medienberichten zunehmendem Druck durch skeptische Gesetzgeber und vorsichtigere KI-Investoren ausgesetzt, während das Unternehmen gleichzeitig ein neues Open-Weight-Flaggschiffmodell für die Vera-Rubin-Plattform (geplant für H2 2027) vorstellt.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der weltweit führende Anbieter von KI-Beschleunigern und Rechenzentrums-Hardware mit einem extrem starken Ökosystem (CUDA). Trotz politischer und marktseitiger Skepsis bleibt die technologische und finanzielle Position herausragend.",
+  "risiken": "Regulatorische Eingriffe, Exportbeschränkungen sowie eine mögliche Abkühlung der Investitionsbereitschaft von Hyperscalern könnten das Wachstum bremsen.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "TSM"
+  ],
+  "aliase": [
+   "Nvidia"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia Pressured by Skeptical Lawmakers, Leery AI Investors - Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
+  "veroeffentlicht": "2026-12-30",
+  "bewertet_am": "2026-12-30T02:08:22+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
