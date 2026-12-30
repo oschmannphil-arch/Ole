@@ -31753,5 +31753,46 @@
   "veroeffentlicht": "2026-12-29T12:10:01+00:00",
   "bewertet_am": "2026-12-30T04:34:29+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "37d1d48f749ede4b",
+  "firma": "Unmannd",
+  "firma_key": "unmannd",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Verteidigungstechnologie-Startup Unmannd hat 5 Millionen US-Dollar für den Einsatz seines Abfangsystems FURY eingesammelt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Unmannd bedient mit autonomen Abfangsystemen einen stark wachsenden Markt für Verteidigungstechnologie. Über die genaue Technologie, das Team und bestehende Staatsaufträge liegen in der kurzen Meldung jedoch kaum Details vor.",
+  "risiken": "Hohe regulatorische Hürden im Verteidigungssektor sowie starke Konkurrenz durch etablierte Rüstungsunternehmen und besser finanzierte Startups.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "RCAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 5.0,
+  "quelle": "google_news",
+  "titel": "Defence tech startup Unmannd raises $5 million for FURY interceptor deployment - TechGig",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc3dneUdJOEdnZGZNSmpRd0p6VHM4dk1hR1ktNHBSVHdlU0c2djdFVC1iWko5alEyUndJc0FZRF9UaXBrSlhwcjlZeGgyOXFzMVAyc014bkh1eHR6VTF2ZjFRN096cThqVTQ4T0FUWFREV0Q1a3Q5a3NtWU9YeTlobWVRRHgxOEEyRlFUVlVnMks3Y0JsaUhIZmxlR3d3N1FLOGIxeWdaYUstSHhrWnlZcEpzeExGcnRpTkgtNExB0gHDAUFVX3lxTE5GeF9FVEs0eG1ERzgxT2lCVkVtVzJEWWpJeGpRX29SNktHYkdmeDZ0bDRkOTBURmFzNmdhQnZYVHVYaGJLajhtSHJBZ0ZGWVRUbGttTmhEN0NXMU0xT3Z2ZVNwUDNqMnVyVnF4U3N2eGEwelpyTTZXZVFQSnd3MzR0VlBNS1ZiZHJzdm9JTTlSY09iQllkVEZ2M09YU2t2SkwxR1ZEb3kxYVRDYTBJbDFGX2RwVUJSdmd0N2xMNHdyX2QtNA?oc=5",
+  "veroeffentlicht": "2026-12-29T23:17:55+00:00",
+  "bewertet_am": "2026-12-30T06:31:11+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
