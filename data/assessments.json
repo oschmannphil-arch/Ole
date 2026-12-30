@@ -31591,5 +31591,167 @@
   "veroeffentlicht": "2026-12-30",
   "bewertet_am": "2026-12-30T02:08:22+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "43e1280336545c48",
+  "firma": "OpenGraph Labs",
+  "firma_key": "opengraph",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "NAVER D2SF investiert in OpenGraph Labs, ein Startup für Physical-AI-Daten-Infrastruktur und taktile Datenerfassung. Das Unternehmen hat bereits ein US-Frontier-Research-Lab als zahlenden Kunden gewonnen, und sein OGLO-Datenhandschuh wird offiziell von NVIDIA unterstützt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 58,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "Physical AI und Robotik-Trainingsdaten sind ein stark wachsendes Feld mit hohem Bedarf an präziser Hardware zur Datenerfassung. Die Unterstützung des OGLO-Handschuhs durch NVIDIA und ein früher US-Kunde sprechen für technologische Relevanz.",
+  "risiken": "Das Startup befindet sich in einer sehr frühen Phase, und die Höhe der Finanzierung wurde nicht genannt. Der Weg bis zu einem möglichen Börsengang ist noch lang und mit Skalierungsrisiken verbunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "SYM",
+   "SERV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "NAVER D2SF Invests in OpenGraph Labs, a Physical AI Data Startup",
+  "url": "https://www.prnewswire.com/news-releases/naver-d2sf-invests-in-opengraph-labs-a-physical-ai-data-startup-302976181.html",
+  "veroeffentlicht": "2026-12-30T02:34:00+00:00",
+  "bewertet_am": "2026-12-30T04:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "aa2ba8cdba22e729",
+  "firma": "Pebblous",
+  "firma_key": "pebblous",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das südkoreanische Startup Pebblous hat eine Bridge-Finanzierungsrunde über 3,2 Milliarden Won für seine Physical-AI-Datenplattform abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 52,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Datenqualität und -aufbereitung für KI-Modelle sind ein wichtiger Baustein in der KI-Wertschöpfungskette. Die vergleichsweise kleine Bridge-Runde zeigt jedoch, dass sich das Unternehmen noch in einer frühen Wachstumsphase befindet.",
+  "risiken": "Es liegen nur wenige Details zu Umsatz, Kundenbasis und technischem Burggraben vor. Eine Bridge-Runde kann zudem auf einen erhöhten Kapitalbedarf vor einer größeren Finanzierungsrunde hindeuten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pebblous Raises 3.2 Billion Won in Bridge Round for Physical AI Data - Seoul Economic Daily",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS0tiNmtuSmRBdjhqWWZidFRKQVpPeVpieFFCY3FxdVFwZURBU0ExMTBGeEVZY0tFZ2dYSTJYWXhiV3NVVW5SRXdVQV83WFNvTkd2ZjBBck10Z0V0WlozWUdvZkhmbG1hY2JnbmRaa19jOTd4X2VkUlNhRWJVbC1WRnVSeG9ZNU9yMnI1TnRtbXFZVmNUeE0zUF9kWURkVVlJMlhCVg?oc=5",
+  "veroeffentlicht": "2026-12-30T00:17:14+00:00",
+  "bewertet_am": "2026-12-30T04:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a7357b453d17f95c",
+  "firma": "VoltaGrid",
+  "firma_key": "voltagrid",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Blackstone und Halliburton investieren Berichten zufolge 1 Milliarde US-Dollar in VoltaGrid, einen Anbieter von mobilen Stromerzeugungs- und Mikronetzlösungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 4
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Der massive Strombedarf von KI-Rechenzentren trifft auf lange Wartezeiten bei klassischen Netzanschlüssen, was schnelle Brücken- und Mikronetzlösungen extrem wertvoll macht. Der Einstieg von Blackstone und Halliburton mit einer Milliarde Dollar unterstreicht die Skalierbarkeit und Reife des Geschäftsmodells.",
+  "risiken": "Die Meldung basiert auf Medienberichten und ist noch nicht final bestätigt. Zudem besteht Abhängigkeit von Gas- und Übergangstechnologien sowie möglichen regulatorischen Vorgaben.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GEV",
+   "VRT",
+   "PWR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1000.0,
+  "quelle": "google_news",
+  "titel": "Blackstone and Halliburton Said to Invest $1 Billion in VoltaGrid - EnergyNow.com",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1d6eDYybGlkYmUxZUh2YXhHRTEwLU5PTk1LSzd2RXk4amVwbUZyV1NpOGJqdjVQajcyYzVJMVdUNXZPdWlMSXFKLVYwNVFPakdHN1Z5aXdVVHR5VFdUM2NHc3RQVGx6Y1lvcDNiSWZZVHIwMkFvVTNTY3VrRzUzNm53ZWh4cFM0NjByQTFKazRMQXVPcjRMWjBnTQ?oc=5",
+  "veroeffentlicht": "2026-12-29T22:36:44+00:00",
+  "bewertet_am": "2026-12-30T04:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "cc2d3cf1c784dc7c",
+  "firma": "Ojanvu",
+  "firma_key": "ojanvu",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Ojanvu hat einen über die Cloud zugänglichen Raumtemperatur-Quantencomputer vorgestellt und sucht nun eine Finanzierung in Höhe von 2 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 4,
+   "finanzen": 2,
+   "staat": 1
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 10,
+  "sicherheit": "niedrig",
+  "begruendung": "Quantencomputer ohne aufwendige Kryotechnik wären ein großer Fortschritt für die Skalierbarkeit. Das Unternehmen befindet sich jedoch noch in einer sehr frühen Phase und sucht erst nach einer kleinen Seed-Finanzierung.",
+  "risiken": "Die tatsächliche Leistungsfähigkeit und Fehlerkorrektur des Systems sind anhand der Meldung nicht überprüfbar. Die geringe Finanzierungssumme deutet auf ein hohes Entwicklungs- und Finanzierungsrisiko hin.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Ojanvu unveils cloud-accessible, room-temperature quantum computer, seeks $2 million funding - The Hindu",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU2dsOFpaNWlWaTdNVUx5NTFYY2Y4TFZQdWJVeGpwaDZKZThQNkNFRnVBUjBQblBwY1JOME5nWWcyZlNkUzhhbTNRRXNyeFJsd00tV0QwVXlMRFNGS2NqVEQyMDYwclVlQ3NhRzBXejk0OUpQY1prd3ZrVEVlSndqX2RZWF9fTDZ5ZTRUcDZ6WFNQTl9Vek8xckd1aW1lMzlqNldRLUtlYlhhcGQwUVRzdHBONHFaTHRHOXdycUl0RGxtUmRObnp6VVlUT0I3V2VPTlVPWW5QWi0yUC1wdWVMbVNYVFNzRWfSAe4BQVVfeXFMTjRaNVlsZ3RRUlE2Zk1GZGhZNGhHNmFUeWJYTzFmQ1hrcnpzbzgzNEw5X0M4c2hMZzNXd1Vnc1pIZnV0bGpZTVFaU2RNYk80emhuWF9uQ3hBdWV5ejRSSkc0dDFMT0lpRXluQUxzUjM2czY3YUJwMnZCOU5zU2hCU2VINFhQaTFOR2dxOVlfQXVFVTJJZGZvekxBZ19xU0JSa3ppeUkwa3B5aUhJbnpDY0pVeENxVTdvaGZzaVhBSTFMSXRLNEdmNWNkZDZUNjE3NW5DcVBIeUlIcUtYOWp5dUIwbGQxd3VTQXlpOGRfQQ?oc=5",
+  "veroeffentlicht": "2026-12-29T12:10:01+00:00",
+  "bewertet_am": "2026-12-30T04:34:29+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
