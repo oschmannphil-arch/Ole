@@ -32525,5 +32525,90 @@
   "veroeffentlicht": "2026-12-30T15:34:33+00:00",
   "bewertet_am": "2026-12-30T16:36:33+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "dc2ca7d480a01484",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Palantir erreichte an der Börse ein neues Rekordhoch, während Analysten auf starke Kursziele für 2027 blicken.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist als fest beobachtete Firma etabliert und profitiert massiv von Regierungs- und Verteidigungsaufträgen sowie starker kommerzieller KI-Nachfrage.",
+  "risiken": "Sehr hohe Bewertung lässt wenig Raum enttäuschte Erwartungen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Prediction: This Will Be Palantir's Stock Price at the End of 2027 - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM1NfQnhXQkdhSENxMU4wU2g2LVo3VEllLVF0djdwVXlRaktZZmhiRWJwU1lfaTdyVmV2S2kxalo3cjRmWFRTZzlTZ1ZJUThEMklJRGY0aTZqZ0c2V25pZnJ6LTMycEhLN2pGZ0ZFS3l2S3JzRHp6YTk1em9zWkstdHllTkZOSmZka2p6ckhSZlZMQ2YtVkpoY0poVy1lNkdEUTVURHBzLVgyRkk?oc=5",
+  "veroeffentlicht": "2026-12-30",
+  "bewertet_am": "2026-12-30T18:32:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "d30c48ac2d31d43e",
+  "firma": "Inception Robotics",
+  "firma_key": "inception robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Inception Robotics hat offiziell ein SEC-Formular D für eine neue Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen positioniert sich im Bereich Robotik und KI, was durch SEC-Unterlagen offiziell belegt ist, wenngleich genaue Volumina noch nicht beziffert wurden.",
+  "risiken": "Frühphasenrisiko, hoher Kapitalbedarf für Hardware-Entwicklung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM",
+   "TSLA"
+  ],
+  "aliase": [
+   "INCEPTION ROBOTICS, INC."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): INCEPTION ROBOTICS, INC.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2172433/000217243326000001/0002172433-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-30T16:41:52+00:00",
+  "bewertet_am": "2026-12-30T18:32:01+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
