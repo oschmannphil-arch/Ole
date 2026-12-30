@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-30T16:29:45+00:00",
- "ende": "2026-12-30T16:37:06+00:00",
+ "letzter_lauf": "2026-12-30T17:29:46+00:00",
+ "ende": "2026-12-30T17:31:33+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 56,
- "uebersprungen": 19,
- "verarbeitet": 56,
- "offen": 0,
- "neue_bewertungen": 9,
+ "neue_meldungen": 11,
+ "uebersprungen": 12,
+ "verarbeitet": 0,
+ "offen": 11,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 121,
@@ -36,7 +36,7 @@
    "pudu robotics",
    "teradar"
   ],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,13 +56,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 17,
   "kuerzel": 67
  },
  "termine": {
@@ -94,7 +94,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 22,
+   "anzahl": 24,
    "fehler": ""
   },
   {
@@ -112,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 314,
+   "anzahl": 282,
    "fehler": ""
   },
   {
@@ -124,7 +124,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -136,7 +136,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 2,
+   "anzahl": 1,
    "fehler": ""
   },
   {
@@ -153,9 +153,9 @@
   },
   {
    "name": "feste_firmen",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "Palantir: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Palantir%22+OR+PLTR+when%"
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
