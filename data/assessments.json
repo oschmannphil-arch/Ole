@@ -32158,5 +32158,372 @@
   "veroeffentlicht": "2026-12-30",
   "bewertet_am": "2026-12-30T15:31:08+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "4f4e7a3d57334250",
+  "firma": "Quantum Logic",
+  "firma_key": "quantum logic",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Quantum Logic hat eine Finanzierungsrunde über 1,1 Millionen Euro zur Weiterentwicklung von Quantencomputing-Technologien abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen erhält frisches Kapital im stark wachsenden Quantencomputing-Sektor. Aufgrund der noch geringen Finanzierungssumme und weniger öffentlicher Details zu Team und Technologie bleibt die Einschätzung vorsichtig.",
+  "risiken": "Frühe Entwicklungsphase mit hohem Kapitalbedarf und starkem Wettbewerb durch etablierte Quantencomputing-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1.2,
+  "quelle": "google_news",
+  "titel": "Quantum Logic raises €1.1M to advance quantum computing - Evertiq",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUFAtWjRDV09wZjU5dWRNOGtWaE9fcWtZS1ZKRFNOR0tvQmNOODRYUkR6V1AxdUhCZS1pQjgyeHhpRFFQWUpsZXE0a0JEeXhqU0t4MjZ5UE4xa3B2TzB2WUN0SHdxN1hTVzJDTkl0Y0ozdEhJckd0Vnl1RDllSmFXdV90aWVJb3h4R0pkcGtvWUlHcDA?oc=5",
+  "veroeffentlicht": "2026-12-30T11:00:00+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6076be548020b64b",
+  "firma": "enQase",
+  "firma_key": "enqase",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing",
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "enQase hat eine Seed-Finanzierungsrunde über 3 Millionen US-Dollar für quantensichere Cybersicherheitslösungen eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 4
+  },
+  "score": 60,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Post-Quantum-Kryptografie gewinnt angesichts der Fortschritte bei Quantencomputern und KI-gestützten Angriffen stark an Bedeutung. Die Seed-Runde ermöglicht den Aufbau der Technologie, jedoch fehlen noch Angaben zu Großkunden.",
+  "risiken": "Lange Verkaufszyklen im Sicherheitsbereich und zunehmende Konkurrenz durch etablierte Cybersecurity-Konzerne.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PANW",
+   "CRWD",
+   "IONQ"
+  ],
+  "aliase": [
+   "EnQase"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 3.0,
+  "quelle": "google_news",
+  "titel": "enQase Raises $3M Seed for Quantum-Safe Security - SaasRise",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhYjJQcEhxSkp3WDNsSFd6eWkxUThfcktDRVZRUmpPU1k4MVR1cXRPSmh3MXBZV1E1VWZVRkVBYXBYOVNLVnpyZHkxUDlDXzFFcEo0LUg0YVpvSWV1NkJ1VW1lVlVTNGM0X2c?oc=5",
+  "veroeffentlicht": "2026-12-29T16:56:14+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c2a6eef1dea42fb5",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "QphoX hat 25 Millionen Euro eingesammelt, um Quantencomputer miteinander zu verbinden und deren Skalierung zu ermöglichen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "QphoX adressiert mit Quanten-Modems und Vernetzungstechnologie einen zentralen Engpass bei der Skalierung von Quantencomputern. Die substanzielle Finanzierungsrunde von 25 Millionen Euro unterstreicht das Vertrauen der Investoren.",
+  "risiken": "Hohe technische Komplexität bei der Konvertierung von Mikrowellen- zu optischen Signalen und Abhängigkeit vom allgemeinen Fortschritt der Quantencomputer-Branche.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 27.0,
+  "quelle": "google_news",
+  "titel": "QphoX raises €25M to connect and scale quantum computers - Evertiq",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTd6MXJrNm1ENnFOeVFYS2VjZEpzZVdZYmRRbFE2cHYtVFEwV25hdXRCWGQyVzZXZ3E4cHRRYngyMzJjR1Y3OU1IV0x2bVl0V255VnNLRFg2S2JHUTFOTjZvQzYzdnhzMzdRZGE4MDB1UFJ0bTc3dzkxUW5Ya2M0UG5pTUhrcXJkU1diQTR2b0FUUTZnTUE?oc=5",
+  "veroeffentlicht": "2026-12-29T11:00:00+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "95e3818eb4a0d1ba",
+  "firma": "EigenQ Holdings",
+  "firma_key": "eigenq",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "EigenQ Holdings wurde durch den Abschluss der Fusion mit der Zweckgesellschaft SVAQ geformt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "niedrig",
+  "begruendung": "Durch den Abschluss des Mergers mit SVAQ ist die Transaktion vollzogen. Konkrete Details zu Umsatz, Technologie-Burggraben und operativem Geschäft liegen in der Kurzmeldung nicht vor.",
+  "risiken": "Typische Risiken nach SPAC-Fusionen wie hohe Volatilität, Verwässerung und unklare kommerzielle Traktion.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QUBT"
+  ],
+  "aliase": [
+   "SVAQ"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "EigenQ Holdings Formed As Quantum Firm Completes SVAQ Merger - Quantum Zeitgeist",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVgwT0FzMl93dFJ2VUFtMmsxZnNONWJjNy05cDBZdjU2R2dVWUc5UWxiaEhPTE91czIxN2U4a3BGbVZNV0gyX05wZ29uVDNybFNNQkphV0IteGJkQUZQRlRpMHF3eGdROE90SEw1c0VDRFpOQXB0SERsM25BR2Q4bV9rYTVfR1k?oc=5",
+  "veroeffentlicht": "2026-12-28T21:18:21+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "31ecfca88fd48e84",
+  "firma": "California Quantum Initiative",
+  "firma_key": "california quantum initiative",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Gouverneur Newsom hat eine staatliche Investition von 30 Millionen US-Dollar angekündigt, um die Quantenwirtschaft in Kalifornien zu fördern.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Die offizielle Ankündigung des Bundesstaates Kalifornien setzt ein klares politisches Signal zur Förderung von Quantencomputing-Unternehmen und -Infrastruktur. Dies stärkt lokale Startups und Forschungseinrichtungen.",
+  "risiken": "Verzögerungen bei der Mittelvergabe und begrenzte direkte Wirkung auf einzelne privatwirtschaftliche Akteure angesichts des moderaten Gesamtbudgets.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "IBM"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 30.0,
+  "quelle": "google_news",
+  "titel": "CALIFORNIA’S QUANTUM LEADERSHIP: Governor Newsom announces $30 million investment to catalyze the state’s quantum economy - California State Portal | CA.gov",
+  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNV2NWaFZnX3RGRTlmc00wYnV6am1McklyNkcwWDBlMHpvMFJJR3hjYzNoYWVtV0xrXy1oOG9JWnZnU2hzanBONXlLQ0o1MGJVUXhYQWxNNTNyWEwxUFVZNTBwb1d4T0xFclJmSlZLTTcxMm8zSnh2YWNYWlhJcjBqRTBXUGlMTUJRT2lmUDZWVG5aZVlhalhUMWMwTXRMQ1puVGw4am9QdnB5enRCdG5lSTlwZXQ5SFMycUJsTzRFdks3MWdVUjlrVDNjQnE2cjZPVE9hcWtNUi1RbG1jeVRsVThYeUFTYUk?oc=5",
+  "veroeffentlicht": "2026-12-29T23:33:05+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "5c2deaeb4b0d1471",
+  "firma": "Sharon AI",
+  "firma_key": "sharon",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Sharon AI hat einen GPU-Rechenleistungs-Deal über 920 Millionen US-Dollar sowie eine von Oaktree unterstützte Finanzierung über 330 Millionen US-Dollar bekannt gegeben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "Die Kombination aus einem 920-Millionen-Dollar-Compute-Vertrag und 330 Millionen Dollar Finanzierung durch Oaktree positioniert Sharon AI als relevanten Akteur für KI-Rechenzentren. Der Bedarf an GPU-Kapazitäten wächst weiterhin stark.",
+  "risiken": "Hohe Kapitalintensität, Abhängigkeit von Hardware-Lieferanten wie NVIDIA und starker Wettbewerb durch Hyperscaler sowie spezialisierte Neocloud-Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "NBIS",
+   "CORZ"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 330.0,
+  "quelle": "google_news",
+  "titel": "Sharon AI announces $920 million GPU compute deal and $330 million Oaktree-backed financing to accelerate expansion - Business Upturn",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNWVGNEEtRUZRVFExMERYT2RvTFVuU0llZWowb2Y0b1NPY1hrem9YbTZnSGZMQUdHeTgzOUROYld2cDl5dGsxR3RTVXVnN3ppSXlrSEtlMGUwRmNqN0dJQU9TZUU3djczSExKOTE5bEhGa1IzWHNNdGZLNWNUZlhfNUhRV3d4RFdLZHJ6dEdJLU9mYmR2Y0R5ZFlRT0pVa2dUUkdpcUhfRkt4aUVHTl9ENW8yNUdKSVpKVkN1cG05RnJrYUVudXpzRXZITFRCemJ6MVdtMTJaVXhrcUhHZFhyV0dvY01zTmdDczJ2c3FnRnBCQTlY?oc=5",
+  "veroeffentlicht": "2026-12-30T12:15:00+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8b8c7c80e68907d0",
+  "firma": "Dvar AI",
+  "firma_key": "dvar",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Dvar AI hat eine Pre-Seed-Finanzierungsrunde über 6 Millionen US-Dollar abgeschlossen, die gemeinsam von General Catalyst und Picus Capital angeführt wurde.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 53,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Mit General Catalyst und Picus Capital sind namhafte Wagniskapitalgeber an Bord, was für das Gründerteam spricht. Über das genaue Produkt und den technologischen Burggraben ist aus der Meldung wenig bekannt.",
+  "risiken": "Sehr frühe Unternehmensphase mit hohem Produkt- und Marktrisiko in einem hart umkämpften KI-Softwaremarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "MSFT",
+   "SNOW"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 6.0,
+  "quelle": "google_news",
+  "titel": "Dvar AI Funding: $6 Million Pre-Seed Co-Led by General Catalyst and Picus Capital - AI Funding Tracker",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOWFRcE1aMUsyd3F1T2JmRXZMb2ZQTlJ4b191NnJfZnUzcklWMnFWandzZ3Y3WkZ6cnhiYUxGamljRmc3NGdLRWhFSkdKeGFLSXhHMkI3Q1NidFpjWnZBNkJLdG1rZ20zZjlLdm9hWjFNeVpoeVVXbVFKZXpSclp1YWRid25Yenc3eEpMMjhRSmVUMGloZXZmRnA3U09LNEdzU25rOWV2ODhvZ2c5dEhEMHdqQkRQWjNWWno0cUVUZEg?oc=5",
+  "veroeffentlicht": "2026-12-30T12:48:34+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7e2a065fa9fd40ca",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Oracle hat eine Lieferantenfinanzierung über 15,7 Milliarden US-Dollar finalisiert, um den Kauf von OpenAIs eigenem Inferenz-Chip Jalapeño zu finanzieren.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "Der Milliarden-Deal mit Oracle zeigt, dass OpenAI seine eigene Chip-Strategie (Jalapeño) massiv vorantreibt, um die Abhängigkeit von externen Halbleiterlieferanten zu reduzieren. Dies unterstreicht die zentrale Rolle von OpenAI in der KI-Wertschöpfungskette.",
+  "risiken": "Hohe Ausführungsrisiken bei der Entwicklung und Skalierung eigener KI-Chips sowie enorme Kapitalbindung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "ORCL",
+   "AVGO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oracle Finalizes $15.7 Billion Vendor Financing to Fund Purchase of OpenAI's Custom Inference Chip Jalapeño - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GVzFSTjI4Y3g0Q2ZQcXpBM1hEbmxwOUtPLVJWbWp3d3FDQVprUEtBeF94blA4QjE1T05KQkdUSmlOQzVHNGVrZUdLU2VpbkRIZjBhaVphMU9jcGtfWnRaZ2tQX25DZkNpaDBDd1Z0TG5xVmJWRnc?oc=5",
+  "veroeffentlicht": "2026-12-30T14:54:42+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "66e0c8dc25c726dc",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Laut einem Bericht verzeichnete OpenAI im dritten Quartal einen operativen Verlust von 13,5 Milliarden US-Dollar und peilt einen Börsengang in der ersten Jahreshälfte 2027 an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 55,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist der führende Akteur im Bereich generativer KI mit enormem Marktrückenwind. Ein möglicher Börsengang in H1 2027 wäre eines der größten IPOs der Geschichte, allerdings belasten die hohen operativen Verluste das Finanzprofil.",
+  "risiken": "Massive laufende Verluste (13,5 Mrd. USD in Q3) durch Rechen- und Trainingskosten sowie regulatorische und wettbewerbliche Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "H1 2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "A report says OpenAI had a $13.5 billion third-quarter operating loss as it targets a first-half 2027 IPO. - Pluang",
+  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZDNiZllwVmxfdUJfM1ZfRGMzNF80VVZMb2N3c3VlNm5IT0dVWnlTajlaaVVlemFoTTFIRl95RWd0bTJSTE9yV3FFXy12Q0ZmSHZvUm9saUFRNG1CSXZkRXpzOGxiZnl3TnZLSjJPamVHX0ZGSUZBNEdtcFBSQ2M1cWRMQUdZRkpENHlpNg?oc=5",
+  "veroeffentlicht": "2026-12-30T15:34:33+00:00",
+  "bewertet_am": "2026-12-30T16:36:33+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

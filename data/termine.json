@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T15:29:49+00:00",
+ "aktualisiert": "2026-12-30T16:29:45+00:00",
  "eintraege": [
   {
    "datum": "2026-12-31",
@@ -132,6 +132,16 @@
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
    "dokument": "2026-26017",
    "geschaetzt": false
+  },
+  {
+   "datum": "2027-06-30",
+   "art": "Börsengang",
+   "titel": "Börsengang erwartet: H1 2027 (spätestes Datum des Zeitraums)",
+   "quelle": "Meldungen",
+   "firma_key": "openai",
+   "firma": "OpenAI",
+   "url": "",
+   "geschaetzt": true
   },
   {
    "datum": "2027-12-31",
@@ -270,16 +280,6 @@
    "quelle": "Meldungen",
    "firma_key": "momentive",
    "firma": "Momentive",
-   "url": "",
-   "geschaetzt": true
-  },
-  {
-   "datum": "2027-12-31",
-   "art": "Börsengang",
-   "titel": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
-   "quelle": "Meldungen",
-   "firma_key": "openai",
-   "firma": "OpenAI",
    "url": "",
    "geschaetzt": true
   },

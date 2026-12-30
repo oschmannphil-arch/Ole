@@ -1,24 +1,20 @@
 {
- "letzter_lauf": "2026-12-30T15:29:49+00:00",
- "ende": "2026-12-30T15:31:45+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 49,
- "uebersprungen": 20,
- "verarbeitet": 49,
+ "letzter_lauf": "2026-12-30T16:29:45+00:00",
+ "ende": "2026-12-30T16:37:06+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 56,
+ "uebersprungen": 19,
+ "verarbeitet": 56,
  "offen": 0,
- "neue_bewertungen": 4,
+ "neue_bewertungen": 9,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 8,
+   "gemini-4-hydrogen": 9,
    "gemini-3.5-flash-lite": 4
   },
   "limits": {
@@ -35,12 +31,12 @@
  "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 122,
+  "firmen_mit_analyse_pflicht": 121,
   "ohne_analyse": [
    "pudu robotics",
    "teradar"
   ],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 21.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -65,8 +61,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq; EIGQ: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 23,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 67
  },
  "termine": {
@@ -98,7 +94,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 24,
+   "anzahl": 22,
    "fehler": ""
   },
   {
@@ -116,7 +112,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 281,
+   "anzahl": 314,
    "fehler": ""
   },
   {
@@ -128,7 +124,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -158,7 +154,7 @@
   {
    "name": "feste_firmen",
    "ok": false,
-   "anzahl": 1,
+   "anzahl": 0,
    "fehler": "Palantir: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Palantir%22+OR+PLTR+when%"
   }
  ]
