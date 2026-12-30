@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-30T02:29:48+00:00",
- "ende": "2026-12-30T02:31:44+00:00",
+ "letzter_lauf": "2026-12-30T03:29:57+00:00",
+ "ende": "2026-12-30T03:33:34+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 2,
+ "neue_meldungen": 4,
  "uebersprungen": 4,
- "verarbeitet": 2,
- "offen": 0,
+ "verarbeitet": 0,
+ "offen": 4,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-29",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 116,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.9,
+  "aelteste_analyse_stunden": 20.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 17,
   "kuerzel": 67
  },
  "termine": {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 289,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -121,7 +121,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 35,
    "fehler": ""
   },
   {
@@ -139,7 +139,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 1,
+   "anzahl": 3,
    "fehler": ""
   },
   {
