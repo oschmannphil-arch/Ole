@@ -32610,5 +32610,130 @@
   "veroeffentlicht": "2026-12-30T16:41:52+00:00",
   "bewertet_am": "2026-12-30T18:32:01+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3e213eb09177bdd5",
+  "firma": "Pudu Robotics",
+  "firma_key": "pudu robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Robotik-Unternehmen Pudu Robotics hat eine neue Finanzierungsrunde über rund 150 Millionen US-Dollar abgeschlossen und erreicht damit eine Post-Money-Bewertung von über 2 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 8,
+   "staat": 3
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Mit einer Bewertung von über 2 Milliarden US-Dollar gehört Pudu Robotics zu den führenden Anbietern kommerzieller Servicerobotik. Die frischen Mittel von 150 Millionen US-Dollar stärken die Bilanz und sprechen für eine mögliche Börsenreife in den kommenden Jahren.",
+  "risiken": "Hoher Wettbewerbsdruck im Robotik-Sektor sowie geopolitische Risiken für chinesische Technologieunternehmen bei internationalen Börsengängen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "SERV",
+   "ISRG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.0,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "pressemitteilungen",
+  "titel": "Pudu Robotics Secures Approximately US$150 Million in New Funding, Post-Money Valuation Exceeds US$2 Billion",
+  "url": "https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html",
+  "veroeffentlicht": "2026-12-30T14:00:00+00:00",
+  "bewertet_am": "2026-12-30T20:37:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "76465843dcb34e88",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das KI-Büro des US-Verteidigungsministeriums hat SpaceX einen Auftrag ohne Ausschreibung im Wert von bis zu 2,84 Milliarden US-Dollar erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Der Großauftrag des Pentagons unterstreicht die zentrale strategische Rolle von SpaceX als Infrastruktur- und Technologiepartner der US-Regierung. Die Kombination aus Raumfahrt-Infrastruktur und KI-Anwendungen stärkt die Marktposition weiter.",
+  "risiken": "Starke Abhängigkeit von politischen Entscheidungen und Verteidigungsbudgets sowie potenzielle Kritik an Auftragsvergaben ohne Ausschreibung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "PLTR",
+   "LMT"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion - Gadget Review",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWpVclQzQzMzLTJ6QjBUU1FZSGtwZjRaYnFVM3hPMXF4WFJvSFVDdWpUV1ZRak5jQ1hRTzlsT2VzM2hlcm94SE5BV2FXTWtZRWdIWHhwQzJmU05oRG1veXZfc08xWlJXWWFOZjA2UkQ3Wkc4cUU2X3h6VFJ5Q3hJMUFvek1TX0pvRWl2d2tHTDBpSFA2al9RTHZlTnA5UnZWVFVV?oc=5",
+  "veroeffentlicht": "2026-12-30T19:19:58+00:00",
+  "bewertet_am": "2026-12-30T20:37:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b34220634325c655",
+  "firma": "ConverSight.ai",
+  "firma_key": "conversight",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Softwareunternehmen ConverSight.ai hat bei der US-Börsenaufsicht SEC ein Formular D zur Meldung einer neuen Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 2
+  },
+  "score": 50,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Einreichung des Formulars D belegt frisches Kapital für ein Unternehmen im Bereich KI-gestützter Datenanalyse. Konkrete Angaben zur Höhe der Runde, Bewertung oder den Investoren liegen in der Meldung jedoch nicht vor.",
+  "risiken": "Starker Wettbewerb im Markt für KI-Unternehmenssoftware und fehlende Transparenz zu Umsatz und Kapitalausstattung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "SNOW",
+   "AI"
+  ],
+  "aliase": [
+   "ConverSight"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): ConverSight.ai, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/1777613/000177761326000003/0001777613-26-000003-index.htm",
+  "veroeffentlicht": "2026-12-30T18:30:57+00:00",
+  "bewertet_am": "2026-12-30T20:37:00+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
