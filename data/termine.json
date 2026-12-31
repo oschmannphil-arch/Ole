@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-31T11:29:54+00:00",
+ "aktualisiert": "2026-12-31T12:29:37+00:00",
  "eintraege": [
   {
    "datum": "2026-12-31",
@@ -44,6 +44,18 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-01-15",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Change in Control",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
+   "dokument": "2026-26649",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-01-21",
    "art": "Behördenfrist",
    "unterart": "Inkrafttreten",
@@ -68,6 +80,30 @@
    "geschaetzt": false
   },
   {
+   "datum": "2027-02-01",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied",
+   "dokument": "2026-26648",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-01",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: NextEra Energy, Inc.; Dominion Energy, Inc.; Virginia Electric and Power Company; Dominion Energy Nuclear Connecticut; Dominion Energy South Carolina, Inc.; Surry Power Station, Units ",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26603/nextera-energy-inc-dominion-energy-inc-virginia-electric-and-power-company-dominion-energy-nuclear",
+   "dokument": "2026-26603",
+   "geschaetzt": false
+  },
+  {
    "datum": "2027-02-16",
    "art": "Behördenfrist",
    "unterart": "Kommentarfrist",
@@ -89,6 +125,18 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection",
    "dokument": "2026-25733",
+   "geschaetzt": false
+  },
+  {
+   "datum": "2027-02-22",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Duke Energy Carolinas, LLC; Belews Creek, North Carolina Site; Notice of Availability of the Environmental Impact Statement for the Early Site Permit",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26592/duke-energy-carolinas-llc-belews-creek-north-carolina-site-notice-of-availability-of-the",
+   "dokument": "2026-26592",
    "geschaetzt": false
   },
   {
@@ -425,6 +473,54 @@
    "quelle": "Federal Register",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
    "dokument": "2026-26017",
+   "geschaetzt": false
+  },
+  "2026-26603|Kommentarfrist": {
+   "datum": "2027-02-01",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: NextEra Energy, Inc.; Dominion Energy, Inc.; Virginia Electric and Power Company; Dominion Energy Nuclear Connecticut; Dominion Energy South Carolina, Inc.; Surry Power Station, Units ",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26603/nextera-energy-inc-dominion-energy-inc-virginia-electric-and-power-company-dominion-energy-nuclear",
+   "dokument": "2026-26603",
+   "geschaetzt": false
+  },
+  "2026-26592|Kommentarfrist": {
+   "datum": "2027-02-22",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Duke Energy Carolinas, LLC; Belews Creek, North Carolina Site; Notice of Availability of the Environmental Impact Statement for the Early Site Permit",
+   "firma_key": "",
+   "firma": "Nuclear Regulatory Commission",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26592/duke-energy-carolinas-llc-belews-creek-north-carolina-site-notice-of-availability-of-the",
+   "dokument": "2026-26592",
+   "geschaetzt": false
+  },
+  "2026-26649|Kommentarfrist": {
+   "datum": "2027-01-15",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Change in Control",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
+   "dokument": "2026-26649",
+   "geschaetzt": false
+  },
+  "2026-26648|Kommentarfrist": {
+   "datum": "2027-02-01",
+   "art": "Behördenfrist",
+   "unterart": "Kommentarfrist",
+   "titel": "Kommentarfrist: Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
+   "firma_key": "",
+   "firma": "Energy Department",
+   "quelle": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied",
+   "dokument": "2026-26648",
    "geschaetzt": false
   }
  }

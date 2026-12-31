@@ -33068,5 +33068,176 @@
   "veroeffentlicht": "2026-12-31T08:41:19+00:00",
   "bewertet_am": "2026-12-31T10:34:52+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a09ec127c8be12fd",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das KI-Büro des Pentagons hat SpaceX Berichten zufolge einen Auftrag ohne Ausschreibung im Wert von bis zu 2,84 Milliarden US-Dollar bis 2031 erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 10,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 95,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX ist ein führendes Raumfahrt- und Infrastrukturunternehmen mit enormem technologischem Vorsprung und tiefen Regierungsbeziehungen. Ein Milliardenauftrag des Pentagon AI Office unterstreicht die strategische Bedeutung auch für militärische KI-Anwendungen.",
+  "risiken": "Es handelt sich bislang um Medienberichte über einen Vertrag ohne Ausschreibung, was politische oder rechtliche Anfechtungen durch Konkurrenten nach sich ziehen könnte.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LMT",
+   "NOC",
+   "PLTR",
+   "RKLB"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031 - International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamViTXREUFkzNl9ON0duME51NE9pZ09KNTVLVVJzWkFTR0ZwdFlGZThhWGg5WWJsSEk2clVLTnpXQ2Y1aXRTcFJHQmV1QmEwcXZXLWpoeGg0T29rdGJhbHEwcWNxUENPMDNHS2lXenFxaWhlTE1Od3RLXzJRU2piQmg5ejhyaHRNaDNjSjlweVZUT3AyT05MNldyeTZfYjVnQW10R3hMLVpFR3U0SlVxQ2FOZkdFLUloUUVsX0F3cGU5OGM?oc=5",
+  "veroeffentlicht": "2026-12-31T12:04:44+00:00",
+  "bewertet_am": "2026-12-31T12:36:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0ba0826397ebfbe8",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichte thematisieren ein Sicherheitsleck bei zwei Gemini-KI-Modellen, bei dem Code kopiert wurde, sowie die aktuelle Bewertung der Alphabet-Aktie und regulatorische Entwicklungen.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist einer der weltweit führenden Technologiekonzerne mit dominanter Marktposition in der Suche, Cloud-Infrastruktur und KI-Entwicklung (Gemini). Die finanzielle Basis und technologische Tiefe sind herausragend.",
+  "risiken": "Sicherheitsvorfälle bei KI-Modellen, potenzieller Druck auf das klassische Suchgeschäft durch KI-Konkurrenz sowie anhaltende kartellrechtliche und regulatorische Verfahren.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models? - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWm01Nk1Vamp6QTZ3TVhBWUFaUVF6MGEyU3h1ZEU5TGlXVGFkN3RBaDB6eDBDbmdDdzNnMVJkUUNjRmFMb0NjaEhieHVTV2FwVUh0NXFTOXlBaXlQek02blNHNHFTQlVEOFhIbDNIbmlFSTBkNlFiRWtESDk1WUdkdGhqcE9YU1F5MUx1amlzR3Z2ZWxWQnlPaWNIMzgwY0pKYTg1VFBWQjJaT3loWS1zUlBEYnZ4VHU4NHJQTjVBaUxCQQ?oc=5",
+  "veroeffentlicht": "2026-12-31",
+  "bewertet_am": "2026-12-31T12:36:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "3a38f79535007dd3",
+  "firma": "All Purpose AI Holdings",
+  "firma_key": "all purpose",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "All Purpose AI Holdings hat eine Finanzierungsrunde mittels SEC-Formular D gemeldet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen agiert im stark wachsenden KI-Sektor und hat eine formelle Finanzierungsmeldung bei der US-Börsenaufsicht eingereicht. Über die genaue Technologie, Umsätze oder das Team liegen jedoch keine weiteren Details vor.",
+  "risiken": "Sehr frühe Phase und hohe Intransparenz; intensiver Wettbewerb im KI-Softwaremarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "PLTR",
+   "AI"
+  ],
+  "aliase": [
+   "All Purpose AI Holdings, PBC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): All Purpose AI Holdings, PBC",
+  "url": "https://www.sec.gov/Archives/edgar/data/2172464/000217246426000001/0002172464-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-30T22:55:47+00:00",
+  "bewertet_am": "2026-12-31T12:36:29+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "79dbe40b8fe29f34",
+  "firma": "KnowData AI",
+  "firma_key": "knowdata",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "KnowData AI hat eine Finanzierungsrunde über ein SEC-Formular D gemeldet.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Meldung belegt eine Kapitalaufnahme im Bereich Künstliche Intelligenz. Mangels weiterer öffentlicher Informationen zu Produkt, Kunden oder Investoren bleibt die Bewertung vorsichtig.",
+  "risiken": "Geringe Datenlage zur technologischen Differenzierung und Marktdurchdringung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SNOW",
+   "PLTR",
+   "AI"
+  ],
+  "aliase": [
+   "KnowData AI, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): KnowData AI, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2168908/000216890826000001/0002168908-26-000001-index.htm",
+  "veroeffentlicht": "2026-12-30T22:31:46+00:00",
+  "bewertet_am": "2026-12-31T12:36:29+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

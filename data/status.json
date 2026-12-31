@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-31T11:29:54+00:00",
- "ende": "2026-12-31T11:31:30+00:00",
+ "letzter_lauf": "2026-12-31T12:29:37+00:00",
+ "ende": "2026-12-31T12:43:09+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 13,
- "uebersprungen": 8,
- "verarbeitet": 0,
- "offen": 13,
- "neue_bewertungen": 0,
+ "neue_meldungen": 34,
+ "uebersprungen": 9,
+ "verarbeitet": 34,
+ "offen": 0,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
-   "gemini-4-hydrogen": 2
+   "gemini-4-hydrogen": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -24,14 +24,15 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0
+  "bewertung_fehler": 0,
+  "analyse_pause": {}
  },
- "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 119,
+  "firmen_mit_analyse_pflicht": 118,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 22.0,
+  "aelteste_analyse_stunden": 17.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -51,25 +52,25 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 18,
   "kuerzel": 68
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 34
+  "eintraege": 38
  },
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 689,
-  "neu": 0
+  "eintraege": 707,
+  "neu": 18
  },
  "trefferquote": {
   "ok": true,
@@ -83,7 +84,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 5,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -107,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 280,
+   "anzahl": 279,
    "fehler": ""
   },
   {
@@ -119,7 +120,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -137,7 +138,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 4,
+   "anzahl": 9,
    "fehler": ""
   },
   {
@@ -145,6 +146,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
