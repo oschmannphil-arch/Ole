@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T14:29:56+00:00",
- "ende": "2026-12-31T14:33:20+00:00",
+ "letzter_lauf": "2026-12-31T15:29:42+00:00",
+ "ende": "2026-12-31T15:31:03+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 31,
- "uebersprungen": 22,
- "verarbeitet": 31,
- "offen": 0,
- "neue_bewertungen": 5,
+ "neue_meldungen": 22,
+ "uebersprungen": 20,
+ "verarbeitet": 0,
+ "offen": 22,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
@@ -27,12 +27,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "22 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 118,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -52,13 +52,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 18,
   "kuerzel": 68
  },
  "termine": {
@@ -90,7 +90,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 20,
+   "anzahl": 19,
    "fehler": ""
   },
   {
@@ -108,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 278,
+   "anzahl": 285,
    "fehler": ""
   },
   {
@@ -120,7 +120,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 38,
    "fehler": ""
   },
   {
@@ -133,7 +133,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 2,
-   "fehler": ""
+   "fehler": "IPO quantum: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
   },
   {
    "name": "federal_register",
