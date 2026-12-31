@@ -27621,7 +27621,7 @@
   "item_id": "274064c8e8e29304",
   "firma": "Cerebras Systems",
   "firma_key": "cerebras systems",
-  "ereignis": "IPO-Antrag",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "KI",
    "Halbleiter"
@@ -27637,7 +27637,7 @@
    "staat": 4
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 80,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "mittel",
   "begruendung": "Cerebras entwickelt massive KI-Prozessoren (Wafer-Scale Engine) und stand im Fokus von Börsenplänen, sieht sich nun aber rechtlichen Hürden aus der IPO-Phase gegenüber.",
   "risiken": "Rechtsstreitigkeiten und Klagen im Umfeld des Börsengangs können das Vertrauen der Investoren belasten und die finanzielle Flexibilität einschränken.",
@@ -27658,7 +27658,10 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
   "veroeffentlicht": "2026-12-27T01:05:00+00:00",
   "bewertet_am": "2026-12-27T02:30:54+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste"
  },
  {
   "item_id": "a16c47b4abf1335c",
@@ -28623,7 +28626,7 @@
   "item_id": "c44d35f40da4f211",
   "firma": "X-energy",
   "firma_key": "x energy",
-  "ereignis": "IPO geplant",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "Energie"
   ],
@@ -28638,11 +28641,11 @@
    "staat": 8
   },
   "score": 81,
-  "eintrittswahrscheinlichkeit": 50,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "mittel",
   "begruendung": "X-Energy entwickelt fortschrittliche kleine modulare Reaktoren (SMRs), die für die künftige Stromversorgung von KI-Rechenzentren hochrelevant sind.",
   "risiken": "Hohe Entwicklungskosten und lange Genehmigungsverfahren.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "XE",
   "vergleichsfirmen": [
    "OKLO",
    "BWXT",
@@ -28659,7 +28662,11 @@
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdTl3TGNFLWRqTmlGNUIwNkJ1RUdBMkt3cF9mTUZVWnl4cVVLMlFVMWFPV21fQUVrMDM4WVZjSW1nbDlZV05yZDc5UjBjcnIyc2tVbjdn?oc=5",
   "veroeffentlicht": "2026-12-28T02:59:33+00:00",
   "bewertet_am": "2026-12-28T06:31:11+00:00",
-  "modell": "gemini-3.5-flash-lite"
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO geplant",
+  "wahrscheinlichkeit_modell": 50,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "46cdcea08a4d57e2",
@@ -32855,6 +32862,48 @@
   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZnhVTFZ2R0xwWlBzcUlIdUxQQjBXTlkxYVdlRS1hX0UtZnJxOEt0b1E3WW1pcURINVo0a29vbEtRWF9FUWd0bEpqUE1fYlMxcE1oXzdFODFLaG9DMV9VMnMtUU5YcG9TUmNCVmNTYWVYWFFrRjZaclQtUG9HNExNOTdTeWlSdldaTlFHTVFMdnNfcm8xNlVubkYzT3FzSlhZc2tMVzhiak5RZV9pV3hyQzBkcHBTaENxQjN0YmxfanF5eDJuS05aM0xkUzJGMXp0eXJWOEFXaE4tTERuajYyZ1M5X3BvYjV3azFycUFxM1VHRFpFT3l5UHp3ZE1hRlFYQkNQNzNDZVdldmc3TVZfQk5INnrSAZoCQVVfeXFMUDZrcEljaFk4SHFjM3pMV01YZkFqTUZIa3pYemlpMjlmTFZZYTlJRXJUaHlKa0RidklGWFlPVXBac3kzdkxQSFEydjE4aFhrYkRIdUtqcjgzUmFmdUVJZzRKMHphbDFZNHBRODBKUXliQlNQbkVLRU50MV9vczdrR3lVSmVpVWtjRHZ0Ml83RWRrT0xvNllRN2FoZEpDR08yWUhPdnB2djNYTUEydVFUYVl6cXc2aldzR3J0NlVMT3dFRHdRRzhDbVFJYzlCSDJLUjNCbHhzQTZEZ0lRQ0g5ekJLc1pMc0NfbDVJV1p3QUJ0dWZmMmVmME92Tkc4ZWIxSFppSHFoMFF4RkQ3TG1HZWRVemVmS2tYb2RB?oc=5",
   "veroeffentlicht": "2026-12-29T06:12:18+00:00",
   "bewertet_am": "2026-12-31T04:31:06+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "692dba1992842573",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fest beobachtete Firma: Palantir-Aktie erreicht Rekordhoch, angetrieben von starkem KI-Wachstum und Prognosen über eine Verdopplung des Pentagon-KI-Geschäfts im Jahr 2027.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist etablierter Marktführer im Bereich militärischer und behördlicher KI-Anwendungen und profitiert massiv von steigenden Verteidigungsausgaben.",
+  "risiken": "Sehr hohe Bewertung lässt kaum Raum für Entschleunigung des Wachstums.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "PLTR Stock Hits Record High As Beth Kindig Flags ‘Rare’ AI Growth — Analyst Sees Pentagon AI Business Doubling In 2027 - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMFc3VlExeG1yUU95aDFOMnlReEZDN1QyLTNScF9ZTFduWFdWZXNnZTF2cW52N2g3bm1YQ0dkVGtsdEd5a3E5VW1qN21IUmU1czFVOVFyYnVraENRNm5sdVdtQUphSlJQdlY4a0JZN1cwMVk0aWlDNENGaVFOMzV2ZEw1Nmd6V1U2WTg5d1FaaG11Zlh4YTFHSkc1N3cwb0YxTDdEZXZWUGFkQmtlYW5yTkxCanA0RExPdkt6Zm14UkZJbmxjMW9rTnJGeUlKYnJoRG5lenRjM19lVWRMbXVCTnBMWElyUENMRG1XNnpCLTR0cWVxbm1FNW9QWU1LTHExV2gyb3B2Zi10QQ?oc=5",
+  "veroeffentlicht": "2026-12-31T05:25:00+00:00",
+  "bewertet_am": "2026-12-31T07:16:55+00:00",
   "modell": "gemini-3.5-flash-lite"
  }
 ]
