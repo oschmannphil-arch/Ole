@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T10:29:46+00:00",
- "ende": "2026-12-31T10:35:23+00:00",
+ "letzter_lauf": "2026-12-31T11:29:54+00:00",
+ "ende": "2026-12-31T11:31:30+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 24,
- "uebersprungen": 4,
- "verarbeitet": 24,
- "offen": 0,
- "neue_bewertungen": 4,
+ "neue_meldungen": 13,
+ "uebersprungen": 8,
+ "verarbeitet": 0,
+ "offen": 13,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
@@ -26,12 +26,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "13 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 119,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -56,8 +56,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 68
  },
  "termine": {
@@ -89,7 +89,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 19,
    "fehler": ""
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 274,
+   "anzahl": 280,
    "fehler": ""
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 37,
    "fehler": ""
   },
   {
