@@ -33860,5 +33860,130 @@
   "veroeffentlicht": "2026-12-31",
   "bewertet_am": "2026-12-31T20:35:59+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "df44ffd7fba970c4",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "LIS Technologies hat den Börsengang einschließlich der vollständigen Ausübung der Mehrzuteilungsoption abgeschlossen und dabei zusätzliche 2,79 Mio. US-Dollar aufgenommen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 5
+  },
+  "score": 56,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen ist im Bereich der Laser-Isotopentrennung tätig, was für die Kernenergie und Urananreicherung relevant ist. Der Börsengang ist durch die Ausübung der Mehrzuteilungsoption vollständig vollzogen. Aufgrund der geringen Emissionsgröße handelt es sich um ein kleineres Unternehmen.",
+  "risiken": "Technologische Skalierungsrisiken bei der Laser-Anreicherung sowie strenge regulatorische Anforderungen im Nuklearsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [
+   "LIS Technologies, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.79,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering - Business Insider",
+  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObzlKbEZzYl9vZWdSdHVuZ19pbkRiYzVTc0JXZXJ5OVlRT3dLbWV4ZG5zMWZLT1RaQkFlRU1yUGtrWFdKRUU1V05BUTdHQ2NkeGV2SU5EMWtGUm91MlU3VVJzUm9pUmtjcEw3eVkzSGxsUnFvUmJfREFkeE1FdjZkcWw2d19sb3dNU3prMVAtbGxhVGhtcy1jRV9sUEZPeHZYeFJ4WF9SSGxTTjdxdHUyMTNtcjhnNThmUlpRUVdtY1ZqNUVRQ25YYzk5dnBiSWZiRjBDaXpfT1ZXTnR2X2JvT3NuUWJpRWw0WUM4d2NneGllZw?oc=5",
+  "veroeffentlicht": "2026-12-31T13:29:00+00:00",
+  "bewertet_am": "2026-12-31T22:06:34+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4a40b5855e4f72a8",
+  "firma": "Airspace Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Raumfahrt"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat sich eine Option (Warrant) auf eine Beteiligung von bis zu 10 % an dem mit 3 Mrd. US-Dollar bewerteten KI-Unternehmen Airspace Intelligence gesichert.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 75,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Eine direkte Beteiligungsoption durch die US-Luftfahrtbehörde FAA unterstreicht die strategische Bedeutung der KI-Software für das Luftverkehrsmanagement. Die genannte Bewertung von 3 Mrd. US-Dollar deutet auf eine bereits fortgeschrittene Marktposition hin.",
+  "risiken": "Hohe Abhängigkeit von staatlichen Behörden, langwierige Zertifizierungsprozesse im Luftverkehr und politische Risiken.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "JOBY",
+   "ACHR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA Secures Warrant for Stake in Airspace Intelligence Firm - Peradaban.id",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPemQ2ZC1YVmx4ekRmckRvVFg4YlZySGpJdGF2dFVGMHZDV3FYTWJmbUt1YUttZlRWeGxKMnpIeFpUZVlYbWxwYXhTNVNhTXliQmFtWXRpWjhjWUh3SGtQaTJVUGExeG8?oc=5",
+  "veroeffentlicht": "2026-12-31T20:54:00+00:00",
+  "bewertet_am": "2026-12-31T22:06:34+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "918d4f1d51bbc824",
+  "firma": "Forge Nano",
+  "firma_key": "forge nano",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Die US-Bundesregierung erwägt, das in Morrisville ansässige Unternehmen Forge Nano mit einem Darlehen in Höhe von 250 Mio. US-Dollar zu unterstützen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Forge Nano entwickelt Nanobeschichtungen für Batteriematerialien und Energiespeicher. Ein potenzielles Staatsdarlehen über 250 Mio. US-Dollar würde die heimische Batterie-Lieferkette stärken und die Skalierung der Produktion erheblich beschleunigen.",
+  "risiken": "Das Darlehen ist laut Meldung noch nicht endgültig bewilligt; zudem besteht starker Wettbewerb im globalen Batteriematerialmarkt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "QS",
+   "SLDP",
+   "ENVX"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 250.0,
+  "quelle": "google_news",
+  "titel": "Feds may back Morrisville’s Forge Nano with $250M loan - Business North Carolina",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVXY3U0x0VFFxWEltY2xwUF9TVGhJdkFXdjhVOVVhM085Tk5vT3R2aDN6TlA2NklaT3dLQUZwRzNmT21heUpSR1Y3Ym1WZWR3REpkSXIyakVkMUh0ejd5U1FQQVdDUnBCZ2Q5YWNUR0d2aXZYbzlKeWduVmxSVVh2REdB?oc=5",
+  "veroeffentlicht": "2026-12-30T22:17:10+00:00",
+  "bewertet_am": "2026-12-31T22:06:34+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

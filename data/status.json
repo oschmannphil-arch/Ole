@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-31T21:29:44+00:00",
- "ende": "2026-12-31T21:31:41+00:00",
+ "letzter_lauf": "2026-12-31T22:05:04+00:00",
+ "ende": "2026-12-31T22:06:48+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
- "uebersprungen": 7,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "neue_meldungen": 30,
+ "uebersprungen": 12,
+ "verarbeitet": 30,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
-   "gemini-4-hydrogen": 11,
+   "gemini-4-hydrogen": 12,
    "gemini-3.5-flash-lite": 2
   },
   "limits": {
@@ -28,16 +28,17 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 121,
+  "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [
+   "airspace intelligence",
    "asi",
    "nova fusion",
    "orbital data centers"
   ],
-  "aelteste_analyse_stunden": 24.9,
+  "aelteste_analyse_stunden": 25.5,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -46,7 +47,7 @@
   "sec": {
    "ok": true,
    "fehler": "",
-   "anzahl": 7918
+   "anzahl": 7755
   },
   "nasdaq": {
    "ok": true,
@@ -57,13 +58,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 0,
   "kuerzel": 68
  },
  "termine": {
@@ -74,7 +75,7 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 701,
+  "eintraege": 700,
   "neu": 0
  },
  "trefferquote": {
@@ -95,7 +96,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 23,
+   "anzahl": 25,
    "fehler": ""
   },
   {
@@ -113,7 +114,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 284,
    "fehler": ""
   },
   {
