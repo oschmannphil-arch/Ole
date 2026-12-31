@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-31T01:29:58+00:00",
- "ende": "2026-12-31T01:33:27+00:00",
+ "letzter_lauf": "2026-12-31T02:29:39+00:00",
+ "ende": "2026-12-31T02:31:02+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 1,
- "uebersprungen": 11,
- "verarbeitet": 0,
- "offen": 1,
- "neue_bewertungen": 0,
+ "neue_meldungen": 10,
+ "uebersprungen": 4,
+ "verarbeitet": 10,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 1,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 18,
+   "gemini-4-hydrogen": 19,
    "gemini-3.5-flash-lite": 11
   },
   "limits": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "1 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 120,
+  "firmen_mit_analyse_pflicht": 119,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 19.0,
+  "aelteste_analyse_stunden": 20.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -45,21 +45,21 @@
    "anzahl": 7918
   },
   "nasdaq": {
-   "ok": false,
-   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}",
-   "anzahl": 0
+   "ok": true,
+   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
+   "anzahl": 2
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 0,
   "kuerzel": 68
  },
  "termine": {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": false,
-   "anzahl": 0,
-   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
+   "ok": true,
+   "anzahl": 276,
+   "fehler": ""
   },
   {
    "name": "startup_news",
@@ -121,7 +121,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 38,
+   "anzahl": 37,
    "fehler": ""
   },
   {
@@ -144,9 +144,9 @@
   },
   {
    "name": "nasdaq_ipo",
-   "ok": false,
+   "ok": true,
    "anzahl": 0,
-   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}"
+   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
   }
  ]
 }
