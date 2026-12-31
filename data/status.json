@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T22:29:37+00:00",
- "ende": "2026-12-31T22:34:54+00:00",
+ "letzter_lauf": "2026-12-31T23:29:52+00:00",
+ "ende": "2026-12-31T23:32:03+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 9,
- "uebersprungen": 1,
- "verarbeitet": 9,
- "offen": 0,
- "neue_bewertungen": 4,
+ "neue_meldungen": 5,
+ "uebersprungen": 2,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
@@ -28,7 +28,7 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
@@ -38,8 +38,32 @@
    "nova fusion",
    "orbital data centers"
   ],
-  "aelteste_analyse_stunden": 25.9,
-  "analysen_veraltet": [],
+  "aelteste_analyse_stunden": 26.9,
+  "analysen_veraltet": [
+   "aras",
+   "clickhouse",
+   "d fend",
+   "etched",
+   "group14",
+   "instinct",
+   "karman industries",
+   "kepler",
+   "khazna",
+   "langchain",
+   "munters",
+   "novafusionx",
+   "open innovation",
+   "openrouter",
+   "physical intelligence",
+   "polar semiconductor",
+   "riverlane",
+   "san francisco robot startup",
+   "soteria battery innovation",
+   "vistra",
+   "whitefiber",
+   "zap energy",
+   "zutacore"
+  ],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -58,13 +82,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 25,
   "kuerzel": 69
  },
  "termine": {
@@ -76,11 +100,11 @@
   "ok": false,
   "fehler": "europarl: HTTP 503",
   "eintraege": 700,
-  "neu": 0
+  "neu": 1
  },
  "trefferquote": {
   "ok": true,
-  "gemessen": 64
+  "gemessen": 65
  },
  "meldungen": {
   "ok": true,
@@ -114,7 +138,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 281,
+   "anzahl": 280,
    "fehler": ""
   },
   {
@@ -126,7 +150,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 38,
    "fehler": ""
   },
   {
