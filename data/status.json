@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2026-12-30T23:55:05+00:00",
- "ende": "2026-12-30T23:56:46+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 11,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 11,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2026-12-31T00:29:42+00:00",
+ "ende": "2026-12-31T00:35:15+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 12,
+ "uebersprungen": 2,
+ "verarbeitet": 12,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 9
+   "gemini-4-hydrogen": 18,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,16 +32,13 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "11 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 120,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 27.4,
-  "analysen_veraltet": [
-   "marlowe",
-   "stark"
-  ],
+  "aelteste_analyse_stunden": 18.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -50,19 +51,19 @@
   "nasdaq": {
    "ok": true,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
-   "anzahl": 3
+   "anzahl": 2
   }
  },
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 0,
   "kuerzel": 68
  },
  "termine": {
@@ -88,7 +89,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 22,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -112,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 278,
+   "anzahl": 279,
    "fehler": ""
   },
   {
@@ -124,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 38,
    "fehler": ""
   },
   {

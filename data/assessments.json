@@ -32732,5 +32732,45 @@
   "veroeffentlicht": "2026-12-30",
   "bewertet_am": "2026-12-30T22:36:36+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "22d6b8c602553b7e",
+  "firma": "American Industrial Technologies",
+  "firma_key": "american industrial",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "American Industrial Technologies hat einer SPAC-Fusion im Wert von 450 Millionen US-Dollar zugestimmt, um an die Börse zu gehen.",
+  "kriterien": {
+   "markt": 5,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine vereinbarte SPAC-Fusion im Volumen von 450 Millionen US-Dollar ist ein konkreter Schritt in Richtung Börsennotierung. Da die Meldung jedoch nur aus einer knappen Schlagzeile ohne weitere Details zu Technologie, Umsatz oder den beteiligten Partnern besteht, bleibt die Einschätzung vorsichtig.",
+  "risiken": "SPAC-Fusionen unterliegen oft hohen Rückgabequoten durch Investoren und regulatorischen Prüfungen, wodurch der Deal noch scheitern oder sich die Bewertung deutlich verändern kann.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "HON",
+   "EMR",
+   "ROK"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.45,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "American Industrial Technologies Agrees to $450 Million SPAC Merger - TOKENPOST",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JOGZMcWlOZVd3dHRGb2x1dkoxNmlTT2daZjJQNlFCSFRUUFd5M19rblpObVdZRFVfQ1Rad3FlMjRkdGQ5NEVReF9lYTl1RHZVdFVJVVZaZVc?oc=5",
+  "veroeffentlicht": "2026-12-30T22:22:31+00:00",
+  "bewertet_am": "2026-12-31T00:33:44+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

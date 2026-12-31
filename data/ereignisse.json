@@ -1145,24 +1145,6 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Kauf: RUSCKOWSKI STEPHEN H (Aufsichtsrat), 25.000 Aktien für 3,5 Mio. $",
-    "acc": "0001341439-26-000099",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000134143926000099/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "RUSCKOWSKI STEPHEN H",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 25000,
-     "kauf_usd": 3483800,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": "kauf"
    }
   ]
  },
@@ -2534,15 +2516,6 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
-    "acc": "0001213900-26-105454",
-    "url": "https://www.sec.gov/Archives/edgar/data/1970622/000121390026105454/ea0307183-8k_usarare.htm",
-    "dokument": "ea0307183-8k_usarare.htm"
    }
   ]
  },
@@ -4106,15 +4079,6 @@
      "verkauf_usd": 0
     },
     "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): Mitteilung an Investoren",
-    "acc": "0001628280-26-064103",
-    "url": "https://www.sec.gov/Archives/edgar/data/1853868/000162828026064103/frvo-20261001.htm",
-    "dokument": "frvo-20261001.htm"
    }
   ]
  },
@@ -4943,15 +4907,6 @@
     "acc": "0001493152-26-052382",
     "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226052382/form10-q.htm",
     "dokument": "form10-q.htm"
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "8-K",
-    "art": "ereignis",
-    "titel": "Wichtige Mitteilung (8-K): wesentlicher Vertrag, neue Verbindlichkeit, Mitteilung an Investoren",
-    "acc": "0001493152-26-045368",
-    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226045368/form8-k.htm",
-    "dokument": "form8-k.htm"
    }
   ]
  },
@@ -6712,60 +6667,6 @@
      "verkauf_usd": 253963
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Glazer David A. (See Remarks) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001823940-26-000010",
-    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182394026000010/xslF345X06/wk-form4_1790899324.xml",
-    "dokument": "xslF345X06/wk-form4_1790899324.xml",
-    "details": {
-     "insider": "Glazer David A.",
-     "rolle": "See Remarks",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Taylor Ryan D. (See Remarks) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001823923-26-000011",
-    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182392326000011/xslF345X06/wk-form4_1790899275.xml",
-    "dokument": "xslF345X06/wk-form4_1790899275.xml",
-    "details": {
-     "insider": "Taylor Ryan D.",
-     "rolle": "See Remarks",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Buckley Jeffrey (See Remarks) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001705189-26-000017",
-    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000017/xslF345X06/wk-form4_1790899206.xml",
-    "dokument": "xslF345X06/wk-form4_1790899206.xml",
-    "details": {
-     "insider": "Buckley Jeffrey",
-     "rolle": "See Remarks",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -8722,42 +8623,6 @@
     "acc": "0001628280-26-066780",
     "url": "https://www.sec.gov/Archives/edgar/data/936468/000162828026066780/lmt-20261022.htm",
     "dokument": "lmt-20261022.htm"
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Donovan John (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001225208-26-008067",
-    "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008067/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml",
-    "details": {
-     "insider": "Donovan John",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: BURRITT DAVID B (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001225208-26-008066",
-    "url": "https://www.sec.gov/Archives/edgar/data/936468/000122520826008066/xslF345X06/doc4.xml",
-    "dokument": "xslF345X06/doc4.xml",
-    "details": {
-     "insider": "BURRITT DAVID B",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -10252,186 +10117,6 @@
     "acc": "0001193125-26-429481",
     "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526429481/d86517d8k.htm",
     "dokument": "d86517d8k.htm"
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: COHEN STEPHANIE (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0002061446-26-000008",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000206144626000008/xslF345X06/wk-form4_1790894358.xml",
-    "dokument": "xslF345X06/wk-form4_1790894358.xml",
-    "details": {
-     "insider": "COHEN STEPHANIE",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: DE CASTRO HENRIQUE (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001562331-26-000010",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000156233126000010/xslF345X06/wk-form4_1790894330.xml",
-    "dokument": "xslF345X06/wk-form4_1790894330.xml",
-    "details": {
-     "insider": "DE CASTRO HENRIQUE",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: DiSimone Harry (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001732108-26-000012",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000173210826000012/xslF345X06/wk-form4_1790894304.xml",
-    "dokument": "xslF345X06/wk-form4_1790894304.xml",
-    "details": {
-     "insider": "DiSimone Harry",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Dufetel Celine S (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001731465-26-000012",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000173146526000012/xslF345X06/wk-form4_1790894274.xml",
-    "dokument": "xslF345X06/wk-form4_1790894274.xml",
-    "details": {
-     "insider": "Dufetel Celine S",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: FRITZ LANCE M (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0000798354-26-000035",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000079835426000035/xslF345X06/wk-form4_1790894252.xml",
-    "dokument": "xslF345X06/wk-form4_1790894252.xml",
-    "details": {
-     "insider": "FRITZ LANCE M",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Gopal Ajei (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001302712-26-000010",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000130271226000010/xslF345X06/wk-form4_1790894179.xml",
-    "dokument": "xslF345X06/wk-form4_1790894179.xml",
-    "details": {
-     "insider": "Gopal Ajei",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Mamilli Wafaa (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001800960-26-000012",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000180096026000012/xslF345X06/wk-form4_1790894156.xml",
-    "dokument": "xslF345X06/wk-form4_1790894156.xml",
-    "details": {
-     "insider": "Mamilli Wafaa",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Nixon Gordon M. (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001655046-26-000016",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000165504626000016/xslF345X06/wk-form4_1790894128.xml",
-    "dokument": "xslF345X06/wk-form4_1790894128.xml",
-    "details": {
-     "insider": "Nixon Gordon M.",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Shedlin Gary (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001572242-26-000012",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000157224226000012/xslF345X06/wk-form4_1790894101.xml",
-    "dokument": "xslF345X06/wk-form4_1790894101.xml",
-    "details": {
-     "insider": "Shedlin Gary",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Meldung: Yarkoni Charlotte (Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
-    "acc": "0001987329-26-000018",
-    "url": "https://www.sec.gov/Archives/edgar/data/798354/000198732926000018/xslF345X06/wk-form4_1790894066.xml",
-    "dokument": "xslF345X06/wk-form4_1790894066.xml",
-    "details": {
-     "insider": "Yarkoni Charlotte",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 0,
-     "verkauf_usd": 0
-    },
-    "signal": ""
    }
   ]
  },
@@ -11233,24 +10918,6 @@
      "verkauf_usd": 8846096
     },
     "signal": "verkauf"
-   },
-   {
-    "datum": "2026-10-01",
-    "form": "4",
-    "art": "insider",
-    "titel": "Insider-Verkauf: Boynton John Wilson IV (Aufsichtsrat), 50 Aktien für 11.750 $",
-    "acc": "0001513845-26-000118",
-    "url": "https://www.sec.gov/Archives/edgar/data/1513845/000151384526000118/xslF345X06/form4.xml",
-    "dokument": "xslF345X06/form4.xml",
-    "details": {
-     "insider": "Boynton John Wilson IV",
-     "rolle": "Aufsichtsrat",
-     "kauf_stueck": 0,
-     "kauf_usd": 0,
-     "verkauf_stueck": 50,
-     "verkauf_usd": 11750
-    },
-    "signal": ""
    }
   ]
  },
