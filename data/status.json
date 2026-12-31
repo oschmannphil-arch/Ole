@@ -1,12 +1,12 @@
 {
- "letzter_lauf": "2026-12-31T22:05:04+00:00",
- "ende": "2026-12-31T22:06:48+00:00",
+ "letzter_lauf": "2026-12-31T22:29:37+00:00",
+ "ende": "2026-12-31T22:34:54+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 30,
- "uebersprungen": 12,
- "verarbeitet": 30,
+ "neue_meldungen": 9,
+ "uebersprungen": 1,
+ "verarbeitet": 9,
  "offen": 0,
- "neue_bewertungen": 3,
+ "neue_bewertungen": 4,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
@@ -14,7 +14,7 @@
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
+   "gemini-4-hydrogen": 13,
    "gemini-3.5-flash-lite": 2
   },
   "limits": {
@@ -38,7 +38,7 @@
    "nova fusion",
    "orbital data centers"
   ],
-  "aelteste_analyse_stunden": 25.5,
+  "aelteste_analyse_stunden": 25.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -64,13 +64,13 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
-  "kuerzel": 68
+  "abgerufen": 1,
+  "kuerzel": 69
  },
  "termine": {
   "ok": true,
   "fehler": "",
-  "eintraege": 39
+  "eintraege": 40
  },
  "kalender": {
   "ok": false,
@@ -96,7 +96,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 25,
+   "anzahl": 28,
    "fehler": ""
   },
   {
@@ -114,7 +114,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 284,
+   "anzahl": 281,
    "fehler": ""
   },
   {

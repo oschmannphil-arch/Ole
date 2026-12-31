@@ -33985,5 +33985,180 @@
   "veroeffentlicht": "2026-12-30T22:17:10+00:00",
   "bewertet_am": "2026-12-31T22:06:34+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "77f2eb7d92b21689",
+  "firma": "Elroy Air",
+  "firma_key": "elroy air",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Elroy Air hat bei der US-Börsenaufsicht SEC ein Formular S-1 für einen Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Elroy Air entwickelt autonome VTOL-Frachtdrohnen für zivile und militärische Logistik. Mit der Einreichung des S-1-Formulars ist der geplante Börsengang konkret vorbereitet.",
+  "risiken": "Hoher Kapitalbedarf für Zertifizierung und Serienfertigung sowie regulatorische Hürden im Luftverkehr.",
+  "boersenkuerzel": "ELRY",
+  "vergleichsfirmen": [
+   "JOBY",
+   "ACHR",
+   "AVAV",
+   "KTOS"
+  ],
+  "aliase": [
+   "Elroy Air, Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_ipo",
+  "titel": "IPO-Antrag (S-1): Elroy Air, Inc.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026134665/0001213900-26-134665-index.htm",
+  "veroeffentlicht": "2026-12-31T22:26:50+00:00",
+  "bewertet_am": "2026-12-31T22:34:39+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "441725c874148eb1",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies hat die Mehrzuteilungsoption seines Börsengangs ausgeübt und damit zusätzliche 2,8 Millionen US-Dollar eingenommen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen arbeitet an Laser-Isotopentrennung zur Urananreicherung, was angesichts des steigenden Strombedarfs durch Rechenzentren und Kernkraft-Rückenwind strategisch relevant ist. Der Börsengang ist bereits vollzogen.",
+  "risiken": "Strenge nukleare Regulierung, lange Entwicklungszyklen und hoher Kapitalbedarf bis zur kommerziellen Skalierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "SMR",
+   "OKLO"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.8,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Completes Over-Allotment, Adds $2.8 Million IPO Proceeds - TipRanks",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUEZEc0xGaHE5MUQwUDd5T0c5dk1Ja0tmSW5nbVNMUHZNM2ppc24wUlFSVDVnVEpxQnJENmpHeFp3ZTNBaVFIWGZ1Q0t5ZkU5YjhRRWJIVWNBbUF4dGZFeDhGLUp5Yy1Cc0xSRTJyWU0yal9KUW9pcW1YY182b19ORldQTU5oNG9uZFZibGpDSUp2cGFDeW8ydmRtelZBeUNTeGN5OGNvVHg1enhzM2dyem9GSnlTMGFva1o0d0h6RWo?oc=5",
+  "veroeffentlicht": "2026-12-31T22:17:50+00:00",
+  "bewertet_am": "2026-12-31T22:34:39+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "0a593e12009d7797",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Ein Medienbericht thematisiert eine mögliche freihändige Vereinbarung des Pentagons mit SpaceX im Wert von 2,84 Milliarden US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "SpaceX ist führend in der Raumfahrtinfrastruktur und ein zentraler Partner des US-Verteidigungsministeriums. Die Meldung stammt jedoch aus einer wenig etablierten Quelle und ist als Frage formuliert.",
+  "risiken": "Unbestätigte Nachrichtenlage sowie politische und regulatorische Risiken bei freihändigen Großaufträgen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "LMT",
+   "NOC"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Did Pentagon sign a no-bid agreement worth $2.84 billion with Elon Musk's SpaceX? - We Got This Covered",
+  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMG11SHVGRnZ2dlpwdkh5cDdoOFJ1WWhpMlptMmlpV2F3a2lSWUpBOWdXSjJsMGFyYThmWE43THVMOXl5THRKQWJjOHlkUzN1OFlVMW41dUZ3ZWpZb0tpSkhna0lmMzlZWlNuYmstNmFPYjZpaGFfMmtRR1RzWi1HYmQ5R0ZsM25EMDFVMkZnVEtDVHlvZk5GNXVSVWFzcTRKRFVGcHNYMEFWV0NwRFZwLWJIX2szV1dGQ3Z2c1lnclE2Y0xJSW8tVHJ5RzRYWjFmWXdMQW10VXRmdGc1bWR4X3hmUjdiMTgzV2NONS1NSmtXOVphdmlyZ3pySlUxMG9Md1M3aHF4VQ?oc=5",
+  "veroeffentlicht": "2026-12-31T22:00:00+00:00",
+  "bewertet_am": "2026-12-31T22:34:39+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "ab490ad01e9fd29a",
+  "firma": "Eagle AI",
+  "firma_key": "eagle",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Eagle AI Corp. hat bei der SEC ein Formular D über eine durchgeführte Finanzierungsrunde eingereicht.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 4,
+   "wertschoepfung": 4,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 44,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Das Unternehmen ist im KI-Sektor aktiv und hat frisches Kapital aufgenommen. Über das genaue Geschäftsmodell, die Technologie und die Investoren liegen jedoch kaum Informationen vor.",
+  "risiken": "Sehr geringe Transparenz über Produktreife, Umsatz und Wettbewerbsfähigkeit im stark umkämpften KI-Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "SOUN"
+  ],
+  "aliase": [
+   "Eagle AI Corp."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "edgar_form_d",
+  "titel": "Finanzierungsrunde gemeldet (Form D): Eagle AI Corp.",
+  "url": "https://www.sec.gov/Archives/edgar/data/2172715/000095015726001397/0000950157-26-001397-index.htm",
+  "veroeffentlicht": "2026-12-31T22:17:15+00:00",
+  "bewertet_am": "2026-12-31T22:34:39+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
