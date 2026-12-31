@@ -1,11 +1,11 @@
 {
- "letzter_lauf": "2026-12-31T15:29:42+00:00",
- "ende": "2026-12-31T15:31:03+00:00",
+ "letzter_lauf": "2026-12-31T15:38:22+00:00",
+ "ende": "2026-12-31T15:39:41+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 22,
- "uebersprungen": 20,
+ "neue_meldungen": 26,
+ "uebersprungen": 2,
  "verarbeitet": 0,
- "offen": 22,
+ "offen": 26,
  "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
@@ -27,12 +27,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "22 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "26 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 118,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 20.0,
+  "aelteste_analyse_stunden": 20.1,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -58,7 +58,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 18,
+  "abgerufen": 0,
   "kuerzel": 68
  },
  "termine": {
@@ -108,7 +108,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 285,
+   "anzahl": 282,
    "fehler": ""
   },
   {
@@ -133,7 +133,7 @@
    "name": "bluesky",
    "ok": true,
    "anzahl": 2,
-   "fehler": "IPO quantum: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
+   "fehler": ""
   },
   {
    "name": "federal_register",
