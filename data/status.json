@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T18:29:41+00:00",
- "ende": "2026-12-31T18:37:30+00:00",
+ "letzter_lauf": "2026-12-31T19:29:55+00:00",
+ "ende": "2026-12-31T19:33:41+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 32,
- "uebersprungen": 3,
- "verarbeitet": 32,
- "offen": 0,
- "neue_bewertungen": 3,
+ "neue_meldungen": 5,
+ "uebersprungen": 6,
+ "verarbeitet": 0,
+ "offen": 5,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 4,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
@@ -28,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "5 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 118,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 21.9,
+  "aelteste_analyse_stunden": 22.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -53,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 0,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 25,
+  "abgerufen": 18,
   "kuerzel": 68
  },
  "termine": {
@@ -85,13 +85,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 36,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 21,
+   "anzahl": 25,
    "fehler": ""
   },
   {
@@ -108,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 277,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -147,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "NVIDIA: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22NVIDIA%22+OR+NVDA+when%3A"
   }
  ]
 }
