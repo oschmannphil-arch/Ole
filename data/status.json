@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T00:29:42+00:00",
- "ende": "2026-12-31T00:35:15+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 12,
- "uebersprungen": 2,
- "verarbeitet": 12,
- "offen": 0,
- "neue_bewertungen": 1,
+ "letzter_lauf": "2026-12-31T01:29:58+00:00",
+ "ende": "2026-12-31T01:33:27+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 1,
+ "uebersprungen": 11,
+ "verarbeitet": 0,
+ "offen": 1,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 4,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-30",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "1 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 120,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 18.0,
+  "aelteste_analyse_stunden": 19.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -49,9 +45,9 @@
    "anzahl": 7918
   },
   "nasdaq": {
-   "ok": true,
-   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)",
-   "anzahl": 2
+   "ok": false,
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}",
+   "anzahl": 0
   }
  },
  "sec_ereignisse": {
@@ -63,7 +59,7 @@
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 18,
   "kuerzel": 68
  },
  "termine": {
@@ -89,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 22,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -112,9 +108,9 @@
   },
   {
    "name": "google_news",
-   "ok": true,
-   "anzahl": 279,
-   "fehler": ""
+   "ok": false,
+   "anzahl": 0,
+   "fehler": "https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+AI+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22files+for+IPO%22+quantum+when%3A2d&hl=en-US&gl=US&ceid=US:en; https://"
   },
   {
    "name": "startup_news",
@@ -137,7 +133,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 1,
+   "anzahl": 2,
    "fehler": ""
   },
   {
@@ -148,9 +144,9 @@
   },
   {
    "name": "nasdaq_ipo",
-   "ok": true,
+   "ok": false,
    "anzahl": 0,
-   "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+   "fehler": "2026-11: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time; Yahoo: {'code': 'Unauthorized', 'description': 'Invalid Crumb'}"
   }
  ]
 }
