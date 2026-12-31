@@ -33532,5 +33532,130 @@
   "veroeffentlicht": "2026-12-31T13:30:00+00:00",
   "bewertet_am": "2026-12-31T16:33:41+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "565b2f920b7aefc5",
+  "firma": "US Critical Materials",
+  "firma_key": "us critical materials",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Energie",
+   "Sonstige Technik"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "US Critical Materials plant den Börsengang an der Nasdaq über eine SPAC-Fusion im Wert von 750 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 5,
+   "wertschoepfung": 7,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 65,
+  "sicherheit": "niedrig",
+  "begruendung": "Kritische Rohstoffe wie Seltene Erden sind für Energie, Halbleiter und Verteidigung strategisch wichtig und genießen starken politischen Rückenwind in den USA. Der geplante SPAC-Deal über 750 Mio. USD deutet auf einen bevorstehenden Börsengang hin.",
+  "risiken": "SPAC-Transaktionen bergen hohe Verwässerungs- und Abbruchrisiken; zudem fehlen in der Meldung Details zu Umsätzen, Fördermengen und Profitabilität.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MP",
+   "LAC",
+   "ALB"
+  ],
+  "aliase": [
+   "US critical materials"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.75,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "US critical materials to go public on Nasdaq with $750 million SPAC deal - The News International",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWnlWX0ZGOVJuOEdNcElDbDU0cGltVWxUTU5YWEZ0aHlSUDN0ZG1sTE1qalRoZmNnUXU5aEQ2TUhEczY1VzRKMmJIbmhzU3pDMlQxaUxWaGtYTnRPRjFsMFJEX3RQeU10VUJFUXB3UlpyY2RXM3V0Q29lOUtpMktGb3NfbzFqeEpNOS1VRmdCQm55ZmxyazdZMUdVdEVZYm04dkNQTE9lUHlfV0RWa1RrYWhDa9IBrwFBVV95cUxOU3BxUHczZ1RRUGJUdG9TS2oyWkVKZXo4a0YtQ0ttblFQQTlucDEybUlta1dXUTB0U3RBVzRRaDl2ejVnRGctY0VNRWtpUFBKdUY2bXhvV2d0bWpXaWdiamhkV1dhajhPSE1EY3Znd0tpbHFJbmMtSEk2OE51ZWNld29Ic3JRUVNVekotdFZhWDVVQTJ6bWFWcUQtNElxd191Z19tamZ4SEwySDdHT1FF?oc=5",
+  "veroeffentlicht": "2026-12-31T15:46:00+00:00",
+  "bewertet_am": "2026-12-31T18:31:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b4dcea37bf8b1ed2",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX hat laut einem Bericht einen nicht öffentlich ausgeschriebenen KI-Auftrag des Pentagons im Wert von 2,84 Milliarden US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX ist der dominierende Anbieter in der Raumfahrtinfrastruktur und baut seine Rolle als strategischer Partner des US-Verteidigungsministeriums durch diesen 2,84-Milliarden-Dollar-KI-Auftrag weiter aus. Ein möglicher Börsengang (oder eine Abspaltung von Starlink) bleibt mittelfristig ein zentrales Thema.",
+  "risiken": "Einzelne Medienberichte über nicht ausgeschriebene Regierungsaufträge können politischer Kritik ausgesetzt sein; zudem gibt es weiterhin keinen offiziellen Zeitplan für einen Börsengang.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "PLTR",
+   "LMT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "American billionaire Elon Musk's SpaceX quietly won $2.84 billion no-bid Pentagon AI deal - Billionaires.Africa",
+  "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYzZHa3cwUVBJdGpDVEFtMzh4c1Vfci1iLXVOSHZZWmtTVUhyeE15UHhCMVhqSFlZbTB0ZmxLNVBvWGcyQTQyMGFXVmdOdWRmX1BTWWg5VlFQUDJhVHRNVnNqeHMwWnpLV1dBRzU2aHZXNllpZUZzTEtGSVAwWHBKNXdsOGc5R1Z1WEFfSWZHdnk5Qk45Y08yZS1mMWxWSFpiYlVCMEZhMjZMN2Zjb3JZc09fUXhYWjJiSVFaRV9QMkwwVTVVOFZsY2ozRQ?oc=5",
+  "veroeffentlicht": "2026-12-31T17:08:46+00:00",
+  "bewertet_am": "2026-12-31T18:31:03+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "4575063a0d242a57",
+  "firma": "Pudu Robotics",
+  "firma_key": "pudu robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das chinesische Robotik-Unternehmen Pudu Robotics hat in einer neuen Finanzierungsrunde rund 150 Millionen US-Dollar bei einer Bewertung von über 2 Milliarden US-Dollar eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 7,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Pudu Robotics gehört zu den führenden Anbietern kommerzieller Serviceroboter und zeigt mit einer Bewertung von über 2 Milliarden US-Dollar starkes Investorenvertrauen. Die neue Kapitalrunde stärkt die Position für weiteres Wachstum und einen möglichen Börsengang.",
+  "risiken": "Als chinesisches Technologieunternehmen unterliegt Pudu Robotics geopolitischen Risiken und möglichen Handelsbeschränkungen; der Wettbewerb im Robotik-Sektor ist zudem intensiv.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SYM",
+   "ISRG",
+   "SERV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.0,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "China’s Pudu Robotics Raises About $150M in New Funding at Valuation Above $2B - AI Insider",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZVYzaTNOdmFUbS02dzBXclI2eFRyMGYzV0JlMDRjOHpVVnVkcDRBNGtmMTI1M3hieFBYejlZM29LaUY0bzNxdG9rNncwNFRBcmZwV2JseVR3eUFqY1QtWjRmWkRiRHNBekZaUjQ2VzNBUlhyTUxQMUJPUXJTVnlBOHpBQzM1YWZLOFlkM2JURmJ2cHE5YWZoRVotTjY5cGZQZk5rRVB4TTBUNXZEcy1mSm9WRQ?oc=5",
+  "veroeffentlicht": "2026-12-31T11:20:45+00:00",
+  "bewertet_am": "2026-12-31T18:31:03+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

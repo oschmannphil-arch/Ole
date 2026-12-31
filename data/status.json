@@ -1,20 +1,20 @@
 {
- "letzter_lauf": "2026-12-31T17:29:40+00:00",
- "ende": "2026-12-31T17:31:39+00:00",
+ "letzter_lauf": "2026-12-31T18:29:41+00:00",
+ "ende": "2026-12-31T18:37:30+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 19,
- "uebersprungen": 6,
- "verarbeitet": 0,
- "offen": 19,
- "neue_bewertungen": 0,
+ "neue_meldungen": 32,
+ "uebersprungen": 3,
+ "verarbeitet": 32,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "ki_anfragen": 4,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
-   "gemini-4-hydrogen": 6,
+   "gemini-4-hydrogen": 10,
    "gemini-3.5-flash-lite": 1
   },
   "limits": {
@@ -28,14 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 119,
-  "ohne_analyse": [
-   "us critical materials"
-  ],
-  "aelteste_analyse_stunden": 22.0,
+  "firmen_mit_analyse_pflicht": 118,
+  "ohne_analyse": [],
+  "aelteste_analyse_stunden": 21.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -60,8 +58,8 @@
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 24,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 68
  },
  "termine": {
@@ -72,7 +70,7 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 702,
+  "eintraege": 701,
   "neu": 0
  },
  "trefferquote": {
@@ -87,13 +85,13 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
+ "analysen": 36,
  "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 20,
+   "anzahl": 21,
    "fehler": ""
   },
   {
@@ -111,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 282,
+   "anzahl": 277,
    "fehler": ""
   },
   {
