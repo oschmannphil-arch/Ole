@@ -32814,5 +32814,47 @@
   "veroeffentlicht": "2026-12-29T13:29:00+00:00",
   "bewertet_am": "2026-12-31T02:30:50+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e59be3e54b5e156c",
+  "firma": "Ojanvu Quantum Labs",
+  "firma_key": "ojanvu quantum",
+  "ereignis": "Neugründung",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Startup Ojanvu Quantum Labs aus Hyderabad hat einen Quantencomputer mit 336 Qubits vorgestellt, der ohne kryogene Kühlung auskommt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die Technologie verspricht durch den Verzicht auf Kryotechnik eine massive Vereinfachung für den Quantenmarkt. Da es sich jedoch um eine frühe Startup-Meldung handelt, sind Details und kommerzielle Skalierbarkeit noch kaum verifiziert.",
+  "risiken": "Hohes technisches Risiko bei der Fehlertoleranz und Stabilität ohne extrem niedrige Temperaturen. Konkurrenz durch etablierte Quantenplayer ist enorm.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "QUBT",
+   "IBM"
+  ],
+  "aliase": [
+   "Ojanvu Quantum"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Hyderabad-based startup Ojanvu Quantum Labs launches 336-qubit quantum computer that operates without... - Moneycontrol.com",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPZnhVTFZ2R0xwWlBzcUlIdUxQQjBXTlkxYVdlRS1hX0UtZnJxOEt0b1E3WW1pcURINVo0a29vbEtRWF9FUWd0bEpqUE1fYlMxcE1oXzdFODFLaG9DMV9VMnMtUU5YcG9TUmNCVmNTYWVYWFFrRjZaclQtUG9HNExNOTdTeWlSdldaTlFHTVFMdnNfcm8xNlVubkYzT3FzSlhZc2tMVzhiak5RZV9pV3hyQzBkcHBTaENxQjN0YmxfanF5eDJuS05aM0xkUzJGMXp0eXJWOEFXaE4tTERuajYyZ1M5X3BvYjV3azFycUFxM1VHRFpFT3l5UHp3ZE1hRlFYQkNQNzNDZVdldmc3TVZfQk5INnrSAZoCQVVfeXFMUDZrcEljaFk4SHFjM3pMV01YZkFqTUZIa3pYemlpMjlmTFZZYTlJRXJUaHlKa0RidklGWFlPVXBac3kzdkxQSFEydjE4aFhrYkRIdUtqcjgzUmFmdUVJZzRKMHphbDFZNHBRODBKUXliQlNQbkVLRU50MV9vczdrR3lVSmVpVWtjRHZ0Ml83RWRrT0xvNllRN2FoZEpDR08yWUhPdnB2djNYTUEydVFUYVl6cXc2aldzR3J0NlVMT3dFRHdRRzhDbVFJYzlCSDJLUjNCbHhzQTZEZ0lRQ0g5ekJLc1pMc0NfbDVJV1p3QUJ0dWZmMmVmME92Tkc4ZWIxSFppSHFoMFF4RkQ3TG1HZWRVemVmS2tYb2RB?oc=5",
+  "veroeffentlicht": "2026-12-29T06:12:18+00:00",
+  "bewertet_am": "2026-12-31T04:31:06+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
