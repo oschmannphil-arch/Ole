@@ -33657,5 +33657,208 @@
   "veroeffentlicht": "2026-12-31T11:20:45+00:00",
   "bewertet_am": "2026-12-31T18:31:03+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "506dbce08f2bb83d",
+  "firma": "Maniformer",
+  "firma_key": "maniformer",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Maniformer liefert hochwertige 3D-Simulations- und Teleoperationsdaten für das Benchmarking von Robotikmodellen im RoboColiseum II.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 65,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen positioniert sich als physische KI-Datenplattform mit relevanter Validierung durch Benchmarks. Der Markt für Robotik-Training und Simulation wächst rasant.",
+  "risiken": "Starke Konkurrenz durch etablierte Simulations- und KI-Labore, ungesicherte langfristige Monetarisierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PATH",
+   "ISRG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Maniformer Supplies Simulation Assets Behind RoboColiseum II, the Benchmark Used in GPT-Ada's 58.4 Robotics Score",
+  "url": "https://www.prnewswire.com/news-releases/maniformer-supplies-simulation-assets-behind-robocoliseum-ii-the-benchmark-used-in-gpt-adas-58-4-robotics-score-302976391.html",
+  "veroeffentlicht": "2026-12-31T19:00:00+00:00",
+  "bewertet_am": "2026-12-31T20:35:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3d5a80a63e375427",
+  "firma": "Nova Fusion",
+  "firma_key": "nova fusion",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "Das von Alibaba unterstützte Unternehmen Nova Fusion hat 350 Millionen US-Dollar eingesammelt und erfolgreich sein erstes Plasma erzeugt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 80,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Kernfusion stellt einen der wichtigsten Zukunftsmärkte für saubere Energie dar. Die frische Finanzierung von 350 Mio. USD und der erste Plasmanachweis unterstreichen das technologische Potenzial.",
+  "risiken": "Kommerzielle Machbarkeit von Kernfusion liegt technologisch noch in der Zukunft hoher Kapitalverbrennung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "LEU"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 350.0,
+  "quelle": "google_news",
+  "titel": "Alibaba-backed Nova Fusion raises $350M, makes first plasma - Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2p4YUtjd19ZR2pXZkVMc0lYeXBMenRSRkxHOFViUURSc2Y4RE50S0ZvcVo3SjN4SUZBZHB0V3p5SkhIZ3luV29lNlVFcGQ2aGZucTVNT1NIMlQtMzJaMGZzR0oxWjR3emI4M1ItbVRvZEdDTUp5cFNuTUdrdENnajhZelJodXR2YmVxZ3NYU2JaZmRlaUE?oc=5",
+  "veroeffentlicht": "2026-12-31T19:09:48+00:00",
+  "bewertet_am": "2026-12-31T20:35:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2097124d8d158c97",
+  "firma": "ASI",
+  "firma_key": "asi",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA finalisiert eine Beteiligung von bis zu 10 % an dem KI-Startup ASI.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 76,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Eine direkte staatliche Beteiligung durch eine US-Behörde (FAA) unterstreicht die strategische Bedeutung der KI-Technologie von ASI für kritische Infrastrukturen.",
+  "risiken": "Abhängigkeit von staatlichen Kunden und regulatorischen Vorgaben.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR"
+  ],
+  "aliase": [
+   "Artificial Systems Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA reportedly finalizes warrant for up to 10% stake in AI startup ASI - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOblZlQ3R6S0VRQlV2SjdBcTZrbmRmMURKRV84b3Y1MUJoT3o3WHFZejB2Nk9QdGRRUFdJLWNpNmF5SEVmWHhjMUxTRkFFVjNzeGZPdjN5SFVSRWx1b0REQUoxZVU5UG9teW1IcTFQek5BaERxLWYtM0RnYXJENzVJdWZ4aWdlVW4taTQyc3doOVo1ZnZ5?oc=5",
+  "veroeffentlicht": "2026-12-31T20:03:45+00:00",
+  "bewertet_am": "2026-12-31T20:35:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "96459e80919c7d10",
+  "firma": "Orbital Data Centers",
+  "firma_key": "orbital data centers",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Ein von Nvidia unterstütztes Startup hat die FCC-Zulassung für den Betrieb von orbitalen Rechenzentren im Weltall erhalten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 8,
+   "finanzen": 6,
+   "staat": 8
+  },
+  "score": 79,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Die Genehmigung der FCC ist ein historischer regulatorischer Meilenstein für Weltraum-Infrastruktur und KI-Compute im Orbit mit starker Rückendeckung.",
+  "risiken": "Enorme technische Herausforderungen und hohe Kosten beim Bau und Betrieb von Rechenzentren im All.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers - Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+  "veroeffentlicht": "2026-12-31T19:17:04+00:00",
+  "bewertet_am": "2026-12-31T20:35:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "2f24e54074d294da",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia bleibt der dominante Akteur bei KI-Prozessoren und Rechenzentrumsinfrastruktur, begleitet von positiven Analystenprognosen.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als unangefochtener Marktführer für KI-Hardware profitiert das Unternehmen massiv vom weltweiten Ausbau der KI-Infrastruktur.",
+  "risiken": "Hohe Bewertung, geopolitische Risiken (China/Taiwan) und potenzieller Rückgang der Investitionsdynamik bei Hyperscalern.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "GOOGL",
+   "MSFT",
+   "AMD"
+  ],
+  "aliase": [
+   "Nvidia Corp"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 3000.0,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Is Nvidia Stock a Buy Below $145? - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IV1Axa2FhajBCRnZWOHVlaTdOaGZnU1hObFpWYkZ3dlQzY2RmYXdBcDRjYmFBc3drSWVFWkdzS0gxZlpKbmJZeWpyN2RNVUZRYlJXazdoLUVhRmN2WFJuNGNza0dpaW5hVWk0N3U3VXZrWHlVMTNOWWNCUG1ZMzg?oc=5",
+  "veroeffentlicht": "2026-12-31",
+  "bewertet_am": "2026-12-31T20:35:59+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
