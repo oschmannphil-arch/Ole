@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2026-12-31T16:29:40+00:00",
- "ende": "2026-12-31T16:33:55+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 50,
- "uebersprungen": 7,
- "verarbeitet": 50,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2026-12-31T17:29:40+00:00",
+ "ende": "2026-12-31T17:31:39+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 19,
+ "uebersprungen": 6,
+ "verarbeitet": 0,
+ "offen": 19,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2026-12-31",
   "anfragen": {
@@ -32,14 +28,14 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "19 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 119,
   "ohne_analyse": [
    "us critical materials"
   ],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -59,13 +55,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 0,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 24,
   "kuerzel": 68
  },
  "termine": {
@@ -77,7 +73,7 @@
   "ok": false,
   "fehler": "europarl: HTTP 503",
   "eintraege": 702,
-  "neu": 1
+  "neu": 0
  },
  "trefferquote": {
   "ok": true,
@@ -85,7 +81,7 @@
  },
  "meldungen": {
   "ok": true,
-  "neu": 1
+  "neu": 0
  },
  "mail": {
   "ok": true,
@@ -97,7 +93,7 @@
   {
    "name": "edgar",
    "ok": true,
-   "anzahl": 17,
+   "anzahl": 20,
    "fehler": ""
   },
   {
@@ -115,7 +111,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 291,
+   "anzahl": 282,
    "fehler": ""
   },
   {
@@ -127,7 +123,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 39,
    "fehler": ""
   },
   {
