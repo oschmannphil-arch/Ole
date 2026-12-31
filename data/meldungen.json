@@ -350,6 +350,15 @@
    "firma": "Our Bond",
    "text": "Handelsvolumen am 30.12. 399-mal so hoch wie üblich, Kurs -20,0 %",
    "url": ""
+  },
+  {
+   "id": "antrag|us critical materials",
+   "zeit": "2026-12-31T16:29:40+00:00",
+   "art": "antrag",
+   "firma_key": "us critical materials",
+   "firma": "US Critical Materials",
+   "text": "hat einen Börsengang beantragt",
+   "url": ""
   }
  ],
  "stand": {
@@ -711,7 +720,8 @@
   "rerun": "Finanzierungsrunde",
   "singauto": "IPO geplant",
   "knowdata": "Finanzierungsrunde",
-  "gaingels arbor energy": "Finanzierungsrunde"
+  "gaingels arbor energy": "Finanzierungsrunde",
+  "us critical materials": "IPO-Antrag"
  },
  "mail_am": "2026-12-22T10:43:39+00:00"
 }

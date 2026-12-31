@@ -33449,5 +33449,88 @@
   "veroeffentlicht": "2026-12-31T12:59:25+00:00",
   "bewertet_am": "2026-12-31T14:32:51+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "22ee5985f5a2d25d",
+  "firma": "US Critical Materials",
+  "firma_key": "us critical materials",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "US Critical Materials geht durch eine Fusion mit einer SPAC im Wert von 750 Millionen US-Dollar an die Börse.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 6,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 7
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Die Transaktion wurde offiziell von Reuters und weiteren Finanzmedien bestätigt. Als Lieferant kritischer Rohstoffe profitiert das Unternehmen massiv vom aktuellen geopolitischen Fokus auf heimische Lieferketten in den USA.",
+  "risiken": "SPAC-Transaktionen bergen regulatorische und marktbedingte Risiken; die tatsächliche Förderkapazität und Rentabilität müssen sich erst noch beweisen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MP",
+   "LAC",
+   "UAMY"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": 0.75,
+  "finanzierung_mio_usd": 750.0,
+  "quelle": "google_news",
+  "titel": "US Critical Materials to go public with $750 million SPAC deal - Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFNxWVlHT3Z6N2Q4UGpKc2tzaUxRMlNZeGpsWHFNY29FU3VkWjBnNHBDUjJmaWw4TC1oNnJfYlpBQlRYTlRkbGNWY2RhWTRKSmNCM1BoMnhhbnVRWWpHVFhiMEZPNlN2MDFtZU84R2EtTE9xdUVMcVAxV3JMWW5oT3RLdG1KVUtGOVNQZG8xek5ORzFFVjkybVJ1RjdzalEtQklfWHpvUnNWWllORlhsb28ycVc?oc=5",
+  "veroeffentlicht": "2026-12-31T14:33:26+00:00",
+  "bewertet_am": "2026-12-31T16:33:41+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ba5fdfe0ed5283fa",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "LIS Technologies hat die vollständige Ausübung der Mehrzuteilungsoption im Rahmen seines Börsengangs erfolgreich abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Börsengang beziehungsweise die Platzierung ist bereits abgeschlossen, wie offizielle Finanzportale wie Morningstar berichten. Das Unternehmen ist im Bereich Laserspaltung für Nuklearbrennstoffe tätig.",
+  "risiken": "Hohe technologische Hürden und starke Abhängigkeit von regulatorischen Rahmenbedingungen für Atomkraft und Urananreicherung.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "UEC"
+  ],
+  "aliase": [
+   "LIS Technologies Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Announces Closing of Full Exercise of Over-Allotment Option in Initial Public Offering - Morningstar",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdTdmalk5LVJVTS1ydkJmWURualYyNTRvZlJkZS1xeEllaG1mZkE0VkgxbWJDNHJSTC1LRHBvbmszR29zNUhQbkkzQnMwM2xFQjc2RmRhNVlWM3ViWURvNFlPbXV3bTdIT3g2UmVrSjgyTElNRWVWa1N1eWR0ekJjZG9JazJGaVhreUp3OVgwQ1ViajdFclE1N21HR1J2dkdlYkJzaVk5VmppV2ZiYzBYd2x6bDQ2Q2tGQ05wMUJ4WUU2ZmlVRmdXUDF0NFV6eHZseUtobjdENktmRkplNlJfN01PcE9EQjRUZlhyNEVKUEE?oc=5",
+  "veroeffentlicht": "2026-12-31T13:30:00+00:00",
+  "bewertet_am": "2026-12-31T16:33:41+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
