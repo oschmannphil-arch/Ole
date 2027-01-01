@@ -4205,7 +4205,7 @@
   "item_id": "5628a520f7ba8d10",
   "firma": "Nscale",
   "firma_key": "nscale",
-  "ereignis": "IPO geplant",
+  "ereignis": "Sonstiges",
   "sektoren": [
    "Rechenzentren",
    "KI"
@@ -4240,10 +4240,7 @@
   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54X0hRcWpXYVdYZVJRbXh2RVNqTkxBeVlEVHppVERuQ3A0elU1b2FCdU9ST2FIVXotM09IWGhiQXllcXV1dTBIak9PQ2txZ0pMQzRoeWs3ekw1U2Y1LWt5UzFWZ3ZUMFljWmlpbmw5bGNvZHRrU1E?oc=5",
   "veroeffentlicht": "2026-12-11T16:00:00+00:00",
   "bewertet_am": "2026-12-13T00:35:40+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "Sonstiges",
-  "wahrscheinlichkeit_modell": 25,
-  "status_quelle": "manuell"
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "e4539ad95f02371c",
@@ -34997,5 +34994,93 @@
   "veroeffentlicht": "2027-01-01T13:22:04+00:00",
   "bewertet_am": "2027-01-01T14:31:00+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "64670335d59c7183",
+  "firma": "Synavelle Technology",
+  "firma_key": "synavelle",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Synavelle Technology kündigt die Präsentation von gehirnwellen-adaptiven Ohrhörern für erholsamen Schlaf auf der CES 2027 an.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 7,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 4,
+   "staat": 0
+  },
+  "score": 47,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Das Unternehmen stellt innovative Wearables vor, die KI und Neurowissenschaften verbinden. Der Markt für Gesundheitstechnologie und Schlaf-Tracking wächst beständig. Konkrete Finanzdaten oder Börsenpläne sind jedoch nicht bekannt.",
+  "risiken": "Hoher Wettbewerb im Bereich Consumer-Wearables und unklare kommerzielle Skalierbarkeit der Technologie.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AAPL",
+   "SONY"
+  ],
+  "aliase": [
+   "Synavelle Technology Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "Synavelle to Unveil Brainwave-Adaptive Earbuds for Restorative Sleep at CES 2027",
+  "url": "https://www.prnewswire.com/news-releases/synavelle-to-unveil-brainwave-adaptive-earbuds-for-restorative-sleep-at-ces-2027-302976923.html",
+  "veroeffentlicht": "2027-01-01T15:08:00+00:00",
+  "bewertet_am": "2027-01-01T16:31:16+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "64acb0a933e6df58",
+  "firma": "Nscale",
+  "firma_key": "nscale",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die Nvidia-unterstützte Cloud-Plattform Nscale hat offizielle Dokumente für einen Börsengang eingereicht.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 8,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 5
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "hoch",
+  "begruendung": "Nscale profitiert massiv vom boomenden Markt für KI-Cloud-Infrastruktur und der direkten Partnerschaft mit Nvidia. Das Einreichen der IPO-Unterlagen unterstreicht den hohen Reifegrad des Unternehmens.",
+  "risiken": "Abhängigkeit von Nvidia und hoher Kapitalbedarf für den Ausbau von Rechenzentren.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CRWD",
+   "SMCI",
+   "NVDA"
+  ],
+  "aliase": [
+   "Nscale Cloud Platform"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Nvidia-Backed Cloud Platform Nscale Files For IPO — NVDA Stock In Focus - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0RkQnJ6c3ZrSnBhNG82ZUJ2c2VkcHFWQXp1Y0todF84V2VwbnZtb0drWjBYUGhsazJtVnRQdGVCNUNwSlRFYTI2OGdBLVhkT3l5OWcwZDFIYWRFLWlDX0lHa1lLazgxT3ZzRUZ6RkZiUHhhWHZlWF85bHEtd2hWakVMVndsLURCbFZxd2dfMmNvZFNYNHlQZ0hDVTZ0eHduRzV3TFl1c1dhaVA5NGN1UEZfVQ?oc=5",
+  "veroeffentlicht": "2027-01-01T02:52:41+00:00",
+  "bewertet_am": "2027-01-01T16:31:16+00:00",
+  "modell": "gemini-3.5-flash-lite",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "manuell"
  }
 ]
