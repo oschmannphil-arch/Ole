@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2027-01-01T21:29:50+00:00",
- "ende": "2027-01-01T21:31:59+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 4,
- "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 4,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2027-01-01T22:29:42+00:00",
+ "ende": "2027-01-01T22:32:01+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 11,
+ "uebersprungen": 1,
+ "verarbeitet": 11,
+ "offen": 0,
+ "neue_bewertungen": 1,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
-   "gemini-4-hydrogen": 12,
-   "gemini-3.5-flash-lite": 10
+   "gemini-4-hydrogen": 13,
+   "gemini-3.5-flash-lite": 11
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -28,12 +32,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "4 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 21.0,
+  "aelteste_analyse_stunden": 22.0,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -109,7 +113,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 266,
+   "anzahl": 262,
    "fehler": ""
   },
   {
@@ -132,9 +136,9 @@
   },
   {
    "name": "bluesky",
-   "ok": true,
+   "ok": false,
    "anzahl": 0,
-   "fehler": ""
+   "fehler": "IPO quantum: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=IP"
   },
   {
    "name": "federal_register",

@@ -35333,5 +35333,47 @@
   "veroeffentlicht": "2026-12-31T10:50:39+00:00",
   "bewertet_am": "2027-01-01T20:40:32+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7cecd33e414ea483",
+  "firma": "Blue Origin",
+  "firma_key": "blue origin",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Blue Origin hat eine massive Finanzierungsrunde in Höhe von 10 Milliarden US-Dollar abgeschlossen, die einen Großteil des Wachstums im US-Venture-Funding im vierten Quartal ausmachte.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 8
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 10 Milliarden US-Dollar ist durch Medienberichte gut belegt und unterstreicht die enorme Marktbedeutung des Unternehmens im Bereich Raumfahrt und Infrastruktur.",
+  "risiken": "Hoher Kapitalbedarf, intensiver Wettbewerb im kommerziellen Raumfahrtsektor und komplexe technische Hürden bei Großprojekten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "SPCE",
+   "RKLB"
+  ],
+  "aliase": [
+   "Blue Origin LLC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10000.0,
+  "quelle": "google_news",
+  "titel": "Blue Origin’s $10B round drove more than half the growth in U.S. venture funding in Q4 - GeekWire",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5",
+  "veroeffentlicht": "2027-01-01T21:31:56+00:00",
+  "bewertet_am": "2027-01-01T22:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
