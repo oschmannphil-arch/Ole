@@ -1,84 +1,67 @@
 {
- "letzter_lauf": "2027-01-01T11:42:48+00:00",
- "ende": "2027-01-01T11:44:03+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 27,
- "uebersprungen": 0,
- "verarbeitet": 0,
- "offen": 27,
- "neue_bewertungen": 0,
+ "letzter_lauf": "2027-01-01T12:29:32+00:00",
+ "ende": "2027-01-01T12:41:41+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 38,
+ "uebersprungen": 1,
+ "verarbeitet": 38,
+ "offen": 0,
+ "neue_bewertungen": 3,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-3.5-flash-lite: überlastet",
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
-   "gemini-4-hydrogen": 2,
-   "gemini-3.5-flash-lite": 1
+   "gemini-4-hydrogen": 4,
+   "gemini-3.5-flash-lite": 4
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": false,
+   "analyse": true,
    "bewertung": false
   },
-  "bewertung_fehler": 0
+  "bewertung_fehler": 0,
+  "analyse_pause": {}
  },
- "hinweis": "27 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 46.2,
+  "aelteste_analyse_stunden": 29.2,
   "analysen_veraltet": [
-   "amca",
    "bwx",
    "cerebras systems",
    "ceres",
    "cohere",
-   "coreweave",
    "deep fission",
    "disa uranium",
    "energy fuels",
    "fireworks",
-   "fiserv",
-   "giga energy",
-   "globalfoundries",
-   "greptile",
-   "hermeus",
    "hyperlight",
-   "hyundai motor",
-   "ionq",
-   "iqm",
-   "last energy",
    "lionsbot",
-   "lockheed martin",
    "lone star semiconductor",
-   "mangoboost",
    "marcurius",
-   "mistral",
    "mtar",
    "nano nuclear energy",
    "natrium",
    "nord quantique",
-   "orca computing",
    "prologium",
-   "psiquantum",
-   "pure lithium",
-   "radiant",
-   "rebellions",
-   "rolls royce",
    "runlayer",
-   "sharon",
-   "shine",
-   "tsmc",
    "tylsemi",
    "ubtech robotics",
    "voltagrid",
-   "x energy",
    "zainar"
   ],
   "grenze_stunden": 26
@@ -116,8 +99,8 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 705,
-  "neu": 0
+  "eintraege": 711,
+  "neu": 6
  },
  "trefferquote": {
   "ok": true,
@@ -131,8 +114,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 0,
- "analyse_hinweis": "",
+ "analysen": 24,
+ "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
  "quellen": [
   {
    "name": "edgar",
@@ -155,7 +138,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 284,
    "fehler": ""
   },
   {
@@ -167,7 +150,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 35,
+   "anzahl": 34,
    "fehler": ""
   },
   {

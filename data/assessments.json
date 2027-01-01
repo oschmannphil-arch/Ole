@@ -28626,7 +28626,7 @@
   "item_id": "c44d35f40da4f211",
   "firma": "X-energy",
   "firma_key": "x energy",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO geplant",
   "sektoren": [
    "Energie"
   ],
@@ -28641,11 +28641,11 @@
    "staat": 8
   },
   "score": 81,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 50,
   "sicherheit": "mittel",
   "begruendung": "X-Energy entwickelt fortschrittliche kleine modulare Reaktoren (SMRs), die für die künftige Stromversorgung von KI-Rechenzentren hochrelevant sind.",
   "risiken": "Hohe Entwicklungskosten und lange Genehmigungsverfahren.",
-  "boersenkuerzel": "XE",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "OKLO",
    "BWXT",
@@ -28662,11 +28662,7 @@
   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdTl3TGNFLWRqTmlGNUIwNkJ1RUdBMkt3cF9mTUZVWnl4cVVLMlFVMWFPV21fQUVrMDM4WVZjSW1nbDlZV05yZDc5UjBjcnIyc2tVbjdn?oc=5",
   "veroeffentlicht": "2026-12-28T02:59:33+00:00",
   "bewertet_am": "2026-12-28T06:31:11+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO geplant",
-  "wahrscheinlichkeit_modell": 50,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "46cdcea08a4d57e2",
@@ -34667,6 +34663,129 @@
   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUxCdGhqSFp4LWhBRnJQdWNSM0ZyclVCTElpSWwxLWQydWdvdTk3OGtQVjFsMklLVkdZOU1YQ3dVSzllR3p2OVA0RjVfbGhwekpOQjVLNWx4a28wTllQUmUxV3NkMUhvQ3FncmVqOGw1R2dLSVZCUWl0MmU2NmVfR29Rc01ralhHM1BkZjJwZldsN3d6dVlyUFNYZkxDOURNajVKNHNjOTgzZnJ0YnFVRkwtU1MtVEJZRURTV3hIdVpRVlNBMXhaRkQzVHI2dw?oc=5",
   "veroeffentlicht": "2027-01-01",
   "bewertet_am": "2027-01-01T10:31:39+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "a1b5e021874efd35",
+  "firma": "SingAuto",
+  "firma_key": "singauto",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Robotik",
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Die Aktionäre von Blueport haben dem SPAC-Zusammenschluss mit SingAuto im Wert von 1,2 Milliarden US-Dollar zugestimmt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 3
+  },
+  "score": 51,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "mittel",
+  "begruendung": "Die Zustimmung der Aktionäre ist eine zentrale Hürde für den Vollzug des SPAC-Börsengangs. Die Bewertung von 1,2 Milliarden US-Dollar zeigt ein deutliches Marktinteresse, auch wenn detaillierte Finanzkennzahlen in der Meldung fehlen.",
+  "risiken": "SPAC-Transaktionen bergen häufig das Risiko hoher Rückgaben durch Aktionäre (Redemptions) und anschließender Kursvolatilität nach dem Handelsstart.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "TSLA",
+   "RIVN",
+   "AUR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 1.2,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Blueport Shareholders Approve $1.2 Billion SPAC Merger With SingAuto - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmxjOWVqOUsxd1dCLUlQWk1OVDhmS3RvNmg4NldOcUNDQzZ3UFVDZWxhQjhSa1FNdzFsZU9jOVRmQm5PNExoZXQyN3h5RVd4NjVYUm5fYUV6bGxTeFM1WXRYanpQSmRqakI3MDVXZFkyQWpDZWlSbFlFSndvakZMM1pHY1NlSjNReGRSVEF0eW8?oc=5",
+  "veroeffentlicht": "2027-01-01T11:59:52+00:00",
+  "bewertet_am": "2027-01-01T12:34:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "555c533e72692f72",
+  "firma": "American Industrial Technologies",
+  "firma_key": "american industrial",
+  "ereignis": "IPO geplant",
+  "sektoren": [
+   "Sonstige Technik"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "American Industrial Technologies plant den Börsengang über eine SPAC-Fusion mit SIM Acquisition I bei einer Bewertung von 450 Millionen US-Dollar.",
+  "kriterien": {
+   "markt": 6,
+   "technologie": 5,
+   "wertschoepfung": 5,
+   "team": 4,
+   "finanzen": 4,
+   "staat": 3
+  },
+  "score": 46,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine offizielle SPAC-Vereinbarung liegt vor, was einen zeitnahen Börsengang wahrscheinlich macht. Da die Meldung keine Details zum genauen Produktportfolio oder Umsatz liefert, bleibt die Bewertung vorsichtig.",
+  "risiken": "Unklare technologische Differenzierung sowie allgemeine Marktrisiken und mögliche Verzögerungen bei der behördlichen Genehmigung des SPAC-Mergers.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "GE",
+   "HON",
+   "ETN"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 0.45,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "American Industrial Technologies To Go Public In $450 Million SPAC Merger With SIM Acquisition I - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWw2MkdTSVdQdkVoX2FrRFU4QU16THdCUk5oMFlEbUhHbWZDRDNPclNiVTlKaDcyNDVjUWpuTWVVOG0tNDV3Yi1PVmk3UXkwQ1ptc2RKQXR0cVVQbWV2YXAyeXVweGNVQlhvaUVKdms1R3BYaTM0VTZ3UW10TDgza0xLVXY5ZTFUcDFKWVR0ajZ2LXg3bnVYNDZQZEVBcGdyMHdJN2tCcWMyWF80TmpKdGlPZHVQUQ?oc=5",
+  "veroeffentlicht": "2027-01-01T12:16:32+00:00",
+  "bewertet_am": "2027-01-01T12:34:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "adcc6d9ceae7af9c",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX hat einen Auftrag des US-Verteidigungsministeriums (DoD) im Wert von 2 Milliarden US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "hoch",
+  "begruendung": "Der erneute Milliardenauftrag des US-Verteidigungsministeriums unterstreicht die dominierende Stellung von SpaceX als kritischer Infrastruktur-Partner der US-Regierung. Die technologische Marktführerschaft bei Trägerraketen und Satellitennetzwerken ist unangefochten.",
+  "risiken": "Starke Abhängigkeit von politischen Entscheidungen und Regierungsbudgets sowie mögliche Interessenkonflikte durch die Rolle von Elon Musk in militärischen Projekten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LMT",
+   "NOC"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project - Yahoo",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5",
+  "veroeffentlicht": "2026-12-31T19:43:37+00:00",
+  "bewertet_am": "2027-01-01T12:34:16+00:00",
   "modell": "gemini-4-hydrogen"
  }
 ]
