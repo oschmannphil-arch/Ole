@@ -35208,5 +35208,49 @@
   "veroeffentlicht": "2027-01-01T03:38:44+00:00",
   "bewertet_am": "2027-01-01T18:31:16+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "728f7105d045301e",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das KI-Büro des Pentagons hat SpaceX einen Auftrag ohne Ausschreibung (No-Bid Deal) im Wert von bis zu 2,84 Milliarden US-Dollar erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX verfügt über eine marktbeherrschende Stellung in der Raumfahrt und Satelliteninfrastruktur (Starlink/Starshield), was durch den Milliardenauftrag des Pentagons im KI-Bereich weiter untermauert wird. Die Kombination aus technologischem Vorsprung und tiefen Regierungsbeziehungen macht das Unternehmen zu einem zentralen Akteur für verteidigungsrelevante Infrastruktur.",
+  "risiken": "Der Auftragswert ist ein Maximalbetrag und könnte politischer oder regulatorischer Prüfung unterliegen, da es sich um eine Vergabe ohne Ausschreibung handelt. Zudem bleibt der Zeitpunkt eines möglichen Börsengangs von SpaceX ungewiss.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LMT",
+   "NOC",
+   "PLTR"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS1RaOGpyLVMwZnlsRjRib2FISGdUVDFVa2NPTjA0a3F5N1ZlME4zQ1pjMEU1am9NMEhwc1BUdWJJenh4VWtWUFA2bE1GNkJKdGI5TUlGQklJNFJaNFp4cXlEaTBPZjR1VGhoS1Q4V19UVTUtRHl3aUFRdlZ4ZU9Oal84eTF6R0FNY1RfdEsySzlSZUk5SnlhM1lBOVNxaW02dkFXY2liTE13UmZwZmlQdkE2RTUzYUpNSlFFWnA3VThtODI4TlJjWTV3dDhHb21SOGh3?oc=5",
+  "veroeffentlicht": "2026-12-30T22:21:16+00:00",
+  "bewertet_am": "2027-01-01T20:22:41+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]

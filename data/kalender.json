@@ -1,20 +1,20 @@
 {
  "yahoo_stand": {
-  "AMD": "2026-12-31T19:29:55+00:00",
-  "ANT": "2026-12-31T19:29:55+00:00",
-  "CRWV": "2026-12-31T19:29:55+00:00",
-  "FRVO": "2026-12-31T19:29:55+00:00",
-  "GFS": "2026-12-31T19:29:55+00:00",
-  "INTC": "2026-12-31T19:29:55+00:00",
-  "LAES": "2026-12-31T19:29:55+00:00",
-  "LIS": "2026-12-31T19:29:55+00:00",
-  "LPTH": "2026-12-31T19:29:55+00:00",
-  "NVDA": "2026-12-31T19:29:55+00:00",
-  "ORCL": "2026-12-31T19:29:55+00:00",
-  "SMCI": "2026-12-31T19:29:55+00:00",
-  "SMR": "2026-12-31T19:29:55+00:00",
-  "TSM": "2026-12-31T19:29:55+00:00",
-  "USAR": "2026-12-31T19:29:55+00:00",
+  "AMD": "2027-01-01T20:18:53+00:00",
+  "ANT": "2027-01-01T20:18:53+00:00",
+  "CRWV": "2027-01-01T20:18:53+00:00",
+  "FRVO": "2027-01-01T20:18:53+00:00",
+  "GFS": "2027-01-01T20:18:53+00:00",
+  "INTC": "2027-01-01T20:18:53+00:00",
+  "LAES": "2027-01-01T20:18:53+00:00",
+  "LIS": "2027-01-01T20:18:53+00:00",
+  "LPTH": "2027-01-01T20:18:53+00:00",
+  "NVDA": "2027-01-01T20:18:53+00:00",
+  "ORCL": "2027-01-01T20:18:53+00:00",
+  "SMCI": "2027-01-01T20:18:53+00:00",
+  "SMR": "2027-01-01T20:18:53+00:00",
+  "TSM": "2027-01-01T20:18:53+00:00",
+  "USAR": "2027-01-01T20:18:53+00:00",
   "UUUU": "2026-12-31T20:29:42+00:00",
   "XE": "2026-12-31T20:29:42+00:00",
   "NSCL": "2026-12-18T13:29:34+00:00",
@@ -107,7 +107,7 @@
   "AXMVV": "2026-12-31T23:29:52+00:00",
   "ELRY": "2026-12-31T22:29:37+00:00"
  },
- "aktualisiert": "2027-01-01T19:29:38+00:00",
+ "aktualisiert": "2027-01-01T20:18:53+00:00",
  "events": [
   {
    "id": "42f675418825",
@@ -157,7 +157,7 @@
     "umsatz_ist": 21162352.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -212,7 +212,7 @@
     "umsatz_ist": 19345000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -547,14 +547,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 35,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -728,6 +720,14 @@
      "name": "nGrid",
      "score": 35,
      "relevance_reason": "nGrid – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "group14",
+     "name": "Group14",
+     "score": 35,
+     "relevance_reason": "Group14 – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -1712,7 +1712,7 @@
     "umsatz_ist": 1494243284000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -2986,7 +2986,7 @@
     "umsatz_ist": 16513000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -3238,6 +3238,14 @@
      "name": "Palantir",
      "score": 100,
      "relevance_reason": "PLTR – eigene Quartalszahlen · direkt genannt: Palantir (PLTR)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 30,
+     "relevance_reason": "SPCX – Vergleichsfirma im Sektor KI: PLTR (PLTR)",
      "berechnet": true
     },
     {
@@ -3544,6 +3552,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 30,
+     "relevance_reason": "SPCX – Vergleichsfirma im Sektor KI: AMD (AMD)",
+     "berechnet": true
+    },
+    {
      "ticker": "GVAI",
      "firma_key": "goodvision",
      "name": "GoodVision AI",
@@ -3708,7 +3724,7 @@
     "umsatz_ist": 13377000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -3818,7 +3834,7 @@
     "umsatz_ist": 19945832000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4190,7 +4206,7 @@
     "umsatz_ist": 1899000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4533,14 +4549,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 30,
-     "relevance_reason": "SPCX – Vergleichsfirma im Sektor Energie: SMR (SMR)",
-     "berechnet": true
-    },
-    {
      "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
@@ -4761,7 +4769,7 @@
     "umsatz_ist": 281000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -4919,14 +4927,6 @@
      "name": "MTAR Technologies",
      "score": 30,
      "relevance_reason": "MTARTECH.NS – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 30,
-     "relevance_reason": "SPCX – Vergleichsfirma im Sektor Energie: OKLO (OKLO)",
      "berechnet": true
     },
     {
@@ -5272,14 +5272,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 30,
-     "relevance_reason": "SPCX – Vergleichsfirma im Sektor Energie: CEG (CEG)",
-     "berechnet": true
-    },
-    {
      "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
@@ -5563,7 +5555,7 @@
     "umsatz_ist": 116000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5808,7 +5800,7 @@
     "umsatz_ist": 3002000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -5856,14 +5848,6 @@
      "name": "MTAR Technologies",
      "score": 30,
      "relevance_reason": "MTARTECH.NS – Vergleichsfirma im Sektor Energie: VST (VST)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 30,
-     "relevance_reason": "SPCX – Vergleichsfirma im Sektor Energie: VST (VST)",
      "berechnet": true
     },
     {
@@ -6202,14 +6186,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Transmission (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -6360,6 +6336,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Transmission (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Transmission (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -6481,14 +6465,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -6641,6 +6617,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -6816,14 +6800,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -6974,6 +6950,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -7078,6 +7062,14 @@
      "name": "CoreWeave",
      "score": 100,
      "relevance_reason": "CRWV – eigene Quartalszahlen · direkt genannt: CoreWeave",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 30,
+     "relevance_reason": "SPCX – Vergleichsfirma im Sektor KI: CRWV (CRWV)",
      "berechnet": true
     },
     {
@@ -7317,7 +7309,7 @@
     "umsatz_ist": 3661000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7372,7 +7364,7 @@
     "umsatz_ist": 20762654.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -7861,14 +7853,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -8018,6 +8002,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -8143,14 +8135,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -8300,6 +8284,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -9300,6 +9292,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 30,
+     "relevance_reason": "SPCX – Vergleichsfirma im Sektor KI: NVDA (NVDA)",
+     "berechnet": true
+    },
+    {
      "ticker": "GVAI",
      "firma_key": "goodvision",
      "name": "GoodVision AI",
@@ -9496,7 +9496,7 @@
     "umsatz_ist": 115844000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -9600,14 +9600,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: Grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -9760,6 +9752,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -10617,14 +10617,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 30,
-     "relevance_reason": "SPCX – Vergleichsfirma im Sektor Energie: NNE (NNE)",
-     "berechnet": true
-    },
-    {
      "ticker": "AXMVV",
      "firma_key": "axiom international",
      "name": "Axiom Solutions International",
@@ -10999,7 +10991,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11366,6 +11358,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 35,
+     "relevance_reason": "SPCX – Branchenbegriff: Artificial Intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -11452,14 +11452,6 @@
      "score": 35,
      "relevance_reason": "REMATIQ – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "foil",
-     "name": "Foil",
-     "score": 35,
-     "relevance_reason": "Foil – Branchenbegriff: Artificial Intelligence (Sektor KI)",
-     "berechnet": true
     }
    ],
    "importance": 2,
@@ -11533,7 +11525,7 @@
     "ticker": "NVDA"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11742,7 +11734,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12250,14 +12242,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -12407,6 +12391,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -12578,7 +12570,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12743,14 +12735,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -12901,6 +12885,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -13022,14 +13014,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -13183,6 +13167,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: nuclear (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: nuclear (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -13304,14 +13296,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -13464,6 +13448,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -14916,14 +14908,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -15073,6 +15057,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -15542,6 +15534,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 35,
+     "relevance_reason": "SPCX – Branchenbegriff: Artificial Intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -15619,14 +15619,6 @@
      "name": "Perimeter Compute",
      "score": 35,
      "relevance_reason": "Perimeter Compute – Branchenbegriff: Artificial Intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "rematiq",
-     "name": "REMATIQ",
-     "score": 35,
-     "relevance_reason": "REMATIQ – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -15834,7 +15826,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16437,6 +16429,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Artificial Intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -16482,14 +16482,6 @@
      "name": "Ceres",
      "score": 32,
      "relevance_reason": "Ceres – Branchenbegriff: Artificial Intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "hercules",
-     "name": "Hercules",
-     "score": 32,
-     "relevance_reason": "Hercules – Branchenbegriff: Artificial Intelligence (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -16563,7 +16555,7 @@
     "umsatz_ist": 22089000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -16807,14 +16799,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -16964,6 +16948,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -17860,14 +17852,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: GRID (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -18017,6 +18001,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: GRID (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: GRID (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -18312,14 +18304,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -18469,6 +18453,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -18837,14 +18829,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -18994,6 +18978,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -19239,6 +19231,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: Artificial Intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -19268,14 +19268,6 @@
      "name": "Power Upp",
      "score": 32,
      "relevance_reason": "Power Upp – Branchenbegriff: Artificial Intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "zincfive",
-     "name": "ZincFive",
-     "score": 32,
-     "relevance_reason": "ZincFive – Branchenbegriff: Data Center (Sektor Rechenzentren)",
      "berechnet": true
     }
    ],
@@ -20364,6 +20356,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: AI Chip (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -20409,14 +20409,6 @@
      "name": "Ceres",
      "score": 32,
      "relevance_reason": "Ceres – Branchenbegriff: AI Chip (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "hercules",
-     "name": "Hercules",
-     "score": 32,
-     "relevance_reason": "Hercules – Branchenbegriff: AI Chip (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -21190,14 +21182,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -21347,6 +21331,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -21894,14 +21886,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -22052,6 +22036,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Grid (Sektor Energie)",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Grid (Sektor Energie)",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -22173,14 +22165,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: Nuclear (Sektor Energie)",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     },
     {
@@ -22333,6 +22317,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie)",
      "berechnet": true
     }
    ],
@@ -22562,6 +22554,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -22607,14 +22607,6 @@
      "name": "Ceres",
      "score": 32,
      "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "hercules",
-     "name": "Hercules",
-     "score": 32,
-     "relevance_reason": "Hercules – Branchenbegriff: artificial intelligence (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -22844,6 +22836,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -22889,14 +22889,6 @@
      "name": "Ceres",
      "score": 32,
      "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "hercules",
-     "name": "Hercules",
-     "score": 32,
-     "relevance_reason": "Hercules – Branchenbegriff: artificial intelligence (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -23019,14 +23011,6 @@
      "name": "EarthEn",
      "score": 32,
      "relevance_reason": "EarthEn – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     },
     {
@@ -23179,6 +23163,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -24275,11 +24267,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
-     "firma_key": "momentive",
-     "name": "Momentive",
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
      "score": 32,
-     "relevance_reason": "Momentive – Branchenbegriff: export control (Sektor Halbleiter)",
+     "relevance_reason": "SPCX – Branchenbegriff: export control (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -24346,7 +24338,7 @@
     "ticker": "GFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -24663,11 +24655,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
-     "firma_key": "momentive",
-     "name": "Momentive",
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
      "score": 32,
-     "relevance_reason": "Momentive – Branchenbegriff: Export Control (Sektor Halbleiter)",
+     "relevance_reason": "SPCX – Branchenbegriff: Export Control (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -28252,11 +28244,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
-     "firma_key": "momentive",
-     "name": "Momentive",
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
      "score": 32,
-     "relevance_reason": "Momentive – Branchenbegriff: Export Control (Sektor Halbleiter)",
+     "relevance_reason": "SPCX – Branchenbegriff: Export Control (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -28953,11 +28945,11 @@
      "berechnet": true
     },
     {
-     "ticker": "",
-     "firma_key": "momentive",
-     "name": "Momentive",
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
      "score": 32,
-     "relevance_reason": "Momentive – Branchenbegriff: export control (Sektor Halbleiter)",
+     "relevance_reason": "SPCX – Branchenbegriff: export control (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -31585,6 +31577,14 @@
      "berechnet": true
     },
     {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – Branchenbegriff: artificial intelligence (Sektor KI)",
+     "berechnet": true
+    },
+    {
      "ticker": "",
      "firma_key": "langchain",
      "name": "LangChain",
@@ -31630,14 +31630,6 @@
      "name": "Ceres",
      "score": 32,
      "relevance_reason": "Ceres – Branchenbegriff: artificial intelligence (Sektor KI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "",
-     "firma_key": "hercules",
-     "name": "Hercules",
-     "score": 32,
-     "relevance_reason": "Hercules – Branchenbegriff: artificial intelligence (Sektor KI)",
      "berechnet": true
     }
    ],
@@ -32762,7 +32754,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33406,7 +33398,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33585,14 +33577,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: grid (Sektor Energie)",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -33670,6 +33654,14 @@
      "name": "TerraWave Energy",
      "score": 32,
      "relevance_reason": "TerraWave Energy – Branchenbegriff: grid (Sektor Energie)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "plural",
+     "name": "Plural",
+     "score": 32,
+     "relevance_reason": "Plural – Branchenbegriff: grid (Sektor Energie) · zuständige Behörde: Industry and Security Bureau – Sektor KI",
      "berechnet": true
     }
    ],
@@ -33984,7 +33976,7 @@
     "ticker": "ORCL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35032,7 +35024,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen TSMC (TSM)",
-   "description": "Konsens: EPS 5,16 $, Umsatz 1.711,87 Mrd. $ · vor Börsenbeginn",
+   "description": "Konsens: EPS 5,17 $, Umsatz 1.710,43 Mrd. $ · vor Börsenbeginn",
    "start": "2027-01-14",
    "end": "",
    "all_day": true,
@@ -35145,11 +35137,11 @@
    "extra": {
     "ticker": "TSM",
     "zeitpunkt": "BMO",
-    "eps_konsens": 5.1641,
-    "umsatz_konsens": 1711868195920.0
+    "eps_konsens": 5.16754,
+    "umsatz_konsens": 1710430617840.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-24T15:29:40Z",
    "aenderungen": [
     {
@@ -36225,14 +36217,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -36382,6 +36366,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -37756,14 +37748,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -37913,6 +37897,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -38140,11 +38132,11 @@
    "extra": {
     "ticker": "INTC",
     "zeitpunkt": "AMC",
-    "eps_konsens": 0.24892,
-    "umsatz_konsens": 15617278600.0
+    "eps_konsens": 0.24889,
+    "umsatz_konsens": 15619348560.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39062,14 +39054,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -39219,6 +39203,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -39430,14 +39422,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -39587,6 +39571,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -39713,14 +39705,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -39870,6 +39854,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Reactor (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -40401,7 +40393,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen AMD",
-   "description": "Konsens: EPS 2,94 $, Umsatz 17,06 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "description": "Konsens: EPS 2,94 $, Umsatz 17,05 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
    "start": "2027-02-02",
    "end": "",
    "all_day": true,
@@ -40490,11 +40482,11 @@
    "extra": {
     "ticker": "AMD",
     "zeitpunkt": "AMC",
-    "eps_konsens": 2.93762,
-    "umsatz_konsens": 17056738549.0
+    "eps_konsens": 2.93647,
+    "umsatz_konsens": 17054088220.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -40547,7 +40539,7 @@
     "umsatz_konsens": 20453681600.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41883,7 +41875,7 @@
     "umsatz_konsens": 2003506390.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42060,7 +42052,7 @@
     "umsatz_konsens": 25100000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44402,7 +44394,7 @@
     "umsatz_konsens": 130445035360.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44455,7 +44447,7 @@
     "umsatz_konsens": 4844690590.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -44683,7 +44675,7 @@
     "umsatz_konsens": 310200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45673,14 +45665,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -45830,6 +45814,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: Nuclear (Sektor Energie) · zuständige Behörde: Nuclear Regulatory Commission – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -47477,7 +47469,7 @@
     "ticker": "TSM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47530,7 +47522,7 @@
     "umsatz_konsens": 5272400.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47583,7 +47575,7 @@
     "umsatz_konsens": 23833286250.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47807,7 +47799,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49330,7 +49322,7 @@
     "umsatz_konsens": null
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49768,7 +49760,7 @@
     "umsatz_konsens": 34347500.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T19:29:55Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49830,7 +49822,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56270,7 +56262,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2027-01-01T19:29:38Z",
+   "retrieved_at": "2027-01-01T20:18:53Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -78397,14 +78389,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -78554,6 +78538,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -78680,14 +78672,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -78837,6 +78821,14 @@
      "name": "Calcore",
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
     }
    ],
@@ -78963,14 +78955,6 @@
      "berechnet": true
     },
     {
-     "ticker": "SPCX",
-     "firma_key": "spacex",
-     "name": "SpaceX",
-     "score": 32,
-     "relevance_reason": "SPCX – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
-     "berechnet": true
-    },
-    {
      "ticker": "",
      "firma_key": "giga energy",
      "name": "Giga Energy",
@@ -79121,6 +79105,14 @@
      "score": 32,
      "relevance_reason": "Calcore – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
      "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "neuralwatt",
+     "name": "Neuralwatt",
+     "score": 32,
+     "relevance_reason": "Neuralwatt – Branchenbegriff: transmission (Sektor Energie) · zuständige Behörde: Energy Department – Sektor Energie",
+     "berechnet": true
     }
    ],
    "importance": 2,
@@ -79159,8 +79151,8 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 0,
-   "abgerufen_am": "2027-01-01T19:29:38+00:00"
+   "anzahl": 31,
+   "abgerufen_am": "2027-01-01T20:18:53+00:00"
   },
   "house": {
    "ok": true,
@@ -79265,7 +79257,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2027-01-01T19:29:38+00:00"
+   "abgerufen_am": "2027-01-01T20:18:53+00:00"
   },
   "bea": {
    "ok": true,
