@@ -34208,5 +34208,169 @@
   "veroeffentlicht": "2026-12-31T22:50:07+00:00",
   "bewertet_am": "2027-01-01T00:30:48+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "fcedcf61185eb608",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat eine Vereinbarung über eine potenzielle Beteiligung von bis zu 10 % am KI-Startup Air Space Intelligence finalisiert.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "Eine direkte Beteiligung der US-Luftfahrtbehörde FAA ist ein starkes staatliches Vertrauenssignal für die KI-Software des Unternehmens im Bereich Luftraummanagement. Dies dürfte weitere Regierungs- und Verteidigungsaufträge erleichtern, auch wenn zu Umsätzen und Bewertung wenig bekannt ist.",
+  "risiken": "Starke Abhängigkeit von staatlichen Regulierungsbehörden und langen Beschaffungszyklen im Luftfahrtsektor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "KTOS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - The Boston Globe",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmt4clVac09KUGZPYy1sVnlhcEh1VTdfNURuXzRrU19ZTUNzeGd2R0k3eUctS1BrczBpYzZfMlJfMGxuOTZITzlzZkk3c0xZVzc1Z2s5TnM0SjRBU1hTUlFoNGJxMVF1b0RmSU9VZmJING9ZYS1fV0hUVlJjVlZnMU1lTkQya2daZ2VRQU4xcUVJRlh0ZExJMktKcGg0a1hSQjVBTzlIdjBKTHZiUm1iLUdlTUowUUtk?oc=5",
+  "veroeffentlicht": "2027-01-01T00:30:38+00:00",
+  "bewertet_am": "2027-01-01T02:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "d6094db6ebf814c7",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichten zufolge verzeichnete OpenAI in drei Monaten höhere Verluste als Anthropic in seiner gesamten Geschichte, strebt aber weiterhin einen Börsengang an.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist das führende Unternehmen im Bereich generativer KI mit enormem Marktwachstum und hoher strategischer Bedeutung. Die immensen Verluste durch Rechenzentrums- und Trainingskosten zeigen jedoch den hohen Kapitalbedarf, der einen Börsengang als Finanzierungsquelle nahelegt.",
+  "risiken": "Extrem hoher Kapitalverbrauch, intensiver Wettbewerb durch Anthropic und Tech-Konzerne sowie unklare Profitabilitätszeiträume.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "META"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public. - 24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBuWjFWdEswdUt3czM1RXVQTWVLdEhIQlJEWFpuaXhrSENZOGFfTjVWWHBiUGNLTHNjM3ZtakhOei1ydFBic0lHRUh1RkRSS1Nzb29ybFpXWHRnV09lTUxTTnBSQlkzckpXcUlCdmVSbFp3M3luWUx5Q0NYZlBYU0dKUnBDZE02NkNBYk5hTFhjZjdmY1l6ZkdWU3BfdXhiemQ5Z25UaG9BUXJ2LTBNQ1dtRl9ZRnAwQWszMEZPWFZaUXVYZjIydFZTSDhsRGlZVzVZdkpHMTFIYUgwNUJ1eXFWanFiZw?oc=5",
+  "veroeffentlicht": "2026-12-30T15:19:00+00:00",
+  "bewertet_am": "2027-01-01T02:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6052316a3314ee1f",
+  "firma": "Cohere",
+  "firma_key": "cohere",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Kanada investiert im Rahmen einer regionalen KI-Förderung 1,6 Milliarden US-Dollar in Form einer Beteiligung in das KI-Unternehmen Cohere.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 9
+  },
+  "score": 78,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Die massive staatliche Beteiligung Kanadas sichert Cohere erhebliche finanzielle Mittel im kapitalintensiven Wettbewerb um große Sprachmodelle. Dies stärkt die Position als führender unabhängiger Anbieter für Unternehmenskunden.",
+  "risiken": "Harter Wettbewerb gegen deutlich größere US-Konkurrenten wie OpenAI, Anthropic und Google sowie hoher Kapitalbedarf für Rechenleistung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 1600.0,
+  "quelle": "google_news",
+  "titel": "Canada AI Investment: $1.6B Cohere Stake, $700M Regional - shattered.io",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeS1UUWxpbGRuUkNaZWs1STIxbTAtRkMtRGRtWWszRjFrSXB0M2ZDdlE3QzZmUHBWUTJyZmt5WjVNdjBWTm1IY2ZmRnVXSDQxMWRScDVJVlNBZG0yM0tEMWtkbEJKRVplNGFwUVV1M3c3RUJqR0c1Mmpaa0NFbk95OC1VMzBSUWdSOTgwRms3SzFrX1FJSWJ3?oc=5",
+  "veroeffentlicht": "2026-12-31T12:49:47+00:00",
+  "bewertet_am": "2027-01-01T02:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9a9a382227a8e65e",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das KI-Büro des Pentagons hat SpaceX Berichten zufolge einen Auftrag ohne Ausschreibung im Wert von bis zu 2,84 Milliarden US-Dollar bis 2031 erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "mittel",
+  "begruendung": "Der langfristige Milliardenauftrag des US-Verteidigungsministeriums unterstreicht die unverzichtbare Rolle von SpaceX bei weltraumgestützter Infrastruktur und Verteidigungs-KI. Die starke Marktstellung und planbare Staatsaufträge stützen die langfristige Bewertung.",
+  "risiken": "Politische und regulatorische Risiken rund um Auftragsvergaben ohne Ausschreibung sowie Abhängigkeit von einzelnen Großkunden.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "LMT",
+   "NOC"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031 - inkl",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN2pjTmZlSW0tYWNPUzhIeVhDdzhkeGRPYU5kX19nTWo1dUxlQmNMN1E0UjVOWTM5d1dwUS1JRl9TQW4zdDFpUDQxdF9lcXpvTTVyMzJmbENpMElRbXNfWkVaNDN0UmZzeVV0NklzbzVNbGRIVHBfcnFadlVpS1c1d21GRjlBUDhoN01TcmwtcTlEVXdCVFdBckJyVmxWck5HUlMtcjJJVFNFU1ZxdXJKXzR1dHV1RGlwb0Fxc3dEcEZOTkgx?oc=5",
+  "veroeffentlicht": "2026-12-31T12:04:44+00:00",
+  "bewertet_am": "2027-01-01T02:31:45+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
