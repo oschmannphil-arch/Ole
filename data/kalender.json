@@ -38,29 +38,29 @@
   "NNE": "2026-12-31T21:29:44+00:00",
   "ISRG": "2026-12-31T23:29:52+00:00",
   "SYM": "2026-12-31T23:29:52+00:00",
-  "TSLA": "2026-12-30T22:29:41+00:00",
+  "TSLA": "2027-01-01T00:29:38+00:00",
   "QQQ": "2026-12-31T21:29:44+00:00",
-  "AVGO": "2026-12-30T22:29:41+00:00",
-  "ARM": "2026-12-30T22:29:41+00:00",
-  "UMC": "2026-12-30T22:29:41+00:00",
-  "005930.KS": "2026-12-30T23:29:49+00:00",
-  "2449.TW": "2026-12-30T23:29:49+00:00",
+  "AVGO": "2027-01-01T00:29:38+00:00",
+  "ARM": "2027-01-01T00:29:38+00:00",
+  "UMC": "2027-01-01T00:29:38+00:00",
+  "005930.KS": "2027-01-01T00:29:38+00:00",
+  "2449.TW": "2027-01-01T00:29:38+00:00",
   "AMZN": "2026-12-31T21:29:44+00:00",
   "GOOGL": "2026-12-31T21:29:44+00:00",
-  "MSFT": "2026-12-30T23:29:49+00:00",
-  "MU": "2026-12-30T23:29:49+00:00",
-  "QCOM": "2026-12-30T23:29:49+00:00",
-  "MBLY": "2026-12-30T23:29:49+00:00",
+  "MSFT": "2027-01-01T00:29:38+00:00",
+  "MU": "2027-01-01T00:29:38+00:00",
+  "QCOM": "2027-01-01T00:29:38+00:00",
+  "MBLY": "2027-01-01T00:29:38+00:00",
   "IONQ": "2026-12-31T21:29:44+00:00",
   "RGTI": "2026-12-31T23:29:52+00:00",
   "QBTS": "2026-12-31T23:29:52+00:00",
   "QUBT": "2026-12-31T23:29:52+00:00",
   "000660.KS": "2026-12-31T23:29:52+00:00",
-  "2317.TW": "2026-12-30T23:29:49+00:00",
-  "3231.TW": "2026-12-30T23:29:49+00:00",
-  "FN": "2026-12-30T23:29:49+00:00",
-  "034020.KS": "2026-12-30T23:29:49+00:00",
-  "FLR": "2026-12-30T23:29:49+00:00",
+  "2317.TW": "2027-01-01T00:29:38+00:00",
+  "3231.TW": "2027-01-01T00:29:38+00:00",
+  "FN": "2027-01-01T00:29:38+00:00",
+  "034020.KS": "2027-01-01T00:29:38+00:00",
+  "FLR": "2027-01-01T00:29:38+00:00",
   "MP": "2026-12-30T23:55:05+00:00",
   "DOW": "2026-12-30T23:55:05+00:00",
   "CNA.L": "2026-12-30T23:55:05+00:00",
@@ -107,7 +107,7 @@
   "AXMVV": "2026-12-31T23:29:52+00:00",
   "ELRY": "2026-12-31T22:29:37+00:00"
  },
- "aktualisiert": "2026-12-31T23:29:52+00:00",
+ "aktualisiert": "2027-01-01T00:29:38+00:00",
  "events": [
   {
    "id": "42f675418825",
@@ -1376,7 +1376,7 @@
     "ticker": "005930.KS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -1494,7 +1494,7 @@
     "umsatz_ist": 54229000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -2020,7 +2020,7 @@
     "umsatz_ist": 28046000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -2225,7 +2225,7 @@
     "umsatz_ist": 195253209000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -2621,7 +2621,7 @@
     "umsatz_ist": 92279000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -3049,7 +3049,7 @@
     "umsatz_ist": 492000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -3214,7 +3214,7 @@
     "umsatz_ist": 1474459000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -3945,7 +3945,7 @@
     "umsatz_ist": 1443000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -4245,7 +4245,7 @@
     "umsatz_ist": 10322000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -4847,7 +4847,7 @@
     "umsatz_ist": 3720000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -6990,7 +6990,7 @@
     "umsatz_ist": 12142259000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -7682,7 +7682,7 @@
     "umsatz_ist": 1149090429000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -8301,7 +8301,7 @@
     "umsatz_ist": 3015633915000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -8880,7 +8880,7 @@
     "umsatz_ist": 4449418000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -10919,7 +10919,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11662,7 +11662,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12063,7 +12063,7 @@
     "ticker": "QCOM"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -12498,7 +12498,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -13529,7 +13529,7 @@
     "umsatz_ist": 35442000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -15746,7 +15746,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -19617,7 +19617,7 @@
     "umsatz_ist": 63613000000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -21551,7 +21551,7 @@
     "ticker": "AVGO"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -28306,7 +28306,7 @@
     "ticker": "MU"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-25T21:29:46Z",
    "aenderungen": [],
    "keys": [
@@ -32392,7 +32392,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32436,7 +32436,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -32489,7 +32489,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32774,7 +32774,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32836,7 +32836,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33169,7 +33169,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33998,7 +33998,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35164,7 +35164,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -35404,7 +35404,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35765,7 +35765,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -35889,7 +35889,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -36189,7 +36189,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36233,7 +36233,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36277,7 +36277,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36615,7 +36615,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -36631,7 +36631,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen 005930.KS",
-   "description": "Konsens: EPS 16.495,33 $, Umsatz 221.683,45 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "description": "Konsens: EPS 16.266,46 $, Umsatz 221.323,80 Mrd. $ · vor Börsenbeginn · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
    "start": "2027-01-27",
    "end": "",
    "all_day": true,
@@ -36688,11 +36688,11 @@
    "extra": {
     "ticker": "005930.KS",
     "zeitpunkt": "BMO",
-    "eps_konsens": 16495.332,
-    "umsatz_konsens": 221683447430000.0
+    "eps_konsens": 16266.456,
+    "umsatz_konsens": 221323804510000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -36761,7 +36761,7 @@
     "umsatz_konsens": 96641584920.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -36846,7 +36846,7 @@
    "category": "earnings",
    "subtype": "earnings",
    "title": "Quartalszahlen TSLA",
-   "description": "Konsens: EPS 0,50 $, Umsatz 29,14 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
+   "description": "Konsens: EPS 0,50 $, Umsatz 29,13 Mrd. $ · nach Börsenschluss · Termin geschätzt (vom Unternehmen noch nicht bestätigt)",
    "start": "2027-01-27",
    "end": "",
    "all_day": true,
@@ -36871,10 +36871,10 @@
     "ticker": "TSLA",
     "zeitpunkt": "AMC",
     "eps_konsens": 0.50388,
-    "umsatz_konsens": 29135453040.0
+    "umsatz_konsens": 29134046370.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -36935,7 +36935,7 @@
     "umsatz_konsens": 77054073570.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -37483,7 +37483,7 @@
     "umsatz_konsens": 455280200.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -39213,7 +39213,7 @@
     "umsatz_konsens": 1626742000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -39371,7 +39371,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39656,7 +39656,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -39935,7 +39935,7 @@
     "umsatz_konsens": 1538284740.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -40081,7 +40081,7 @@
     "umsatz_konsens": 10832793650.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -40366,7 +40366,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -41822,7 +41822,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42335,7 +42335,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -42488,7 +42488,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -42773,7 +42773,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -42814,7 +42814,7 @@
     "ticker": "MSFT"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -43109,7 +43109,7 @@
     "umsatz_konsens": 4182649460.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T15:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -43359,7 +43359,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -43403,7 +43403,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45405,7 +45405,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45458,7 +45458,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45743,7 +45743,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -45868,7 +45868,7 @@
     "umsatz_konsens": 38800472370.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T22:29:41Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -45973,7 +45973,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -46023,10 +46023,10 @@
     "ticker": "2449.TW",
     "zeitpunkt": "BMO",
     "eps_konsens": 2.24458,
-    "umsatz_konsens": 13321346340.0
+    "umsatz_konsens": 13321046340.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:17:05Z",
    "aenderungen": [],
    "keys": [
@@ -47213,7 +47213,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47257,7 +47257,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47370,7 +47370,7 @@
     "umsatz_konsens": 3558987864670.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -47467,7 +47467,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -47620,7 +47620,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -47905,7 +47905,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48002,7 +48002,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48287,7 +48287,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48331,7 +48331,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -48630,7 +48630,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -48805,7 +48805,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48849,7 +48849,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49016,7 +49016,7 @@
     "umsatz_konsens": 68548971780.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-30T23:29:49Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T14:29:48Z",
    "aenderungen": [],
    "keys": [
@@ -49236,7 +49236,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49348,7 +49348,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -49977,7 +49977,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50262,7 +50262,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50594,7 +50594,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50879,7 +50879,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -51043,7 +51043,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51087,7 +51087,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51736,7 +51736,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -51805,7 +51805,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51849,7 +51849,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51893,7 +51893,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -51937,7 +51937,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52222,7 +52222,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -52507,7 +52507,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53196,7 +53196,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53481,7 +53481,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53813,7 +53813,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -53857,7 +53857,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -54624,7 +54624,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -54732,7 +54732,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55017,7 +55017,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -55086,7 +55086,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55130,7 +55130,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55810,7 +55810,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55879,7 +55879,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56063,7 +56063,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56348,7 +56348,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57041,7 +57041,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57326,7 +57326,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57658,7 +57658,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57854,7 +57854,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57898,7 +57898,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58002,7 +58002,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58155,7 +58155,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -58199,7 +58199,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -58568,7 +58568,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58612,7 +58612,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59232,7 +59232,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59280,7 +59280,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-30T16:29:45Z",
    "aenderungen": [
     {
@@ -59633,7 +59633,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -59686,7 +59686,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59971,7 +59971,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60303,7 +60303,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61072,7 +61072,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -61141,7 +61141,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61185,7 +61185,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61229,7 +61229,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61514,7 +61514,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61558,7 +61558,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -61843,7 +61843,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62532,7 +62532,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -62817,7 +62817,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -63874,7 +63874,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -63918,7 +63918,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -64203,7 +64203,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -64272,7 +64272,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -64316,7 +64316,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65005,7 +65005,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65290,7 +65290,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -65622,7 +65622,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66027,7 +66027,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66219,7 +66219,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -66792,7 +66792,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67005,7 +67005,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -67049,7 +67049,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67118,7 +67118,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67162,7 +67162,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67206,7 +67206,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -67895,7 +67895,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68180,7 +68180,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68224,7 +68224,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -68509,7 +68509,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -69411,7 +69411,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "ppi",
+    "makro_key": "retail",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -69420,7 +69420,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -69465,7 +69465,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69594,7 +69594,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69638,7 +69638,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -69682,7 +69682,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -69726,7 +69726,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70011,7 +70011,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70296,7 +70296,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -70916,7 +70916,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71029,7 +71029,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71314,7 +71314,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -71646,7 +71646,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72364,7 +72364,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -72517,7 +72517,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:37:57Z",
    "aenderungen": [],
    "keys": [
@@ -72802,7 +72802,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73087,7 +73087,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -73131,7 +73131,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73200,7 +73200,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73244,7 +73244,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73864,7 +73864,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -73977,7 +73977,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -74262,7 +74262,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -74835,7 +74835,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -75287,7 +75287,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -75331,7 +75331,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -75539,7 +75539,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "ppi",
+    "makro_key": "retail",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -75548,7 +75548,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -75834,7 +75834,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -75878,7 +75878,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -75922,7 +75922,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -75991,7 +75991,7 @@
     "stand": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -76035,7 +76035,7 @@
     "stand": "2026-12-18"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T00:29:42Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -76658,7 +76658,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -76706,7 +76706,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -76754,7 +76754,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -76802,7 +76802,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -76850,11 +76850,59 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
     "agenda|Börsengang|cato networks"
+   ]
+  },
+  {
+   "id": "bdc139702261",
+   "dedupe_key": "termine||2027-12-31|börsengang controlled thermal resources",
+   "key": "agenda|Börsengang|controlled thermal resources",
+   "serie": "agenda|Börsengang|controlled thermal resources",
+   "fenster_tage": 400,
+   "category": "corporate",
+   "subtype": "ipo",
+   "title": "Börsengang: Controlled Thermal Resources",
+   "description": "Börsengang erwartet: 2027 (spätestes Datum des Zeitraums)",
+   "start": "2027-12-31",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "",
+   "body": "",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "",
+     "firma_key": "controlled thermal resources",
+     "name": "Controlled Thermal Resources",
+     "score": 100,
+     "relevance_reason": "Controlled Thermal Resources – eigener Termin (Börsengang, Quelle: Meldungen)",
+     "zusatz": "Controlled Thermal Resources – direkt genannt: Controlled Thermal Resources"
+    }
+   ],
+   "importance": 2,
+   "source": "termine",
+   "source_url": "",
+   "sources": [
+    {
+     "source": "termine",
+     "url": ""
+    }
+   ],
+   "outcome": "",
+   "notes": "",
+   "extra": {},
+   "vorschlag": false,
+   "retrieved_at": "2027-01-01T00:29:38Z",
+   "last_changed": "2027-01-01T00:29:38Z",
+   "aenderungen": [],
+   "keys": [
+    "agenda|Börsengang|controlled thermal resources"
    ]
   },
   {
@@ -76898,7 +76946,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -76946,7 +76994,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -76994,7 +77042,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -77042,7 +77090,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -77090,7 +77138,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77138,7 +77186,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -77186,7 +77234,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -77242,7 +77290,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77289,7 +77337,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77337,7 +77385,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77385,7 +77433,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -77433,7 +77481,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-29T22:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -77481,7 +77529,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -77529,7 +77577,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -77585,7 +77633,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77633,7 +77681,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-31T16:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -77681,7 +77729,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T00:29:38Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -77746,6 +77794,474 @@
    "aenderungen": [],
    "keys": [
     "makro|cn_pmi|2027-12-31"
+   ]
+  },
+  {
+   "id": "6883b3e49cff",
+   "dedupe_key": "makro_liste|ministry trade industry energy motie|2028-01-03|südkorea exporte vormonat",
+   "key": "makro|kr_exporte|2028-01-03",
+   "serie": "makro|kr_exporte",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "trade",
+   "title": "Südkorea-Exporte (Vormonat)",
+   "description": "",
+   "start": "2028-01-03",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "KR",
+   "body": "Ministry of Trade, Industry and Energy (MOTIE)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "SMR",
+     "firma_key": "nuscale power",
+     "name": "NuScale Power",
+     "score": 38,
+     "relevance_reason": "SMR – Fertigung via Doosan Enerbility (Reaktordruckbehälter, Fertigungspartner), Südkorea",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "makro_liste",
+   "source_url": "https://english.motie.go.kr/",
+   "sources": [
+    {
+     "source": "makro_liste",
+     "url": "https://english.motie.go.kr/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Regel laut Praxis: Handelsdaten am ersten Werktag des Monats (z. B. 01.12.2026); früher Indikator für Halbleiter · nach Regel berechnet, unbestätigt",
+   "extra": {
+    "global": false,
+    "makro_key": "kr_exporte",
+    "einheit": "",
+    "stand": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2027-01-01T00:29:38Z",
+   "last_changed": "2027-01-01T00:29:38Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|kr_exporte|2028-01-03"
+   ]
+  },
+  {
+   "id": "9eef2021ce5f",
+   "dedupe_key": "makro_liste|institute supply management|2028-01-03|us einkaufsmanagerindex industrie ism",
+   "key": "makro|ism|2028-01-03",
+   "serie": "makro|ism",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "pmi",
+   "title": "US-Einkaufsmanagerindex Industrie (ISM)",
+   "description": "",
+   "start": "2028-01-03T15:00:00Z",
+   "end": "",
+   "all_day": false,
+   "time_known": true,
+   "status": "tentative",
+   "jurisdiction": "US",
+   "body": "Institute for Supply Management",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 38,
+     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 38,
+     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 38,
+     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 38,
+     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 38,
+     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 38,
+     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 38,
+     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 38,
+     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 38,
+     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 38,
+     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 38,
+     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 38,
+     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 38,
+     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 32,
+     "relevance_reason": "LALBABA.NS – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 32,
+     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "IQMX",
+     "firma_key": "iqm",
+     "name": "IQM",
+     "score": 32,
+     "relevance_reason": "IQMX – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 32,
+     "relevance_reason": "SPCX – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 32,
+     "relevance_reason": "GVAI – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 32,
+     "relevance_reason": "AXMVV – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 32,
+     "relevance_reason": "GRRR – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 32,
+     "relevance_reason": "RR.L – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 32,
+     "relevance_reason": "DJT – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 32,
+     "relevance_reason": "SPAI – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 32,
+     "relevance_reason": "OBAI – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 32,
+     "relevance_reason": "PRZO – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 32,
+     "relevance_reason": "NANO – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 32,
+     "relevance_reason": "SGRX – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "005380.KS",
+     "firma_key": "hyundai motor",
+     "name": "Hyundai Motor Group",
+     "score": 32,
+     "relevance_reason": "005380.KS – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 32,
+     "relevance_reason": "ONDS – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    },
+    {
+     "ticker": "EIGQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 32,
+     "relevance_reason": "EIGQ – globaler Taktgeber (Institute for Supply Management)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "makro_liste",
+   "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+   "sources": [
+    {
+     "source": "makro_liste",
+     "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Regel: erster Werktag des Monats, 10:00 Uhr Washington · nach Regel berechnet, unbestätigt",
+   "extra": {
+    "global": true,
+    "makro_key": "ism",
+    "einheit": "",
+    "stand": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2027-01-01T00:29:38Z",
+   "last_changed": "2027-01-01T00:29:38Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|ism|2028-01-03"
+   ]
+  },
+  {
+   "id": "334846373bd7",
+   "dedupe_key": "makro_liste|ministry economic affairs moea|2028-01-20|taiwan exportaufträge",
+   "key": "makro|tw_exportauftraege|2028-01-20",
+   "serie": "makro|tw_exportauftraege",
+   "fenster_tage": 0,
+   "category": "macro",
+   "subtype": "trade",
+   "title": "Taiwan-Exportaufträge",
+   "description": "",
+   "start": "2028-01-20T08:00:00Z",
+   "end": "",
+   "all_day": false,
+   "time_known": true,
+   "status": "tentative",
+   "jurisdiction": "TW",
+   "body": "Ministry of Economic Affairs (MOEA)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 38,
+     "relevance_reason": "AMD – Fertigung via TSMC (Wafer für HPC, FPGA, SoC), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 38,
+     "relevance_reason": "NVDA – Fertigung via TSMC (Wafer, CoWoS-Packaging), Taiwan",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 38,
+     "relevance_reason": "TSM – Fertigung Hauptstandorte (Hsinchu u. a.), Taiwan",
+     "berechnet": true
+    }
+   ],
+   "importance": 2,
+   "source": "makro_liste",
+   "source_url": "https://www.moea.gov.tw/MNS/dos/",
+   "sources": [
+    {
+     "source": "makro_liste",
+     "url": "https://www.moea.gov.tw/MNS/dos/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Regel laut Praxis: um den 20. des Monats (z. B. 20.10. und 20.11.2026) · nach Regel berechnet, unbestätigt",
+   "extra": {
+    "global": false,
+    "makro_key": "tw_exportauftraege",
+    "einheit": "",
+    "stand": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2027-01-01T00:29:38Z",
+   "last_changed": "2027-01-01T00:29:38Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|tw_exportauftraege|2028-01-20"
+   ]
+  },
+  {
+   "id": "ea74679f04e8",
+   "dedupe_key": "makro_liste|nationaler volkskongress npc|2028-03-05|china jahrestagung nationaler volkskongress eröffnung regierungsbericht mit wachstumsziel",
+   "key": "makro|cn_npc|2028-03-05",
+   "serie": "makro|cn_npc",
+   "fenster_tage": 0,
+   "category": "policy",
+   "subtype": "legislative_session",
+   "title": "China – Jahrestagung Nationaler Volkskongress (Eröffnung, Regierungsbericht mit Wachstumsziel)",
+   "description": "",
+   "start": "2028-03-05",
+   "end": "",
+   "all_day": true,
+   "time_known": false,
+   "status": "tentative",
+   "jurisdiction": "CN",
+   "body": "Nationaler Volkskongress (NPC)",
+   "actors": [],
+   "affected": [
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 35,
+     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AMD",
+     "firma_key": "amd",
+     "name": "AMD",
+     "score": 32,
+     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "berechnet": true
+    }
+   ],
+   "importance": 3,
+   "source": "makro_liste",
+   "source_url": "http://www.npc.gov.cn/englishnpc/",
+   "sources": [
+    {
+     "source": "makro_liste",
+     "url": "http://www.npc.gov.cn/englishnpc/"
+    }
+   ],
+   "outcome": "",
+   "notes": "Regel: Eröffnung seit Jahren am 5. März; offizieller Termin wird im Februar vom Ständigen Ausschuss beschlossen · nach Regel berechnet, unbestätigt",
+   "extra": {
+    "global": false,
+    "makro_key": "cn_npc",
+    "einheit": "",
+    "stand": ""
+   },
+   "vorschlag": false,
+   "retrieved_at": "2027-01-01T00:29:38Z",
+   "last_changed": "2027-01-01T00:29:38Z",
+   "aenderungen": [],
+   "keys": [
+    "makro|cn_npc|2028-03-05"
    ]
   },
   {
@@ -78603,15 +79119,15 @@
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 29,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "anzahl": 27,
+   "abgerufen_am": "2027-01-01T00:29:38+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 26,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "anzahl": 33,
+   "abgerufen_am": "2027-01-01T00:29:38+00:00"
   },
   "house": {
    "ok": true,
@@ -78667,14 +79183,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-31T00:29:42+00:00"
+   "abgerufen_am": "2027-01-01T00:29:38+00:00"
   },
   "makro_liste": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 134,
-   "abgerufen_am": "2026-12-31T00:29:42+00:00"
+   "anzahl": 138,
+   "abgerufen_am": "2027-01-01T00:29:38+00:00"
   },
   "europarl": {
    "ok": false,
@@ -78716,7 +79232,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "abgerufen_am": "2027-01-01T00:29:38+00:00"
   },
   "bea": {
    "ok": true,

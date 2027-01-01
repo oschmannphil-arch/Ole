@@ -31150,7 +31150,7 @@
   "item_id": "8fdf049bcf23702c",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "IPO-Antrag",
+  "ereignis": "Börsengang erfolgt",
   "sektoren": [
    "KI"
   ],
@@ -31165,11 +31165,11 @@
    "staat": 7
   },
   "score": 86,
-  "eintrittswahrscheinlichkeit": 80,
+  "eintrittswahrscheinlichkeit": 100,
   "sicherheit": "hoch",
   "begruendung": "Anthropic zählt zu den führenden KI-Unternehmen weltweit und treibt mit seinen Sprachmodellen die Branche maßgeblich voran. Die Existenz vertraulicher IPO-Entwürfe bei der SEC belegt konkrete Vorbereitungen für einen baldigen Börsengang. Starke strategische Partner und Investoren stützen die Marktposition.",
   "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training, intensiver Wettbewerb durch OpenAI und große Tech-Konzerne sowie mögliche regulatorische Verzögerungen durch die SEC-Untersuchung.",
-  "boersenkuerzel": "",
+  "boersenkuerzel": "ANT",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -31185,7 +31185,11 @@
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVll6Q09uVG80aGJvbnZod0cwZjZwbnBJUlhDTUJFWGk3anUxa1M4VFdvWjdoY01WdGVsaW5XaXUyMWFZcjZGM1M5dzZiV0ZydldOQXFGQmFyWDJETzB0TUl4bHl4UFdIZGp1LWVQYWZlV1JHOFhJT3Q4cG1OSVVBYTJWX3NTY190QlQ4LTFtaEVYUUxZ?oc=5",
   "veroeffentlicht": "2026-12-29T20:48:45+00:00",
   "bewertet_am": "2026-12-29T20:59:18+00:00",
-  "modell": "gemini-4-hydrogen"
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  },
  {
   "item_id": "e2eb362651b1232f",
@@ -34160,5 +34164,49 @@
   "veroeffentlicht": "2026-12-31T22:17:15+00:00",
   "bewertet_am": "2026-12-31T22:34:39+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "270c374c8fb6c79d",
+  "firma": "Controlled Thermal Resources",
+  "firma_key": "controlled thermal resources",
+  "ereignis": "IPO-Antrag",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Rohstoffe/Energieversorgung",
+  "zusammenfassung": "CTR hat ein SPAC-Filing eingereicht, das Einblicke in ihr Salton Sea Lithium-Projekt gewährt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 7
+  },
+  "score": 69,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "Controlled Thermal Resources plant den Börsengang über eine SPAC-Transaktion und liefert wichtige Rohstoffe wie Lithium für Batterien und Energiespeicher.",
+  "risiken": "Risiken bestehen in der Finanzierung und Umsetzung des großen Geothermie- und Lithium-Projekts sowie möglichen regulatorischen Verzögerungen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ALB",
+   "SQM",
+   "LAC"
+  ],
+  "aliase": [
+   "CTR",
+   "Controlled Thermal Resources Holdings"
+  ],
+  "ipo_zeitraum": "2027",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "CTR's SPAC filing shows its Salton Sea lithium site could be taken back - MLQ.ai",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZE5MZTJ6VGJjT1ZmTmwtWDFNT0dDUXRMV3o3bUZVTUN3ZUxjb1FkQVlheUFEeTRvX2hFSGJyUVFuZFNxMDdsNVZIMDJoaXFJZFVKWndXSi1Cb1dPRnRLMjNnZEVVd1FPdlM1dnlFMkFybGYzYXF3OWhGeFB1Q0hxZ0pYTHUzcEFXNXg1ZTJoTXpUaXNnQ2c?oc=5",
+  "veroeffentlicht": "2026-12-31T22:50:07+00:00",
+  "bewertet_am": "2027-01-01T00:30:48+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
