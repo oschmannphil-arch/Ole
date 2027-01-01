@@ -69,7 +69,7 @@
   "PRLG": "2026-12-19T02:29:49+00:00",
   "JBL": "2027-01-01T14:29:33+00:00",
   "SPCX": "2027-01-01T21:29:50+00:00",
-  "RKLB": "2026-12-31T21:29:44+00:00",
+  "RKLB": "2027-01-01T23:29:33+00:00",
   "ASTS": "2026-12-31T23:29:52+00:00",
   "LUNR": "2026-12-31T23:29:52+00:00",
   "PL": "2026-12-31T23:29:52+00:00",
@@ -107,7 +107,7 @@
   "AXMVV": "2026-12-31T23:29:52+00:00",
   "ELRY": "2027-01-01T22:29:42+00:00"
  },
- "aktualisiert": "2027-01-01T22:29:42+00:00",
+ "aktualisiert": "2027-01-01T23:29:33+00:00",
  "events": [
   {
    "id": "42f675418825",
@@ -5737,7 +5737,7 @@
     "umsatz_ist": 267834000.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T21:29:44Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -10991,7 +10991,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11734,7 +11734,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12570,7 +12570,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15826,7 +15826,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -32629,7 +32629,7 @@
    "end": "",
    "all_day": true,
    "time_known": false,
-   "status": "confirmed",
+   "status": "done",
    "jurisdiction": "US",
    "body": "Department of War (DFARS)",
    "actors": [],
@@ -32754,7 +32754,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33398,7 +33398,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -34264,7 +34264,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -35008,7 +35008,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -35297,7 +35297,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -38477,7 +38477,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -38765,7 +38765,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -41510,7 +41510,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -42401,7 +42401,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -42549,7 +42549,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -44763,7 +44763,7 @@
     "umsatz_konsens": 282485980.0
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T21:29:44Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-19T12:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -45165,7 +45165,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -45453,7 +45453,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -47103,7 +47103,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -47227,41 +47227,265 @@
    "id": "cb843c16bce0",
    "dedupe_key": "bls|us bureau labor statistics|2027-03-10|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-03-10",
-   "serie": "makro|cn_cpi",
+   "serie": "makro|cpi",
    "fenster_tage": 0,
    "category": "macro",
    "subtype": "cpi",
-   "title": "China-Verbraucherpreise (CPI)",
+   "title": "US-Verbraucherpreise (CPI)",
    "description": "",
-   "start": "2027-03-10",
+   "start": "2027-03-10T13:30:00Z",
    "end": "",
-   "all_day": true,
-   "time_known": false,
+   "all_day": false,
+   "time_known": true,
    "status": "confirmed",
-   "jurisdiction": "CN",
-   "body": "National Bureau of Statistics of China",
+   "jurisdiction": "US",
+   "body": "US Bureau of Labor Statistics",
    "actors": [],
    "affected": [
-    {
-     "ticker": "INTC",
-     "firma_key": "intel",
-     "name": "Intel",
-     "score": 46,
-     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
-     "score": 43,
-     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "score": 48,
+     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 48,
+     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 48,
+     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 48,
+     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 48,
+     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 48,
+     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 48,
+     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 48,
+     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 48,
+     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 48,
+     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 48,
+     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 48,
+     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 48,
+     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 40,
+     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 40,
+     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "IQMX",
+     "firma_key": "iqm",
+     "name": "IQM",
+     "score": 40,
+     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 40,
+     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 40,
+     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 40,
+     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 40,
+     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 40,
+     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 40,
+     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 40,
+     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 40,
+     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 40,
+     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 40,
+     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "005380.KS",
+     "firma_key": "hyundai motor",
+     "name": "Hyundai Motor Group",
+     "score": 40,
+     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 40,
+     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "EIGQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
-   "importance": 2,
+   "importance": 3,
    "source": "bls",
-   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "sources": [
     {
      "source": "bls",
@@ -47275,8 +47499,8 @@
    "outcome": "",
    "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": false,
-    "makro_key": "cn_cpi",
+    "global": true,
+    "makro_key": "cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -47284,38 +47508,10 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T12:29:32Z",
-   "last_changed": "2027-01-01T12:29:32Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
+   "last_changed": "2027-01-01T23:29:33Z",
    "aenderungen": [
     {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "start",
-     "alt": "2027-03-10T13:30:00Z",
-     "neu": "2027-03-10",
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "all_day",
-     "alt": false,
-     "neu": true,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "time_known",
-     "alt": true,
-     "neu": false,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T23:29:49Z",
-     "feld": "start",
-     "alt": "2027-03-10",
-     "neu": "2027-03-10T13:30:00Z",
-     "quelle": "bls"
-    },
-    {
      "zeit": "2026-12-30T23:29:49Z",
      "feld": "all_day",
      "alt": true,
@@ -47419,6 +47615,41 @@
      "alt": true,
      "neu": false,
      "quelle": "nbs"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "start",
+     "alt": "2027-03-10",
+     "neu": "2027-03-10T13:30:00Z",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "all_day",
+     "alt": true,
+     "neu": false,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "time_known",
+     "alt": false,
+     "neu": true,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "title",
+     "alt": "China-Verbraucherpreise (CPI)",
+     "neu": "US-Verbraucherpreise (CPI)",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "body",
+     "alt": "National Bureau of Statistics of China",
+     "neu": "US Bureau of Labor Statistics",
+     "quelle": "bls"
     }
    ],
    "keys": [
@@ -47723,7 +47954,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -47799,7 +48030,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49822,7 +50053,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -49934,7 +50165,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -50222,7 +50453,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -50510,7 +50741,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -51136,7 +51367,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -51961,7 +52192,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -52109,7 +52340,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -53381,7 +53612,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -53669,7 +53900,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -54355,7 +54586,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -54514,41 +54745,265 @@
    "id": "728016b72753",
    "dedupe_key": "bls|us bureau labor statistics|2027-05-12|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-05-12",
-   "serie": "makro|cn_cpi",
+   "serie": "makro|cpi",
    "fenster_tage": 0,
    "category": "macro",
    "subtype": "cpi",
-   "title": "China-Verbraucherpreise (CPI)",
+   "title": "US-Verbraucherpreise (CPI)",
    "description": "",
-   "start": "2027-05-12",
+   "start": "2027-05-12T12:30:00Z",
    "end": "",
-   "all_day": true,
-   "time_known": false,
+   "all_day": false,
+   "time_known": true,
    "status": "confirmed",
-   "jurisdiction": "CN",
-   "body": "National Bureau of Statistics of China",
+   "jurisdiction": "US",
+   "body": "US Bureau of Labor Statistics",
    "actors": [],
    "affected": [
-    {
-     "ticker": "INTC",
-     "firma_key": "intel",
-     "name": "Intel",
-     "score": 46,
-     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
-     "score": 43,
-     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "score": 48,
+     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 48,
+     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 48,
+     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 48,
+     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 48,
+     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 48,
+     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 48,
+     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 48,
+     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 48,
+     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 48,
+     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 48,
+     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 48,
+     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 48,
+     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 40,
+     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 40,
+     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "IQMX",
+     "firma_key": "iqm",
+     "name": "IQM",
+     "score": 40,
+     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 40,
+     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 40,
+     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 40,
+     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 40,
+     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 40,
+     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 40,
+     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 40,
+     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 40,
+     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 40,
+     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 40,
+     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "005380.KS",
+     "firma_key": "hyundai motor",
+     "name": "Hyundai Motor Group",
+     "score": 40,
+     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 40,
+     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "EIGQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
-   "importance": 2,
+   "importance": 3,
    "source": "bls",
-   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "sources": [
     {
      "source": "bls",
@@ -54562,8 +55017,8 @@
    "outcome": "",
    "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": false,
-    "makro_key": "cn_cpi",
+    "global": true,
+    "makro_key": "cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -54571,38 +55026,10 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T12:29:32Z",
-   "last_changed": "2027-01-01T12:29:32Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
+   "last_changed": "2027-01-01T23:29:33Z",
    "aenderungen": [
     {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "start",
-     "alt": "2027-05-12T12:30:00Z",
-     "neu": "2027-05-12",
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "all_day",
-     "alt": false,
-     "neu": true,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "time_known",
-     "alt": true,
-     "neu": false,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T23:29:49Z",
-     "feld": "start",
-     "alt": "2027-05-12",
-     "neu": "2027-05-12T12:30:00Z",
-     "quelle": "bls"
-    },
-    {
      "zeit": "2026-12-30T23:29:49Z",
      "feld": "all_day",
      "alt": true,
@@ -54706,6 +55133,41 @@
      "alt": true,
      "neu": false,
      "quelle": "nbs"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "start",
+     "alt": "2027-05-12",
+     "neu": "2027-05-12T12:30:00Z",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "all_day",
+     "alt": true,
+     "neu": false,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "time_known",
+     "alt": false,
+     "neu": true,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "title",
+     "alt": "China-Verbraucherpreise (CPI)",
+     "neu": "US-Verbraucherpreise (CPI)",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "body",
+     "alt": "National Bureau of Statistics of China",
+     "neu": "US Bureau of Labor Statistics",
+     "quelle": "bls"
     }
    ],
    "keys": [
@@ -54854,7 +55316,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -55115,7 +55577,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -55801,7 +56263,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -56089,7 +56551,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -56262,7 +56724,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -57019,7 +57481,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -57997,7 +58459,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -58189,7 +58651,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -58237,7 +58699,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -59283,7 +59745,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -59571,7 +60033,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -59663,7 +60125,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-30T16:29:45Z",
    "aenderungen": [
     {
@@ -60642,7 +61104,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -61094,7 +61556,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -61302,7 +61764,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -62514,7 +62976,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -62802,7 +63264,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -63488,7 +63950,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -63756,7 +64218,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -64044,7 +64506,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -64987,7 +65449,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -65275,7 +65737,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -65961,7 +66423,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -66558,7 +67020,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -66890,7 +67352,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -67937,7 +68399,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -68225,7 +68687,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -69180,7 +69642,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -69251,41 +69713,265 @@
    "id": "e18e0773942f",
    "dedupe_key": "bls|us bureau labor statistics|2027-10-14|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-10-14",
-   "serie": "makro|cn_cpi",
+   "serie": "makro|cpi",
    "fenster_tage": 0,
    "category": "macro",
    "subtype": "cpi",
-   "title": "China-Verbraucherpreise (CPI)",
+   "title": "US-Verbraucherpreise (CPI)",
    "description": "",
-   "start": "2027-10-14",
+   "start": "2027-10-14T12:30:00Z",
    "end": "",
-   "all_day": true,
-   "time_known": false,
+   "all_day": false,
+   "time_known": true,
    "status": "confirmed",
-   "jurisdiction": "CN",
-   "body": "National Bureau of Statistics of China",
+   "jurisdiction": "US",
+   "body": "US Bureau of Labor Statistics",
    "actors": [],
    "affected": [
-    {
-     "ticker": "INTC",
-     "firma_key": "intel",
-     "name": "Intel",
-     "score": 46,
-     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
-     "score": 43,
-     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "score": 48,
+     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 48,
+     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 48,
+     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 48,
+     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 48,
+     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 48,
+     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 48,
+     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 48,
+     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 48,
+     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 48,
+     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 48,
+     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 48,
+     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 48,
+     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 40,
+     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 40,
+     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "IQMX",
+     "firma_key": "iqm",
+     "name": "IQM",
+     "score": 40,
+     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 40,
+     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 40,
+     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 40,
+     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 40,
+     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 40,
+     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 40,
+     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 40,
+     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 40,
+     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 40,
+     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 40,
+     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "005380.KS",
+     "firma_key": "hyundai motor",
+     "name": "Hyundai Motor Group",
+     "score": 40,
+     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 40,
+     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "EIGQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
-   "importance": 2,
+   "importance": 3,
    "source": "bls",
-   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "sources": [
     {
      "source": "bls",
@@ -69299,8 +69985,8 @@
    "outcome": "",
    "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": false,
-    "makro_key": "cn_cpi",
+    "global": true,
+    "makro_key": "cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -69308,38 +69994,10 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T12:29:32Z",
-   "last_changed": "2027-01-01T12:29:32Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
+   "last_changed": "2027-01-01T23:29:33Z",
    "aenderungen": [
     {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "start",
-     "alt": "2027-10-14T12:30:00Z",
-     "neu": "2027-10-14",
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "all_day",
-     "alt": false,
-     "neu": true,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "time_known",
-     "alt": true,
-     "neu": false,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T23:29:49Z",
-     "feld": "start",
-     "alt": "2027-10-14",
-     "neu": "2027-10-14T12:30:00Z",
-     "quelle": "bls"
-    },
-    {
      "zeit": "2026-12-30T23:29:49Z",
      "feld": "all_day",
      "alt": true,
@@ -69443,6 +70101,41 @@
      "alt": true,
      "neu": false,
      "quelle": "nbs"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "start",
+     "alt": "2027-10-14",
+     "neu": "2027-10-14T12:30:00Z",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "all_day",
+     "alt": true,
+     "neu": false,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "time_known",
+     "alt": false,
+     "neu": true,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "title",
+     "alt": "China-Verbraucherpreise (CPI)",
+     "neu": "US-Verbraucherpreise (CPI)",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "body",
+     "alt": "National Bureau of Statistics of China",
+     "neu": "US Bureau of Labor Statistics",
+     "quelle": "bls"
     }
    ],
    "keys": [
@@ -69591,7 +70284,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "retail",
+    "makro_key": "ppi",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -69600,7 +70293,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T00:29:38Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -70764,7 +71457,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -71052,7 +71745,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -71782,7 +72475,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -71897,41 +72590,265 @@
    "id": "33371badd02e",
    "dedupe_key": "bls|us bureau labor statistics|2027-11-10|us verbraucherpreise cpi",
    "key": "makro|cpi|2027-11-10",
-   "serie": "makro|cn_cpi",
+   "serie": "makro|cpi",
    "fenster_tage": 0,
    "category": "macro",
    "subtype": "cpi",
-   "title": "China-Verbraucherpreise (CPI)",
+   "title": "US-Verbraucherpreise (CPI)",
    "description": "",
-   "start": "2027-11-10",
+   "start": "2027-11-10T13:30:00Z",
    "end": "",
-   "all_day": true,
-   "time_known": false,
+   "all_day": false,
+   "time_known": true,
    "status": "confirmed",
-   "jurisdiction": "CN",
-   "body": "National Bureau of Statistics of China",
+   "jurisdiction": "US",
+   "body": "US Bureau of Labor Statistics",
    "actors": [],
    "affected": [
-    {
-     "ticker": "INTC",
-     "firma_key": "intel",
-     "name": "Intel",
-     "score": 46,
-     "relevance_reason": "INTC – Absatzmarkt China (24,0 % Umsatz, GJ 2025)",
-     "berechnet": true
-    },
     {
      "ticker": "AMD",
      "firma_key": "amd",
      "name": "AMD",
-     "score": 43,
-     "relevance_reason": "AMD – Absatzmarkt China (22,4 % Umsatz, GJ 2025)",
+     "score": 48,
+     "relevance_reason": "AMD – Absatzmarkt USA (32,8 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "CRWV",
+     "firma_key": "coreweave",
+     "name": "CoreWeave",
+     "score": 48,
+     "relevance_reason": "CRWV – Fertigung Rechenzentren (88 % des Anlagevermögens), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "FRVO",
+     "firma_key": "fervo energy",
+     "name": "Fervo Energy",
+     "score": 48,
+     "relevance_reason": "FRVO – Fertigung Cape Station (Milford, Utah; ~100 MW ab Anfang 2027), Projekte in Nevada, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GFS",
+     "firma_key": "globalfoundries",
+     "name": "GlobalFoundries",
+     "score": 48,
+     "relevance_reason": "GFS – Absatzmarkt USA (50,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "INTC",
+     "firma_key": "intel",
+     "name": "Intel",
+     "score": 48,
+     "relevance_reason": "INTC – Fertigung eigene Fabs und Packaging (New Mexico), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LIS",
+     "firma_key": "lis",
+     "name": "LIS Technologies",
+     "score": 48,
+     "relevance_reason": "LIS – Fertigung Oak Ridge Test Demonstration Facility (Tennessee), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LPTH",
+     "firma_key": "lightpath",
+     "name": "LightPath Technologies",
+     "score": 48,
+     "relevance_reason": "LPTH – Fertigung Orlando (Hauptsitz und Werk), Plano (Texas), New Hampshire, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NVDA",
+     "firma_key": "nvidia",
+     "name": "NVIDIA",
+     "score": 48,
+     "relevance_reason": "NVDA – Absatzmarkt USA (69,3 % Umsatz, GJ 2026) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SMCI",
+     "firma_key": "supermicro",
+     "name": "Supermicro",
+     "score": 48,
+     "relevance_reason": "SMCI – Fertigung Silicon Valley (San Jose), Hauptstandort, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "TSM",
+     "firma_key": "tsmc",
+     "name": "TSMC",
+     "score": 48,
+     "relevance_reason": "TSM – Absatzmarkt USA (75,0 % Umsatz, GJ 2025) · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "USAR",
+     "firma_key": "usa rare earth",
+     "name": "USA Rare Earth",
+     "score": 48,
+     "relevance_reason": "USAR – Fertigung Magnetwerk Stillwater (Oklahoma), Standort Colorado, Lagerstätte Texas, USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "UUUU",
+     "firma_key": "energy fuels",
+     "name": "Energy Fuels",
+     "score": 48,
+     "relevance_reason": "UUUU – Fertigung White Mesa Mill (Utah), Uranminen (u. a. Pinyon Plain, Nichols Ranch), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "XE",
+     "firma_key": "x energy",
+     "name": "X-Energy",
+     "score": 48,
+     "relevance_reason": "XE – Fertigung Brennstoffwerk TX-1 in Oak Ridge (Tennessee), erstes Kraftwerk bei Dow in Seadrift (Texas), USA · globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "LALBABA.NS",
+     "firma_key": "lalbaba engineering",
+     "name": "Lalbaba Engineering",
+     "score": 40,
+     "relevance_reason": "LALBABA.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "MTARTECH.NS",
+     "firma_key": "mtar",
+     "name": "MTAR Technologies",
+     "score": 40,
+     "relevance_reason": "MTARTECH.NS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "IQMX",
+     "firma_key": "iqm",
+     "name": "IQM",
+     "score": 40,
+     "relevance_reason": "IQMX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPCX",
+     "firma_key": "spacex",
+     "name": "SpaceX",
+     "score": 40,
+     "relevance_reason": "SPCX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GVAI",
+     "firma_key": "goodvision",
+     "name": "GoodVision AI",
+     "score": 40,
+     "relevance_reason": "GVAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "AXMVV",
+     "firma_key": "axiom international",
+     "name": "Axiom Solutions International",
+     "score": 40,
+     "relevance_reason": "AXMVV – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "GRRR",
+     "firma_key": "gorilla",
+     "name": "Gorilla Technology",
+     "score": 40,
+     "relevance_reason": "GRRR – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "RR.L",
+     "firma_key": "rolls royce",
+     "name": "Rolls-Royce",
+     "score": 40,
+     "relevance_reason": "RR.L – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "DJT",
+     "firma_key": "trump media",
+     "name": "Trump Media",
+     "score": 40,
+     "relevance_reason": "DJT – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SPAI",
+     "firma_key": "safe pro",
+     "name": "Safe Pro",
+     "score": 40,
+     "relevance_reason": "SPAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "OBAI",
+     "firma_key": "our bond",
+     "name": "Our Bond",
+     "score": 40,
+     "relevance_reason": "OBAI – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "PRZO",
+     "firma_key": "parazero",
+     "name": "ParaZero Technologies",
+     "score": 40,
+     "relevance_reason": "PRZO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "NANO",
+     "firma_key": "forge nano",
+     "name": "Forge Nano",
+     "score": 40,
+     "relevance_reason": "NANO – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "SGRX",
+     "firma_key": "sangrix",
+     "name": "SANGRIX",
+     "score": 40,
+     "relevance_reason": "SGRX – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "005380.KS",
+     "firma_key": "hyundai motor",
+     "name": "Hyundai Motor Group",
+     "score": 40,
+     "relevance_reason": "005380.KS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "ONDS",
+     "firma_key": "dzyne",
+     "name": "Ondas",
+     "score": 40,
+     "relevance_reason": "ONDS – globaler Taktgeber (US Bureau of Labor Statistics)",
+     "berechnet": true
+    },
+    {
+     "ticker": "EIGQ",
+     "firma_key": "eigenq",
+     "name": "EigenQ",
+     "score": 40,
+     "relevance_reason": "EIGQ – globaler Taktgeber (US Bureau of Labor Statistics)",
      "berechnet": true
     }
    ],
-   "importance": 2,
+   "importance": 3,
    "source": "bls",
-   "source_url": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/",
+   "source_url": "https://www.bls.gov/schedule/news_release/cpi.htm",
    "sources": [
     {
      "source": "bls",
@@ -71945,8 +72862,8 @@
    "outcome": "",
    "notes": "Termine laut NBS vorläufig, können sich verschieben",
    "extra": {
-    "global": false,
-    "makro_key": "cn_cpi",
+    "global": true,
+    "makro_key": "cpi",
     "einheit": "% ggü. Vorjahr",
     "vorwert": 3.73251,
     "ist": null,
@@ -71954,38 +72871,10 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T12:29:32Z",
-   "last_changed": "2027-01-01T12:29:32Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
+   "last_changed": "2027-01-01T23:29:33Z",
    "aenderungen": [
     {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "start",
-     "alt": "2027-11-10T13:30:00Z",
-     "neu": "2027-11-10",
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "all_day",
-     "alt": false,
-     "neu": true,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T12:29:43Z",
-     "feld": "time_known",
-     "alt": true,
-     "neu": false,
-     "quelle": "nbs"
-    },
-    {
-     "zeit": "2026-12-30T23:29:49Z",
-     "feld": "start",
-     "alt": "2027-11-10",
-     "neu": "2027-11-10T13:30:00Z",
-     "quelle": "bls"
-    },
-    {
      "zeit": "2026-12-30T23:29:49Z",
      "feld": "all_day",
      "alt": true,
@@ -72089,6 +72978,41 @@
      "alt": true,
      "neu": false,
      "quelle": "nbs"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "start",
+     "alt": "2027-11-10",
+     "neu": "2027-11-10T13:30:00Z",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "all_day",
+     "alt": true,
+     "neu": false,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "time_known",
+     "alt": false,
+     "neu": true,
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "title",
+     "alt": "China-Verbraucherpreise (CPI)",
+     "neu": "US-Verbraucherpreise (CPI)",
+     "quelle": "bls"
+    },
+    {
+     "zeit": "2027-01-01T23:29:33Z",
+     "feld": "body",
+     "alt": "National Bureau of Statistics of China",
+     "neu": "US Bureau of Labor Statistics",
+     "quelle": "bls"
     }
    ],
    "keys": [
@@ -72237,7 +73161,7 @@
     "einheit": ""
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -73509,7 +74433,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -73797,7 +74721,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -74527,7 +75451,7 @@
     "werte_quelle": "FRED PAYEMS"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -75220,7 +76144,7 @@
     "werte_quelle": "FRED CPIAUCSL"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -75516,7 +76440,7 @@
    "notes": "Konflikt: makro_liste meldet status=tentative",
    "extra": {
     "global": false,
-    "makro_key": "retail",
+    "makro_key": "ppi",
     "einheit": "% ggü. Vormonat",
     "stand": "2026-12-21",
     "vorwert": 0.00601,
@@ -75525,7 +76449,7 @@
     "werte_quelle": "FRED RSAFS"
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T00:29:38Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -76300,7 +77224,7 @@
     "werte_quelle": "FRED GDPC1"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -76588,7 +77512,7 @@
     "werte_quelle": "FRED PCEPI"
    },
    "vorschlag": false,
-   "retrieved_at": "2026-12-31T23:29:52Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-21T23:30:39Z",
    "aenderungen": [],
    "keys": [
@@ -76635,7 +77559,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -76683,7 +77607,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -76731,7 +77655,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -76779,7 +77703,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -76827,7 +77751,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -76875,7 +77799,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2027-01-01T00:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -76923,7 +77847,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -76971,7 +77895,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77019,7 +77943,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -77067,7 +77991,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -77115,7 +78039,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77163,7 +78087,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -77211,7 +78135,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -77267,7 +78191,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77314,7 +78238,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77362,7 +78286,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2027-01-01T16:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -77410,7 +78334,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -77458,7 +78382,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -77506,7 +78430,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-29T22:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -77554,7 +78478,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -77602,7 +78526,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -77658,7 +78582,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77706,7 +78630,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-31T16:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -77754,7 +78678,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-01T22:29:42Z",
+   "retrieved_at": "2027-01-01T23:29:33Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -79145,14 +80069,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 28,
-   "abgerufen_am": "2027-01-01T22:29:42+00:00"
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 25,
-   "abgerufen_am": "2027-01-01T22:29:42+00:00"
+   "anzahl": 2,
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   },
   "house": {
    "ok": true,
@@ -79201,7 +80125,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 36,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   },
   "fred": {
    "ok": true,
@@ -79250,21 +80174,21 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 0,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   },
   "manuell": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2027-01-01T22:29:42+00:00"
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   },
   "bea": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
    "anzahl": 24,
-   "abgerufen_am": "2026-12-31T23:29:52+00:00"
+   "abgerufen_am": "2027-01-01T23:29:33+00:00"
   }
  },
  "log": [
@@ -80491,6 +81415,186 @@
    "alt": true,
    "neu": false,
    "quelle": "nbs"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "start",
+   "alt": "2027-03-10",
+   "neu": "2027-03-10T13:30:00Z",
+   "quelle": "bls"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "all_day",
+   "alt": true,
+   "neu": false,
+   "quelle": "bls"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "time_known",
+   "alt": false,
+   "neu": true,
+   "quelle": "bls"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "title",
+   "alt": "China-Verbraucherpreise (CPI)",
+   "neu": "US-Verbraucherpreise (CPI)",
+   "quelle": "bls"
+  },
+  {
+   "id": "cb843c16bce0",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "body",
+   "alt": "National Bureau of Statistics of China",
+   "neu": "US Bureau of Labor Statistics",
+   "quelle": "bls"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "start",
+   "alt": "2027-05-12",
+   "neu": "2027-05-12T12:30:00Z",
+   "quelle": "bls"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "all_day",
+   "alt": true,
+   "neu": false,
+   "quelle": "bls"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "time_known",
+   "alt": false,
+   "neu": true,
+   "quelle": "bls"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "title",
+   "alt": "China-Verbraucherpreise (CPI)",
+   "neu": "US-Verbraucherpreise (CPI)",
+   "quelle": "bls"
+  },
+  {
+   "id": "728016b72753",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "body",
+   "alt": "National Bureau of Statistics of China",
+   "neu": "US Bureau of Labor Statistics",
+   "quelle": "bls"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "start",
+   "alt": "2027-10-14",
+   "neu": "2027-10-14T12:30:00Z",
+   "quelle": "bls"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "all_day",
+   "alt": true,
+   "neu": false,
+   "quelle": "bls"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "time_known",
+   "alt": false,
+   "neu": true,
+   "quelle": "bls"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "title",
+   "alt": "China-Verbraucherpreise (CPI)",
+   "neu": "US-Verbraucherpreise (CPI)",
+   "quelle": "bls"
+  },
+  {
+   "id": "e18e0773942f",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "body",
+   "alt": "National Bureau of Statistics of China",
+   "neu": "US Bureau of Labor Statistics",
+   "quelle": "bls"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "start",
+   "alt": "2027-11-10",
+   "neu": "2027-11-10T13:30:00Z",
+   "quelle": "bls"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "all_day",
+   "alt": true,
+   "neu": false,
+   "quelle": "bls"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "time_known",
+   "alt": false,
+   "neu": true,
+   "quelle": "bls"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "China-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "title",
+   "alt": "China-Verbraucherpreise (CPI)",
+   "neu": "US-Verbraucherpreise (CPI)",
+   "quelle": "bls"
+  },
+  {
+   "id": "33371badd02e",
+   "titel": "US-Verbraucherpreise (CPI)",
+   "zeit": "2027-01-01T23:29:33Z",
+   "feld": "body",
+   "alt": "National Bureau of Statistics of China",
+   "neu": "US Bureau of Labor Statistics",
+   "quelle": "bls"
   }
  ],
  "profile": {
