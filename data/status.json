@@ -1,21 +1,25 @@
 {
- "letzter_lauf": "2027-01-01T07:29:35+00:00",
- "ende": "2027-01-01T07:31:09+00:00",
- "modell": "gemini-4-hydrogen",
- "neue_meldungen": 14,
+ "letzter_lauf": "2027-01-01T08:29:35+00:00",
+ "ende": "2027-01-01T08:31:10+00:00",
+ "modell": "gemini-3.5-flash-lite",
+ "neue_meldungen": 53,
  "uebersprungen": 2,
- "verarbeitet": 0,
- "offen": 14,
- "neue_bewertungen": 0,
+ "verarbeitet": 53,
+ "offen": 0,
+ "neue_bewertungen": 2,
  "anbieter": "gemini",
- "modell_fehler": [],
- "modell_fehler_text": [],
- "ki_anfragen": 0,
+ "modell_fehler": [
+  "gemini-4-hydrogen: überlastet"
+ ],
+ "modell_fehler_text": [
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+ ],
+ "ki_anfragen": 2,
  "ki_kontingent": {
-  "tag": "2026-12-31",
+  "tag": "2027-01-01",
   "anfragen": {
-   "gemini-4-hydrogen": 16,
-   "gemini-3.5-flash-lite": 7
+   "gemini-4-hydrogen": 1,
+   "gemini-3.5-flash-lite": 1
   },
   "limits": {
    "gemini-4-hydrogen": 20
@@ -25,15 +29,14 @@
    "analyse": false,
    "bewertung": false
   },
-  "bewertung_fehler": 0,
-  "analyse_pause": {}
+  "bewertung_fehler": 0
  },
- "hinweis": "14 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
+ "hinweis": "",
  "datei_warnungen": [],
  "frische": {
-  "firmen_mit_analyse_pflicht": 122,
+  "firmen_mit_analyse_pflicht": 123,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 30.9,
+  "aelteste_analyse_stunden": 43.0,
   "analysen_veraltet": [
    "coreweave",
    "fiserv",
@@ -46,6 +49,7 @@
    "orca computing",
    "pure lithium",
    "rebellions",
+   "sharon",
    "shine"
   ],
   "grenze_stunden": 26
@@ -66,13 +70,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 25,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 18,
   "kuerzel": 69
  },
  "termine": {
@@ -122,7 +126,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 282,
+   "anzahl": 293,
    "fehler": ""
   },
   {

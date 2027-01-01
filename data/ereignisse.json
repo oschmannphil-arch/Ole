@@ -4654,8 +4654,62 @@
  },
  "sharon": {
   "cik": 2068385,
-  "abgerufen_am": "2026-12-30T13:29:44+00:00",
+  "abgerufen_am": "2027-01-01T08:29:35+00:00",
   "ereignisse": [
+   {
+    "datum": "2026-12-31",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Mons Daniel Bernard (Chief Technology Officer) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-059150",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226059150/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Mons Daniel Bernard",
+     "rolle": "Chief Technology Officer",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-31",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: Manning James Edward (Chief Executive Officer, Aufsichtsrat) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-059148",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226059148/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "Manning James Edward",
+     "rolle": "Chief Executive Officer, Aufsichtsrat",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
+   {
+    "datum": "2026-12-31",
+    "form": "4",
+    "art": "insider",
+    "titel": "Insider-Meldung: HUGHES-JONES NICHOLAS JEREMY (Senior Vice President) (keine Käufe/Verkäufe am Markt)",
+    "acc": "0001493152-26-059144",
+    "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226059144/xslF345X06/ownership.xml",
+    "dokument": "xslF345X06/ownership.xml",
+    "details": {
+     "insider": "HUGHES-JONES NICHOLAS JEREMY",
+     "rolle": "Senior Vice President",
+     "kauf_stueck": 0,
+     "kauf_usd": 0,
+     "verkauf_stueck": 0,
+     "verkauf_usd": 0
+    },
+    "signal": ""
+   },
    {
     "datum": "2026-12-30",
     "form": "8-K",

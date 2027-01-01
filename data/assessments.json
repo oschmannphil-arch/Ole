@@ -34458,5 +34458,88 @@
   "veroeffentlicht": "2027-01-01",
   "bewertet_am": "2027-01-01T04:30:52+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "41b19915276cc420",
+  "firma": "Bamboocloud",
+  "firma_key": "bamboocloud",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Bamboocloud hat in einer Serie-D-Finanzierungsrunde fast 300 Millionen RMB für KI-Agenten-Governance eingesammelt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Serie-D-Finanzierungsrunde ist erfolgreich abgeschlossen worden. Das Thema KI-Agenten-Governance gewinnt im Zuge des Wachstums von autonomen KI-Systemen stark an Bedeutung.",
+  "risiken": "Starker Wettbewerb im Bereich Cybersicherheit und KI-Governance, starker Fokus auf den asiatischen Markt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "OKTA",
+   "PANW",
+   "CRWD"
+  ],
+  "aliase": [
+   "Bamboo Cloud"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 41.5,
+  "quelle": "google_news",
+  "titel": "Bamboocloud Raises Nearly RMB 300M Series D for AI Agent Governance - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbk1PeGYxdm9kLVVSRExrcU9vd3RDMXJEUFFtWmU5eEN2WXdrVDZLWHZQXzFRR2RrYVQtS2R2SVgxVmVuSHMtellmcXZnQ0pPT1RQRG5kU3EydTRBcHV5NUlNemlobVhZLVhYcmZuTS1PTHNSRi12ejNna3FISWZTQWJLMU03eEdOSnd1X3d2cWFnSzg?oc=5",
+  "veroeffentlicht": "2026-12-30T21:45:03+00:00",
+  "bewertet_am": "2027-01-01T08:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "97c0f6f4a18a1981",
+  "firma": "Sharon AI",
+  "firma_key": "sharon",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das australische KI-Cloud-Unternehmen Sharon AI hat 330 Millionen Dollar für den Bau eines Rechenzentrums in Albury eingesammelt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 4
+  },
+  "score": 70,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Die Finanzierung in Höhe von 330 Millionen US-Dollar ist gesichert, um die Infrastruktur für die steigende Nachfrage nach KI-Rechenleistung auszubauen.",
+  "risiken": "Hoher Kapitalbedarf und starker Wettbewerb durch etablierte Hyperscaler.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "CORZ",
+   "IREN",
+   "CIFR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 330.0,
+  "quelle": "google_news",
+  "titel": "Australian AI Cloud Sharon AI Raises $330M for Albury Data Center - Wowtale",
+  "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YWHF1M0Y5VHJrZk01czV3ejNzbkMxM0Q2Tk5MNjJscnIzUU5QeE9FQ2l3ZUdwQTdlRndRekZoWTVLcTdGbXhoeWpmUmpRenRwUGlF?oc=5",
+  "veroeffentlicht": "2027-01-01T04:33:16+00:00",
+  "bewertet_am": "2027-01-01T08:30:46+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
