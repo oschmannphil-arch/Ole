@@ -34372,5 +34372,91 @@
   "veroeffentlicht": "2026-12-31T12:04:44+00:00",
   "bewertet_am": "2027-01-01T02:31:45+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "81a6cfeb90d1c7cc",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA finalisiert einen Deal über eine potenzielle 10-prozentige Beteiligung an dem KI-Startup Air Space Intelligence.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 74,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Das Engagement der FAA unterstreicht die strategische Bedeutung der KI-Software für die Luftüberwachung und das Flugmanagement. Der direkte Einstieg einer Bundesbehörde verschafft dem Unternehmen enormes Vertrauen und potenziell langfristige staatliche Verträge.",
+  "risiken": "Abhängigkeit von staatlichen Budgets und regulatorischen Entscheidungen der US-Regierung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "BA",
+   "LMT"
+  ],
+  "aliase": [
+   "Air Space Intelligence Inc."
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports - Yahoo News Canada",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE42UTBwcFFzMHJRcTNTUERWblZqTmxnY25MSm4yd0FyeDBwdXZWczc2ZXJvMnhtSk1vS2RRR3otMjVFWUN6Z09IcW52Nnh5SEt6bW41SEdwNmx3anlXMnFVN1VUM0FEY1M4MXdOazFzTmVQZFF4cmp6b2hVWW8?oc=5",
+  "veroeffentlicht": "2026-12-31T19:17:33+00:00",
+  "bewertet_am": "2027-01-01T04:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "68f8456a69a17b1d",
+  "firma": "Palantir",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Aktuelle Markt- und Optionsberichte sowie Analystenbeobachtungen rund um Palantir Technologies im Hinblick auf dessen starkes US-Verteidigungsgeschäft und Marktbewertung.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 88,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Als fest beobachtete Firma ist Palantir etabliert und profitiert massiv von Regierungs- und Pentagonschirmen im KI-Sektor. Die hohe Bewertung wird jedoch regelmäßig am Markt kontrovers diskutiert.",
+  "risiken": "Sehr hohe Bewertung lässt wenig Raum für Enttäuschungen bei den Wachstumszahlen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "SNOW",
+   "MSFT",
+   "GOOGL"
+  ],
+  "aliase": [
+   "Palantir Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "PLTR Jan 2027 260.000 put (PLTR270108P00260000) stock price, news, quote and history - Yahoo Finance UK",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zYmVVWWIzMzhhb1BJdm9NV2ZJTHkwcmM4SFB0SkZZaVBqNUVUQ2R3VXJxbjBDLTFrMjBXbUViXzlrOWZtTWF4WWRXb0tYaURVMHpVVWxsTzdwQVMyQTJrQmNiN0lkUQ?oc=5",
+  "veroeffentlicht": "2027-01-01",
+  "bewertet_am": "2027-01-01T04:30:52+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
