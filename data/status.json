@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2027-01-01T08:29:35+00:00",
- "ende": "2027-01-01T08:31:10+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 53,
- "uebersprungen": 2,
- "verarbeitet": 53,
- "offen": 0,
- "neue_bewertungen": 2,
+ "letzter_lauf": "2027-01-01T09:29:33+00:00",
+ "ende": "2027-01-01T09:30:58+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 12,
+ "uebersprungen": 0,
+ "verarbeitet": 0,
+ "offen": 12,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 2,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
@@ -31,26 +27,59 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "12 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 123,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 43.0,
+  "aelteste_analyse_stunden": 44.0,
   "analysen_veraltet": [
+   "amca",
+   "bwx",
+   "cerebras systems",
+   "ceres",
+   "cohere",
    "coreweave",
+   "deep fission",
+   "disa uranium",
+   "energy fuels",
+   "fireworks",
    "fiserv",
    "giga energy",
+   "globalfoundries",
    "greptile",
+   "hermeus",
+   "hyperlight",
+   "hyundai motor",
+   "ionq",
    "iqm",
    "last energy",
+   "lionsbot",
+   "lockheed martin",
+   "lone star semiconductor",
    "mangoboost",
+   "marcurius",
    "mistral",
+   "mtar",
+   "nano nuclear energy",
+   "natrium",
+   "nord quantique",
    "orca computing",
+   "prologium",
+   "psiquantum",
    "pure lithium",
+   "radiant",
    "rebellions",
+   "rolls royce",
+   "runlayer",
    "sharon",
-   "shine"
+   "shine",
+   "tsmc",
+   "tylsemi",
+   "ubtech robotics",
+   "voltagrid",
+   "x energy",
+   "zainar"
   ],
   "grenze_stunden": 26
  },
@@ -70,13 +99,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 1,
+  "abgerufen": 19,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
-  "abgerufen": 18,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 69
  },
  "termine": {
@@ -126,7 +155,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 293,
+   "anzahl": 281,
    "fehler": ""
   },
   {
@@ -138,7 +167,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 37,
+   "anzahl": 34,
    "fehler": ""
   },
   {
@@ -156,7 +185,7 @@
   {
    "name": "federal_register",
    "ok": true,
-   "anzahl": 8,
+   "anzahl": 9,
    "fehler": ""
   },
   {
@@ -164,6 +193,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
