@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2027-01-01T10:29:38+00:00",
- "ende": "2027-01-01T10:32:13+00:00",
+ "letzter_lauf": "2027-01-01T11:29:35+00:00",
+ "ende": "2027-01-01T11:31:01+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 17,
+ "neue_meldungen": 25,
  "uebersprungen": 3,
- "verarbeitet": 17,
- "offen": 0,
- "neue_bewertungen": 3,
+ "verarbeitet": 0,
+ "offen": 25,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
@@ -27,12 +27,12 @@
   },
   "bewertung_fehler": 0
  },
- "hinweis": "",
+ "hinweis": "25 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 45.0,
+  "aelteste_analyse_stunden": 46.0,
   "analysen_veraltet": [
    "amca",
    "bwx",
@@ -99,13 +99,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 20,
+  "abgerufen": 1,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "",
-  "abgerufen": 25,
+  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: keine Daten von Stooq",
+  "abgerufen": 18,
   "kuerzel": 69
  },
  "termine": {
@@ -155,7 +155,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 283,
+   "anzahl": 279,
    "fehler": ""
   },
   {
@@ -179,8 +179,8 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 2,
-   "fehler": "nuclear startup raises: 403 Client Error: Forbidden for url: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=nu"
+   "anzahl": 1,
+   "fehler": ""
   },
   {
    "name": "federal_register",
@@ -193,12 +193,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 1,
-   "fehler": ""
   }
  ]
 }
