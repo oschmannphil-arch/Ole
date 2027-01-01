@@ -27621,7 +27621,7 @@
   "item_id": "274064c8e8e29304",
   "firma": "Cerebras Systems",
   "firma_key": "cerebras systems",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI",
    "Halbleiter"
@@ -27637,7 +27637,7 @@
    "staat": 4
   },
   "score": 72,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "mittel",
   "begruendung": "Cerebras entwickelt massive KI-Prozessoren (Wafer-Scale Engine) und stand im Fokus von Börsenplänen, sieht sich nun aber rechtlichen Hürden aus der IPO-Phase gegenüber.",
   "risiken": "Rechtsstreitigkeiten und Klagen im Umfeld des Börsengangs können das Vertrauen der Investoren belasten und die finanzielle Flexibilität einschränken.",
@@ -27658,10 +27658,7 @@
   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQak95Y1g5UHhZWlJTMDRtZHBaeWpZMlhjVHplS2pVZ1AxTWVaT08tdVNIOFlKdnRlTVhMYjMtX2toVjM1cWp5RW1MTHZRQXBCTW5lZGVkN1pnSTJLbjkwRmZxaGZxTkJQdmdpVFg2bGZjU1VEYmFyZTQ0TWJUV2xkTGF0RmxpYU1uMWV5dnJtVlRzZUhUYUFHTA?oc=5",
   "veroeffentlicht": "2026-12-27T01:05:00+00:00",
   "bewertet_am": "2026-12-27T02:30:54+00:00",
-  "modell": "gemini-3.5-flash-lite",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste"
+  "modell": "gemini-3.5-flash-lite"
  },
  {
   "item_id": "a16c47b4abf1335c",
@@ -33739,7 +33736,7 @@
  {
   "item_id": "2097124d8d158c97",
   "firma": "ASI",
-  "firma_key": "asi",
+  "firma_key": "airspace intelligence",
   "ereignis": "Staatsbeteiligung/-auftrag",
   "sektoren": [
    "KI"
@@ -34787,5 +34784,218 @@
   "veroeffentlicht": "2026-12-31T19:43:37+00:00",
   "bewertet_am": "2027-01-01T12:34:16+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "2a266c3954608a31",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Halbleiter"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Nvidia steht im Fokus von Investorenberichten und juristischen Prüfungen wegen verlängerter Zahlungsziele von bis zu 364 Tagen für große KI-Kunden.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Fest beobachtete Firma. Nvidia dominiert den Markt für KI-Chips und Rechenzentren, steht jedoch wegen aggressiver Zahlungsvereinbarungen unter regulatorischer Beobachtung.",
+  "risiken": "Potenzielle Forderungsausfälle bei Großkunden und strengere regulatorische Auflagen bei der Kreditvergabe bzw. Zahlungsaufschüben.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "INTC",
+   "TSM"
+  ],
+  "aliase": [
+   "NVIDIA Corporation"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "pressemitteilungen",
+  "titel": "NVDA 8-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+  "url": "https://www.prnewswire.com/news-releases/nvda-8-day-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976726.html",
+  "veroeffentlicht": "2027-01-01T14:00:00+00:00",
+  "bewertet_am": "2027-01-01T14:31:00+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "56460d8af79f5ce8",
+  "firma": "LIS Technologies",
+  "firma_key": "lis",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Energie",
+   "Halbleiter"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "LIS Technologies hat im Zuge einer IPO-Mehrzuteilung weitere 2,8 Millionen US-Dollar eingeworben.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 8,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Das Unternehmen ist bereits an der Börse und nutzt Over-Allotment-Optionen, um zusätzliches Kapital für seine Laser-Isotopentrenntechnologie zu sichern.",
+  "risiken": "Hoher Kapitalbedarf und starker Wettbewerb in der Nuklear- und Brennstoffindustrie.",
+  "boersenkuerzel": "LIST",
+  "vergleichsfirmen": [
+   "LEU",
+   "CCJ",
+   "OKLO"
+  ],
+  "aliase": [
+   "LIST",
+   "LIS Tech"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2.8,
+  "quelle": "google_news",
+  "titel": "LIS Technologies Raises $2.8M More in IPO Over-Allotment - StockTitan",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbzRZcVd4ZUJtcFd5Mlh3M2hFSjV5NS04WkJWRUFxQjNhU19Nd3VqWmtZYkgzLTBjVDhwVVRzeDNqLU1XR3dLNGJueUtua0xhQzdwX1RGbXB2SXVHbEd4ZTU2dlVVREp5UlZwc0ZrTEdkRXRoS3UtTWpwQTM0aWJpUjdTejhpNUhxbHRxVGt1Zzh0aTJvMVFWendGdEdKSXVZdjk3SVFmcGNxMkV4Nlp4akl0VQ?oc=5",
+  "veroeffentlicht": "2026-12-31T13:30:00+00:00",
+  "bewertet_am": "2027-01-01T14:31:00+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "ea0eb6f651152ebd",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat sich Optionsscheine gesichert, um bis zu 10 Prozent der Anteile am Flugverkehrs-KI-Unternehmen Air Space Intelligence zu erwerben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 9
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "hoch",
+  "begruendung": "Die staatliche Beteiligung durch die FAA unterstreicht die strategische Bedeutung der KI-Software für das nationale Flugverkehrsmanagementsystem.",
+  "risiken": "Starke Abhängigkeit von staatlichen US-Behörden und langwierige Beschaffungsprozesse.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "BA",
+   "LMT"
+  ],
+  "aliase": [
+   "ASI"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA gets a warrant to buy up to 10% of air-traffic AI company Air Space Intelligence - OpenTools",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVpIU2s3VENCbTZqMm9WMjd4eTAxUHRUeklOb2kxeUR4aGpDRU1PQ2N1dklzU190R3BEb2Q1eHNqOTVCdVByb2RWeW82SXlqOWV6RDM5R0JPNFpJRC1KT1ROMGlzY21kWHpjTUVrNFYydW9MY1N3dWlqdUllM1FqOHc4MmxZcEtCdGJKR0pkNA?oc=5",
+  "veroeffentlicht": "2026-12-31T08:00:00+00:00",
+  "bewertet_am": "2027-01-01T14:31:00+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7e899e5e5d377059",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Pentagon hat kurz vor der Ernennung von Elon Musk in eine Rüstungsstudie einen vertraglichen Pfad im Wert von 2,84 Milliarden US-Dollar ohne Ausschreibung für SpaceX eröffnet.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 96,
+  "eintrittswahrscheinlichkeit": 90,
+  "sicherheit": "mittel",
+  "begruendung": "Der enorme, freihändige Regierungsauftrag festigt die Monopolstellung von SpaceX bei strategischen Start- und Kommunikationsdiensten.",
+  "risiken": "Politische Kontroversen um Interessenkonflikte und Regulierungsdruck.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "BA"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2840.0,
+  "quelle": "google_news",
+  "titel": "Pentagon Quietly Opened $2.84B No-Bid Path for SpaceX Days Before Naming Musk To War Study - International Business Times UK",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYTloRVNhZV9zZHJNNHBSV0RWUWtnXzVKUjd5bkYwVENtSDdoSV95SmVheG9iTjVJVDc0QWtVOHoyRU5sRVdLOFdMUXVWUFNmcERDTzctbFVmTE9IaU1jTkgtWkJEblRnaUpRb1dJYjdXUmJodmFIZ0RLNElIMC1qcDlJUVhfaTF1NkxwaEhQN0ZXUQ?oc=5",
+  "veroeffentlicht": "2027-01-01T13:17:36+00:00",
+  "bewertet_am": "2027-01-01T14:31:00+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "61c20291efe96c61",
+  "firma": "Oklo",
+  "firma_key": "oklo",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Oklo hat sich Schmiedekapazitäten in North Carolina gesichert, um die Produktion für zukünftige Aurora-Kernreaktoren voranzutreiben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 8,
+   "finanzen": 7,
+   "staat": 8
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 85,
+  "sicherheit": "hoch",
+  "begruendung": "Die vertragliche Sicherung industrieller Lieferketten für nukleare Komponenten ist ein kritischer Meilenstein für die kommerzielle Bereitstellung von Mikroreaktoren.",
+  "risiken": "Regulatorische Hürden bei der nuklearen Zulassung und Verzögerungen in der Lieferkette.",
+  "boersenkuerzel": "OKLO",
+  "vergleichsfirmen": [
+   "SMR",
+   "LEU",
+   "CEG"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Oklo secures North Carolina forging capacity for future Aurora nuclear reactors - Energies Media",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40VElGTXhneUg0U3ViR0pqbFVHWkZrVG9QMkktQ0hGb213OXVWa3NVNmk1RWxZemdqWlFWd0Z0OUZHT2pRTVk0NGdLUmR0QklwaWE2bGRoNUhCTXhJLWc4TkRrWWs5U2UtR0M5WmtGa2JDaGVyakR5LXBB?oc=5",
+  "veroeffentlicht": "2027-01-01T13:22:04+00:00",
+  "bewertet_am": "2027-01-01T14:31:00+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]

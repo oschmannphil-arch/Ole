@@ -1,34 +1,32 @@
 {
- "letzter_lauf": "2027-01-01T12:29:32+00:00",
- "ende": "2027-01-01T12:41:41+00:00",
+ "letzter_lauf": "2027-01-01T14:29:33+00:00",
+ "ende": "2027-01-01T14:35:05+00:00",
  "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 38,
- "uebersprungen": 1,
- "verarbeitet": 38,
+ "neue_meldungen": 23,
+ "uebersprungen": 6,
+ "verarbeitet": 23,
  "offen": 0,
- "neue_bewertungen": 3,
+ "neue_bewertungen": 5,
  "anbieter": "gemini",
  "modell_fehler": [
-  "gemini-3.5-flash-lite: überlastet",
   "gemini-4-hydrogen: überlastet"
  ],
  "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-  "gemini-3.5-flash-lite: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
  ],
  "ki_anfragen": 5,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
-   "gemini-4-hydrogen": 4,
-   "gemini-3.5-flash-lite": 4
+   "gemini-4-hydrogen": 5,
+   "gemini-3.5-flash-lite": 8
   },
   "limits": {
    "gemini-4-hydrogen": 20
   },
   "gesperrt": {},
   "nachholen": {
-   "analyse": true,
+   "analyse": false,
    "bewertung": false
   },
   "bewertung_fehler": 0,
@@ -39,31 +37,8 @@
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 29.2,
-  "analysen_veraltet": [
-   "bwx",
-   "cerebras systems",
-   "ceres",
-   "cohere",
-   "deep fission",
-   "disa uranium",
-   "energy fuels",
-   "fireworks",
-   "hyperlight",
-   "lionsbot",
-   "lone star semiconductor",
-   "marcurius",
-   "mtar",
-   "nano nuclear energy",
-   "natrium",
-   "nord quantique",
-   "prologium",
-   "runlayer",
-   "tylsemi",
-   "ubtech robotics",
-   "voltagrid",
-   "zainar"
-  ],
+  "aelteste_analyse_stunden": 20.0,
+  "analysen_veraltet": [],
   "grenze_stunden": 26
  },
  "quellen_ausfall": [],
@@ -82,13 +57,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 69
  },
  "termine": {
@@ -99,8 +74,8 @@
  "kalender": {
   "ok": false,
   "fehler": "europarl: HTTP 503",
-  "eintraege": 711,
-  "neu": 6
+  "eintraege": 712,
+  "neu": 3
  },
  "trefferquote": {
   "ok": true,
@@ -114,8 +89,8 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 24,
- "analyse_hinweis": "Gemini nicht verfügbar (Kontingent leer oder überlastet) – Analysen folgen nächste Stunde",
+ "analysen": 29,
+ "analyse_hinweis": "",
  "quellen": [
   {
    "name": "edgar",
@@ -150,7 +125,7 @@
   {
    "name": "pressemitteilungen",
    "ok": true,
-   "anzahl": 34,
+   "anzahl": 36,
    "fehler": ""
   },
   {
@@ -162,7 +137,7 @@
   {
    "name": "bluesky",
    "ok": true,
-   "anzahl": 1,
+   "anzahl": 0,
    "fehler": ""
   },
   {
