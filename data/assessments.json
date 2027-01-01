@@ -35082,5 +35082,131 @@
   "ereignis_modell": "IPO-Antrag",
   "wahrscheinlichkeit_modell": 80,
   "status_quelle": "manuell"
+ },
+ {
+  "item_id": "f3f3b874c20de0e5",
+  "firma": "Pudu Robotics",
+  "firma_key": "pudu robotics",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Robotik",
+   "KI"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Der Robotik-Hersteller Pudu Robotics hat rund 150 Mio. US-Dollar bei einer Bewertung von über 2 Mrd. US-Dollar eingesammelt, um seine Fertigungskapazitäten auszubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 3
+  },
+  "score": 64,
+  "eintrittswahrscheinlichkeit": 45,
+  "sicherheit": "mittel",
+  "begruendung": "Pudu Robotics gehört zu den etablierteren Anbietern kommerzieller Service- und Lieferroboter und erzielt mit über 2 Mrd. US-Dollar Bewertung eine relevante Größe. Der Ausbau der Fertigung deutet auf steigende Nachfrage hin.",
+  "risiken": "Hoher Wettbewerbsdruck im Robotik-Sektor und Margendruck bei der Skalierung der Hardware-Produktion.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "ISRG",
+   "SYM",
+   "SERV"
+  ],
+  "aliase": [
+   "Pudu"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": 2.0,
+  "finanzierung_mio_usd": 150.0,
+  "quelle": "google_news",
+  "titel": "Pudu Robotics Raises About $150M at $2B+ Valuation to Expand Manufacturing - Unite.AI",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVmN0OEwyUmlfX2IxTFZsQmZybU11NEsxRm9vamEyenNnNDNHYUV5dW5QYU10VFpEUDF0Qk51b3NLa1o0d2lYMTRiRDdRNVJ6RnZaUTVtQTdPdE1LVF9ua3Z6dlh1Nlc5ZnZQdmRyZlE3cm4yUnlqb1hueUdod01jb3J3VkNWQWVPbE50eFJIX1pWbWlhVUJNYmVmMzZzckU?oc=5",
+  "veroeffentlicht": "2026-12-31T09:50:05+00:00",
+  "bewertet_am": "2027-01-01T18:31:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "6119d1ac83a476ab",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Berichten zufolge steht die US-Luftfahrtbehörde FAA vor einer Vereinbarung, eine Beteiligung von bis zu 10 % an dem KI-Luftfahrtunternehmen Air Space Intelligence zu übernehmen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 50,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine direkte Beteiligung der US-Luftfahrtbehörde FAA wäre ein starkes Signal für die strategische Bedeutung der Software zur Luftraumoptimierung. Details zu den finanziellen Konditionen liegen noch nicht vor.",
+  "risiken": "Die Vereinbarung basiert bislang auf einem Medienbericht und ist noch nicht offiziell abgeschlossen; regulatorische Hürden können den Deal verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AVAV",
+   "KTOS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Report: FAA Expected to Strike Deal to Have Up to 10% Stake in Air Space Intelligence - Breitbart",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR2UzV2RaV0phbmNlclhMXzdQLXdqcEhjWUduOXJLbFVoQ1FlSUNMZ3Nod0x2VmwtTnphUEtvZTVoc2ktdzgwZldDcnNaanBaVFA4ZWN2bFBGYXEtQ1B3clFjeG1hcUZILS1BWVExT3hGekQySm1NSmJDQXdHQ3kxc1h1X05IS3VCYTZNUWRvSW9yZWU1bkk2bk9vUG9fZFp1YmkyQW94TDAyajRadDVucmhqOWQ2aDFGblZLNUZEdVRwanM?oc=5",
+  "veroeffentlicht": "2027-01-01T17:16:13+00:00",
+  "bewertet_am": "2027-01-01T18:31:16+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "7835ce3077c70f78",
+  "firma": "Pentagon Autonomous Warfare Command",
+  "firma_key": "pentagon autonomous warfare command",
+  "ereignis": "Politik-Signal",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Sonstiges",
+  "zusammenfassung": "Das US-Verteidigungsministerium plant eine KI-gestützte Neuausrichtung der Verteidigungsstrategie durch ein neues Autonomous Warfare Command, was Drohnen- und Autonomie-Aktien Auftrieb gibt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 7,
+   "staat": 10
+  },
+  "score": 77,
+  "eintrittswahrscheinlichkeit": 70,
+  "sicherheit": "mittel",
+  "begruendung": "Die Einrichtung eines eigenen Kommandos für autonome Kriegsführung signalisiert langfristig steigende Budgets für militärische KI, Drohnen und Robotik-Systeme.",
+  "risiken": "Haushaltsverhandlungen im US-Kongress und lange Beschaffungszyklen können die tatsächliche Mittelvergabe verzögern.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "AVAV",
+   "KTOS",
+   "ONDS",
+   "RCAT"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "ONDS, AVAV, KTOS, RCAT, UMAC Stocks Rise Overnight: Pentagon Maps Out AI-Driven Defense Shift With Autonomous Warfare Command - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOajhhMkdFeHFBVFA0Vk1tRmdUVVRJY3k1ZWFycTdNNDNwOFYtOFEySElmamJMdjFMa1pFeXBEN0lYdWFaZ3RsS05qeEExVG95YWlFVzBYYURFZGJsRG9TNENfLUZZd2h3bmhueXMyaFJFRFd1MWs2ZmNmdS1adndnaGdvbFJUUkZ3VWt0UzlDaDh1ZjdKeXFwSEhWTElxX1VDUlNFWnlmYTlfUGY3aG05c1ExTWNWZE9ZcXZacTAzMXNGcGxIMzhuMDNGM1czS2VkNDBhOG0taGdHdkR3cGhMNHVRTW9iaHVlNHRJRWh4bFFTVllhQXhCZm9iUG8tSDkzVzlmLTMyZXAyT1FzcHdaQ0hn?oc=5",
+  "veroeffentlicht": "2027-01-01T03:38:44+00:00",
+  "bewertet_am": "2027-01-01T18:31:16+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
