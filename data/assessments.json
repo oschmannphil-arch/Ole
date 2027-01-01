@@ -34541,5 +34541,132 @@
   "veroeffentlicht": "2027-01-01T04:33:16+00:00",
   "bewertet_am": "2027-01-01T08:30:46+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "3dee75cf594ef1c5",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat eine Vereinbarung über eine mögliche Beteiligung an dem KI-Unternehmen Air Space Intelligence getroffen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 6,
+   "team": 5,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 62,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine potenzielle staatliche Beteiligung durch die FAA unterstreicht die strategische Relevanz der KI-Software für den Luftverkehr. Da nur die Schlagzeile vorliegt, bleiben genaue Vertragsdetails und finanzielle Konditionen unklar.",
+  "risiken": "Die tatsächliche Ausübung der Beteiligung ist noch ungewiss. Zudem besteht eine hohe Abhängigkeit von regulatorischen Prozessen und staatlichen Budgets.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "AI",
+   "JOBY"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA strikes deal for potential stake in AI firm Air Space Intelligence - NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTY2bUV5Y0xXNHc4RVdROWp4eVYtbTR4c3F0bC1SRFpTRFNiR1VFeGZrZFFZcGpvX2hzaGFCUnlzVV9NeWVKcFNlNUdxT19HYkNjSW52eUV0Q3h6V29INGZOZ3FBS01fSHhLb1lNSWNrdGM2NDcyaHpDQWdSaGJzVnBMOUtRNzNuZUZ4anYzVWk0eDhWVm9ubkJ0bG1JS1pxaHo0ZEVwNlNQa3hxeHpBTVhPemIyUQ?oc=5",
+  "veroeffentlicht": "2026-12-31T19:17:33+00:00",
+  "bewertet_am": "2027-01-01T10:31:39+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "9b33236f80a8bbdf",
+  "firma": "Starcloud",
+  "firma_key": "starcloud",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das von Nvidia unterstützte Startup Starcloud hat von der US-Behörde FCC die Genehmigung erhalten, 88.000 Satelliten für weltraumgestützte Rechenzentren zu starten.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 5,
+   "staat": 6
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "niedrig",
+  "begruendung": "Die FCC-Genehmigung ist ein wichtiger regulatorischer Meilenstein für den Aufbau orbitaler Rechenzentren. Die Unterstützung durch Nvidia verleiht dem jungen Infrastruktur-Unternehmen zusätzliche Glaubwürdigkeit.",
+  "risiken": "Der Aufbau und Betrieb einer so großen Satellitenkonstellation ist extrem kapitalintensiv und technisch anspruchsvoll. Weitere Details zur Finanzierung fehlen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FCC Approves Nvidia-Backed Starcloud to Deploy 88,000 Satellites for Space Data Centers - VOCO News",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1HRDNZTUlpeVA1QnJiX0xoYVdPU2o4alk0c0JLdkMxYVJybld0dlVLQWtYSDhweXROYWlWWXdWN25UYU9DR3RGb1BQQ3h6bmFaUlQwQmJoWW5Rbzk5bFoycEdvZE5qQkF5TG1PQUwyZzNwUjQyZWlXUVdPQQ?oc=5",
+  "veroeffentlicht": "2027-01-01T04:06:48+00:00",
+  "bewertet_am": "2027-01-01T10:31:39+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "e00771358630be0a",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Quantencomputing"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Alphabet wird in aktuellen Marktberichten im Kontext seiner Dow-Aufnahme und der Leistungsfähigkeit seines KI-Modells Gemini im Wettbewerb diskutiert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 6
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet ist ein führender Technologiekonzern mit starker Marktstellung bei KI, Cloud-Rechenzentren und Quantencomputing. Die solide Finanzbasis und eigene KI-Hardware stärken den Burggraben.",
+  "risiken": "Hoher Wettbewerbsdruck im KI-Sektor sowie laufende kartellrechtliche und regulatorische Verfahren.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "META",
+   "AMZN"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Alphabet Took Verizon's Place in the Dow in June. Here's Which Stock I Like Better for 2027. - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNUxCdGhqSFp4LWhBRnJQdWNSM0ZyclVCTElpSWwxLWQydWdvdTk3OGtQVjFsMklLVkdZOU1YQ3dVSzllR3p2OVA0RjVfbGhwekpOQjVLNWx4a28wTllQUmUxV3NkMUhvQ3FncmVqOGw1R2dLSVZCUWl0MmU2NmVfR29Rc01ralhHM1BkZjJwZldsN3d6dVlyUFNYZkxDOURNajVKNHNjOTgzZnJ0YnFVRkwtU1MtVEJZRURTV3hIdVpRVlNBMXhaRkQzVHI2dw?oc=5",
+  "veroeffentlicht": "2027-01-01",
+  "bewertet_am": "2027-01-01T10:31:39+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
