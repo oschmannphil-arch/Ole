@@ -31140,7 +31140,7 @@
   "item_id": "8fdf049bcf23702c",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI"
   ],
@@ -31155,11 +31155,11 @@
    "staat": 7
   },
   "score": 86,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "hoch",
   "begruendung": "Anthropic zählt zu den führenden KI-Unternehmen weltweit und treibt mit seinen Sprachmodellen die Branche maßgeblich voran. Die Existenz vertraulicher IPO-Entwürfe bei der SEC belegt konkrete Vorbereitungen für einen baldigen Börsengang. Starke strategische Partner und Investoren stützen die Marktposition.",
   "risiken": "Hoher Kapitalbedarf für Rechenleistung und Training, intensiver Wettbewerb durch OpenAI und große Tech-Konzerne sowie mögliche regulatorische Verzögerungen durch die SEC-Untersuchung.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -31175,11 +31175,7 @@
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVll6Q09uVG80aGJvbnZod0cwZjZwbnBJUlhDTUJFWGk3anUxa1M4VFdvWjdoY01WdGVsaW5XaXUyMWFZcjZGM1M5dzZiV0ZydldOQXFGQmFyWDJETzB0TUl4bHl4UFdIZGp1LWVQYWZlV1JHOFhJT3Q4cG1OSVVBYTJWX3NTY190QlQ4LTFtaEVYUUxZ?oc=5",
   "veroeffentlicht": "2026-12-29T20:48:45+00:00",
   "bewertet_am": "2026-12-29T20:59:18+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "e2eb362651b1232f",
@@ -35374,6 +35370,176 @@
   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5",
   "veroeffentlicht": "2027-01-01T21:31:56+00:00",
   "bewertet_am": "2027-01-01T22:31:08+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "98e0d178a08aa1e9",
+  "firma": "Blue Origin",
+  "firma_key": "blue origin",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Raumfahrt",
+   "Energie"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Blue Origin hat eine massive Finanzierungsrunde in Höhe von 10 Milliarden US-Dollar abgeschlossen und damit den Grossteil des Quartalswachstums im US-Venture-Capital-Markt angetrieben.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 8,
+   "staat": 9
+  },
+  "score": 85,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Die Finanzierungsrunde über 10 Milliarden US-Dollar ist durch Berichte gut dokumentiert und treibt den US-Risikokapitalmarkt im vierten Quartal massiv an. Blue Origin verfügt über eine starke Marktposition und enge Verbindungen zu staatlichen Stellen wie der NASA.",
+  "risiken": "Hohe Kapitalintensität, starker Wettbewerb im kommerziellen Raumfahrtsektor durch SpaceX und andere Anbieter.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "SPCE"
+  ],
+  "aliase": [
+   "Blue Origin LLC"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 10000.0,
+  "quelle": "google_news",
+  "titel": "Blue Origin's $10B round drove more than half of Q4 U.S. venture growth - news.lavx.hu",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVG1IQ1hMeUoya3k1ekJvX2xDS2VLakIyRzJ0UjNxdW5xVVU3TUJqQzRtQUJUQkJHQUMzY3VwdldzdGtWNnVxcFI3bmFBMHdpOFZpTnhHZDh1WW5rYUV5REdOeXM4Vk51T2hHMXFJNUhNY093aWdXckNoRjlGYkVOSUI3TEN3cWU5ZWJ4YzRQR1NKRnV3VktSMmstUF9rNTQ?oc=5",
+  "veroeffentlicht": "2027-01-01T23:15:52+00:00",
+  "bewertet_am": "2027-01-02T00:30:38+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "7282a01563c20ecf",
+  "firma": "Starcloud",
+  "firma_key": "starcloud",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Rechenzentren",
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Kommunikationsbehörde FCC hat die Genehmigung für bis zu 88.000 Starcloud-Satelliten erteilt, um KI-Rechenzentren im All zu betreiben.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 7,
+   "finanzen": 6,
+   "staat": 10
+  },
+  "score": 82,
+  "eintrittswahrscheinlichkeit": 80,
+  "sicherheit": "mittel",
+  "begruendung": "Die Genehmigung durch die FCC ist ein starkes regulatorisches Signal und eröffnet den Weg für den Aufbau einer völlig neuen Infrastrukturkategorie im Orbit.",
+  "risiken": "Technrische Machbarkeit von orbitalen KI-Rechenzentren im Grossmassstab und enorme Startkosten.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS"
+  ],
+  "aliase": [
+   "Starcloud Satellites"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "AI data centers in space: FCC OKs up to 88,000 Starcloud satellites - The Tech Buzz",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjNCMXlydXVIeTIxb1hlREhvMGRsM3h4R1VyVWtLNkVDSWNiMDR3U0I5QWxmVklFaUg1VWFRRGR1WFdKaFM1cTNQOFA5Y0JmRVVSLW4zc1gtak9IVGZ0ZjAtSjhuT2JYQWtacW14ekxXbjRWRVR1YVZLenVYcWJjMy1SNUVIUmxmVW1kRG5VY0NydXdYbjBTTG1FOXhvS3lJ?oc=5",
+  "veroeffentlicht": "2027-01-01T17:35:40+00:00",
+  "bewertet_am": "2027-01-02T00:30:38+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "6c0bbac1bca8d27a",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX hat kurz vor der Ernennung von Elon Musk in ein Pentagon-Gremium einen regierungsweiten Non-Bid-Verteidigungsauftrag im Wert von bis zu 2,84 Milliarden US-Dollar erhalten.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 10,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 98,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Auftrag ist offiziell und unterstreicht die unangefochtene Monopol- und Schlüsselstellung von SpaceX für amerikanische Militär- und Raumfahrtinfrastruktur.",
+  "risiken": "Politische Diskussionen und Interessenskonflikte um die Doppelrolle von Elon Musk in Regierungsgremien.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "BA",
+   "LMT"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2840.0,
+  "quelle": "google_news",
+  "titel": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel - Fortune",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5",
+  "veroeffentlicht": "2027-01-01T23:07:00+00:00",
+  "bewertet_am": "2027-01-02T00:30:38+00:00",
+  "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "860236c7bd6ded2f",
+  "firma": "Palantir Technologies",
+  "firma_key": "palantir",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Fest beobachtete Firma: Palantirs Maven Military AI-Umsatz wird für 2027 voraussichtlich auf 2 Milliarden US-Dollar verdoppelt, da das Pentagon die Plattform standardisiert.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Palantir ist etablierter Marktführer im Bereich militärischer KI-Software und profitiert massiv von der Standardisierung durch das US-Verteidigungsministerium.",
+  "risiken": "Sehr hohe Bewertung und Abhängigkeit von staatlichen Grossaufträgen.",
+  "boersenkuerzel": "PLTR",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "AI"
+  ],
+  "aliase": [
+   "Palantir"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Palantir's Maven Military AI Revenue Seen Doubling to $2 Billion in 2027 as Pentagon Standardizes Platform - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMjRGWGJOM0pEeDE2REtSR1ZlS3R0Zl9RNGdhSnJ0bVpuSDgzZUhKQ19tMU1qdk1aa3JidWxRcVg0U0E1TmRfX1pMVGhwUXRBa21EeEI3WGlIaWlVa25sOW91NE5XVW5XN0ZHT0pWc2JGbHBRUEE?oc=5",
+  "veroeffentlicht": "2026-12-31T01:35:00+00:00",
+  "bewertet_am": "2027-01-02T00:30:38+00:00",
   "modell": "gemini-3.5-flash-lite"
  }
 ]
