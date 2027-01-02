@@ -35999,5 +35999,134 @@
   "veroeffentlicht": "2027-01-01T02:48:41+00:00",
   "bewertet_am": "2027-01-02T10:31:00+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1a4e04f74fcf97e0",
+  "firma": "OpenGraph Labs",
+  "firma_key": "opengraph",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "KI",
+   "Robotik"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "NAVER D2SF investiert in das Startup OpenGraph Labs zum Aufbau einer taktilen Dateninfrastruktur für Physical AI.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 6,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 2
+  },
+  "score": 54,
+  "eintrittswahrscheinlichkeit": 15,
+  "sicherheit": "niedrig",
+  "begruendung": "OpenGraph Labs adressiert mit taktiler Dateninfrastruktur für Physical AI einen wachsenden Nischenmarkt an der Schnittstelle von KI und Robotik. Die Unterstützung durch NAVER D2SF ist ein positives Signal, allerdings liegen kaum Details zur finanziellen Lage oder technologischen Tiefe vor.",
+  "risiken": "Frühe Unternehmensphase mit hohem Entwicklungsrisiko und starkem Wettbewerb im Bereich Robotik-Daten. Ein Börsengang ist kurz- bis mittelfristig unwahrscheinlich.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "NVDA",
+   "SYM",
+   "SERV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "NAVER D2SF Invests In OpenGraph Labs To Build Physical AI Tactile Data Infrastructure - Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSHdYODFHWGd3d2ktWUItTGl5U0t3NEN2SEIxaDc1aW1aRmtvcmdqTjltNWl1dW5NemNiVTBKVjRjMUFVUC1CdU82RmNnYTRDbXNYb0N4Z2hKcEpTTmhGakViN2V1OTh1UEtEMWc4UWhIbkgweGxYdk5rdlItUzIzZDNBVVZkVU9nTTV1YnlyRGF3dllXcVZJMU4wR2RIMUJXbXFvQ1JMV1Q?oc=5",
+  "veroeffentlicht": "2027-01-02T12:18:33+00:00",
+  "bewertet_am": "2027-01-02T12:34:57+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "8be29f48ab02f6a9",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Medienberichten zufolge erwägt Anthropic im Vorfeld eines möglichen Börsengangs die Einführung von Aktien mit erhöhtem Stimmrecht für seine Mitgründer.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Anthropic zählt zu den führenden Entwicklern von Basismodellen für generative KI und bereitet laut Medienberichten Strukturen für einen Börsengang vor. Die Überlegungen zu Super-Voting-Shares deuten auf konkrete Governance-Vorbereitungen hin, auch wenn noch kein offizieller Antrag vorliegt.",
+  "risiken": "Sehr hoher Kapitalbedarf für Rechenleistung und Training sowie intensiver Wettbewerb durch OpenAI und große Tech-Konzerne. Regulatorische Eingriffe im KI-Sektor könnten das Wachstum bremsen.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Anthropic Reportedly Considers Super-Voting Shares for Co-Founders Ahead of IPO - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLWEyQzJ1Qko5NVEzYUNWeFoyOEEya0pZNTB1ZXFkaXVXUXdlczd3a0p6eFQ4VmZhVzFhVllFUmNwdkd1eGJvZE9QWkZKY09SNWFQVk5pekpwRVFCS3NMa2pPNnplX1d3dDF2bS1oMnI4OVpiYkw1Nm9UME5Kc3I3YVFnSC10OHJNYVBRZkN2RERnM18xYWQ5bHA0UDUyOTV4ZHNrT3ZYQ3dpWVpsS0oxR2Z6M2FQMi1uaWJWR3VMcy1EeW9DMURjZE1lZ2tCeXpjZDdSU0xSN2lJYWs?oc=5",
+  "veroeffentlicht": "2027-01-01T04:37:53+00:00",
+  "bewertet_am": "2027-01-02T12:34:57+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Gerücht",
+  "wahrscheinlichkeit_modell": 50,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "0b5f4ba075a3e0bb",
+  "firma": "NVIDIA",
+  "firma_key": "nvidia",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "Halbleiter",
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Berichte und Spekulationen über die künftige Führung von NVIDIA sowie US-Exportbeschränkungen für KI-Chips nach China im Zusammenhang mit einem Skandal.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 10,
+   "wertschoepfung": 10,
+   "team": 8,
+   "finanzen": 10,
+   "staat": 7
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "NVIDIA ist der dominierende Anbieter von KI-Beschleunigern und Rechenzentrums-Hardware mit herausragender Marktstellung und Profitabilität. Die Meldung weist jedoch auf erhebliche Governance-Unruhe rund um CEO Jensen Huang und verschärfte Exportrestriktionen hin.",
+  "risiken": "Führungsunsicherheit an der Unternehmensspitze sowie geopolitische Exportbeschränkungen für den chinesischen Markt können Umsatz und Bewertung belasten.",
+  "boersenkuerzel": "NVDA",
+  "vergleichsfirmen": [
+   "AMD",
+   "AVGO",
+   "INTC"
+  ],
+  "aliase": [
+   "Nvidia"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Prediction: Jensen Huang Will Be Out as Nvidia's CEO Again By the End of 2027 - The Motley Fool",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkhQeHQxNmYzd2NnbEhkdHRFaGJWUFpyQkU2V0E0WGFlMTdDVHZ0SnV6ekxka2hHWkZYY3JOR2Mzc2kzWWptclo1dkFiN1Z0Z1lQWTExVUtvcXJkRGI1TURKXzFSYzZTYXh3S0pwN2E3dUZZUFhqSXRKZktrb0VKN0NNQm1BVmFIbG5iaGdpcU55OEtYOVFiWlZKRlYzUTNJQlQwdW1rR2tMbWg3aldqUlJSVWFwd2h1ZzZ3?oc=5",
+  "veroeffentlicht": "2027-01-02",
+  "bewertet_am": "2027-01-02T12:34:57+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
