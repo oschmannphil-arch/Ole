@@ -107,7 +107,7 @@
   "AXMVV": "2027-01-02T00:29:29+00:00",
   "ELRY": "2027-01-01T22:29:42+00:00"
  },
- "aktualisiert": "2027-01-02T07:29:39+00:00",
+ "aktualisiert": "2027-01-02T08:25:45+00:00",
  "events": [
   {
    "id": "42f675418825",
@@ -4320,14 +4320,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Quantencomputing: IONQ (IONQ)",
-     "berechnet": true
-    },
-    {
      "ticker": "FISV",
      "firma_key": "fiserv",
      "name": "Fiserv",
@@ -5595,14 +5587,6 @@
      "name": "EigenQ",
      "score": 30,
      "relevance_reason": "EIGQ – Vergleichsfirma im Sektor Quantencomputing: QUBT (QUBT)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Quantencomputing: QUBT (QUBT)",
      "berechnet": true
     },
     {
@@ -7407,14 +7391,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Quantencomputing: QBTS (QBTS)",
-     "berechnet": true
-    },
-    {
      "ticker": "FISV",
      "firma_key": "fiserv",
      "name": "Fiserv",
@@ -7515,14 +7491,6 @@
      "name": "EigenQ",
      "score": 30,
      "relevance_reason": "EIGQ – Vergleichsfirma im Sektor Quantencomputing: RGTI (RGTI)",
-     "berechnet": true
-    },
-    {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 30,
-     "relevance_reason": "GOOGL – Vergleichsfirma im Sektor Quantencomputing: RGTI (RGTI)",
      "berechnet": true
     },
     {
@@ -10991,7 +10959,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-01-huang",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -11734,7 +11702,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-02-teter",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -12570,7 +12538,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "nvda-2026-12-03-senate-banking",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -15826,7 +15794,7 @@
     "zeugen": 1
    },
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -17642,14 +17610,6 @@
      "berechnet": true
     },
     {
-     "ticker": "GOOGL",
-     "firma_key": "alphabet",
-     "name": "Alphabet",
-     "score": 32,
-     "relevance_reason": "GOOGL – Branchenbegriff: Quantum (Sektor Quantencomputing)",
-     "berechnet": true
-    },
-    {
      "ticker": "FISV",
      "firma_key": "fiserv",
      "name": "Fiserv",
@@ -17727,6 +17687,14 @@
      "name": "enQase",
      "score": 32,
      "relevance_reason": "enQase – Branchenbegriff: Quantum (Sektor Quantencomputing)",
+     "berechnet": true
+    },
+    {
+     "ticker": "",
+     "firma_key": "quantum art",
+     "name": "Quantum Art",
+     "score": 32,
+     "relevance_reason": "Quantum Art – Branchenbegriff: Quantum (Sektor Quantencomputing)",
      "berechnet": true
     }
    ],
@@ -32754,7 +32722,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "dfars-225-7018-2027",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -33398,7 +33366,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "ces-2027",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -48030,7 +47998,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "gtc-2027-keynote",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50053,7 +50021,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "semicon-west-2027",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -50165,7 +50133,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-21T20:30:03Z",
    "aenderungen": [],
    "keys": [
@@ -55577,7 +55545,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -56724,7 +56692,7 @@
    "extra": {},
    "vorschlag": false,
    "manuell_id": "computex-2027",
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -58699,7 +58667,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -60125,7 +60093,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-30T16:29:45Z",
    "aenderungen": [
     {
@@ -77559,7 +77527,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77607,7 +77575,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T11:29:41Z",
    "aenderungen": [],
    "keys": [
@@ -77655,7 +77623,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T12:29:44Z",
    "aenderungen": [],
    "keys": [
@@ -77703,7 +77671,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T00:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -77751,7 +77719,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-20T14:29:42Z",
    "aenderungen": [],
    "keys": [
@@ -77799,7 +77767,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2027-01-01T00:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -77847,7 +77815,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -77895,7 +77863,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -77943,7 +77911,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-23T12:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -77991,7 +77959,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -78039,7 +78007,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-27T08:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -78087,7 +78055,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-28T21:29:57Z",
    "aenderungen": [],
    "keys": [
@@ -78135,7 +78103,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T18:29:36Z",
    "aenderungen": [
     {
@@ -78191,7 +78159,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -78238,7 +78206,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -78286,7 +78254,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2027-01-01T16:29:38Z",
    "aenderungen": [],
    "keys": [
@@ -78334,7 +78302,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-19T22:29:35Z",
    "aenderungen": [],
    "keys": [
@@ -78382,7 +78350,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-24T06:29:36Z",
    "aenderungen": [],
    "keys": [
@@ -78430,7 +78398,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-29T22:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -78478,7 +78446,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-29T18:29:47Z",
    "aenderungen": [],
    "keys": [
@@ -78526,7 +78494,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-25T06:29:43Z",
    "aenderungen": [],
    "keys": [
@@ -78582,7 +78550,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-18T12:29:49Z",
    "aenderungen": [],
    "keys": [
@@ -78630,7 +78598,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-31T16:29:40Z",
    "aenderungen": [],
    "keys": [
@@ -78678,7 +78646,7 @@
    "notes": "",
    "extra": {},
    "vorschlag": false,
-   "retrieved_at": "2027-01-02T07:29:39Z",
+   "retrieved_at": "2027-01-02T08:25:45Z",
    "last_changed": "2026-12-22T15:29:51Z",
    "aenderungen": [],
    "keys": [
@@ -80069,14 +80037,14 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 28,
-   "abgerufen_am": "2027-01-02T07:29:39+00:00"
+   "abgerufen_am": "2027-01-02T08:25:45+00:00"
   },
   "yahoo": {
    "ok": true,
    "inaktiv": false,
    "fehler": "",
-   "anzahl": 5,
-   "abgerufen_am": "2027-01-02T07:29:39+00:00"
+   "anzahl": 0,
+   "abgerufen_am": "2027-01-02T08:25:45+00:00"
   },
   "house": {
    "ok": true,
@@ -80181,7 +80149,7 @@
    "inaktiv": false,
    "fehler": "",
    "anzahl": 9,
-   "abgerufen_am": "2027-01-02T07:29:39+00:00"
+   "abgerufen_am": "2027-01-02T08:25:45+00:00"
   },
   "bea": {
    "ok": true,

@@ -35752,5 +35752,90 @@
   "veroeffentlicht": "2027-01-02T02:56:35+00:00",
   "bewertet_am": "2027-01-02T06:32:18+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "e43a027c1d94ea30",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Sonstige Technik"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat eine Vereinbarung über eine mögliche Beteiligung an dem KI-Startup Air Space Intelligence abgeschlossen.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 8
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "niedrig",
+  "begruendung": "Eine direkte Vereinbarung mit der US-Luftfahrtbehörde FAA inklusive potenzieller Staatsbeteiligung ist ein starkes Signal für die technologische Relevanz von Air Space Intelligence im Bereich KI-gestützter Luftraumüberwachung und -planung. Da die Meldung nur wenige Details zu Umsatz oder Bewertung enthält, bleibt die finanzielle Einschätzung vorsichtig.",
+  "risiken": "Hohe Abhängigkeit von staatlichen Regulierungen und Vergabeprozessen der Luftfahrtbehörden. Zudem liegen kaum öffentlich bekannte Finanzdaten vor.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "KTOS",
+   "AVAV"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA finalizes deal for potential stake in AI startup Air Space Intelligence - DZRH",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaXo0OU5qZXBOaWVRLWRyaE9FZkVUYWUyRXZqbHYxOThkU0VVUXhmNlBsNHYwOXkwVG9ESlVqQXVVcEhQSVYwUWFmUzBmWTc3UVE1SkR6clVmbWEwaFE2cDU3ZnNDQ3JmTVNseUx6M1FyY2c1cW5ER2Nnemp2RW1KVU02QnBLNmwyR3ZjVHhoS2xvYmxmYW1TYkJZalRyTXhZbHhJLU1pMA?oc=5",
+  "veroeffentlicht": "2026-12-31T23:20:22+00:00",
+  "bewertet_am": "2027-01-02T08:29:07+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1036c25610d04b80",
+  "firma": "Alphabet",
+  "firma_key": "alphabet",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI",
+   "Rechenzentren"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Alphabet wird als einer der Top-Tech-Werte für ein herausforderndes Q1 2027 genannt und steht im Fokus von Marktberichten zu KI-Cloud-Wettbewerb sowie einem Vergleich über 1 Milliarde US-Dollar.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 10,
+   "staat": 6
+  },
+  "score": 87,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Alphabet zählt zu den weltweit führenden Technologiekonzernen mit starker Marktposition in den Bereichen KI, Cloud-Infrastruktur und Suche. Trotz eines gemeldeten 1-Milliarde-Dollar-Vergleichs im KI-Bereich bleibt die finanzielle Basis außergewöhnlich stark.",
+  "risiken": "Zunehmender Wettbewerb im Cloud- und KI-Sektor sowie anhaltende regulatorische und rechtliche Risiken.",
+  "boersenkuerzel": "GOOGL",
+  "vergleichsfirmen": [
+   "MSFT",
+   "AMZN",
+   "ORCL",
+   "META"
+  ],
+  "aliase": [
+   "Google"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Dan Niles Warns of a Tough Q1 2027, Names Four Tech Giants as Top Picks - WEEX",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1MxRnhueFdKcW1IbGZsdWdxeVEzQzFvYXhodkhDNk9Fck0ta2FqRmtEQWpVNnV5YVJhby1xOVhwdm1CajRZNDYweTBLWGpGcm5WeEFhaTRDUDFST2Z0TTJsUHBsWHBSS3lDZ0c5YkpFRDBRVTFtYzg3UHUyT3AwX0tYdXdEQzY1d3ZXcjNlb1JHcjdjRXA0Z2JYYWw1M1RQa29vcmt4ZDlkUjVxUm5OaUdsaThlYkNlY0FqNDc1X3FvMGo2Wlg4?oc=5",
+  "veroeffentlicht": "2027-01-02",
+  "bewertet_am": "2027-01-02T08:29:07+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
