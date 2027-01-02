@@ -1,16 +1,16 @@
 {
- "letzter_lauf": "2027-01-02T08:25:45+00:00",
- "ende": "2027-01-02T08:29:21+00:00",
+ "letzter_lauf": "2027-01-02T08:30:10+00:00",
+ "ende": "2027-01-02T08:31:41+00:00",
  "modell": "gemini-4-hydrogen",
- "neue_meldungen": 15,
+ "neue_meldungen": 0,
  "uebersprungen": 0,
- "verarbeitet": 15,
+ "verarbeitet": 0,
  "offen": 0,
- "neue_bewertungen": 2,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
  "modell_fehler": [],
  "modell_fehler_text": [],
- "ki_anfragen": 1,
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2027-01-02",
   "anfragen": {
@@ -51,13 +51,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 25,
   "kuerzel": 69
  },
  "termine": {
@@ -145,12 +145,6 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
-  },
-  {
-   "name": "feste_firmen",
-   "ok": true,
-   "anzahl": 1,
-   "fehler": ""
   }
  ]
 }
