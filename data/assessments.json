@@ -35541,5 +35541,135 @@
   "veroeffentlicht": "2026-12-31T01:35:00+00:00",
   "bewertet_am": "2027-01-02T00:30:38+00:00",
   "modell": "gemini-3.5-flash-lite"
+ },
+ {
+  "item_id": "cba11b25432f33f2",
+  "firma": "Starcloud",
+  "firma_key": "starcloud",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "Raumfahrt",
+   "KI"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Kommunikationsbehörde FCC hat dem von NVIDIA unterstützten Startup Starcloud die Genehmigung erteilt, ein Netzwerk aus 88.000 Satelliten für orbitale Rechenzentren aufzubauen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 7,
+   "finanzen": 4,
+   "staat": 6
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "niedrig",
+  "begruendung": "Die FCC-Zulassung ist ein wichtiger regulatorischer Meilenstein für orbitale Rechenzentren, die Energie- und Kühlungsengpässe auf der Erde umgehen sollen. Die Unterstützung durch NVIDIA verleiht dem jungen Unternehmen technologische und finanzielle Glaubwürdigkeit.",
+  "risiken": "Der Aufbau und Betrieb von 88.000 Satelliten erfordert extrem hohe Kapitalinvestitionen und birgt erhebliche technische sowie logistische Risiken bei Startkapazitäten und Wartung im Orbit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FCC Clears Nvidia-Backed Starcloud to Build 88,000-Satellite Orbital Data Center Network - BigGo Finance",
+  "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBeFdDOGtSYW42QlZhZmlPWDlXXzlmTDdzVVRSNDAzTkplc2dVakF6dk8wVFlTdWg5VWdRRW5KU1M0anQtMFVYckxZd2Z1aFlnV1h5MUU5X0U5VEtobC1Mc0R3bHNWNlkzbVp3MnNpWTNrbkNCVUE?oc=5",
+  "veroeffentlicht": "2027-01-01T01:55:00+00:00",
+  "bewertet_am": "2027-01-02T02:35:13+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "1e01dcb1e719b412",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "SpaceX steht laut Medienberichten vor einer Vereinbarung mit dem US-Verteidigungsministerium, die bis 2031 ein Volumen von bis zu 2,84 Milliarden US-Dollar erreichen könnte.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 10,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 94,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX dominiert den globalen Markt für Raketenstarts und Satellitenkommunikation. Ein langfristiger Pentagon-Vertrag über bis zu 2,84 Milliarden US-Dollar unterstreicht die strategische Unverzichtbarkeit des Unternehmens für die US-Verteidigung.",
+  "risiken": "Ein Börsengang des Gesamtunternehmens ist weiterhin ungewiss, da SpaceX stark auf staatliche Budgets und regulatorische Genehmigungen angewiesen ist.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "BA",
+   "LMT"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "SpaceX Pentagon Agreement Could Reach $2.84 Billion Through 2031 - TOKENPOST",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DeFpVeXRkTkpocEdyYTY1b3l0YkhEckMtZmk0QzJPa0xGd0RoYWR5TGs5eXowYV80WmYwTWRhOFlvQ3ZMdEFhbEhuSldMRTd6d2pMZWFTNE8?oc=5",
+  "veroeffentlicht": "2027-01-02T00:18:00+00:00",
+  "bewertet_am": "2027-01-02T02:35:13+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "16f3314fdd31a7b6",
+  "firma": "Anthropic",
+  "firma_key": "anthropic",
+  "ereignis": "Börsengang erfolgt",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Das KI-Unternehmen Anthropic hat einen Börsengang beantragt, was an den US-Aktienmärkten für neuen Auftrieb im KI-Sektor sorgte.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 8,
+   "team": 9,
+   "finanzen": 7,
+   "staat": 6
+  },
+  "score": 83,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "mittel",
+  "begruendung": "Anthropic zählt zu den führenden Entwicklern von Foundation Models und profitiert massiv vom globalen KI-Boom sowie starken Partnerschaften mit Cloud-Anbietern. Der eingereichte IPO-Antrag macht einen zeitnahen Börsengang sehr wahrscheinlich.",
+  "risiken": "Der Wettbewerb mit OpenAI, Google und Meta ist intensiv, während die hohen Kosten für Rechenleistung und Modelltraining die Profitabilität belasten können.",
+  "boersenkuerzel": "ANT",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA",
+   "PLTR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlROLTgwWWkwd2VoREkwSThXOXBhMmxHaVRuVWFxSGJRWklrRFI1emtOdEd1R19EWmxyLVkwb1pfeEtralhlOTJsTENSZmFmWlRjQXJmOGRCOEg0cFJsYXRGdm9wOUFlN2JnaF94bXFHQUllVGxHRFZ5bWxMSDd1bXJvYzhMU2ZWYi1zeXZxRzdzeG0tc0xKcFpLNGxQYW92S0xJVlBFRnoyb1JSR0hsOE1kMHNwb1pQMzBZV09qa19nVFlvNVNqcDZaazVWWWpoRkJkYUs2aWVZei1VVXpGVmptLTB1VE9nbmhrM0RtT3VmTDNwQXJJSkpqbXk4a2hZNU40ekhxT2s2cmM?oc=5",
+  "veroeffentlicht": "2027-01-01T11:19:50+00:00",
+  "bewertet_am": "2027-01-02T02:35:13+00:00",
+  "modell": "gemini-4-hydrogen",
+  "ereignis_modell": "IPO-Antrag",
+  "wahrscheinlichkeit_modell": 80,
+  "status_quelle": "sec_tickerliste",
+  "ticker_ergaenzt": true
  }
 ]
