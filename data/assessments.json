@@ -35631,7 +35631,7 @@
   "item_id": "16f3314fdd31a7b6",
   "firma": "Anthropic",
   "firma_key": "anthropic",
-  "ereignis": "Börsengang erfolgt",
+  "ereignis": "IPO-Antrag",
   "sektoren": [
    "KI"
   ],
@@ -35646,11 +35646,11 @@
    "staat": 6
   },
   "score": 83,
-  "eintrittswahrscheinlichkeit": 100,
+  "eintrittswahrscheinlichkeit": 80,
   "sicherheit": "mittel",
   "begruendung": "Anthropic zählt zu den führenden Entwicklern von Foundation Models und profitiert massiv vom globalen KI-Boom sowie starken Partnerschaften mit Cloud-Anbietern. Der eingereichte IPO-Antrag macht einen zeitnahen Börsengang sehr wahrscheinlich.",
   "risiken": "Der Wettbewerb mit OpenAI, Google und Meta ist intensiv, während die hohen Kosten für Rechenleistung und Modelltraining die Profitabilität belasten können.",
-  "boersenkuerzel": "ANT",
+  "boersenkuerzel": "",
   "vergleichsfirmen": [
    "MSFT",
    "GOOGL",
@@ -35666,11 +35666,7 @@
   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOQlROLTgwWWkwd2VoREkwSThXOXBhMmxHaVRuVWFxSGJRWklrRFI1emtOdEd1R19EWmxyLVkwb1pfeEtralhlOTJsTENSZmFmWlRjQXJmOGRCOEg0cFJsYXRGdm9wOUFlN2JnaF94bXFHQUllVGxHRFZ5bWxMSDd1bXJvYzhMU2ZWYi1zeXZxRzdzeG0tc0xKcFpLNGxQYW92S0xJVlBFRnoyb1JSR0hsOE1kMHNwb1pQMzBZV09qa19nVFlvNVNqcDZaazVWWWpoRkJkYUs2aWVZei1VVXpGVmptLTB1VE9nbmhrM0RtT3VmTDNwQXJJSkpqbXk4a2hZNU40ekhxT2s2cmM?oc=5",
   "veroeffentlicht": "2027-01-01T11:19:50+00:00",
   "bewertet_am": "2027-01-02T02:35:13+00:00",
-  "modell": "gemini-4-hydrogen",
-  "ereignis_modell": "IPO-Antrag",
-  "wahrscheinlichkeit_modell": 80,
-  "status_quelle": "sec_tickerliste",
-  "ticker_ergaenzt": true
+  "modell": "gemini-4-hydrogen"
  },
  {
   "item_id": "3337d9ca8afdbc30",
@@ -35714,5 +35710,47 @@
   "veroeffentlicht": "2027-01-02T02:50:21+00:00",
   "bewertet_am": "2027-01-02T04:31:47+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "b541640213fedc01",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das Pentagon hat SpaceX ohne Ausschreibung einen KI-Großauftrag im Wert von 2,84 Milliarden US-Dollar erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 10,
+   "finanzen": 8,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 100,
+  "sicherheit": "hoch",
+  "begruendung": "Der Auftrag ist offiziell vom Pentagon vergeben worden und unterstreicht die wachsende Bedeutung von SpaceX im Bereich militärischer KI-Anwendungen.",
+  "risiken": "Hohe Abhängigkeit von politischen Entscheidungen und regulatorischer Prüfung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "RKLB"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 2840.0,
+  "quelle": "google_news",
+  "titel": "Pentagon Awards SpaceX 2.84 Billion Dollar AI Contract Without Bidding - Limapagi",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBySlJhZ08zOVFMSk5BTGRpNkFsTzdfSDlneFF4T3VWOTlnLXpSNFhOeGdaY1kyZTVXU1FienE3OXV4ZmhPM0g5NzFhQkFGdkFYSGI2c0h4eEtiVmRydGpMQkpMdno?oc=5",
+  "veroeffentlicht": "2027-01-02T02:56:35+00:00",
+  "bewertet_am": "2027-01-02T06:32:18+00:00",
+  "modell": "gemini-3.5-flash-lite"
  }
 ]
