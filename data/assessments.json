@@ -35671,5 +35671,48 @@
   "wahrscheinlichkeit_modell": 80,
   "status_quelle": "sec_tickerliste",
   "ticker_ergaenzt": true
+ },
+ {
+  "item_id": "3337d9ca8afdbc30",
+  "firma": "SpaceX",
+  "firma_key": "spacex",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI",
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Das US-Verteidigungsministerium (Pentagon) hat SpaceX einen nicht-wettbewerblichen KI-Auftrag im Wert von bis zu 2,84 Milliarden US-Dollar erteilt.",
+  "kriterien": {
+   "markt": 9,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 9,
+   "staat": 10
+  },
+  "score": 92,
+  "eintrittswahrscheinlichkeit": 75,
+  "sicherheit": "mittel",
+  "begruendung": "SpaceX erhält einen milliardenschweren KI-Auftrag des Pentagons ohne Ausschreibung, was die tiefe Verankerung des Unternehmens in der US-Verteidigungs- und KI-Infrastruktur unterstreicht. Die Kombination aus Raumfahrt-Infrastruktur und KI-Anwendungen stärkt die Marktposition erheblich.",
+  "risiken": "Hohe Abhängigkeit von politischen Entscheidungen und Regierungsaufträgen sowie mögliche rechtliche oder politische Anfechtungen wegen der Vergabe ohne Ausschreibung.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "RKLB",
+   "LMT"
+  ],
+  "aliase": [
+   "Space Exploration Technologies"
+  ],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "Pentagon Awards SpaceX 2.84 Billion Dollar AI Deal - cwibc.co.id",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xQVdNMXl0OTRsazk3d1Z5QWNfZUJUVVlXUmpMQnQ5UEFQbmhya1VhVzVoS2VmcWloZE0zMnJYRnlSNDJnX1NiUEZnNldpSnhqbVBTUlFLcFFTWWNYbThR?oc=5",
+  "veroeffentlicht": "2027-01-02T02:50:21+00:00",
+  "bewertet_am": "2027-01-02T04:31:47+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
