@@ -1,20 +1,16 @@
 {
- "letzter_lauf": "2027-01-02T06:29:49+00:00",
- "ende": "2027-01-02T06:33:54+00:00",
- "modell": "gemini-3.5-flash-lite",
- "neue_meldungen": 25,
+ "letzter_lauf": "2027-01-02T07:29:39+00:00",
+ "ende": "2027-01-02T07:31:31+00:00",
+ "modell": "gemini-4-hydrogen",
+ "neue_meldungen": 9,
  "uebersprungen": 0,
- "verarbeitet": 25,
- "offen": 0,
- "neue_bewertungen": 1,
+ "verarbeitet": 0,
+ "offen": 9,
+ "neue_bewertungen": 0,
  "anbieter": "gemini",
- "modell_fehler": [
-  "gemini-4-hydrogen: überlastet"
- ],
- "modell_fehler_text": [
-  "gemini-4-hydrogen: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
- ],
- "ki_anfragen": 3,
+ "modell_fehler": [],
+ "modell_fehler_text": [],
+ "ki_anfragen": 0,
  "ki_kontingent": {
   "tag": "2027-01-01",
   "anfragen": {
@@ -32,12 +28,12 @@
   "bewertung_fehler": 0,
   "analyse_pause": {}
  },
- "hinweis": "",
+ "hinweis": "9 neue Meldungen werden gesammelt und spätestens in 2 Std. gebündelt bewertet",
  "datei_warnungen": [],
  "frische": {
   "firmen_mit_analyse_pflicht": 122,
   "ohne_analyse": [],
-  "aelteste_analyse_stunden": 17.9,
+  "aelteste_analyse_stunden": 18.9,
   "analysen_veraltet": [],
   "grenze_stunden": 26
  },
@@ -57,13 +53,13 @@
  "sec_ereignisse": {
   "ok": true,
   "fehler": "",
-  "abgerufen": 0,
+  "abgerufen": 20,
   "firmen": 40
  },
  "kurse": {
   "ok": true,
-  "fehler": "LALBABA.NS: zu wenig Daten; _from_stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded w",
-  "abgerufen": 18,
+  "fehler": "",
+  "abgerufen": 25,
   "kuerzel": 69
  },
  "termine": {
@@ -89,7 +85,7 @@
   "ok": true,
   "faellig": false
  },
- "analysen": 3,
+ "analysen": 0,
  "analyse_hinweis": "",
  "quellen": [
   {
@@ -113,7 +109,7 @@
   {
    "name": "google_news",
    "ok": true,
-   "anzahl": 272,
+   "anzahl": 271,
    "fehler": ""
   },
   {
@@ -151,6 +147,12 @@
    "ok": true,
    "anzahl": 0,
    "fehler": "Nasdaq antwortet nicht, Ersatz: Yahoo (nur künftige Termine)"
+  },
+  {
+   "name": "feste_firmen",
+   "ok": true,
+   "anzahl": 1,
+   "fehler": ""
   }
  ]
 }
