@@ -35837,5 +35837,167 @@
   "veroeffentlicht": "2027-01-02",
   "bewertet_am": "2027-01-02T08:29:07+00:00",
   "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "01b83cd54a8bc3aa",
+  "firma": "QphoX",
+  "firma_key": "qphox",
+  "ereignis": "Finanzierungsrunde",
+  "sektoren": [
+   "Quantencomputing"
+  ],
+  "rolle": "Hardware",
+  "zusammenfassung": "Das Quantencomputing-Startup QphoX hat eine Finanzierungsrunde über 25 Mio. Euro abgeschlossen, um Quantencomputer mithilfe von Licht zu vernetzen.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 8,
+   "wertschoepfung": 8,
+   "team": 6,
+   "finanzen": 6,
+   "staat": 4
+  },
+  "score": 68,
+  "eintrittswahrscheinlichkeit": 25,
+  "sicherheit": "mittel",
+  "begruendung": "QphoX entwickelt Quanten-Transducer, die Mikrowellen-Qubits mit optischen Photonen verbinden und damit eine zentrale Hürde für skalierbare Quantennetzwerke adressieren. Die Finanzierung von 25 Mio. Euro unterstreicht das Investoreninteresse an Quanten-Infrastruktur.",
+  "risiken": "Die Technologie befindet sich noch in einem frühen Entwicklungsstadium, und ein breiter kommerzieller Einsatz von Quantennetzwerken liegt noch Jahre entfernt.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "IONQ",
+   "RGTI",
+   "QBTS"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": 27.0,
+  "quelle": "google_news",
+  "titel": "QphoX says it raised €25M to link quantum computers with light - Digg",
+  "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBpVWJMU3JrVUtZR2hrRnV0WF85alhXN09zdFpRemgxa1ZtRS0yX0VNc1ZraDJEc0pRYnNldUd2T0hhNUxC?oc=5",
+  "veroeffentlicht": "2027-01-02T01:49:18+00:00",
+  "bewertet_am": "2027-01-02T10:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "c08a62d4f3c654bc",
+  "firma": "Air Space Intelligence",
+  "firma_key": "airspace intelligence",
+  "ereignis": "Staatsbeteiligung/-auftrag",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat eine Vereinbarung finalisiert, die ihr die Option zum Erwerb einer Beteiligung von bis zu 10 % an Air Space Intelligence einräumt.",
+  "kriterien": {
+   "markt": 7,
+   "technologie": 7,
+   "wertschoepfung": 6,
+   "team": 6,
+   "finanzen": 5,
+   "staat": 9
+  },
+  "score": 67,
+  "eintrittswahrscheinlichkeit": 35,
+  "sicherheit": "mittel",
+  "begruendung": "Eine direkte Beteiligungsoption durch die FAA ist ein starkes Signal für die strategische Relevanz der KI-gestützten Luftraum-Software des Unternehmens. Dies verschafft Air Space Intelligence einen erheblichen Vertrauensvorschuss bei weiteren Regierungs- und Industriekunden.",
+  "risiken": "Die starke Abhängigkeit von staatlichen Luftfahrtbehörden und langwierige regulatorische Prozesse können das Wachstum verlangsamen.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "PLTR",
+   "KTOS",
+   "AI"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FAA Finalizes Agreement Giving It Option to Acquire Stake in Air Space Intelligence - Avi-Go",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMEJNRElvMS0yeHdlX3U5czJrdmJIQnZHRW1XVDBvSW5BM01GemthT1lmN21FVEh0ZklrQ1BNOUJUQVBrcjRxb0dmZVBFeUZBb0FfTjhTYlg0LTdENmZxcDFkeDd3TFV1WlFVVG1PZml6Q0E?oc=5",
+  "veroeffentlicht": "2027-01-01T22:33:21+00:00",
+  "bewertet_am": "2027-01-02T10:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "29d58992ec11d2fd",
+  "firma": "OpenAI",
+  "firma_key": "openai",
+  "ereignis": "IPO-Gerücht",
+  "sektoren": [
+   "KI"
+  ],
+  "rolle": "Software",
+  "zusammenfassung": "Im Vorfeld eines möglichen Börsengangs wurden Finanzzahlen von OpenAI geleakt, wonach das Unternehmen im vergangenen Jahr einen Verlust von 39 Mrd. US-Dollar verzeichnet haben soll.",
+  "kriterien": {
+   "markt": 10,
+   "technologie": 9,
+   "wertschoepfung": 9,
+   "team": 9,
+   "finanzen": 6,
+   "staat": 7
+  },
+  "score": 84,
+  "eintrittswahrscheinlichkeit": 40,
+  "sicherheit": "mittel",
+  "begruendung": "OpenAI ist einer der weltweit führenden Anbieter von KI-Modellen mit enormem Markteinfluss und breiter Nutzung. Die geleakten Finanzdaten deuten jedoch auf extrem hohe Rechen- und Entwicklungskosten hin, was die Profitabilität vor einem möglichen IPO belastet.",
+  "risiken": "Massive Verluste von 39 Mrd. US-Dollar, intensiver Wettbewerb durch Konkurrenten wie Anthropic und Google sowie hoher Kapitalbedarf.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "MSFT",
+   "GOOGL",
+   "NVDA"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "OpenAI Financials Leaked Ahead Of IPO? ChatGPT Maker Said To Have Lost $39B Last Year: Here's How That Compares To Anthropic, SpaceX - Stocktwits",
+  "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQUU5IcS1zSnYtRUFqY1BvcHpBNWlLMEV3cm9sMmdTNnNtLVRyQ2tyT0dUXzBWNG9CYXNQVW5mMGN0eGc3aXJqRm9oWm5hRzBMLWt1d2d4SXVaQ2Z1aTZWWjlXQkJNeFNzamxkTkkwLUYtN3hROWRqM0hWUFhXZFNVbDBQMmVjM1FRSEtKOXh6YTl0WktrY0Z0SDlmZ3p5dHg5U1Z1V05kdVNCbDJyODhzNVFrdjI0dHd6U0FHNzBGb2w0cnY4SnpLd1dVUERGSXJoeEUwYjUxTFJJODVKRHY5MFc4ZXZKazZSbjZhV3RqX1pWZXNBXzVnOFBLcTFuNmE3S19ES1ZIVE52ekFmLTdkb0JHT3hDTjFCUmlIbWdidUxkUQ?oc=5",
+  "veroeffentlicht": "2027-01-01T18:41:12+00:00",
+  "bewertet_am": "2027-01-02T10:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
+ },
+ {
+  "item_id": "947dd01e40a0e3fc",
+  "firma": "Starcloud",
+  "firma_key": "starcloud",
+  "ereignis": "Sonstiges",
+  "sektoren": [
+   "Rechenzentren",
+   "Raumfahrt"
+  ],
+  "rolle": "Infrastruktur",
+  "zusammenfassung": "Die US-Kommunikationsbehörde FCC hat Starcloud die Genehmigung für ein Netzwerk aus 88.000 Satelliten für weltraumgestützte Rechenzentren erteilt.",
+  "kriterien": {
+   "markt": 8,
+   "technologie": 7,
+   "wertschoepfung": 7,
+   "team": 6,
+   "finanzen": 4,
+   "staat": 7
+  },
+  "score": 66,
+  "eintrittswahrscheinlichkeit": 20,
+  "sicherheit": "niedrig",
+  "begruendung": "Die FCC-Genehmigung ist ein wichtiger regulatorischer Meilenstein für das ambitionierte Konzept, Rechenzentren zur Energie- und Kühlungsoptimierung in den Orbit zu verlagern. Angesichts des steigenden Strombedarfs von KI-Rechenzentren stößt das Thema auf wachsendes Interesse.",
+  "risiken": "Der Aufbau und Betrieb von 88.000 Satelliten erfordert gigantische Investitionen und birgt erhebliche technische sowie operative Risiken im Orbit.",
+  "boersenkuerzel": "",
+  "vergleichsfirmen": [
+   "RKLB",
+   "ASTS",
+   "EQIX",
+   "DLR"
+  ],
+  "aliase": [],
+  "ipo_zeitraum": "",
+  "bewertung_mrd_usd": null,
+  "finanzierung_mio_usd": null,
+  "quelle": "google_news",
+  "titel": "FCC Approves Starcloud 88000 Satellite Data Center Network - Limapagi",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xYTlGNVZjWW1rMTNhcjRGeUczWXdLOHRYTmU0UkFQVnNBYm9YM1liejlVSlFZTzBFUGd4WHZwbzBWM3dlRHNGNkhTQjl6S1hMaVlnMjVLdTRIdF9qTGoyTFVMWnloVEk4VHc4?oc=5",
+  "veroeffentlicht": "2027-01-01T02:48:41+00:00",
+  "bewertet_am": "2027-01-02T10:31:00+00:00",
+  "modell": "gemini-4-hydrogen"
  }
 ]
